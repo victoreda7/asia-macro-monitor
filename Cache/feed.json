@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-11-28T18:42:42.638293+00:00",
- "collected_at_utc": "2026-11-28T18:42:42.638293+00:00",
+ "generated_at_utc": "2026-11-28T18:52:42.613443+00:00",
+ "collected_at_utc": "2026-11-28T18:52:42.613443+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 959,
-  "china": 962,
+  "china": 961,
   "taiwan": 345,
-  "korea": 734
+  "korea": 735
  },
  "elapsed_s": 29.0,
  "sources": [
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-11-28T18:25:35+00:00"
   },
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T03:11:11+00:00"
+   "newest": "2026-11-28T11:53:15+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-28T13:08:47+00:00"
+   "newest": "2026-11-28T17:08:17+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-28T07:59:34+00:00"
+   "newest": "2026-11-27T08:13:00+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4497,8 +4497,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -4511,7 +4511,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -12091,6 +12091,23 @@
    "live_wire": true,
    "manual": false,
    "id": "dedd1b585ee0655a"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "SK hynix's U.S.-traded shares surge over 20 pct early Mon. morning after Nvidia CEO's reinstatement",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNVM0V3RyLUhjUVV1UnJ4TmZScnFONlNtZ2l0VWRjRWVUdmlCSEVBbDFpc0hwUHVwWGt2cXdYemF1bHlJcEZ3SDJucTlCOFFzS1V0amVDYWJkZw?oc=5",
+   "published_utc": "2026-11-23T15:30:48+00:00",
+   "title_original": "SK hynix's U.S.-traded shares surge over 20 pct early Mon. morning after Nvidia CEO's reinstatement",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f48709b887f6591"
   },
   {
    "source_id": "tradingview_live",
@@ -51865,23 +51882,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0bb42a13456f5c55"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar drifts on Mideast, midterm risks; Aussie and yuan dip",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46K0K7:0-dollar-drifts-on-mideast-midterm-risks-aussie-and-yuan-dip/",
-   "published_utc": "2026-11-03T13:10:47+00:00",
-   "title_original": "Dollar drifts on Mideast, midterm risks; Aussie and yuan dip",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f121320376a7ec34"
   },
   {
    "source_id": "manual_ia",
