@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-28T21:12:46.858638+00:00",
- "collected_at_utc": "2026-11-28T21:12:46.858638+00:00",
+ "generated_at_utc": "2026-11-28T21:13:43.811000+00:00",
+ "collected_at_utc": "2026-11-28T21:13:43.811000+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,16 +11,8 @@
   "taiwan": 345,
   "korea": 734
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 28.3,
  "sources": [
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -294,6 +286,14 @@
    "newest": "2026-11-28T02:02:16+00:00"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-11-28T11:37:00+00:00"
+  },
+  {
    "source_id": "yahoo_business",
    "name": "Yahoo! ニュース 経済",
    "ok": true,
@@ -342,9 +342,7 @@
    "newest": "2026-11-27T17:07:56+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_jp_yahoo": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "focus_taiwan",
