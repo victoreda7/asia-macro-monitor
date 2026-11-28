@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-28T18:22:44.134813+00:00
+Última coleta: 2026-11-28T18:32:41.292991+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          959
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
+  - [china] Consumer Price Index Monthly Report
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Raised to JPY 363.21, Implies 40% Upside
   - [china] China’s import logistics demand falls 0.6% in January-October
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] EU to Probe China and Singapore Sustainable Aviation Fuel Imports
   - [korea] SK Hynix increases buybacks following recent share skid: report
   - [korea] Micron, SK Hynix and SanDisk Stocks Rise — What's the Verdict on Demand?
-  - [japan] Liberal Democratic Party Vice President Aso, Foreign Minister Motegi and others meet to pass consumption tax r
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-28T18:22:44+00:00",
+      "published_utc": "2026-11-28T18:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
