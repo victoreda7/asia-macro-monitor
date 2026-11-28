@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-28T23:02:42.851731+00:00
+Última coleta: 2026-11-28T23:12:43.103766+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          961
+  🇯🇵 Japão          962
   🇨🇳 China          961
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [japan] ``Population doesn't lie'', so we can survive by ``converting real estate into a trading company'' instead of 
   - [china] Although he received a great response by revealing the ``47 million unemployed'' who had disappeared from Chin
   - [japan] How did a small village with a population of only 110 become a "coveted luxury residential area"? "Unexpected 
   - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
+  - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
   - [china] Consumer Price Index Monthly Report
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea raises base interest rate to 3.25%... Next year's growth rate in Korea is expected to be unprece
   - [china] 800 billion MLF + 500 billion reverse repurchase, the central bank's "combination punch" accurately protects l
   - [korea] Midday Need to Know: Brazil stocks surge, SK Hynix boosts buybacks & more
-  - [japan] Japan's data center subsidies to weigh local impact as backlash grows
-  - [taiwan] DGBAS raises 2026 economic growth forecast to 13.28%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-28T23:02:43+00:00",
+      "published_utc": "2026-11-28T23:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
