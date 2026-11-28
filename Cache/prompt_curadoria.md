@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-28T21:52:41.698118+00:00
+Última coleta: 2026-11-28T22:03:39.450982+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          961
-  🇨🇳 China          961
+  🇨🇳 China          960
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  734
 
 ## O que já está no feed (não repita)
 
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Raised to JPY 363.21, Implies 40% Upside
   - [china] China’s import logistics demand falls 0.6% in January-October
+  - [korea] Mr. A put 50 million won into a one-year term deposit with an annual interest rate of 3%. Six months..
   - [china] China Import Logistics Fell 0.6% in January-October, Xinhua Says
   - [japan] Bank of Japan will postpone interest rate hike in December due to falling stock prices Focus on Governor Ueda'
   - [japan] When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption an
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's data center subsidies to weigh local impact as backlash grows
   - [taiwan] DGBAS raises 2026 economic growth forecast to 13.28%
   - [china] German Companies in China Adapt to Persistent Price Pressure
-  - [china] EU to Probe China and Singapore Sustainable Aviation Fuel Imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-28T21:52:41+00:00",
+      "published_utc": "2026-11-28T22:03:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
