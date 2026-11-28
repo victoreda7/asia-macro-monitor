@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-28T21:22:49.081103+00:00
+Última coleta: 2026-11-28T21:32:46.655539+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          959
+  🇯🇵 Japão          960
   🇨🇳 China          962
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  734
+  🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
+  - [japan] How did a small village with a population of only 110 become a "coveted luxury residential area"? "Unexpected 
   - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
   - [china] Consumer Price Index Monthly Report
@@ -36,9 +37,9 @@ Total: 3000 manchetes
   - [taiwan] Semiconductor competition between Taiwan and South Korea extends to the advanced packaging field! Samsung, TSM
   - [japan] Behind the Tamahome fraudulent billing issue is a "blind spot" in insurance industry regulation, and there is 
   - [japan] 505 yen lunch box excluding tax: ``505 yen if you take it home, 550 yen if you eat it inside'' Unable to shake
+  - [japan] The consumer price index (excluding fresh food) in Tokyo's wards increased by 2.9%, expanding due to the end o
   - [china] Lithium Price Outlook as Sellers Target 80,000 Yuan After Failed Recovery
   - [japan] The cost was surprisingly high... The true nature of the "ominous dissonance" between the Liberal Democratic P
-  - [japan] The consumer price index (excluding fresh food) in Tokyo's wards increased by 2.9%, expanding due to the end o
   - [taiwan] TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List
   - [korea] SK hynix Stocks Jump 5.41% as 100 Trillion Won Payout Plan Sinks In
   - [korea] Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] German Companies in China Adapt to Persistent Price Pressure
   - [china] EU to Probe China and Singapore Sustainable Aviation Fuel Imports
   - [korea] SK Hynix increases buybacks following recent share skid: report
-  - [korea] Micron, SK Hynix and SanDisk Stocks Rise — What's the Verdict on Demand?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-28T21:22:49+00:00",
+      "published_utc": "2026-11-28T21:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
