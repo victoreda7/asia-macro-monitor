@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-28T21:32:46.655539+00:00
+Última coleta: 2026-11-28T21:42:43.225440+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          960
-  🇨🇳 China          962
+  🇯🇵 Japão          961
+  🇨🇳 China          961
   🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
+  - [china] Although he received a great response by revealing the ``47 million unemployed'' who had disappeared from Chin
   - [japan] How did a small village with a population of only 110 become a "coveted luxury residential area"? "Unexpected 
   - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] DGBAS raises 2026 economic growth forecast to 13.28%
   - [china] German Companies in China Adapt to Persistent Price Pressure
   - [china] EU to Probe China and Singapore Sustainable Aviation Fuel Imports
-  - [korea] SK Hynix increases buybacks following recent share skid: report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-28T21:32:46+00:00",
+      "published_utc": "2026-11-28T21:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
