@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-28T22:12:42.946307+00:00",
- "collected_at_utc": "2026-11-28T22:12:42.946307+00:00",
+ "generated_at_utc": "2026-11-28T22:22:41.840277+00:00",
+ "collected_at_utc": "2026-11-28T22:22:41.840277+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 961,
-  "china": 960,
+  "china": 961,
   "taiwan": 345,
-  "korea": 734
+  "korea": 733
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
    "newest": "2026-11-28T21:20:04+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-28T22:09:15+00:00"
+   "newest": "2026-11-28T22:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-28T01:30:01+00:00"
+   "newest": "2026-11-28T14:34:18+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -531,6 +531,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4fa0d7f149f8b600"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Can this Chinese region turn longer weekends into faster economic growth?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNHowckFyaGtBZ3lsZzJ3QUdjeEtCeFlQTE5icmxva1F3aGdldG90S051cUN1RW5JZmNyNHJWTWl6RDFNaUQyekE1eVZpRzRTRmREYUJGSC15R3BHT0k5VGFCaHhaZDNMZDAyTmkyMnJhV2h6U3ZqQmpiaU1GclBZamtJTVVPWUd4anl2cmdwWTFmYjI5aEhsS2VzSVQ4bEw4WUhmTHREUzJjdW11VlBZZU5lc2JXTXRwSTlMeFo5M0RRYlRzM3pXLTNuN1c3S1BaLXU4VnpnN2ljd9IB2gFBVV95cUxQejg3a1BmRGxDQVJPbDV5VlNoRjVheXQtUm1BWkFxNWJsb3Ewbjd0dFdFdVIyM3d1ckdISS1JREZrMjVJdUI3N3ZBeHlSYzJ2LVJfb1ZWbkZxd2JERnRJQ3lHQlB1ZC00WEVDU1VwM1dNU0V6aFNJTlNQeUVqMHpzRXBfTXZ6QnNrc29qZi1OZ3laSVlqMkJSbGVyRVlJR1I2YVNaUEc5T0FHZ1NWNkdNck5yYlpESDVJWWVsYnk0d1BXb0JPWjNvXzg3S1VTeDhDd0t0MFZrZFVCQQ?oc=5",
+   "published_utc": "2026-11-28T03:00:11+00:00",
+   "title_original": "Can this Chinese region turn longer weekends into faster economic growth?",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae846f3ee7ca0a8b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4220,24 +4237,6 @@
    "id": "efdbb3c8287e347b"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: 800 billion yuan MLF operation will be carried out on November 25",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kOXpaUGV3RE8xdzRZajJseXlSTGtiQW1YckJEYzcxM2VzVEN0cUUwTWVPbUtPMFRfYW5VNlJaYTNLemV0WHhfNFM0eUV2ZGo0eUNPSXIyTHNOZTc5T1ZUSUs3WkJOdw?oc=5",
-   "published_utc": "2026-11-26T09:10:35+00:00",
-   "title_original": "央行：11月25日将开展8000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "185164eda1a75342"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Tepco To Invest Total Of 10.2 Trillion Yen By Fiscal Year 2035 In Power Grids, Nuclear Power Plants That Will Serve As Ai Infrastructure, Nikkei Reports",
@@ -4566,8 +4565,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -4580,7 +4579,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -9138,6 +9137,24 @@
    "id": "f35b3e3db4cdc367"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank will carry out 800 billion yuan MLF operation",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXJFVTRxZVhfendkajJBX09CczdYRnlpbUcyLTdENUY1QXRwTnRwSUJwVjB3MEQ2eHZvdGxGNjhBS0c0R3JpajRWQ2lpTllvaFdWZWdVdVRCeXMyUm1TRUozUzdaSGtORFR5V3BKYjVYdkFLSkxsNGNiTEhhRXZUTVM1dWdud1Bs?oc=5",
+   "published_utc": "2026-11-25T00:44:51+00:00",
+   "title_original": "央行将开展8000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ed34b2b635279601"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Taiwan accelerates domestic drone procurement with unlocked defense budgets",
@@ -9852,24 +9869,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7470c9e212563365"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 500 billion yuan 7-day reverse repurchase operation on November 25",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WSElKWFVRUFlUNDdYdGtKQzM5NmlqRDFOWEZmTEg1VFJ5TktxemdqbER3aFdBaWt1eTlFR1dSbmtuZ0dmaXFiRGVxQXlUd1N1Wk5wY2kwd2F1dlg0bElSYlFDdw?oc=5",
-   "published_utc": "2026-11-24T14:34:45+00:00",
-   "title_original": "央行：11月25日将开展5000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "debf9457c22fd086"
   },
   {
    "source_id": "tradingview_live",
@@ -10704,6 +10703,24 @@
    "id": "df90a5b53e6accb5"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: 800 billion yuan MLF operation will be carried out on November 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6UENvd2dBNmhaNldHeUViVmdvQVhKSXNKQWZGSjJ1SHZId0M5aVhNSGpHN0gtdjdMY0NMRGNSQ3JrTmlFMGVWV0IwQlFGYTQwN3U0ZWlIMkY5X1UwQ3hFWA?oc=5",
+   "published_utc": "2026-11-24T09:29:29+00:00",
+   "title_original": "央行：11月25日将开展8000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "50a6ca31e9d4299a"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Interview: Whether the Bank of Japan will raise interest rates to 2% next year, difficult to judge due to economic and stock price factors - Former member Adachi (Reuters)",
@@ -10754,24 +10771,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8361c2d8d19ff598"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank will carry out 800 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QZ1BGR25ub3N4YmtENzlwNWR2YzdlSDRvU3p5VzRXelhnMlhPNGtBclhaYjdMVklWWV8yYVpUcGJFUV82Q19pbGNlYWdqVE1uN0o0THJfYV9lWThHSzB4SGtSTG9PSmJvY2c?oc=5",
-   "published_utc": "2026-11-24T09:24:24+00:00",
-   "title_original": "央行将开展8000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "16c7f7c4ddc6591f"
   },
   {
    "source_id": "tradingview_live",
@@ -11139,6 +11138,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8bf9c875b2192dbd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 500 billion yuan 7-day reverse repurchase operation on November 25",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JX3Rtb3VBZ3d4QmU0WVYzZHA0OUxXODB3dmJfYmVWZ0RhWkJDN0xQX3pqck9WdFhvX1lTMW56VHVENmZ3UjdWSFRZdWUtY1JEd1JJRFRsaTZZMnU4NnlzZjdXbnBYQQ?oc=5",
+   "published_utc": "2026-11-24T08:00:00+00:00",
+   "title_original": "央行：11月25日将开展5000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7e0e651fb9f70ac6"
   },
   {
    "source_id": "focus_taiwan",
@@ -51865,23 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c4fe0d050a94b33d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Why are Micron, SK Hynix, and SanDisk stocks rising on Tuesday?",
-   "url": "https://www.tradingview.com/news/invezz:9e0672855094b:0-why-are-micron-sk-hynix-and-sandisk-stocks-rising-on-tuesday/",
-   "published_utc": "2026-11-03T15:43:45+00:00",
-   "title_original": "Why are Micron, SK Hynix, and SanDisk stocks rising on Tuesday?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b2ba83f6583440c5"
   },
   {
    "source_id": "manual_ia",
