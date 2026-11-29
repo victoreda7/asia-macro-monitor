@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T12:12:41.214958+00:00
+Última coleta: 2026-11-29T12:22:48.183343+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          965
-  🇨🇳 China          961
+  🇯🇵 Japão          967
+  🇨🇳 China          959
   🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asahi suspension of publication of analysis article on Prime Minister's press conference
   - [china] Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics
   - [taiwan] Business groups urge post-election unity, energy policy shift
   - [korea] Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report
@@ -33,6 +34,7 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics gears up for debut of its first humanoid robot
   - [japan] Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch
   - [japan] Semiconductor design firm Arm's licensing revenue has increased by 50%; AI demand is "not slowing down at all"
+  - [japan] Bank of Japan Warns Stablecoins Could Fragment Global Money
   - [japan] [Serious Battle] Open AI vs. Apple, litigation battle over illegal use of confidential information and employm
   - [korea] Hyundai E&C offers 10-year rental housing in Uijeongbu
   - [japan] ``Population doesn't lie'', so we can survive by ``converting real estate into a trading company'' instead of 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption an
   - [china] DeepSeek is China’s latest developer to worry about losing control of AI
   - [japan] 2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and 
-  - [korea] SK hynix Speeds Up Share Buybacks After Sharp Stock Drop, Raising Daily Buy Orders to 700,000 Shares
-  - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T12:12:41+00:00",
+      "published_utc": "2026-11-29T12:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
