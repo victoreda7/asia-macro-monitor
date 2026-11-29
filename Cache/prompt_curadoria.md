@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T05:22:41.113952+00:00
+Última coleta: 2026-11-29T05:32:44.085055+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          966
-  🇨🇳 China          959
+  🇨🇳 China          958
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] The Export-Import Bank of Korea announced on the 29th that it will provide 700 billion won worth of
   - [japan] TOTO Rapidly growing in semiconductor business
+  - [korea] Bank of Korea raises base interest rate by 3.25%... Third raise this year
   - [korea] Samsung Electronics plans to unveil first humanoid robot in January - Reuters
   - [japan] Consumption tax reduction related bill Ruling party seeks cooperation in enacting bill Opposition parties are 
   - [korea] Samsung Electronics prepares to launch its first humanoid robot
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Semiconductor competition between Taiwan and South Korea extends to the advanced packaging field! Samsung, TSM
   - [japan] Behind the Tamahome fraudulent billing issue is a "blind spot" in insurance industry regulation, and there is 
   - [japan] 505 yen lunch box excluding tax: ``505 yen if you take it home, 550 yen if you eat it inside'' Unable to shake
-  - [japan] The consumer price index (excluding fresh food) in Tokyo's wards increased by 2.9%, expanding due to the end o
-  - [china] Lithium Price Outlook as Sellers Target 80,000 Yuan After Failed Recovery
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T05:22:41+00:00",
+      "published_utc": "2026-11-29T05:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
