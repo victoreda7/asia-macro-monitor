@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-11-29T10:22:41.048342+00:00",
- "collected_at_utc": "2026-11-29T10:22:41.048342+00:00",
+ "generated_at_utc": "2026-11-29T10:32:42.201699+00:00",
+ "collected_at_utc": "2026-11-29T10:32:42.201699+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 968,
   "china": 958,
-  "taiwan": 344,
-  "korea": 730
+  "taiwan": 345,
+  "korea": 729
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-24T15:08:00+00:00"
+   "newest": "2026-11-27T21:23:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-29T16:52:00+08:00"
+   "newest": "2026-11-29T17:50:08+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-11-29T10:00:03+00:00"
+   "newest": "2026-11-29T10:27:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T22:52:00+00:00"
+   "newest": "2026-11-29T06:26:44+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:18:00+00:00"
+   "newest": "2026-11-29T09:33:35+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T03:31:00+00:00"
+   "newest": "2026-11-29T09:33:35+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-29T10:05:08+00:00"
+   "newest": "2026-11-29T10:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:15:53+00:00"
+   "newest": "2026-11-29T07:16:39+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-28T08:00:07+00:00"
+   "newest": "2026-11-27T08:13:00+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Business groups urge post-election unity, energy policy shift",
+   "url": "https://focustaiwan.tw/business/202611290013",
+   "published_utc": "2026-11-29T09:33:05+00:00",
+   "title_original": "Business groups urge post-election unity, energy policy shift",
+   "region": "taiwan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a3f45172a91fcb02"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
@@ -4943,8 +4960,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -4957,7 +4974,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -9181,24 +9198,6 @@
    "id": "f773844fc9bdbcd6"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富网",
-   "title_en": "On November 25, the central bank launched a 617 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UNFV2S2poejBRZXZPVXh4UWRJWnhNYnVWaV9kM2dMR2FBdnd4c1VQc2ROM0FoSkZySmMyWl9GR1g1VFVHV3BGVDJTY25KaXFuOEMxNDc5NWYzdU05LTliNEtUTlpOdw?oc=5",
-   "published_utc": "2026-11-25T03:02:15+00:00",
-   "title_original": "11月25日央行开展6170亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a0d6c5ed19dba328"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Banks' household mortgage lending rates up for 6th month in Oct.",
@@ -9320,6 +9319,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ba8efc830b81e1df"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "On November 25, the central bank launched a 617 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tV2dBWjROY19URUdadmYxR3d6dVFxNzVRdFJEZ2YzWFc2TE1RWGdYSlplaWo5eHgwd3F6TUlGZUl4OW5tYTIzOENwQkJnUHlnNEE?oc=5",
+   "published_utc": "2026-11-25T02:06:19+00:00",
+   "title_original": "11月25日央行开展6170亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8c367746fbef2246"
   },
   {
    "source_id": "gn_kr_mk",
@@ -10319,6 +10336,24 @@
    "id": "7470c9e212563365"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 500 billion yuan 7-day reverse repurchase operation on November 25",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WSElKWFVRUFlUNDdYdGtKQzM5NmlqRDFOWEZmTEg1VFJ5TktxemdqbER3aFdBaWt1eTlFR1dSbmtuZ0dmaXFiRGVxQXlUd1N1Wk5wY2kwd2F1dlg0bElSYlFDdw?oc=5",
+   "published_utc": "2026-11-24T14:34:45+00:00",
+   "title_original": "央行：11月25日将开展5000亿元7天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "debf9457c22fd086"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "Japan Government Keeps Gradual Economic Recovery Outlook;Notes Sluggish Consumer Spending amid Rising Costs, Warns of Inflationary Impact of Iran War",
@@ -11114,24 +11149,6 @@
    "live_wire": false,
    "manual": false,
    "id": "09269305a89c96f1"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "ThePaper.cn",
-   "title_en": "Central Bank: Will launch 500 billion yuan 7-day reverse repurchase operation on November 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFN1U4VV9qTGIyd2FzZGhDYXZySU1pRE9ndlhvcWxTdnFGeWVuNlRiMWNKNDNkNDE0Yi0tYTRrVVNINXBBSm1lVldhcVViTDBEcWRHU2k0LXpVUEs4MmdpWA?oc=5",
-   "published_utc": "2026-11-24T09:34:34+00:00",
-   "title_original": "央行：11月25日将开展5000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1e76ede17ef3679"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51862,24 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "59565ebd47532d24"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "메디컬투데이",
-   "title_en": "[Analysis] Despite the slowdown in prices in October, interest rates are expected to increase in November",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9McFRON2kyMWJBeWg3MEpSbEw0Y0JFNFRUZnB4eWZNckpSVGNGTnVZTkROOFJabTZaTW5WeTBnZE1FdGJpNm5PYmhNM1phektqNEx4cy11Z3lZcnZLRTZJb0tJb0dCZjk0Y3Fvcg?oc=5",
-   "published_utc": "2026-11-04T01:02:13+00:00",
-   "title_original": "[분석] 10월 물가 둔화에도 11월 기준금리 인상에 무게",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b684a86a72647a78"
   },
   {
    "source_id": "manual_ia",
