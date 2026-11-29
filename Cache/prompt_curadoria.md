@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T02:52:46.751084+00:00
+Última coleta: 2026-11-29T03:02:44.200307+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          965
+  🇯🇵 Japão          966
   🇨🇳 China          958
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch
   - [japan] Semiconductor design firm Arm's licensing revenue has increased by 50%; AI demand is "not slowing down at all"
   - [japan] [Serious Battle] Open AI vs. Apple, litigation battle over illegal use of confidential information and employm
   - [korea] Hyundai E&C offers 10-year rental housing in Uijeongbu
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes
   - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 753.33, Implies 11% Upside
   - [china] Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang
-  - [china] China's auto exports to rise 50% amid intensifying competition at home
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T02:52:46+00:00",
+      "published_utc": "2026-11-29T03:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
