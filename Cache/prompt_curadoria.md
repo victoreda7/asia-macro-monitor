@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T02:32:53.899926+00:00
+Última coleta: 2026-11-29T02:42:42.913043+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          964
+  🇯🇵 Japão          965
   🇨🇳 China          959
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [japan] Semiconductor design firm Arm's licensing revenue has increased by 50%; AI demand is "not slowing down at all"
   - [japan] [Serious Battle] Open AI vs. Apple, litigation battle over illegal use of confidential information and employm
   - [korea] Hyundai E&C offers 10-year rental housing in Uijeongbu
   - [japan] ``Population doesn't lie'', so we can survive by ``converting real estate into a trading company'' instead of 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang
   - [china] China's auto exports to rise 50% amid intensifying competition at home
   - [japan] Japan Week Ahead: October Factory Output, Retail Sales Likely to Show Solid Start to Final Quarter of 2026
-  - [china] Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T02:32:54+00:00",
+      "published_utc": "2026-11-29T02:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
