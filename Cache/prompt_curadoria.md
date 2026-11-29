@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T03:32:43.537471+00:00
+Última coleta: 2026-11-29T03:42:42.227264+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          967
-  🇨🇳 China          958
+  🇯🇵 Japão          966
+  🇨🇳 China          959
   🇹🇼 Taiwan         344
   🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction related bill Ruling party seeks cooperation in enacting bill Opposition parties are 
   - [korea] Samsung Electronics prepares to launch its first humanoid robot
   - [korea] Samsung Electronics gears up for debut of its first humanoid robot
-  - [japan] Consumption tax reduction related bill Ruling party seeks cooperation in enacting bill Opposition parties are 
   - [japan] Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch
   - [japan] Semiconductor design firm Arm's licensing revenue has increased by 50%; AI demand is "not slowing down at all"
   - [japan] [Serious Battle] Open AI vs. Apple, litigation battle over illegal use of confidential information and employm
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T03:32:43+00:00",
+      "published_utc": "2026-11-29T03:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
