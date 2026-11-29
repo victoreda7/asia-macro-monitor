@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-29T09:42:42.453713+00:00",
- "collected_at_utc": "2026-11-29T09:42:42.453713+00:00",
+ "generated_at_utc": "2026-11-29T09:52:41.170304+00:00",
+ "collected_at_utc": "2026-11-29T09:52:41.170304+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 969,
+  "japan": 968,
   "china": 958,
   "taiwan": 344,
-  "korea": 729
+  "korea": 730
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T22:08:54+00:00"
+   "newest": "2026-11-27T21:23:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-29T03:13:20+00:00"
+   "newest": "2026-11-29T09:24:05+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-29T09:27:37+00:00"
+   "newest": "2026-11-29T09:50:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T07:16:39+00:00"
+   "newest": "2026-11-29T04:15:53+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T02:08:15+00:00"
+   "newest": "2026-11-29T09:43:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report",
+   "url": "https://www.tradingview.com/news/benzinga:becfe63a6094b:0-samsung-electronics-to-unveil-humanoid-robot-at-ces-2027-challenging-tesla-s-optimus-report/",
+   "published_utc": "2026-11-29T08:43:10+00:00",
+   "title_original": "Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d56b130d9c36e44d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -9012,7 +9030,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaTR1Y250c1RKNUtPY0lmQjhzSkM2SU5RZ29YbUR3T19nclZacERGTUZhLW9qYzZLUmhJaFk2NWxNQ3pWOWdZOVZ6dzZwXzZJS1ludzRHMGUyUkh3TDNKdzg1dmczSUZrQWdpd2x6RFNOXzZnT1dUcUF6enlaRmZaUUJrOGZnQ0ZN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -9023,7 +9041,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6465884d6ac3d6a2"
+   "id": "bc4e3c79bdd88fd4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51862,23 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b684a86a72647a78"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Bank of Japan Accounts (October 31)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261031.htm",
-   "published_utc": "2026-11-04T01:00:00+00:00",
-   "title_original": "Bank of Japan Accounts (October 31)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "be1e57c0c6ec574b"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T09:42:42.453713+00:00
+Última coleta: 2026-11-29T09:52:41.170304+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
+  🇯🇵 Japão          968
   🇨🇳 China          958
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  729
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report
   - [china] Hubei Zhenhua Chemical Says To Repurchase Shares For Up To 200 Mln Yuan
   - [japan] With the Republican Party's crushing defeat and the "consumer revolt" against tariffs, the Democratic Party re
   - [korea] Even if the government's reform plan to ease the comprehensive real estate tax passes the National A..
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to scrutinize anime, game funding as budget requests surge
   - [japan] What is the "unexpected asset" that a former Bank of Japan investment professional is currently paying attenti
   - [japan] Why did “Kappa Sushi” fall into the red?
-  - [korea] Samsung revamps chip division to sharpen its AI edge
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T09:42:42+00:00",
+      "published_utc": "2026-11-29T09:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
