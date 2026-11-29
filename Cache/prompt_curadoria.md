@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-28T23:52:42.509240+00:00
+Última coleta: 2026-11-29T00:04:26.837108+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          962
+  🇯🇵 Japão          963
   🇨🇳 China          961
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [china] China Import Logistics Fell 0.6% in January-October, Xinhua Says
   - [japan] Bank of Japan will postpone interest rate hike in December due to falling stock prices Focus on Governor Ueda'
   - [china] Can this Chinese region turn longer weekends into faster economic growth?
+  - [japan] Japan to tighten anime and game support under fund to boost its soft power
   - [japan] When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption an
   - [china] DeepSeek is China’s latest developer to worry about losing control of AI
   - [japan] 2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The Week Ahead (Nov. 30-Dec. 6): Nasdaq Extends Trading, EU Caps Chinese Hybrid Imports
   - [korea] Bank of Korea raises base interest rate to 3.25%... Next year's growth rate in Korea is expected to be unprece
   - [china] 800 billion MLF + 500 billion reverse repurchase, the central bank's "combination punch" accurately protects l
-  - [korea] Midday Need to Know: Brazil stocks surge, SK Hynix boosts buybacks & more
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-28T23:52:42+00:00",
+      "published_utc": "2026-11-29T00:04:27+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
