@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T23:42:41.515508+00:00
+Última coleta: 2026-11-29T23:52:41.761323+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
-  🇨🇳 China          961
+  🇯🇵 Japão          971
+  🇨🇳 China          959
   🇹🇼 Taiwan         346
   🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Oct Inventory-Shipments Ratio -3.1% on Month
+  - [japan] Japan October factory output falls 1.6% month-on-month
+  - [china] China's central bank reverse repurchase and..._7x24 news_Sina Finance
   - [taiwan] Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause
   - [japan] “Beware of Bank of Japan Governor Ueda’s remarks” Today’s Bonds by Cow and Bear (Morning) November 30, 2026 (H
   - [japan] BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] ``Population doesn't lie'', so we can survive by ``converting real estate into a trading company'' instead of 
   - [japan] The Bank of Japan meeting will be held from December 17th to 18th, and due to the previous interest rate hike,
   - [china] Although he received a great response by revealing the ``47 million unemployed'' who had disappeared from Chin
-  - [japan] How did a small village with a population of only 110 become a "coveted luxury residential area"? "Unexpected 
-  - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
-  - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T23:42:41+00:00",
+      "published_utc": "2026-11-29T23:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
