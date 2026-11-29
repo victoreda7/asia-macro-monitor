@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T23:03:11.579975+00:00
+Última coleta: 2026-11-29T23:12:43.001131+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          970
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [japan] “Beware of Bank of Japan Governor Ueda’s remarks” Today’s Bonds by Cow and Bear (Morning) November 30, 2026 (H
   - [japan] BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says
+  - [china] US to Tighten Controls If Chips Reached China, Hassett Says
   - [china] In China, condominium prices have plummeted to "the price of Chinese cabbage"... Rooms costing 50 million yen 
   - [japan] Consumption tax reduction bill less than two weeks until end of session, debate and talks between ruling and o
   - [japan] In response to food tax cuts, Skylark Chairman talks about the challenges and chances of success in the "ghost
@@ -27,7 +28,6 @@ Total: 3000 manchetes
   - [japan] Japan's China imports to top $188bn in 2026, led by electronics and autos
   - [china] Xi’s Politburo Purge Is More Than Political
   - [china] U.S. to tighten chip export controls if China diversion confirmed, Trump aide says
-  - [china] US to Tighten Controls If Chips Reached China, Hassett Says
   - [china] Suzhou Lieqi Says To Sell 13.75 Mln Shares At 97.53 Yuan Apiece In Shenzhen Listing
   - [japan] Asahi suspension of publication of analysis article on Prime Minister's press conference
   - [china] Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T23:03:11+00:00",
+      "published_utc": "2026-11-29T23:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
