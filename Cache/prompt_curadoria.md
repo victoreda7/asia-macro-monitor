@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T07:02:56.869088+00:00
+Última coleta: 2026-11-29T07:12:43.353138+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          967
+  🇯🇵 Japão          968
   🇨🇳 China          957
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy
+  - [japan] With the Republican Party's crushing defeat and the "consumer revolt" against tariffs, the Democratic Party re
   - [korea] Even if the government's reform plan to ease the comprehensive real estate tax passes the National A..
   - [korea] The Export-Import Bank of Korea announced on the 29th that it will provide 700 billion won worth of
+  - [japan] Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy
   - [japan] TOTO Rapidly growing in semiconductor business
   - [korea] Bank of Korea raises base interest rate by 3.25%... Third raise this year
   - [korea] Samsung Electronics plans to unveil first humanoid robot in January - Reuters
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Why did “Kappa Sushi” fall into the red?
   - [korea] Samsung revamps chip division to sharpen its AI edge
   - [japan] Tokyo leads world in office rent, price growth as employers vie for prime space
-  - [taiwan] Semiconductor competition between Taiwan and South Korea extends to the advanced packaging field! Samsung, TSM
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T07:02:57+00:00",
+      "published_utc": "2026-11-29T07:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

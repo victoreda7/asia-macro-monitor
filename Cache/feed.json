@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-29T07:02:56.869088+00:00",
- "collected_at_utc": "2026-11-29T07:02:56.869088+00:00",
+ "generated_at_utc": "2026-11-29T07:12:43.353138+00:00",
+ "collected_at_utc": "2026-11-29T07:12:43.353138+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 967,
+  "japan": 968,
   "china": 957,
   "taiwan": 345,
-  "korea": 731
+  "korea": 730
  },
- "elapsed_s": 43.3,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T22:08:54+00:00"
+   "newest": "2026-11-27T21:23:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-28T04:20:00+00:00"
+   "newest": "2026-11-27T11:54:16+00:00"
   },
   {
    "source_id": "ked_global",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-28T23:54:42+00:00"
+   "newest": "2026-11-29T07:07:32+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-28T08:00:11+00:00"
+   "newest": "2026-11-29T04:00:15+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-11-29T12:00:00+09:00"
+   "newest": "2026-11-29T16:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T06:23:50+00:00"
+   "newest": "2026-11-29T07:04:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -345,22 +345,21 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
-   "published_utc": "2026-11-29T06:08:05+00:00",
-   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "With the Republican Party's crushing defeat and the \"consumer revolt\" against tariffs, the Democratic Party returns to the tug-of-war between national and local interests, with no hope of restoring free trade | Politics, Economy, and Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/965924?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-11-29T07:00:00+00:00",
+   "title_original": "共和党大敗､関税への｢消費者の反乱｣で民主党は全米の利益と地域の利害の綱引きに回帰､自由貿易の復権は見通せず | 政治・経済・投資 | 東洋経済オンライン",
    "region": "japan",
    "topics": [
-    "fiscal",
-    "fx"
+    "trade"
    ],
-   "lang_original": "en",
-   "translated": false,
+   "lang_original": "ja",
+   "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "52d2dfda5a68b71f"
+   "id": "28e3c295b49bde81"
   },
   {
    "source_id": "gn_kr_mk",
@@ -396,6 +395,24 @@
    "live_wire": false,
    "manual": false,
    "id": "19ae35c6fef6a358"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
+   "published_utc": "2026-11-29T05:06:00+00:00",
+   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "52d2dfda5a68b71f"
   },
   {
    "source_id": "yahoo_business",
@@ -1192,7 +1209,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
    "published_utc": "2026-11-27T19:18:51+00:00",
@@ -3602,7 +3619,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -3614,7 +3631,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51864,24 +51881,6 @@
    "live_wire": false,
    "manual": false,
    "id": "52a0444d476434ab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스1",
-   "title_en": "The variable interest rate for mortgage loans exceeded the fixed interest rate in the first half of the year... Borrowers concerned about interest burden",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MbDFpdTJmT2NaZ3plWGxUc0NJcE5TTllYWE9MYnRfb2JiNFJfYjVwSzE5enB1bF9wNlNoOUVSaEJZMU82aEdnck9jRW1VbzlXeUE4WGtBNm55TUk?oc=5",
-   "published_utc": "2026-11-04T00:30:00+00:00",
-   "title_original": "주담대 변동금리, 상반기 고정금리 넘어…차주들 이자 부담 우려",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8442208cc352e81d"
   },
   {
    "source_id": "manual_ia",
