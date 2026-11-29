@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T04:32:44.127917+00:00
+Última coleta: 2026-11-29T04:42:43.286459+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          965
@@ -41,10 +41,10 @@ Total: 3000 manchetes
   - [china] Can this Chinese region turn longer weekends into faster economic growth?
   - [japan] Japan to tighten anime and game support under fund to boost its soft power
   - [japan] When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption an
-  - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
   - [china] DeepSeek is China’s latest developer to worry about losing control of AI
   - [japan] 2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and 
   - [korea] SK hynix Speeds Up Share Buybacks After Sharp Stock Drop, Raising Daily Buy Orders to 700,000 Shares
+  - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
   - [japan] Japan to scrutinize anime, game funding as budget requests surge
   - [japan] What is the "unexpected asset" that a former Bank of Japan investment professional is currently paying attenti
   - [japan] Why did “Kappa Sushi” fall into the red?
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T04:32:44+00:00",
+      "published_utc": "2026-11-29T04:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
