@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T23:22:42.309144+00:00
+Última coleta: 2026-11-29T23:32:50.125660+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          970
+  🇯🇵 Japão          969
   🇨🇳 China          961
-  🇹🇼 Taiwan         345
+  🇹🇼 Taiwan         346
   🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause
   - [japan] “Beware of Bank of Japan Governor Ueda’s remarks” Today’s Bonds by Cow and Bear (Morning) November 30, 2026 (H
   - [japan] BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says
   - [china] US to Tighten Controls If Chips Reached China, Hassett Says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] How did a small village with a population of only 110 become a "coveted luxury residential area"? "Unexpected 
   - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
-  - [china] Monthly report on total retail sales of consumer goods
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T23:22:42+00:00",
+      "published_utc": "2026-11-29T23:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
