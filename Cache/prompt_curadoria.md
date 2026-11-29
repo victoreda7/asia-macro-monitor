@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T04:52:47.098895+00:00
+Última coleta: 2026-11-29T05:02:43.993355+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          965
+  🇯🇵 Japão          966
   🇨🇳 China          959
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [japan] TOTO Rapidly growing in semiconductor business
   - [korea] Samsung Electronics plans to unveil first humanoid robot in January - Reuters
   - [japan] Consumption tax reduction related bill Ruling party seeks cooperation in enacting bill Opposition parties are 
   - [korea] Samsung Electronics prepares to launch its first humanoid robot
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] 505 yen lunch box excluding tax: ``505 yen if you take it home, 550 yen if you eat it inside'' Unable to shake
   - [japan] The consumer price index (excluding fresh food) in Tokyo's wards increased by 2.9%, expanding due to the end o
   - [china] Lithium Price Outlook as Sellers Target 80,000 Yuan After Failed Recovery
-  - [japan] The cost was surprisingly high... The true nature of the "ominous dissonance" between the Liberal Democratic P
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T04:52:47+00:00",
+      "published_utc": "2026-11-29T05:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
