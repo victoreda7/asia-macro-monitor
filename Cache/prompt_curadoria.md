@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T12:42:42.569442+00:00
+Última coleta: 2026-11-29T12:52:42.427708+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          967
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Suzhou Lieqi Says To Sell 13.75 Mln Shares At 97.53 Yuan Apiece In Shenzhen Listing
   - [japan] Asahi suspension of publication of analysis article on Prime Minister's press conference
   - [china] Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics
   - [taiwan] Business groups urge post-election unity, energy policy shift
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to tighten anime and game support under fund to boost its soft power
   - [japan] When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption an
   - [china] DeepSeek is China’s latest developer to worry about losing control of AI
-  - [japan] 2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T12:42:42+00:00",
+      "published_utc": "2026-11-29T12:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
