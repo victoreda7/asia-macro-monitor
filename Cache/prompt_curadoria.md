@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T04:12:43.253833+00:00
+Última coleta: 2026-11-29T04:22:41.736922+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          966
+  🇯🇵 Japão          965
   🇨🇳 China          959
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Electronics plans to unveil first humanoid robot in January - Reuters
   - [japan] Consumption tax reduction related bill Ruling party seeks cooperation in enacting bill Opposition parties are 
   - [korea] Samsung Electronics prepares to launch its first humanoid robot
   - [korea] Samsung Electronics gears up for debut of its first humanoid robot
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Lithium Price Outlook as Sellers Target 80,000 Yuan After Failed Recovery
   - [japan] The cost was surprisingly high... The true nature of the "ominous dissonance" between the Liberal Democratic P
   - [taiwan] TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List
-  - [korea] SK hynix Stocks Jump 5.41% as 100 Trillion Won Payout Plan Sinks In
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T04:12:43+00:00",
+      "published_utc": "2026-11-29T04:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
