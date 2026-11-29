@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T02:42:42.913043+00:00
+Última coleta: 2026-11-29T02:52:46.751084+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          965
-  🇨🇳 China          959
+  🇨🇳 China          958
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  732
+  🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
   - [china] DeepSeek is China’s latest developer to worry about losing control of AI
   - [japan] 2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and 
+  - [korea] SK hynix Speeds Up Share Buybacks After Sharp Stock Drop, Raising Daily Buy Orders to 700,000 Shares
   - [japan] Japan to scrutinize anime, game funding as budget requests surge
   - [japan] What is the "unexpected asset" that a former Bank of Japan investment professional is currently paying attenti
   - [japan] Why did “Kappa Sushi” fall into the red?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 753.33, Implies 11% Upside
   - [china] Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang
   - [china] China's auto exports to rise 50% amid intensifying competition at home
-  - [japan] Japan Week Ahead: October Factory Output, Retail Sales Likely to Show Solid Start to Final Quarter of 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T02:42:43+00:00",
+      "published_utc": "2026-11-29T02:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
