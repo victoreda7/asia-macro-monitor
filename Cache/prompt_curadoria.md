@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T12:03:09.539208+00:00
+Última coleta: 2026-11-29T12:12:41.214958+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          966
-  🇨🇳 China          960
+  🇯🇵 Japão          965
+  🇨🇳 China          961
   🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  729
 
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
   - [china] Monthly report on total retail sales of consumer goods
   - [china] Consumer Price Index Monthly Report
+  - [china] The West Faces an Impossible Choice With China’s Cheap Exports
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Raised to JPY 363.21, Implies 40% Upside
   - [china] China’s import logistics demand falls 0.6% in January-October
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] 2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and 
   - [korea] SK hynix Speeds Up Share Buybacks After Sharp Stock Drop, Raising Daily Buy Orders to 700,000 Shares
   - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
-  - [japan] Japan to scrutinize anime, game funding as budget requests surge
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T12:03:09+00:00",
+      "published_utc": "2026-11-29T12:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
