@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-29T18:22:40.473030+00:00",
- "collected_at_utc": "2026-11-29T18:22:40.473030+00:00",
+ "generated_at_utc": "2026-11-29T18:32:57.860139+00:00",
+ "collected_at_utc": "2026-11-29T18:32:57.860139+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 967,
+  "japan": 968,
   "china": 960,
   "taiwan": 345,
-  "korea": 728
+  "korea": 727
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 43.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T21:23:00+00:00"
+   "newest": "2026-11-27T22:08:54+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-11-29T18:01:10+00:00"
+   "newest": "2026-11-29T18:15:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 23,
+   "count": 27,
    "error": "",
    "newest": "2026-11-27T16:54:17+00:00"
   },
@@ -1223,6 +1223,24 @@
    "live_wire": false,
    "manual": false,
    "id": "06994ea2a4600403"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "According to the Bank of Japan's Fund Flow Statistics, household investment trusts totaled 193 trillion yen at the end of June, an increase of 36.8% from the previous year. Still, the proportion of financial assets is 7.7%, and cash and deposits are 44.9% (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51dEZvZXo0WjZ6OVllN0FaeXhCOXVwcUZCdWk3d203bFpLa2I1SEloWnlrRTRXa3Y4VkNtdV8yeTJLc3RrbWllaUl6Q3pjM0U1X2ZLdDJ1SF9wemMzNUoyNFlWZUk4LThnd1hBa0dzTF9BVXA4dUNpTW5XbWxBVUU?oc=5",
+   "published_utc": "2026-11-27T21:45:33+00:00",
+   "title_original": "日銀の資金循環統計、家計の投資信託は6月末に「193兆円」で前年比36.8％増。それでも金融資産に占める割合は7.7％、現金・預金は44.9％（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6523cf40075839b5"
   },
   {
    "source_id": "nikkei_asia",
@@ -5134,8 +5152,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -5148,7 +5166,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -51859,24 +51877,6 @@
    "live_wire": false,
    "manual": false,
    "id": "386c0d2f464f142c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "Growth and prices pointed out by Shin Hyun-song came out... Should we raise interest rates further?",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HNE5PRktqQ2RYbHQ5WUNFYlpTdXhsSjd6eHJvamM3SlR6dmJqVzI4VDU2UUR3RVRXa0oxM2swV1ZSU2JBWmgzYW1Sd0hBZ3RoVGNFQjlGMGZwRGZ0TFFfS9IBeEFVX3lxTFBlNVByOXk3MVhwaUhZMnIyRURQUkxPZHd4eTduaVVheWNzZ242UkpZVDNjN3FKYTM0QkpkdU5KWkZybUlDU2NjYy1iSE9ISlk1MWFOMnliYnRRZ3Vkb1FzV09UbDRDX3ktSnVDajltTGJRcVUzaGZ3NQ?oc=5",
-   "published_utc": "2026-11-04T02:30:31+00:00",
-   "title_original": "신현송이 지목한 성장·물가 나왔다…추가 금리 인상할까",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "98ac5c52e57897d2"
   },
   {
    "source_id": "manual_ia",
