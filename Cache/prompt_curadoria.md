@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T21:12:42.689944+00:00
+Última coleta: 2026-11-29T21:22:44.482912+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          970
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] In China, condominium prices have plummeted to "the price of Chinese cabbage"... Rooms costing 50 million yen 
   - [japan] Consumption tax reduction bill less than two weeks until end of session, debate and talks between ruling and o
   - [japan] In response to food tax cuts, Skylark Chairman talks about the challenges and chances of success in the "ghost
   - [japan] Ministry of Health, Labor and Welfare considers legal revisions and formulation of guidelines to regulate busi
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Monthly report on total retail sales of consumer goods
   - [china] Consumer Price Index Monthly Report
   - [china] The West Faces an Impossible Choice With China’s Cheap Exports
-  - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T21:12:42+00:00",
+      "published_utc": "2026-11-29T21:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
