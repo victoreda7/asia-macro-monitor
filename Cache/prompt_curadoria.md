@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T18:52:40.172654+00:00
+Última coleta: 2026-11-29T19:03:45.888458+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          968
-  🇨🇳 China          960
+  🇨🇳 China          961
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  727
+  🇰🇷 Coreia do Sul  726
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia faces congressional scrutiny as Huang returns, China chip questions persist
   - [japan] Japan's China imports to top $188bn in 2026, led by electronics and autos
   - [china] U.S. to tighten chip export controls if China diversion confirmed, Trump aide says
   - [china] US to Tighten Controls If Chips Reached China, Hassett Says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s import logistics demand falls 0.6% in January-October
   - [korea] Mr. A put 50 million won into a one-year term deposit with an annual interest rate of 3%. Six months..
   - [china] China Import Logistics Fell 0.6% in January-October, Xinhua Says
-  - [japan] Bank of Japan will postpone interest rate hike in December due to falling stock prices Focus on Governor Ueda'
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T18:52:40+00:00",
+      "published_utc": "2026-11-29T19:03:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
