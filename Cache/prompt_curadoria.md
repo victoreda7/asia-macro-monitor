@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T20:12:43.209963+00:00
+Última coleta: 2026-11-29T20:22:44.310232+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          968
-  🇨🇳 China          961
+  🇯🇵 Japão          969
+  🇨🇳 China          960
   🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  726
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill less than two weeks until end of session, debate and talks between ruling and o
   - [china] Nvidia faces congressional scrutiny as Huang returns, China chip questions persist
   - [japan] Japan's China imports to top $188bn in 2026, led by electronics and autos
   - [china] Xi’s Politburo Purge Is More Than Political
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Raised to JPY 363.21, Implies 40% Upside
   - [china] China’s import logistics demand falls 0.6% in January-October
-  - [korea] Mr. A put 50 million won into a one-year term deposit with an annual interest rate of 3%. Six months..
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T20:12:43+00:00",
+      "published_utc": "2026-11-29T20:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
