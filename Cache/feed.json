@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-11-29T17:02:45.620511+00:00",
- "collected_at_utc": "2026-11-29T17:02:45.620511+00:00",
+ "generated_at_utc": "2026-11-29T17:12:41.780040+00:00",
+ "collected_at_utc": "2026-11-29T17:12:41.780040+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 345,
   "korea": 729
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,7 +65,7 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 60,
+   "count": 48,
    "error": "",
    "newest": "2026-11-29T20:20:15+08:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-11-29T16:06:46+00:00"
+   "newest": "2026-11-29T16:48:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T02:10:49+00:00"
+   "newest": "2026-11-29T06:09:05+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T22:52:00+00:00"
+   "newest": "2026-11-29T12:33:45+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-29T13:16:09+00:00"
+   "newest": "2026-11-29T17:06:39+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-29T17:00:57+00:00"
+   "newest": "2026-11-29T17:10:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,25 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "U.S. to tighten chip export controls if China diversion confirmed, Trump aide says",
+   "url": "https://www.investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566",
+   "published_utc": "2026-11-29T16:48:01+00:00",
+   "title_original": "U.S. to tighten chip export controls if China diversion confirmed, Trump aide says",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d5a36592b4a84116"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -3218,7 +3237,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
    "title_en": "Central Bank: Launches 794 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdm5JYjVBc0FFaVBPUThtM0w0Qk9UdS1zMTBQQzBpU3EzU0Z1XzhTMzQyeTdZemlYTnhPNHJ6cUhzMDNjNUt5aFNUQjl1VG5kRmJpamt2cXhYV1RWcFJUdkVPMlVvZDc0b3F3SG5iR1lTcjJKSS1PN3gxbTRaR205aDEwd2lvb1RoYTE0dA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZ1R4aTVpbDRiNmsyVnlXWGxCS0RubzNyb0RQRGh0U0RLTGxWZjUxTEVIczUwTEFVaHE0Z2ZpR1RhWkljU1pqaURyWjdUR1podVVndVhCNHpwQ1paQU9TdFQ4RUxibjRRTU5Z?oc=5",
    "published_utc": "2026-11-27T01:31:00+00:00",
    "title_original": "央行：开展7940亿元隔夜逆回购操作",
    "region": "china",
@@ -3230,7 +3249,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "985c8843d632d877"
+   "id": "6d335c53df04f34a"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -3773,7 +3792,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -3785,7 +3804,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5080,8 +5099,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -5094,7 +5113,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "984f302a111a267b"
+   "id": "2f3e69c4a17301be"
   },
   {
    "source_id": "gn_kr_ked",
@@ -9166,9 +9185,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -9179,7 +9198,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc4e3c79bdd88fd4"
+   "id": "19065630a5fa48ac"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -11797,24 +11816,6 @@
    "id": "8bf9c875b2192dbd"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On November 24, the central bank launched a 516 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FNTBHQ0xEc0tNLXIyekRGV1JYLXdyRzFxMHhUczVhOFk3S1JtRW1Zb0VtSTVUR3dtWW01YU4wUUV5TGhKbHU5NTNjXzFMaHZqV1VuN0VLWldBc1RLLWVTNHNNMTBJUQ?oc=5",
-   "published_utc": "2026-11-24T08:00:00+00:00",
-   "title_original": "11月24日央行开展5160亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "671d83497cbf8001"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taoyuan airport's Terminal 3 set to open Dec. 25, 2027: Minister",
@@ -12420,6 +12421,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2a2b249475069c7f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "On November 24, the central bank launched a 516 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aR29MQlRuS253WFJwUXpFSkZNdXlNbGdEdW1BNTVjWUFuSWtiMzFWazJrTDAxYWZkcF9ieFp4QVJ5X3hkSHFCQ2hjbmQ0RndK?oc=5",
+   "published_utc": "2026-11-24T01:47:54+00:00",
+   "title_original": "11月24日央行开展5160亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "15d5881512883894"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -24759,23 +24778,6 @@
    "id": "2be8a4e6d669ae31"
   },
   {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIa1BNM2c3cU9OamhSTk9JTXZTUjd6alltNHRMTjktbFRXY3FmbTNXbl83SG4wZzZwRzNsQ3liOE1aQU5LMDBDVS1sOEMzRHF5a1dDRTdYOA?oc=5",
-   "published_utc": "2026-11-17T08:00:00+00:00",
-   "title_original": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "06388d776fb248eb"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Nvidia to halt chip sales to data centers renting over half to China - report",
@@ -25575,6 +25577,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8634bd2a2f090b08"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIa1BNM2c3cU9OamhSTk9JTXZTUjd6alltNHRMTjktbFRXY3FmbTNXbl83SG4wZzZwRzNsQ3liOE1aQU5LMDBDVS1sOEMzRHF5a1dDRTdYOA?oc=5",
+   "published_utc": "2026-11-17T01:38:39+00:00",
+   "title_original": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "06388d776fb248eb"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51858,23 +51877,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0761459457946626"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "华尔街见闻",
-   "title_en": "How to understand the central bank’s increase in the foreign exchange deposit reserve ratio?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwZXpSa2pBcDg1MEJJOVFhQzJLb3d6VnFwN3cxTUdtNmVuT29zaEpTcmNuQnFWcVV1LVgxaWhYQVRLVFhudi1OM196YmY5T2lIc3Nn?oc=5",
-   "published_utc": "2026-11-04T01:34:53+00:00",
-   "title_original": "如何理解央行上调外汇存款准备金率？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f784395343a9b476"
   },
   {
    "source_id": "manual_ia",

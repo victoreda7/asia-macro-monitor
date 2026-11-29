@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T17:02:45.620511+00:00
+Última coleta: 2026-11-29T17:12:41.780040+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          967
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. to tighten chip export controls if China diversion confirmed, Trump aide says
   - [china] Suzhou Lieqi Says To Sell 13.75 Mln Shares At 97.53 Yuan Apiece In Shenzhen Listing
   - [japan] Asahi suspension of publication of analysis article on Prime Minister's press conference
   - [china] Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan will postpone interest rate hike in December due to falling stock prices Focus on Governor Ueda'
   - [china] Can this Chinese region turn longer weekends into faster economic growth?
   - [japan] Japan to tighten anime and game support under fund to boost its soft power
-  - [japan] When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption an
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T17:02:45+00:00",
+      "published_utc": "2026-11-29T17:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
