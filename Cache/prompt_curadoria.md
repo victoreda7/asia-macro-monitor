@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T05:42:40.037148+00:00
+Última coleta: 2026-11-29T05:52:42.591065+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          966
-  🇨🇳 China          958
+  🇨🇳 China          957
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [korea] Even if the government's reform plan to ease the comprehensive real estate tax passes the National A..
   - [korea] The Export-Import Bank of Korea announced on the 29th that it will provide 700 billion won worth of
   - [japan] TOTO Rapidly growing in semiconductor business
   - [korea] Bank of Korea raises base interest rate by 3.25%... Third raise this year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Tokyo leads world in office rent, price growth as employers vie for prime space
   - [taiwan] Semiconductor competition between Taiwan and South Korea extends to the advanced packaging field! Samsung, TSM
   - [japan] Behind the Tamahome fraudulent billing issue is a "blind spot" in insurance industry regulation, and there is 
-  - [japan] 505 yen lunch box excluding tax: ``505 yen if you take it home, 550 yen if you eat it inside'' Unable to shake
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T05:42:40+00:00",
+      "published_utc": "2026-11-29T05:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
