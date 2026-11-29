@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T21:02:59.949199+00:00
+Última coleta: 2026-11-29T21:12:42.689944+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
+  🇯🇵 Japão          970
   🇨🇳 China          960
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  726
+  🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
   - [japan] Consumption tax reduction bill less than two weeks until end of session, debate and talks between ruling and o
+  - [japan] In response to food tax cuts, Skylark Chairman talks about the challenges and chances of success in the "ghost
+  - [japan] Ministry of Health, Labor and Welfare considers legal revisions and formulation of guidelines to regulate busi
   - [china] Nvidia faces congressional scrutiny as Huang returns, China chip questions persist
   - [japan] Japan's China imports to top $188bn in 2026, led by electronics and autos
   - [china] Xi’s Politburo Purge Is More Than Political
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Consumer Price Index Monthly Report
   - [china] The West Faces an Impossible Choice With China’s Cheap Exports
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
-  - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Raised to JPY 363.21, Implies 40% Upside
-  - [china] China’s import logistics demand falls 0.6% in January-October
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T21:03:00+00:00",
+      "published_utc": "2026-11-29T21:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
