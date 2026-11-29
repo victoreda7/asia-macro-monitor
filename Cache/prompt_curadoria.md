@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T00:52:42.945172+00:00
+Última coleta: 2026-11-29T01:02:41.325279+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          963
-  🇨🇳 China          961
+  🇨🇳 China          960
   🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  732
+  🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
+  - [korea] Hyundai E&C offers 10-year rental housing in Uijeongbu
   - [japan] ``Population doesn't lie'', so we can survive by ``converting real estate into a trading company'' instead of 
   - [china] Although he received a great response by revealing the ``47 million unemployed'' who had disappeared from Chin
   - [japan] How did a small village with a population of only 110 become a "coveted luxury residential area"? "Unexpected 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access
   - [china] The Week Ahead (Nov. 30-Dec. 6): Nasdaq Extends Trading, EU Caps Chinese Hybrid Imports
   - [korea] Bank of Korea raises base interest rate to 3.25%... Next year's growth rate in Korea is expected to be unprece
-  - [china] 800 billion MLF + 500 billion reverse repurchase, the central bank's "combination punch" accurately protects l
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T00:52:43+00:00",
+      "published_utc": "2026-11-29T01:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
