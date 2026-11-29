@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T01:12:42.013513+00:00
+Última coleta: 2026-11-29T01:22:41.530519+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          963
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [taiwan] KMT incumbent Chang San-cheng wins 2nd term as Taoyuan mayor (update)
   - [china] Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News
   - [taiwan] KMT incumbent Chang declares reelection win in Taoyuan mayoral race
+  - [china] Monthly report on total retail sales of consumer goods
   - [china] Consumer Price Index Monthly Report
   - [taiwan] Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Raised to JPY 363.21, Implies 40% Upside
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Week Ahead: October Factory Output, Retail Sales Likely to Show Solid Start to Final Quarter of 2026
   - [china] Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access
   - [china] The Week Ahead (Nov. 30-Dec. 6): Nasdaq Extends Trading, EU Caps Chinese Hybrid Imports
-  - [korea] Bank of Korea raises base interest rate to 3.25%... Next year's growth rate in Korea is expected to be unprece
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T01:12:42+00:00",
+      "published_utc": "2026-11-29T01:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
