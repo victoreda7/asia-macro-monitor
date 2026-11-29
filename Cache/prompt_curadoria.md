@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T08:12:40.689303+00:00
+Última coleta: 2026-11-29T08:22:41.826611+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          968
-  🇨🇳 China          957
-  🇹🇼 Taiwan         345
+  🇨🇳 China          958
+  🇹🇼 Taiwan         344
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [china] Hubei Zhenhua Chemical Says To Repurchase Shares For Up To 200 Mln Yuan
   - [japan] With the Republican Party's crushing defeat and the "consumer revolt" against tariffs, the Democratic Party re
   - [korea] Even if the government's reform plan to ease the comprehensive real estate tax passes the National A..
   - [korea] The Export-Import Bank of Korea announced on the 29th that it will provide 700 billion won worth of
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] What is the "unexpected asset" that a former Bank of Japan investment professional is currently paying attenti
   - [japan] Why did “Kappa Sushi” fall into the red?
   - [korea] Samsung revamps chip division to sharpen its AI edge
-  - [japan] Tokyo leads world in office rent, price growth as employers vie for prime space
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T08:12:40+00:00",
+      "published_utc": "2026-11-29T08:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
