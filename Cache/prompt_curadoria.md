@@ -7,21 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T04:52:48.725643+00:00
+Última coleta: 2026-11-30T05:04:09.876868+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          991
-  🇨🇳 China          949
+  🇯🇵 Japão          992
+  🇨🇳 China          948
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
+  - [china] Nvidia chip leak fears: Trump adviser plays down risks, remains mum on China access
+  - [korea] Global SM, a precision metal manufacturing company, announced on the 30th that it recorded a consoli..
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting
   - [japan] Chief Cabinet Secretary Kihara: “Defense spending will be considered during the budget formulation process, in
   - [china] China's PMIs Signal Economic Growth Remains Sluggish — Market Talk
+  - [taiwan] Taiwan manufacturing conditions improve in October on AI demand: TIER
   - [china] China factory output returns to growth, but demand remains weak in November
   - [taiwan] Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
+  - [china] The People's Bank of China reverse repurchase operation net investment of 289.5 billion yuan
   - [japan] Bank of Japan to raise interest rates in December: The focus of monetary policy will shift from oil prices to 
   - [china] China's yuan hovers at 4-week high, set for 5th straight monthly rise
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
   - [japan] Interest rate hike, decision to be made at December meeting, Bank of Japan governor wary of price rise (Kyodo 
   - [japan] Bank of Japan rate hike to be decided in December, Governor Ueda wary of rising prices (Kyodo News)
-  - [korea] SK Hynix targets TSMC 3nm talent for customized HBM expansion
-  - [korea] Industrial output, retail sales, facility investment fall in October triple whammy
-  - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
-  - [japan] Japan's 10-year bond yield jumps as BOJ chief signals December rate hike
-  - [china] The central bank conducted a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T04:52:48+00:00",
+      "published_utc": "2026-11-30T05:04:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

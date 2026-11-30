@@ -1,18 +1,26 @@
 {
- "generated_at_utc": "2026-11-30T04:52:48.725643+00:00",
- "collected_at_utc": "2026-11-30T04:52:48.725643+00:00",
+ "generated_at_utc": "2026-11-30T05:04:09.876868+00:00",
+ "collected_at_utc": "2026-11-30T05:04:09.876868+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 991,
-  "china": 949,
+  "japan": 992,
+  "china": 948,
   "taiwan": 343,
   "korea": 717
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 115.2,
  "sources": [
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -27,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:14:00+00:00"
+   "newest": "2026-11-30T04:29:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:07:30+00:00"
+   "newest": "2026-11-30T01:15:29+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -59,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T12:20:00+00:00"
+   "newest": "2026-11-30T04:44:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T04:48:40+00:00"
+   "newest": "2026-11-30T05:01:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:32:32+00:00"
+   "newest": "2026-11-30T04:56:14+00:00"
   },
   {
    "source_id": "ked_global",
@@ -108,14 +116,6 @@
    "count": 20,
    "error": "",
    "newest": ""
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-11-30T04:39:41+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T04:30:00+00:00"
+   "newest": "2026-11-30T04:59:09+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T01:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T04:33:31+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:22:00+00:00"
+   "newest": "2026-11-30T02:37:00+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T04:51:03+00:00"
+   "newest": "2026-11-30T05:00:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T05:22:27+00:00"
+   "newest": "2026-11-30T04:51:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,8 +342,61 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_kr_ked": 1
+ },
  "items": [
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "BOJ’s Ueda signals possible rate hike at December meeting By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1F3cmVVbDU4elZ5M3otWnpFb3M4Q0pmS1F3cXE2SFpOSlB1dWxzUjVQOGYxNFdhczFWVWVOcGlwbmxOb21KN0tDTFpyMXlCVUY1UGdXaURiUG9ZTG9UYXdVN0N6dHhxMGN6RS12OUdwNUpJelpIVEVoSUpGV0pYcHgzM0M2X1RyU3RRTElGX2R5UmFGMlBvV2tiLXk1UHo3NER0UUt0ekpyby1Bb1hXeHJHS01aX0pG?oc=5",
+   "published_utc": "2026-11-30T04:56:14+00:00",
+   "title_original": "BOJ’s Ueda signals possible rate hike at December meeting By Investing.com",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0b040f8fff12fc91"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Nvidia chip leak fears: Trump adviser plays down risks, remains mum on China access",
+   "url": "https://www.tradingview.com/news/seekingalpha:40326e3ac094b:0-nvidia-chip-leak-fears-trump-adviser-plays-down-risks-remains-mum-on-china-access/",
+   "published_utc": "2026-11-30T04:53:30+00:00",
+   "title_original": "Nvidia chip leak fears: Trump adviser plays down risks, remains mum on China access",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "77482160e5a44484"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Global SM, a precision metal manufacturing company, announced on the 30th that it recorded a consoli..",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwT3hSREY3T0pzNzZqQ3ZuY0xNSF9KcDVTT2x0Z2l2clA5VnFFX1Z2NFFPa2FxYnZPU3BSUzZncTZ0Rjh6Umg3S3Zmc1F3OHc?oc=5",
+   "published_utc": "2026-11-30T04:51:43+00:00",
+   "title_original": "Global SM, a precision metal manufacturing company, announced on the 30th that it recorded a consoli..",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2d340ebdd4b762d7"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -397,6 +450,23 @@
    "id": "cf76143bced7f1ec"
   },
   {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52TVZQMVlMdDdlN0FpTlMteHF3cm5qbHFmdHZKU1hEcHVBejQ2MUpyc2piUjNYZi1XekFmbHZUa1hZcUR1TkxFWGNIbmkydTBqSTM2OUNXZw?oc=5",
+   "published_utc": "2026-11-30T04:44:00+00:00",
+   "title_original": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4e29f842bfb9228e"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "China factory output returns to growth, but demand remains weak in November",
@@ -429,6 +499,24 @@
    "live_wire": true,
    "manual": false,
    "id": "391cc40ad32d786d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "币界网",
+   "title_en": "The People's Bank of China reverse repurchase operation net investment of 289.5 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpN0YxMVZfcDJFZXo2dU5pZENKaG1qLWpORUYtTC1ndTUya211WTd0SFJKejVEOVlacEx3Y3EwSENNbWFkY25uVXZzUGVZRi1W?oc=5",
+   "published_utc": "2026-11-30T04:33:31+00:00",
+   "title_original": "中国央行逆回购操作净投放2895亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "23919720ade9158f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4960,7 +5048,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank launched a 794 billion overnight reverse repurchase operation, with a net investment of 222.5 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UUlZMlpleDdtS21Jb3hfNm9rb29ETy1PaXN3enA0LUt5bWs4U3FpZU41Mm84NHczR25VYUVoMUwzZ1dFRGZtdDJYazBlcmVhU1Y5enpsMjh4Z1Bpcjl4Z3owd1NIMGc1ZlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWV4dEFUeWkzSFd0S1Etdi04bmJqVmpfTm5iV3Vxa3Jwb01XbENWUGl5bm5scHRMNjhDQWtWS29zTWZXamNjM0ZWR3ZLb2JhTUowUzBuRTRPbGpnODluU1FOVTlxTWNUNWxBcUg0eVNCZFVLYXpEdV9uWWFYOFZTemplMUxDdw?oc=5",
    "published_utc": "2026-11-27T01:12:14+00:00",
    "title_original": "央行开展7940亿隔夜逆回购操作，净投放2225亿元",
    "region": "china",
@@ -4972,7 +5060,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0ddc1d5075d43d66"
+   "id": "7caa13e0406e3fe7"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5393,7 +5481,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -5405,7 +5493,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51792,93 +51880,6 @@
    "live_wire": true,
    "manual": false,
    "id": "738824aa6b86567c"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Taiwan Weighs Tighter Controls on Chip Exports to Chinese Mainland",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG9aaVpPdHJxckc2S21RcmZRYzFlWFVWZHFCTXJIcm1JOGlhX2E1TE9EOUp3REFQdlBqZnRNRGhPYjlXS2w0Y1o2TlVXYkVBT1JZWDkxWGE1YzZ2VDFMZXlMWXhlcDU3YVhTX01HZWp5WnJfV2FkSGxLZXFmRXRtRWsya1dmQ01BMFRXUzZaVzJ1LTF6LVZyVGtuMXBOT3dDY3NhLXREX2oyZGtCV0cxOFJwTVBuellDbnBpQWdB?oc=5",
-   "published_utc": "2026-11-04T16:49:00+00:00",
-   "title_original": "Taiwan Weighs Tighter Controls on Chip Exports to Chinese Mainland",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "de23725826f8110a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Micron, SK Hynix e SanDisk caem: por que vitória democrata no Texas assusta investidores",
-   "url": "https://www.tradingview.com/news/invezz:a8d31bb2abc81:0/",
-   "published_utc": "2026-11-04T16:21:16+00:00",
-   "title_original": "Micron, SK Hynix e SanDisk caem: por que vitória democrata no Texas assusta investidores",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d111955c3d02c0e5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "The central bank will carry out a 300 billion yuan buyout reverse repurchase operation with a period of 3 months",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zT3V4WDVCa2RUb3NrLUFXaEJiYWZ0cHRDUkxrZ3I0UFB0TFc3czlLYXFqb1o2dlhKSFU1TUJCNkgtRDEzN2tCVGhMUkhXYVEtYmt3MEV4ZXRjXzdQVGNkeVVHWnoxZw?oc=5",
-   "published_utc": "2026-11-04T16:03:02+00:00",
-   "title_original": "央行将开展3000亿元买断式逆回购操作，期限为3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5faf56004dbf3216"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China pledges to reduce trade tensions with Canada",
-   "url": "https://www.investing.com/news/economy-news/china-pledges-to-reduce-trade-tensions-with-canada-5000373",
-   "published_utc": "2026-11-04T15:47:38+00:00",
-   "title_original": "China pledges to reduce trade tensions with Canada",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c3327cc878569558"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Shanghai Fosun Pharma Subsidiary Initiates Phase Iii Trial Of Fxs6837 Capsules For Pnh",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46L0VV:0-shanghai-fosun-pharma-subsidiary-initiates-phase-iii-trial-of-fxs6837-capsules-for-pnh/",
-   "published_utc": "2026-11-04T15:17:58+00:00",
-   "title_original": "Shanghai Fosun Pharma Subsidiary Initiates Phase Iii Trial Of Fxs6837 Capsules For Pnh",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9db408797ce09f66"
   },
   {
    "source_id": "manual_ia",
