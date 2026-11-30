@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T12:42:42.337047+00:00
+Última coleta: 2026-11-30T12:52:41.053418+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Floating mortgage interest rates raised by two banks
   - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
   - [china] NZ Dollar Falls After Chinese PMI Data
   - [china] The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
   - [korea] With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..
   - [korea] Korea Customs Service steps up war against drugs
-  - [korea] Korea Customs Service expands global cooperation amid trade uncertainties
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T12:42:42+00:00",
+      "published_utc": "2026-11-30T12:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
