@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T23:22:51.763007+00:00
+Última coleta: 2026-11-30T23:32:44.144622+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Strengthening export controls for NVIDIA AI semiconductors
   - [china] China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount
   - [china] US Warns on Rising Risks as China Rules Target Supply Chains
   - [japan] Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ's Ueda suggests further rate hikes likely
   - [japan] Bank of Japan Governor says he will raise interest rates “appropriately, including at the December meeting”, n
   - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
-  - [china] Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T23:22:51+00:00",
+      "published_utc": "2026-11-30T23:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
