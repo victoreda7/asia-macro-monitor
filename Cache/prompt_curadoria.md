@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T06:22:43.212453+00:00
+Última coleta: 2026-11-30T06:34:27.598271+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          994
   🇨🇳 China          949
   🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  715
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
+  - [japan] BOJ chief signals strong chance of December rate hike By Reuters
   - [japan] BOJ Governor Signals Possible December Rate Hike — Update
+  - [japan] Bank of Japan Governor Ueda ``appropriate decision'' on interest rate hike included in decision at December me
   - [japan] Prime Minister Takaichi “aims to pass the remaining bills during the session” with consumption tax reduction b
   - [china] China Manufacturing Activity Shrinks
   - [china] China Nov LNG imports seen dipping on high spot prices
@@ -46,6 +48,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
   - [china] The People's Bank of China reverse repurchase operation net investment of 289.5 billion yuan
   - [japan] Bank of Japan to raise interest rates in December: The focus of monetary policy will shift from oil prices to 
+  - [china] China’s Factory Activity Slump Comes With New Deflationary Fears
   - [china] China's yuan hovers at 4-week high, set for 5th straight monthly rise
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'
   - [korea] Hanmi Semiconductor Co., To Increase Investment On HBM Hybrid Bonder Factory To 44.5 Billion Won From 28.4 Bil
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026
-  - [china] Vietnam-China JV launches autos factory, starts building chip, robotics plants
-  - [japan] [Tokyo Foreign Exchange] Dollar, mid-159 yen level = sluggish following Bank of Japan Governor Ueda's lecture 
-  - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T06:22:43+00:00",
+      "published_utc": "2026-11-30T06:34:27+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
