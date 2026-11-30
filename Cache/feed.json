@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T15:32:44.704683+00:00",
- "collected_at_utc": "2026-11-30T15:32:44.704683+00:00",
+ "generated_at_utc": "2026-11-30T15:42:42.713391+00:00",
+ "collected_at_utc": "2026-11-30T15:42:42.713391+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
+  "japan": 994,
   "china": 944,
   "taiwan": 347,
-  "korea": 714
+  "korea": 715
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T15:15:02+00:00"
+   "newest": "2026-11-30T15:35:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T14:53:58+00:00"
+   "newest": "2026-11-30T15:30:42+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:00:35+00:00"
+   "newest": "2026-11-30T10:26:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T07:03:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 30,
    "error": "",
    "newest": "2026-11-30T07:00:00+00:00"
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:25:03+00:00"
+   "newest": "2026-11-30T02:08:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T12:30:09+00:00"
+   "newest": "2026-11-30T15:38:11+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T15:31:52+00:00"
+   "newest": "2026-11-30T15:41:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T14:39:00+00:00"
+   "newest": "2026-11-30T15:32:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:50:28+00:00"
+   "newest": "2026-11-30T08:57:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1449,6 +1449,25 @@
    "id": "073657de6b5b9af2"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to raise interest rates, also mentioning the risk of upside in prices (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Sa0VOekpFcF9Mai1nemVuNnYtTDU5RUVOYUNTa1VHSE9UUDNyUjBuWWZFYjRRek12UHVUVUVnNlNQWG4xeHNWRHMzUWwtdjRTOV81cHFUYkJFZGpyV1hJMjE5WmlzUDJfbGoyWnVkZjRvajMxejlHWUFSV3lCOU0?oc=5",
+   "published_utc": "2026-11-30T07:13:32+00:00",
+   "title_original": "日銀総裁 利上げ「次回含め毎会合で適切に判断」 物価の上振れリスクにも言及（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "167c38af2d6a61cf"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
@@ -1517,25 +1536,6 @@
    "live_wire": false,
    "manual": false,
    "id": "58f820960f1c95fa"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to raise interest rates, also mentioning the risk of upside in prices (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RUVVIdjVDejNCeTZUd1I1dE9KTmJXd3Jid29TRnV0cXJZSUhWV1RTSEZBcDN3VzZ2TXM0cmVubWlTZjJxMDBxTlFBTWd0WTl5bjRPTFQ0X3NBRmFfYnVoRlBMeVBQLVJIak5VaDdhS3NadDNzdzZCanZYQVMwWGc?oc=5",
-   "published_utc": "2026-11-30T06:58:36+00:00",
-   "title_original": "日銀総裁 利上げ「次回含め毎会合で適切に判断」 物価の上振れリスクにも言及（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c7c3a22b68c9ce05"
   },
   {
    "source_id": "tradingview_live",
@@ -1924,7 +1924,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfdDFnMmdQRzFfZEVWQVcydk1pZV9pd3NYOHZRd3EzOTF0eENyX2VveUhrRS1ibWJLUGVjYzdSN0xsMFE3WldreEU5bEwwMVNkWEJhNG9lUERaN3h0TTV3eUQ2Vzl1aFpMTlhma1c5V2JqSVhQZTFvblNibTEwQU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFpKXzFnVy00U2p2dVZvbWUxU2VyZGlFTG5Vc1lHUmgta29QcTd4U0ZWd3NhUDF1WkktMGZpdXNzcVYxYXVxQlR5ZU16U3ROTDZTTzlHblpzYlJMVk1teEVYeHhxMjk2VlltLVdwVzdyYTMtczh1YzREZDBobUFuVllMYnNuS2JtTXk3X3Jn?oc=5",
    "published_utc": "2026-11-30T05:08:14+00:00",
    "title_original": "物価上昇「警戒怠れない」と日銀総裁（共同通信）",
    "region": "japan",
@@ -1937,7 +1937,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8ed7c2bb5cdedf45"
+   "id": "843350c686bc0609"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -2534,6 +2534,23 @@
    "live_wire": false,
    "manual": false,
    "id": "feecb7fcd90af7b2"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics, SK hynix surge as Kospi rebounds",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hZEMwQWtpNlR5aTlodzYyYlZzTUZ5Z01GY0FIdG9ReWQ2V2dpVUs1M3VVMTNlaEVBSW04TlVHZVdyc2RGem4xU2FKV2hwUWx2QVpBZU5jVQ?oc=5",
+   "published_utc": "2026-11-30T01:52:12+00:00",
+   "title_original": "Samsung Electronics, SK hynix surge as Kospi rebounds",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5a9ed25f61ff996"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6831,7 +6848,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -6843,7 +6860,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51849,23 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e4c96dd5e5443eee"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 10-Year JGBs on November 5, 2026 (For JGB Market Special Participants)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261105a.htm",
-   "published_utc": "2026-11-05T06:15:00+00:00",
-   "title_original": "Auction Result of 10-Year JGBs on November 5, 2026 (For JGB Market Special Participants)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d2274d92c56afefd"
   },
   {
    "source_id": "manual_ia",
