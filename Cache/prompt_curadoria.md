@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T08:22:43.283725+00:00
+Última coleta: 2026-11-30T08:34:56.289587+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
+  🇯🇵 Japão          996
   🇨🇳 China          948
   🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  714
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea Customs Service expands global cooperation amid trade uncertainties
+  - [japan] Bank of Japan Governor Ueda gives speech in Nagoya: ``We will make an appropriate decision, including next mon
+  - [japan] Bank of Japan Governor Ueda decides to raise interest rates, including at December meeting; caution about stoc
+  - [china] China approves JV between CNPC Kunlun Manufacturing, Unitree and Beijing Fanjie Intelligent Technology
   - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
   - [japan] Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy inte
   - [china] Gigabyte says it followed export rules after Shanghai server report
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
   - [japan] BREAKING NEWS: Price moves broadly in line with BOJ outlook since Oct. policy meet: Ueda
   - [japan] AI demand is “extremely strong”, says Bank of Japan governor (Kyodo News)
-  - [china] Asian stocks caught between U.S. export controls and China localisation
-  - [china] China's PMI economy has shrunk for the second consecutive month Legal Person: Export growth will slow down in 
-  - [china] Nvidia chip leak fears: Trump adviser plays down risks, remains mum on China access
-  - [korea] Global SM, a precision metal manufacturing company, announced on the 30th that it recorded a consoli..
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T08:22:43+00:00",
+      "published_utc": "2026-11-30T08:34:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
