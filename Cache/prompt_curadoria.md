@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T10:03:06.467461+00:00
+Última coleta: 2026-11-30T10:12:42.952167+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
+  - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
   - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
   - [japan] Bank of Japan Governor says to raise interest rates “appropriate decisions will be made at every meeting inclu
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor says he will raise interest rates “appropriate decisions will be made at every meeting 
   - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
   - [china] Chinese banks to cut rate on interbank demand deposits, sources say
-  - [japan] “Two-year government bond auctions are weak, fluctuating due to Bank of Japan governor's remarks” Ushi-san Kum
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T10:03:06+00:00",
+      "published_utc": "2026-11-30T10:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
