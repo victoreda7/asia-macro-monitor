@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T09:52:43.266898+00:00
+Última coleta: 2026-11-30T10:03:06.467461+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
   🇨🇳 China          947
-  🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  714
+  🇹🇼 Taiwan         347
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
+  - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
+  - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
+  - [japan] Bank of Japan Governor says to raise interest rates “appropriate decisions will be made at every meeting inclu
   - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
+  - [taiwan] Hekujin talks about merger, if there is a suitable partner, it does not rule out the possibility of Taiwan cen
   - [taiwan] Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level
   - [japan] BOJ Rate-Rise Expectations Could Support Yen — Market Talk
   - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
@@ -25,6 +30,7 @@ Total: 3000 manchetes
   - [korea] REG - Samsung Electronics Samsung Elec - SMSD - 2026 3Q Interim Business Report
   - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
+  - [japan] Bank of Japan Governor Ueda emphasizes continued interest rate hike, ``Decision will be made at next meeting''
   - [japan] Premium yellowtail fetches 3 mil. yen at auction in Japan's Ishikawa Pref.
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
   - [china] Chinese banks to cut rate on interbank demand deposits, sources say
   - [japan] “Two-year government bond auctions are weak, fluctuating due to Bank of Japan governor's remarks” Ushi-san Kum
-  - [japan] Stock prices “will rise significantly in the long run” Bank of Japan Governor Ueda (Jiji Press)
-  - [japan] Bank of Japan Director Kamiyama emphasizes the role of central bank money in tokenized finance (new economy)
-  - [japan] At 3 p.m., the dollar was stuck at around 159 yen, the Bank of Japan governor's remarks were as expected, and 
-  - [china] China’s Factory Activity Slump Comes With Deflationary Fears
-  - [japan] BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View
-  - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T09:52:43+00:00",
+      "published_utc": "2026-11-30T10:03:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
