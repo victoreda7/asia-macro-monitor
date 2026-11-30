@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T09:12:44.943562+00:00
+Última coleta: 2026-11-30T09:22:42.640749+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          948
-  🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  713
+  🇯🇵 Japão          994
+  🇨🇳 China          949
+  🇹🇼 Taiwan         345
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
+  - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
+  - [china] Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia
   - [japan] Premium yellowtail fetches 3 mil. yen at auction in Japan's Ishikawa Pref.
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi “aims to pass the remaining bills during the session” with consumption tax reduction b
   - [china] China Manufacturing Activity Shrinks
   - [china] China Nov LNG imports seen dipping on high spot prices
-  - [china] Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
-  - [taiwan] Viking Global makes TSMC its top holding, exits Microsoft, and halves Meta
-  - [korea] Korea's chip exposure to US tech giants deepens: BOK
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T09:12:45+00:00",
+      "published_utc": "2026-11-30T09:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
