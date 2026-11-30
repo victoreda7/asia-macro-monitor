@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T04:32:43.451669+00:00
+Última coleta: 2026-11-30T04:42:43.850773+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
+  🇯🇵 Japão          989
   🇨🇳 China          950
-  🇹🇼 Taiwan         342
+  🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] China factory output returns to growth, but demand remains weak in November
+  - [taiwan] Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
+  - [japan] Bank of Japan to raise interest rates in December: The focus of monetary policy will shift from oil prices to 
   - [china] China's yuan hovers at 4-week high, set for 5th straight monthly rise
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
   - [korea] S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate o
   - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says By Reuters
-  - [china] Central Bank: Launching 1.0835 billion yuan overnight reverse repurchase operation on November 30
-  - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
-  - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T04:32:43+00:00",
+      "published_utc": "2026-11-30T04:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
