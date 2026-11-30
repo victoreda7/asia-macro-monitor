@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T12:12:48.656168+00:00",
- "collected_at_utc": "2026-11-30T12:12:48.656168+00:00",
+ "generated_at_utc": "2026-11-30T12:22:44.674459+00:00",
+ "collected_at_utc": "2026-11-30T12:22:44.674459+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
+  "japan": 994,
   "china": 946,
   "taiwan": 346,
-  "korea": 713
+  "korea": 714
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:46:00+00:00"
+   "newest": "2026-11-30T09:58:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T11:59:02+00:00"
+   "newest": "2026-11-30T12:14:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T11:42:58+00:00"
+   "newest": "2026-11-30T12:00:34+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 30,
+   "count": 23,
    "error": "",
    "newest": "2026-11-30T07:00:00+00:00"
   },
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T05:35:26+00:00"
+   "newest": "2026-11-30T08:01:13+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T12:11:58+00:00"
+   "newest": "2026-11-30T12:22:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T07:50:32+00:00"
+   "newest": "2026-11-30T10:46:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report",
+   "url": "https://www.tradingview.com/news/stocktwits:160107a41094b:0-sk-hynix-plans-ohio-chip-fab-potentially-putting-intel-s-delayed-campus-to-use-report/",
+   "published_utc": "2026-11-30T12:20:22+00:00",
+   "title_original": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6b56453c859393a1"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "NZ Dollar Falls After Chinese PMI Data",
+   "url": "https://www.tradingview.com/news/dpa_afx:a522b1ee33b16:0-nz-dollar-falls-after-chinese-pmi-data/",
+   "published_utc": "2026-11-30T12:16:02+00:00",
+   "title_original": "NZ Dollar Falls After Chinese PMI Data",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "42d6d9bf9124045d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -570,6 +604,23 @@
    "id": "6a4802a44a6aba95"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda shows recognition of continuing interest rate hikes, plans to make decisions including next meeting Speech in Nagoya (Chukyo TV NEWS)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Cdm02c1pIVThrYUhnTERHYWtkUXBpQUxmNGEzZG5XYTVxSVRxeHBDZ3JPX2FjTldqdU1ldElGbEQ5UWs2dElWM2hoVmpyMFI5VVBEdHZpUXA2T2ZwWHVlVHF0TDZ3U1RERGp6NEYtNTUwbElxTFA1YnBibEJNbms?oc=5",
+   "published_utc": "2026-11-30T10:08:00+00:00",
+   "title_original": "日銀・植田総裁 引き続き利上げを進める認識を示す 次回会合含め判断へ 名古屋で講演（中京テレビＮＥＷＳ）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74888fd617849eff"
+  },
+  {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
    "title_en": "Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)",
@@ -585,23 +636,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c3c1e317ce52330e"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Premium yellowtail fetches 3 million yen in Japan auction",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcmpidmFuRy1NN2xFVjVMSG5TY29TVVFLSmtrV1hUNGM3aHAxZk4yaVRHVHFCc0h1d2s1V25MSHRIUTJGYVF1aXlHbHZ2MWpPZk1zNm1SRFdlNXN1MVV6MHlVbw?oc=5",
-   "published_utc": "2026-11-30T09:59:29+00:00",
-   "title_original": "Premium yellowtail fetches 3 million yen in Japan auction",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a82366cf216a5bd5"
   },
   {
    "source_id": "tradingview_live",
@@ -863,6 +897,23 @@
    "live_wire": false,
    "manual": false,
    "id": "85fb31ffba9076f3"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Premium yellowtail fetches 3 million yen in Japan auction",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcmpidmFuRy1NN2xFVjVMSG5TY29TVVFLSmtrV1hUNGM3aHAxZk4yaVRHVHFCc0h1d2s1V25MSHRIUTJGYVF1aXlHbHZ2MWpPZk1zNm1SRFdlNXN1MVV6MHlVbw?oc=5",
+   "published_utc": "2026-11-30T09:00:29+00:00",
+   "title_original": "Premium yellowtail fetches 3 million yen in Japan auction",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a82366cf216a5bd5"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2062,41 +2113,6 @@
    "id": "6fad6a50bcd173a0"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Ibiden To Spend About 2 Trln Yen To Build 4 New Chip Equipment Factory Buildings, Nikkei Reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B09W:0-ibiden-to-spend-about-2-trln-yen-to-build-4-new-chip-equipment-factory-buildings-nikkei-reports/",
-   "published_utc": "2026-11-30T04:08:12+00:00",
-   "title_original": "Ibiden To Spend About 2 Trln Yen To Build 4 New Chip Equipment Factory Buildings, Nikkei Reports",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2027aadbe538a059"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B081:0-fitch-rates-syngenta-s-proposed-yuan-bonds-a-s-p-assigns-bbb/",
-   "published_utc": "2026-11-30T04:07:28+00:00",
-   "title_original": "Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b7e3d854b2ad0335"
-  },
-  {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
    "title_en": "Auction Result of 2-Year JGBs on November 30, 2026",
@@ -2571,24 +2587,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ea2481bb74c987af"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda giving a greeting (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55TVRfOGJqU3VIZ3dvX1FIek4xekR6SnpORFFZMWRSdlhQTG1VNW8yQjE5emdLZWItT0o1Q1VTV1BtZGkxUnNoeU0yRWdLelFRenVVVU5WbG5oTE92SnJwX0FPLXZpQzJneVV2TjRXQ3J4NU13bXliSWRELXFaOG8?oc=5",
-   "published_utc": "2026-11-30T01:30:45+00:00",
-   "title_original": "あいさつする植田日銀総裁（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c6d961ceb525bfde"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -6295,7 +6293,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank launched a 794 billion overnight reverse repurchase operation, with a net investment of 222.5 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UUlZMlpleDdtS21Jb3hfNm9rb29ETy1PaXN3enA0LUt5bWs4U3FpZU41Mm84NHczR25VYUVoMUwzZ1dFRGZtdDJYazBlcmVhU1Y5enpsMjh4Z1Bpcjl4Z3owd1NIMGc1ZlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWV4dEFUeWkzSFd0S1Etdi04bmJqVmpfTm5iV3Vxa3Jwb01XbENWUGl5bm5scHRMNjhDQWtWS29zTWZXamNjM0ZWR3ZLb2JhTUowUzBuRTRPbGpnODluU1FOVTlxTWNUNWxBcUg0eVNCZFVLYXpEdV9uWWFYOFZTemplMUxDdw?oc=5",
    "published_utc": "2026-11-27T01:12:14+00:00",
    "title_original": "央行开展7940亿隔夜逆回购操作，净投放2225亿元",
    "region": "china",
@@ -6307,7 +6305,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0ddc1d5075d43d66"
+   "id": "7caa13e0406e3fe7"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6728,7 +6726,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -6740,7 +6738,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -8071,8 +8069,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -8085,7 +8083,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -8434,6 +8432,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f6e0b890e2b90f3a"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Korea raises interest rates amid AI chip boom",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzk0Y3oyNzJsNkNEUm5la3lKMXY0SmhIVVVoU2stSWJvbjdzWVdWWXlBY2VVUHRFSVdlMkdsTEZDRnY4WHlfOF92dDlaVzlWVnpaR2R3V1o4cUYzbWd5TzA4LWc5RG5yOFRJNWRtZm9LVkk2Q21Rd21BS3lhNjg0c3RmdDg?oc=5",
+   "published_utc": "2026-11-26T07:00:55+00:00",
+   "title_original": "Bank of Korea raises interest rates amid AI chip boom",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "91a5d26500ca1dcd"
   },
   {
    "source_id": "korea_herald_biz",
@@ -9626,24 +9642,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8b13ea886f2fe019"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Bank of Korea raises interest rates amid AI chip boom",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBN0dJNnpodXdkck0yNWZDUkVadF9Fbkh0ZzZKMzZFbTBxYkF4MHE5Q0JtY3lpdTZodGJWa0ZicXVydEpzaWdnQVhnX243dE45M3pmR0JONjRDa3JCZlZscVUyMGxoYkp2cVZjdW5tNVI?oc=5",
-   "published_utc": "2026-11-26T01:47:50+00:00",
-   "title_original": "Bank of Korea raises interest rates amid AI chip boom",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "88ec8481c8d1b7e1"
   },
   {
    "source_id": "gn_kr_yonhap",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T12:12:48.656168+00:00
+Última coleta: 2026-11-30T12:22:44.674459+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
+  🇯🇵 Japão          994
   🇨🇳 China          946
   🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
+  - [china] NZ Dollar Falls After Chinese PMI Data
   - [china] The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter
   - [korea] There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..
   - [japan] BOJ's Ueda suggests further rate hikes likely
@@ -30,8 +32,8 @@ Total: 3000 manchetes
   - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
   - [japan] USD JPY | US Dollar to Yen Live Rate
+  - [japan] Bank of Japan Governor Ueda shows recognition of continuing interest rate hikes, plans to make decisions inclu
   - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
-  - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
   - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
   - [japan] [When will there be an additional interest rate hike? ] Bank of Japan Governor Ueda gives speech in Nagoya, ``
@@ -47,6 +49,7 @@ Total: 3000 manchetes
   - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
   - [taiwan] Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan
+  - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [japan] Bank of Japan Governor Ueda emphasizes continued interest rate hike, ``Decision will be made at next meeting''
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..
   - [korea] Korea Customs Service steps up war against drugs
   - [korea] Korea Customs Service expands global cooperation amid trade uncertainties
-  - [japan] Bank of Japan Governor Ueda gives speech in Nagoya: ``We will make an appropriate decision, including next mon
-  - [korea] The Korean economy is expected to record a high real growth rate of nearly 4% this year and next yea..
-  - [japan] Bank of Japan Governor Ueda decides to raise interest rates, including at December meeting; caution about stoc
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T12:12:48+00:00",
+      "published_utc": "2026-11-30T12:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
