@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T10:22:43.067019+00:00
+Última coleta: 2026-11-30T10:28:11.990987+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
-  🇨🇳 China          947
-  🇹🇼 Taiwan         345
+  🇨🇳 China          948
+  🇹🇼 Taiwan         344
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
   - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
   - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
@@ -29,6 +30,7 @@ Total: 3000 manchetes
   - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
   - [china] Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia
   - [korea] REG - Samsung Electronics Samsung Elec - SMSD - 2026 3Q Interim Business Report
+  - [china] The central bank invested a net 289.5 billion yuan at the end of the month, and the seven-day funding rate ros
   - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
   - [japan] Bank of Japan Governor Ueda emphasizes continued interest rate hike, ``Decision will be made at next meeting''
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Housing Starts Fall More Than Expected In October
   - [japan] USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen
   - [china] China continues anti-dumping duties on polyphenylene sulfide imports
-  - [japan] Bank of Japan Governor says he will raise interest rates “appropriate decisions will be made at every meeting 
-  - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T10:22:43+00:00",
+      "published_utc": "2026-11-30T10:28:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T10:22:43.067019+00:00",
- "collected_at_utc": "2026-11-30T10:22:43.067019+00:00",
+ "generated_at_utc": "2026-11-30T10:28:11.990987+00:00",
+ "collected_at_utc": "2026-11-30T10:28:11.990987+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 995,
-  "china": 947,
-  "taiwan": 345,
+  "china": 948,
+  "taiwan": 344,
   "korea": 713
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 30.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T08:00:00+00:00"
+   "newest": "2026-11-30T09:58:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T10:18:41+00:00"
+   "newest": "2026-11-30T10:23:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:16:00+00:00"
+   "newest": "2026-11-29T08:32:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:44:37+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 30,
+   "count": 23,
    "error": "",
    "newest": "2026-11-30T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T19:04:17+09:00"
+   "newest": "2026-11-30T19:23:45+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:45:36+00:00"
+   "newest": "2026-11-30T07:50:32+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share",
+   "url": "https://www.investing.com/news/pro/kkr-launches-tender-offer-for-coco-ichibanya-at-jpy-1250-per-share-432SI-5055261",
+   "published_utc": "2026-11-30T10:23:02+00:00",
+   "title_original": "KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c359410993420159"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -551,6 +568,24 @@
    "live_wire": true,
    "manual": false,
    "id": "36bde7287992cebd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "金融界",
+   "title_en": "The central bank invested a net 289.5 billion yuan at the end of the month, and the seven-day funding rate rose by 5.2 basis points across the month.",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DT0lhT1VxMWc0OGx1MFJZYy1XQnBrbnhIeG5iQ3hhWVNHN1c1dTl0eEJVQXd6ZHo3bmsyZWowMjFhTVlTVU85RnJfemlGNldtY2l1dWRrQkQ2TzY2VFNwTTF3?oc=5",
+   "published_utc": "2026-11-30T09:25:03+00:00",
+   "title_original": "央行月末净投放2895亿元 跨月7天资金利率上行5.2个基点",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c0c58776bdccb3f"
   },
   {
    "source_id": "tradingview_live",
@@ -5047,10 +5082,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -5061,7 +5096,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51837,40 +51872,6 @@
    "live_wire": false,
    "manual": false,
    "id": "903fe8130b84bb5e"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Ukraine's top unmanned fleet developer looks to Taiwan for critical components",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbk5laUFpZjlKaTBpeE5kQlVybDV6cVFDZ25mTWJWZFdmSGZYcHRjc1BIREw2SUMzUk5tdkp6N0pNeVhRdDhPcXlVc3kyOE9ndXhpaDhBZ1dBaEpPZWp4M21yZV9hVnVVV0FVZ1VPWVFnVU9MRDZ5S0o3aDlmdEhPU2h1OTJlbENGRDJrYW1OcWxIdEVvZkxUbQ?oc=5",
-   "published_utc": "2026-11-05T03:45:57+00:00",
-   "title_original": "Ukraine's top unmanned fleet developer looks to Taiwan for critical components",
-   "region": "taiwan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "55f928328065238e"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 10-Year JGBs on November 5, 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261105.htm",
-   "published_utc": "2026-11-05T03:35:00+00:00",
-   "title_original": "Auction Result of 10-Year JGBs on November 5, 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3dbb93b37481af2d"
   },
   {
    "source_id": "manual_ia",
