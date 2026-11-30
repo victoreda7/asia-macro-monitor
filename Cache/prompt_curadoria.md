@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T07:53:00.542311+00:00
+Última coleta: 2026-11-30T08:02:43.040084+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
+  - [china] Commentary: AI’s Weak Link Is Infrastructure, Not Chips
   - [korea] South Korea's Export Growth Likely Picked Up in November, Poll Shows — Market Talk
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [japan] JGB yields rise after BOJ chief signals December rate hike
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting
   - [japan] Chief Cabinet Secretary Kihara: “Defense spending will be considered during the budget formulation process, in
   - [china] China's PMIs Signal Economic Growth Remains Sluggish — Market Talk
-  - [taiwan] Taiwan manufacturing conditions improve in October on AI demand: TIER
-  - [china] China factory output returns to growth, but demand remains weak in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T07:53:00+00:00",
+      "published_utc": "2026-11-30T08:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
