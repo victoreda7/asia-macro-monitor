@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T03:33:12.983342+00:00
+Última coleta: 2026-11-30T03:42:48.909113+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          988
-  🇨🇳 China          956
-  🇹🇼 Taiwan         340
+  🇯🇵 Japão          989
+  🇨🇳 China          954
+  🇹🇼 Taiwan         341
   🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [japan] Auction Result of 2-Year JGBs on November 30, 2026
   - [china] Vietnam-China JV launches autos factory, starts building chip, robotics plants
   - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
@@ -27,6 +28,7 @@ Total: 3000 manchetes
   - [japan] BOJ Governor Signals Possible December Rate Hike
   - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
   - [japan] The natural rate of interest that cannot be measured by investing companies alone - Considering the remarks of
+  - [taiwan] Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
@@ -51,12 +53,10 @@ Total: 3000 manchetes
   - [china] The central bank's reverse repurchase operation netted 289.5 billion yuan today
   - [japan] US Congress to hear Nvidia CEO, pay attention to Bank of Japan Governor's remarks in Nagoya What are the stock
   - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan Governor (Kyodo News)
+  - [japan] [Breaking News] Further interest rate hike will be decided in December, Bank of Japan Governor Ueda says, “Fin
   - [japan] Additional interest rate hike to be decided in December; Bank of Japan Governor Ueda gives speech in Nagoya (J
   - [korea] Mirae Asset Securities' high-yield investors bought the most Samsung Electronics shares on the morni..
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
-  - [japan] Bank of Japan Governor says interest rate hike will be decided including next meeting (Kyodo News)
-  - [japan] Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)
-  - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T03:33:13+00:00",
+      "published_utc": "2026-11-30T03:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T03:33:12.983342+00:00",
- "collected_at_utc": "2026-11-30T03:33:12.983342+00:00",
+ "generated_at_utc": "2026-11-30T03:42:48.909113+00:00",
+ "collected_at_utc": "2026-11-30T03:42:48.909113+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 988,
-  "china": 956,
-  "taiwan": 340,
+  "japan": 989,
+  "china": 954,
+  "taiwan": 341,
   "korea": 716
  },
- "elapsed_s": 57.6,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:51:41+00:00"
+   "newest": "2026-11-30T02:10:15+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-11-30T03:18:27+00:00"
+   "newest": "2026-11-30T03:22:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:58:29+00:00"
+   "newest": "2026-11-30T01:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T09:30:00+09:00"
+   "newest": "2026-11-30T12:35:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:38:00+00:00"
+   "newest": "2026-11-30T01:22:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T03:21:45+00:00"
+   "newest": "2026-11-30T03:40:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 2-Year JGBs on November 30, 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261130.htm",
+   "published_utc": "2026-11-30T03:35:00+00:00",
+   "title_original": "Auction Result of 2-Year JGBs on November 30, 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bfdac62d51cb22fb"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
@@ -384,7 +401,7 @@
    "source_name": "NHK 経済",
    "title_en": "Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including the next”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83490",
-   "published_utc": "2026-11-30T03:01:19+00:00",
+   "published_utc": "2026-11-30T03:01:00+00:00",
    "title_original": "日銀 植田総裁 利上げは“次回含め毎回の会合で適切に判断”",
    "region": "japan",
    "topics": [
@@ -516,6 +533,24 @@
    "live_wire": false,
    "manual": false,
    "id": "891ba8a38f6e4766"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajJQbjJDTE1GSTFHM2VTZUlyazNxRWljc2pJLWRBampGY1ZVaG4xR1hscmlST2lrcUJrU2dHN1piUDdzdTNXLWdGZE9mcVh3NFd5ZkV1S2FQUkE2Y3RzTHl1NkRTd0YxaDhIWTQwMDRSUGVWZkdGNFlZeE9yVWdoTkhyRzJMNmVT?oc=5",
+   "published_utc": "2026-11-30T02:10:15+00:00",
+   "title_original": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f0f3704415348fb8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -871,7 +906,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zSldEWTBwWjItLWdJVnNsSEhFVkFHWnFHdFBQYmxHOTVMRFVRR28yMnBLNlUzQzNmQ3JULWkxai1JYVJFRWtJTVpFSkhYamhsUy1iUHZnYTZXZjJONjExaFE1QVVvMXlwc29WSmVMUDc4aEk?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "2026年11月中国采购经理指数运行情况",
    "region": "china",
@@ -882,7 +917,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc878dad82f35759"
+   "id": "01f6180619ad0e9a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -937,6 +972,24 @@
    "live_wire": false,
    "manual": false,
    "id": "30b435e539095a02"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Breaking News] Further interest rate hike will be decided in December, Bank of Japan Governor Ueda says, “Financial conditions are in an accommodative state” even though stock prices are low (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUo1b003QWxRS1dVMGdsWUdpOXdUaGZyaEx3U2k4Z296UU52ZmNMeVdEcTlIRm94N2xCcXg3bHBBemVEQVpFaDFkX01pNENGWl9aQ0VvQ3p2MTBfOEJMT2lkTDhvUU5TSVJTRDdvZHM4LXFsVnc3VmQ1RVlKWE1CM250SzdWU3d6ZDJ1bUlB?oc=5",
+   "published_utc": "2026-11-30T01:19:54+00:00",
+   "title_original": "【速報】追加利上げ、12月含め判断 植田日銀総裁、株安でも「金融は緩和状態」 (時事通信)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ccf450d600761899"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5058,7 +5111,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -5070,7 +5123,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6365,8 +6418,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -6379,7 +6432,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "984f302a111a267b"
+   "id": "2f3e69c4a17301be"
   },
   {
    "source_id": "gn_kr_ked",
@@ -51826,58 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "49879d368a5815bf"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "EXCLUSIVE: Chipmaker YMTC's IPO on hold as China tightens share sale approvals, sources say",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzVTcjFWM1pyclM0MFlFbkZGbTFaSVZfbFVkcTNCMUQxVnEzZ1N4Y3k4N2hvNTdGQkMwN2pxRktWQ2NoR1ZtaG5Ob1Y0eno2UWhQU05SWE9DZWp4ME95RXQ2cFd1VWZ5Vi1hTTBlWlFEaFV6bHpmUlFoMzhBOHVIR3plRFU3WEd0R3pmNFk0NFNwbVhweWctRWRGcHlxWDZMVnR5cmFSN1ktMW8zUkI5WE10akw5b3pO?oc=5",
-   "published_utc": "2026-11-04T10:59:00+00:00",
-   "title_original": "EXCLUSIVE: Chipmaker YMTC's IPO on hold as China tightens share sale approvals, sources say",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b7c2900e5789d838"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "``You can just drop in and have a casual time'' at the former Bank of Japan Kanazawa branch, with many requests for a cafe and free Wi-Fi, and a weekday night service (Ishikawa TV)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43NDQ5UHVpWHNTVjZaQjV6S3NxTlo5d2hrUnF0LTFjWVJJWjhOOUtQWUpnOVIxQXNBc0NJTmhSaW4wVkNtZ2k2RTY4aThQTmExbnc3QTJpZ3Ffa1ktdWdVbDVkeG1qTEVFMU13Q1Q3cDhNbFlFaXZBQ0tFSkk1b0U?oc=5",
-   "published_utc": "2026-11-04T10:58:01+00:00",
-   "title_original": "「ふらっと立ち寄れて気軽に過ごせる」日銀金沢支店跡地 カフェや無料Wi-Fiの要望多く、平日夜間のニ（石川テレビ）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c9c53f37da63c716"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chinese chipmaker YMTC puts IPO on hold as weaker markets weigh, sources say",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46L05U:0-chinese-chipmaker-ymtc-puts-ipo-on-hold-as-weaker-markets-weigh-sources-say/",
-   "published_utc": "2026-11-04T10:56:32+00:00",
-   "title_original": "Chinese chipmaker YMTC puts IPO on hold as weaker markets weigh, sources say",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "06b02befec37d045"
   },
   {
    "source_id": "manual_ia",
