@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T13:13:29.947956+00:00
+Última coleta: 2026-11-30T13:22:42.004077+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
-  🇨🇳 China          946
+  🇨🇳 China          945
   🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix shares skyrocket, what you need to know
   - [japan] Floating mortgage interest rates raised by two banks
   - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
   - [china] NZ Dollar Falls After Chinese PMI Data
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
   - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
-  - [korea] With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T13:13:30+00:00",
+      "published_utc": "2026-11-30T13:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
