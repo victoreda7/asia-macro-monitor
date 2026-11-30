@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T03:12:43.397261+00:00",
- "collected_at_utc": "2026-11-30T03:12:43.397261+00:00",
+ "generated_at_utc": "2026-11-30T03:22:44.210720+00:00",
+ "collected_at_utc": "2026-11-30T03:22:44.210720+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 987,
-  "china": 957,
+  "japan": 988,
+  "china": 956,
   "taiwan": 340,
   "korea": 716
  },
- "elapsed_s": 29.7,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:22:00+00:00"
+   "newest": "2026-11-30T01:38:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T03:11:45+00:00"
+   "newest": "2026-11-30T03:21:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:47:23+00:00"
+   "newest": "2026-11-30T03:12:25+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, including at the next meeting''...``The crucial moment now'' regarding the price stability target (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OQXV5LUdtb3V1YV9NTjVwWU1KYjUtMXVhRnpoUVAyMkZMVUNRbGJHaEhBa1M1RnpmUGNoaVFhZllyUFoydzJNVlZvc3dkckdGaUZlWlRyandQcy1pS29Dank2NHdzT2g4U0dKVjFsNDR6WFh2LVNHdHFWdF84Q0E?oc=5",
+   "published_utc": "2026-11-30T03:12:25+00:00",
+   "title_original": "日銀・植田総裁、追加利上げは「次回の会合を含め適切に判断」…物価安定目標巡り「これからが正念場」（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a0b5a1787610b01d"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -710,9 +728,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "中国新闻网",
    "title_en": "On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGYwTW91dFNPVE5GZjB3c1RsZ1oyRFZVdzRzRUJ0Wjk3aDhYVjBJMEFvTkVDWW83Ym9ybXJOR2p0aTVjdkNvVzhvNEpfc3daMG53Z0NtdFlmZ0RBalpDUGFCcnY4Z1lqWTVGQ0ZvcG9TTVZLTjA1Q01RdDFTSER5dXVfc25rdHJNdzJz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2bnlmbVZxN1gzclpSSTMzOVJ2TmxwSmxMVXpRc3RzLVc5NzlUWXFsVm5hSmZ0SnFfSEVOVmVBU3E4aUJwZVVPVHptVHpxTWVWZy13T2xkNW13cUJTQnBvaWYzN1lWTUFE?oc=5",
    "published_utc": "2026-11-30T01:41:51+00:00",
    "title_original": "11月30日央行开展10835亿元隔夜逆回购操作",
    "region": "china",
@@ -724,7 +742,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3d284fc8e72d8ab4"
+   "id": "048074ac15f719c6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6313,8 +6331,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -6327,7 +6345,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "984f302a111a267b"
+   "id": "2f3e69c4a17301be"
   },
   {
    "source_id": "gn_kr_ked",
@@ -6769,8 +6787,8 @@
    "source_id": "gn_kr_bok",
    "source_name": "시사저널e",
    "title_en": "After taking a breather, the Bank of Korea raised its base interest rate to 3.25%... the upper end of austerity.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZ2I0R0xMQ3Y1UzFYNzR2NVZhaGVIOGlPT3Y2NGFwS0VkME9GVkhsOTR5STY5QlVkeEhuRVdQU2xlSVZpRUtmdjIxQ0RwLTVHWTBwc1ZualhFdzhYbUxIY05UUDVYc0Z4OHdYdDV1dENjUTdXVWfSAXZBVV95cUxQa2diNEdMTEN2NVMxWDc0djVWYWhlSDhpT092NjRhcEtFZDBPRlZIbDk0eUk2OUJVZHhIbkVXUFNsZUlWaUVLZnYyMUNEcC01R1kwcHNWbmpYRXc4WG1MSGNOVFA1WHNGeDh3WHQ1dXRDY1E3V1Vn?oc=5",
-   "published_utc": "2026-11-26T06:52:16+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1US0NBY2t1UTZndWtWSWQ2aW1aeTZyYWItSUljejlmZTU5dXNSY0IxUExKQ1kxb2o1N3Y0RGpNV1loMGZFakp5TF80cmpmclNOSWJILXBwZ1dBSldSTDd6T0szSlVub2M2N2FxaXBHaGU3d9IBdkFVX3lxTFBrZ2I0R0xMQ3Y1UzFYNzR2NVZhaGVIOGlPT3Y2NGFwS0VkME9GVkhsOTR5STY5QlVkeEhuRVdQU2xlSVZpRUtmdjIxQ0RwLTVHWTBwc1ZualhFdzhYbUxIY05UUDVYc0Z4OHdYdDV1dENjUTdXVWc?oc=5",
+   "published_utc": "2026-11-26T06:47:51+00:00",
    "title_original": "숨 고르기 끝낸 한은, 기준금리 3.25%로···긴축의 상단이 높아졌다",
    "region": "korea",
    "topics": [
@@ -6780,7 +6798,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fe082c26eb2a3547"
+   "id": "d9412c38d22ee292"
   },
   {
    "source_id": "focus_taiwan",
@@ -51862,23 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "372edfa68e993889"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "The central bank raised the foreign exchange deposit reserve ratio for the first time in the past five years",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2VkX0lHM3U2LVJjYkZ2RVFaaTd3bERsTTVJbktEcUR6bTdWdUptRmdZNFNiN3pWNHA2YUY5SVprRHNqY2VucENNQmhwcy1FZFNRQjZIaDEySWVtSnVxSW1tNDJqYXR3YnhoelhmYlJRMGhNUEMzczRPYnZLLUZSMkxhYnJkd2UyYjhMSzdHOA?oc=5",
-   "published_utc": "2026-11-04T09:45:12+00:00",
-   "title_original": "央行近五年首次上调外汇存款准备金率",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a6124ef11d16de92"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T03:12:43.397261+00:00
+Última coleta: 2026-11-30T03:22:44.210720+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          987
-  🇨🇳 China          957
+  🇯🇵 Japão          988
+  🇨🇳 China          956
   🇹🇼 Taiwan         340
   🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [china] China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk
   - [korea] BOK to serve as vice chair at global central banks network for green financial system
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
   - [japan] Japan industrial production unexpectedly eases in Oct; retail sales rise
   - [japan] Japan’s Factory Output Unexpectedly Falls in October
-  - [japan] Interest Rate (November 27 2026)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T03:12:43+00:00",
+      "published_utc": "2026-11-30T03:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
