@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T03:22:44.210720+00:00
+Última coleta: 2026-11-30T03:33:12.983342+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Vietnam-China JV launches autos factory, starts building chip, robotics plants
   - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [china] China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda will “consider the next interest rate hike, including a meeting to be held next mo
   - [japan] BOJ Governor Signals Possible December Rate Hike
   - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
+  - [japan] The natural rate of interest that cannot be measured by investing companies alone - Considering the remarks of
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor says interest rate hike will be decided including next meeting (Kyodo News)
   - [japan] Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)
   - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
-  - [japan] Japan industrial production unexpectedly eases in Oct; retail sales rise
-  - [japan] Japan’s Factory Output Unexpectedly Falls in October
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T03:22:44+00:00",
+      "published_utc": "2026-11-30T03:33:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
