@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T12:04:04.075008+00:00
+Última coleta: 2026-11-30T12:12:48.656168+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter
   - [korea] There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..
+  - [japan] BOJ's Ueda suggests further rate hikes likely
   - [japan] Bank of Japan Governor says he will raise interest rates “appropriately, including at the December meeting”, n
   - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
   - [china] Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project
@@ -47,7 +48,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
   - [taiwan] Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan
   - [japan] Bank of Japan Governor Ueda emphasizes continued interest rate hike, ``Decision will be made at next meeting''
-  - [japan] Premium yellowtail fetches 3 mil. yen at auction in Japan's Ishikawa Pref.
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
   - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T12:04:04+00:00",
+      "published_utc": "2026-11-30T12:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
