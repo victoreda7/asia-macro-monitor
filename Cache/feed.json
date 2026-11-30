@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-11-30T17:23:17.755003+00:00",
- "collected_at_utc": "2026-11-30T17:23:17.755003+00:00",
+ "generated_at_utc": "2026-11-30T17:32:41.894168+00:00",
+ "collected_at_utc": "2026-11-30T17:32:41.894168+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 993,
+  "japan": 994,
   "china": 946,
   "taiwan": 346,
-  "korea": 715
+  "korea": 714
  },
- "elapsed_s": 61.2,
+ "elapsed_s": 29.2,
  "sources": [
-  {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -30,12 +22,20 @@
    "newest": "2026-11-30T17:00:00+09:00"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-11-30T13:06:25+00:00"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "name": "Caixin",
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T16:29:00+00:00"
+   "newest": "2026-11-30T17:22:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-11-30T17:20:03+00:00"
+   "newest": "2026-11-30T17:24:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:00:35+00:00"
+   "newest": "2026-11-30T10:26:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T07:03:00+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T17:17:03+00:00"
+   "newest": "2026-11-30T17:29:30+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T17:22:33+00:00"
+   "newest": "2026-11-30T17:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T13:55:52+00:00"
+   "newest": "2026-11-30T10:46:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T15:02:00+00:00"
+   "newest": "2026-11-30T14:34:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:50:28+00:00"
+   "newest": "2026-11-30T08:57:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,10 +342,42 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_asia_bloomberg": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan To Extend Autonomous Vehicle Recalls To AI Developers, Nikkei Reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B17J:0-japan-to-extend-autonomous-vehicle-recalls-to-ai-developers-nikkei-reports/",
+   "published_utc": "2026-11-30T17:28:22+00:00",
+   "title_original": "Japan To Extend Autonomous Vehicle Recalls To AI Developers, Nikkei Reports",
+   "region": "japan",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e0f41c57a2a50092"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFM2STRjZnYzZGk5cHJsOXZsWjNQZnItSVV1OVpXLUpHWk9HYklUT3J5ODAwLTNGWnJDRW9SRHZFTTJodmxjaXFuZC12YzdrVGhfSzNuSVFlLVRrcFRQX19fUXcwOWxmMEJMNXVkeUdkNkFrYkJvRjhUQTFDbUhEQXluVngtQUJsMlV1NHBtRFNoS2JXYzhtVHBCcWRMd2c5eFY0V01FcVpuem42eFFRU19uQ3VNbVJtXzBn?oc=5",
+   "published_utc": "2026-11-30T17:22:00+00:00",
+   "title_original": "Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d9d3f21167fd94db"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -1906,23 +1938,6 @@
    "id": "499360cc1e65cbd4"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "China Manufacturing Activity Shrinks",
-   "url": "https://www.tradingview.com/news/dpa_afx:537537a5601a4:0-china-manufacturing-activity-shrinks/",
-   "published_utc": "2026-11-30T06:05:08+00:00",
-   "title_original": "China Manufacturing Activity Shrinks",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3dada44295ce3fc7"
-  },
-  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
@@ -3279,7 +3294,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "US to Tighten Controls If Chips Reached China, Hassett Says",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVRzQS1BZU4xQkxKWEowNjlfaW10WE9ndnlHeHNsRi1oZmZMQ1pNek9iLWtuVGtzQ3RMZUZUbXlHMFlXR2NSYVBaWHQzVzhGWlk4TWkzemZkUFpSNTN0SkU2X0V0Y3pOUzJTa3JDc1MwMzBtbVBYNk0xZFNNdXQwYUdvWG1tUnN2MHpIOUVqY3djUmctVE52U2NVS2N0c2k3bnNSSnhTT2xGLThMTkE?oc=5",
    "published_utc": "2026-11-29T21:51:17+00:00",
@@ -51852,23 +51867,6 @@
    "live_wire": false,
    "manual": false,
    "id": "450a226ec00fdae9"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung Electronics faces push for sixth labor union amid alleged internal rifts",
-   "url": "https://www.koreaherald.com/article/10927399",
-   "published_utc": "2026-11-05T06:50:23+00:00",
-   "title_original": "Samsung Electronics faces push for sixth labor union amid alleged internal rifts",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0acca52002a01070"
   },
   {
    "source_id": "manual_ia",

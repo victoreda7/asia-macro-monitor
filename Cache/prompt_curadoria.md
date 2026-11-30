@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T17:23:17.755003+00:00
+Última coleta: 2026-11-30T17:32:41.894168+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          994
   🇨🇳 China          946
   🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  715
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan To Extend Autonomous Vehicle Recalls To AI Developers, Nikkei Reports
+  - [china] Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe
   - [japan] Consumption tax reduction bill Legislature “Prime Minister Takaichi will attend and ask questions” Continue di
   - [korea] Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement
   - [japan] Japan to extend autonomous vehicle recalls to AI developers
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
   - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
   - [japan] [When will there be an additional interest rate hike? ] Bank of Japan Governor Ueda gives speech in Nagoya, ``
-  - [japan] Bank of Japan Governor says to raise interest rates “appropriate decisions will be made at every meeting inclu
-  - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T17:23:18+00:00",
+      "published_utc": "2026-11-30T17:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
