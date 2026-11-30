@@ -7,25 +7,29 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T02:02:53.605633+00:00
+Última coleta: 2026-11-30T02:12:41.346776+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          958
+  🇯🇵 Japão          986
+  🇨🇳 China          957
   🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
+  - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
+  - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
+  - [korea] SK Hynix targets TSMC 3nm talent for customized HBM expansion
   - [korea] Industrial output, retail sales, facility investment fall in October triple whammy
   - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
   - [japan] Japan's 10-year bond yield jumps as BOJ chief signals December rate hike
   - [china] The central bank conducted a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate 
-  - [japan] BOJ chief signals strong chance of December rate hike
   - [china] On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate o
+  - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
   - [china] Central Bank: Launching 1.0835 billion yuan overnight reverse repurchase operation on November 30
   - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
@@ -41,6 +45,7 @@ Total: 3000 manchetes
   - [japan] Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)
   - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
   - [japan] Japan industrial production unexpectedly eases in Oct; retail sales rise
+  - [japan] Japan’s Factory Output Unexpectedly Falls in October
   - [japan] Interest Rate (November 27 2026)
   - [japan] Japan Industrial Output Sinks 1.6% In October
   - [japan] Industrial production index for October -1.6% compared to the previous month, the first decline in 2 months
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN METI: OCT INDUSTRIAL OUTPUT M/M DROP LED BY PULLBACK IN PRODUCTION MACHINERY, DROP IN AIRCRAFT PARTS
   - [japan] JAPAN OCT RETAIL SALES +3.6% Y/Y (SEPT REVISED TO +2.4% FROM +2.3%); 8TH STRAIGHT RISE; MEDIAN FORECAST +3.0% 
   - [japan] JAPAN OCT RETAIL SALES +1.8% M/M (SEPT REVISED TO -0.6% FROM -0.7%); MEDIAN FORECAST +1.5% (RANGE: -0.3% TO +3
-  - [japan] JAPAN METI KEEPS VIEW: INDUSTRIAL OUTPUT TAKING ONE STEP FORWARD AND ONE STEP BACK
-  - [japan] JAPAN OCT INDUSTRIAL OUTPUT -1.1% Y/Y (SEPT REVISED TO +1.7% FROM +1.9%), 1ST FALL IN 5 MONTHS; MEDIAN FORECAS
-  - [japan] JAPAN OCT INDUSTRIAL OUTPUT -1.6% M/M (SEPT REVISED TO +2.0% FROM +2.2%); 1ST DROP IN 2 MONTHS; MEDIAN FORECAS
-  - [japan] Japan Oct Inventory-Shipments Ratio -3.1% on Month
-  - [japan] Japan Oct Shipments +0.3% on Month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T02:02:53+00:00",
+      "published_utc": "2026-11-30T02:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
