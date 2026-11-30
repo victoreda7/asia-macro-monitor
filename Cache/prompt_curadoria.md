@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T05:12:42.993231+00:00
+Última coleta: 2026-11-30T05:22:46.298893+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
-  🇨🇳 China          947
+  🇯🇵 Japão          992
+  🇨🇳 China          948
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [china] China's CXMT to showcase next-gen DRAM research alongside SK hynix
+  - [japan] Japan's retail sales beat forecasts in October; industrial output unexpectedly contracts
+  - [japan] ``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
   - [japan] AI demand is “extremely strong”, says Bank of Japan governor (Kyodo News)
   - [china] Asian stocks caught between U.S. export controls and China localisation
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
-  - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
-  - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T05:12:43+00:00",
+      "published_utc": "2026-11-30T05:22:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
