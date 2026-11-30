@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T00:12:42.266031+00:00",
- "collected_at_utc": "2026-11-30T00:12:42.266031+00:00",
+ "generated_at_utc": "2026-11-30T00:22:42.091895+00:00",
+ "collected_at_utc": "2026-11-30T00:22:42.091895+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 977,
+  "japan": 979,
   "china": 955,
-  "taiwan": 345,
-  "korea": 723
+  "taiwan": 344,
+  "korea": 722
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T21:23:00+00:00"
+   "newest": "2026-11-27T22:08:54+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T07:58:18+09:00"
+   "newest": "2026-11-30T09:14:36+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T12:00:11+00:00"
+   "newest": "2026-11-29T09:00:17+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T00:09:00+00:00"
+   "newest": "2026-11-30T00:19:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T22:38:00+00:00"
+   "newest": "2026-11-29T17:58:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Industrial Output Sinks 1.6% In October",
+   "url": "https://www.tradingview.com/news/dpa_afx:b00ca2a9dc77d:0-japan-industrial-output-sinks-1-6-in-october/",
+   "published_utc": "2026-11-30T00:15:22+00:00",
+   "title_original": "Japan Industrial Output Sinks 1.6% In October",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a58473a4fa4dac48"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Industrial production index for October -1.6% compared to the previous month, the first decline in 2 months",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83432",
+   "published_utc": "2026-11-30T00:14:36+00:00",
+   "title_original": "10月の鉱工業生産指数 前月比-1.6％ 2か月ぶり低下",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e832e4432d5fe810"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -5375,23 +5409,6 @@
    "id": "196c5ec2f9e973d6"
   },
   {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The number of people subject to comprehensive real estate tax this year increased by 190,000 in a ye..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wa3NwRVNGVkZOSExsU1ZHMGJCdG5zb2Ywd1dwdHUxMjhubW81S0Y5YkF6X0JUWDhrSThjQWZQRTV2OUVJQWMzdGZsQmRja3ZfWGc?oc=5",
-   "published_utc": "2026-11-26T08:42:09+00:00",
-   "title_original": "The number of people subject to comprehensive real estate tax this year increased by 190,000 in a ye..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "96d3f4f06345c3ae"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Trump Aims to Keep Leverage Over Xi With 40% China Tariff Threat",
@@ -5407,6 +5424,23 @@
    "live_wire": false,
    "manual": false,
    "id": "dce5cdb5fcabe4bd"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "The number of people subject to comprehensive real estate tax this year increased by 190,000 in a ye..",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90OTh3ZjZuM3c4emc2dFVUdi1oMGh3X29EQmNsNWdrS1VYY2VHRWFYYkN2ZVhjWm52OUxpNG9Ed2l6VmR2VUQzV2JNcTNZQ0xoNkE?oc=5",
+   "published_utc": "2026-11-26T08:41:45+00:00",
+   "title_original": "The number of people subject to comprehensive real estate tax this year increased by 190,000 in a ye..",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9ef18d6ab6a0a7b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5581,8 +5615,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -5595,7 +5629,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -51841,41 +51875,6 @@
    "live_wire": false,
    "manual": false,
    "id": "78d20636b389ea85"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "이투데이",
-   "title_en": "With core inflation not being determined, the possibility of a resumption of interest rate hikes this month is 'shaking'",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01UW1KNkx4QTBxX1k1QmR0VzlPMjY0ajJ5TkpDeWpKQXRMRDJHbjhtN3RrMzd0bk8xTVJoRk5GRDB2WkplWS1YSm9keG0xZXRaQWtoa3FYcDNLdUk3aVA1WDNKSUdHZkhVVUwxcVRn?oc=5",
-   "published_utc": "2026-11-04T06:54:00+00:00",
-   "title_original": "잡히지 않는 근원물가에⋯이달 기준금리 인상 재개 가능성 '들썩'",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed3be6a41d92efc9"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan firm signs MOU with Ukrainian drone company on supply chains",
-   "url": "https://focustaiwan.tw/sci-tech/202611040011",
-   "published_utc": "2026-11-04T06:47:54+00:00",
-   "title_original": "Taiwan firm signs MOU with Ukrainian drone company on supply chains",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "550342c58821b924"
   },
   {
    "source_id": "manual_ia",
