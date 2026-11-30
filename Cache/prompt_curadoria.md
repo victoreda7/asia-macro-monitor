@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T10:32:51.711012+00:00
+Última coleta: 2026-11-30T10:42:50.207368+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          948
+  🇯🇵 Japão          996
+  🇨🇳 China          947
   🇹🇼 Taiwan         344
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
   - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
+  - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
   - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
   - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
   - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
+  - [japan] 【追加利上げはいつ？】日銀・植田総裁が名古屋で講演「来月の会合を含め適切に判断」為替動向も注視（テレビ愛知）
   - [japan] Bank of Japan Governor says to raise interest rates “appropriate decisions will be made at every meeting inclu
   - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
   - [taiwan] Hekujin talks about merger, if there is a suitable partner, it does not rule out the possibility of Taiwan cen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [japan] JGB yields rise after BOJ chief signals December rate hike
   - [japan] Stock price rose by more than 1,300 yen, recovered to the 60,000 yen level, bought orders for AI and semicondu
-  - [japan] Japan Housing Starts Fall More Than Expected In October
-  - [japan] USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T10:32:51+00:00",
+      "published_utc": "2026-11-30T10:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
