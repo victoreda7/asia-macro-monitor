@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T05:32:40.410837+00:00
+Última coleta: 2026-11-30T05:42:42.501789+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          991
-  🇨🇳 China          948
+  🇯🇵 Japão          992
+  🇨🇳 China          947
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
   - [korea] Korea's chip exposure to US tech giants deepens: BOK
+  - [korea] Why is SK Hynix stock surging today?
+  - [korea] Why is Samsung Electronics stock surging today?
   - [china] China's CXMT to showcase next-gen DRAM research alongside SK hynix
   - [japan] Japan's retail sales beat forecasts in October; industrial output unexpectedly contracts
   - [japan] ``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
+  - [japan] BREAKING NEWS: Price moves broadly in line with BOJ outlook since Oct. policy meet: Ueda
   - [japan] AI demand is “extremely strong”, says Bank of Japan governor (Kyodo News)
   - [china] Asian stocks caught between U.S. export controls and China localisation
   - [china] China's PMI economy has shrunk for the second consecutive month Legal Person: Export growth will slow down in 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Governor Signals Possible December Rate Hike
   - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
   - [japan] The natural rate of interest that cannot be measured by investing companies alone - Considering the remarks of
-  - [taiwan] Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity
-  - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
-  - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T05:32:40+00:00",
+      "published_utc": "2026-11-30T05:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
