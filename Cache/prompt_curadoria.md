@@ -7,19 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T01:32:42.612897+00:00
+Última coleta: 2026-11-30T01:42:46.338194+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          953
-  🇹🇼 Taiwan         345
+  🇯🇵 Japão          982
+  🇨🇳 China          955
+  🇹🇼 Taiwan         344
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
+  - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
   - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
+  - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
+  - [china] Operation status of China Purchasing Managers Index in November 2026
   - [china] The central bank's reverse repurchase operation netted 289.5 billion yuan today
+  - [japan] US Congress to hear Nvidia CEO, pay attention to Bank of Japan Governor's remarks in Nagoya What are the stock
   - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan Governor (Kyodo News)
+  - [japan] Additional interest rate hike to be decided in December; Bank of Japan Governor Ueda gives speech in Nagoya (J
+  - [korea] Mirae Asset Securities' high-yield investors bought the most Samsung Electronics shares on the morni..
+  - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
   - [japan] Bank of Japan Governor says interest rate hike will be decided including next meeting (Kyodo News)
   - [japan] Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)
   - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
@@ -49,14 +57,6 @@ Total: 3000 manchetes
   - [china] In China, condominium prices have plummeted to "the price of Chinese cabbage"... Rooms costing 50 million yen 
   - [japan] Consumption tax reduction bill less than two weeks until end of session, debate and talks between ruling and o
   - [japan] In response to food tax cuts, Skylark Chairman talks about the challenges and chances of success in the "ghost
-  - [japan] Ministry of Health, Labor and Welfare considers legal revisions and formulation of guidelines to regulate busi
-  - [china] Nvidia faces congressional scrutiny as Huang returns, China chip questions persist
-  - [japan] Japan's China imports to top $188bn in 2026, led by electronics and autos
-  - [china] Xi’s Politburo Purge Is More Than Political
-  - [china] U.S. to tighten chip export controls if China diversion confirmed, Trump aide says
-  - [china] Suzhou Lieqi Says To Sell 13.75 Mln Shares At 97.53 Yuan Apiece In Shenzhen Listing
-  - [japan] Asahi suspension of publication of analysis article on Prime Minister's press conference
-  - [china] Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T01:32:42+00:00",
+      "published_utc": "2026-11-30T01:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
