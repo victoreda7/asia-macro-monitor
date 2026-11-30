@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T23:37:02.162654+00:00
+Última coleta: 2026-11-30T23:42:42.149014+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
+  🇯🇵 Japão          997
   🇨🇳 China          944
-  🇹🇼 Taiwan         347
-  🇰🇷 Coreia do Sul  715
+  🇹🇼 Taiwan         345
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN OCT JOBLESS RATE FLAT AS JOB CUTS/RETIREMENTS ARE UNCHANGED FROM SEPT; QUITS FOR OTHER WORK UP, MORE PEO
+  - [japan] JAPAN OCT EMPLOYMENT Y/Y RISE AS HIRING INCREASES IN HEALTHCARE/WELFARE, EDUCATION/LEARNING SUPPORT, TRANSPORT
+  - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [japan] JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT
   - [japan] JAPAN OCT S/A UNEMPLOYMENT RATE 2.4% (SEPT 2.4%); MEDIAN FORECAST 2.4% (RANGE: 2.4% TO 2.5%)
   - [japan] Strengthening export controls for NVIDIA AI semiconductors
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
   - [china] NZ Dollar Falls After Chinese PMI Data
   - [china] The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter
-  - [korea] There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..
-  - [japan] BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News
-  - [japan] BOJ's Ueda suggests further rate hikes likely
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T23:37:02+00:00",
+      "published_utc": "2026-11-30T23:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
