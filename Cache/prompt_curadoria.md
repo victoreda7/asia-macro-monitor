@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T00:02:41.180599+00:00
+Última coleta: 2026-11-30T00:12:42.266031+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          977
@@ -17,6 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN OCT RETAIL SALES Y/Y RISE LED BY GAINS IN AUTOS, FOOD/BEVERAGES, DEPARTMENT STORES, FUELS
+  - [japan] Japan Industrial Output Unexpectedly Fell in October
+  - [japan] JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK
+  - [japan] JAPAN OCT INDUSTRIAL OUTPUT: 7 OUT OF 15 INDUSTRIES POST FALL, 7 ARE UP, 1 FLAT
+  - [japan] JAPAN METI FORECAST INDEX: NOV INDUSTRIAL OUTPUT +2.3% M/M (ADJUSTED FOR UPWARD BIAS), DEC-1.1%
   - [japan] JAPAN METI: OCT INDUSTRIAL OUTPUT M/M DROP LED BY PULLBACK IN PRODUCTION MACHINERY, DROP IN AIRCRAFT PARTS
   - [japan] JAPAN OCT RETAIL SALES +3.6% Y/Y (SEPT REVISED TO +2.4% FROM +2.3%); 8TH STRAIGHT RISE; MEDIAN FORECAST +3.0% 
   - [japan] JAPAN OCT RETAIL SALES +1.8% M/M (SEPT REVISED TO -0.6% FROM -0.7%); MEDIAN FORECAST +1.5% (RANGE: -0.3% TO +3
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy
   - [japan] TOTO Rapidly growing in semiconductor business
   - [korea] Bank of Korea raises base interest rate by 3.25%... Third raise this year
-  - [korea] Samsung Electronics plans to unveil first humanoid robot in January - Reuters
-  - [japan] Consumption tax reduction related bill Ruling party seeks cooperation in enacting bill Opposition parties are 
-  - [korea] Samsung Electronics prepares to launch its first humanoid robot
-  - [korea] Samsung Electronics gears up for debut of its first humanoid robot
-  - [japan] Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T00:02:41+00:00",
+      "published_utc": "2026-11-30T00:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
