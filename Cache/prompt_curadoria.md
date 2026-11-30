@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T20:02:44.540251+00:00
+Última coleta: 2026-11-30T20:12:45.068366+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
+  🇯🇵 Japão          993
   🇨🇳 China          944
   🇹🇼 Taiwan         348
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [japan] Ruling party: “Reducing the number of seats and enacting consumption tax reduction” Opposition party: “Pursue 
   - [japan] Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street
   - [japan] Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000
   - [taiwan] TSMC Stocks Climb 4.19% as Foundry Share Hits 75% Before Trump's Arizona Visit
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] "The economy is recovering moderately." Bank of Japan Governor shares his views on the Tokai region's economy.
   - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
   - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
-  - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T20:02:44+00:00",
+      "published_utc": "2026-11-30T20:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
