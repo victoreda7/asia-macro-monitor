@@ -7,24 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T03:02:40.709583+00:00
+Última coleta: 2026-11-30T03:12:43.397261+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          988
-  🇨🇳 China          956
-  🇹🇼 Taiwan         342
-  🇰🇷 Coreia do Sul  714
+  🇯🇵 Japão          987
+  🇨🇳 China          957
+  🇹🇼 Taiwan         340
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [china] China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk
+  - [korea] BOK to serve as vice chair at global central banks network for green financial system
   - [japan] Stock prices rise; buybacks continue mainly in AI/semiconductor-related stocks
+  - [japan] Bank of Japan Governor Ueda will “consider the next interest rate hike, including a meeting to be held next mo
   - [japan] BOJ Governor Signals Possible December Rate Hike
   - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
+  - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
   - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan industrial production unexpectedly eases in Oct; retail sales rise
   - [japan] Japan’s Factory Output Unexpectedly Falls in October
   - [japan] Interest Rate (November 27 2026)
-  - [japan] Japan Industrial Output Sinks 1.6% In October
-  - [japan] Industrial production index for October -1.6% compared to the previous month, the first decline in 2 months
-  - [japan] JAPAN OCT RETAIL SALES Y/Y RISE LED BY GAINS IN AUTOS, FOOD/BEVERAGES, DEPARTMENT STORES, FUELS
-  - [japan] Japan Industrial Output Unexpectedly Fell in October
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T03:02:40+00:00",
+      "published_utc": "2026-11-30T03:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

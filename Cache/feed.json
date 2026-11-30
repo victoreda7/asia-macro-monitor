@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T03:02:40.709583+00:00",
- "collected_at_utc": "2026-11-30T03:02:40.709583+00:00",
+ "generated_at_utc": "2026-11-30T03:12:43.397261+00:00",
+ "collected_at_utc": "2026-11-30T03:12:43.397261+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 988,
-  "china": 956,
-  "taiwan": 342,
-  "korea": 714
+  "japan": 987,
+  "china": 957,
+  "taiwan": 340,
+  "korea": 716
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:51:00+00:00"
+   "newest": "2026-11-30T02:01:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T02:52:59+00:00"
+   "newest": "2026-11-30T03:02:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T02:48:18+00:00"
+   "newest": "2026-11-30T03:00:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T11:58:16+09:00"
+   "newest": "2026-11-30T12:05:57+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 27,
    "error": "",
    "newest": "2026-11-30T02:08:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:12:00+00:00"
+   "newest": "2026-11-30T01:22:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T21:59:43+00:00"
+   "newest": "2026-11-30T01:22:00+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T01:15:00+00:00"
+   "newest": "2026-11-30T00:32:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T03:01:49+00:00"
+   "newest": "2026-11-30T03:11:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:25:15+00:00"
+   "newest": "2026-11-30T02:47:23+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T08:13:00+00:00"
+   "newest": "2026-11-30T03:00:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including the next”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83490",
+   "published_utc": "2026-11-30T03:01:19+00:00",
+   "title_original": "日銀 植田総裁 利上げは“次回含め毎回の会合で適切に判断”",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "57c4d57588f70d93"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk",
@@ -362,6 +379,23 @@
    "id": "afd02002de83d301"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK to serve as vice chair at global central banks network for green financial system",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91aGZPVjdEZkNLUzlEcVNuNHZUYjlDblI3NnM5bk1vNWZ1ckNSLVFaTS00djhtVnA2NW5MWlBEVTR2VkVKcVQyRFdNcjJXX2dDemdPZnZodlpDZw?oc=5",
+   "published_utc": "2026-11-30T03:00:12+00:00",
+   "title_original": "BOK to serve as vice chair at global central banks network for green financial system",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "822f1e130b33db71"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Stock prices rise; buybacks continue mainly in AI/semiconductor-related stocks",
@@ -377,6 +411,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d856f1a005909f2b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda will “consider the next interest rate hike, including a meeting to be held next month” If the rate were to be raised, it would be the first time in three months that it would continue at a rate of once every three months.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2VlRKei1hRlloUnM2dUl2WVB0UmdCMm5uanVQNGRxWW5MQzNJMHVvXzR1bjFUVlZqcHB4UkVsME9NYmgyR0VMODYxTUxqZmFoLWRWdUZEQXhTaHpCemNsWEgtWFRPdTFMeEZvaFNNc2dMZUhhXzlyVjA5bDRpamc?oc=5",
+   "published_utc": "2026-11-30T02:47:23+00:00",
+   "title_original": "日銀・植田総裁 次の利上げについて“来月開く会合含め検討” 仮に利上げすると3か月ぶりで3か月に一度のペースが続くことに",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc1fdd9a10420fb2"
   },
   {
    "source_id": "tradingview_live",
@@ -401,7 +452,7 @@
    "source_name": "NHK 経済",
    "title_en": "167 items with price hikes in December There will be a rush to raise prices next year before the consumption tax cut",
    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83487",
-   "published_utc": "2026-11-30T02:43:23+00:00",
+   "published_utc": "2026-11-30T02:43:00+00:00",
    "title_original": "12月の値上げ167品目 来年は消費税減税前に値上げラッシュも",
    "region": "japan",
    "topics": [
@@ -483,6 +534,23 @@
    "live_wire": true,
    "manual": false,
    "id": "86729752a1a8cbd5"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "North Korea’s Kim to Visit China for Possible Summit With Xi",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVF2TG1RYUM3Q3dvUDN6YjltWHVOcGY0amgxUlJqR1d0S3lUalJIakxxRnZvZTYzMjFxYXRIbjBiUkhzWE1SS3otOTVFVzNmcWNaNkJjWEQyUkFGdWJyVHdyVENPRi1NOTBPRUNnbEhQcVJsSHZwY0lCRzBnUm51eGdQajRkNEF1eThuMmpqTUZDd0N6ZFNtakRNYkVWckxlejZ3ZkJNV2JpV3l6RUFYNDl3?oc=5",
+   "published_utc": "2026-11-30T02:01:00+00:00",
+   "title_original": "North Korea’s Kim to Visit China for Possible Summit With Xi",
+   "region": "korea",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3a03773ba9a20e30"
   },
   {
    "source_id": "tradingview_live",
@@ -751,7 +819,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zSldEWTBwWjItLWdJVnNsSEhFVkFHWnFHdFBQYmxHOTVMRFVRR28yMnBLNlUzQzNmQ3JULWkxai1JYVJFRWtJTVpFSkhYamhsUy1iUHZnYTZXZjJONjExaFE1QVVvMXlwc29WSmVMUDc4aEk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "2026年11月中国采购经理指数运行情况",
    "region": "china",
@@ -762,7 +830,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "01f6180619ad0e9a"
+   "id": "bc878dad82f35759"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -892,7 +960,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-   "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
    "published_utc": "2026-11-30T01:05:00+00:00",
    "title_original": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
    "region": "japan",
@@ -904,7 +972,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "fb7ea44f1a24c9b9"
+   "id": "0dc3545a4dcef82d"
   },
   {
    "source_id": "nhk_politics",
@@ -4035,7 +4103,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-   "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
    "published_utc": "2026-11-27T05:00:00+00:00",
    "title_original": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
    "region": "japan",
@@ -4047,7 +4115,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5066ceb34605b10f"
+   "id": "411b2010d021c418"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4938,7 +5006,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -4950,7 +5018,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6345,6 +6413,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8b22563cd238303e"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China hits back at Donald Trump’s tariff threat",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXdLemg3R0M0SkVKVUhMZHdsQmN0X2t0Tk9lYWY4RzFuYzhWUFFxVHQ0WUxkMDhnQTB4dEhoZDJvQ0gzUmhmelROQmRlS2kxdUpXTkI0TkxFM0pVMElQWlE4RmY2UE1UZjQyLUNtdmVJT3k5OE1xOXJvaURWU1hjZmN5anY?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "China hits back at Donald Trump’s tariff threat",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5878135afccd1f90"
   },
   {
    "source_id": "gn_asia_ft",
@@ -8124,7 +8209,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
-   "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
+   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
    "published_utc": "2026-11-26T01:00:00+00:00",
    "title_original": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
    "region": "japan",
@@ -8136,7 +8221,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "40bf05921ee51b03"
+   "id": "a2c3a89a2c7a7d4e"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -9904,7 +9989,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx",
    "published_utc": "2026-11-25T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -9915,7 +10000,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9732b58acdfad186"
+   "id": "cd9d29a025619143"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -10248,7 +10333,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-11-25T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -10259,7 +10344,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9774b75f82219d2f"
+   "id": "549870a4319d8a4a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10821,7 +10906,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 20)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
    "published_utc": "2026-11-25T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 20)",
    "region": "japan",
@@ -10832,7 +10917,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "b60553de54255b1d"
+   "id": "be444052708be6fb"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -10960,7 +11045,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
-   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
    "region": "japan",
@@ -10971,13 +11056,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7938c77a2dbbd364"
+   "id": "b4f8915b3b052508"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Oct.)",
    "region": "japan",
@@ -10988,7 +11073,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a678b389c279217"
+   "id": "64a6caaf258be850"
   },
   {
    "source_id": "gn_kr_bok",
@@ -21264,7 +21349,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Developments in Real Exports and Real Imports",
-   "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
    "published_utc": "2026-11-19T07:00:00+00:00",
    "title_original": "Developments in Real Exports and Real Imports",
    "region": "japan",
@@ -21275,7 +21360,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ef504da8e8250954"
+   "id": "660ca9ffa7c57e97"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -28022,7 +28107,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
-   "url": "https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+   "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
    "published_utc": "2026-11-16T08:00:00+00:00",
    "title_original": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
    "region": "japan",
@@ -28033,13 +28118,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f94245510b4dba95"
+   "id": "be0c8fcd9beaaa1d"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-11-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Oct.)",
    "region": "japan",
@@ -28051,7 +28136,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "833565277eabd29f"
+   "id": "7ddd02cc4a182e90"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -28934,7 +29019,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Speech by Board Member TAKATA at a Meeting Held by the Tokushima Association of Corporate Executives (Economic Activity, Prices, and Monetary Policy in Japan: Japan's Money and Capital Market Transformation -- Will a Paradigm Shift Occur?)",
-   "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261116a.htm",
+   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261116a.htm",
    "published_utc": "2026-11-16T04:00:00+00:00",
    "title_original": "Speech by Board Member TAKATA at a Meeting Held by the Tokushima Association of Corporate Executives (Economic Activity, Prices, and Monetary Policy in Japan: Japan's Money and Capital Market Transformation -- Will a Paradigm Shift Occur?)",
    "region": "japan",
@@ -28946,7 +29031,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c66a95eb27f6a324"
+   "id": "a56940549e597549"
   },
   {
    "source_id": "mof_jp",
@@ -36278,7 +36363,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 10)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
    "published_utc": "2026-11-12T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 10)",
    "region": "japan",
@@ -36289,7 +36374,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "67475814a75bd2f2"
+   "id": "05d53d3dae6e17f5"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -36471,7 +36556,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Corporate Goods Price Index (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
    "published_utc": "2026-11-11T23:50:00+00:00",
    "title_original": "Corporate Goods Price Index (Oct.)",
    "region": "japan",
@@ -36482,7 +36567,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "cd19d2c2b8bf1f43"
+   "id": "727f16863a398e46"
   },
   {
    "source_id": "gn_tw_cna",
@@ -41689,7 +41774,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
    "published_utc": "2026-11-09T23:50:00+00:00",
    "title_original": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
    "region": "japan",
@@ -41701,7 +41786,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8259da92dda213cf"
+   "id": "d990de56b0817522"
   },
   {
    "source_id": "mof_jp",
@@ -43618,7 +43703,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Consumption Activity Index",
-   "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
    "published_utc": "2026-11-09T05:00:00+00:00",
    "title_original": "Consumption Activity Index",
    "region": "japan",
@@ -43629,7 +43714,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d3d9f294ad8ba496"
+   "id": "59b2bbbcbbf50853"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -44471,7 +44556,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Monetary Base and the Bank of Japan's Transactions (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2610.pdf",
    "published_utc": "2026-11-08T23:50:00+00:00",
    "title_original": "Monetary Base and the Bank of Japan's Transactions (Oct.)",
    "region": "japan",
@@ -44482,13 +44567,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "30f65a03c933b773"
+   "id": "d7648d7bcff2bcaa"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan's Transactions with the Government (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2610.pdf",
    "published_utc": "2026-11-08T23:50:00+00:00",
    "title_original": "Bank of Japan's Transactions with the Government (Oct.)",
    "region": "japan",
@@ -44499,13 +44584,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "58c221fd196658f3"
+   "id": "9efe741140705f65"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Market Operations by the Bank of Japan (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2610.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2610.xlsx",
    "published_utc": "2026-11-08T23:50:00+00:00",
    "title_original": "Market Operations by the Bank of Japan (Oct.)",
    "region": "japan",
@@ -44516,7 +44601,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9e2bd851096a702a"
+   "id": "e729a23ae4993c19"
   },
   {
    "source_id": "nhk_politics",
@@ -46958,7 +47043,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(IMES Newsletter) 2026 BoC - Philadelphia Fed - BOJ Joint Workshop",
-   "url": "https://www.boj.or.jp/en/about/release_2026/rel261106b.htm",
+   "url": "http://www.boj.or.jp/en/about/release_2026/rel261106b.htm",
    "published_utc": "2026-11-06T07:00:00+00:00",
    "title_original": "(IMES Newsletter) 2026 BoC - Philadelphia Fed - BOJ Joint Workshop",
    "region": "japan",
@@ -46969,7 +47054,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "31b3e56ac07ab223"
+   "id": "62fe781de204cccb"
   },
   {
    "source_id": "tradingview_live",
@@ -51064,7 +51149,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances (Projections for Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2611.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2611.xlsx",
    "published_utc": "2026-11-04T23:50:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances (Projections for Nov.)",
    "region": "japan",
@@ -51075,13 +51160,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "cb62f7ab250d4948"
+   "id": "1b487375699f9d3e"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Minutes of the Monetary Policy Meeting on September 17 and 18, 2026",
-   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf",
    "published_utc": "2026-11-04T23:50:00+00:00",
    "title_original": "Minutes of the Monetary Policy Meeting on September 17 and 18, 2026",
    "region": "japan",
@@ -51093,7 +51178,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "277173dfa2870611"
+   "id": "021d1486f35c2f1b"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51794,95 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a6124ef11d16de92"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "``We should enter into a full-fledged discussion about the future image'' of the former Bank of Japan Kanazawa branch site. Advance utilization of ``cafes, art, and music events'' is the focus of Kanazawa town revitalization (MRO Hokuriku Broadcasting)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4ZTc4eG9wV2xoMXp5RklTZTN1cFVXMUtNSFoyTEFfamh5cThsLUZLNVVUdTlycF82TUpFV1RwLVpQTUFWZW1kYTJ5T0c5dWROcFZwemt2RnNwTXp4QlJ5VGdFZXlKXzY3ZHpoNGFTQ3ZhbUExRXJDdEpNQXlLYm8?oc=5",
-   "published_utc": "2026-11-04T09:44:14+00:00",
-   "title_original": "「将来像の本格議論に入るべき」日銀金沢支店の跡地問題 先行利活用は「カフェやアート、音楽イベント」金沢まちなか再生の焦点（MRO北陸放送）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d54f02f544428138"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Mediatek Shahriari to strengthen collaboration with key supply chain partners including TSMC",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N42P022:0-mediatek-shahriari-to-strengthen-collaboration-with-key-supply-chain-partners-including-tsmc/",
-   "published_utc": "2026-11-04T09:43:10+00:00",
-   "title_original": "Mediatek Shahriari to strengthen collaboration with key supply chain partners including TSMC",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eff624bea1a858c6"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Exporters sell foreign exchange and foreign capital remittances compete, the New Taiwan dollar closes down 6.1 cents",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxc3JxemR2Wk9uVUxOOXdTVDVCWWRIeVNqYWxGR2l3Z0lPOHFvNk82M0l4dTV4Q2doQmdlZXVSME5qbDcwdmJpMlVFYzRBYmYxZ0QyVHY5N3F3NEI4MEE?oc=5",
-   "published_utc": "2026-11-04T09:42:00+00:00",
-   "title_original": "出口商拋匯、外資匯出交鋒 新台幣收貶6.1分",
-   "region": "taiwan",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "87fcedcc70a8b9e8"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Department stores announce lucky bags in anticipation of rising prices and consumption tax cuts",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261104de70488",
-   "published_utc": "2026-11-04T09:31:00+00:00",
-   "title_original": "デパート各社福袋発表 物価高や消費税減税見据えた福袋も",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ae35edd49228f20c"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Bank of Japan's December interest rate hike is judged to be in flux ~ Between \"reports\" and \"analysis\" ~ (TBS CROSS DIG with Bloomberg)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Uk1KTVdfbXdYOUNTeTdadWd2R29fU3FUVkpoaTZ3VUZ2ZUtTaEZvRHBXWGV3dTNnNFF4cV93RVMyaFFlMldXMThCVnZpemtjVDk2TTc3UlFDQ3dtMTFpRGlGU2lpbVAybWd3WkQ0TjdGNFhCTjdxaEl6MGlpRGs?oc=5",
-   "published_utc": "2026-11-04T09:30:34+00:00",
-   "title_original": "日銀の12月利上げは流動的と判断 〜「報道」と「分析」のあいだ〜（TBS CROSS DIG with Bloomberg）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "207b47244b9efe48"
   },
   {
    "source_id": "manual_ia",
