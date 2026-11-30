@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-11-30T01:42:46.338194+00:00",
- "collected_at_utc": "2026-11-30T01:42:46.338194+00:00",
+ "generated_at_utc": "2026-11-30T01:52:41.303954+00:00",
+ "collected_at_utc": "2026-11-30T01:52:41.303954+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 344,
   "korea": 719
  },
- "elapsed_s": 32.3,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:00:00+00:00"
+   "newest": "2026-11-27T19:30:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-11-30T01:30:17+00:00"
+   "newest": "2026-11-30T01:49:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T01:30:17+00:00"
+   "newest": "2026-11-30T01:48:53+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T00:28:57+00:00"
+   "newest": "2026-11-30T01:50:40+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 23,
+   "count": 30,
    "error": "",
    "newest": "2026-11-30T01:28:44+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T17:39:00+00:00"
+   "newest": "2026-11-29T21:59:43+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T08:13:00+00:00"
+   "newest": "2026-11-28T00:44:08+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Industrial output, retail sales, facility investment fall in October triple whammy",
+   "url": "https://www.koreaherald.com/article/10953657",
+   "published_utc": "2026-11-30T01:50:40+00:00",
+   "title_original": "Industrial output, retail sales, facility investment fall in October triple whammy",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "04cf31e71ea31af2"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says",
+   "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
+   "published_utc": "2026-11-30T01:48:53+00:00",
+   "title_original": "BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a4f0f0c39f1f5476"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Greetings from Bank of Japan Governor Ueda (Jiji Press)",
@@ -379,23 +413,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c6d961ceb525bfde"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says",
-   "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
-   "published_utc": "2026-11-30T01:30:17+00:00",
-   "title_original": "BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a4f0f0c39f1f5476"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -606,23 +623,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f9ae0164017f6c54"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan October factory output falls 1.6% month-on-month",
-   "url": "https://www.investing.com/news/economic-indicators/japan-october-factory-output-falls-16-monthonmonth-5054784",
-   "published_utc": "2026-11-30T00:48:38+00:00",
-   "title_original": "Japan October factory output falls 1.6% month-on-month",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4cfbd72f8e6a067f"
   },
   {
    "source_id": "mof_jp",
@@ -895,6 +895,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a838898a34f84128"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan October factory output falls 1.6% month-on-month",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44I089:0-japan-october-factory-output-falls-1-6-month-on-month/",
+   "published_utc": "2026-11-29T23:50:17+00:00",
+   "title_original": "Japan October factory output falls 1.6% month-on-month",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8d5f36b7cc4df2ee"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1677,7 +1694,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS19udXlyTVdkbWZiOXVPYUZZUmI3VUZod1VUeUVyOXBTZFE4dEdoQTk4ZHFmOFZaMkNnZS0tRThnWUxpN1FxUG81WjZtbVRtWDJUZWZHcTlMbHQxMGozUkRQRTJ6aU1uRGVVU1hXSFFjUy1WR0ljYk1KaDZtVUREN2N4RkhDeVVtUnJZNjN2al92QnVKQjQzV2UxX01EcjFMaWx0NkxzN3ZxRU9KY3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjNGU0w5QzNDM3I2SFhoWUxYMXlDVExQUmVYY2RqdTVocllhYXFITm1WTXRjZXI4VTh6STAwMlhkWjVqbjFRdkthUGd5X2Q3ZFpZVGpwTTZ0a25RRDliZ1hOU1puTlRMcjBQNTNGdHN6cEo0ejVrTDVGWHhkTWpuUTgxeW9sZlZEVDM5ekh5MXc0RUVfYS1aV0g0WE81R3h4OGtaR1JSTGtFTzJv?oc=5",
    "published_utc": "2026-11-28T07:20:01+00:00",
    "title_original": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
    "region": "taiwan",
@@ -1689,7 +1706,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "406e122ecc8eabb0"
+   "id": "8cbe5356ca3fb83f"
   },
   {
    "source_id": "tradingview_live",
@@ -3112,10 +3129,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
+   "source_name": "新浪财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
+   "published_utc": "2026-11-27T08:38:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -3126,7 +3143,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3a319a2095d3cf0a"
+   "id": "71b59b20eaca38ba"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7258,6 +7275,24 @@
    "id": "d5acf86df457943f"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launched a 571.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUpvTmtteERfVnBxT3hYRmdrMXpqUDB4T1JhQXd1Y2I4TkVrRF9YQjlRX0dOd3ZqODkxdU84VHBVcGdCcnJ2Z1diZWk0U2FfcDQ3aFI3bzNsM195U0NlMUVQbC1qbHpXWndUOVJTYnN0Z2FOelh6MjBsZkRHLXBGbVJPWGVmQXp1R1RvT1AzWQ?oc=5",
+   "published_utc": "2026-11-26T02:23:50+00:00",
+   "title_original": "央行今日开展5715亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a1fa4b58b07e746"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "톱데일리",
    "title_en": "The Bank of Korea raises the base interest rate by 3.25% per year... Next year’s growth rate increased significantly by 4.1%",
@@ -7556,24 +7591,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2364739c6fc11d6b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 571.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84STU1ek1iV0Y3SF9Rb0J5YkwtamZMTndsNDhNSG9GZXNld3VOM09mODFuS1lIblRwdnppNDZvN1BNdmEzVURsZ1pyQkpZUl9RNzhRemRUUkNfdE1FeEsyMkF3?oc=5",
-   "published_utc": "2026-11-26T01:26:27+00:00",
-   "title_original": "央行今日开展5715亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "717acaf5c31ed336"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51862,23 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1c52ef8b8a8420a7"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Food Week Korea opens in Seoul with focus on exports, food technology",
-   "url": "https://www.koreaherald.com/article/10926006",
-   "published_utc": "2026-11-04T08:03:05+00:00",
-   "title_original": "Food Week Korea opens in Seoul with focus on exports, food technology",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7feb95eb90043f93"
   },
   {
    "source_id": "manual_ia",
