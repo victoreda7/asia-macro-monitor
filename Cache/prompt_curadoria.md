@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T15:52:48.344065+00:00
+Última coleta: 2026-11-30T16:02:42.982388+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
   🇨🇳 China          944
-  🇹🇼 Taiwan         347
-  🇰🇷 Coreia do Sul  715
+  🇹🇼 Taiwan         346
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [korea] Why did Micron, SK Hynix and SanDisk shares rise on Monday?
+  - [korea] Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?
   - [china] Nvidia Faces Fresh Scrutiny Over China Chip Sales
   - [korea] TLH, Advocates & Solicitors Advises Government of Andhra Pradesh on Kia India’s Second Manufacturing Facility
   - [china] Nvidia Faces Fresh China Chip Scrutiny as Gigabyte Traces Servers to Malaysia
@@ -25,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction 
   - [korea] SK hynix shares skyrocket, what you need to know
   - [japan] Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward t
+  - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [japan] Floating mortgage interest rates raised by two banks
   - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
   - [china] NZ Dollar Falls After Chinese PMI Data
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Rate-Rise Expectations Could Support Yen — Market Talk
   - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
   - [china] Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia
-  - [korea] REG - Samsung Electronics Samsung Elec - SMSD - 2026 3Q Interim Business Report
-  - [china] The central bank invested a net 289.5 billion yuan at the end of the month, and the seven-day funding rate ros
-  - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T15:52:48+00:00",
+      "published_utc": "2026-11-30T16:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
