@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-30T02:44:53.482621+00:00",
- "collected_at_utc": "2026-11-30T02:44:53.482621+00:00",
+ "generated_at_utc": "2026-11-30T02:52:42.121761+00:00",
+ "collected_at_utc": "2026-11-30T02:52:42.121761+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,16 +11,8 @@
   "taiwan": 343,
   "korea": 714
  },
- "elapsed_s": 157.0,
+ "elapsed_s": 29.3,
  "sources": [
-  {
-   "source_id": "mof_jp",
-   "name": "MOF Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (HTTP 503) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -59,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:16:22+00:00"
+   "newest": "2026-11-30T02:37:30+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -155,7 +147,15 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:06:00+00:00"
+   "newest": "2026-11-30T01:58:29+00:00"
+  },
+  {
+   "source_id": "mof_jp",
+   "name": "MOF Japan",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-11-30T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T09:14:00+09:00"
+   "newest": "2026-11-30T11:43:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
    "newest": "2026-11-30T02:08:00+00:00"
   },
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:58:40+00:00"
+   "newest": "2026-11-30T02:25:15+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-11-30T11:33:00+09:00"
+   "newest": "2026-11-30T11:50:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:47:19+00:00"
+   "newest": "2026-11-30T02:35:07+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,10 +342,26 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "mof_jp": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "167 items with price hikes in December There will be a rush to raise prices next year before the consumption tax cut",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83487",
+   "published_utc": "2026-11-30T02:43:23+00:00",
+   "title_original": "12月の値上げ167品目 来年は消費税減税前に値上げラッシュも",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c66903ea5dc93799"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -468,6 +484,23 @@
    "live_wire": false,
    "manual": false,
    "id": "71cbe1d922425aa4"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
+   "published_utc": "2026-11-30T01:58:29+00:00",
+   "title_original": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a985fb8112c4ef13"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -608,23 +641,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6eb490496b09d48c"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
-   "published_utc": "2026-11-30T01:39:00+00:00",
-   "title_original": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a985fb8112c4ef13"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4888,7 +4904,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -4900,7 +4916,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6195,8 +6211,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -6209,7 +6225,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "984f302a111a267b"
+   "id": "2f3e69c4a17301be"
   },
   {
    "source_id": "gn_kr_ked",
@@ -51869,23 +51885,6 @@
    "live_wire": false,
    "manual": false,
    "id": "abdc3e7528db29e9"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "New valuation method for unlisted company stocks “Ruling party tax investigation committee” Finance Minister Katayama",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261104de70412",
-   "published_utc": "2026-11-04T09:21:00+00:00",
-   "title_original": "非上場企業株式の新評価方式“与党の税制調査会で”片山財務相",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d7675402508c3911"
   },
   {
    "source_id": "manual_ia",

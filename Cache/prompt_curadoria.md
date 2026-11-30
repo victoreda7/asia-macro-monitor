@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T02:44:53.482621+00:00
+Última coleta: 2026-11-30T02:52:42.121761+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
   - [japan] BOJ Governor Signals Possible December Rate Hike
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
+  - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
   - [japan] Bank of Japan rate hike to be decided in December, Governor Ueda wary of rising prices (Kyodo News)
   - [korea] SK Hynix targets TSMC 3nm talent for customized HBM expansion
   - [korea] Industrial output, retail sales, facility investment fall in October triple whammy
@@ -32,7 +34,6 @@ Total: 3000 manchetes
   - [china] The central bank conducted a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate 
   - [china] On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate o
-  - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
   - [china] Central Bank: Launching 1.0835 billion yuan overnight reverse repurchase operation on November 30
   - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Industrial Output Unexpectedly Fell in October
   - [japan] JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK
   - [japan] JAPAN OCT INDUSTRIAL OUTPUT: 7 OUT OF 15 INDUSTRIES POST FALL, 7 ARE UP, 1 FLAT
-  - [japan] JAPAN METI FORECAST INDEX: NOV INDUSTRIAL OUTPUT +2.3% M/M (ADJUSTED FOR UPWARD BIAS), DEC-1.1%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T02:44:53+00:00",
+      "published_utc": "2026-11-30T02:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
