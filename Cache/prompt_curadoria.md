@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T10:42:50.207368+00:00
+Última coleta: 2026-11-30T10:52:50.906283+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -24,7 +24,7 @@ Total: 3000 manchetes
   - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
   - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
-  - [japan] 【追加利上げはいつ？】日銀・植田総裁が名古屋で講演「来月の会合を含め適切に判断」為替動向も注視（テレビ愛知）
+  - [japan] [When will there be an additional interest rate hike? ] Bank of Japan Governor Ueda gives speech in Nagoya, ``
   - [japan] Bank of Japan Governor says to raise interest rates “appropriate decisions will be made at every meeting inclu
   - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
   - [taiwan] Hekujin talks about merger, if there is a suitable partner, it does not rule out the possibility of Taiwan cen
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T10:42:50+00:00",
+      "published_utc": "2026-11-30T10:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
