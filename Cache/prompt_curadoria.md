@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T10:28:11.990987+00:00
+Última coleta: 2026-11-30T10:32:51.711012+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
   - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
   - [japan] Premium yellowtail fetches 3 million yen in Japan auction
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Stock price rose by more than 1,300 yen, recovered to the 60,000 yen level, bought orders for AI and semicondu
   - [japan] Japan Housing Starts Fall More Than Expected In October
   - [japan] USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen
-  - [china] China continues anti-dumping duties on polyphenylene sulfide imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T10:28:12+00:00",
+      "published_utc": "2026-11-30T10:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
