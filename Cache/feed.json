@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T11:02:43.925169+00:00",
- "collected_at_utc": "2026-11-30T11:02:43.925169+00:00",
+ "generated_at_utc": "2026-11-30T11:13:00.712937+00:00",
+ "collected_at_utc": "2026-11-30T11:13:00.712937+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 997,
-  "china": 946,
-  "taiwan": 344,
+  "japan": 995,
+  "china": 947,
+  "taiwan": 345,
   "korea": 713
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 47.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:58:00+00:00"
+   "newest": "2026-11-30T08:46:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T10:58:42+00:00"
+   "newest": "2026-11-30T11:09:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:53:23+00:00"
+   "newest": "2026-11-30T10:26:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:30:43+00:00"
+   "newest": "2026-11-30T06:53:46+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T08:44:37+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:20:48+00:00"
+   "newest": "2026-11-30T09:42:34+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T10:52:04+00:00"
+   "newest": "2026-11-30T11:11:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:49:58+00:00"
+   "newest": "2026-11-30T10:51:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B0PC:0-hubei-heyuan-gas-plans-to-invest-about-530-million-yuan-in-project/",
+   "published_utc": "2026-11-30T11:04:49+00:00",
+   "title_original": "Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1871a06602df9fb2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter",
+   "url": "https://www.tradingview.com/news/DJN_DN20261130001929:0-the-10-point-xi-jinping-s-tightening-grip-immobilizes-china-s-government-wsj-newsletter/",
+   "published_utc": "2026-11-30T10:54:00+00:00",
+   "title_original": "The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6f3bd36a7f796415"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The New Taiwan dollar depreciated by 4.68 cents in November. Central Bank: The depreciation is not due to the interest rate differential between Taiwan and the United States | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xNjJodjhlNzVxOWtXSnlmbzI3UVVEVHVSclF1bndKeUJSOWotOEtCTlFWajI2d0k1NGxNSVoyZzVjVVV5d3ZFSGktX01jeVVhcWxheFZ3cjNIMzdiSVE?oc=5",
+   "published_utc": "2026-11-30T10:51:00+00:00",
+   "title_original": "新台幣11月累計重貶4.68角央行：貶值非台美利差因素| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e32659349cfd5ee8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -898,7 +950,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy interest rate (Me-Tele (Nagoya TV))",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnZuUWRINVVZR3lMMm1DM24zSTBwa3UwNzBlNGFGNmVEVHlqa2Z2V2VGanc3Y1o1SXZlRU94VTVZN1ZiMGZUdU4xUkkxcFRYbGE3ZHVMdEwzMlJKZkhDZHZnTFRnczR6V0MtU2w0UnhDN0NjeGJsZTYzbHVOZWl2aXg3bEdrOEhDaWU1OUVn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zSGlJRVRCZll6LXFfMm5lbTEzdnBlcHEtQ0VucjhsdHRMRUdQZXBDakVhaGVMQXh1YkZSSDlkbC1HaVBsWm05bmlsQXFnbEo3SHJGNzFEcFhjaEJWYVNxb0wwU3hGc3pOSjFhOEpFRVlpWkhGWTM5VmpJQlktMlE?oc=5",
    "published_utc": "2026-11-30T07:58:01+00:00",
    "title_original": "日銀の植田和男総裁が名古屋で講演 政策金利を引き上げる考えを改めて示す （メ〜テレ（名古屋テレビ））",
    "region": "japan",
@@ -909,7 +961,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "02841da930200ea7"
+   "id": "3a7e0808dfb96ee1"
   },
   {
    "source_id": "focus_taiwan",
@@ -1545,7 +1597,7 @@
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Price moves broadly in line with BOJ outlook since Oct. policy meet: Ueda",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXbDU5MExKSHJoaUNRUTN4MmtkQUR1cmkxb0V6SGxBQ3h1OGthX1JkcTFuSWNTSmE4b2VlbjdZTWdGd253Zk51aGphNnY1VHlGNlZxbmd4UndoZw?oc=5",
-   "published_utc": "2026-11-30T05:02:51+00:00",
+   "published_utc": "2026-11-30T05:02:00+00:00",
    "title_original": "BREAKING NEWS: Price moves broadly in line with BOJ outlook since Oct. policy meet: Ueda",
    "region": "japan",
    "topics": [
@@ -2029,23 +2081,6 @@
    "id": "a0b5a1787610b01d"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261129001240:0-china-s-november-pmis-suggest-fiscal-support-feeding-through-to-construction-market-talk/",
-   "published_utc": "2026-11-30T03:01:00+00:00",
-   "title_original": "China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "afd02002de83d301"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "BOK to serve as vice chair at global central banks network for green financial system",
@@ -2078,24 +2113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cc1fdd9a10420fb2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Governor Signals Possible December Rate Hike",
-   "url": "https://www.tradingview.com/news/DJN_DN20261129001218:0-boj-governor-signals-possible-december-rate-hike/",
-   "published_utc": "2026-11-30T02:44:00+00:00",
-   "title_original": "BOJ Governor Signals Possible December Rate Hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e74ebe5d3d6566fe"
   },
   {
    "source_id": "nhk_economy",
@@ -5115,10 +5132,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -5129,7 +5146,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6608,7 +6625,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -6620,7 +6637,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12018,9 +12035,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -12031,7 +12048,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc4e3c79bdd88fd4"
+   "id": "19065630a5fa48ac"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51853,23 +51870,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7b0244264a3302e7"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan’s large-cap exporters: Will the U.S. midterm sweep bring tariff relief?",
-   "url": "https://www.investing.com/news/stock-market-news/japans-largecap-exporters-will-the-us-midterm-sweep-bring-tariff-relief-93CH-5002135",
-   "published_utc": "2026-11-05T03:59:06+00:00",
-   "title_original": "Japan’s large-cap exporters: Will the U.S. midterm sweep bring tariff relief?",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dabb75a09d44a7c1"
   },
   {
    "source_id": "manual_ia",

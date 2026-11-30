@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T11:02:43.925169+00:00
+Última coleta: 2026-11-30T11:13:00.712937+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          946
-  🇹🇼 Taiwan         344
+  🇯🇵 Japão          995
+  🇨🇳 China          947
+  🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [china] Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project
+  - [china] The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter
+  - [taiwan] The New Taiwan dollar depreciated by 4.68 cents in November. Central Bank: The depreciation is not due to the 
   - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
   - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan chief Ueda says stock slump won't deter rate hikes
   - [china] Commentary: AI’s Weak Link Is Infrastructure, Not Chips
   - [korea] South Korea's Export Growth Likely Picked Up in November, Poll Shows — Market Talk
-  - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
-  - [japan] JGB yields rise after BOJ chief signals December rate hike
-  - [japan] Stock price rose by more than 1,300 yen, recovered to the 60,000 yen level, bought orders for AI and semicondu
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T11:02:44+00:00",
+      "published_utc": "2026-11-30T11:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
