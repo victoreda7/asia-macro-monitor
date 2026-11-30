@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T00:52:42.014461+00:00
+Última coleta: 2026-11-30T01:02:49.666881+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
+  🇯🇵 Japão          980
   🇨🇳 China          955
-  🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  722
+  🇹🇼 Taiwan         345
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
+  - [japan] Japan October factory output falls 1.6% month-on-month
   - [japan] Interest Rate (November 27 2026)
   - [japan] Japan Industrial Output Sinks 1.6% In October
   - [japan] Industrial production index for October -1.6% compared to the previous month, the first decline in 2 months
@@ -33,7 +35,6 @@ Total: 3000 manchetes
   - [japan] JAPAN OCT INDUSTRIAL OUTPUT -1.6% M/M (SEPT REVISED TO +2.0% FROM +2.2%); 1ST DROP IN 2 MONTHS; MEDIAN FORECAS
   - [japan] Japan Oct Inventory-Shipments Ratio -3.1% on Month
   - [japan] Japan Oct Shipments +0.3% on Month
-  - [japan] Japan October factory output falls 1.6% month-on-month
   - [china] China's central bank reverse repurchase and..._7x24 news_Sina Finance
   - [taiwan] Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause
   - [japan] “Beware of Bank of Japan Governor Ueda’s remarks” Today’s Bonds by Cow and Bear (Morning) November 30, 2026 (H
@@ -52,11 +53,10 @@ Total: 3000 manchetes
   - [china] Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech
   - [china] Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics
   - [taiwan] Business groups urge post-election unity, energy policy shift
+  - [taiwan] 2026 ELECTIONS Business groups urge post-election unity, energy policy shift
   - [korea] Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report
   - [china] Hubei Zhenhua Chemical Says To Repurchase Shares For Up To 200 Mln Yuan
   - [japan] With the Republican Party's crushing defeat and the "consumer revolt" against tariffs, the Democratic Party re
-  - [korea] Even if the government's reform plan to ease the comprehensive real estate tax passes the National A..
-  - [korea] The Export-Import Bank of Korea announced on the 29th that it will provide 700 billion won worth of
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T00:52:42+00:00",
+      "published_utc": "2026-11-30T01:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
