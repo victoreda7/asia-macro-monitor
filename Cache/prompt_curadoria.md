@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T01:02:49.666881+00:00
+Última coleta: 2026-11-30T01:12:41.656393+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          955
+  🇯🇵 Japão          982
+  🇨🇳 China          954
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  720
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)
   - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
+  - [japan] Japan industrial production unexpectedly eases in Oct; retail sales rise
   - [japan] Japan October factory output falls 1.6% month-on-month
   - [japan] Interest Rate (November 27 2026)
   - [japan] Japan Industrial Output Sinks 1.6% In October
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Business groups urge post-election unity, energy policy shift
   - [taiwan] 2026 ELECTIONS Business groups urge post-election unity, energy policy shift
   - [korea] Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report
-  - [china] Hubei Zhenhua Chemical Says To Repurchase Shares For Up To 200 Mln Yuan
-  - [japan] With the Republican Party's crushing defeat and the "consumer revolt" against tariffs, the Democratic Party re
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T01:02:49+00:00",
+      "published_utc": "2026-11-30T01:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
