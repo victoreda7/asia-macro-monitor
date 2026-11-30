@@ -7,17 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-29T23:52:41.761323+00:00
+Última coleta: 2026-11-30T00:02:41.180599+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
-  🇨🇳 China          959
-  🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  724
+  🇯🇵 Japão          977
+  🇨🇳 China          955
+  🇹🇼 Taiwan         345
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN METI: OCT INDUSTRIAL OUTPUT M/M DROP LED BY PULLBACK IN PRODUCTION MACHINERY, DROP IN AIRCRAFT PARTS
+  - [japan] JAPAN OCT RETAIL SALES +3.6% Y/Y (SEPT REVISED TO +2.4% FROM +2.3%); 8TH STRAIGHT RISE; MEDIAN FORECAST +3.0% 
+  - [japan] JAPAN OCT RETAIL SALES +1.8% M/M (SEPT REVISED TO -0.6% FROM -0.7%); MEDIAN FORECAST +1.5% (RANGE: -0.3% TO +3
+  - [japan] JAPAN METI KEEPS VIEW: INDUSTRIAL OUTPUT TAKING ONE STEP FORWARD AND ONE STEP BACK
+  - [japan] JAPAN OCT INDUSTRIAL OUTPUT -1.1% Y/Y (SEPT REVISED TO +1.7% FROM +1.9%), 1ST FALL IN 5 MONTHS; MEDIAN FORECAS
+  - [japan] JAPAN OCT INDUSTRIAL OUTPUT -1.6% M/M (SEPT REVISED TO +2.0% FROM +2.2%); 1ST DROP IN 2 MONTHS; MEDIAN FORECAS
   - [japan] Japan Oct Inventory-Shipments Ratio -3.1% on Month
+  - [japan] Japan Oct Shipments +0.3% on Month
   - [japan] Japan October factory output falls 1.6% month-on-month
   - [china] China's central bank reverse repurchase and..._7x24 news_Sina Finance
   - [taiwan] Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics prepares to launch its first humanoid robot
   - [korea] Samsung Electronics gears up for debut of its first humanoid robot
   - [japan] Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch
-  - [japan] Semiconductor design firm Arm's licensing revenue has increased by 50%; AI demand is "not slowing down at all"
-  - [japan] Bank of Japan Warns Stablecoins Could Fragment Global Money
-  - [japan] [Serious Battle] Open AI vs. Apple, litigation battle over illegal use of confidential information and employm
-  - [korea] Hyundai E&C offers 10-year rental housing in Uijeongbu
-  - [japan] ``Population doesn't lie'', so we can survive by ``converting real estate into a trading company'' instead of 
-  - [japan] The Bank of Japan meeting will be held from December 17th to 18th, and due to the previous interest rate hike,
-  - [china] Although he received a great response by revealing the ``47 million unemployed'' who had disappeared from Chin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-29T23:52:41+00:00",
+      "published_utc": "2026-11-30T00:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
