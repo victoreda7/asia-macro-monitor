@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T11:13:00.712937+00:00
+Última coleta: 2026-11-30T11:22:42.428561+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          947
+  🇯🇵 Japão          996
+  🇨🇳 China          946
   🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  713
 
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
   - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
+  - [japan] USD JPY | US Dollar to Yen Live Rate
   - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
   - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Gigabyte says it followed export rules after Shanghai server report
   - [japan] Bank of Japan chief Ueda says stock slump won't deter rate hikes
   - [china] Commentary: AI’s Weak Link Is Infrastructure, Not Chips
-  - [korea] South Korea's Export Growth Likely Picked Up in November, Poll Shows — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T11:13:00+00:00",
+      "published_utc": "2026-11-30T11:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
