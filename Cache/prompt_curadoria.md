@@ -7,18 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T01:52:41.303954+00:00
+Última coleta: 2026-11-30T02:02:53.605633+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          955
-  🇹🇼 Taiwan         344
-  🇰🇷 Coreia do Sul  719
+  🇯🇵 Japão          983
+  🇨🇳 China          958
+  🇹🇼 Taiwan         343
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [korea] Industrial output, retail sales, facility investment fall in October triple whammy
   - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
+  - [japan] Japan's 10-year bond yield jumps as BOJ chief signals December rate hike
+  - [china] The central bank conducted a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate 
+  - [japan] BOJ chief signals strong chance of December rate hike
+  - [china] On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.
+  - [china] The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate o
+  - [china] Central Bank: Launching 1.0835 billion yuan overnight reverse repurchase operation on November 30
   - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
   - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
@@ -49,14 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN OCT INDUSTRIAL OUTPUT -1.6% M/M (SEPT REVISED TO +2.0% FROM +2.2%); 1ST DROP IN 2 MONTHS; MEDIAN FORECAS
   - [japan] Japan Oct Inventory-Shipments Ratio -3.1% on Month
   - [japan] Japan Oct Shipments +0.3% on Month
-  - [japan] Japan October factory output falls 1.6% month-on-month
-  - [china] China's central bank reverse repurchase and..._7x24 news_Sina Finance
-  - [taiwan] Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause
-  - [japan] “Beware of Bank of Japan Governor Ueda’s remarks” Today’s Bonds by Cow and Bear (Morning) November 30, 2026 (H
-  - [japan] BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says
-  - [china] US to Tighten Controls If Chips Reached China, Hassett Says
-  - [china] In China, condominium prices have plummeted to "the price of Chinese cabbage"... Rooms costing 50 million yen 
-  - [japan] Consumption tax reduction bill less than two weeks until end of session, debate and talks between ruling and o
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T01:52:41+00:00",
+      "published_utc": "2026-11-30T02:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
