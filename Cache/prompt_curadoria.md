@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T08:42:43.195027+00:00
+Última coleta: 2026-11-30T08:52:43.042462+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
+  - [korea] With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..
   - [korea] Korea Customs Service steps up war against drugs
   - [korea] Korea Customs Service expands global cooperation amid trade uncertainties
   - [japan] Bank of Japan Governor Ueda gives speech in Nagoya: ``We will make an appropriate decision, including next mon
@@ -41,6 +43,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Director Kamiyama emphasizes the role of central bank money in tokenized finance (new economy)
   - [japan] At 3 p.m., the dollar was stuck at around 159 yen, the Bank of Japan governor's remarks were as expected, and 
   - [china] China’s Factory Activity Slump Comes With Deflationary Fears
+  - [japan] BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
   - [japan] BOJ chief signals strong chance of December rate hike By Reuters
   - [japan] BOJ Governor Signals Possible December Rate Hike — Update
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Why is SK Hynix stock surging today?
   - [korea] Why is Samsung Electronics stock surging today?
   - [china] China's CXMT to showcase next-gen DRAM research alongside SK hynix
-  - [japan] Japan's retail sales beat forecasts in October; industrial output unexpectedly contracts
-  - [japan] ``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)
-  - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T08:42:43+00:00",
+      "published_utc": "2026-11-30T08:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
