@@ -7,19 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T04:13:02.882745+00:00
+Última coleta: 2026-11-30T04:22:49.926643+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
-  🇨🇳 China          953
-  🇹🇼 Taiwan         341
-  🇰🇷 Coreia do Sul  717
+  🇯🇵 Japão          990
+  🇨🇳 China          950
+  🇹🇼 Taiwan         342
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK
+  - [japan] Ibiden To Spend About 2 Trln Yen To Build 4 New Chip Equipment Factory Buildings, Nikkei Reports
+  - [china] Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'
   - [korea] Hanmi Semiconductor Co., To Increase Investment On HBM Hybrid Bonder Factory To 44.5 Billion Won From 28.4 Bil
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026
   - [china] Vietnam-China JV launches autos factory, starts building chip, robotics plants
+  - [japan] [Tokyo Foreign Exchange] Dollar, mid-159 yen level = sluggish following Bank of Japan Governor Ueda's lecture 
   - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [china] China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk
@@ -46,17 +50,13 @@ Total: 3000 manchetes
   - [china] The central bank conducted a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate 
   - [china] On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate o
+  - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says By Reuters
   - [china] Central Bank: Launching 1.0835 billion yuan overnight reverse repurchase operation on November 30
   - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
   - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
   - [china] Operation status of China Purchasing Managers Index in November 2026
   - [china] The central bank's reverse repurchase operation netted 289.5 billion yuan today
-  - [japan] US Congress to hear Nvidia CEO, pay attention to Bank of Japan Governor's remarks in Nagoya What are the stock
-  - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan Governor (Kyodo News)
-  - [japan] [Breaking News] Further interest rate hike will be decided in December, Bank of Japan Governor Ueda says, “Fin
-  - [japan] Additional interest rate hike to be decided in December; Bank of Japan Governor Ueda gives speech in Nagoya (J
-  - [korea] Mirae Asset Securities' high-yield investors bought the most Samsung Electronics shares on the morni..
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T04:13:03+00:00",
+      "published_utc": "2026-11-30T04:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
