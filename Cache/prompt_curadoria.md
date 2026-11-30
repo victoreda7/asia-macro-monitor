@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T11:52:43.444439+00:00
+Última coleta: 2026-11-30T12:04:04.075008+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          945
+  🇯🇵 Japão          995
+  🇨🇳 China          946
   🇹🇼 Taiwan         346
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [china] The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter
+  - [korea] There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..
+  - [japan] Bank of Japan Governor says he will raise interest rates “appropriately, including at the December meeting”, n
   - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
   - [china] Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project
   - [china] The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda gives speech in Nagoya: ``We will make an appropriate decision, including next mon
   - [korea] The Korean economy is expected to record a high real growth rate of nearly 4% this year and next yea..
   - [japan] Bank of Japan Governor Ueda decides to raise interest rates, including at December meeting; caution about stoc
-  - [china] China approves JV between CNPC Kunlun Manufacturing, Unitree and Beijing Fanjie Intelligent Technology
-  - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
-  - [japan] Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy inte
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T11:52:43+00:00",
+      "published_utc": "2026-11-30T12:04:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
