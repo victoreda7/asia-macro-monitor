@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T10:12:42.952167+00:00
+Última coleta: 2026-11-30T10:22:43.067019+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          995
   🇨🇳 China          947
-  🇹🇼 Taiwan         347
+  🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
@@ -46,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
   - [japan] Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy inte
   - [china] Gigabyte says it followed export rules after Shanghai server report
+  - [japan] Bank of Japan chief Ueda says stock slump won't deter rate hikes
   - [china] Commentary: AI’s Weak Link Is Infrastructure, Not Chips
   - [korea] South Korea's Export Growth Likely Picked Up in November, Poll Shows — Market Talk
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China continues anti-dumping duties on polyphenylene sulfide imports
   - [japan] Bank of Japan Governor says he will raise interest rates “appropriate decisions will be made at every meeting 
   - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
-  - [china] Chinese banks to cut rate on interbank demand deposits, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T10:12:43+00:00",
+      "published_utc": "2026-11-30T10:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
