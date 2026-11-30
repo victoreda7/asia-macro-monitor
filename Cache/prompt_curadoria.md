@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T02:52:42.121761+00:00
+Última coleta: 2026-11-30T03:02:40.709583+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
-  🇨🇳 China          955
-  🇹🇼 Taiwan         343
+  🇨🇳 China          956
+  🇹🇼 Taiwan         342
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
-  - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
+  - [china] China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk
+  - [japan] Stock prices rise; buybacks continue mainly in AI/semiconductor-related stocks
   - [japan] BOJ Governor Signals Possible December Rate Hike
+  - [japan] 167 items with price hikes in December There will be a rush to raise prices next year before the consumption t
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Industrial production index for October -1.6% compared to the previous month, the first decline in 2 months
   - [japan] JAPAN OCT RETAIL SALES Y/Y RISE LED BY GAINS IN AUTOS, FOOD/BEVERAGES, DEPARTMENT STORES, FUELS
   - [japan] Japan Industrial Output Unexpectedly Fell in October
-  - [japan] JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK
-  - [japan] JAPAN OCT INDUSTRIAL OUTPUT: 7 OUT OF 15 INDUSTRIES POST FALL, 7 ARE UP, 1 FLAT
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T02:52:42+00:00",
+      "published_utc": "2026-11-30T03:02:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
