@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T09:42:43.544752+00:00
+Última coleta: 2026-11-30T09:52:43.266898+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
   - [taiwan] Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level
   - [japan] BOJ Rate-Rise Expectations Could Support Yen — Market Talk
   - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Factory Activity Slump Comes With Deflationary Fears
   - [japan] BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
-  - [japan] BOJ chief signals strong chance of December rate hike By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T09:42:43+00:00",
+      "published_utc": "2026-11-30T09:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
