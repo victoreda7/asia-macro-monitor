@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T13:03:02.676137+00:00
+Última coleta: 2026-11-30T13:13:29.947956+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
+  🇯🇵 Japão          995
   🇨🇳 China          946
   🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  714
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] NZ Dollar Falls After Chinese PMI Data
   - [china] The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter
   - [korea] There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..
+  - [japan] BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News
   - [japan] BOJ's Ueda suggests further rate hikes likely
   - [japan] Bank of Japan Governor says he will raise interest rates “appropriately, including at the December meeting”, n
   - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
   - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
   - [korea] With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..
-  - [korea] Korea Customs Service steps up war against drugs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T13:03:02+00:00",
+      "published_utc": "2026-11-30T13:13:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
