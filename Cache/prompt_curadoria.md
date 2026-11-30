@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T02:12:41.346776+00:00
+Última coleta: 2026-11-30T02:22:41.441456+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          986
-  🇨🇳 China          957
+  🇯🇵 Japão          987
+  🇨🇳 China          956
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  714
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
+  - [japan] Bank of Japan rate hike to be decided in December, Governor Ueda wary of rising prices (Kyodo News)
   - [korea] SK Hynix targets TSMC 3nm talent for customized HBM expansion
   - [korea] Industrial output, retail sales, facility investment fall in October triple whammy
   - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN METI FORECAST INDEX: NOV INDUSTRIAL OUTPUT +2.3% M/M (ADJUSTED FOR UPWARD BIAS), DEC-1.1%
   - [japan] JAPAN METI: OCT INDUSTRIAL OUTPUT M/M DROP LED BY PULLBACK IN PRODUCTION MACHINERY, DROP IN AIRCRAFT PARTS
   - [japan] JAPAN OCT RETAIL SALES +3.6% Y/Y (SEPT REVISED TO +2.4% FROM +2.3%); 8TH STRAIGHT RISE; MEDIAN FORECAST +3.0% 
-  - [japan] JAPAN OCT RETAIL SALES +1.8% M/M (SEPT REVISED TO -0.6% FROM -0.7%); MEDIAN FORECAST +1.5% (RANGE: -0.3% TO +3
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T02:12:41+00:00",
+      "published_utc": "2026-11-30T02:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
