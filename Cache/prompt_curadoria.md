@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T08:52:43.042462+00:00
+Última coleta: 2026-11-30T09:03:04.625237+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Premium yellowtail fetches 3 mil. yen at auction in Japan's Ishikawa Pref.
   - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
   - [korea] With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..
   - [korea] Korea Customs Service steps up war against drugs
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea's chip exposure to US tech giants deepens: BOK
   - [korea] Why is SK Hynix stock surging today?
   - [korea] Why is Samsung Electronics stock surging today?
-  - [china] China's CXMT to showcase next-gen DRAM research alongside SK hynix
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T08:52:43+00:00",
+      "published_utc": "2026-11-30T09:03:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
