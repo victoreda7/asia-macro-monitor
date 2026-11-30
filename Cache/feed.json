@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T01:15:25.565468+00:00",
- "collected_at_utc": "2026-11-30T01:15:25.565468+00:00",
+ "generated_at_utc": "2026-11-30T01:24:16.868281+00:00",
+ "collected_at_utc": "2026-11-30T01:24:16.868281+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 982,
-  "china": 954,
+  "japan": 983,
+  "china": 953,
   "taiwan": 345,
   "korea": 719
  },
- "elapsed_s": 43.0,
+ "elapsed_s": 123.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-11-30T01:12:54+00:00"
+   "newest": "2026-11-30T01:17:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 23,
    "error": "",
-   "newest": "2026-11-27T16:54:17+00:00"
+   "newest": "2026-11-29T23:47:47+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T12:00:11+00:00"
+   "newest": "2026-11-29T09:00:17+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T01:14:47+00:00"
+   "newest": "2026-11-30T01:23:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-11-30T00:03:18+00:00"
+   "newest": "2026-11-30T01:19:26+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T08:13:00+00:00"
+   "newest": "2026-11-28T00:44:08+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ will make 'appropriate' rate decision including at next meeting, Ueda says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47100J:0-boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/",
+   "published_utc": "2026-11-30T01:22:53+00:00",
+   "title_original": "BOJ will make 'appropriate' rate decision including at next meeting, Ueda says",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e249aec331842881"
+  },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
@@ -2901,10 +2918,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -2915,7 +2932,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3836,24 +3853,6 @@
    "id": "e3ed918309209958"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "Central Bank: Launches 794 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdm5JYjVBc0FFaVBPUThtM0w0Qk9UdS1zMTBQQzBpU3EzU0Z1XzhTMzQyeTdZemlYTnhPNHJ6cUhzMDNjNUt5aFNUQjl1VG5kRmJpamt2cXhYV1RWcFJUdkVPMlVvZDc0b3F3SG5iR1lTcjJKSS1PN3gxbTRaR205aDEwd2lvb1RoYTE0dA?oc=5",
-   "published_utc": "2026-11-27T01:31:00+00:00",
-   "title_original": "央行：开展7940亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "985c8843d632d877"
-  },
-  {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Yu Weining, chief statistician of the Industrial Department of the National Bureau of Statistics, interprets the profit data of industrial enterprises from January to October 2026",
@@ -3904,6 +3903,24 @@
    "live_wire": false,
    "manual": false,
    "id": "dbba90977ce684e3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "www.caiwennews.com",
+   "title_en": "Central Bank: Launches 794 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GQ1dPZnlMX3E5anhEMjJfdXpFcHdJd1d6aXVleTc1WWdKMHNhalN1Q2FJeGtqVmNpbU13Y0hDUkEzanc4dEhzTmxWWDdBdXhiclJDbkoxQmZyaU5k?oc=5",
+   "published_utc": "2026-11-27T01:25:01+00:00",
+   "title_original": "央行：开展7940亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c62e086892fa4b0"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5684,8 +5701,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -5698,7 +5715,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -7047,24 +7064,6 @@
    "id": "d5acf86df457943f"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launched a 571.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUpvTmtteERfVnBxT3hYRmdrMXpqUDB4T1JhQXd1Y2I4TkVrRF9YQjlRX0dOd3ZqODkxdU84VHBVcGdCcnJ2Z1diZWk0U2FfcDQ3aFI3bzNsM195U0NlMUVQbC1qbHpXWndUOVJTYnN0Z2FOelh6MjBsZkRHLXBGbVJPWGVmQXp1R1RvT1AzWQ?oc=5",
-   "published_utc": "2026-11-26T02:23:50+00:00",
-   "title_original": "央行今日开展5715亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a1fa4b58b07e746"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "톱데일리",
    "title_en": "The Bank of Korea raises the base interest rate by 3.25% per year... Next year’s growth rate increased significantly by 4.1%",
@@ -7363,6 +7362,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2364739c6fc11d6b"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 571.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84STU1ek1iV0Y3SF9Rb0J5YkwtamZMTndsNDhNSG9GZXNld3VOM09mODFuS1lIblRwdnppNDZvN1BNdmEzVURsZ1pyQkpZUl9RNzhRemRUUkNfdE1FeEsyMkF3?oc=5",
+   "published_utc": "2026-11-26T01:26:27+00:00",
+   "title_original": "央行今日开展5715亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "717acaf5c31ed336"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -34516,6 +34533,24 @@
    "id": "65d9ced7ce458367"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: BOJ policymaker warns of downside risks to economy from rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQzJHR1dnWkotS0JiNHhQMGVzVi03ZlRjQ1h6SDFNYW5vOW11T2UxZ3VBVDViaWNHTDRZQUdKOTlmUUx4VEx2ZXBndFlrVHBMSTlOTVM1X1F6QQ?oc=5",
+   "published_utc": "2026-11-12T08:00:00+00:00",
+   "title_original": "BREAKING NEWS: BOJ policymaker warns of downside risks to economy from rate hikes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "66e15d4e7913746e"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "PBOC Says Bond Market Facility Won’t Bail Out Individual Firms",
@@ -35469,24 +35504,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d0f980605346f76f"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: BOJ policymaker warns of downside risks to economy from rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQzJHR1dnWkotS0JiNHhQMGVzVi03ZlRjQ1h6SDFNYW5vOW11T2UxZ3VBVDViaWNHTDRZQUdKOTlmUUx4VEx2ZXBndFlrVHBMSTlOTVM1X1F6QQ?oc=5",
-   "published_utc": "2026-11-12T01:51:00+00:00",
-   "title_original": "BREAKING NEWS: BOJ policymaker warns of downside risks to economy from rate hikes",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "66e15d4e7913746e"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51859,23 +51876,6 @@
    "live_wire": false,
    "manual": false,
    "id": "295721fedea5ae21"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "CNOOC Limited Class A Stock 12‑Month Price Target Raised to CNY 44.7, Implies 31% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:2b155e0619914:0-cnooc-limited-class-a-stock-12-month-price-target-raised-to-cny-44-7-implies-31-upside/",
-   "published_utc": "2026-11-04T07:20:00+00:00",
-   "title_original": "CNOOC Limited Class A Stock 12‑Month Price Target Raised to CNY 44.7, Implies 31% Upside",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f61060d7e109b63"
   },
   {
    "source_id": "manual_ia",
