@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T11:32:44.062588+00:00
+Última coleta: 2026-11-30T11:44:41.171526+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
+  🇯🇵 Japão          996
   🇨🇳 China          945
-  🇹🇼 Taiwan         345
+  🇹🇼 Taiwan         346
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project
   - [china] The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter
   - [taiwan] The New Taiwan dollar depreciated by 4.68 cents in November. Central Bank: The depreciation is not due to the 
+  - [japan] "The economy is recovering moderately." Bank of Japan Governor shares his views on the Tokai region's economy.
   - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
   - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
@@ -41,6 +42,7 @@ Total: 3000 manchetes
   - [china] The central bank invested a net 289.5 billion yuan at the end of the month, and the seven-day funding rate ros
   - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
+  - [taiwan] Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan
   - [japan] Bank of Japan Governor Ueda emphasizes continued interest rate hike, ``Decision will be made at next meeting''
   - [japan] Premium yellowtail fetches 3 mil. yen at auction in Japan's Ishikawa Pref.
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China approves JV between CNPC Kunlun Manufacturing, Unitree and Beijing Fanjie Intelligent Technology
   - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
   - [japan] Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy inte
-  - [china] Gigabyte says it followed export rules after Shanghai server report
-  - [japan] Bank of Japan chief Ueda says stock slump won't deter rate hikes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T11:32:44+00:00",
+      "published_utc": "2026-11-30T11:44:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
