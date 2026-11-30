@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T00:22:42.091895+00:00
+Última coleta: 2026-11-30T00:32:40.448351+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (November 27 2026)
   - [japan] Japan Industrial Output Sinks 1.6% In October
   - [japan] Industrial production index for October -1.6% compared to the previous month, the first decline in 2 months
   - [japan] JAPAN OCT RETAIL SALES Y/Y RISE LED BY GAINS IN AUTOS, FOOD/BEVERAGES, DEPARTMENT STORES, FUELS
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] With the Republican Party's crushing defeat and the "consumer revolt" against tariffs, the Democratic Party re
   - [korea] Even if the government's reform plan to ease the comprehensive real estate tax passes the National A..
   - [korea] The Export-Import Bank of Korea announced on the 29th that it will provide 700 billion won worth of
-  - [japan] Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T00:22:42+00:00",
+      "published_utc": "2026-11-30T00:32:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
