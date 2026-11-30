@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T08:02:43.040084+00:00
+Última coleta: 2026-11-30T08:12:51.560506+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
@@ -18,6 +18,8 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
+  - [japan] Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy inte
+  - [china] Gigabyte says it followed export rules after Shanghai server report
   - [china] Commentary: AI’s Weak Link Is Infrastructure, Not Chips
   - [korea] South Korea's Export Growth Likely Picked Up in November, Poll Shows — Market Talk
   - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [japan] Stock prices “will rise significantly in the long run” Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Bank of Japan Director Kamiyama emphasizes the role of central bank money in tokenized finance (new economy)
   - [japan] At 3 p.m., the dollar was stuck at around 159 yen, the Bank of Japan governor's remarks were as expected, and 
+  - [china] China’s Factory Activity Slump Comes With Deflationary Fears
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
   - [japan] BOJ chief signals strong chance of December rate hike By Reuters
   - [japan] BOJ Governor Signals Possible December Rate Hike — Update
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's PMI economy has shrunk for the second consecutive month Legal Person: Export growth will slow down in 
   - [china] Nvidia chip leak fears: Trump adviser plays down risks, remains mum on China access
   - [korea] Global SM, a precision metal manufacturing company, announced on the 30th that it recorded a consoli..
-  - [japan] BOJ’s Ueda signals possible rate hike at December meeting
-  - [japan] Chief Cabinet Secretary Kihara: “Defense spending will be considered during the budget formulation process, in
-  - [china] China's PMIs Signal Economic Growth Remains Sluggish — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T08:02:43+00:00",
+      "published_utc": "2026-11-30T08:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
