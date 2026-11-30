@@ -1,18 +1,26 @@
 {
- "generated_at_utc": "2026-11-30T17:12:45.676836+00:00",
- "collected_at_utc": "2026-11-30T17:12:45.676836+00:00",
+ "generated_at_utc": "2026-11-30T17:23:17.755003+00:00",
+ "collected_at_utc": "2026-11-30T17:23:17.755003+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 992,
+  "japan": 993,
   "china": 946,
   "taiwan": 346,
-  "korea": 716
+  "korea": 715
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 61.2,
  "sources": [
+  {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -22,20 +30,12 @@
    "newest": "2026-11-30T17:00:00+09:00"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-11-30T13:06:25+00:00"
-  },
-  {
    "source_id": "gn_cn_caixin",
    "name": "Caixin",
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-24T15:08:00+00:00"
+   "newest": "2026-11-30T16:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-11-30T16:54:39+00:00"
+   "newest": "2026-11-30T17:20:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T16:37:07+00:00"
+   "newest": "2026-11-30T17:06:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:26:00+00:00"
+   "newest": "2026-11-30T09:00:35+00:00"
   },
   {
    "source_id": "ked_global",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:25:03+00:00"
+   "newest": "2026-11-30T02:08:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T13:15:44+00:00"
+   "newest": "2026-11-30T16:35:16+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T16:57:13+00:00"
+   "newest": "2026-11-30T17:17:03+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T13:47:06+00:00"
+   "newest": "2026-11-30T11:30:09+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T17:02:00+00:00"
+   "newest": "2026-11-30T17:22:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T14:34:00+00:00"
+   "newest": "2026-11-30T15:02:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:57:43+00:00"
+   "newest": "2026-11-30T11:50:28+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,7 +342,9 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_asia_bloomberg": 1
+ },
  "items": [
   {
    "source_id": "nhk_politics",
@@ -831,7 +833,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "\"The economy is recovering moderately.\" Bank of Japan Governor shares his views on the Tokai region's economy. Future risk is \"the future of AI-related demand\" (CBC TV)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejhaN1MyZ0RlSUVtSXJscHVLSWlmZnhqUHQ4MmVmR3ZTWW5LTTN3MWNuVlJfUjNCVFl6alBsME5xMGxRdTRBTWFUTmpzVFVfRERON1FoRk54YlZwanB6SmNQWk9Sd2k3RUNyZUJtMjlTYmV3V1dab0w4VXNGVFVWNm5GNDJUMlhRc0RveWRR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sVUZaamVDNWhSQjExeThKMDcyQ25YOGtrSTBIZVNVLUpnTUlFaDcxMWxTTFdMWGRoRzlWX19kbDZEYWlXQ3RjdUxBRVFpREc0S1BJVmJUWFRVZVM1THBXelJLdUczN3NnSkNMVzU1MmNwZ3JRZVFlOE5MTmpHRWM?oc=5",
    "published_utc": "2026-11-30T10:44:13+00:00",
    "title_original": "「景気は緩やかに回復している」 日銀総裁が東海地方の景気への見解示す 今後のリスクは“AI関連需要の先行き”（CBCテレビ）",
    "region": "japan",
@@ -844,7 +846,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e03a601437f6927a"
+   "id": "9933ef0e1e0349bc"
   },
   {
    "source_id": "tradingview_live",
@@ -2915,6 +2917,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e752793b4760b8d9"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Financial conditions in Japan remain accommodative: BOJ chief Ueda",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcHd5azRmRlBjMloyUFUyT0hhVHNKZWZ4c21qUElJMEEwSDFJaGpKSGh4aWp1bUJyOGRnQmZqVE9uaG1ySFM1X3ktUnF6SGRpVmhTYjQ5VTRfZw?oc=5",
+   "published_utc": "2026-11-30T01:16:00+00:00",
+   "title_original": "BREAKING NEWS: Financial conditions in Japan remain accommodative: BOJ chief Ueda",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "abc5799047917a7b"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -6951,7 +6970,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -6963,7 +6982,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12379,7 +12398,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "手机搜狐网",
+   "source_name": "Sohu",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
@@ -13532,6 +13551,24 @@
    "id": "a8cb6b73ac3a2fb1"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社电报",
+   "title_en": "To prevent fluctuations and guarantee the monthly extension, the central bank will carry out a 7-day reverse repurchase operation of 500 billion yuan. The MLF volume reduction in November will be extended to 200 billion yuan.",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9OOHpqUVJ3TWhKUGdJR2hqbnljeDIwb1J4RnpUS0dlUTFFcW1mdjl1X0g0Q2lFcWhudmhjRzcyTVpYbjUyWFE?oc=5",
+   "published_utc": "2026-11-24T17:52:19+00:00",
+   "title_original": "防波动、保跨月 央行将开展5000亿元7天期逆回购操作 11月MLF缩量续作2000亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3188654da296a7c9"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "Advantest Stocks Jump 12.45% as Tokyo Chip Testers Lead Huang Rebound",
@@ -13703,24 +13740,6 @@
    "live_wire": false,
    "manual": false,
    "id": "42fb19d80088a162"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社",
-   "title_en": "To prevent fluctuations and guarantee the monthly extension, the central bank will carry out a 7-day reverse repurchase operation of 500 billion yuan. The MLF volume reduction in November will be extended to 200 billion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OWjh3UEJxVmMweHJiMXB6c1o3Xzh1MTZUYVU0dHJTX29LMnBLSk02RkRnbjZIemxJM3hNcWRPQjhtcXJDNE9KWA?oc=5",
-   "published_utc": "2026-11-24T13:50:00+00:00",
-   "title_original": "防波动、保跨月 央行将开展5000亿元7天期逆回购操作 11月MLF缩量续作2000亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "54d1920ac867b7fb"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -13931,7 +13950,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "手机搜狐网",
+   "source_name": "Sohu",
    "title_en": "The latest announcement from the central bank: it will carry out 800 billion yuan MLF operations",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRU0yVlVGTUV2ZnFYc2JLME1jMG45WUJnVGcyeTJ2TU5yN0xRTmEwcmIydmxpb2UtZDdMUmdYQTk3ZEs0aE5Ka3VkcFB6YmRFYkxrNnU3UzB0RU9HVGdOaE1rb2pxRVE?oc=5",
    "published_utc": "2026-11-24T12:58:00+00:00",
@@ -51850,23 +51869,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0acca52002a01070"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "미디어펜",
-   "title_en": "Savings bank deposit interest rates rebound... Products in the 4% range per year appear one after another",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZUFlXS01GVEVFV0pHUlhsNUNUdUxaTGxjRVJKYk44YjVmV2dSLVNGLXNNMjlUNzRnYktDdHRNZ2RTQWE1SXNRZWdWVkl0OWZaNGtaONIBWEFVX3lxTE1UMWJ3NndhMjVLcGpvY21HVEl0dFhpM2xWMmlqWkQ4Nlc1alFfOHZhcHNVc3Z2T2hoWXR3SE9DdV9IV1NwQ2pXVzlyUW5WWnlKTGlJdXplTjc?oc=5",
-   "published_utc": "2026-11-05T06:47:37+00:00",
-   "title_original": "저축은행 예금금리 반등…연 4%대 상품 속속 등장",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "947ed2c02a26f249"
   },
   {
    "source_id": "manual_ia",
