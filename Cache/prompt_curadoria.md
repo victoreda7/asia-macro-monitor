@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T14:22:41.802258+00:00
+Última coleta: 2026-11-30T14:33:16.223746+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia Faces Fresh China Chip Scrutiny as Gigabyte Traces Servers to Malaysia
   - [china] China to impose export controls on certain robots
   - [japan] Extension and expansion of tax-exemption measures for donations of funds for home purchase approved, Liberal D
   - [japan] Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
   - [taiwan] Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan
-  - [japan] Premium yellowtail fetches 3 million yen in Japan auction
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T14:22:41+00:00",
+      "published_utc": "2026-11-30T14:33:16+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
