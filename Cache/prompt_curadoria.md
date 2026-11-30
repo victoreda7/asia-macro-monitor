@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T04:22:49.926643+00:00
+Última coleta: 2026-11-30T04:32:43.451669+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China's yuan hovers at 4-week high, set for 5th straight monthly rise
+  - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
   - [korea] S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK
   - [japan] Ibiden To Spend About 2 Trln Yen To Build 4 New Chip Equipment Factory Buildings, Nikkei Reports
   - [china] Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'
@@ -42,6 +44,7 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
   - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
+  - [japan] Interest rate hike, decision to be made at December meeting, Bank of Japan governor wary of price rise (Kyodo 
   - [japan] Bank of Japan rate hike to be decided in December, Governor Ueda wary of rising prices (Kyodo News)
   - [korea] SK Hynix targets TSMC 3nm talent for customized HBM expansion
   - [korea] Industrial output, retail sales, facility investment fall in October triple whammy
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Launching 1.0835 billion yuan overnight reverse repurchase operation on November 30
   - [japan] Greetings from Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Bank of Japan Governor Ueda giving a greeting (Jiji Press)
-  - [china] Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, inte
-  - [china] Operation status of China Purchasing Managers Index in November 2026
-  - [china] The central bank's reverse repurchase operation netted 289.5 billion yuan today
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T04:22:50+00:00",
+      "published_utc": "2026-11-30T04:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
