@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T16:22:43.724415+00:00
+Última coleta: 2026-11-30T16:32:47.759996+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
-  🇨🇳 China          945
+  🇯🇵 Japão          992
+  🇨🇳 China          946
   🇹🇼 Taiwan         346
   🇰🇷 Coreia do Sul  716
 
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [china] China to impose export controls on certain robots
   - [japan] Extension and expansion of tax-exemption measures for donations of funds for home purchase approved, Liberal D
   - [japan] Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction 
+  - [china] China imposes export controls on certain robots and related technology
   - [korea] SK hynix shares skyrocket, what you need to know
   - [japan] Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward t
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Hekujin talks about merger, if there is a suitable partner, it does not rule out the possibility of Taiwan cen
   - [taiwan] Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level
   - [japan] BOJ Rate-Rise Expectations Could Support Yen — Market Talk
-  - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T16:22:43+00:00",
+      "published_utc": "2026-11-30T16:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
