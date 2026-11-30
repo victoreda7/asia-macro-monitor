@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T05:22:46.298893+00:00
+Última coleta: 2026-11-30T05:32:40.410837+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
+  🇯🇵 Japão          991
   🇨🇳 China          948
   🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  717
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's chip exposure to US tech giants deepens: BOK
   - [china] China's CXMT to showcase next-gen DRAM research alongside SK hynix
   - [japan] Japan's retail sales beat forecasts in October; industrial output unexpectedly contracts
   - [japan] ``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity
   - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
-  - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T05:22:46+00:00",
+      "published_utc": "2026-11-30T05:32:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
