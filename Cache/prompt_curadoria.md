@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T09:22:42.640749+00:00
+Última coleta: 2026-11-30T09:33:19.586230+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          949
+  🇯🇵 Japão          993
+  🇨🇳 China          948
   🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
+  - [china] Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia
+  - [korea] REG - Samsung Electronics Samsung Elec - SMSD - 2026 3Q Interim Business Report
   - [taiwan] A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão 
   - [taiwan] Nvidia-backed AI chip designer MediaTek seeks $1.4 billion loan - Bloomberg News
-  - [china] Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia
   - [japan] Premium yellowtail fetches 3 mil. yen at auction in Japan's Ishikawa Pref.
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Governor Signals Possible December Rate Hike — Update
   - [japan] Bank of Japan Governor Ueda ``appropriate decision'' on interest rate hike included in decision at December me
   - [japan] Prime Minister Takaichi “aims to pass the remaining bills during the session” with consumption tax reduction b
-  - [china] China Manufacturing Activity Shrinks
-  - [china] China Nov LNG imports seen dipping on high spot prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T09:22:42+00:00",
+      "published_utc": "2026-11-30T09:33:19+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
