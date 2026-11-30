@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T07:02:42.707774+00:00",
- "collected_at_utc": "2026-11-30T07:02:42.707774+00:00",
+ "generated_at_utc": "2026-11-30T07:12:41.966491+00:00",
+ "collected_at_utc": "2026-11-30T07:12:41.966491+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
-  "china": 948,
+  "japan": 993,
+  "china": 950,
   "taiwan": 343,
   "korea": 714
  },
- "elapsed_s": 30.0,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T06:52:52+00:00"
+   "newest": "2026-11-30T06:59:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T06:11:15+00:00"
+   "newest": "2026-11-30T06:42:36+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T06:49:44+00:00"
+   "newest": "2026-11-30T07:06:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:35:00+00:00"
+   "newest": "2026-11-30T07:00:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T14:15:44+09:00"
+   "newest": "2026-11-30T16:06:35+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 27,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T04:33:31+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T09:00:17+00:00"
+   "newest": "2026-11-29T12:00:11+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T06:51:30+00:00"
+   "newest": "2026-11-30T07:11:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China continues anti-dumping duties on polyphenylene sulfide imports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N452022:0-china-continues-anti-dumping-duties-on-polyphenylene-sulfide-imports/",
+   "published_utc": "2026-11-30T07:01:29+00:00",
+   "title_original": "China continues anti-dumping duties on polyphenylene sulfide imports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7b76151137b42885"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -1304,6 +1321,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c66903ea5dc93799"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Profits of industrial enterprises above designated size maintain rapid growth",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDdhWWNjM1BXc0sxTWJMZXFXMlRxX092cGxTcG11Y19hRlIzUUdycVN3MnVQX1lyVE9PSDBjY1NMNmI1R1dKVG0ya0pjMk1OZ0FjTnhLWjhzTV9VazMzMmI4YUxYQWNOamRMcTljc181Zkl3VHdWM01MZDhka2VGczNQcnByT3Bxa3c?oc=5",
+   "published_utc": "2026-11-30T02:39:31+00:00",
+   "title_original": "规模以上工业企业利润保持较快增长",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3aa24eedf569de6f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7278,8 +7312,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -7292,7 +7326,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -9157,7 +9191,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "BOK raises key rate to 3.25 pct",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iNktFemZTQnU5alV5YnNVRmpwa2dJZ1hScElwMkMzMDd5UGphWEtVTzVZbV9qTDE3ZFRvZzBwUk9oSEhWWDVweERKNDRRdXdTVkJrNmxaVi14UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SMklfdnJvUFVPdmNPUjFXLVhaZkg5VDRMMEFXbHhYamRlTGlLYTNkTUJFUl80ZF9DS0dzN2dQYTQ5dlkzM2VFZlNsMWZuX2xDVFg5ZV9DRG56NGxMSEZzZVlsZk1LekJFMmdHbVZfakZ5VndCVVJv?oc=5",
    "published_utc": "2026-11-26T01:02:23+00:00",
    "title_original": "BOK raises key rate to 3.25 pct",
    "region": "korea",
@@ -9168,7 +9202,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4d6cff2cfb823266"
+   "id": "a176c0d438a0cc02"
   },
   {
    "source_id": "boj_whatsnew",
@@ -26956,6 +26990,23 @@
    "id": "2be8a4e6d669ae31"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIa1BNM2c3cU9OamhSTk9JTXZTUjd6alltNHRMTjktbFRXY3FmbTNXbl83SG4wZzZwRzNsQ3liOE1aQU5LMDBDVS1sOEMzRHF5a1dDRTdYOA?oc=5",
+   "published_utc": "2026-11-17T08:00:00+00:00",
+   "title_original": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "06388d776fb248eb"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Nvidia to halt chip sales to data centers renting over half to China - report",
@@ -27755,23 +27806,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8634bd2a2f090b08"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIa1BNM2c3cU9OamhSTk9JTXZTUjd6alltNHRMTjktbFRXY3FmbTNXbl83SG4wZzZwRzNsQ3liOE1aQU5LMDBDVS1sOEMzRHF5a1dDRTdYOA?oc=5",
-   "published_utc": "2026-11-17T01:38:39+00:00",
-   "title_original": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "06388d776fb248eb"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51845,40 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "23959568e86a7894"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan members also announce the need to discuss the “range” of interest rate hikes (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkFUN2cyYkJ0UU5ncl9XRlZmMS1Jdy1pZ2VRdmxfS2Ewd3lUUC1qTm4ydnE1NDl1czFkRFAtRkdVaUViU1M1bDdFeGZPM3NPOTJHbVlWMGpuQnFEckFyZ0FWOEd4cnBsTHNadWtRWUNva0F5b29qYWhSb2VteDhtLXdmcTh1RzgzNEJKMThB?oc=5",
-   "published_utc": "2026-11-05T00:44:20+00:00",
-   "title_original": "利上げ「幅」議論必要の意見も 日銀委員、9月会合の要旨公表（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "93151d4a12d88806"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Several opinions stated that interest rates would continue to rise at a rapid pace = Summary of the September Bank of Japan meeting (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wdmZ5SlRPUzVUYWV5Z3BwUEYwNzM5QUQyM0FVQ1pZcUdUOGhGZHFlZmtSNHhsRldxVWNMVFRsV19naERhVXFsazg5cEFFX0lTNkk3dDROanUzUF8wd2RLX1Z4bkpCYkRkY05NVXhJNjcyM1JFX19tcWtIR2NWaTQ?oc=5",
-   "published_utc": "2026-11-05T00:42:12+00:00",
-   "title_original": "速いペースでの利上げ継続意識した意見が複数＝9月日銀会合要旨（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "08be0d401b606b8b"
   },
   {
    "source_id": "manual_ia",

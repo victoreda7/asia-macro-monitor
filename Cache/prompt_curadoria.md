@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T07:02:42.707774+00:00
+Última coleta: 2026-11-30T07:12:41.966491+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          948
+  🇯🇵 Japão          993
+  🇨🇳 China          950
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [china] China continues anti-dumping duties on polyphenylene sulfide imports
   - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
   - [china] Chinese banks to cut rate on interbank demand deposits, sources say
   - [japan] “Two-year government bond auctions are weak, fluctuating due to Bank of Japan governor's remarks” Ushi-san Kum
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Factory Activity Slump Comes With New Deflationary Fears
   - [china] China's yuan hovers at 4-week high, set for 5th straight monthly rise
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
-  - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T07:02:42+00:00",
+      "published_utc": "2026-11-30T07:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
