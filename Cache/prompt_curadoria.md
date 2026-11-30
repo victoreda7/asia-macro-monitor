@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T23:12:41.708430+00:00
+Última coleta: 2026-11-30T23:22:51.763007+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
@@ -18,7 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount
-  - [china] US Warns on Rising Risks As China Rules Target Supply Chains
+  - [china] US Warns on Rising Risks as China Rules Target Supply Chains
   - [japan] Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at 
   - [japan] “Are employment support businesses really evil?” Companies that use them, experts, and businesses engage in he
   - [japan] How will food tax cuts affect supermarkets? Why President Life asserts that "opportunistic price increases wil
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T23:12:41+00:00",
+      "published_utc": "2026-11-30T23:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
