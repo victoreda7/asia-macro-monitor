@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T13:22:42.004077+00:00",
- "collected_at_utc": "2026-11-30T13:22:42.004077+00:00",
+ "generated_at_utc": "2026-11-30T13:33:51.316189+00:00",
+ "collected_at_utc": "2026-11-30T13:33:51.316189+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
+  "japan": 996,
   "china": 945,
   "taiwan": 346,
-  "korea": 714
+  "korea": 713
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 95.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T13:18:09+00:00"
+   "newest": "2026-11-30T13:22:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 30,
    "error": "",
    "newest": "2026-11-30T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T20:21:25+09:00"
+   "newest": "2026-11-30T22:28:18+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T13:21:51+00:00"
+   "newest": "2026-11-30T13:33:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:46:33+00:00"
+   "newest": "2026-11-30T07:50:32+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T12:48:16+00:00"
+   "newest": "2026-11-30T11:49:31+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:31:47+00:00"
+   "newest": "2026-11-30T13:08:32+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:50:28+00:00"
+   "newest": "2026-11-30T08:57:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction bill, etc.”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83971",
+   "published_utc": "2026-11-30T13:28:18+00:00",
+   "title_original": "高市首相“消費税減税法案などの成立に向け野党と調整を”",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aa9b07e5ce7b159f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stock Story",
@@ -360,6 +378,25 @@
    "live_wire": true,
    "manual": false,
    "id": "c252decdb86fa84f"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward trend in inflation rate (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XQ19xaW1GemF5a1hxUUN3blJoSlhyaDVfRTF5d1BBbW0zd0NKLTdBMU9hZmRDVEE2MmpwYmJfRXF0dU5nSHdPYzJLRXNQMk5wMHNsTVJGb2tEeTRDSHFSS0RHZWt2U1hVMzBFSEN5SkRyaXFTMW5lbEtKTlJDbkE?oc=5",
+   "published_utc": "2026-11-30T13:08:32+00:00",
+   "title_original": "日銀・植田総裁、次回の政策決定会合での追加利上げに含み…物価上昇率の上振れに警戒感（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "705f6e9aca0b787c"
   },
   {
    "source_id": "yahoo_business",
@@ -1802,7 +1839,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfdDFnMmdQRzFfZEVWQVcydk1pZV9pd3NYOHZRd3EzOTF0eENyX2VveUhrRS1ibWJLUGVjYzdSN0xsMFE3WldreEU5bEwwMVNkWEJhNG9lUERaN3h0TTV3eUQ2Vzl1aFpMTlhma1c5V2JqSVhQZTFvblNibTEwQU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFpKXzFnVy00U2p2dVZvbWUxU2VyZGlFTG5Vc1lHUmgta29QcTd4U0ZWd3NhUDF1WkktMGZpdXNzcVYxYXVxQlR5ZU16U3ROTDZTTzlHblpzYlJMVk1teEVYeHhxMjk2VlltLVdwVzdyYTMtczh1YzREZDBobUFuVllMYnNuS2JtTXk3X3Jn?oc=5",
    "published_utc": "2026-11-30T05:08:14+00:00",
    "title_original": "物価上昇「警戒怠れない」と日銀総裁（共同通信）",
    "region": "japan",
@@ -1815,7 +1852,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8ed7c2bb5cdedf45"
+   "id": "843350c686bc0609"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -2604,24 +2641,6 @@
    "live_wire": false,
    "manual": false,
    "id": "35f25848ab1f34e7"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Greetings from Bank of Japan Governor Ueda (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xQTBKRkxKTWtqS2NYeUJMTTVaX2IxWEltVnpzNWJtVGw1UTRUaEg5bkZkSUQzZGNGZlBVb0djSl91SE5hVVhycC1zMHJMd3cxZ0NsWmtuNzRPMVpLcG9VNk14cWc5LUdMVHBXZTFpS1M4YUZFOTEzbG1IN3h5M2M?oc=5",
-   "published_utc": "2026-11-30T01:30:46+00:00",
-   "title_original": "植田日銀総裁のあいさつ（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea2481bb74c987af"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -6328,7 +6347,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank launched a 794 billion overnight reverse repurchase operation, with a net investment of 222.5 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWV4dEFUeWkzSFd0S1Etdi04bmJqVmpfTm5iV3Vxa3Jwb01XbENWUGl5bm5scHRMNjhDQWtWS29zTWZXamNjM0ZWR3ZLb2JhTUowUzBuRTRPbGpnODluU1FOVTlxTWNUNWxBcUg0eVNCZFVLYXpEdV9uWWFYOFZTemplMUxDdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UUlZMlpleDdtS21Jb3hfNm9rb29ETy1PaXN3enA0LUt5bWs4U3FpZU41Mm84NHczR25VYUVoMUwzZ1dFRGZtdDJYazBlcmVhU1Y5enpsMjh4Z1Bpcjl4Z3owd1NIMGc1ZlE?oc=5",
    "published_utc": "2026-11-27T01:12:14+00:00",
    "title_original": "央行开展7940亿隔夜逆回购操作，净投放2225亿元",
    "region": "china",
@@ -6340,7 +6359,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7caa13e0406e3fe7"
+   "id": "0ddc1d5075d43d66"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -8104,8 +8123,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -8118,7 +8137,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2f3e69c4a17301be"
+   "id": "984f302a111a267b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -12189,7 +12208,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
@@ -51848,24 +51867,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9981169f4fd7744f"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The Export-Import Bank of Korea has signed a $170 million foreign economic cooperation fund (EDCF) l..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ySlg1cVhqaVVGN0Nua1dHSzhvRnZiOFVfT3plZWxRRnBpX3dTeWw3dG8wVkc3WmYtM2dBZklBbWwwSXdFZHZEdjRyNHlVUXlLbHc?oc=5",
-   "published_utc": "2026-11-05T05:30:38+00:00",
-   "title_original": "The Export-Import Bank of Korea has signed a $170 million foreign economic cooperation fund (EDCF) l..",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b48871de0fa2e182"
   },
   {
    "source_id": "manual_ia",

@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T13:22:42.004077+00:00
+Última coleta: 2026-11-30T13:33:51.316189+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
+  🇯🇵 Japão          996
   🇨🇳 China          945
   🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  714
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction 
   - [korea] SK hynix shares skyrocket, what you need to know
+  - [japan] Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward t
   - [japan] Floating mortgage interest rates raised by two banks
   - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
   - [china] NZ Dollar Falls After Chinese PMI Data
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Premium yellowtail fetches 3 million yen in Japan auction
   - [japan] Bank of Japan Governor Ueda emphasizes continued interest rate hike, ``Decision will be made at next meeting''
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
-  - [japan] Japan’s Factory Output Unexpectedly Dips After Inventory Buildup
-  - [korea] National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T13:22:42+00:00",
+      "published_utc": "2026-11-30T13:33:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
