@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T02:32:50.536394+00:00
+Última coleta: 2026-11-30T02:44:53.482621+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] BOJ Governor Signals Possible December Rate Hike
+  - [china] The central bank launches 1.0835 billion yuan overnight reverse repurchase operation
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN METI MAINTAINS VIEW: RETAIL SALES TAKING ONE STEP FORWARD AND ONE STEP BACK
   - [japan] JAPAN OCT INDUSTRIAL OUTPUT: 7 OUT OF 15 INDUSTRIES POST FALL, 7 ARE UP, 1 FLAT
   - [japan] JAPAN METI FORECAST INDEX: NOV INDUSTRIAL OUTPUT +2.3% M/M (ADJUSTED FOR UPWARD BIAS), DEC-1.1%
-  - [japan] JAPAN METI: OCT INDUSTRIAL OUTPUT M/M DROP LED BY PULLBACK IN PRODUCTION MACHINERY, DROP IN AIRCRAFT PARTS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T02:32:50+00:00",
+      "published_utc": "2026-11-30T02:44:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

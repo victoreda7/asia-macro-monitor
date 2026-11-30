@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-30T02:32:50.536394+00:00",
- "collected_at_utc": "2026-11-30T02:32:50.536394+00:00",
+ "generated_at_utc": "2026-11-30T02:44:53.482621+00:00",
+ "collected_at_utc": "2026-11-30T02:44:53.482621+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,16 @@
   "taiwan": 343,
   "korea": 714
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 157.0,
  "sources": [
+  {
+   "source_id": "mof_jp",
+   "name": "MOF Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (HTTP 503) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-11-30T02:15:52+00:00"
+   "newest": "2026-11-30T02:31:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T02:07:11+00:00"
+   "newest": "2026-11-30T02:24:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T23:10:24+00:00"
+   "newest": "2026-11-30T02:16:17+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +147,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T02:21:20+00:00"
+   "newest": "2026-11-30T02:41:37+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,15 +155,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:10:04+00:00"
-  },
-  {
-   "source_id": "mof_jp",
-   "name": "MOF Japan",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-11-30T09:30:00+09:00"
+   "newest": "2026-11-30T01:06:00+00:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
-   "newest": "2026-11-30T01:44:00+00:00"
+   "newest": "2026-11-30T02:08:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T16:25:00+00:00"
+   "newest": "2026-11-30T01:12:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-29T22:21:20+00:00"
+   "newest": "2026-11-30T02:37:38+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T02:31:21+00:00"
+   "newest": "2026-11-30T02:40:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-11-30T11:30:00+09:00"
+   "newest": "2026-11-30T11:33:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -342,7 +342,9 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "mof_jp": 1
+ },
  "items": [
   {
    "source_id": "tradingview_live",
@@ -361,6 +363,24 @@
    "live_wire": true,
    "manual": false,
    "id": "62380ef247264376"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launches 1.0835 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EcDE4d291RjA2R2pBNEJJajlWSy1BY3lzeERVMmZuSHZBVjlPSVlTWXJpZVZEVlVfUkwwYUNzMlpfWW1weXgtbE9tTmpZVHpGcGxpZWYySmw?oc=5",
+   "published_utc": "2026-11-30T02:08:00+00:00",
+   "title_original": "央行开展10835亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2918397657d550a3"
   },
   {
    "source_id": "tradingview_live",
@@ -3392,10 +3412,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -3406,7 +3426,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51866,24 +51886,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d7675402508c3911"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "第一财经",
-   "title_en": "Central Bank: Tomorrow, a 300 billion yuan buyout reverse repurchase operation will be carried out with a fixed quantity, interest rate bidding, and multiple price winning bids.",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Sa0tCZmNQVDdKTUJXYjY0bXpCNHdTRFdYOU5aZWFFUHRmNHdkR08ySTgwWXRLTlJKRFB2VnBGRGtxUkhiamdoZkJzTlBCR29WZUk0?oc=5",
-   "published_utc": "2026-11-04T09:05:36+00:00",
-   "title_original": "央行：明日将以固定数量、利率招标、多重价位中标方式开展3000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "befb1009e7e14310"
   },
   {
    "source_id": "manual_ia",
