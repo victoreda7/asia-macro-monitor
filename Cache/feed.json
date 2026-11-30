@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-30T17:02:55.107937+00:00",
- "collected_at_utc": "2026-11-30T17:02:55.107937+00:00",
+ "generated_at_utc": "2026-11-30T17:12:45.676836+00:00",
+ "collected_at_utc": "2026-11-30T17:12:45.676836+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 346,
   "korea": 716
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 28.8,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T16:29:00+00:00"
+   "newest": "2026-11-24T15:08:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-11-30T16:54:56+00:00"
+   "newest": "2026-11-30T16:54:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -177,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 30,
+   "count": 23,
    "error": "",
    "newest": "2026-11-30T07:00:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-11-30T11:38:28+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-01T01:56:58+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-01T01:28:42+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:46:33+00:00"
+   "newest": "2026-11-30T13:55:52+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:13:20+00:00"
+   "newest": "2026-11-30T16:56:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T15:02:00+00:00"
+   "newest": "2026-11-30T14:34:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:50:28+00:00"
+   "newest": "2026-11-30T08:57:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,11 +342,43 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Consumption tax reduction bill Legislature “Prime Minister Takaichi will attend and ask questions” Continue discussion",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84032",
+   "published_utc": "2026-11-30T16:56:58+00:00",
+   "title_original": "消費税減税法案 立民 “高市首相出席し質疑を”引き続き協議",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a0eb8e13a0ad15e2"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JOTlBanJwd1JhZ1pKOEFnLVhITHNqVGt5UHkzVUZfMExoODZPUDJicXBMUDQ3RFlDZ1pTd3libTFuUDl2dW1nR2ZXUUtaYUo0N3ZYQ3ZPR2Ixdw?oc=5",
+   "published_utc": "2026-11-30T16:56:07+00:00",
+   "title_original": "Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cb6d6df3a98cb9b1"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -799,7 +831,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "\"The economy is recovering moderately.\" Bank of Japan Governor shares his views on the Tokai region's economy. Future risk is \"the future of AI-related demand\" (CBC TV)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sVUZaamVDNWhSQjExeThKMDcyQ25YOGtrSTBIZVNVLUpnTUlFaDcxMWxTTFdMWGRoRzlWX19kbDZEYWlXQ3RjdUxBRVFpREc0S1BJVmJUWFRVZVM1THBXelJLdUczN3NnSkNMVzU1MmNwZ3JRZVFlOE5MTmpHRWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejhaN1MyZ0RlSUVtSXJscHVLSWlmZnhqUHQ4MmVmR3ZTWW5LTTN3MWNuVlJfUjNCVFl6alBsME5xMGxRdTRBTWFUTmpzVFVfRERON1FoRk54YlZwanB6SmNQWk9Sd2k3RUNyZUJtMjlTYmV3V1dab0w4VXNGVFVWNm5GNDJUMlhRc0RveWRR?oc=5",
    "published_utc": "2026-11-30T10:44:13+00:00",
    "title_original": "「景気は緩やかに回復している」 日銀総裁が東海地方の景気への見解示す 今後のリスクは“AI関連需要の先行き”（CBCテレビ）",
    "region": "japan",
@@ -812,7 +844,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9933ef0e1e0349bc"
+   "id": "e03a601437f6927a"
   },
   {
    "source_id": "tradingview_live",
@@ -1162,7 +1194,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2F0b19mZml2Q1FQVjZvR2ZYajhmVzRIcnRROWpSeHdhS3FaVUFrZWRYQnFUUHpvbHNHN1pISG5faGVMXzlxWS03QXprSzVXV0pEMXBYN3hVVFZYRkswREhJeXphczVURmUzc2dmTFE0RU1KcVhzOHphM2dQWDRyN3h3aDI3VDRibVpURlcwMW1kSDh3bkpXb2FTaWRxZFU4NzBmMTFES25GS1FlWE5LMXRMdw?oc=5",
    "published_utc": "2026-11-30T09:02:55+00:00",
@@ -51835,40 +51867,6 @@
    "live_wire": false,
    "manual": false,
    "id": "947ed2c02a26f249"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "PPP lawmakers oppose special counsel bill on 'fabricated indictments",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yVVgyZjBYck5qcEZ2OTRVeGlvajd5eGI1enBUUTlUcHlhOTRnd016MzlDc2o0SUFoc2tsVUFKZ1loa2l6SjRrSUt3VmlhUmZpSEphR1RWQ0VBRVZXZEVGdW5WQnN5Y19aeUwtVVBfRnVpeTFWT1pZ?oc=5",
-   "published_utc": "2026-11-05T06:44:16+00:00",
-   "title_original": "PPP lawmakers oppose special counsel bill on 'fabricated indictments",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e4ebb355a6c636c0"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Sony Group July-Sept. net profit rises to 449.6 bil. yen",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NNDlFOEdvTmFMcEZLb285LWZzY1VuZU41ZC1mNTFSTXp5SjNlNVRBVzVHdnhfUTNPaUxxMDd2UEF4YThQUGJYdUJNaGxDN0dhUEkwQ2ZpNzFEdw?oc=5",
-   "published_utc": "2026-11-05T06:42:00+00:00",
-   "title_original": "BREAKING NEWS: Sony Group July-Sept. net profit rises to 449.6 bil. yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0565fa55bdbbd600"
   },
   {
    "source_id": "manual_ia",

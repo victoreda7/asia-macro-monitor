@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T17:02:55.107937+00:00
+Última coleta: 2026-11-30T17:12:45.676836+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill Legislature “Prime Minister Takaichi will attend and ask questions” Continue di
+  - [korea] Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement
   - [japan] Japan to extend autonomous vehicle recalls to AI developers
   - [korea] Why did Micron, SK Hynix and SanDisk shares rise on Monday?
   - [korea] Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [When will there be an additional interest rate hike? ] Bank of Japan Governor Ueda gives speech in Nagoya, ``
   - [japan] Bank of Japan Governor says to raise interest rates “appropriate decisions will be made at every meeting inclu
   - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
-  - [taiwan] Hekujin talks about merger, if there is a suitable partner, it does not rule out the possibility of Taiwan cen
-  - [taiwan] Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T17:02:55+00:00",
+      "published_utc": "2026-11-30T17:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
