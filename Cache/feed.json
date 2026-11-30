@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T06:34:27.598271+00:00",
- "collected_at_utc": "2026-11-30T06:34:27.598271+00:00",
+ "generated_at_utc": "2026-11-30T06:42:51.390341+00:00",
+ "collected_at_utc": "2026-11-30T06:42:51.390341+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 994,
+  "japan": 993,
   "china": 949,
   "taiwan": 343,
-  "korea": 714
+  "korea": 715
  },
- "elapsed_s": 134.9,
+ "elapsed_s": 38.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T06:30:24+00:00"
+   "newest": "2026-11-30T06:33:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T06:29:20+00:00"
+   "newest": "2026-11-30T06:40:50+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 27,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T04:33:31+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:44:50+00:00"
+   "newest": "2026-11-30T04:45:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T06:09:50+00:00"
+   "newest": "2026-11-30T06:33:10+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -4383,6 +4383,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3a319a2095d3cf0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국부동산뉴스",
+   "title_en": "The 'hawkish Bank of Korea' set the base interest rate at 3.75%... Confidence in growth in the 4% range",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DQWY0azRfdll6b05OcUhJZTJxQmVQVjBhVXBTOVFJOS1RTzdmYUl0R1lQUWR0VHFjeklIZmVxOWVuYkg0LUd1UFNDR3k4Zi1IRm9CUVJ6SDdpYjZLaXNGejNWVl9qeHBQSWxj?oc=5",
+   "published_utc": "2026-11-27T08:31:00+00:00",
+   "title_original": "기준금리 3.75%까지 점 찍은 '매파 한은'…4%대 성장 자신감",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "13dee39016c85d1f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51857,24 +51874,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b285270c8bb4a3cd"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "BOJ board saw the need to keep raising rates, September meeting minutes show By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmhERHpXSVVaQ0ZXVE1KdnEzV0xZU3c3aHN6T3JjbGwxSmoxR2gyTkp2R2ZsTXNTaDVKbkRRNm1iVzFEcUpXM2MxS1ZNZUplMm1QMFcwcEE1ZWs2VW4wUHFVTUNLc2stU2hSRExYNXZoQTItRzItY09oSnptWElmcWRoMjhLemdQLTBBTlZONXJ4YVBySWFHWER3U0VZZndLdUtsSEh5T1dzOU5BSjNVRGpfeEVRbGk1ZzNTcm51V1J3TFFLNUE?oc=5",
-   "published_utc": "2026-11-05T00:14:34+00:00",
-   "title_original": "BOJ board saw the need to keep raising rates, September meeting minutes show By Reuters",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1baad1f021296663"
   },
   {
    "source_id": "manual_ia",
