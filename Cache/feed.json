@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T11:22:42.428561+00:00",
- "collected_at_utc": "2026-11-30T11:22:42.428561+00:00",
+ "generated_at_utc": "2026-11-30T11:32:44.062588+00:00",
+ "collected_at_utc": "2026-11-30T11:32:44.062588+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 996,
-  "china": 946,
+  "japan": 997,
+  "china": 945,
   "taiwan": 345,
   "korea": 713
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:58:00+00:00"
+   "newest": "2026-11-30T08:46:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-11-30T17:29:06+08:00"
+   "newest": "2026-11-30T18:28:09+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T11:21:06+00:00"
+   "newest": "2026-11-30T11:13:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:21:16+00:00"
+   "newest": "2026-11-30T09:00:35+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:39:42+00:00"
+   "newest": "2026-11-30T08:16:18+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:44:37+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:44:00+00:00"
+   "newest": "2026-11-30T00:32:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T10:00:12+00:00"
+   "newest": "2026-11-30T11:22:29+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T11:11:59+00:00"
+   "newest": "2026-11-30T11:31:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:29:46+00:00"
+   "newest": "2026-11-30T11:20:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:51:00+00:00"
+   "newest": "2026-11-30T11:13:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's October oil imports rise 4.4%, helped by higher US supplies",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B0LK:0-japan-s-october-oil-imports-rise-4-4-helped-by-higher-us-supplies/",
+   "published_utc": "2026-11-30T11:30:51+00:00",
+   "title_original": "Japan's October oil imports rise 4.4%, helped by higher US supplies",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e5c9235afd3c6cc0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2007,23 +2024,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bfdac62d51cb22fb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B05M:0-vietnam-china-jv-launches-autos-factory-starts-building-chip-robotics-plants/",
-   "published_utc": "2026-11-30T03:30:28+00:00",
-   "title_original": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "16d26f4aba2bad45"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6226,7 +6226,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank launched a 794 billion overnight reverse repurchase operation, with a net investment of 222.5 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWV4dEFUeWkzSFd0S1Etdi04bmJqVmpfTm5iV3Vxa3Jwb01XbENWUGl5bm5scHRMNjhDQWtWS29zTWZXamNjM0ZWR3ZLb2JhTUowUzBuRTRPbGpnODluU1FOVTlxTWNUNWxBcUg0eVNCZFVLYXpEdV9uWWFYOFZTemplMUxDdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UUlZMlpleDdtS21Jb3hfNm9rb29ETy1PaXN3enA0LUt5bWs4U3FpZU41Mm84NHczR25VYUVoMUwzZ1dFRGZtdDJYazBlcmVhU1Y5enpsMjh4Z1Bpcjl4Z3owd1NIMGc1ZlE?oc=5",
    "published_utc": "2026-11-27T01:12:14+00:00",
    "title_original": "央行开展7940亿隔夜逆回购操作，净投放2225亿元",
    "region": "china",
@@ -6238,7 +6238,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7caa13e0406e3fe7"
+   "id": "0ddc1d5075d43d66"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6659,7 +6659,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -6671,7 +6671,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -7984,8 +7984,8 @@
    "id": "33d3d6f1142e1e9d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902",
    "published_utc": "2026-11-26T08:14:00+00:00",
@@ -7998,7 +7998,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "984f302a111a267b"
+   "id": "2f3e69c4a17301be"
   },
   {
    "source_id": "gn_kr_ked",
@@ -12069,9 +12069,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -12082,7 +12082,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc4e3c79bdd88fd4"
+   "id": "19065630a5fa48ac"
   },
   {
    "source_id": "gn_cn_xinhua",

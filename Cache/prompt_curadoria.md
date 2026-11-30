@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T11:22:42.428561+00:00
+Última coleta: 2026-11-30T11:32:44.062588+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          946
+  🇯🇵 Japão          997
+  🇨🇳 China          945
   🇹🇼 Taiwan         345
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
   - [china] Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project
   - [china] The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter
   - [taiwan] The New Taiwan dollar depreciated by 4.68 cents in November. Central Bank: The depreciation is not due to the 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy inte
   - [china] Gigabyte says it followed export rules after Shanghai server report
   - [japan] Bank of Japan chief Ueda says stock slump won't deter rate hikes
-  - [china] Commentary: AI’s Weak Link Is Infrastructure, Not Chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T11:22:42+00:00",
+      "published_utc": "2026-11-30T11:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
