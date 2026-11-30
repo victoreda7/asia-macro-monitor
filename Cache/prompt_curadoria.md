@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T18:22:42.197069+00:00
+Última coleta: 2026-11-30T18:32:44.468450+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
+  🇯🇵 Japão          993
   🇨🇳 China          945
   🇹🇼 Taiwan         347
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [japan] Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street
+  - [japan] Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000
   - [taiwan] TSMC Stocks Climb 4.19% as Foundry Share Hits 75% Before Trump's Arizona Visit
   - [china] Nvidia tightens export controls to prevent diversion of chips to China
   - [korea] Samsung Electronics Stocks Jump 7.04% as Kospi Posts 6% Surge
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share
   - [japan] KKR bids JPY 1,250 per share for Japan curry chain Ichibanya
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
-  - [japan] USD JPY | US Dollar to Yen Live Rate
-  - [japan] Bank of Japan Governor Ueda shows recognition of continuing interest rate hikes, plans to make decisions inclu
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T18:22:42+00:00",
+      "published_utc": "2026-11-30T18:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
