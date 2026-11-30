@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T23:32:44.144622+00:00
+Última coleta: 2026-11-30T23:37:02.162654+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
-  🇨🇳 China          945
+  🇯🇵 Japão          994
+  🇨🇳 China          944
   🇹🇼 Taiwan         347
   🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT
+  - [japan] JAPAN OCT S/A UNEMPLOYMENT RATE 2.4% (SEPT 2.4%); MEDIAN FORECAST 2.4% (RANGE: 2.4% TO 2.5%)
   - [japan] Strengthening export controls for NVIDIA AI semiconductors
   - [china] China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount
   - [china] US Warns on Rising Risks as China Rules Target Supply Chains
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..
   - [japan] BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News
   - [japan] BOJ's Ueda suggests further rate hikes likely
-  - [japan] Bank of Japan Governor says he will raise interest rates “appropriately, including at the December meeting”, n
-  - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T23:32:44+00:00",
+      "published_utc": "2026-11-30T23:37:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
