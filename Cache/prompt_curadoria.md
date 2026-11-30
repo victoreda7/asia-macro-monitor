@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T09:33:19.586230+00:00
+Última coleta: 2026-11-30T09:42:43.544752+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          948
-  🇹🇼 Taiwan         345
+  🇨🇳 China          947
+  🇹🇼 Taiwan         346
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level
+  - [japan] BOJ Rate-Rise Expectations Could Support Yen — Market Talk
   - [korea] After $1tr export milestone, Korea Customs Service turns to small exporters
   - [china] Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia
   - [korea] REG - Samsung Electronics Samsung Elec - SMSD - 2026 3Q Interim Business Report
@@ -44,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Japan Housing Starts Fall More Than Expected In October
   - [japan] USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen
   - [china] China continues anti-dumping duties on polyphenylene sulfide imports
+  - [japan] Bank of Japan Governor says he will raise interest rates “appropriate decisions will be made at every meeting 
   - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
   - [china] Chinese banks to cut rate on interbank demand deposits, sources say
   - [japan] “Two-year government bond auctions are weak, fluctuating due to Bank of Japan governor's remarks” Ushi-san Kum
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
   - [japan] BOJ chief signals strong chance of December rate hike By Reuters
-  - [japan] BOJ Governor Signals Possible December Rate Hike — Update
-  - [japan] Bank of Japan Governor Ueda ``appropriate decision'' on interest rate hike included in decision at December me
-  - [japan] Prime Minister Takaichi “aims to pass the remaining bills during the session” with consumption tax reduction b
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T09:33:19+00:00",
+      "published_utc": "2026-11-30T09:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

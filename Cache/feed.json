@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-11-30T09:33:19.586230+00:00",
- "collected_at_utc": "2026-11-30T09:33:19.586230+00:00",
+ "generated_at_utc": "2026-11-30T09:42:43.544752+00:00",
+ "collected_at_utc": "2026-11-30T09:42:43.544752+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 993,
-  "china": 948,
-  "taiwan": 345,
+  "china": 947,
+  "taiwan": 346,
   "korea": 714
  },
- "elapsed_s": 66.1,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:57:47+00:00"
+   "newest": "2026-11-30T09:27:20+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-27T08:00:00+00:00"
+   "newest": "2026-11-30T09:07:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 55,
+   "count": 60,
    "error": "",
-   "newest": "2026-11-30T15:17:53+08:00"
+   "newest": "2026-11-30T17:29:06+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T09:10:13+00:00"
+   "newest": "2026-11-30T09:34:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T09:08:41+00:00"
+   "newest": "2026-11-30T09:30:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:52:30+00:00"
+   "newest": "2026-11-30T09:30:43+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:44:37+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-11-30T07:00:00+00:00"
   },
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T04:33:31+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T09:32:00+00:00"
+   "newest": "2026-11-30T09:42:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46W00G:0-taiwan-central-bank-has-no-preset-exchange-rate-target-or-specific-defended-level/",
+   "published_utc": "2026-11-30T09:41:11+00:00",
+   "title_original": "Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e0f3b8b785c7e58"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Rate-Rise Expectations Could Support Yen — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261130001478:0-boj-rate-rise-expectations-could-support-yen-market-talk/",
+   "published_utc": "2026-11-30T09:41:00+00:00",
+   "title_original": "BOJ Rate-Rise Expectations Could Support Yen — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5f367164acc9aa3f"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -651,11 +687,11 @@
    "id": "02841da930200ea7"
   },
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "Gigabyte says it followed export rules after Shanghai server report",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rOW5Kei1mUFZLMTBSdkRhWnJDV2cwWndOVFBtLTRFWlV6Nld3OFRfTVhWUmtyX3hJREVITmxvMGt3WlFyT04wUkU5VTFxSmFBenNMbG5HUQ?oc=5",
-   "published_utc": "2026-11-30T07:56:00+00:00",
+   "url": "https://focustaiwan.tw/business/202611300010",
+   "published_utc": "2026-11-30T07:56:58+00:00",
    "title_original": "Gigabyte says it followed export rules after Shanghai server report",
    "region": "china",
    "topics": [
@@ -665,7 +701,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8d73383f2b832cb1"
+   "id": "fa1a19e81441b560"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -808,6 +844,25 @@
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor says he will raise interest rates “appropriate decisions will be made at every meeting including the next meeting” Also mentions the risk of upside in prices (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWJKS3l3eXUxYUJmRmN2TTM4ZUY3MzFLZTQ0b1lpNnFRMWF6eml1MzdYMzU0N3VrX2pLWDI3ellsVzhSYWFSXzhPYkZyWFR1LWlJTy1BU1pTZXJ5QnJxcm9fbTg4eWhyeUJ5R2VSdDY3SkVrSzJ5NS1aZVZHR0tzMTZjYTBKSUhSbUlOVGRB?oc=5",
+   "published_utc": "2026-11-30T06:58:36+00:00",
+   "title_original": "日銀総裁 利上げ「次回含め毎会合で適切に判断」 物価の上振れリスクにも言及 (テレビ朝日系（ANN）)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "58f820960f1c95fa"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to raise interest rates, also mentioning the risk of upside in prices (TV Asahi (ANN))",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RUVVIdjVDejNCeTZUd1I1dE9KTmJXd3Jid29TRnV0cXJZSUhWV1RTSEZBcDN3VzZ2TXM0cmVubWlTZjJxMDBxTlFBTWd0WTl5bjRPTFQ0X3NBRmFfYnVoRlBMeVBQLVJIak5VaDdhS3NadDNzdzZCanZYQVMwWGc?oc=5",
    "published_utc": "2026-11-30T06:58:36+00:00",
@@ -882,9 +937,9 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Director Kamiyama emphasizes the role of central bank money in tokenized finance (new economy)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnMHBKNzl4MWl5N1hjTlBHZ0JZaFpvaThBYlU4b3dsT2F1UWdqbjlDRHBVMDM4MXBHVHpWcFVYV0hsbVhReW83RGtaM2hWdXR6VllrR2VKX2xMcnlWZmxQMEozeUJ2S1dUWHdCWlg0bGFnRXptLVBUemdyemlBR3M?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzNDNktsc2c3ZWRYdk5pa1hyYV81VWdyd3BYNGx0YktWWFRWYXdaRUFRT04zZzBYX21FQktfRG9vSGhnaVFFempnd09TY1ZKXzlGVDFCVE5EUDVScXpPYV82dDk2anhnSlBiS2Z4U1J6aTJvTzY5SWN5WXFSaTFKNTczNmtLQ0NnX0szM3RR?oc=5",
    "published_utc": "2026-11-30T06:34:35+00:00",
-   "title_original": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調（あたらしい経済）",
+   "title_original": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調 (あたらしい経済)",
    "region": "japan",
    "topics": [
     "monetary"
@@ -893,7 +948,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a935722a43a24471"
+   "id": "27d36841dc0f5a50"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1924,23 +1979,6 @@
    "id": "86729752a1a8cbd5"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075",
-   "url": "https://www.tradingview.com/news/dpa_afx:941ae1e0b6154:0-china-sets-yuan-central-parity-at-6-7080-mon-vs-6-7075/",
-   "published_utc": "2026-11-30T01:58:54+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "900819b8f27faeba"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodative'' (Mainichi Shimbun)",
@@ -2062,23 +2100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a4f0f0c39f1f5476"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B03Q:0-japan-s-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/",
-   "published_utc": "2026-11-30T01:48:35+00:00",
-   "title_original": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "421d26912a744beb"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2381,24 +2402,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e752793b4760b8d9"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor says interest rate hike will be decided including next meeting (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vckxfaXZPbTVDNnYxbTJucnVZYXlQeVI4UWliRktsVUtwOHl3d05iR1N3WVY5VnRabGktVlFwWmtSZDM3NlpEVEFGeG4tVG5NYmNCcnU0VjY2ZUtGd1RiQUY0bTdWNGJzM0VLV19SbU91ZnVmNHNOWGJLOXhyZGs?oc=5",
-   "published_utc": "2026-11-30T01:13:00+00:00",
-   "title_original": "利上げ「次回会合含め判断」と日銀総裁（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c3636f429a0a0da0"
   },
   {
    "source_id": "boj_whatsnew",
@@ -6418,7 +6421,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -6430,7 +6433,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -9604,7 +9607,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "BOK raises key rate to 3.25 pct",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iNktFemZTQnU5alV5YnNVRmpwa2dJZ1hScElwMkMzMDd5UGphWEtVTzVZbV9qTDE3ZFRvZzBwUk9oSEhWWDVweERKNDRRdXdTVkJrNmxaVi14UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SMklfdnJvUFVPdmNPUjFXLVhaZkg5VDRMMEFXbHhYamRlTGlLYTNkTUJFUl80ZF9DS0dzN2dQYTQ5dlkzM2VFZlNsMWZuX2xDVFg5ZV9DRG56NGxMSEZzZVlsZk1LekJFMmdHbVZfakZ5VndCVVJv?oc=5",
    "published_utc": "2026-11-26T01:02:23+00:00",
    "title_original": "BOK raises key rate to 3.25 pct",
    "region": "korea",
@@ -9615,7 +9618,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4d6cff2cfb823266"
+   "id": "a176c0d438a0cc02"
   },
   {
    "source_id": "boj_whatsnew",
