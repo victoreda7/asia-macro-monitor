@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T21:12:48.220982+00:00
+Última coleta: 2026-11-30T21:22:49.460439+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          943
+  🇯🇵 Japão          995
+  🇨🇳 China          944
   🇹🇼 Taiwan         347
   🇰🇷 Coreia do Sul  714
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [japan] “Are employment support businesses really evil?” Companies that use them, experts, and businesses engage in he
   - [japan] How will food tax cuts affect supermarkets? Why President Life asserts that "opportunistic price increases wil
   - [china] US warns companies of rising business risks in China ahead of Trump-Xi summit
+  - [china] US Warns on Rising Risks as China Rules Target Supply Chains
   - [japan] Ruling party: “Reducing the number of seats and enacting consumption tax reduction” Opposition party: “Pursue 
   - [japan] Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street
   - [japan] Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's October oil imports rise 4.4%, helped by higher US supplies
   - [china] Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up
   - [china] Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project
-  - [china] The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T21:12:48+00:00",
+      "published_utc": "2026-11-30T21:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
