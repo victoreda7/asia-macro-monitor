@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T17:52:43.393483+00:00
+Última coleta: 2026-11-30T18:04:57.030089+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
-  🇨🇳 China          947
-  🇹🇼 Taiwan         346
-  🇰🇷 Coreia do Sul  714
+  🇯🇵 Japão          992
+  🇨🇳 China          945
+  🇹🇼 Taiwan         347
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Stocks Climb 4.19% as Foundry Share Hits 75% Before Trump's Arizona Visit
   - [china] Nvidia tightens export controls to prevent diversion of chips to China
+  - [korea] Samsung Electronics Stocks Jump 7.04% as Kospi Posts 6% Surge
+  - [korea] SK hynix Stocks Soar 11.44% as Buyback Doubles and Seoul Rallies
   - [japan] Japan To Extend Autonomous Vehicle Recalls To AI Developers, Nikkei Reports
   - [china] Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe
   - [japan] Consumption tax reduction bill Legislature “Prime Minister Takaichi will attend and ask questions” Continue di
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] KKR launches tender offer for CoCo Ichibanya at JPY 1,250 per share
   - [japan] USD JPY | US Dollar to Yen Live Rate
   - [japan] Bank of Japan Governor Ueda shows recognition of continuing interest rate hikes, plans to make decisions inclu
-  - [japan] Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)
-  - [china] Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site
-  - [china] Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T17:52:43+00:00",
+      "published_utc": "2026-11-30T18:04:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
