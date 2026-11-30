@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-30T16:52:42.665303+00:00",
- "collected_at_utc": "2026-11-30T16:52:42.665303+00:00",
+ "generated_at_utc": "2026-11-30T17:02:55.107937+00:00",
+ "collected_at_utc": "2026-11-30T17:02:55.107937+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 346,
   "korea": 716
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 33.7,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-11-30T16:37:07+00:00"
+   "newest": "2026-11-30T16:54:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T16:31:02+00:00"
+   "newest": "2026-11-30T16:37:07+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:00:35+00:00"
+   "newest": "2026-11-30T10:26:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T07:03:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -174,22 +190,6 @@
    "newest": "2026-11-30T11:38:28+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-01T00:03:23+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-01T01:28:42+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:25:03+00:00"
+   "newest": "2026-11-30T02:08:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T16:32:47+00:00"
+   "newest": "2026-11-30T16:57:13+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T16:52:25+00:00"
+   "newest": "2026-11-30T17:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T13:55:52+00:00"
+   "newest": "2026-11-30T10:46:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:13:56+00:00"
+   "newest": "2026-11-29T05:13:20+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -342,7 +342,10 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "nikkei_asia",
@@ -1748,7 +1751,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China’s Factory Activity Slump Comes With New Deflationary Fears",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclBJTnBRd3hfd1lVYUMwczRJaGpSVFIzWUVoeUd1UEUxMEVrLWZURVF3TUk2cTByUXRoNzlONUV2UTB6V05xSDRXbC1YUE5NVkRtcFNpUVdhbDlyc0h2ZElwcV9OOEJpa0RORkd4SXJWdGZ0QjlDT2UxQWlKVVlWVi1HYnU5R01tMHVwNGVxZTY4N05pSXZIVGN1NDdjelBPSkY0cFpqdDVmc2FyYS1VeHI4dTQ?oc=5",
    "published_utc": "2026-11-30T06:25:00+00:00",
@@ -8242,23 +8245,6 @@
    "id": "674daeb34b42d3ab"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "The Bank of Korea raised its base interest rate to 3.25%. Why did it choose to raise it this time?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWUV5SkJHSUhQUk5qVUUtQ1NlbVAyTXA1ZFJUdW5HbjQyNkRveTBvNVNYMWl2X3h5eVFzYlVxd2xoT2dxS0E5b3h3MFhhWHpTTXc?oc=5",
-   "published_utc": "2026-11-26T08:15:17+00:00",
-   "title_original": "기준금리 3.25%로 올린 한은, 이번엔 왜 인상을 택했을까?",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "33d3d6f1142e1e9d"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi will revise the tax system next year “to promote investment and lead to growth”",
@@ -9331,6 +9317,23 @@
    "live_wire": false,
    "manual": false,
    "id": "30e5bf209af03965"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "The Bank of Korea raised its base interest rate to 3.25%. Why did it choose to raise it this time?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yTnBqN2ZqVVRoY0VTbEdrZUtueGI0VEZZOFpHbzBFRjZ0MGFSQ1hHZFRaVzFEOHlFMmtZTEozdmlpT0g5aGFuNE1wdE9GQ3Z2VFNNSDJkNTNaZw?oc=5",
+   "published_utc": "2026-11-26T03:16:42+00:00",
+   "title_original": "기준금리 3.25%로 올린 한은, 이번엔 왜 인상을 택했을까?",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "314dbd37b546d747"
   },
   {
    "source_id": "gn_kr_bok",
@@ -12344,7 +12347,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
@@ -13896,7 +13899,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "The latest announcement from the central bank: it will carry out 800 billion yuan MLF operations",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRU0yVlVGTUV2ZnFYc2JLME1jMG45WUJnVGcyeTJ2TU5yN0xRTmEwcmIydmxpb2UtZDdMUmdYQTk3ZEs0aE5Ka3VkcFB6YmRFYkxrNnU3UzB0RU9HVGdOaE1rb2pxRVE?oc=5",
    "published_utc": "2026-11-24T12:58:00+00:00",
