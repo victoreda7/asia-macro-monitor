@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T06:42:51.390341+00:00
+Última coleta: 2026-11-30T06:52:42.990330+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          994
   🇨🇳 China          949
   🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  715
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese banks to cut rate on interbank demand deposits, sources say
+  - [japan] “Two-year government bond auctions are weak, fluctuating due to Bank of Japan governor's remarks” Ushi-san Kum
+  - [japan] Stock prices “will rise significantly in the long run” Bank of Japan Governor Ueda (Jiji Press)
+  - [japan] Bank of Japan Director Kamiyama emphasizes the role of central bank money in tokenized finance (new economy)
+  - [japan] At 3 p.m., the dollar was stuck at around 159 yen, the Bank of Japan governor's remarks were as expected, and 
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
   - [japan] BOJ chief signals strong chance of December rate hike By Reuters
   - [japan] BOJ Governor Signals Possible December Rate Hike — Update
@@ -25,7 +30,6 @@ Total: 3000 manchetes
   - [china] China Manufacturing Activity Shrinks
   - [china] China Nov LNG imports seen dipping on high spot prices
   - [china] Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
-  - [china] Chinese banks to cut rate on interbank demand deposits, sources say
   - [taiwan] Viking Global makes TSMC its top holding, exits Microsoft, and halves Meta
   - [korea] Korea's chip exposure to US tech giants deepens: BOK
   - [korea] Why is SK Hynix stock surging today?
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
   - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [korea] S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK
-  - [japan] Ibiden To Spend About 2 Trln Yen To Build 4 New Chip Equipment Factory Buildings, Nikkei Reports
-  - [china] Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'
-  - [korea] Hanmi Semiconductor Co., To Increase Investment On HBM Hybrid Bonder Factory To 44.5 Billion Won From 28.4 Bil
-  - [japan] Auction Result of 2-Year JGBs on November 30, 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T06:42:51+00:00",
+      "published_utc": "2026-11-30T06:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
