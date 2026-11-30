@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T03:42:48.909113+00:00
+Última coleta: 2026-11-30T03:52:41.894686+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          989
-  🇨🇳 China          954
+  🇨🇳 China          953
   🇹🇼 Taiwan         341
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [korea] Hanmi Semiconductor Co., To Increase Investment On HBM Hybrid Bonder Factory To 44.5 Billion Won From 28.4 Bil
   - [japan] Auction Result of 2-Year JGBs on November 30, 2026
   - [china] Vietnam-China JV launches autos factory, starts building chip, robotics plants
   - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [Breaking News] Further interest rate hike will be decided in December, Bank of Japan Governor Ueda says, “Fin
   - [japan] Additional interest rate hike to be decided in December; Bank of Japan Governor Ueda gives speech in Nagoya (J
   - [korea] Mirae Asset Securities' high-yield investors bought the most Samsung Electronics shares on the morni..
-  - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T03:42:49+00:00",
+      "published_utc": "2026-11-30T03:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
