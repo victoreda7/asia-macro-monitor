@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T16:43:01.915100+00:00
+Última coleta: 2026-11-30T16:52:42.665303+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to extend autonomous vehicle recalls to AI developers
   - [korea] Why did Micron, SK Hynix and SanDisk shares rise on Monday?
   - [korea] Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?
   - [china] Nvidia Faces Fresh Scrutiny Over China Chip Sales
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Yuanjie Semiconductor Technology's Unit Plans To Invest Up To 1.2 Billion Yuan In Project
   - [taiwan] Hekujin talks about merger, if there is a suitable partner, it does not rule out the possibility of Taiwan cen
   - [taiwan] Taiwan Central Bank: Has No Preset Exchange Rate Target Or Specific Defended Level
-  - [japan] BOJ Rate-Rise Expectations Could Support Yen — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T16:43:02+00:00",
+      "published_utc": "2026-11-30T16:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
