@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T04:42:43.850773+00:00
+Última coleta: 2026-11-30T04:52:48.725643+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
-  🇨🇳 China          950
+  🇯🇵 Japão          991
+  🇨🇳 China          949
   🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  718
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ’s Ueda signals possible rate hike at December meeting
+  - [japan] Chief Cabinet Secretary Kihara: “Defense spending will be considered during the budget formulation process, in
+  - [china] China's PMIs Signal Economic Growth Remains Sluggish — Market Talk
   - [china] China factory output returns to growth, but demand remains weak in November
   - [taiwan] Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
   - [japan] Bank of Japan to raise interest rates in December: The focus of monetary policy will shift from oil prices to 
   - [china] China's yuan hovers at 4-week high, set for 5th straight monthly rise
   - [china] It's not about anime or low prices...Japan's "unknown strength" as seen by a Chinese student who fled his home
+  - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [korea] S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK
   - [japan] Ibiden To Spend About 2 Trln Yen To Build 4 New Chip Equipment Factory Buildings, Nikkei Reports
   - [china] Fitch rates Syngenta's proposed yuan bonds 'A', S&P assigns 'BBB+'
@@ -43,7 +47,6 @@ Total: 3000 manchetes
   - [japan] JGB Yields Rise as Japan Chip Stocks Gain Sharply — Market Talk
   - [china] Vietnam-China JV launches automobile factory, starts building chip, robotics plants near Hanoi
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
-  - [korea] North Korea’s Kim to Visit China for Possible Summit With Xi
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
   - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
   - [japan] Japan's 10-year bond yield jumps as BOJ chief signals December rate hike
   - [china] The central bank conducted a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate 
-  - [china] On November 30, the central bank launched a 1.0835 billion yuan overnight reverse repurchase operation.
-  - [china] The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation with an interest rate o
-  - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T04:42:44+00:00",
+      "published_utc": "2026-11-30T04:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
