@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T01:24:16.868281+00:00
+Última coleta: 2026-11-30T01:32:42.612897+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
@@ -17,7 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] BOJ will make 'appropriate' rate decision including at next meeting, Ueda says
+  - [japan] BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says
+  - [china] The central bank's reverse repurchase operation netted 289.5 billion yuan today
+  - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan Governor (Kyodo News)
+  - [japan] Bank of Japan Governor says interest rate hike will be decided including next meeting (Kyodo News)
   - [japan] Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)
   - [japan] Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes
   - [japan] Japan industrial production unexpectedly eases in Oct; retail sales rise
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Suzhou Lieqi Says To Sell 13.75 Mln Shares At 97.53 Yuan Apiece In Shenzhen Listing
   - [japan] Asahi suspension of publication of analysis article on Prime Minister's press conference
   - [china] Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech
-  - [china] Trump's GDP Boost, China's Power Surge, Peter Schiff's Crisis Warnings and More: This Week in Economics
-  - [taiwan] Business groups urge post-election unity, energy policy shift
-  - [taiwan] 2026 ELECTIONS Business groups urge post-election unity, energy policy shift
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T01:24:17+00:00",
+      "published_utc": "2026-11-30T01:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
