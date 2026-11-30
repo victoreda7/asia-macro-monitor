@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T08:34:56.289587+00:00
+Última coleta: 2026-11-30T08:42:43.195027+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -17,8 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea Customs Service steps up war against drugs
   - [korea] Korea Customs Service expands global cooperation amid trade uncertainties
   - [japan] Bank of Japan Governor Ueda gives speech in Nagoya: ``We will make an appropriate decision, including next mon
+  - [korea] The Korean economy is expected to record a high real growth rate of nearly 4% this year and next yea..
   - [japan] Bank of Japan Governor Ueda decides to raise interest rates, including at December meeting; caution about stoc
   - [china] China approves JV between CNPC Kunlun Manufacturing, Unitree and Beijing Fanjie Intelligent Technology
   - [japan] Taki Chemical Co Ltd - To Buy Back Up To 2.16 % Of Shares Worth 800 Million Yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's retail sales beat forecasts in October; industrial output unexpectedly contracts
   - [japan] ``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
-  - [japan] BREAKING NEWS: Price moves broadly in line with BOJ outlook since Oct. policy meet: Ueda
-  - [japan] AI demand is “extremely strong”, says Bank of Japan governor (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T08:34:56+00:00",
+      "published_utc": "2026-11-30T08:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
