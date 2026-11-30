@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T05:04:09.876868+00:00
+Última coleta: 2026-11-30T05:12:42.993231+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
-  🇨🇳 China          948
+  🇯🇵 Japão          993
+  🇨🇳 China          947
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting By Investing.com
+  - [japan] AI demand is “extremely strong”, says Bank of Japan governor (Kyodo News)
+  - [china] Asian stocks caught between U.S. export controls and China localisation
+  - [china] China's PMI economy has shrunk for the second consecutive month Legal Person: Export growth will slow down in 
   - [china] Nvidia chip leak fears: Trump adviser plays down risks, remains mum on China access
   - [korea] Global SM, a precision metal manufacturing company, announced on the 30th that it recorded a consoli..
   - [japan] BOJ’s Ueda signals possible rate hike at December meeting
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY1,083.5 BLN VIA O/N REVERSE REPO MON
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7080 MON VS 6.7075
   - [japan] Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodativ
-  - [japan] Bank of Japan to consider rate hike at every meeting, including next one: governor
-  - [japan] Interest rate hike, decision to be made at December meeting, Bank of Japan governor wary of price rise (Kyodo 
-  - [japan] Bank of Japan rate hike to be decided in December, Governor Ueda wary of rising prices (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T05:04:10+00:00",
+      "published_utc": "2026-11-30T05:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

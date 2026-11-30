@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-11-30T05:04:09.876868+00:00",
- "collected_at_utc": "2026-11-30T05:04:09.876868+00:00",
+ "generated_at_utc": "2026-11-30T05:12:42.993231+00:00",
+ "collected_at_utc": "2026-11-30T05:12:42.993231+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 992,
-  "china": 948,
+  "japan": 993,
+  "china": 947,
   "taiwan": 343,
   "korea": 717
  },
- "elapsed_s": 115.2,
+ "elapsed_s": 29.9,
  "sources": [
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -73,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 53,
    "error": "",
-   "newest": "2026-11-30T12:00:43+08:00"
+   "newest": "2026-11-30T12:44:46+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-11-30T05:01:09+00:00"
+   "newest": "2026-11-30T05:01:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:56:14+00:00"
+   "newest": "2026-11-30T05:03:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -116,6 +108,14 @@
    "count": 20,
    "error": "",
    "newest": ""
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-11-30T04:39:41+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T04:59:09+00:00"
+   "newest": "2026-11-30T05:07:48+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T01:06:00+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:33:31+00:00"
+   "newest": "2026-11-30T02:08:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-11-30T05:00:34+00:00"
+   "newest": "2026-11-30T05:10:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T22:43:25+00:00"
+   "newest": "2026-11-30T01:44:50+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:31:29+00:00"
+   "newest": "2026-11-30T04:58:52+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:19:47+00:00"
+   "newest": "2026-11-30T04:55:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:51:43+00:00"
+   "newest": "2026-11-30T04:57:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,16 +342,14 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_kr_ked": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "BOJ’s Ueda signals possible rate hike at December meeting By Investing.com",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1F3cmVVbDU4elZ5M3otWnpFb3M4Q0pmS1F3cXE2SFpOSlB1dWxzUjVQOGYxNFdhczFWVWVOcGlwbmxOb21KN0tDTFpyMXlCVUY1UGdXaURiUG9ZTG9UYXdVN0N6dHhxMGN6RS12OUdwNUpJelpIVEVoSUpGV0pYcHgzM0M2X1RyU3RRTElGX2R5UmFGMlBvV2tiLXk1UHo3NER0UUt0ekpyby1Bb1hXeHJHS01aX0pG?oc=5",
-   "published_utc": "2026-11-30T04:56:14+00:00",
+   "published_utc": "2026-11-30T05:03:45+00:00",
    "title_original": "BOJ’s Ueda signals possible rate hike at December meeting By Investing.com",
    "region": "japan",
    "topics": [
@@ -362,6 +360,59 @@
    "live_wire": false,
    "manual": false,
    "id": "0b040f8fff12fc91"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "AI demand is “extremely strong”, says Bank of Japan governor (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnaG5VN0lPUUZQcklSTW1MTEdiZDhWZUpvNEc0TkZnbnVpS0R0b1E4WHdGS1ItdXF0WlFoMkdLb0Z5emVhdmh6ZUlGbGotR016eW14LXk5THo0Q2ppR0R4LW1jR1hldEd1UjR6RjNzZTU1NURBV25tLVlua2RibUE?oc=5",
+   "published_utc": "2026-11-30T04:58:52+00:00",
+   "title_original": "AI需要「非常に好調」と日銀総裁（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e510a74d1f2d2529"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asian stocks caught between U.S. export controls and China localisation",
+   "url": "https://www.investing.com/news/stock-market-news/asian-stocks-caught-between-us-export-controls-and-china-localisation-93CH-5054902",
+   "published_utc": "2026-11-30T04:57:55+00:00",
+   "title_original": "Asian stocks caught between U.S. export controls and China localisation",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "32a3e34bfb34aa98"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "China's PMI economy has shrunk for the second consecutive month Legal Person: Export growth will slow down in 2027 and there will be great pressure | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hcnVSZlQxdFVtWnFWODAzaDl6ZTZyem81RmxMaEM5c0Z2cXlaR19jNTh3ZDhKNXQ3OWNXRW5tV1psWEl1SFdGVkpYcFhoa05GMlc0RG9kUzJkZkFXTHc?oc=5",
+   "published_utc": "2026-11-30T04:55:00+00:00",
+   "title_original": "中國PMI連2月景氣收縮法人：2027出口成長趨緩壓力大| 兩岸",
+   "region": "china",
+   "topics": [
+    "activity",
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "382b1388c3e80d2f"
   },
   {
    "source_id": "tradingview_live",
@@ -450,11 +501,11 @@
    "id": "cf76143bced7f1ec"
   },
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52TVZQMVlMdDdlN0FpTlMteHF3cm5qbHFmdHZKU1hEcHVBejQ2MUpyc2piUjNYZi1XekFmbHZUa1hZcUR1TkxFWGNIbmkydTBqSTM2OUNXZw?oc=5",
-   "published_utc": "2026-11-30T04:44:00+00:00",
+   "url": "https://focustaiwan.tw/business/202611300006",
+   "published_utc": "2026-11-30T04:44:46+00:00",
    "title_original": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
    "region": "taiwan",
    "topics": [
@@ -464,7 +515,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4e29f842bfb9228e"
+   "id": "8f012be437976812"
   },
   {
    "source_id": "investing_live",
@@ -5481,7 +5532,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -5493,7 +5544,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51829,57 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c53528ca9edf5d3c"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Wall Street Is Helping China Build a Global Yuan",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzljeWtTWFlqTGpyUklsMlhoVW4yT29OUHFWcjF5bUhVcGNSdm1ndHpYUWZUUjdLeFRjYlBic0lYSGIwME96RE1MeHdrWW1JTnMzU2tTSlVpSzlJenJpYUt4MlBsZzRZd2hGYWZGTndKcm5oeWEzenNkSGlxVm5yaV9INmhWQkh1WlNIbkZ1aTNqNUNtbmE5UzRxZFlUc2NCbE1GYi1zc1FsQnlPYjdKNlpVaG5YYzhidkExQ3NON0lERUU?oc=5",
-   "published_utc": "2026-11-04T18:01:11+00:00",
-   "title_original": "Wall Street Is Helping China Build a Global Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4285a7fa6d3686f6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Europe to invest €525 million in chip startups to catch up with US and China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46L147:0-europe-to-invest-525-million-in-chip-startups-to-catch-up-with-us-and-china/",
-   "published_utc": "2026-11-04T17:41:04+00:00",
-   "title_original": "Europe to invest €525 million in chip startups to catch up with US and China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7f785d0556905a64"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia's China Customers Face a Stunning 99% Chip Shortfall",
-   "url": "https://www.tradingview.com/news/gurufocus:6e337604a094b:0-nvidia-s-china-customers-face-a-stunning-99-chip-shortfall/",
-   "published_utc": "2026-11-04T17:14:04+00:00",
-   "title_original": "Nvidia's China Customers Face a Stunning 99% Chip Shortfall",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "738824aa6b86567c"
   },
   {
    "source_id": "manual_ia",
