@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T06:13:01.371049+00:00
+Última coleta: 2026-11-30T06:22:43.212453+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
-  🇨🇳 China          950
+  🇯🇵 Japão          993
+  🇨🇳 China          949
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [japan] Auction Result of 2-Year JGBs on November 30, 2026 (For JGB Market Special Participants)
   - [japan] BOJ Governor Signals Possible December Rate Hike — Update
   - [japan] Prime Minister Takaichi “aims to pass the remaining bills during the session” with consumption tax reduction b
   - [china] China Manufacturing Activity Shrinks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Vietnam-China JV launches autos factory, starts building chip, robotics plants
   - [japan] [Tokyo Foreign Exchange] Dollar, mid-159 yen level = sluggish following Bank of Japan Governor Ueda's lecture 
   - [japan] Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, includin
-  - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T06:13:01+00:00",
+      "published_utc": "2026-11-30T06:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
