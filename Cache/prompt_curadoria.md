@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T07:31:23.589944+00:00
+Última coleta: 2026-11-30T07:32:52.447381+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          949
+  🇯🇵 Japão          995
+  🇨🇳 China          948
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including
   - [japan] JGB yields rise after BOJ chief signals December rate hike
   - [japan] Stock price rose by more than 1,300 yen, recovered to the 60,000 yen level, bought orders for AI and semicondu
   - [japan] Japan Housing Starts Fall More Than Expected In October
+  - [japan] USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen
   - [china] China continues anti-dumping duties on polyphenylene sulfide imports
   - [japan] Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to 
   - [china] Chinese banks to cut rate on interbank demand deposits, sources say
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan manufacturing conditions improve in October on AI demand: TIER
   - [china] China factory output returns to growth, but demand remains weak in November
   - [taiwan] Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
-  - [china] The People's Bank of China reverse repurchase operation net investment of 289.5 billion yuan
-  - [japan] Bank of Japan to raise interest rates in December: The focus of monetary policy will shift from oil prices to 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T07:31:23+00:00",
+      "published_utc": "2026-11-30T07:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
