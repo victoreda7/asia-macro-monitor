@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T01:03:19.690194+00:00",
- "collected_at_utc": "2026-12-01T01:03:19.690194+00:00",
+ "generated_at_utc": "2026-12-01T01:12:51.752166+00:00",
+ "collected_at_utc": "2026-12-01T01:12:51.752166+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 998,
-  "china": 945,
+  "japan": 999,
+  "china": 944,
   "taiwan": 343,
   "korea": 714
  },
- "elapsed_s": 64.1,
+ "elapsed_s": 38.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T21:29:00+00:00"
+   "newest": "2026-11-30T16:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-01T00:49:33+00:00"
+   "newest": "2026-12-01T01:08:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:00:35+00:00"
+   "newest": "2026-11-30T10:26:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T00:36:28+00:00"
+   "newest": "2026-12-01T01:11:31+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T22:00:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:43:44+00:00"
+   "newest": "2026-11-30T22:31:57+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T01:01:53+00:00"
+   "newest": "2026-12-01T01:11:25+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T20:07:16+00:00"
+   "newest": "2026-11-30T23:10:27+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T13:08:32+00:00"
+   "newest": "2026-12-01T00:24:41+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T00:02:31+00:00"
+   "newest": "2026-11-30T16:56:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261130009218:0-south-korea-s-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-update/",
+   "published_utc": "2026-12-01T01:09:00+00:00",
+   "title_original": "South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a09a6c6a61d1e7a8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japanese government bond yields edge higher on BOJ hike bets",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C016:0-japanese-government-bond-yields-edge-higher-on-boj-hike-bets/",
+   "published_utc": "2026-12-01T01:06:26+00:00",
+   "title_original": "Japanese government bond yields edge higher on BOJ hike bets",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e393b80b3501de0"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -6392,23 +6427,6 @@
    "id": "9fdfcba18f9ba912"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BREVOWWRDUjV6bjRGbXZpUHplMHhZRmROZ3NwaUxtX2toaVVGU2ZJRDlpV0E4UVdjc1FMT3N2SUVrSER5dnNlZG9BNC1KdEdVSDM1MWd2N0JXRWZaS2ZkMkNabUJEUG1ZQUhzcHNHYU5GU2dyUWEzTmMzVWo?oc=5",
-   "published_utc": "2026-11-27T06:15:15+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d91e915502641992"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Silicon 4.0 arrives as AI rewrites semiconductor economics, says Etron Chairman",
@@ -6492,6 +6510,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fdd876c7b4e578b4"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNk40MUdMWlhxVGtlUWdUcGR0R01TODBDaTlDUERtcmhFUkEzQWVUOTJ1Y1F3YzJZQkRsS2o3TmRYV3NfQVl0Qk9OUk93VjViWl9UT2ZtaHFsZk1sM1UxWnBJT0JlUjliS3VSWkl3ZVROUm00WnJUdVZZMFI?oc=5",
+   "published_utc": "2026-11-27T05:30:30+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "665d2f662767d94e"
   },
   {
    "source_id": "gn_kr_mk",
@@ -7504,7 +7539,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -7516,7 +7551,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -7882,6 +7917,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "조선일보",
+   "title_en": "The austerity clock is turning again... Base interest rate: 3.25%, third increase this year",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2ltLUxOTXByU2lYMy1vWTFVNno0MzE0Rm1zYy12bXZhb1BfaV9lRXNaV0VmNGxvX04xZ0lwR2l6TjB3WE4wQ0ViRlJSUDdGQ1pyWk1kbkpya0syX2U2VlhZR09wVUlHLWxpNTl1WWV6MmZablB5T2Eza3gtc05zVTZGRURjZ2txb0hFXzRB?oc=5",
+   "published_utc": "2026-11-26T15:57:59+00:00",
+   "title_original": "긴축 시계 다시 돈다… 기준금리 3.25%, 올해 3번째 인상",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "90197cbf99ec0349"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "경상일보",
    "title_en": "Bank of Korea raises base interest rate to 3.25%... Third time in the second half of the year",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFVlFSOXFRWUFWa0c4Y25ScndCYW1rMkJWRmNWR3B6WHE4V182d0tPQk14WWdmNXpnYWpDTzNSNUQwcnZSTlhOTmx3U29oU0lpbmFOX24waW1CY3RRV1dLN0s1Q2NRc2h6T0hGNA?oc=5",
@@ -7947,6 +7999,23 @@
    "live_wire": false,
    "manual": false,
    "id": "236f9ba5b84648af"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한겨레",
+   "title_en": "Loan interest rates rise further to around 5%... Households and businesses in ‘emergency’ due to third base interest rate hike this year",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zVG9IWkxIZTJWeHRZRVFzTFhPN2VCZkVhYW8zV3hNd1NoYWhQbFFUM2Y2RFJuMUEyUTI2SnVKcFNMenZCVzhlMFNHc2UxQUNnS0lFemV1eWMwVkhHWXhRNWRraW1SUUk?oc=5",
+   "published_utc": "2026-11-26T13:32:00+00:00",
+   "title_original": "5% 안팎 대출금리 더 뛴다…올 3번째 기준금리 인상에 가계·기업 ‘비상’",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ea5438394a4d4438"
   },
   {
    "source_id": "focus_taiwan",
@@ -10064,24 +10133,6 @@
    "id": "065d41de7cd2df87"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸셜신문",
-   "title_en": "Bank of Korea raises base interest rate to 3.25%... Growth and price outlook ↑",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RTmRnaFQ3Si1BdkpMNmttTEdDM2RyNngtem5SZ1lUUlNESVBsMFdzWDNvM3kyUVJMSEJReVFBYWMtMXF2VFJOZDluMmEwSnB1X0pjemM1VVQzUVRCVnZCSDNmZC1yeXRURnpZ?oc=5",
-   "published_utc": "2026-11-26T02:46:00+00:00",
-   "title_original": "한은, 기준금리 3.25%로 인상 ... 성장·물가 전망↑",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "58abb8e4db841844"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "``Reacting swiftly'' to rising prices, Bank of Japan Councilor Tamura says, accelerating rate hike pace (Asahi Shimbun)",
@@ -10152,25 +10203,6 @@
    "live_wire": false,
    "manual": false,
    "id": "37982101e6ada388"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "비즈워치",
-   "title_en": "The Bank of Korea raises the base interest rate to 3.25%... 'Semiconductor boom' growth rate of 4% next year",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZWNlZ1NXSnc5djNxRDBkcXFWeUZTZTltaWhJZi05Q0gzU25WaHRWWC1TTEdtYVdCNG9zUF84R1c2WmxCaVBLT09TREFSa2tGVXFqV1FWU3RDbVBzQk9Qcll5Z3R0aG9RYzNF?oc=5",
-   "published_utc": "2026-11-26T02:38:02+00:00",
-   "title_original": "한은, 기준금리 3.25%로 인상…'반도체 호황' 내년 성장률 4%대로",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7b4d1a0c56bd0338"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51833,40 +51865,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f71053c9acfa7763"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Real estate directly donated by grandparents to underage grandchildren has reached nearly 1.4 trilli..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FVmxna2lJZHpleFYyMl82U2IzSEFNZndqYk1fRWVRYi1aM1E5WHVOdmxiSUZDeUF0MHVrOTAxSm9WdEhuVmpyTEdhMEYyMFJOWVE?oc=5",
-   "published_utc": "2026-11-05T08:39:46+00:00",
-   "title_original": "Real estate directly donated by grandparents to underage grandchildren has reached nearly 1.4 trilli..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4a61f5132afb1e0e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Merchants Shekou Industrial Zone October Contract Sales At 18.7 Billion Yuan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46M0M7:0-china-merchants-shekou-industrial-zone-october-contract-sales-at-18-7-billion-yuan/",
-   "published_utc": "2026-11-05T08:32:37+00:00",
-   "title_original": "China Merchants Shekou Industrial Zone October Contract Sales At 18.7 Billion Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "05dd21ab9d18db25"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T01:03:19.690194+00:00
+Última coleta: 2026-12-01T01:12:51.752166+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          998
-  🇨🇳 China          945
+  🇯🇵 Japão          999
+  🇨🇳 China          944
   🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
+  - [japan] Japanese government bond yields edge higher on BOJ hike bets
   - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
   - [japan] Japan manufacturing growth picks up in November, PMI shows
   - [korea] South Korea November exports double to record on chip boom
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe
   - [japan] Consumption tax reduction bill Legislature “Prime Minister Takaichi will attend and ask questions” Continue di
   - [korea] Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement
-  - [japan] Japan to extend autonomous vehicle recalls to AI developers
-  - [korea] Why did Micron, SK Hynix and SanDisk shares rise on Monday?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T01:03:19+00:00",
+      "published_utc": "2026-12-01T01:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
