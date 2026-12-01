@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T10:52:42.195698+00:00
+Última coleta: 2026-12-01T11:02:42.760848+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
   - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
+  - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
   - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
   - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
   - [japan] [Changes in the “world of interest rates”] Why are credit unions and credit unions struggling behind the scene
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T10:52:42+00:00",
+      "published_utc": "2026-12-01T11:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
