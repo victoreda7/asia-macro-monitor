@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T12:13:03.709187+00:00
+Última coleta: 2026-12-01T12:22:46.804474+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
   - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
+  - [japan] Miki Watanabe, worried about the Bank of Japan's debt surplus and hyperinflation as stock prices plummet, from
   - [japan] Miki Watanabe, Managers' Perspective (Sankei Shimbun): Bank of Japan is worried about excessive debt and hyper
   - [china] China, Hong Kong stocks snap three-day rally as investors await more stimulus
   - [korea] Renault Korea's sales surge 15.5% in November on strong exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
   - [china] China May Struggle to Sustain Fuel-Export Surge Through Year-End
   - [taiwan] Taiwan server makers see limited impact from US AI chip curbs
-  - [korea] South Korea Hits $1 Trillion Export Milestone, Eyes Biotech Growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T12:13:03+00:00",
+      "published_utc": "2026-12-01T12:22:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
