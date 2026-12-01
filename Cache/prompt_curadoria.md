@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T05:42:41.853828+00:00
+Última coleta: 2026-12-01T05:52:52.905982+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -17,6 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Manufacturing Growth Softens
+  - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
+  - [japan] S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand
   - [china] China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says
   - [china] China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk
   - [japan] Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics and SK Hynix are paying more than 44 trillion won in cash dividends by year-end
   - [korea] South Korea Exports Extend Robust Growth Despite AI Market Rout
   - [china] CHINA PBOC CONDUCTS CNY1,397 BLN VIA O/N REVERSE REPO TUES
-  - [korea] Gov’t spending set to outpace economic growth, raising fiscal concerns
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
-  - [korea] South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T05:42:42+00:00",
+      "published_utc": "2026-12-01T05:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
