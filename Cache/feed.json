@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-01T07:22:57.392847+00:00",
- "collected_at_utc": "2026-12-01T07:22:57.392847+00:00",
+ "generated_at_utc": "2026-12-01T07:33:35.236950+00:00",
+ "collected_at_utc": "2026-12-01T07:33:35.236950+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 330,
   "korea": 731
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 80.4,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T05:46:00+00:00"
+   "newest": "2026-12-01T06:58:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T07:06:12+00:00"
+   "newest": "2026-12-01T07:30:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +171,23 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T08:52:02+00:00"
+   "newest": "2026-11-30T09:59:50+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-01T15:04:59+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-01T14:43:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T02:14:00+00:00"
+   "newest": "2026-12-01T03:11:00+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T07:19:09+00:00"
+   "newest": "2026-12-01T07:27:31+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T20:39:32+00:00"
+   "newest": "2026-12-01T05:35:00+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T07:20:09+00:00"
+   "newest": "2026-12-01T07:32:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,10 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T22:30:00+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "boj_whatsnew",
@@ -606,6 +603,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e9d9de94bce0f304"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "As fiscal pressures bite, China’s public sector urged to go second-hand",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2JQeklEQ2RpdUZHSVcyQ29vLUpjNWlhQjhlRlBxbEhBcTRIUG8xOE1DVEZxam5xWUp4T1NWWDZVMTdvVzNtSXRjaHVCSldqVlBCRVFubEdXaVpFdW1PVlZ4YmJvNWhIV1UyczRndFlSY1RyLTNxeThyN1l0c2ZuVmlwSDRONWVhYy03aVE3d1dNQVI3QTZIX1ZKN05MVHN4S0MwZFdZU2thdDA4Smk3eDh5clVrZXN3RXRKUmpLc2NyVnRmZXZN?oc=5",
+   "published_utc": "2026-12-01T05:35:00+00:00",
+   "title_original": "As fiscal pressures bite, China’s public sector urged to go second-hand",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "40de0a179c5ef5f7"
   },
   {
    "source_id": "tradingview_live",
@@ -2611,6 +2625,23 @@
    "id": "c3c1e317ce52330e"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Premium yellowtail fetches 3 million yen in Japan auction",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcmpidmFuRy1NN2xFVjVMSG5TY29TVVFLSmtrV1hUNGM3aHAxZk4yaVRHVHFCc0h1d2s1V25MSHRIUTJGYVF1aXlHbHZ2MWpPZk1zNm1SRFdlNXN1MVV6MHlVbw?oc=5",
+   "published_utc": "2026-11-30T09:59:50+00:00",
+   "title_original": "Premium yellowtail fetches 3 million yen in Japan auction",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a82366cf216a5bd5"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Shanghai Fosun Pharmaceutical's Subsidiary Signs Cooperation And Lease Agreements For New Hospital Site",
@@ -2870,23 +2901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a457b73ff65b5b3a"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Premium yellowtail fetches 3 million yen in Japan auction",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcmpidmFuRy1NN2xFVjVMSG5TY29TVVFLSmtrV1hUNGM3aHAxZk4yaVRHVHFCc0h1d2s1V25MSHRIUTJGYVF1aXlHbHZ2MWpPZk1zNm1SRFdlNXN1MVV6MHlVbw?oc=5",
-   "published_utc": "2026-11-30T08:52:02+00:00",
-   "title_original": "Premium yellowtail fetches 3 million yen in Japan auction",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a82366cf216a5bd5"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -10250,23 +10264,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -11522,6 +11519,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -14645,23 +14659,6 @@
    "id": "615a1888bcb8aabe"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to draft 2nd supplementary budget for urgent needs",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02OUtDNjBXbVJETHJUaVNLU3RjMldJQ1VHMW5ORjF6LS10Sm8tRWdMZXBVTDlWRGJoNlY1U0VPa0k5cjZKU3RpaVZYUTVnZ2VZcGNIVjhORXJURlo3UzJaQUhITQ?oc=5",
-   "published_utc": "2026-11-25T01:03:58+00:00",
-   "title_original": "Japan to draft 2nd supplementary budget for urgent needs",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "221aa33c7968f5e0"
-  },
-  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 20)",
@@ -15293,6 +15290,23 @@
    "id": "9a143e615969f0e7"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to draft 2nd supplementary budget for urgent needs",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02OUtDNjBXbVJETHJUaVNLU3RjMldJQ1VHMW5ORjF6LS10Sm8tRWdMZXBVTDlWRGJoNlY1U0VPa0k5cjZKU3RpaVZYUTVnZ2VZcGNIVjhORXJURlo3UzJaQUhITQ?oc=5",
+   "published_utc": "2026-11-24T19:03:00+00:00",
+   "title_original": "Japan to draft 2nd supplementary budget for urgent needs",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "221aa33c7968f5e0"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "Ibiden Stocks Soar 14.98% as AI Substrate Maker Leads Tokyo's Chip Rebound",
@@ -15709,7 +15723,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "手机搜狐网",
+   "source_name": "Sohu",
    "title_en": "The latest announcement from the central bank: it will carry out 800 billion yuan MLF operations",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRU0yVlVGTUV2ZnFYc2JLME1jMG45WUJnVGcyeTJ2TU5yN0xRTmEwcmIydmxpb2UtZDdMUmdYQTk3ZEs0aE5Ka3VkcFB6YmRFYkxrNnU3UzB0RU9HVGdOaE1rb2pxRVE?oc=5",
    "published_utc": "2026-11-24T12:58:00+00:00",
@@ -18523,6 +18537,23 @@
    "live_wire": false,
    "manual": false,
    "id": "943f04f2e09b1845"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Fiscal Revenue Returns to Growth, but Spending Remains Weak",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlRPNmFPWUxpLS1WWWZZbV9BcnNMQ3ozVklpVEZ4QkE3emhNNUNnXzN1Q01jN1I0bEJBZWlPekpYV0NxYmE1LS1TWkl2SFR6X3hfQ3k1LTIyeDJpc0o0RTZNNDRxcWdqZmdFNkl0V3hFZ0FDY0tYZHFUVlFuTkFCaEtkUHcxdlB6Rm9rd1lPVzhBRC1XWEl1ZlJxZFkya0dYVFE2ZDdmV3AwQmcxY0JDXzB1ZkdQRFZvWXdJYw?oc=5",
+   "published_utc": "2026-11-23T05:37:00+00:00",
+   "title_original": "China’s Fiscal Revenue Returns to Growth, but Spending Remains Weak",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a356377b17f9d644"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51831,40 +51862,6 @@
    "live_wire": false,
    "manual": false,
    "id": "92fb1d0c43b023a9"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank shrinks and continues to conduct 3-month buyout reverse repurchase",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORElhelN1bE11OE1vMWxQd3dWd1ktaEJZS01qcGZMYTl6c3BUaVVBOGpsNi15TXpqMnhLemd3czBwa0YweHdTYUhUdDFBN0ZySkdzMjlPUmhPMFktTEpOeU5EVXRnSE41Z25UYUNQcGZ2RHVlXzJ6a2Jwd19Wdm8tZGhQRVJjMDNFWmwteG9RTDBSX1hVdWkwRkxvNWVoa3ZnT1Bj?oc=5",
-   "published_utc": "2026-11-05T22:20:56+00:00",
-   "title_original": "央行缩量续做3个月期买断式逆回购",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "32e9190a992718b4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "上观新闻",
-   "title_en": "The three-month buyout reverse repurchase volume reduction is continued, and the central bank's \"peak cutting and valley filling\" net withdrawal of 200 billion",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xZy15eDlaZ1pIZTA3Y2ZoTzZYeFNtY2FHSHQwYS1oTktHYkpEeGRxYWQ1MGk5Q05kbmtqT2tlRHdDVWpPTW1VQlR0cFBJVHBYbncxWVduY3g2UQ?oc=5",
-   "published_utc": "2026-11-05T22:14:00+00:00",
-   "title_original": "3个月买断式逆回购缩量续作，央行“削峰填谷”净回笼2000亿",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "94f5d86331bac73b"
   },
   {
    "source_id": "manual_ia",

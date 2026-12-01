@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T07:22:57.392847+00:00
+Última coleta: 2026-12-01T07:33:35.236950+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -32,6 +32,7 @@ Total: 3000 manchetes
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand
   - [china] China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk
+  - [china] As fiscal pressures bite, China’s public sector urged to go second-hand
   - [japan] Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026
   - [china] RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts
   - [china] Nscale's AI business in China faces scrutiny amid new US restrictions on chips, according to FT
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China manufacturing gauge indicates slowest activity in three months
   - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation
   - [china] China's Memory, Advanced Logic Chip Capacity Expected to Quadruple by 2030 — Market Talk
-  - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T07:22:57+00:00",
+      "published_utc": "2026-12-01T07:33:35+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
