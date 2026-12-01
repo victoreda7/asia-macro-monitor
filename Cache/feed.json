@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T11:22:43.909378+00:00",
- "collected_at_utc": "2026-12-01T11:22:43.909378+00:00",
+ "generated_at_utc": "2026-12-01T11:32:44.527295+00:00",
+ "collected_at_utc": "2026-12-01T11:32:44.527295+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 993,
+  "japan": 994,
   "china": 949,
-  "taiwan": 328,
+  "taiwan": 327,
   "korea": 730
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 30.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T10:08:00+00:00"
+   "newest": "2026-12-01T11:30:11+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T11:21:02+00:00"
+   "newest": "2026-12-01T11:26:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-01T11:00:33+00:00"
+   "newest": "2026-12-01T11:19:13+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:16:55+00:00"
+   "newest": "2026-12-01T06:34:36+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-01T19:34:09+09:00"
+   "newest": "2026-12-01T20:23:18+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-01T02:41:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T10:37:17+00:00"
+   "newest": "2026-12-01T11:02:31+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T11:21:59+00:00"
+   "newest": "2026-12-01T11:31:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T10:15:00+00:00"
+   "newest": "2026-12-01T10:29:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:40:02+00:00"
+   "newest": "2026-12-01T11:26:55+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C0EN:0-france-opposes-extension-of-made-in-europe-car-scheme-to-japan-south-korea-says-industry-minister/",
+   "published_utc": "2026-12-01T11:24:44+00:00",
+   "title_original": "France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "56005b40c48ebdca"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84669",
+   "published_utc": "2026-12-01T11:23:18+00:00",
+   "title_original": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ffe158e2046e418"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -396,8 +432,8 @@
    "id": "dd70c73813b1f7c7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -411,7 +447,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1535,23 +1571,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7370b43bf971aaec"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "China manufacturing gauge indicates slowest activity in three months",
-   "url": "https://www.tradingview.com/news/cnbctv:dca803d0b094b:0/",
-   "published_utc": "2026-12-01T02:43:38+00:00",
-   "title_original": "China manufacturing gauge indicates slowest activity in three months",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "39a5a31c343044c5"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -7669,10 +7688,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
+   "source_name": "新浪财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
+   "published_utc": "2026-11-27T08:38:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -7683,7 +7702,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3a319a2095d3cf0a"
+   "id": "71b59b20eaca38ba"
   },
   {
    "source_id": "gn_kr_bok",
@@ -14670,9 +14689,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "手机搜狐网",
+   "source_name": "凤凰网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -14683,7 +14702,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc4e3c79bdd88fd4"
+   "id": "19065630a5fa48ac"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -16393,6 +16412,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ebeb58740ddd2edc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "Economic \"number\" language | 800 billion + 500 billion! The central bank's \"combination punch\"",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ReE8tWnF2aklLTDlKY1REMkg0OVR3U1dKYndPb2h3LWF4bXBpLXYwdkgtTVFXNFJVYnExaVI2dGRjb0NCbE1CRC1JMVI?oc=5",
+   "published_utc": "2026-11-24T11:45:14+00:00",
+   "title_original": "经济“数”语｜8000亿+5000亿！央行“组合拳”出手",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "010b1bd2b13a6bf3"
   },
   {
    "source_id": "tradingview_live",
@@ -51825,41 +51861,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b001372b5fdc8816"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Foxtron stresses localized supply chains as protectionism rises",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkU5RWgtSWo3UncxdzItLXpWRW03aTFqS3Nfc0o1VnltSmVfVUFURUZWeHp6dUx3TE5NTHd4V2hCdmowQUU2YTBmS1p4RmlxSE1kWm5pSUFweVIzOHhIQW1XSU5DUVBGeVoxc0xEcVdzV3pxTUFWcWMwNGt4RUFsWDdUc05QdnJQdmIyY3YxWjJjWnltUEh2d1VjMlhTSU1q?oc=5",
-   "published_utc": "2026-11-06T02:34:09+00:00",
-   "title_original": "Foxtron stresses localized supply chains as protectionism rises",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "72e4fc68ba89e850"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Shimane Bank has fallen into a large deficit forecast and was forced to increase its capital by 10 billion yen. Zentoshin, a major loan recipient, also goes bankrupt | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/962915?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-06T02:30:00+00:00",
-   "title_original": "島根銀行が大幅赤字予想に転落､\"100億円の増資\"を迫られた事情 大口融資先の｢全東信｣も破産 | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9abfefd2633b1a8"
   },
   {
    "source_id": "manual_ia",

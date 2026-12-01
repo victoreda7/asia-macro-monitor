@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T11:22:43.909378+00:00
+Última coleta: 2026-12-01T11:32:44.527295+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          994
   🇨🇳 China          949
-  🇹🇼 Taiwan         328
+  🇹🇼 Taiwan         327
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [japan] France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister
+  - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
   - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
   - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's 20s and 30s Overtake 40s and 50s in Mortgage Debt
   - [taiwan] Fitch estimates that the central bank will not raise interest rates next year and the banking industry's LCR w
   - [japan] Moriroku Co Ltd - To Buy Back Up To 5.56% Of Shares Worth 2.5 Billion Yen
-  - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
-  - [korea] How Busan benefits from hosting Korea's next budget airline giant
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T11:22:44+00:00",
+      "published_utc": "2026-12-01T11:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
