@@ -7,19 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T01:22:43.349428+00:00
+Última coleta: 2026-12-01T01:32:43.253956+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          999
+  🇯🇵 Japão          1001
   🇨🇳 China          944
-  🇹🇼 Taiwan         343
-  🇰🇷 Coreia do Sul  714
+  🇹🇼 Taiwan         340
+  🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [japan] Announcement of 30-year JGBs to Be Issued in December 2026
+  - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Dec 8
+  - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
+  - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
   - [japan] Japanese government bond yields edge higher on BOJ hike bets
+  - [china] CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
+  - [china] Why China Wants to Slow Down the Yuan’s Rise
   - [japan] Japan manufacturing growth picks up in November, PMI shows
   - [korea] South Korea November exports double to record on chip boom
   - [korea] South Korea factory activity expands for 12th straight month, PMI shows
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000
   - [taiwan] TSMC Stocks Climb 4.19% as Foundry Share Hits 75% Before Trump's Arizona Visit
   - [china] Nvidia tightens export controls to prevent diversion of chips to China
-  - [korea] Samsung Electronics Stocks Jump 7.04% as Kospi Posts 6% Surge
-  - [korea] SK hynix Stocks Soar 11.44% as Buyback Doubles and Seoul Rallies
-  - [japan] Japan To Extend Autonomous Vehicle Recalls To AI Developers, Nikkei Reports
-  - [china] Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe
-  - [japan] Consumption tax reduction bill Legislature “Prime Minister Takaichi will attend and ask questions” Continue di
-  - [korea] Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T01:22:43+00:00",
+      "published_utc": "2026-12-01T01:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
