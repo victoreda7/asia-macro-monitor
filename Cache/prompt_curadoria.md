@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T08:32:42.691479+00:00
+Última coleta: 2026-12-01T08:42:43.600207+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
-  🇨🇳 China          948
+  🇨🇳 China          949
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  729
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
+  - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
   - [korea] S. Korean won weakens slightly against US dollar
   - [china] China Imposes Export Controls on Legged Robots
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
   - [china] Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
-  - [korea] Why is Samsung Electronics stock climbing today?
-  - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T08:32:42+00:00",
+      "published_utc": "2026-12-01T08:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

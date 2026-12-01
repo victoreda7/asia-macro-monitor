@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T08:32:42.691479+00:00",
- "collected_at_utc": "2026-12-01T08:32:42.691479+00:00",
+ "generated_at_utc": "2026-12-01T08:42:43.600207+00:00",
+ "collected_at_utc": "2026-12-01T08:42:43.600207+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 992,
-  "china": 948,
+  "china": 949,
   "taiwan": 331,
-  "korea": 729
+  "korea": 728
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-01T08:22:08+00:00"
+   "newest": "2026-12-01T08:35:12+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:56:15+00:00"
+   "newest": "2026-12-01T08:40:03+00:00"
   },
   {
    "source_id": "ked_global",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T02:42:38+00:00"
+   "newest": "2026-12-01T06:16:55+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T02:16:02+00:00"
+   "newest": "2026-12-01T01:28:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T08:32:00+00:00"
+   "newest": "2026-12-01T08:42:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-11-29T22:30:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlVOdTFWUFhpMzdTRWt3VDhRYWRfZjNSVDZ3U3FnU1NweVhQSjNtb1lrSDJxVHZzR2RSVXBKcWZmbk9KWmU0WjZmVzNtajFac0d4RUhSbDBoc0tpTjl3YkhIVktGUlVpdWowN0VZNTdHMjk0eElNTmt3U1FoUzFfa3R1b2ZJYXRHNjJJTWU0NWdZX1lfamtxb01mTVQ1NThsZC1tN042a2lDUDVhaElYa2djZEpEUFVHcDFYZG1fVQ?oc=5",
+   "published_utc": "2026-12-01T08:40:03+00:00",
+   "title_original": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d2805f9d3de543b"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand",
+   "url": "https://www.investing.com/news/economic-indicators/japan-manufacturing-pmi-rises-to-536-in-november-on-ai-demand-93CH-5057696",
+   "published_utc": "2026-12-01T08:35:12+00:00",
+   "title_original": "Japan manufacturing PMI rises to 53.6 in November on AI demand",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c814d9e3ffc2137f"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -762,7 +798,7 @@
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "As fiscal pressures bite, China’s public sector urged to go second-hand",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2JQeklEQ2RpdUZHSVcyQ29vLUpjNWlhQjhlRlBxbEhBcTRIUG8xOE1DVEZxam5xWUp4T1NWWDZVMTdvVzNtSXRjaHVCSldqVlBCRVFubEdXaVpFdW1PVlZ4YmJvNWhIV1UyczRndFlSY1RyLTNxeThyN1l0c2ZuVmlwSDRONWVhYy03aVE3d1dNQVI3QTZIX1ZKN05MVHN4S0MwZFdZU2thdDA4Smk3eDh5clVrZXN3RXRKUmpLc2NyVnRmZXZN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2JQeklEQ2RpdUZHSVcyQ29vLUpjNWlhQjhlRlBxbEhBcTRIUG8xOE1DVEZxam5xWUp4T1NWWDZVMTdvVzNtSXRjaHVCSldqVlBCRVFubEdXaVpFdW1PVlZ4YmJvNWhIV1UyczRndFlSY1RyLTNxeThyN1l0c2ZuVmlwSDRONWVhYy03aVE3d1dNQVI3QTZIX1ZKN05MVHN4S0MwZFdZU2thdDA4Smk3eDh5clVrZXN3RXRKUmpLc2NyVnRmZXZN0gHHAUFVX3lxTE81RGhvMHIxVFlWZ1RyaHlzQnNRM1ZvYzl4U3BsdnpqaE1jMjBmVUp4Y1hUcDZ1RWE0cHU2MlU3LTRCUndDaE5QdGVkNTBvQllQcWVZcC1abFpEbkxkc0FGZ2tCSHhNLUVwb2gwdkh3NzhJNU5sUGlUd2NLaG5JYkxxTEdEYlptZXh3Y0lraF9scWVfNGs2RDAxMXo4akR0bU5XUW9LUFcwQVdLYkxFNlRuemZGRERTc0NlNGh3akRRYkFYa2xXdzg?oc=5",
    "published_utc": "2026-12-01T05:35:00+00:00",
    "title_original": "As fiscal pressures bite, China’s public sector urged to go second-hand",
    "region": "china",
@@ -773,7 +809,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "40de0a179c5ef5f7"
+   "id": "c52362d3841966f5"
   },
   {
    "source_id": "tradingview_live",
@@ -2449,6 +2485,23 @@
    "live_wire": true,
    "manual": false,
    "id": "42d6d9bf9124045d"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China imposes export controls on certain robots, Unitree shares plunge",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
+   "published_utc": "2026-11-30T12:11:00+00:00",
+   "title_original": "China imposes export controls on certain robots, Unitree shares plunge",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "57f277b438b080d2"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -10417,6 +10470,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -11672,23 +11742,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -14324,9 +14377,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "手机搜狐网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -14337,7 +14390,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "19065630a5fa48ac"
+   "id": "bc4e3c79bdd88fd4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -15876,7 +15929,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "The latest announcement from the central bank: it will carry out 800 billion yuan MLF operations",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRU0yVlVGTUV2ZnFYc2JLME1jMG45WUJnVGcyeTJ2TU5yN0xRTmEwcmIydmxpb2UtZDdMUmdYQTk3ZEs0aE5Ka3VkcFB6YmRFYkxrNnU3UzB0RU9HVGdOaE1rb2pxRVE?oc=5",
    "published_utc": "2026-11-24T12:58:00+00:00",
@@ -51809,57 +51862,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ed7b631a513c96c4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea finance minister vows to curb excessive stock market volatility",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46105W:0-south-korea-finance-minister-vows-to-curb-excessive-stock-market-volatility/",
-   "published_utc": "2026-11-05T23:38:18+00:00",
-   "title_original": "South Korea finance minister vows to curb excessive stock market volatility",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cd93184dc2f537a2"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan’s real wages rise for ninth month in September, backing BOJ rate hike",
-   "url": "https://www.investing.com/news/economy-news/japans-real-wages-rise-for-ninth-month-in-september-backing-boj-rate-hike-5006105",
-   "published_utc": "2026-11-05T23:36:57+00:00",
-   "title_original": "Japan’s real wages rise for ninth month in September, backing BOJ rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "26528dc7f4feec08"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen Rises on Haven Demand as CIBC, Nomura See Room for More Gain",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNk44MXhnVVUyWHo0M1o5Yk9ORHJnQ0xRajQxdV96UkR5TC1vMGUwLVJjRGlWQ29uRXFYdG1neFJIdXpYNksxd2JKRlNzYmJCb2RkaWZnMVlUUV84TUFLMGt2N0pnbElZZjNOTXJyVTN6SzRwWU04UTBEZUFEZnMzSmxvalNUX0hnSVZBMG1obkdyLTdZWm1idWRWTFNlOGFvS2g1R1BtNUhrUm9Ia3JMaE0zUHQ?oc=5",
-   "published_utc": "2026-11-05T23:34:39+00:00",
-   "title_original": "Yen Rises on Haven Demand as CIBC, Nomura See Room for More Gain",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ef942713c9292331"
   },
   {
    "source_id": "manual_ia",
