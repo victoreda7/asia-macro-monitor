@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T12:52:49.681394+00:00
+Última coleta: 2026-12-01T13:03:22.363918+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
+  🇯🇵 Japão          992
   🇨🇳 China          951
-  🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  729
+  🇹🇼 Taiwan         327
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan
   - [china] The important, yet untold, story of Chinese students abroad
   - [china] China’s BYD sales growth slows as export momentum weakens
   - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
   - [japan] Main Points of the Study Group on Government Debt Management (11th Round)
-  - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T12:52:49+00:00",
+      "published_utc": "2026-12-01T13:03:22+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
