@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T15:52:43.426717+00:00
+Última coleta: 2026-12-01T16:03:38.930137+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to set first defense export target at $6.3bn by 2035
   - [korea] JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145
   - [taiwan] AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel
   - [japan] Yen on the brink as Japan weighs December rate hike
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China, Hong Kong stocks snap three-day rally as investors await more stimulus
   - [korea] Renault Korea's sales surge 15.5% in November on strong exports
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
-  - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T15:52:43+00:00",
+      "published_utc": "2026-12-01T16:03:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
