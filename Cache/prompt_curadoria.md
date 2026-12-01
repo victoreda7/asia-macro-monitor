@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T07:12:43.605683+00:00
+Última coleta: 2026-12-01T07:22:57.392847+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [japan] Bond Market Survey (November 2026)
   - [china] China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says
   - [korea] MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028
+  - [korea] South Korea's 20s and 30s Overtake 40s and 50s in Mortgage Debt
   - [taiwan] Fitch estimates that the central bank will not raise interest rates next year and the banking industry's LCR w
   - [japan] Moriroku Co Ltd - To Buy Back Up To 5.56% Of Shares Worth 2.5 Billion Yen
   - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation
   - [china] China's Memory, Advanced Logic Chip Capacity Expected to Quadruple by 2030 — Market Talk
   - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
-  - [taiwan] Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T07:12:43+00:00",
+      "published_utc": "2026-12-01T07:22:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
