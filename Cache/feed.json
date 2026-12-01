@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T13:03:22.363918+00:00",
- "collected_at_utc": "2026-12-01T13:03:22.363918+00:00",
+ "generated_at_utc": "2026-12-01T13:12:44.922261+00:00",
+ "collected_at_utc": "2026-12-01T13:12:44.922261+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 992,
-  "china": 951,
-  "taiwan": 327,
+  "china": 950,
+  "taiwan": 328,
   "korea": 730
  },
- "elapsed_s": 60.6,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:50:00+00:00"
+   "newest": "2026-12-01T09:48:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 58,
+   "count": 60,
    "error": "",
-   "newest": "2026-12-01T19:27:42+08:00"
+   "newest": "2026-12-01T20:58:50+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T12:46:58+00:00"
+   "newest": "2026-12-01T13:11:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-01T12:36:39+00:00"
+   "newest": "2026-12-01T12:42:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 24,
    "error": "",
    "newest": "2026-12-01T07:39:55+00:00"
   },
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:08:18+00:00"
+   "newest": "2026-12-01T08:07:54+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-01T13:00:16+00:00"
+   "newest": "2026-12-01T13:02:19+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -360,6 +360,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5c09aff90248f4b3"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Taiwan's manufacturing slows amid concerns over AI development",
+   "url": "https://focustaiwan.tw/business/202612010026",
+   "published_utc": "2026-12-01T12:58:50+00:00",
+   "title_original": "Taiwan's manufacturing slows amid concerns over AI development",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "326edbde24d2dd21"
   },
   {
    "source_id": "scmp_business",
@@ -14949,9 +14966,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -14962,7 +14979,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc4e3c79bdd88fd4"
+   "id": "19065630a5fa48ac"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51843,23 +51860,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c87cd0261c39bbe5"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "EU-China truce under strain as both sides brace for potential trade war",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjVtNGU1dEM3bzhWMDFrSVNJdEhyajJKSG1sS1pUWGdBX084eVRkQ2x6MGd5RWV6bm5GTE9xbVdZRHhZR1M3UzYwekh0MGZOXzJJcTRzUmtlZjN3LU1qMHNPTkhUQmE0Zm5QLXEzLWMtcXUySFotUS1VV0luZzdyUE1acVdtd0VUZC1LaWJSMkV6dThfVWZ1SGxDQWJZZ29zcUY5STREX2pRd3g3Z1pRbVg5c3Q2VVhYU0HSAboBQVVfeXFMTzFXVmdua3JUbjNFTGZWT2o3VjdVUVBmQXVKSWI3VmJmZkJhVTl1ZFBpZm5KZU0xNXB1bktfNDJxMWlQTk1QQWVGdnJ1SE10NHZwVWtlQWxaOE5FMmZnQi1QX0tMQVZVdkFQSjFBOXA2YzVweTJHaGJiMF9nNjdBNmFSWnNpWDlaVUFoaC1ZbW1SSmlkbTVXRUxEaElYTUhTYTFpQXZDU282cEJKWk1hVUpYNWtYd1ozLWhB?oc=5",
-   "published_utc": "2026-11-06T04:37:57+00:00",
-   "title_original": "EU-China truce under strain as both sides brace for potential trade war",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8bfa204c040efbe1"
   },
   {
    "source_id": "manual_ia",
