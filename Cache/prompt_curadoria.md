@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T03:22:42.035042+00:00
+Última coleta: 2026-12-01T03:32:42.298559+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
+  🇯🇵 Japão          995
   🇨🇳 China          945
-  🇹🇼 Taiwan         334
-  🇰🇷 Coreia do Sul  725
+  🇹🇼 Taiwan         333
+  🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
@@ -30,10 +30,12 @@ Total: 3000 manchetes
   - [china] China Exporters' Activity Growth Hits Three-Month Low
   - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
   - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
+  - [korea] South Korea’s tax revenue hits record 400 tn won through October
   - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
   - [korea] Samsung Electronics and SK Hynix are paying more than 44 trillion won in cash dividends by year-end
   - [korea] South Korea Exports Extend Robust Growth Despite AI Market Rout
   - [china] CHINA PBOC CONDUCTS CNY1,397 BLN VIA O/N REVERSE REPO TUES
+  - [korea] Gov’t spending set to outpace economic growth, raising fiscal concerns
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
   - [korea] South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk
   - [korea] South Korea November exports double to record on chip boom
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
   - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
   - [china] Why China Wants to Slow Down the Yuan’s Rise
-  - [korea] South Korea factory activity expands for 12th straight month, PMI shows
-  - [japan] Japan manufacturing growth picks up in November, PMI shows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T03:22:42+00:00",
+      "published_utc": "2026-12-01T03:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
