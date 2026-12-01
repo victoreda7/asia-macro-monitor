@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T10:22:43.753761+00:00",
- "collected_at_utc": "2026-12-01T10:22:43.753761+00:00",
+ "generated_at_utc": "2026-12-01T10:32:52.519115+00:00",
+ "collected_at_utc": "2026-12-01T10:32:52.519115+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 992,
-  "china": 947,
-  "taiwan": 331,
+  "japan": 993,
+  "china": 948,
+  "taiwan": 329,
   "korea": 730
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:05:25+00:00"
+   "newest": "2026-12-01T06:49:16+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T10:12:24+00:00"
+   "newest": "2026-12-01T10:22:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:00:54+00:00"
+   "newest": "2026-12-01T09:39:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-01T19:19:36+09:00"
+   "newest": "2026-12-01T19:22:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-01T02:41:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:00:14+00:00"
+   "newest": "2026-12-01T08:05:03+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T10:22:08+00:00"
+   "newest": "2026-12-01T10:31:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:35:34+00:00"
+   "newest": "2026-12-01T09:13:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T00:08:50+00:00"
+   "newest": "2026-11-29T22:30:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZON00GZX6:0/",
+   "published_utc": "2026-12-01T10:26:12+00:00",
+   "title_original": "Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dd70c73813b1f7c7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,8 +379,8 @@
    "id": "498f06803a9f14e3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -377,7 +394,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "tradingview_live",
@@ -413,6 +430,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d87df13c50a412b2"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTdsd2Ywd2ZlR0ktN1J3OW96ZU9lTTZDRUZWeHZieGc0WUo5cnVWVldueUtPM1BNc1BvZWpDcm9xYkQ1RUFSaFNKTmFBM0JkR3JsZXg5dm5SMzRMYU9heFhJQndzSzlrVVVwcTZWYlppZjFOZm9idHRKQlFFYXVKZmdSTGpCVERfWTduTnNZdDVWUUFBbmFZYnBJWVpTU2N0OW5NRmVMRQ?oc=5",
+   "published_utc": "2026-12-01T09:39:00+00:00",
+   "title_original": "USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c1098743b946edec"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1536,23 +1570,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e444f637a4e1aadf"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C01U:0-philippine-peso-ringgit-fall-taiwan-dollar-rises-among-asian-currencies/",
-   "published_utc": "2026-12-01T02:18:38+00:00",
-   "title_original": "Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b83d1f42a8cc7000"
   },
   {
    "source_id": "nhk_politics",
@@ -9127,7 +9144,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -9139,7 +9156,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -14584,7 +14601,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
@@ -51843,23 +51860,6 @@
    "live_wire": true,
    "manual": false,
    "id": "051c2f05456e2de0"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "In line with international trade fishing and management, the Fisheries Department piloted the opening of exports of eel seedlings and established a traceability management system.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBubTBrejBITDhpNDlOTGE2ZjlRWmdKeXlmZ1B4VGJXdjlYa0lSeW5HMTJBbHpFUmxkeU9zR2R6aTJXNDlHWVNCZHVLQU5jXzZsT0JmTDRR?oc=5",
-   "published_utc": "2026-11-06T02:09:18+00:00",
-   "title_original": "接軌國際貿易捕撈及管理 漁業署試辦鰻苗開放出口及建立溯源管理制度",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "713910c969086a89"
   },
   {
    "source_id": "manual_ia",
