@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T02:12:44.472348+00:00
+Última coleta: 2026-12-01T02:22:41.967976+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies
   - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
   - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
@@ -33,6 +34,7 @@ Total: 3000 manchetes
   - [korea] (2nd LD) S. Korea's monthly exports hit record US$121.6 bln in Nov. on soaring chip sales
   - [china] China controls the export of humanoid and legged robots to strengthen its scientific and technological strateg
   - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
+  - [china] US Warns on Rising Risks as China Rules Target Supply Chains
   - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
   - [japan] Japanese government bond yields edge higher on BOJ hike bets
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Q3 corporate capex up 5.4% y/y, finance ministry says
   - [japan] Kushiro City in Hokkaido re-opens for proposals to utilize former Bank of Japan branch (Kushiro Shimbun electr
   - [korea] The government's tax reform plan, which applies the basic real estate tax deduction for single-famil..
-  - [china] Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny
-  - [japan] JAPAN OCT JOBLESS RATE FLAT AS JOB CUTS/RETIREMENTS ARE UNCHANGED FROM SEPT; QUITS FOR OTHER WORK UP, MORE PEO
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T02:12:44+00:00",
+      "published_utc": "2026-12-01T02:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
