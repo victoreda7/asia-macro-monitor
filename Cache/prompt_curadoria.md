@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T05:32:44.947655+00:00
+Última coleta: 2026-12-01T05:42:41.853828+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
-  🇨🇳 China          949
+  🇨🇳 China          950
   🇹🇼 Taiwan         329
-  🇰🇷 Coreia do Sul  732
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [china] China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says
+  - [china] China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk
+  - [japan] Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026
   - [china] RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts
   - [china] Nscale's AI business in China faces scrutiny amid new US restrictions on chips, according to FT
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Gov’t spending set to outpace economic growth, raising fiscal concerns
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
   - [korea] South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk
-  - [korea] South Korea November exports double to record on chip boom
-  - [japan] Japan Manufacturing PMI Ticks Higher In November - S&P Global
-  - [korea] Korean Won Rides AI Tailwind — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T05:32:45+00:00",
+      "published_utc": "2026-12-01T05:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
