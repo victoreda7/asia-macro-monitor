@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T23:03:39.457678+00:00
+Última coleta: 2026-12-01T23:13:12.008758+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          989
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Inflation Eases in November
   - [korea] South Korea November inflation +2.7% y/y, below forecast
   - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
   - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Loss of about 11 million yen on FX on the day of the Bank of Japan meeting...A trader who traded in large lots
   - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
   - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
-  - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T23:03:39+00:00",
+      "published_utc": "2026-12-01T23:13:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
