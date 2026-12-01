@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T06:32:51.954453+00:00
+Última coleta: 2026-12-01T06:42:44.636135+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
+  🇯🇵 Japão          991
   🇨🇳 China          949
   🇹🇼 Taiwan         329
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028
   - [japan] Moriroku Co Ltd - To Buy Back Up To 5.56% Of Shares Worth 2.5 Billion Yen
   - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
   - [korea] How Busan benefits from hosting Korea's next budget airline giant
   - [japan] BOJ Hikes May Add Upward Pressure on Front-End and Intermediate JGB Yields — Market Talk
   - [japan] Ngk Says It Will Invest 206.5 Billion Yen To Expand Global Production Capacity Of Components Used To Manufactu
+  - [japan] Japan ruling bloc to demand increase in proposed 5-yr defense spending
   - [china] China Manufacturing Growth Softens
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies
   - [china] China Exporters' Activity Growth Hits Three-Month Low
   - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
-  - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
-  - [korea] South Korea’s tax revenue hits record 400 tn won through October
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T06:32:52+00:00",
+      "published_utc": "2026-12-01T06:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
