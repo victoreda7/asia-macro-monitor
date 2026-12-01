@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T05:22:46.926692+00:00
+Última coleta: 2026-12-01T05:32:44.947655+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
-  🇨🇳 China          947
+  🇯🇵 Japão          990
+  🇨🇳 China          949
   🇹🇼 Taiwan         329
   🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [china] RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts
   - [china] Nscale's AI business in China faces scrutiny amid new US restrictions on chips, according to FT
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
   - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
   - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
+  - [china] Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea November exports double to record on chip boom
   - [japan] Japan Manufacturing PMI Ticks Higher In November - S&P Global
   - [korea] Korean Won Rides AI Tailwind — Market Talk
-  - [china] On December 1, the central bank launched a 1.397 billion yuan overnight reverse repurchase operation.
-  - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation today
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T05:22:47+00:00",
+      "published_utc": "2026-12-01T05:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
