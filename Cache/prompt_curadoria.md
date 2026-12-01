@@ -7,17 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T02:52:52.594262+00:00
+Última coleta: 2026-12-01T03:02:45.490001+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          999
-  🇨🇳 China          944
-  🇹🇼 Taiwan         335
-  🇰🇷 Coreia do Sul  722
+  🇯🇵 Japão          998
+  🇨🇳 China          943
+  🇹🇼 Taiwan         336
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
+  - [korea] N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report
+  - [korea] North Korea currency weakening sharply as China trade recovers, Bank of Korea says
+  - [china] China manufacturing gauge indicates slowest activity in three months
+  - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation
   - [china] China's Memory, Advanced Logic Chip Capacity Expected to Quadruple by 2030 — Market Talk
+  - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
   - [taiwan] Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies
   - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
   - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest Rate (November 30 2026)
   - [japan] Japan Unemployment Rate Steady At 2.4%
   - [korea] S. Korea's monthly exports hit $121.6b in Nov. on record chip sales
-  - [china] Guangdong HEC's Key Shareholder, Affiliate Raise Stake For 1.38 Bln Yuan
-  - [korea] South Korea Exports Extend Robust Growth Despite AI Market Rout
-  - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge
-  - [korea] South Korea trade balance grows more than expected in Nov on AI-fueled exports
-  - [japan] Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand
-  - [japan] Japan Q3 corporate capex up 5.4% y/y, finance ministry says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T02:52:52+00:00",
+      "published_utc": "2026-12-01T03:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
