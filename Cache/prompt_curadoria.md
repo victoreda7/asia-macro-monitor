@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T12:42:44.468659+00:00
+Última coleta: 2026-12-01T12:52:49.681394+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          994
   🇨🇳 China          951
-  🇹🇼 Taiwan         327
+  🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
   - [china] The important, yet untold, story of Chinese students abroad
   - [china] China’s BYD sales growth slows as export momentum weakens
+  - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
   - [japan] Main Points of the Study Group on Government Debt Management (11th Round)
   - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
-  - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T12:42:44+00:00",
+      "published_utc": "2026-12-01T12:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
