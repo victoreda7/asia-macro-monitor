@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T04:22:41.794367+00:00
+Última coleta: 2026-12-01T04:32:59.791078+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
+  🇯🇵 Japão          994
   🇨🇳 China          945
   🇹🇼 Taiwan         333
-  🇰🇷 Coreia do Sul  727
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
+  - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
   - [japan] Japanese government bond yields edge higher on BOJ hike bets
-  - [china] China is imposing export controls on key technologies, including walking robots and robotic arms, th..
-  - [china] CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T04:22:42+00:00",
+      "published_utc": "2026-12-01T04:33:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
