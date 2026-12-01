@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T04:42:45.416291+00:00
+Última coleta: 2026-12-01T04:52:48.801776+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
   - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (2nd LD) S. Korea's monthly exports hit record US$121.6 bln in Nov. on soaring chip sales
   - [china] China controls the export of humanoid and legged robots to strengthen its scientific and technological strateg
   - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
-  - [china] US Warns on Rising Risks as China Rules Target Supply Chains
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T04:42:45+00:00",
+      "published_utc": "2026-12-01T04:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
