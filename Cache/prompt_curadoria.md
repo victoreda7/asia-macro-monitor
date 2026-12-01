@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T21:32:43.864680+00:00
+Última coleta: 2026-12-01T21:43:04.978110+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          989
@@ -18,13 +18,13 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
+  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
   - [china] US carmakers must learn from China's EV manufacturing know-how
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
   - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
-  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [china] Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan
   - [japan] Japan to set first defense export target at $6.3bn by 2035
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T21:32:44+00:00",
+      "published_utc": "2026-12-01T21:43:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
