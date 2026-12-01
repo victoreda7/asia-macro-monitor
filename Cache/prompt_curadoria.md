@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T16:42:46.760792+00:00
+Última coleta: 2026-12-01T16:52:52.791512+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T16:42:46+00:00",
+      "published_utc": "2026-12-01T16:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
