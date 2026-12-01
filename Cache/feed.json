@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T14:03:44.043940+00:00",
- "collected_at_utc": "2026-12-01T14:03:44.043940+00:00",
+ "generated_at_utc": "2026-12-01T14:12:57.235274+00:00",
+ "collected_at_utc": "2026-12-01T14:12:57.235274+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 992,
-  "china": 950,
+  "japan": 993,
+  "china": 948,
   "taiwan": 329,
-  "korea": 729
+  "korea": 730
  },
- "elapsed_s": 85.0,
+ "elapsed_s": 42.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:48:00+00:00"
+   "newest": "2026-12-01T09:50:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-01T13:44:34+00:00"
+   "newest": "2026-12-01T14:03:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-01T13:30:46+00:00"
+   "newest": "2026-12-01T14:00:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:39:00+00:00"
+   "newest": "2026-11-30T07:10:27+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T13:51:53+00:00"
+   "newest": "2026-12-01T14:09:59+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 25,
    "error": "",
-   "newest": "2026-12-01T02:41:00+00:00"
+   "newest": "2026-12-01T07:39:55+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T12:27:59+00:00"
+   "newest": "2026-12-01T13:37:57+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T14:02:42+00:00"
+   "newest": "2026-12-01T14:11:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:26:55+00:00"
+   "newest": "2026-12-01T10:53:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:36:01+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "Yen on the brink as Japan weighs December rate hike",
+   "url": "https://www.tradingview.com/news/moodys:411c70e9845e3:0-yen-on-the-brink-as-japan-weighs-december-rate-hike/",
+   "published_utc": "2026-12-01T14:09:09+00:00",
+   "title_original": "Yen on the brink as Japan weighs December rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "75f1f332fa10bae3"
+  },
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
@@ -637,6 +655,23 @@
    "live_wire": false,
    "manual": false,
    "id": "128f711d2ecb2a38"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "One Bailey Down 1.8 Billion Won, Hannam The Hill Up 2.7 Billion Won ... Seoul Home Prices at Opposite Extremes [Sonpum Briefing]",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GQXotOUVWX3otemN5c29UbTcxbTVBaWpGZURHX0lHcmZ2ZXVUOFRGLTNsb21uX2VBM2dVczBzQlVLLTBuWWswT1pxZXNPOTFIMXdPc3RR?oc=5",
+   "published_utc": "2026-12-01T10:38:01+00:00",
+   "title_original": "One Bailey Down 1.8 Billion Won, Hannam The Hill Up 2.7 Billion Won ... Seoul Home Prices at Opposite Extremes [Sonpum Briefing]",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "459998d9a1261b6c"
   },
   {
    "source_id": "tradingview_live",
@@ -1658,6 +1693,23 @@
    "id": "6f58f0389f8f53db"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
+   "published_utc": "2026-12-01T04:57:57+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6d67bba34b5c91cf"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
@@ -1726,23 +1778,6 @@
    "id": "c176ed31fb036697"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan steady at 4-week high on strong fixing, expectations of continued strength",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C09Z:0-china-s-yuan-steady-at-4-week-high-on-strong-fixing-expectations-of-continued-strength/",
-   "published_utc": "2026-12-01T04:26:44+00:00",
-   "title_original": "China's yuan steady at 4-week high on strong fixing, expectations of continued strength",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aaece2ed8272f9ab"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the first time",
@@ -1794,23 +1829,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2bdb65a28ef032cb"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-12-01T03:31:19+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "investing_live",
@@ -2366,6 +2384,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e32d72a325fd4249"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Japan's corporate capex accelerates in Q3 on AI-led investment strength",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlRkTlRBVGZsc3FrMnBfa05mbkNEM2Y2cXVKRWtCLWhSNkNWa09YYVZrUHprUkRuVHJmbWNpeEoyRkdUY0hMcXA3SEEzVE9NcHE5Y1gyMDRZd0EwOVdxTTZENzBIR0I4OU9wd0ltc3VzTnI3b2VScUU3cGgtVEJSQzAza3Z0ZVl0WkdyUnB4LUJMcXJEWWdwRmhKMUJ4ZGx6SENPQ3RXTQ?oc=5",
+   "published_utc": "2026-11-30T23:59:00+00:00",
+   "title_original": "Japan's corporate capex accelerates in Q3 on AI-led investment strength",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "edd4d6691bbca81c"
   },
   {
    "source_id": "gn_kr_mk",
@@ -8015,10 +8050,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:58+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -8029,7 +8064,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -9577,7 +9612,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -9589,7 +9624,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -11162,23 +11197,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12434,6 +12452,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51826,41 +51861,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4d84fc2402af4afc"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China’s Hua Hong defies chip selloff on strong earnings, upbeat guidance",
-   "url": "https://www.investing.com/news/stock-market-news/chinas-hua-hong-defies-chip-selloff-on-strong-earnings-upbeat-guidance-5006577",
-   "published_utc": "2026-11-06T06:10:13+00:00",
-   "title_original": "China’s Hua Hong defies chip selloff on strong earnings, upbeat guidance",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "511ae468589bf3a4"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Bank of Japan left interest rates unchanged, and the yield on five-year government bonds fell to 2.237% in October. Compare the interest and dividend stocks of government bonds for individuals (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12OEp1eGhVUWp5U2hWMV9ETEdwNmpMWTZNSXh0aDUyTzFqMkJLNTk4b1gyVlAyM1NzSW5qQ05wa1lWU2d5VnFUdWNaNS1wOE5GbzR2SlVUTWdzZktkdy1Ma25wRjNFbFVHZm1rOG5kWlBlVHhORlhaN2hqY0lveVU?oc=5",
-   "published_utc": "2026-11-06T06:10:00+00:00",
-   "title_original": "日銀は金利据え置き、5年国債の利回りは10月に2.237％へ低下。個人向け国債の利子と配当株を比較（LIMO）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "df0c81cd85519f13"
   },
   {
    "source_id": "manual_ia",
