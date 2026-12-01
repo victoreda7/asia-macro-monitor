@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-11-30T23:52:42.528484+00:00
+Última coleta: 2026-12-01T00:02:42.671105+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          997
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Q3 corporate capex up 5.4% y/y, finance ministry says
+  - [korea] The government's tax reform plan, which applies the basic real estate tax deduction for single-famil..
   - [china] Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny
   - [japan] JAPAN OCT JOBLESS RATE FLAT AS JOB CUTS/RETIREMENTS ARE UNCHANGED FROM SEPT; QUITS FOR OTHER WORK UP, MORE PEO
   - [japan] JAPAN OCT EMPLOYMENT Y/Y RISE AS HIRING INCREASES IN HEALTHCARE/WELFARE, EDUCATION/LEARNING SUPPORT, TRANSPORT
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward t
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [japan] Floating mortgage interest rates raised by two banks
-  - [korea] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report
-  - [china] NZ Dollar Falls After Chinese PMI Data
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-11-30T23:52:42+00:00",
+      "published_utc": "2026-12-01T00:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
