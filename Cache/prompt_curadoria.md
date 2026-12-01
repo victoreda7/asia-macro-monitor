@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T17:03:13.228546+00:00
+Última coleta: 2026-12-01T17:12:43.325142+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
+  - [china] Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan
   - [japan] Japan to set first defense export target at $6.3bn by 2035
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [korea] JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
   - [japan] Miki Watanabe, worried about the Bank of Japan's debt surplus and hyperinflation as stock prices plummet, from
   - [japan] Miki Watanabe, Managers' Perspective (Sankei Shimbun): Bank of Japan is worried about excessive debt and hyper
-  - [china] China, Hong Kong stocks snap three-day rally as investors await more stimulus
-  - [korea] Renault Korea's sales surge 15.5% in November on strong exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T17:03:13+00:00",
+      "published_utc": "2026-12-01T17:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
