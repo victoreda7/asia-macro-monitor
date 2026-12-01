@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-01T23:32:47.772161+00:00",
- "collected_at_utc": "2026-12-01T23:32:47.772161+00:00",
+ "generated_at_utc": "2026-12-01T23:42:49.762378+00:00",
+ "collected_at_utc": "2026-12-01T23:42:49.762378+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 331,
   "korea": 733
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-01T23:24:53+00:00"
+   "newest": "2026-12-01T23:35:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:15:00+00:00"
+   "newest": "2026-11-29T22:02:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T08:25:57+09:00"
+   "newest": "2026-12-02T08:25:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T01:33:49+00:00"
+   "newest": "2026-12-01T07:39:55+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T16:00:00+00:00"
+   "newest": "2026-12-01T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T23:31:12+00:00"
+   "newest": "2026-12-01T23:41:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-02T08:15:00+09:00"
+   "newest": "2026-12-02T08:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:05:06+00:00"
+   "newest": "2026-12-01T20:52:29+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Inflation Eases in November — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201009581:0-south-korea-s-inflation-eases-in-november-update/",
+   "published_utc": "2026-12-01T23:38:00+00:00",
+   "title_original": "South Korea's Inflation Eases in November — Update",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d9b2ef13d2ada5fb"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,23 +377,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0704e202d99b3035"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea's Inflation Eases in November — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201009527:0-south-korea-s-inflation-eases-in-november-update/",
-   "published_utc": "2026-12-01T23:23:00+00:00",
-   "title_original": "South Korea's Inflation Eases in November — Update",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "28aef730eb604ba6"
   },
   {
    "source_id": "tradingview_live",
@@ -1034,8 +1034,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -1049,7 +1049,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -11507,6 +11507,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12495,24 +12512,6 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "인포스탁데일리",
-   "title_en": "Bank of Korea raises base interest rate to 3.25%... Next year’s growth rate forecast: 2.9 → 4.1%",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucm01WXYwMURzcnZmRG5mVnphZ1FldV9uOHdXNDFZRjFjSy1oQWVtYnE0ZzF3TjhNQUV1ZkJKQlNSSS0xTXBSZ3h1MElTM2ZXcEFBdmtCOU9pTV93enhMaVBJU0tsTnp4UVFWZmx3Y3FQbEItWlE?oc=5",
-   "published_utc": "2026-11-26T03:30:22+00:00",
-   "title_original": "한은, 기준금리 3.25%로 인상…내년 성장률 전망 2.9→4.1%",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2ed3b7d8c5aabb83"
   },
   {
    "source_id": "gn_kr_yonhap",
