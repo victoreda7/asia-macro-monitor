@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T00:12:43.579719+00:00
+Última coleta: 2026-12-01T00:22:43.676378+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          945
-  🇹🇼 Taiwan         345
-  🇰🇷 Coreia do Sul  713
+  🇯🇵 Japão          996
+  🇨🇳 China          946
+  🇹🇼 Taiwan         344
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea's monthly exports hit $121.6b in Nov. on record chip sales
+  - [china] Guangdong HEC's Key Shareholder, Affiliate Raise Stake For 1.38 Bln Yuan
+  - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge
+  - [korea] South Korea trade balance grows more than expected in Nov on AI-fueled exports
+  - [japan] Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand
   - [japan] Japan Q3 corporate capex up 5.4% y/y, finance ministry says
   - [korea] The government's tax reform plan, which applies the basic real estate tax deduction for single-famil..
   - [china] Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China to impose export controls on certain robots
   - [japan] Extension and expansion of tax-exemption measures for donations of funds for home purchase approved, Liberal D
   - [japan] Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction 
-  - [china] China imposes export controls on certain robots and related technology
-  - [korea] SK hynix shares skyrocket, what you need to know
-  - [japan] Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward t
-  - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
-  - [japan] Floating mortgage interest rates raised by two banks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T00:12:43+00:00",
+      "published_utc": "2026-12-01T00:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

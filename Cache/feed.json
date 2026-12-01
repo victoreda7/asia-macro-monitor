@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T00:12:43.579719+00:00",
- "collected_at_utc": "2026-12-01T00:12:43.579719+00:00",
+ "generated_at_utc": "2026-12-01T00:22:43.676378+00:00",
+ "collected_at_utc": "2026-12-01T00:22:43.676378+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 997,
-  "china": 945,
-  "taiwan": 345,
-  "korea": 713
+  "japan": 996,
+  "china": 946,
+  "taiwan": 344,
+  "korea": 714
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T16:29:00+00:00"
+   "newest": "2026-11-30T21:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-01T00:03:36+00:00"
+   "newest": "2026-12-01T00:15:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-11-30T23:54:25+00:00"
+   "newest": "2026-12-01T00:00:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:00:35+00:00"
+   "newest": "2026-11-30T10:26:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-11-30T09:52:57+00:00"
+   "newest": "2026-12-01T00:20:42+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T07:43:00+00:00"
+   "newest": "2026-11-30T19:32:23+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T00:11:00+00:00"
+   "newest": "2026-12-01T00:21:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,12 +345,82 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korea's monthly exports hit $121.6b in Nov. on record chip sales",
+   "url": "https://www.koreaherald.com/article/10954753",
+   "published_utc": "2026-12-01T00:20:42+00:00",
+   "title_original": "S. Korea's monthly exports hit $121.6b in Nov. on record chip sales",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "982063c3d29e72bc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
-   "title_en": "Japan Q3 corporate capex up 5.4% y/y, finance ministry says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TXRHK:0-japan-q3-corporate-capex-up-5-4-y-y-finance-ministry-says/",
-   "published_utc": "2026-11-30T23:53:26+00:00",
-   "title_original": "Japan Q3 corporate capex up 5.4% y/y, finance ministry says",
+   "title_en": "Guangdong HEC's Key Shareholder, Affiliate Raise Stake For 1.38 Bln Yuan",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C00S:0-guangdong-hec-s-key-shareholder-affiliate-raise-stake-for-1-38-bln-yuan/",
+   "published_utc": "2026-12-01T00:19:53+00:00",
+   "title_original": "Guangdong HEC's Key Shareholder, Affiliate Raise Stake For 1.38 Bln Yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3884ff7e289051f4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+   "url": "https://www.tradingview.com/news/DJN_DN20261130009029:0-south-korea-s-exports-top-1-trillion-for-first-time-as-chip-shipments-surge/",
+   "published_utc": "2026-12-01T00:16:00+00:00",
+   "title_original": "South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1d439b4e6aca28e3"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "South Korea trade balance grows more than expected in Nov on AI-fueled exports",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-trade-balance-grows-more-than-expected-in-nov-on-aifueled-exports-5057156",
+   "published_utc": "2026-12-01T00:15:10+00:00",
+   "title_original": "South Korea trade balance grows more than expected in Nov on AI-fueled exports",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "497da4fad9107771"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B121:0-japan-q3-corporate-capex-up-5-4-yr-yr-points-to-solid-domestic-demand/",
+   "published_utc": "2026-12-01T00:14:20+00:00",
+   "title_original": "Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand",
    "region": "japan",
    "topics": [
     "industrial"
@@ -359,7 +429,24 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "81e0b72406132718"
+   "id": "2d1c8f5bdd82a9b3"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan Q3 corporate capex up 5.4% y/y, finance ministry says",
+   "url": "https://www.investing.com/news/economy-news/japan-q3-corporate-capex-up-54-yy-finance-ministry-says-5057141",
+   "published_utc": "2026-12-01T00:00:24+00:00",
+   "title_original": "Japan Q3 corporate capex up 5.4% y/y, finance ministry says",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "72fdae955cd2d468"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1553,6 +1640,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7c0c58776bdccb3f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão - Bloomberg News",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B080:0/",
+   "published_utc": "2026-11-30T09:20:35+00:00",
+   "title_original": "A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão - Bloomberg News",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3f99b058e58d3040"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -6183,6 +6287,23 @@
    "id": "9fdfcba18f9ba912"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BREVOWWRDUjV6bjRGbXZpUHplMHhZRmROZ3NwaUxtX2toaVVGU2ZJRDlpV0E4UVdjc1FMT3N2SUVrSER5dnNlZG9BNC1KdEdVSDM1MWd2N0JXRWZaS2ZkMkNabUJEUG1ZQUhzcHNHYU5GU2dyUWEzTmMzVWo?oc=5",
+   "published_utc": "2026-11-27T06:15:15+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d91e915502641992"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Silicon 4.0 arrives as AI rewrites semiconductor economics, says Etron Chairman",
@@ -6266,23 +6387,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fdd876c7b4e578b4"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNk40MUdMWlhxVGtlUWdUcGR0R01TODBDaTlDUERtcmhFUkEzQWVUOTJ1Y1F3YzJZQkRsS2o3TmRYV3NfQVl0Qk9OUk93VjViWl9UT2ZtaHFsZk1sM1UxWnBJT0JlUjliS3VSWkl3ZVROUm00WnJUdVZZMFI?oc=5",
-   "published_utc": "2026-11-27T05:30:30+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "665d2f662767d94e"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51761,109 +51865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b91afaef8ca2b957"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan exporter stocks rally as Democrats’ sweep fuels hopes of U.S. tariff relief By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzlWd2l1RDEwXzVhMkpVR0JhZHRFUHRYNW1KU3d1bEkybW1EZG9pZWIzRkprQXU1eXVreFd0UWk1czJrN0NTT01uODVkZmF2Mm5JQlNmRk01ZFY3cFREWFhCcWZ1QklrUmxLVV9lWEtRODgyeE4xMEdGbDRVZkw1b3RpRDh1S2hkMVlKZ1QweXhuT3NveFduY3ByblBFb08xZVp6ZjExNEd3QS1ZWEMzSXJuZ1luOW5tRzdPMkJJNHNQbUFyN3JFcGdEQmV0RDA?oc=5",
-   "published_utc": "2026-11-05T08:16:27+00:00",
-   "title_original": "Japan exporter stocks rally as Democrats’ sweep fuels hopes of U.S. tariff relief By Investing.com",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "453b64e772fd6b12"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Advantech sees high-double-digit growth through 2027, driven by AI and semiconductor equipment",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDVKNGZBZkduR3ZXc0hEMHByWXFVYzN2b1NnQjFncU43UTJWT3A0TGFPT2JsNlNlbE8xZGtfTkN5bndpTENnanJKQWtOX19pSkJCWi1lUm94SVN5VVAySnhCeDViX3dxTGxUOEJQM3pGejA1VDlZekNoV25kQzBxRHM1cEZ5SzFHeWRBbHFBSFB5QQ?oc=5",
-   "published_utc": "2026-11-05T08:00:07+00:00",
-   "title_original": "Advantech sees high-double-digit growth through 2027, driven by AI and semiconductor equipment",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d006de6af1fe60ac"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "DIGITIMES Insight: TSMC, ASML's 2031 photomask target puts High NA EUV suppliers on the clock",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGRBckZVeEZkNnIyXzNlUnUtZDJrLWdoTU1XbXhqc1pDbUFuNnFRbjA5Sy1fck83enhuOTVmNnc3ckFWdk5GNVhTdE1VNVpRZ19QUW1rMG5Zd2hqZlpnX1dpcmc2djg3b0QxY2h2ei1BU0QzVTktMFpIbWZxcnRsaWRFS1hJUV9ORDlQUg?oc=5",
-   "published_utc": "2026-11-05T08:00:00+00:00",
-   "title_original": "DIGITIMES Insight: TSMC, ASML's 2031 photomask target puts High NA EUV suppliers on the clock",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2757154731430cbf"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "S.Korea eyes massive US Treasury purchase to boost FX reserves, offer relief to Washington",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84WlpOVk01UnA1YjlZUmtreGplR1dDaFJXQUxhcGxMWm9sMk9veTF5WVVTUUFnV0FFQW5IZVJLNFRDdVlRb3JYTzdRR3ZfSWx4cXB2VnhMLWx5aENIY0V2eWVVeWpHVDhzcmhsYUZJLTkwQk1F?oc=5",
-   "published_utc": "2026-11-05T08:00:00+00:00",
-   "title_original": "S.Korea eyes massive US Treasury purchase to boost FX reserves, offer relief to Washington",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fe4d377ec0f98351"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: BOJ has entered phase to discuss rate hike size: policymaker in minutes",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdDVhTktQZjBVbE4tOEJIN3V5cjVMYk0wSHo1R3c2UFN4X2dHY1d6S0laNjhoVVVUc2RXVjRPVk91bDlvaVVNUV9aU0dKaGdPSURodW5HaEZ0QQ?oc=5",
-   "published_utc": "2026-11-05T08:00:00+00:00",
-   "title_original": "BREAKING NEWS: BOJ has entered phase to discuss rate hike size: policymaker in minutes",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7edebaeb54855ad0"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Lee calls for virtuous cycle to translate exports growth into domestic demand recovery",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acW9YUHhzZUNXZUpsaHpDLXp6WnUtbnZQQklvWGxrWnBzaXlrVm9VeXEzY3JoaVJkM3dVX1NvWlNlZkRIU3JzZEdjOWo3QkY1ejBkZElSUEVRZw?oc=5",
-   "published_utc": "2026-11-05T08:00:00+00:00",
-   "title_original": "Lee calls for virtuous cycle to translate exports growth into domestic demand recovery",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bbcc5b21551bd2ee"
   },
   {
    "source_id": "manual_ia",
