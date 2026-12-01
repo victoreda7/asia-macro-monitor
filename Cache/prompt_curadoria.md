@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T10:02:54.143684+00:00
+Última coleta: 2026-12-01T10:12:45.117725+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
@@ -17,8 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [taiwan] In line with international traceability management, the eel fry fishing traceability and export system will be
+  - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
   - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
+  - [taiwan] In line with international traceability management, the eel fry fishing traceability and export system will be
   - [japan] Bloomberg: Bank of Japan officials believe it is highly likely to raise interest rates in December | Internati
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand
   - [china] China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk
-  - [china] As fiscal pressures bite, China’s public sector urged to go second-hand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T10:02:54+00:00",
+      "published_utc": "2026-12-01T10:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
