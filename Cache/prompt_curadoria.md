@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T13:12:44.922261+00:00
+Última coleta: 2026-12-01T13:22:45.676800+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
-  🇨🇳 China          950
+  🇯🇵 Japão          993
+  🇨🇳 China          949
   🇹🇼 Taiwan         328
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [china] Australian Dollar Rises After China PMI Data
+  - [china] China's BYD sales growth slows as export momentum weakens
   - [taiwan] Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan
   - [taiwan] Taiwan's manufacturing slows amid concerns over AI development
   - [china] The important, yet untold, story of Chinese students abroad
-  - [china] China’s BYD sales growth slows as export momentum weakens
   - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
   - [china] China Imposes Export Controls on Legged Robots
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
-  - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T13:12:45+00:00",
+      "published_utc": "2026-12-01T13:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

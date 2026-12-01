@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T13:12:44.922261+00:00",
- "collected_at_utc": "2026-12-01T13:12:44.922261+00:00",
+ "generated_at_utc": "2026-12-01T13:22:45.676800+00:00",
+ "collected_at_utc": "2026-12-01T13:22:45.676800+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 992,
-  "china": 950,
+  "japan": 993,
+  "china": 949,
   "taiwan": 328,
   "korea": 730
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 31.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:48:00+00:00"
+   "newest": "2026-12-01T09:50:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T13:11:02+00:00"
+   "newest": "2026-12-01T13:15:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:00:54+00:00"
+   "newest": "2026-12-01T09:39:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-01T02:41:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T12:30:09+00:00"
+   "newest": "2026-12-01T13:14:29+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T13:02:00+00:00"
+   "newest": "2026-12-01T13:21:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:07:54+00:00"
+   "newest": "2026-12-01T11:08:18+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -346,6 +346,40 @@
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Australian Dollar Rises After China PMI Data",
+   "url": "https://www.tradingview.com/news/dpa_afx:6cdf7b40024cb:0-australian-dollar-rises-after-china-pmi-data/",
+   "published_utc": "2026-12-01T13:08:05+00:00",
+   "title_original": "Australian Dollar Rises After China PMI Data",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a532e72653babca4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's BYD sales growth slows as export momentum weakens",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C0GI:0-china-s-byd-sales-growth-slows-as-export-momentum-weakens/",
+   "published_utc": "2026-12-01T13:06:09+00:00",
+   "title_original": "China's BYD sales growth slows as export momentum weakens",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "126496fd64becdaf"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "BusinessWire",
    "title_en": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
    "url": "https://www.tradingview.com/news/business_wire:765ce47177419:0-entegris-announces-major-expansion-of-cmp-pad-manufacturing-capacity-in-the-u-s-and-taiwan/",
@@ -394,23 +428,6 @@
    "live_wire": false,
    "manual": false,
    "id": "07bcaa479e96f110"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China’s BYD sales growth slows as export momentum weakens",
-   "url": "https://www.investing.com/news/stock-market-news/chinas-byd-sales-growth-slows-as-export-momentum-weakens-5058298",
-   "published_utc": "2026-12-01T12:18:22+00:00",
-   "title_original": "China’s BYD sales growth slows as export momentum weakens",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3405991826b8431a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1640,23 +1657,6 @@
    "id": "aaece2ed8272f9ab"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
-   "url": "https://www.tradingview.com/news/benzinga:a115ac3e4094b:0-did-nvidia-s-ai-chips-reach-china-jensen-huang-faces-lawmakers-under-oath/",
-   "published_utc": "2026-12-01T04:26:44+00:00",
-   "title_original": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a439f69adef983aa"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the first time",
@@ -1759,23 +1759,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21b342dfa1f980c4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261130009454:0-china-to-face-chip-equipment-shortage-if-u-s-passes-match-act-market-talk/",
-   "published_utc": "2026-12-01T03:07:00+00:00",
-   "title_original": "China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eb6885883e25e93c"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7912,10 +7895,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
+   "source_name": "新浪财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
+   "published_utc": "2026-11-27T08:38:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -7926,7 +7909,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3a319a2095d3cf0a"
+   "id": "71b59b20eaca38ba"
   },
   {
    "source_id": "gn_kr_bok",
@@ -12281,6 +12264,26 @@
    "id": "d5acf86df457943f"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국금융신문",
+   "title_en": "For the last time this year, the Bank of Korea Monetary Policy Committee raises the base interest rate to 3.25%... Reflection of semiconductor-centered growth and price pressure (comprehensive)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jU2N4REllNkI5c3BLcWdSbDRweTJELTlkRmR6V0dvcHRpdUJTRTZGR2Z1dnc1NE9Xc1BUMEJHOXFDeER3Mnkxb01vRTVVR0xIbjU2Y3djdGpnN25RS0tRY1poRUI5TldQenVaZEtQQ1NFeEg2LVRFQ1VWUnA?oc=5",
+   "published_utc": "2026-11-26T02:17:36+00:00",
+   "title_original": "올해 마지막 한은 금통위, 기준금리 3.25%로 인상…반도체 중심 성장·물가 압력 반영(종합)",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "789ed1d5d3a29564"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) BOK raises key rate to 3.25 pct amid strong growth, inflation, revises up 2027 forecast to 4.1 pct",
@@ -12314,23 +12317,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -12918,24 +12904,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dda92b6af58b2f9c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "800 billion yuan MLF + 500 billion yuan 7-day reverse repurchase, the central bank's combined operation to protect cross-month liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2FaSnY4bDNmcGpIc1RDRUhqYnhKS0NpSkxpVEtTUXBKb1Z6ZmoxdEpRU0hxTXJXNWp4MW95UUs3Ymtrb2Z2WDNoN2VybGdSWnN5WlJrWmZ0N1piSG95R3pSem85WVpyTjdSX2FORTMzM294aTdRNnJ2dnpabDNsUnhjdEZOWUtLOTR5NnVqTVItNWpZbWtnQ1VqWktyWk9CZk4wM2xnaGhYVU0?oc=5",
-   "published_utc": "2026-11-25T23:11:10+00:00",
-   "title_original": "8000亿元MLF+5000亿元7天期逆回购 央行组合操作呵护跨月流动性",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2151d4086f4f3624"
   },
   {
    "source_id": "gn_kr_bok",
@@ -15489,6 +15457,24 @@
    "id": "f35b3e3db4cdc367"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank will carry out 800 billion yuan MLF operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ESy1xUlQtT1RYbnhuVmE0a2ZmVDJPdUZvcnp3MVJYRGx2cVVtaW9EMFlHX2prbVdQWWdwSlUyWkloMHF3TEx1V3dnYlFFMVJEOEE?oc=5",
+   "published_utc": "2026-11-25T00:44:51+00:00",
+   "title_original": "央行将开展8000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e0d7c3c143b3e87c"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Taiwan accelerates domestic drone procurement with unlocked defense budgets",
@@ -15538,6 +15524,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2788e9ad5b644201"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "800 billion yuan MLF + 500 billion yuan 7-day reverse repurchase, the central bank's combined operation to protect cross-month liquidity",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSG9HUjNka0gtbFc2ZTdnOE93VV9zaXRDX2pyQWhZLXJkMXpFVy1XdUtMYy0yNkdocmFpNGJHSGNMS2NCN2I1SWpPYUVXeEl5OUM0S0pmNGs4ay1nU0FqSzllMmJBTW5BbDhmNmltdVRYTzVQb192WVhrUVZsMVlGT2NoMldIZWZPa3FaWTJn?oc=5",
+   "published_utc": "2026-11-25T00:20:36+00:00",
+   "title_original": "8000亿元MLF+5000亿元7天期逆回购 央行组合操作呵护跨月流动性",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2522ad2c75f24009"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -16497,24 +16501,6 @@
    "live_wire": false,
    "manual": false,
    "id": "de92cd28e2ed089b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will carry out 800 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZLUJkbWhkcWNkWXBoOU44SzVKSzFPTjRqM0xhVV93THpBeUE3ZlFJeGZzT05oSHZlSHpaUVhxZ2JULVM5WGVEUDFyUEJNSDF4dXJuUjR0eDFaWUNCUHc?oc=5",
-   "published_utc": "2026-11-24T13:00:19+00:00",
-   "title_original": "央行将开展8000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b7a825b334904b45"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51860,6 +51846,23 @@
    "live_wire": true,
    "manual": false,
    "id": "c87cd0261c39bbe5"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Sources of Changes in Current Account Balances (Projections for Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2611.xlsx",
+   "published_utc": "2026-11-04T23:50:00+00:00",
+   "title_original": "Sources of Changes in Current Account Balances (Projections for Nov.)",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1b487375699f9d3e"
   },
   {
    "source_id": "manual_ia",
