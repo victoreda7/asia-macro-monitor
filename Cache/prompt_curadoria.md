@@ -7,23 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T05:12:43.373701+00:00
+Última coleta: 2026-12-01T05:22:46.926692+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          945
-  🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  730
+  🇯🇵 Japão          992
+  🇨🇳 China          947
+  🇹🇼 Taiwan         329
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
-  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
+  - [china] Nscale's AI business in China faces scrutiny amid new US restrictions on chips, according to FT
+  - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
+  - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
+  - [china] China, HK stocks decline as investors await more stimulus
+  - [korea] Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation
   - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
   - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
+  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Korean Won Rides AI Tailwind — Market Talk
   - [china] On December 1, the central bank launched a 1.397 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation today
-  - [japan] Announcement of 30-year JGBs to Be Issued in December 2026
-  - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Dec 8
-  - [korea] (2nd LD) S. Korea's monthly exports hit record US$121.6 bln in Nov. on soaring chip sales
-  - [china] China controls the export of humanoid and legged robots to strengthen its scientific and technological strateg
-  - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T05:12:43+00:00",
+      "published_utc": "2026-12-01T05:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
