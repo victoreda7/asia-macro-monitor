@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T13:52:45.002471+00:00
+Última coleta: 2026-12-01T14:03:44.043940+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads
   - [taiwan] Eurozone inflation fell to 3.7% in November, still above central bank target | International
   - [china] Australian Dollar Rises After China PMI Data
   - [china] China's BYD sales growth slows as export momentum weakens
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
   - [taiwan] Multi-national festival central banks take a look at images of Trinidad and Tobago carnival banknotes | Sankei
   - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
+  - [japan] Yen Falls to 820-Won Range per 100 Yen, Lowest in 19 Years
   - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
   - [japan] Loss of about 11 million yen on FX on the day of the Bank of Japan meeting...A trader who traded in large lots
   - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Mortgage Lending Rises Only Among Borrowers in Their 20s Despite Curbs
   - [japan] BOJ Officials Are Said to See High Chance of December Rate Hike
   - [japan] BOJ Officials Are Said to See High Chance of December Hike
-  - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
-  - [china] China Imposes Export Controls on Legged Robots
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T13:52:45+00:00",
+      "published_utc": "2026-12-01T14:03:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
