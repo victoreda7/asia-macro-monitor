@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T07:33:35.236950+00:00
+Última coleta: 2026-12-01T07:42:42.773573+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
   - [japan] Bond Market Survey (November 2026)
   - [china] China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says
   - [korea] MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
   - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
   - [china] China, HK stocks decline as investors await more stimulus
+  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [korea] Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation
   - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
@@ -47,7 +49,6 @@ Total: 3000 manchetes
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
-  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] North Korea currency weakening sharply as China trade recovers, Bank of Korea says
   - [china] China manufacturing gauge indicates slowest activity in three months
   - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation
-  - [china] China's Memory, Advanced Logic Chip Capacity Expected to Quadruple by 2030 — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T07:33:35+00:00",
+      "published_utc": "2026-12-01T07:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
