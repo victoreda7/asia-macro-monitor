@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T17:52:43.556824+00:00",
- "collected_at_utc": "2026-12-01T17:52:43.556824+00:00",
+ "generated_at_utc": "2026-12-01T18:03:00.891157+00:00",
+ "collected_at_utc": "2026-12-01T18:03:00.891157+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 990,
+  "japan": 989,
   "china": 949,
   "taiwan": 330,
-  "korea": 731
+  "korea": 732
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 44.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T17:45:31+00:00"
+   "newest": "2026-12-01T17:53:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T14:11:00+00:00"
+   "newest": "2026-12-01T17:44:03+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-11-29T22:02:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 23,
    "error": "",
-   "newest": "2026-12-01T01:33:49+00:00"
+   "newest": "2026-12-01T07:39:55+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T17:51:18+00:00"
+   "newest": "2026-12-01T18:01:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T14:15:53+00:00"
+   "newest": "2026-12-01T11:08:18+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Homeplus’ sole suitor bets on real estate to rescue Korean retailer",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93UUhDOWhheUJMajBjMnBZd0s5NGRmYklkU0pCTG94WEFtVENkUlpYYnZybDBaV1NkeDgxQk1PSzdRY1dlLUNoaEFwVTBwLTJib0ZyeHhKOG5TNmkycnUyS19ZSFBTVmkwdVEyTlV4S3hpZXZiRUl3TXh5NA?oc=5",
+   "published_utc": "2026-12-01T17:44:03+00:00",
+   "title_original": "Homeplus’ sole suitor bets on real estate to rescue Korean retailer",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5cad53f821022ed"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -638,23 +655,6 @@
    "id": "1a427fe2bae6258c"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Homeplus’ sole suitor bets on real estate to rescue Korean retailer",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93UUhDOWhheUJMajBjMnBZd0s5NGRmYklkU0pCTG94WEFtVENkUlpYYnZybDBaV1NkeDgxQk1PSzdRY1dlLUNoaEFwVTBwLTJib0ZyeHhKOG5TNmkycnUyS19ZSFBTVmkwdVEyTlV4S3hpZXZiRUl3TXh5NA?oc=5",
-   "published_utc": "2026-12-01T11:44:02+00:00",
-   "title_original": "Homeplus’ sole suitor bets on real estate to rescue Korean retailer",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5cad53f821022ed"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation with the new chip export regulations | International",
@@ -671,6 +671,23 @@
    "live_wire": false,
    "manual": false,
    "id": "cfc818f625ecf1e8"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "시사뉴스",
+   "title_en": "President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative impact” of the Bank of Korea’s base interest rate hike.",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXRQamc2ZkZOVks5UENWbjBMelQxb0hhbWZYOHhzNVlPcUt4S0ZCa1Q2M3N0LW1iejUteE51bVdBOERqUS1rXy1wZEd3Zy1NR3Npblg3VHhiN0pUNTZ5enNSMA?oc=5",
+   "published_utc": "2026-12-01T11:30:48+00:00",
+   "title_original": "이재명 대통령, 한국은행 기준금리 인상에 “불가피하지만 부정적 파장 최소화 대책 적극 강구해야”",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d882c4efe290506c"
   },
   {
    "source_id": "tradingview_live",
@@ -829,8 +846,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -844,11 +861,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Manufacturing Gauge Shows Slowest Activity in Three Months",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFFYbWRsd1JaeTloMUllOThMZnpJNmlOczhvVXV4R3N0bkdmdUdYcnJSSXlya3Z2T0tIR0FacGc1dDM2c0JFNFQwa01SSlVFZjA3OTZZY1Fqb1RXb2tkYzRVYnl6ODhmbEhidjUyVUo4QllHT21JVk1MSFcxalRtUkhoMk5BaVIyYnpZRWFWanl2NFFyU1JLaTRkSHR6RW5zUFRzdFN1Z0VDeVp1R3d1bVdiaV9EUQ?oc=5",
    "published_utc": "2026-12-01T10:08:00+00:00",
@@ -2287,7 +2304,7 @@
    "source_name": "Financial Times",
    "title_en": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRXlVR0hCYXNqaTBBZFNBYWNWaFdIQWFHMnh4LWZMaGhndE43RkxsNGJURFEzbnU4ZkhjOWNOcnFPV3FZZ185X3JJYzNaeGN6cGhxcTBsOHNBMFhSWmxmdFZKVHJOSEVzOEdGVjI4bTdmWFA4RXNGNGN1Ump0UXR3QUNBMGM?oc=5",
-   "published_utc": "2026-12-01T00:51:56+00:00",
+   "published_utc": "2026-12-01T00:50:56+00:00",
    "title_original": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
    "region": "korea",
    "topics": [
@@ -2301,7 +2318,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Why China Wants to Slow Down the Yuan’s Rise",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczByNjdtQ0lsQ3U4dEZTWTVlOHhUN01SaHRsaUgtMDdzSno5eUxHRXFCdk1JMGRtY1JMOTNMdXJOZnNEMkI2cTFhMVV1UjhTbl9haDdBMm55ZWdRUzc5NzU2YWhUMkladEFzc1ZyTXBZSU9NbXFfeHkxN0RiNWh3cmo0QXFNUXNGemItRG5yZmhTLUhMcG5mdkFZTlVqTDAxVGNkTGY0RHZDUDBzQmZBYzlPMjM3ZVZH?oc=5",
    "published_utc": "2026-12-01T00:49:00+00:00",
@@ -7151,7 +7168,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
    "published_utc": "2026-11-27T19:18:51+00:00",
@@ -8137,10 +8154,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:58+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -8151,7 +8168,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -11301,6 +11318,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12556,23 +12590,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51847,23 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "490eb56ef0e10bdc"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "(IMES Newsletter) 2026 BoC - Philadelphia Fed - BOJ Joint Workshop",
-   "url": "http://www.boj.or.jp/en/about/release_2026/rel261106b.htm",
-   "published_utc": "2026-11-06T07:00:00+00:00",
-   "title_original": "(IMES Newsletter) 2026 BoC - Philadelphia Fed - BOJ Joint Workshop",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "62fe781de204cccb"
   },
   {
    "source_id": "manual_ia",

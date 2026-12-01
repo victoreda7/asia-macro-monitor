@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T17:52:43.556824+00:00
+Última coleta: 2026-12-01T18:03:00.891157+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
+  🇯🇵 Japão          989
   🇨🇳 China          949
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
   - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
   - [china] Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan
@@ -34,8 +35,8 @@ Total: 3000 manchetes
   - [china] The important, yet untold, story of Chinese students abroad
   - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
-  - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
+  - [korea] President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative i
   - [japan] France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister
   - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
   - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
-  - [japan] Miki Watanabe, worried about the Bank of Japan's debt surplus and hyperinflation as stock prices plummet, from
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T17:52:43+00:00",
+      "published_utc": "2026-12-01T18:03:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
