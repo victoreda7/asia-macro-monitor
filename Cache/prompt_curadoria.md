@@ -7,28 +7,35 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T01:32:43.253956+00:00
+Última coleta: 2026-12-01T01:42:44.772589+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1001
+  🇯🇵 Japão          1000
   🇨🇳 China          944
-  🇹🇼 Taiwan         340
-  🇰🇷 Coreia do Sul  715
+  🇹🇼 Taiwan         338
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
+  - [korea] South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk
+  - [korea] South Korea November exports double to record on chip boom
+  - [japan] Japan Manufacturing PMI Ticks Higher In November - S&P Global
+  - [korea] Korean Won Rides AI Tailwind — Market Talk
+  - [china] On December 1, the central bank launched a 1.397 billion yuan overnight reverse repurchase operation.
   - [japan] Announcement of 30-year JGBs to Be Issued in December 2026
   - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Dec 8
+  - [china] China controls the export of humanoid and legged robots to strengthen its scientific and technological strateg
   - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
   - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
   - [japan] Japanese government bond yields edge higher on BOJ hike bets
   - [china] CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
+  - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
   - [china] Why China Wants to Slow Down the Yuan’s Rise
-  - [japan] Japan manufacturing growth picks up in November, PMI shows
-  - [korea] South Korea November exports double to record on chip boom
   - [korea] South Korea factory activity expands for 12th straight month, PMI shows
+  - [japan] Japan manufacturing growth picks up in November, PMI shows
   - [korea] Samsung faces possible export ban of certain Galaxy S25 smartphones to US over patent infringement
   - [japan] Interest Rate (November 30 2026)
   - [japan] Japan Unemployment Rate Steady At 2.4%
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [china] US Warns on Rising Risks as China Rules Target Supply Chains
   - [japan] Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at 
   - [japan] “Are employment support businesses really evil?” Companies that use them, experts, and businesses engage in he
-  - [japan] How will food tax cuts affect supermarkets? Why President Life asserts that "opportunistic price increases wil
-  - [china] US warns companies of rising business risks in China ahead of Trump-Xi summit
-  - [japan] Ruling party: “Reducing the number of seats and enacting consumption tax reduction” Opposition party: “Pursue 
-  - [japan] Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street
-  - [japan] Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000
-  - [taiwan] TSMC Stocks Climb 4.19% as Foundry Share Hits 75% Before Trump's Arizona Visit
-  - [china] Nvidia tightens export controls to prevent diversion of chips to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T01:32:43+00:00",
+      "published_utc": "2026-12-01T01:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
