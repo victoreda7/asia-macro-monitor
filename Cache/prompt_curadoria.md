@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T07:42:42.773573+00:00
+Última coleta: 2026-12-01T07:52:44.814827+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
-  🇨🇳 China          949
+  🇨🇳 China          950
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
   - [japan] Bond Market Survey (November 2026)
   - [china] China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report
   - [korea] North Korea currency weakening sharply as China trade recovers, Bank of Korea says
   - [china] China manufacturing gauge indicates slowest activity in three months
-  - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T07:42:42+00:00",
+      "published_utc": "2026-12-01T07:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
