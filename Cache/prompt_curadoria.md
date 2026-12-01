@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T21:12:43.019686+00:00
+Última coleta: 2026-12-01T21:22:42.338401+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          989
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
   - [china] US carmakers must learn from China's EV manufacturing know-how
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Despite US scrutiny, China pours billions into optical chips for AI data centres
   - [japan] [Changes in the “world of interest rates”] Why are credit unions and credit unions struggling behind the scene
   - [japan] USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160
-  - [taiwan] In line with international traceability management, the eel fry fishing traceability and export system will be
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T21:12:43+00:00",
+      "published_utc": "2026-12-01T21:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
