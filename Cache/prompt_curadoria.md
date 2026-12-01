@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T20:02:46.648616+00:00
+Última coleta: 2026-12-01T20:12:42.376700+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US carmakers must learn from China's EV manufacturing know-how
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160
   - [taiwan] In line with international traceability management, the eel fry fishing traceability and export system will be
   - [japan] Bloomberg: Bank of Japan officials believe it is highly likely to raise interest rates in December | Internati
-  - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T20:02:46+00:00",
+      "published_utc": "2026-12-01T20:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
