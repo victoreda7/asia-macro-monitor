@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T09:22:45.147225+00:00
+Última coleta: 2026-12-01T09:32:58.989438+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
-  🇨🇳 China          948
+  🇯🇵 Japão          994
+  🇨🇳 China          947
   🇹🇼 Taiwan         331
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bloomberg: Bank of Japan officials believe it is highly likely to raise interest rates in December | Internati
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
   - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
@@ -35,6 +36,7 @@ Total: 3000 manchetes
   - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
   - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
+  - [china] China May Struggle to Sustain Fuel-Export Surge Through Year-End
   - [taiwan] Taiwan server makers see limited impact from US AI chip curbs
   - [korea] South Korea Hits $1 Trillion Export Milestone, Eyes Biotech Growth
   - [japan] Bond Market Survey (November 2026)
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] As fiscal pressures bite, China’s public sector urged to go second-hand
   - [japan] Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026
   - [china] RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts
-  - [china] Nscale's AI business in China faces scrutiny amid new US restrictions on chips, according to FT
-  - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T09:22:45+00:00",
+      "published_utc": "2026-12-01T09:32:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
