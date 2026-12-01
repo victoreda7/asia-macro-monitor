@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T11:12:41.880965+00:00
+Última coleta: 2026-12-01T11:22:43.909378+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
   - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
   - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
   - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
@@ -36,7 +37,6 @@ Total: 3000 manchetes
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
   - [korea] S. Korean won weakens slightly against US dollar
   - [korea] South Korea's Mortgage Lending Rises Only Among Borrowers in Their 20s Despite Curbs
-  - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
   - [china] China Imposes Export Controls on Legged Robots
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T11:12:42+00:00",
+      "published_utc": "2026-12-01T11:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
