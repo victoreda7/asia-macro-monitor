@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T23:42:49.762378+00:00
+Última coleta: 2026-12-01T23:52:42.079494+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          988
+  🇯🇵 Japão          986
   🇨🇳 China          948
-  🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  733
+  🇹🇼 Taiwan         330
+  🇰🇷 Coreia do Sul  736
 
 ## O que já está no feed (não repita)
 
+  - [japan] Average Contract Interest Rates on Loans and Discounts (Oct.)
+  - [korea] (2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
+  - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
   - [korea] South Korea's Inflation Eases in November — Update
   - [korea] South Korea November inflation softens to 7-month low
+  - [korea] (LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] South Korea's Inflation Eases in November
   - [korea] South Korea November inflation +2.7% y/y, below forecast
+  - [japan] Will the Bank of Japan take the ``narrow path'' towards financial normalization? Governor Ueda will face even 
   - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
   - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
@@ -44,7 +49,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's manufacturing slows amid concerns over AI development
   - [china] The important, yet untold, story of Chinese students abroad
   - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
-  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
   - [korea] President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative i
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
   - [taiwan] Multi-national festival central banks take a look at images of Trinidad and Tobago carnival banknotes | Sankei
   - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
-  - [japan] Yen Falls to 820-Won Range per 100 Yen, Lowest in 19 Years
-  - [korea] One Bailey Down 1.8 Billion Won, Hannam The Hill Up 2.7 Billion Won ... Seoul Home Prices at Opposite Extremes
-  - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
-  - [japan] Loss of about 11 million yen on FX on the day of the Bank of Japan meeting...A trader who traded in large lots
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T23:42:49+00:00",
+      "published_utc": "2026-12-01T23:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

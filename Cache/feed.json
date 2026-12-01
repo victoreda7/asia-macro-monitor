@@ -1,25 +1,25 @@
 {
- "generated_at_utc": "2026-12-01T23:42:49.762378+00:00",
- "collected_at_utc": "2026-12-01T23:42:49.762378+00:00",
+ "generated_at_utc": "2026-12-01T23:52:42.079494+00:00",
+ "collected_at_utc": "2026-12-01T23:52:42.079494+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 988,
+  "japan": 986,
   "china": 948,
-  "taiwan": 331,
-  "korea": 733
+  "taiwan": 330,
+  "korea": 736
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 43,
+   "count": 44,
    "error": "",
-   "newest": "2026-12-01T16:00:00+09:00"
+   "newest": "2026-12-02T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T21:05:37+00:00"
+   "newest": "2026-12-01T22:31:15+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-01T23:35:02+00:00"
+   "newest": "2026-12-01T23:42:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-01T01:33:49+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T14:07:22+00:00"
+   "newest": "2026-12-01T19:13:40+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T23:41:31+00:00"
+   "newest": "2026-12-01T23:51:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T19:02:08+00:00"
+   "newest": "2026-12-01T22:06:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T22:02:37+00:00"
+   "newest": "2026-12-01T22:21:54+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T03:00:15+00:00"
+   "newest": "2026-12-01T23:46:50+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+   "published_utc": "2026-12-01T23:50:00+00:00",
+   "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6afed31cf727034a"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RDFjVlBoMW9CblBJd0hVOHhZTlo5a2p6Qm9MM1I4c01HWGNLcDE3QjhzUVBCV1QwbzkyVTFTNWxicWMzVWZrN3UxdkgwSUY2ZnZuUmxWTHE0dw?oc=5",
+   "published_utc": "2026-12-01T23:46:50+00:00",
+   "title_original": "(2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ffe84c4f19251178"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHRzTHpEUjlSV1c0ZHVrdU04RjI0emRTR0dSY2wycFFHU0VfVDNKUjBDUFFWc0xBUU1pcENMUGY0Z0c4TzF1MG50NjJwUzdtbHZBQWJNd1IwSTE2LXd1ZGhsT2Q3SGFfYklNMXJKNlBSOGxQcWRPWDNmb0xCeG15ZFB3UDk?oc=5",
+   "published_utc": "2026-12-01T23:44:59+00:00",
+   "title_original": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "84358e7bb0d9aa8f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -379,6 +430,23 @@
    "id": "0704e202d99b3035"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtLUVTSFFnc1ZxVC1abkhiUDFDeWZUMUdqWHdEcENyeGZrRWpqdXVzdkZRVkJRaFZ4NDhnU3hfalYxM05hM0lGZkZ6RE1Xajhjb0xVNHZOaHlfQQ?oc=5",
+   "published_utc": "2026-12-01T23:11:14+00:00",
+   "title_original": "(LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bc5c013f87b0bee6"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "South Korea's Inflation Eases in November",
@@ -411,6 +479,23 @@
    "live_wire": true,
    "manual": false,
    "id": "9275811a5d569592"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Bank of Japan take the ``narrow path'' towards financial normalization? Governor Ueda will face even more difficult steering next year",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BbFpxY1R0Y0pERUVfUlpvUGljNUFkS3JFNzktUzRqTHliMGd1b2hWd0FuNkliLTlGUmVxNS1ad1NheXg0TlNuZ0FVSVM0UXQ4d1B0ekRZOEpXTkR3MDFZUTNsMWZMX2trVWtWbklUZ3NfVVg1Vkw1d2lGUEd3Q3M?oc=5",
+   "published_utc": "2026-12-01T22:21:54+00:00",
+   "title_original": "日銀は金融正常化の「細い道」を進めるか 植田総裁、来年は一段と難しい舵取りに",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75dacf512f24ccb4"
   },
   {
    "source_id": "nikkei_asia",
@@ -807,23 +892,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7f01284e1e0f86e9"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-12-01T11:48:31+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "tradingview_live",
@@ -2016,6 +2084,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2bdb65a28ef032cb"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-12-01T03:31:19+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "investing_live",
@@ -11507,23 +11592,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12779,6 +12847,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51780,92 +51865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5804e62a06a020e4"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Bill on food tax cut clears Lower House | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkYlF5SkEta19PWjlBbTRDaUNkZUNnNUZPeEZTbU5PRXRmZlg1eE9QaXltZUJBYkdtVmZoTHUxTXFaLUFla3ZpYWZSLUVVaFRRNGNtV0pCemVOcEV6eXhmaUhRYw?oc=5",
-   "published_utc": "2026-11-06T08:00:00+00:00",
-   "title_original": "Bill on food tax cut clears Lower House | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d9b0d3e307388c30"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ eyes AI demand as inflation risk",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWRHFHbWx3RE1qb2oybm5HNWs0SmlOa2szeDNDaXd1UEhiVVdOSmhRVlJReG5rbHkyVWNnZVJwNDJtOE5WNHoxNEtyLXlESFZjcF9vSXZGVDdmWFp5MXZ2aVlBQ0FjaHRCRWF6MkRB?oc=5",
-   "published_utc": "2026-11-06T08:00:00+00:00",
-   "title_original": "BOJ eyes AI demand as inflation risk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1b0a5e3c09eb45db"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Prime Minister Takaichi: “Proceeds from additional sales of Bank of Japan ETFs will be used as a source of funds for new investment”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261106de71505",
-   "published_utc": "2026-11-06T07:58:30+00:00",
-   "title_original": "高市首相“日銀ETF追加売却益は新たな投資枠の財源に”",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "705c63df64126f26"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Mortgage Service Japan 1H Net Y608.00M Vs Net Y513.00M",
-   "url": "https://www.tradingview.com/news/DJN_DN20261106002239:0-mortgage-service-japan-1h-net-y608-00m-vs-net-y513-00m/",
-   "published_utc": "2026-11-06T07:55:00+00:00",
-   "title_original": "Mortgage Service Japan 1H Net Y608.00M Vs Net Y513.00M",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "efa8c73857fcaf76"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Wistron ITS reports record third-quarter profit as AI and semiconductor focus accelerates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYlJDZVZDVkRZLU1PTy1Eekp0dmdQVmRuTXJWQUpsblNpR2h6Y21uTWdXSnF4cW1UTk1sSUNQT1lubDhRenhiX3dscERKZXNxM1ZCUFQwNHdKQW5CZV9mcU1IYkZPY3d0OUk4dF9ueXdyTDQzcEFiVFViVmtOOGYxN1Z1b0xISzlQYjNZcg?oc=5",
-   "published_utc": "2026-11-06T07:55:00+00:00",
-   "title_original": "Wistron ITS reports record third-quarter profit as AI and semiconductor focus accelerates",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1be81f3777f86eb4"
   },
   {
    "source_id": "manual_ia",
