@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T07:52:44.814827+00:00
+Última coleta: 2026-12-01T08:03:03.074190+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
-  🇨🇳 China          950
-  🇹🇼 Taiwan         330
+  🇯🇵 Japão          991
+  🇨🇳 China          948
+  🇹🇼 Taiwan         331
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
+  - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
+  - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
   - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
   - [japan] Bond Market Survey (November 2026)
@@ -41,7 +44,6 @@ Total: 3000 manchetes
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
   - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
   - [china] China, HK stocks decline as investors await more stimulus
-  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [korea] Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation
   - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
@@ -50,13 +52,11 @@ Total: 3000 manchetes
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
+  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
   - [china] China's crude imports to rebound in 2027, but remain below peak - CNOOC think tank
-  - [korea] N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report
-  - [korea] North Korea currency weakening sharply as China trade recovers, Bank of Korea says
-  - [china] China manufacturing gauge indicates slowest activity in three months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T07:52:44+00:00",
+      "published_utc": "2026-12-01T08:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
