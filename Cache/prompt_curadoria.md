@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T08:03:03.074190+00:00
+Última coleta: 2026-12-01T08:12:42.951869+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          991
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
   - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
   - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
-  - [china] China's crude imports to rebound in 2027, but remain below peak - CNOOC think tank
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T08:03:03+00:00",
+      "published_utc": "2026-12-01T08:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
