@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T09:02:42.851124+00:00
+Última coleta: 2026-12-01T09:12:43.245331+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          948
+  🇨🇳 China          947
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
+  - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
+  - [china] China, Hong Kong stocks snap three-day rally as investors await more stimulus
   - [korea] Renault Korea's sales surge 15.5% in November on strong exports
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
@@ -31,6 +34,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
   - [taiwan] Taiwan server makers see limited impact from US AI chip curbs
+  - [korea] South Korea Hits $1 Trillion Export Milestone, Eyes Biotech Growth
   - [japan] Bond Market Survey (November 2026)
   - [china] China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says
   - [korea] MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
   - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
   - [china] China, HK stocks decline as investors await more stimulus
-  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
-  - [korea] Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation
-  - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
-  - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T09:02:43+00:00",
+      "published_utc": "2026-12-01T09:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
