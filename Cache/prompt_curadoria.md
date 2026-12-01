@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T04:12:42.381103+00:00
+Última coleta: 2026-12-01T04:22:41.794367+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          944
+  🇯🇵 Japão          995
+  🇨🇳 China          945
   🇹🇼 Taiwan         333
   🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
+  - [china] China's crude imports to rebound in 2027, but remain below peak - CNOOC think tank
   - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
   - [korea] N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report
   - [korea] North Korea currency weakening sharply as China trade recovers, Bank of Korea says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japanese government bond yields edge higher on BOJ hike bets
   - [china] China is imposing export controls on key technologies, including walking robots and robotic arms, th..
   - [china] CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
-  - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
-  - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T04:12:42+00:00",
+      "published_utc": "2026-12-01T04:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
