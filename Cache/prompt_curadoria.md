@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T06:12:58.121886+00:00
+Última coleta: 2026-12-01T06:22:58.279804+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          991
-  🇨🇳 China          950
+  🇨🇳 China          949
   🇹🇼 Taiwan         329
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] How Busan benefits from hosting Korea's next budget airline giant
   - [japan] BOJ Hikes May Add Upward Pressure on Front-End and Intermediate JGB Yields — Market Talk
   - [japan] Ngk Says It Will Invest 206.5 Billion Yen To Expand Global Production Capacity Of Components Used To Manufactu
   - [china] China Manufacturing Growth Softens
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [korea] South Korea’s tax revenue hits record 400 tn won through October
   - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
-  - [korea] Samsung Electronics and SK Hynix are paying more than 44 trillion won in cash dividends by year-end
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T06:12:58+00:00",
+      "published_utc": "2026-12-01T06:22:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
