@@ -340,6 +340,74 @@ def _atualizar_agora(timeout: int = FETCH_TIMEOUT) -> tuple[bool, str]:
     return ok_l, f"{msg_l} (coleta local — sem GITHUB_TOKEN no .env.local)"
 
 
+# ---- favoritos (Cache/favoritos.json no GitHub) ----
+FAV_ARQ = "Cache/favoritos.json"
+FAV_CAMPOS = ("id", "source_id", "source_name", "title_en", "title_original", "url",
+              "published_utc", "region", "topics", "lang_original", "translated",
+              "live_wire", "manual")
+FAV_LIMITE = 1000
+
+
+def _favoritos_ler(token: str, repo: str) -> tuple[dict, str | None]:
+    """(conteúdo, sha) do arquivo de favoritos; ({}, None) se ainda não existe."""
+    import base64
+    import urllib.error
+    try:
+        _, j = _api_github("GET", f"/repos/{repo}/contents/{quote(FAV_ARQ)}?ref=main", token)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            return {}, None
+        raise
+    try:
+        return json.loads(base64.b64decode(j.get("content") or "")), j.get("sha")
+    except (ValueError, json.JSONDecodeError):
+        return {}, j.get("sha")
+
+
+def _favoritos_gravar(token: str, repo: str, corpo: dict) -> list[dict]:
+    import base64
+    import urllib.error
+    acao = corpo.get("acao")
+    agora = datetime.now(timezone.utc).isoformat()
+    if acao == "add":
+        it = corpo.get("item") or {}
+        if not it.get("id") or not isinstance(it.get("title_en"), str) \
+                or not str(it.get("url", "")).startswith(("http://", "https://")):
+            raise ValueError("item precisa de id, title_en e url")
+        novo = {k: it[k] for k in FAV_CAMPOS if k in it}
+        novo["favoritado_em"] = agora
+        msg = f"favorito: {novo['title_en'][:60]}"
+    elif acao == "remove":
+        if not corpo.get("id"):
+            raise ValueError("falta id")
+        novo, msg = None, f"favorito removido: {corpo['id']}"
+    else:
+        raise ValueError("acao deve ser add ou remove")
+
+    ultimo = ""
+    for tentativa in range(1, 5):
+        dados, sha = _favoritos_ler(token, repo)
+        alvo = novo["id"] if novo else corpo["id"]
+        lista = [x for x in (dados.get("items") or []) if x.get("id") != alvo]
+        if novo:
+            lista = [novo] + lista
+        conteudo = {"items": lista[:FAV_LIMITE], "updated_at_utc": agora}
+        texto = json.dumps(conteudo, ensure_ascii=False, indent=2) + "\n"
+        put = {"message": msg, "branch": "main",
+               "content": base64.b64encode(texto.encode("utf-8")).decode()}
+        if sha:
+            put["sha"] = sha
+        try:
+            _api_github("PUT", f"/repos/{repo}/contents/{quote(FAV_ARQ)}", token, put)
+            return conteudo["items"]
+        except urllib.error.HTTPError as exc:
+            ultimo = f"HTTP {exc.code}"
+            if exc.code not in (409, 422):
+                break
+            time.sleep(0.3 * tentativa)
+    raise RuntimeError(f"GitHub recusou a gravação ({ultimo})")
+
+
 def _laco_automatico(intervalo: int, parar: threading.Event) -> None:
     """Coleta a cada `intervalo` segundos, para sempre.
 
@@ -386,6 +454,9 @@ class Handler(SimpleHTTPRequestHandler):
             self.send_header("Location", HOME_PAGE)
             self.end_headers()
             return
+        if self.path == "/api/favoritos":
+            self._favoritos(None)
+            return
         if self.path == "/api/health":
             self._json({"ok": True, "features": ["asia-news-refresh",
                                                  "asia-news-manual-prompt",
@@ -395,10 +466,14 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_POST(self) -> None:
         length = int(self.headers.get("Content-Length") or 0)
-        if length:
-            self.rfile.read(length)
+        corpo = self.rfile.read(length) if length else b""
 
-        if self.path == "/api/asia-news-refresh":
+        if self.path == "/api/favoritos":
+            try:
+                self._favoritos(json.loads(corpo or b"{}"))
+            except json.JSONDecodeError:
+                self._json({"ok": False, "error": "corpo não é JSON"}, 400)
+        elif self.path == "/api/asia-news-refresh":
             self._refresh()
         elif self.path == "/api/asia-news-manual-prompt":
             self._manual_prompt()
@@ -406,6 +481,25 @@ class Handler(SimpleHTTPRequestHandler):
             self._shutdown()
         else:
             self._json({"ok": False, "error": "rota desconhecida"}, 404)
+
+    def _favoritos(self, corpo: dict | None) -> None:
+        """GET (corpo None) lista; POST {acao, item|id} grava. Fala direto com o
+        GitHub, igual ao painel web: assim os favoritos são os mesmos no Mac,
+        no celular e no navegador, e o arquivo local nunca fica sujo (o que
+        travaria o git pull da coleta)."""
+        token, repo = _token_github(), _repo_github()
+        if not (token and repo):
+            self._json({"ok": False, "error": "sem GITHUB_TOKEN no .env.local"}, 500)
+            return
+        try:
+            if corpo is None:
+                self._json({"ok": True, "items": _favoritos_ler(token, repo)[0].get("items", [])})
+            else:
+                self._json({"ok": True, "items": _favoritos_gravar(token, repo, corpo)})
+        except ValueError as exc:
+            self._json({"ok": False, "error": str(exc)}, 400)
+        except Exception as exc:
+            self._json({"ok": False, "error": f"{type(exc).__name__}: {exc}"}, 502)
 
     def _shutdown(self) -> None:
         """Encerra o monitor a pedido do painel.

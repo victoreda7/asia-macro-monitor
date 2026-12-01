@@ -140,6 +140,15 @@ main{padding:16px 20px 70px;max-width:1060px}
  vertical-align:-1px;margin-right:6px}
 @keyframes sp{to{transform:rotate(360deg)}}
 .hidden{display:none}
+/* favoritos */
+.star{border:0;background:none;padding:0 2px;margin-left:6px;font-size:17px;line-height:1;
+  color:#c3cad4;cursor:pointer;border-radius:4px;transition:.12s}
+.star:hover:not(:disabled){background:none;color:#e0a100;transform:scale(1.15)}
+.star.on{color:#e0a100}
+.star:disabled{opacity:.4}
+.card.fav{background:#fffdf5}
+.favwhen{font-size:11.5px;color:var(--tx3);margin-top:3px}
+nav .ct{font-size:11px;font-weight:600;opacity:.6;margin-left:3px}
 </style>
 </head>
 <body>
@@ -159,6 +168,7 @@ main{padding:16px 20px 70px;max-width:1060px}
   <div class="flags" id="flags"></div>
   <nav>
     <button id="tabFeed" class="on">Notícias</button>
+    <button id="tabFav">★ Favoritos<span class="ct" id="favCt"></span></button>
     <button id="tabHealth">Saúde das fontes</button>
   </nav>
 </header>
@@ -175,6 +185,10 @@ main{padding:16px 20px 70px;max-width:1060px}
     <div class="meta" id="status"></div>
     <div id="list"></div>
   </section>
+  <section id="viewFav" class="hidden">
+    <div class="meta" id="favStatus"></div>
+    <div id="favList"></div>
+  </section>
   <section id="viewHealth" class="hidden">
     <div class="note">Uma fonte vermelha não quebra o feed — o pipeline segue com as outras.
       Falha recorrente costuma ser bloqueio por User-Agent, mudança de layout ou feed que saiu do ar.
@@ -186,6 +200,7 @@ main{padding:16px 20px 70px;max-width:1060px}
 
 <script>
 var FEED = __FEED__;
+var FAVS = __FAVS__;   /* manchetes favoritadas (Cache/favoritos.json) */
 
 var REGIONS = __REGIONS__;
 var TOPICS  = __TOPICS__;
@@ -337,24 +352,94 @@ function render(){
     return;
   }
 
-  list.innerHTML=rows.map(function(it){
-    var r=it.region||"";
-    var meta=REGIONS.filter(function(x){return x.id===r;})[0];
-    var showOrig = it.translated && it.title_original && it.title_original!==it.title_en;
-    return '<article class="card '+esc(r)+'"><div class="tags">'+
-      (meta?'<span class="tag r-'+esc(r)+'">'+meta.flag+" "+esc(meta.label)+"</span>":"")+
-      (it.topics||[]).map(function(t){
-        var tl=TOPICS.filter(function(x){return x.id===t;})[0];
-        return '<span class="tag">'+esc(tl?tl.label:t)+"</span>"; }).join("")+
-      (it.live_wire?'<span class="tag b-live">ao vivo</span>':"")+
-      (it.manual?'<span class="tag b-manual">curado</span>':"")+
-      (it.translated?'<span class="tag b-tr">traduzido</span>':"")+
-      '<span class="when" title="'+esc(fmtFull(it.published_utc))+'">'+esc(ago(it.published_utc))+"</span></div>"+
-      '<h3><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title_en)+"</a></h3>"+
-      (showOrig?'<p class="orig">'+esc(it.title_original)+"</p>":"")+
-      '<div class="src">'+esc(it.source_name)+"</div></article>";
-  }).join("");
+  list.innerHTML=rows.map(function(it){ return cardHtml(it); }).join("");
 }
+
+function favIndex(id){
+  for(var i=0;i<FAVS.length;i++) if(FAVS[i].id===id) return i;
+  return -1;
+}
+function cardHtml(it, favView){
+  var r=it.region||"";
+  var meta=REGIONS.filter(function(x){return x.id===r;})[0];
+  var showOrig = it.translated && it.title_original && it.title_original!==it.title_en;
+  var fav = it.id && favIndex(it.id)>=0;
+  return '<article class="card '+esc(r)+(fav&&!favView?" fav":"")+'"><div class="tags">'+
+    (meta?'<span class="tag r-'+esc(r)+'">'+meta.flag+" "+esc(meta.label)+"</span>":"")+
+    (it.topics||[]).map(function(t){
+      var tl=TOPICS.filter(function(x){return x.id===t;})[0];
+      return '<span class="tag">'+esc(tl?tl.label:t)+"</span>"; }).join("")+
+    (it.live_wire?'<span class="tag b-live">ao vivo</span>':"")+
+    (it.manual?'<span class="tag b-manual">curado</span>':"")+
+    (it.translated?'<span class="tag b-tr">traduzido</span>':"")+
+    '<span class="when" title="'+esc(fmtFull(it.published_utc))+'">'+esc(ago(it.published_utc))+"</span>"+
+    (it.id?'<button class="star'+(fav?" on":"")+'" data-fav="'+esc(it.id)+'" title="'+
+      (fav?"Tirar dos favoritos":"Guardar nos favoritos")+'" aria-label="favorito">'+(fav?"★":"☆")+"</button>":"")+
+    "</div>"+
+    '<h3><a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.title_en)+"</a></h3>"+
+    (showOrig?'<p class="orig">'+esc(it.title_original)+"</p>":"")+
+    '<div class="src">'+esc(it.source_name)+"</div>"+
+    (favView&&it.favoritado_em?'<div class="favwhen">favoritada '+esc(fmtFull(it.favoritado_em))+"</div>":"")+
+    "</article>";
+}
+
+function renderFav(){
+  document.getElementById("favCt").textContent = FAVS.length ? FAVS.length : "";
+  var lista=document.getElementById("favList"); if(!lista) return;
+  var rows=FAVS.slice().sort(function(a,b){
+    return String(b.favoritado_em||"").localeCompare(String(a.favoritado_em||"")); });
+  document.getElementById("favStatus").innerHTML = rows.length ?
+    "<span>"+rows.length+" manchete"+(rows.length>1?"s":"")+" favoritada"+(rows.length>1?"s":"")+
+    " · ficam guardadas mesmo depois de saírem do feed</span>" : "";
+  lista.innerHTML = rows.length ? rows.map(function(it){ return cardHtml(it,true); }).join("") :
+    '<div class="empty"><strong>Nenhum favorito ainda.</strong><br><br>'+
+    "Clique na estrela ☆ de qualquer notícia para guardá-la aqui.</div>";
+}
+
+/* Os favoritos moram no GitHub (Cache/favoritos.json): o painel web e o local
+   gravam pela rota /api/favoritos, então a lista é a mesma em todo aparelho. */
+async function loadFavs(){
+  if(!canRunPanel()) return;
+  try{
+    var r=await fetch("/api/favoritos?t="+Date.now(),{cache:"no-store"});
+    var d=await r.json();
+    if(d.ok && d.items){ FAVS=d.items; render(); renderFav(); }
+  }catch(e){}
+}
+var favOcupado={};
+async function toggleFav(id, btn){
+  if(!canRunPanel()){
+    toast("Para favoritar, abra pelo painel (web ou Abrir Monitor.command).",4500); return;
+  }
+  if(favOcupado[id]) return;
+  var idx=favIndex(id), antes=FAVS.slice(), corpo;
+  if(idx>=0){
+    FAVS.splice(idx,1); corpo={acao:"remove",id:id};
+  }else{
+    var it=items().filter(function(x){return x.id===id;})[0];
+    if(!it){ toast("Não achei essa manchete no feed.",3000); return; }
+    FAVS.unshift(Object.assign({},it,{favoritado_em:new Date().toISOString()}));
+    corpo={acao:"add",item:it};
+  }
+  render(); renderFav();                       /* otimista: a estrela muda na hora */
+  favOcupado[id]=true;
+  try{
+    var r=await fetch("/api/favoritos",{method:"POST",
+      headers:{"Content-Type":"application/json"},body:JSON.stringify(corpo)});
+    var d=await r.json();
+    if(!d.ok) throw new Error(d.error||"falhou");
+    FAVS=d.items||FAVS;
+    toast(corpo.acao==="add"?"★ Guardada nos favoritos":"Removida dos favoritos",1800);
+  }catch(e){
+    FAVS=antes; toast("Não consegui salvar o favorito: "+e.message,6000);
+  }
+  delete favOcupado[id];
+  render(); renderFav();
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest(".star"); if(!b) return;
+  e.preventDefault(); toggleFav(b.dataset.fav,b);
+});
 
 function renderHealth(){
   var rows=FEED.sources||[];
@@ -386,6 +471,9 @@ document.getElementById("q").value=filt.q||"";
 
 function tab(w){
   document.getElementById("tabFeed").classList.toggle("on",w==="feed");
+  document.getElementById("tabFav").classList.toggle("on",w==="fav");
+  document.getElementById("viewFav").classList.toggle("hidden",w!=="fav");
+  if(w==="fav") renderFav();
   document.getElementById("tabHealth").classList.toggle("on",w==="health");
   document.getElementById("viewFeed").classList.toggle("hidden",w!=="feed");
   document.getElementById("viewHealth").classList.toggle("hidden",w!=="health");
@@ -394,6 +482,7 @@ function tab(w){
 }
 document.getElementById("tabFeed").addEventListener("click",function(){tab("feed");});
 document.getElementById("tabHealth").addEventListener("click",function(){tab("health");});
+document.getElementById("tabFav").addEventListener("click",function(){tab("fav");});
 
 function toast(msg,ms){
   var el=document.createElement("div"); el.className="toast"; el.textContent=msg;
@@ -603,7 +692,8 @@ if(modoWeb()){
   document.getElementById("btnRefresh").title="Pede uma coleta nova ao GitHub Actions (1 a 3 min)";
 }
 reloadFeed();   /* se estiver servido, pega a versão mais recente do disco */
-render();
+render(); renderFav();
+loadFavs();
 </script>
 </body>
 </html>
@@ -615,12 +705,21 @@ def render(feed: dict, out_path: Path) -> Path:
                for r in cfg.REGIONS]
     topics = [{"id": t, "label": cfg.TOPIC_LABEL[t]} for t in cfg.TOPIC_ORDER]
 
+    # Fotografia dos favoritos para quem abre o HTML como arquivo; servido
+    # pelo painel, ele relê /api/favoritos logo ao abrir.
+    try:
+        favoritos = json.loads((out_path.parent / "Cache" / "favoritos.json")
+                               .read_text("utf-8")).get("items", [])
+    except (OSError, ValueError, AttributeError):
+        favoritos = []
+
     def dump(obj) -> str:
         return json.dumps(obj, ensure_ascii=False, separators=(",", ":")) \
                    .replace("</script", "<\\/script")
 
     html = (TEMPLATE
             .replace("__FEED__", dump(feed))
+            .replace("__FAVS__", dump(favoritos))
             .replace("__REGIONS__", dump(regions))
             .replace("__TOPICS__", dump(topics)))
 

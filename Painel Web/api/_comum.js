@@ -231,3 +231,44 @@ export async function gravarArquivo(caminho, conteudo, mensagem) {
     throw new Error(`GitHub recusou a gravação (${r.status}): ${txt}`);
   }
 }
+
+// Lê um JSON do repositório, aplica `mudar` e grava de volta num commit.
+// Usa o sha lido como trava otimista: se outro clique (ou outro aparelho)
+// gravou no meio do caminho, o GitHub responde 409/422 e a gente relê e
+// reaplica a mudança, até 4 vezes. `mudar` recebe o objeto atual (ou null,
+// se o arquivo ainda não existe) e devolve o novo.
+export async function atualizarJson(caminho, mudar, mensagem) {
+  if (!TOKEN) throw new Error("GITHUB_TOKEN não configurado na Vercel");
+  const url = `https://api.github.com/repos/${REPO}/contents/${codificar(caminho)}`;
+  let ultimo = "";
+  for (let tentativa = 1; tentativa <= 4; tentativa++) {
+    const atual = await fetch(`${url}?ref=${BRANCH}`, {
+      headers: cabecalhos({ Accept: "application/vnd.github+json" }),
+      cache: "no-store",
+    });
+    let sha, dados = null;
+    if (atual.ok) {
+      const j = await atual.json();
+      sha = j.sha;
+      try { dados = JSON.parse(Buffer.from(j.content || "", "base64").toString("utf8")); } catch { dados = null; }
+    } else if (atual.status !== 404) {
+      throw new Error(`GitHub respondeu ${atual.status} ao ler ${caminho}`);
+    }
+    const novo = mudar(dados);
+    const r = await fetch(url, {
+      method: "PUT",
+      headers: cabecalhos({ Accept: "application/vnd.github+json", "Content-Type": "application/json" }),
+      body: JSON.stringify({
+        message: mensagem,
+        content: Buffer.from(JSON.stringify(novo, null, 2) + "\n", "utf8").toString("base64"),
+        branch: BRANCH,
+        ...(sha ? { sha } : {}),
+      }),
+    });
+    if (r.ok) return novo;
+    ultimo = `${r.status}: ${(await r.text()).slice(0, 150)}`;
+    if (r.status !== 409 && r.status !== 422) break;
+    await new Promise((ok) => setTimeout(ok, 300 * tentativa));
+  }
+  throw new Error(`GitHub recusou a gravação (${ultimo})`);
+}
