@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T12:22:46.804474+00:00
+Última coleta: 2026-12-01T12:24:00.187265+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          996
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China's BYD sales growth slows as export momentum weakens
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
@@ -44,6 +45,7 @@ Total: 3000 manchetes
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
   - [korea] S. Korean won weakens slightly against US dollar
   - [korea] South Korea's Mortgage Lending Rises Only Among Borrowers in Their 20s Despite Curbs
+  - [japan] BOJ Officials Are Said to See High Chance of December Rate Hike
   - [japan] BOJ Officials Are Said to See High Chance of December Hike
   - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
   - [china] China Imposes Export Controls on Legged Robots
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The People's Bank of China's reverse repurchase operation net invested 313.5 billion yuan on the day
   - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
-  - [china] China May Struggle to Sustain Fuel-Export Surge Through Year-End
-  - [taiwan] Taiwan server makers see limited impact from US AI chip curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T12:22:46+00:00",
+      "published_utc": "2026-12-01T12:24:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
