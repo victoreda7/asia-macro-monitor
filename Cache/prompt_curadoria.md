@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T12:02:43.497469+00:00
+Última coleta: 2026-12-01T12:08:07.223307+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
+  🇯🇵 Japão          996
   🇨🇳 China          949
   🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
+  - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
   - [japan] France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister
   - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China May Struggle to Sustain Fuel-Export Surge Through Year-End
   - [taiwan] Taiwan server makers see limited impact from US AI chip curbs
   - [korea] South Korea Hits $1 Trillion Export Milestone, Eyes Biotech Growth
-  - [japan] Bond Market Survey (November 2026)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T12:02:43+00:00",
+      "published_utc": "2026-12-01T12:08:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

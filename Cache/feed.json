@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T12:02:43.497469+00:00",
- "collected_at_utc": "2026-12-01T12:02:43.497469+00:00",
+ "generated_at_utc": "2026-12-01T12:08:07.223307+00:00",
+ "collected_at_utc": "2026-12-01T12:08:07.223307+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 997,
+  "japan": 996,
   "china": 949,
   "taiwan": 326,
-  "korea": 728
+  "korea": 729
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T12:02:02+00:00"
+   "newest": "2026-12-01T12:05:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:44:02+00:00"
+   "newest": "2026-12-01T12:03:53+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 26,
    "error": "",
-   "newest": "2026-12-01T02:41:00+00:00"
+   "newest": "2026-12-01T07:39:55+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T12:02:00+00:00"
+   "newest": "2026-12-01T12:07:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:42:00+00:00"
+   "newest": "2026-12-01T11:43:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-01T04:41:00+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -377,6 +377,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e5cad53f821022ed"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation with the new chip export regulations | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeHd2cFF1d20wQVphdVN1VVRJOHFZb0JYNEVvbWQ2Q2FBOEtmM2JyUlBydjE3c3oxTFo2SXM5ZmJfMGZkWmVLQjM3cGM2dFdkZkhFSS1JN2F2eEl4MkxF?oc=5",
+   "published_utc": "2026-12-01T11:43:00+00:00",
+   "title_original": "美國封堵中國海外算力後門肯定新加坡配合晶片出口新規| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cfc818f625ecf1e8"
   },
   {
    "source_id": "tradingview_live",
@@ -1414,6 +1432,23 @@
    "live_wire": true,
    "manual": false,
    "id": "bb3270167aa2fd6b"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "경향신문",
+   "title_en": "The Bank of Korea’s interest rate hike is a “bold bet.” Bloomberg’s assessment, why?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSUhZZkF4REVwWmkwTEVubXc2ZmNmcmZGa0QzallHRjlHVHM0WUtQTmxIbXR5NENNbGNiZXNBS09YTTBGQWxqeXcyZTBIOUpzNGlMM0FibVQ4UdIBX0FVX3lxTE1sX1F2OTE2ZFdoX2RLS2dWWEVjVjl0X3NTTDBPaGZRTmFPUm03WkxEZ3RVN3dYRUVsVFcwemMzY0EtRnNhWmJnSTI1Rm9ZQzY5bEppMjVwMF94QnM4TXRj?oc=5",
+   "published_utc": "2026-12-01T04:41:00+00:00",
+   "title_original": "한은 금리 인상을 “대담한 베팅”···블룸버그의 평가, 그 이유는?",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc8dccf23cc5704e"
   },
   {
    "source_id": "korea_herald_biz",
@@ -7722,10 +7757,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:58+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -7736,7 +7771,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10817,6 +10852,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12089,23 +12141,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -14723,9 +14758,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "手机搜狐网",
+   "source_name": "凤凰网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -14736,7 +14771,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc4e3c79bdd88fd4"
+   "id": "19065630a5fa48ac"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -15244,6 +15279,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f35b3e3db4cdc367"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank will carry out 800 billion yuan MLF operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ESy1xUlQtT1RYbnhuVmE0a2ZmVDJPdUZvcnp3MVJYRGx2cVVtaW9EMFlHX2prbVdQWWdwSlUyWkloMHF3TEx1V3dnYlFFMVJEOEE?oc=5",
+   "published_utc": "2026-11-25T00:44:51+00:00",
+   "title_original": "央行将开展8000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e0d7c3c143b3e87c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -16272,24 +16325,6 @@
    "live_wire": false,
    "manual": false,
    "id": "de92cd28e2ed089b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will carry out 800 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZLUJkbWhkcWNkWXBoOU44SzVKSzFPTjRqM0xhVV93THpBeUE3ZlFJeGZzT05oSHZlSHpaUVhxZ2JULVM5WGVEUDFyUEJNSDF4dXJuUjR0eDFaWUNCUHc?oc=5",
-   "published_utc": "2026-11-24T13:00:19+00:00",
-   "title_original": "央行将开展8000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b7a825b334904b45"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51825,42 +51860,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62d7e4b2184f3c45"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 226 billion yuan overnight reverse repurchase on November 6, with a net withdrawal of 52 billion yuan that day_Company News_Finance",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yd21kNlJuMDQ0TU9KM3JYRWNNSjNpcU1qX3U1MHJnLUIxTldIYkR5T1ZHZ256MlJfczB1Si1lZVlrTkJ4U3BxbjNoU194RkpRZmVZc3FmU2kzdVhVSHdhcw?oc=5",
-   "published_utc": "2026-11-06T02:42:00+00:00",
-   "title_original": "央行11月6日开展2260亿元隔夜逆回购当日净回笼520亿元_公司新闻_财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed4ed2b014fdc478"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Japan to tap proceeds from BOJ asset sales as AI rout stokes fiscal worries By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUFFBMU9IZUFIWDh3TnB6WkZ5LWh1dVRacC1WN0FxZEdBaC1XY0NieUdFN3RKR0VFUU84a05qdFY4d1dmRnVJNHpIQXBjQTFkeUlrdGVRRWplQ3dCUUN2Xzd1czNQdFF5Y3pSUGJyR25XNVB1VWNlckdTbjVqbGFWeF91NFZua1R1XzNjWHk4SGJ2eWpfWUtNTG9vcUdoYUF6SURYMTY1UDBnRnJ5Wk01Qmxkd29CUkFMaFRiTlR4VU9IYmlfdXJqMDBR?oc=5",
-   "published_utc": "2026-11-06T02:41:47+00:00",
-   "title_original": "Japan to tap proceeds from BOJ asset sales as AI rout stokes fiscal worries By Reuters",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "99d7237428dbd915"
   },
   {
    "source_id": "manual_ia",
