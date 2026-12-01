@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T08:22:44.807498+00:00",
- "collected_at_utc": "2026-12-01T08:22:44.807498+00:00",
+ "generated_at_utc": "2026-12-01T08:32:42.691479+00:00",
+ "collected_at_utc": "2026-12-01T08:32:42.691479+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 991,
-  "china": 949,
+  "japan": 992,
+  "china": 948,
   "taiwan": 331,
   "korea": 729
  },
- "elapsed_s": 31.0,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T05:51:00+00:00"
+   "newest": "2026-12-01T08:30:11+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -59,23 +59,23 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T07:56:00+00:00"
+   "newest": "2026-11-30T09:29:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 44,
+   "count": 48,
    "error": "",
-   "newest": "2026-12-01T14:21:06+08:00"
+   "newest": "2026-12-01T16:21:17+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-01T08:12:44+00:00"
+   "newest": "2026-12-01T08:22:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T08:17:28+00:00"
+   "newest": "2026-12-01T08:31:22+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-01T17:18:12+09:00"
+   "newest": "2026-12-01T17:31:01+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:52:00+00:00"
+   "newest": "2026-12-01T07:39:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T08:22:00+00:00"
+   "newest": "2026-12-01T08:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korean won weakens slightly against US dollar",
+   "url": "https://www.koreaherald.com/article/10955751",
+   "published_utc": "2026-12-01T08:31:22+00:00",
+   "title_original": "S. Korean won weakens slightly against US dollar",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0463cfa284d622ea"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -863,6 +880,23 @@
    "id": "6f58f0389f8f53db"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
+   "published_utc": "2026-12-01T04:57:57+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6d67bba34b5c91cf"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
@@ -999,23 +1033,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2bdb65a28ef032cb"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
-   "published_utc": "2026-12-01T03:31:19+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6d67bba34b5c91cf"
   },
   {
    "source_id": "investing_live",
@@ -1378,6 +1395,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d9649ca91f1adf33"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "\"From the remarks of Bank of Japan Governor Ueda\" Today's bonds of cows and bears (column) December 1, 2026 (Hiroyuki Kubota) - Expert",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkFENjB6UklBQ3prU1F4amNDbEtDZjNVSm1ia3dTQW9YV0s0RjhXQV9Tc3ozNzBLOHdUQndMdlZTMmhQdWJjSG1HRWVPNWdqZ1ZDdXRmNmZoVVhIeTdnRWtqNmM0YXZ6ek1EZ3YtcENGRU9DU2NOWmJ2MEhjNlU5VXV3LWZKckVJ?oc=5",
+   "published_utc": "2026-12-01T01:39:03+00:00",
+   "title_original": "「日銀の植田総裁の発言より」牛さん熊さんの本日の債券（コラム）2026年12月1日（久保田博幸） - エキスパート",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a995ae965ca7923"
   },
   {
    "source_id": "tradingview_live",
@@ -51826,40 +51860,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ef942713c9292331"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "US extends suspension of export restrictions on Chinese firms",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-extends-suspension-of-export-restrictions-on-chinese-firms",
-   "published_utc": "2026-11-05T23:32:42.096612+00:00",
-   "title_original": "US extends suspension of export restrictions on Chinese firms",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "75e0a543fc8d69ff"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KB Think",
-   "title_en": "[Blue tsunami emergency diagnosis] Bond market: “If it reaches 4,000 pi, it will be impossible to raise the base interest rate in November.”",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Pam8zSnRydFlCcG8zXzhxc0NZZmlqdGcyQTJjcUxFcDRvMDZQMTlxUjByQUlvOXBoM3ZMMGFkN28tS2xFMVN4eV9NclJ3bDZXNXZsajNnc1NwWW5yWnpxQXUwY0hKU3dvNXZSSUdjNF9sdw?oc=5",
-   "published_utc": "2026-11-05T23:29:58+00:00",
-   "title_original": "[블루쓰나미 긴급진단] 채권시장 \"'4천피' 가면 11월 기준금리 인상불가할듯\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a226c7663db1c0eb"
   },
   {
    "source_id": "manual_ia",

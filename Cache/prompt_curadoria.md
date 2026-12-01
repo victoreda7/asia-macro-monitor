@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T08:22:44.807498+00:00
+Última coleta: 2026-12-01T08:32:42.691479+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          991
-  🇨🇳 China          949
+  🇯🇵 Japão          992
+  🇨🇳 China          948
   🇹🇼 Taiwan         331
   🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korean won weakens slightly against US dollar
   - [china] China Imposes Export Controls on Legged Robots
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
@@ -47,6 +48,7 @@ Total: 3000 manchetes
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
   - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
   - [china] China, HK stocks decline as investors await more stimulus
+  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [korea] Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation
   - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
-  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
-  - [china] Chinese robotics stocks slide as Beijing imposes export controls
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T08:22:45+00:00",
+      "published_utc": "2026-12-01T08:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
