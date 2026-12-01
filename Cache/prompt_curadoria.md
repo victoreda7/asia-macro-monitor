@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T19:22:51.184949+00:00
+Última coleta: 2026-12-01T19:33:26.813767+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
-  🇨🇳 China          950
+  🇯🇵 Japão          990
+  🇨🇳 China          949
   🇹🇼 Taiwan         329
   🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
   - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bloomberg: Bank of Japan officials believe it is highly likely to raise interest rates in December | Internati
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
-  - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T19:22:51+00:00",
+      "published_utc": "2026-12-01T19:33:27+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
