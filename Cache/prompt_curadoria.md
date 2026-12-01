@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T22:52:53.931586+00:00
+Última coleta: 2026-12-01T23:03:39.457678+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
+  🇯🇵 Japão          989
   🇨🇳 China          949
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea November inflation +2.7% y/y, below forecast
   - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
   - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
   - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
   - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
-  - [china] Despite US scrutiny, China pours billions into optical chips for AI data centres
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T22:52:54+00:00",
+      "published_utc": "2026-12-01T23:03:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-01T22:52:53.931586+00:00",
- "collected_at_utc": "2026-12-01T22:52:53.931586+00:00",
+ "generated_at_utc": "2026-12-01T23:03:39.457678+00:00",
+ "collected_at_utc": "2026-12-01T23:03:39.457678+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 990,
+  "japan": 989,
   "china": 949,
   "taiwan": 331,
-  "korea": 730
+  "korea": 731
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 84.5,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -89,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-01T22:46:50+00:00"
+   "newest": "2026-12-01T23:02:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-01T10:36:34+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-02T05:23:00+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-02T06:23:29+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 22,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-01T01:33:49+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T22:51:50+00:00"
+   "newest": "2026-12-01T23:02:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,11 +342,25 @@
    "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea November inflation +2.7% y/y, below forecast",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46R0G0:0-south-korea-november-inflation-2-7-y-y-below-forecast/",
+   "published_utc": "2026-12-01T23:00:00+00:00",
+   "title_original": "South Korea November inflation +2.7% y/y, below forecast",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9275811a5d569592"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -1900,23 +1914,6 @@
    "live_wire": true,
    "manual": false,
    "id": "831b6134d307c626"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C09Z:0-nscale-s-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls-ft-reports/",
-   "published_utc": "2026-12-01T05:17:11+00:00",
-   "title_original": "Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a98235d05862d110"
   },
   {
    "source_id": "gn_kr_mk",
@@ -8312,10 +8309,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
+   "source_name": "新浪财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
+   "published_utc": "2026-11-27T08:38:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -8326,7 +8323,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3a319a2095d3cf0a"
+   "id": "71b59b20eaca38ba"
   },
   {
    "source_id": "gn_kr_bok",
@@ -11951,6 +11948,24 @@
    "id": "fad705653489050a"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "news.qq.com",
+   "title_en": "The central bank launched a 571.5 billion yuan overnight reverse repurchase operation with an interest rate of 1.25% and a net withdrawal of 45.5 billion yuan.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqb1ltcG9TWVhiNDhhTnRnXzRXZXk0RnBYUENJZXJ5QnMwMnBNUnhKZTBKSEdIQXRNUWcxZU81VFJjOUdYdzBMM0U5STZqdmVZVmJndm9B?oc=5",
+   "published_utc": "2026-11-26T06:28:20+00:00",
+   "title_original": "央行开展5715亿元隔夜逆回购操作 利率1.25% 净回笼455亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e9e0c4812f970890"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Bank of Korea raises rate for 3rd time this year",
@@ -15401,9 +15416,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
    "title_original": "MLF逆回购组合操作 央行精准调控流动性",
    "region": "china",
@@ -15414,7 +15429,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "19065630a5fa48ac"
+   "id": "bc4e3c79bdd88fd4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51852,23 +51867,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ec8f6f8cc5a52442"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ to hike in December, seek terminal rate of 2%, says ex-central bank top economist",
-   "url": "https://www.investing.com/news/economy-news/boj-to-hike-in-december-seek-terminal-rate-of-2-says-excentral-bank-top-economist-5006665",
-   "published_utc": "2026-11-06T07:48:24+00:00",
-   "title_original": "BOJ to hike in December, seek terminal rate of 2%, says ex-central bank top economist",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a1b2e862fefb76a8"
   },
   {
    "source_id": "manual_ia",
