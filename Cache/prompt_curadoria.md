@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T02:22:41.967976+00:00
+Última coleta: 2026-12-01T02:32:45.338308+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
   🇨🇳 China          945
-  🇹🇼 Taiwan         337
-  🇰🇷 Coreia do Sul  719
+  🇹🇼 Taiwan         336
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Memory, Advanced Logic Chip Capacity Expected to Quadruple by 2030 — Market Talk
   - [taiwan] Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies
   - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
   - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
+  - [korea] Samsung Electronics and SK Hynix are paying more than 44 trillion won in cash dividends by year-end
   - [china] CHINA PBOC CONDUCTS CNY1,397 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
   - [korea] South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea trade balance grows more than expected in Nov on AI-fueled exports
   - [japan] Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand
   - [japan] Japan Q3 corporate capex up 5.4% y/y, finance ministry says
-  - [japan] Kushiro City in Hokkaido re-opens for proposals to utilize former Bank of Japan branch (Kushiro Shimbun electr
-  - [korea] The government's tax reform plan, which applies the basic real estate tax deduction for single-famil..
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T02:22:42+00:00",
+      "published_utc": "2026-12-01T02:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
