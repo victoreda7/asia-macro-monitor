@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T17:22:47.248423+00:00",
- "collected_at_utc": "2026-12-01T17:22:47.248423+00:00",
+ "generated_at_utc": "2026-12-01T17:32:44.710659+00:00",
+ "collected_at_utc": "2026-12-01T17:32:44.710659+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 990,
-  "china": 950,
+  "china": 949,
   "taiwan": 330,
-  "korea": 730
+  "korea": 731
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T22:02:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T10:53:00+00:00"
+   "newest": "2026-12-01T16:22:13+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:25:18+00:00"
+   "newest": "2026-12-01T05:37:34+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 24,
    "error": "",
-   "newest": "2026-12-01T01:33:49+00:00"
+   "newest": "2026-12-01T07:39:55+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T16:03:05+00:00"
+   "newest": "2026-12-01T13:49:38+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T17:22:00+00:00"
+   "newest": "2026-12-01T17:32:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T21:18:25+00:00"
+   "newest": "2026-12-01T03:00:15+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-01T06:36:01+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -360,6 +360,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fce1bb380677e895"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand",
+   "url": "https://www.tradingview.com/news/gurufocus:8f0ded35b094b:0-micron-in-focus-as-south-korean-chip-exports-soar-265-on-ai-demand/",
+   "published_utc": "2026-12-01T17:05:21+00:00",
+   "title_original": "Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "58e0a90b5b7171d8"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -811,8 +829,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -826,7 +844,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1761,40 +1779,6 @@
    "id": "a98235d05862d110"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1VI:0-nscale-s-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls-ft/",
-   "published_utc": "2026-12-01T05:15:19+00:00",
-   "title_original": "Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ad4855a0d1391d86"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
-   "published_utc": "2026-12-01T04:57:57+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6d67bba34b5c91cf"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
@@ -1897,6 +1881,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2bdb65a28ef032cb"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-12-01T03:31:19+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "investing_live",
@@ -8136,10 +8137,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:58+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -8150,7 +8151,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -11300,6 +11301,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12520,26 +12538,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5acf86df457943f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국금융신문",
-   "title_en": "For the last time this year, the Bank of Korea Monetary Policy Committee raises the base interest rate to 3.25%... Reflection of semiconductor-centered growth and price pressure (comprehensive)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jU2N4REllNkI5c3BLcWdSbDRweTJELTlkRmR6V0dvcHRpdUJTRTZGR2Z1dnc1NE9Xc1BUMEJHOXFDeER3Mnkxb01vRTVVR0xIbjU2Y3djdGpnN25RS0tRY1poRUI5TldQenVaZEtQQ1NFeEg2LVRFQ1VWUnA?oc=5",
-   "published_utc": "2026-11-26T02:17:36+00:00",
-   "title_original": "올해 마지막 한은 금통위, 기준금리 3.25%로 인상…반도체 중심 성장·물가 압력 반영(종합)",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "789ed1d5d3a29564"
   },
   {
    "source_id": "gn_kr_yonhap",

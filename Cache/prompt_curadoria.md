@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T17:22:47.248423+00:00
+Última coleta: 2026-12-01T17:32:44.710659+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
-  🇨🇳 China          950
+  🇨🇳 China          949
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
+  - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
   - [china] Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan
   - [japan] Japan to set first defense export target at $6.3bn by 2035
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
   - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
   - [japan] Miki Watanabe, worried about the Bank of Japan's debt surplus and hyperinflation as stock prices plummet, from
-  - [japan] Miki Watanabe, Managers' Perspective (Sankei Shimbun): Bank of Japan is worried about excessive debt and hyper
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T17:22:47+00:00",
+      "published_utc": "2026-12-01T17:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
