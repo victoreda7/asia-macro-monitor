@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T18:33:08.790004+00:00",
- "collected_at_utc": "2026-12-01T18:33:08.790004+00:00",
+ "generated_at_utc": "2026-12-01T18:42:43.072586+00:00",
+ "collected_at_utc": "2026-12-01T18:42:43.072586+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 989,
-  "china": 949,
-  "taiwan": 330,
+  "china": 950,
+  "taiwan": 329,
   "korea": 732
  },
- "elapsed_s": 46.2,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-01T18:14:06+00:00"
+   "newest": "2026-12-01T18:31:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-01T18:06:27+00:00"
+   "newest": "2026-12-01T18:19:03+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-11-29T22:02:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T05:37:34+00:00"
+   "newest": "2026-11-30T13:44:04+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-01T23:21:00+09:00"
+   "newest": "2026-12-02T03:35:18+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T17:31:17+00:00"
+   "newest": "2026-12-01T17:57:40+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T18:32:00+00:00"
+   "newest": "2026-12-01T18:41:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -846,8 +846,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -861,7 +861,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5357,6 +5357,24 @@
    "id": "9b11f34a2cc1c240"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank conducted an overnight reverse repurchase operation of RMB 1,083.5 billion today.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uSHRPaktMY1pnYm1fdVpDcHNuOGJhNWJaNG1ldlcxWkFRWnJORzBDOERJU2tGYXowdW1Xc25uVFRmWGVfUnZtQjJLbDIzcU9aUmlRSmFB?oc=5",
+   "published_utc": "2026-11-30T01:28:09+00:00",
+   "title_original": "央行今日进行10835亿元人民币隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8c9e14de75a6f8e"
+  },
+  {
    "source_id": "gn_jp_reuters",
    "source_name": "Reuters",
    "title_en": "BOJ chief signals strong chance of December rate hike",
@@ -9716,7 +9734,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -9728,7 +9746,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51847,23 +51865,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8de31dd5701e504a"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan forex reserves dip below US$600 billion amid intervention",
-   "url": "https://focustaiwan.tw/business/202611060013",
-   "published_utc": "2026-11-06T07:01:24+00:00",
-   "title_original": "Taiwan forex reserves dip below US$600 billion amid intervention",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "490eb56ef0e10bdc"
   },
   {
    "source_id": "manual_ia",
