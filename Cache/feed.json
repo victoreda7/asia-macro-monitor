@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T23:22:43.488200+00:00",
- "collected_at_utc": "2026-12-01T23:22:43.488200+00:00",
+ "generated_at_utc": "2026-12-01T23:32:47.772161+00:00",
+ "collected_at_utc": "2026-12-01T23:32:47.772161+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 989,
-  "china": 949,
+  "japan": 988,
+  "china": 948,
   "taiwan": 331,
-  "korea": 731
+  "korea": 733
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-01T23:21:02+00:00"
+   "newest": "2026-12-01T23:24:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T06:23:29+09:00"
+   "newest": "2026-12-02T08:25:57+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-01T01:33:49+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T23:10:58+00:00"
+   "newest": "2026-12-01T23:30:00+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T23:21:32+00:00"
+   "newest": "2026-12-01T23:31:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-01T22:50:00+00:00"
+   "newest": "2026-12-01T23:25:42+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea November inflation softens to 7-month low",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C1AJ:0-south-korea-november-inflation-softens-to-7-month-low/",
+   "published_utc": "2026-12-01T23:29:04+00:00",
+   "title_original": "South Korea November inflation softens to 7-month low",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0704e202d99b3035"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Inflation Eases in November — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201009527:0-south-korea-s-inflation-eases-in-november-update/",
+   "published_utc": "2026-12-01T23:23:00+00:00",
+   "title_original": "South Korea's Inflation Eases in November — Update",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "28aef730eb604ba6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1878,42 +1912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c52362d3841966f5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026",
-   "url": "https://www.tradingview.com/news/seekingalpha:502c028e9094b:0-japan-s-october-unemployment-steady-at-2-4-q3-capital-expenditure-posts-fastest-growth-of-2026/",
-   "published_utc": "2026-12-01T05:34:35+00:00",
-   "title_original": "Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "03e677d53fe222a3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts",
-   "url": "https://www.tradingview.com/news/seekingalpha:4fc0b8ccd094b:0-ratingdog-china-manufacturing-pmi-edges-down-to-51-6-in-november-slightly-beating-forecasts/",
-   "published_utc": "2026-12-01T05:26:01+00:00",
-   "title_original": "RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts",
-   "region": "china",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "acba72925e684b89"
   },
   {
    "source_id": "gn_kr_mk",

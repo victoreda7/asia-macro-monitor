@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T23:22:43.488200+00:00
+Última coleta: 2026-12-01T23:32:47.772161+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
-  🇨🇳 China          949
+  🇯🇵 Japão          988
+  🇨🇳 China          948
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea November inflation softens to 7-month low
+  - [korea] South Korea's Inflation Eases in November — Update
   - [korea] South Korea's Inflation Eases in November
   - [korea] South Korea November inflation +2.7% y/y, below forecast
   - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] One Bailey Down 1.8 Billion Won, Hannam The Hill Up 2.7 Billion Won ... Seoul Home Prices at Opposite Extremes
   - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
   - [japan] Loss of about 11 million yen on FX on the day of the Bank of Japan meeting...A trader who traded in large lots
-  - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
-  - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T23:22:43+00:00",
+      "published_utc": "2026-12-01T23:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
