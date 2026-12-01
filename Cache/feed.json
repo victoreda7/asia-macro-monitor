@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T00:42:42.813581+00:00",
- "collected_at_utc": "2026-12-01T00:42:42.813581+00:00",
+ "generated_at_utc": "2026-12-01T00:52:44.752500+00:00",
+ "collected_at_utc": "2026-12-01T00:52:44.752500+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 997,
-  "china": 946,
+  "japan": 998,
+  "china": 945,
   "taiwan": 343,
   "korea": 714
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T16:29:00+00:00"
+   "newest": "2026-11-30T21:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-01T00:31:19+00:00"
+   "newest": "2026-12-01T00:49:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-01T00:00:24+00:00"
+   "newest": "2026-12-01T00:48:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T22:00:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T22:31:57+00:00"
+   "newest": "2026-11-30T11:43:44+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T00:31:26+00:00"
+   "newest": "2026-12-01T00:52:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T20:54:14+00:00"
+   "newest": "2026-11-30T13:08:32+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-01T00:30:25+00:00"
+   "newest": "2026-12-01T00:46:20+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T16:56:07+00:00"
+   "newest": "2026-12-01T00:02:31+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T04:32:15+00:00"
+   "newest": "2026-12-01T00:32:50+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -345,28 +345,28 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea factory activity expands for 12th straight month, PMI shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZON00GZWW:0-south-korea-factory-activity-expands-for-12th-straight-month-pmi-shows/",
-   "published_utc": "2026-12-01T00:31:26+00:00",
-   "title_original": "South Korea factory activity expands for 12th straight month, PMI shows",
-   "region": "korea",
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Nvidia chief faces Congress over Alice Huang and China chip flows",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chief-faces-congress-over-alice-huang-and-china-chip-flows",
+   "published_utc": "2026-12-01T00:52:43.733041+00:00",
+   "title_original": "Nvidia chief faces Congress over Alice Huang and China chip flows",
+   "region": "china",
    "topics": [
-    "activity"
+    "industrial"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "afb9a4d3d78d1266"
+   "id": "4ebb7616caa6eceb"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "Japan manufacturing growth picks up in November, PMI shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZDA:0-japan-manufacturing-growth-picks-up-in-november-pmi-shows/",
-   "published_utc": "2026-12-01T00:30:46+00:00",
+   "url": "https://www.investing.com/news/economic-indicators/japan-manufacturing-growth-picks-up-in-november-pmi-shows-5057190",
+   "published_utc": "2026-12-01T00:48:41+00:00",
    "title_original": "Japan manufacturing growth picks up in November, PMI shows",
    "region": "japan",
    "topics": [
@@ -377,7 +377,42 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "24490b7509f81c76"
+   "id": "b8ae4f7a2ff11dd3"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "South Korea November exports double to record on chip boom",
+   "url": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202",
+   "published_utc": "2026-12-01T00:48:26+00:00",
+   "title_original": "South Korea November exports double to record on chip boom",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "933970c9e081f192"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "South Korea factory activity expands for 12th straight month, PMI shows",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-factory-activity-expands-for-12th-straight-month-pmi-shows-5057191",
+   "published_utc": "2026-12-01T00:42:19+00:00",
+   "title_original": "South Korea factory activity expands for 12th straight month, PMI shows",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0e0f5f75f02a61c4"
   },
   {
    "source_id": "korea_herald_biz",
@@ -2717,23 +2752,6 @@
    "id": "bf05c25ebd9d7619"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "It's not about anime or low prices...Japan's \"unknown strength\" as seen by a Chinese student who fled his home country of surveillance and informing.",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44b0d3RFhBdkROaExzMDNURkdlUGo0YlZxbTR4YnRCQmFnWWRPQXBnNzBjSFFqbXFiM3VvYi1TSVhnNlhqVGtXWV9TZjFvR0pNcHFJTnBOU0lUZ25Od3p4aFZ1a0JkWUVaLVY5TmxCQzdCSTA1eXV5allySWd5WVk?oc=5",
-   "published_utc": "2026-11-30T04:20:30+00:00",
-   "title_original": "アニメでも物価の安さでもない…監視と密告の母国から逃れた中国人留学生が見た日本の｢知られざる強さ｣",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1117f6b9b2722e11"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
@@ -3228,6 +3246,24 @@
    "id": "35f25848ab1f34e7"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Greetings from Bank of Japan Governor Ueda (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xQTBKRkxKTWtqS2NYeUJMTTVaX2IxWEltVnpzNWJtVGw1UTRUaEg5bkZkSUQzZGNGZlBVb0djSl91SE5hVVhycC1zMHJMd3cxZ0NsWmtuNzRPMVpLcG9VNk14cWc5LUdMVHBXZTFpS1M4YUZFOTEzbG1IN3h5M2M?oc=5",
+   "published_utc": "2026-11-30T01:30:46+00:00",
+   "title_original": "植田日銀総裁のあいさつ（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ea2481bb74c987af"
+  },
+  {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, interprets the China Purchasing Managers Index in November 2026",
@@ -3248,7 +3284,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYm00Z0NGU3BocFVFQWJ5cVYzN2tWSjF4RUtLd3ZYekMxMS14U2hveVg0Nm1nRVB4cm4wbFdLcllKeXJGQzJDTUU1YWFLb2VuV3E1Q3dUMnpyZ1I3TXowYjJySmlrdzlXV1dwaDhnUVB4S09G?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "2026年11月中国采购经理指数运行情况",
    "region": "china",
@@ -3259,7 +3295,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc878dad82f35759"
+   "id": "7ce2715b785063fc"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -8930,23 +8966,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -9226,24 +9245,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f6e0b890e2b90f3a"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Bank of Korea raises interest rates amid AI chip boom",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzk0Y3oyNzJsNkNEUm5la3lKMXY0SmhIVVVoU2stSWJvbjdzWVdWWXlBY2VVUHRFSVdlMkdsTEZDRnY4WHlfOF92dDlaVzlWVnpaR2R3V1o4cUYzbWd5TzA4LWc5RG5yOFRJNWRtZm9LVkk2Q21Rd21BS3lhNjg0c3RmdDg?oc=5",
-   "published_utc": "2026-11-26T07:00:55+00:00",
-   "title_original": "Bank of Korea raises interest rates amid AI chip boom",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "91a5d26500ca1dcd"
   },
   {
    "source_id": "gn_kr_bok",
@@ -9605,8 +9606,8 @@
    "source_id": "gn_kr_bok",
    "source_name": "KBS 뉴스",
    "title_en": "The Bank of Korea raises the base interest rate to 3.25% per annum... Growth rate expected to be 4.1% next year",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZdW5WY0RmU0FzOUNxN0lzd0kzZTUyVHpWMjd5UUpQWGZLX0lMRmVCM0NUVjVfRWhmYmpuU3YzWXdsOUVPaDNCQjVheEM5U01GT0pDNmpzMDVPeXc?oc=5",
-   "published_utc": "2026-11-26T04:59:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wT08zREVoVS0zRFdOb1BXZ3NaakNsemRGd3JkdEg1c1lic2lEd0lQeGlMZVRlODhTMFV3WXcybjN5RU1fazJRRkxVOE0wcnY5bTFPUzhQZjlNbUk?oc=5",
+   "published_utc": "2026-11-26T05:16:00+00:00",
    "title_original": "한은, 기준금리 연 3.25%로 올려…내년 성장률 4.1% 전망",
    "region": "korea",
    "topics": [
@@ -9617,7 +9618,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1dc6de0999e5a521"
+   "id": "8cc83d14d986a64b"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10296,6 +10297,23 @@
    "id": "058b7a6bfe858e0a"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung Electronics, SK hynix rebound as U.S. chip stocks recover",
@@ -10383,6 +10401,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8b13ea886f2fe019"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Korea raises interest rates amid AI chip boom",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBN0dJNnpodXdkck0yNWZDUkVadF9Fbkh0ZzZKMzZFbTBxYkF4MHE5Q0JtY3lpdTZodGJWa0ZicXVydEpzaWdnQVhnX243dE45M3pmR0JONjRDa3JCZlZscVUyMGxoYkp2cVZjdW5tNVI?oc=5",
+   "published_utc": "2026-11-26T01:47:50+00:00",
+   "title_original": "Bank of Korea raises interest rates amid AI chip boom",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "88ec8481c8d1b7e1"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -12912,7 +12948,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWmtEbWVUSFVadGZlbGtnU1VBLU5XUWpGSngtcWd2TFJMRUJtZzFlTFNhaFJmYVJ3UG40Q3dJaHNEU2lTdFBWeS1sOG9HUFA0M3VOdVpKaklFT2N3N3ZxT3JmM242MEU?oc=5",
    "published_utc": "2026-11-25T04:34:55+00:00",
@@ -14464,7 +14500,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "手机搜狐网",
    "title_en": "The latest announcement from the central bank: it will carry out 800 billion yuan MLF operations",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRU0yVlVGTUV2ZnFYc2JLME1jMG45WUJnVGcyeTJ2TU5yN0xRTmEwcmIydmxpb2UtZDdMUmdYQTk3ZEs0aE5Ka3VkcFB6YmRFYkxrNnU3UzB0RU9HVGdOaE1rb2pxRVE?oc=5",
    "published_utc": "2026-11-24T12:58:00+00:00",
@@ -51831,40 +51867,6 @@
    "live_wire": true,
    "manual": false,
    "id": "05dd21ab9d18db25"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's November diesel exports to ease amid thin domestic stocks, sources say",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46M0AT:0-china-s-november-diesel-exports-to-ease-amid-thin-domestic-stocks-sources-say/",
-   "published_utc": "2026-11-05T08:30:39+00:00",
-   "title_original": "China's November diesel exports to ease amid thin domestic stocks, sources say",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bd870765c1effe4d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "KT&G Posts Record Quarterly Revenue and Operating Profit in Q3, Unveils Four-Year KRW 5 Trillion Shareholder Return Plan with Potential for More",
-   "url": "https://www.tradingview.com/news/prnewswire:88b811dc34b2c:0-kt-g-posts-record-quarterly-revenue-and-operating-profit-in-q3-unveils-four-year-krw-5-trillion-shareholder-return-plan-with-potential-for-more/",
-   "published_utc": "2026-11-05T08:29:00+00:00",
-   "title_original": "KT&G Posts Record Quarterly Revenue and Operating Profit in Q3, Unveils Four-Year KRW 5 Trillion Shareholder Return Plan with Potential for More",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c116f3053954fd1e"
   },
   {
    "source_id": "manual_ia",
