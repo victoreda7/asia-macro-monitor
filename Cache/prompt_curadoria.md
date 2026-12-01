@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T06:22:58.279804+00:00
+Última coleta: 2026-12-01T06:32:51.954453+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          991
+  🇯🇵 Japão          992
   🇨🇳 China          949
   🇹🇼 Taiwan         329
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [japan] Moriroku Co Ltd - To Buy Back Up To 5.56% Of Shares Worth 2.5 Billion Yen
+  - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
   - [korea] How Busan benefits from hosting Korea's next budget airline giant
   - [japan] BOJ Hikes May Add Upward Pressure on Front-End and Intermediate JGB Yields — Market Talk
   - [japan] Ngk Says It Will Invest 206.5 Billion Yen To Expand Global Production Capacity Of Components Used To Manufactu
@@ -44,7 +46,6 @@ Total: 3000 manchetes
   - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
   - [china] China's crude imports to rebound in 2027, but remain below peak - CNOOC think tank
-  - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
   - [korea] N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report
   - [korea] North Korea currency weakening sharply as China trade recovers, Bank of Korea says
   - [china] China manufacturing gauge indicates slowest activity in three months
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
   - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [korea] South Korea’s tax revenue hits record 400 tn won through October
-  - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T06:22:58+00:00",
+      "published_utc": "2026-12-01T06:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
