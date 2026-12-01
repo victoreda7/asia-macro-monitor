@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T08:52:50.527214+00:00
+Última coleta: 2026-12-01T09:02:42.851124+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
-  🇨🇳 China          949
+  🇯🇵 Japão          993
+  🇨🇳 China          948
   🇹🇼 Taiwan         331
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [korea] Renault Korea's sales surge 15.5% in November on strong exports
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
   - [korea] S. Korean won weakens slightly against US dollar
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [china] China Imposes Export Controls on Legged Robots
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
+  - [japan] Main Points of the Study Group on Government Debt Management (11th Round)
   - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
   - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
   - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation
   - [china] China's Weak PMI Shows Domestic Demand Still Weak — Market Talk
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
-  - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
-  - [china] Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T08:52:50+00:00",
+      "published_utc": "2026-12-01T09:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
