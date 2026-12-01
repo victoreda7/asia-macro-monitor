@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T09:42:48.619387+00:00
+Última coleta: 2026-12-01T09:52:49.209058+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          947
-  🇹🇼 Taiwan         331
+  🇯🇵 Japão          992
+  🇨🇳 China          948
+  🇹🇼 Taiwan         332
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] In line with international traceability management, the eel fry fishing traceability and export system will be
+  - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
   - [japan] Bloomberg: Bank of Japan officials believe it is highly likely to raise interest rates in December | Internati
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
@@ -34,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Main Points of the Study Group on Government Debt Management (11th Round)
   - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
   - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
+  - [china] The People's Bank of China's reverse repurchase operation net invested 313.5 billion yuan on the day
   - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
   - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
   - [china] China May Struggle to Sustain Fuel-Export Surge Through Year-End
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand
   - [china] China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk
-  - [china] As fiscal pressures bite, China’s public sector urged to go second-hand
-  - [japan] Japan's October unemployment steady at 2.4%; Q3 capital expenditure posts fastest growth of 2026
-  - [china] RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T09:42:48+00:00",
+      "published_utc": "2026-12-01T09:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
