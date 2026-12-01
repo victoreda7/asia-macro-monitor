@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T14:42:43.417401+00:00
+Última coleta: 2026-12-01T14:52:43.155295+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          948
-  🇹🇼 Taiwan         329
+  🇨🇳 China          947
+  🇹🇼 Taiwan         330
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel
   - [japan] Yen on the brink as Japan weighs December rate hike
   - [china] US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads
   - [taiwan] Eurozone inflation fell to 3.7% in November, still above central bank target | International
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
   - [korea] S. Korean won weakens slightly against US dollar
-  - [korea] South Korea's Mortgage Lending Rises Only Among Borrowers in Their 20s Despite Curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T14:42:43+00:00",
+      "published_utc": "2026-12-01T14:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
