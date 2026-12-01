@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T01:42:44.772589+00:00
+Última coleta: 2026-12-01T01:52:42.022501+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1000
+  🇯🇵 Japão          999
   🇨🇳 China          944
   🇹🇼 Taiwan         338
-  🇰🇷 Coreia do Sul  718
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
+  - [china] CHINA PBOC CONDUCTS CNY1,397 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
   - [korea] South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk
   - [korea] South Korea November exports double to record on chip boom
@@ -41,10 +43,12 @@ Total: 3000 manchetes
   - [japan] Japan Unemployment Rate Steady At 2.4%
   - [korea] S. Korea's monthly exports hit $121.6b in Nov. on record chip sales
   - [china] Guangdong HEC's Key Shareholder, Affiliate Raise Stake For 1.38 Bln Yuan
+  - [korea] South Korea Exports Extend Robust Growth Despite AI Market Rout
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge
   - [korea] South Korea trade balance grows more than expected in Nov on AI-fueled exports
   - [japan] Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand
   - [japan] Japan Q3 corporate capex up 5.4% y/y, finance ministry says
+  - [japan] Kushiro City in Hokkaido re-opens for proposals to utilize former Bank of Japan branch (Kushiro Shimbun electr
   - [korea] The government's tax reform plan, which applies the basic real estate tax deduction for single-famil..
   - [china] Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny
   - [japan] JAPAN OCT JOBLESS RATE FLAT AS JOB CUTS/RETIREMENTS ARE UNCHANGED FROM SEPT; QUITS FOR OTHER WORK UP, MORE PEO
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT
   - [japan] JAPAN OCT S/A UNEMPLOYMENT RATE 2.4% (SEPT 2.4%); MEDIAN FORECAST 2.4% (RANGE: 2.4% TO 2.5%)
   - [japan] Strengthening export controls for NVIDIA AI semiconductors
-  - [china] China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount
-  - [china] US Warns on Rising Risks as China Rules Target Supply Chains
-  - [japan] Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at 
-  - [japan] “Are employment support businesses really evil?” Companies that use them, experts, and businesses engage in he
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T01:42:44+00:00",
+      "published_utc": "2026-12-01T01:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
