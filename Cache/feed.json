@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T00:22:43.676378+00:00",
- "collected_at_utc": "2026-12-01T00:22:43.676378+00:00",
+ "generated_at_utc": "2026-12-01T00:32:55.202557+00:00",
+ "collected_at_utc": "2026-12-01T00:32:55.202557+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 996,
+  "japan": 997,
   "china": 946,
-  "taiwan": 344,
+  "taiwan": 343,
   "korea": 714
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 42.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T21:29:00+00:00"
+   "newest": "2026-11-30T16:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-01T00:15:10+00:00"
+   "newest": "2026-12-01T00:12:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T10:26:00+00:00"
+   "newest": "2026-11-30T09:00:35+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T00:20:42+00:00"
+   "newest": "2026-12-01T00:30:43+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T05:06:00+00:00"
+   "newest": "2026-11-30T22:00:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-01T08:50:00+09:00"
+   "newest": "2026-12-01T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:38:28+00:00"
+   "newest": "2026-11-30T11:38:50+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T02:08:00+00:00"
+   "newest": "2026-11-30T09:25:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T00:21:13+00:00"
+   "newest": "2026-12-01T00:31:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T20:07:16+00:00"
+   "newest": "2026-11-30T23:10:27+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-11-30T23:27:46+00:00"
+   "newest": "2026-12-01T00:30:25+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T23:53:10+00:00"
+   "newest": "2026-12-01T00:25:52+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,92 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea factory activity expands for 12th straight month, PMI shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZON00GZWW:0-south-korea-factory-activity-expands-for-12th-straight-month-pmi-shows/",
+   "published_utc": "2026-12-01T00:31:26+00:00",
+   "title_original": "South Korea factory activity expands for 12th straight month, PMI shows",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "afb9a4d3d78d1266"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan manufacturing growth picks up in November, PMI shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZDA:0-japan-manufacturing-growth-picks-up-in-november-pmi-shows/",
+   "published_utc": "2026-12-01T00:30:46+00:00",
+   "title_original": "Japan manufacturing growth picks up in November, PMI shows",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "24490b7509f81c76"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Samsung faces possible export ban of certain Galaxy S25 smartphones to US over patent infringement",
+   "url": "https://www.koreaherald.com/article/10954784",
+   "published_utc": "2026-12-01T00:30:43+00:00",
+   "title_original": "Samsung faces possible export ban of certain Galaxy S25 smartphones to US over patent infringement",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "93478877884c7235"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (November 30 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-01T00:30:00+00:00",
+   "title_original": "Interest Rate (November 30 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "aaf0a6f87bccfd9f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Unemployment Rate Steady At 2.4%",
+   "url": "https://www.tradingview.com/news/dpa_afx:1b864ce03d9fe:0-japan-unemployment-rate-steady-at-2-4/",
+   "published_utc": "2026-12-01T00:25:37+00:00",
+   "title_original": "Japan Unemployment Rate Steady At 2.4%",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "642f22ab60861764"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -1194,7 +1280,7 @@
    "source_name": "NHKニュース",
    "title_en": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUMEZJQlBZR1hJLWVpQXIydzRqOU1pa1IyeGp0eG5zYldVLVVFVXlCZTlGMEY0bVZ0OHVGQmlNeFFjRGNOVGNVTGpKMTBXZTVYVnBheFZrMjdVTjAtMU95aXhqbw?oc=5",
-   "published_utc": "2026-11-30T11:38:28+00:00",
+   "published_utc": "2026-11-30T11:38:50+00:00",
    "title_original": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
    "region": "japan",
    "topics": [
@@ -3346,23 +3432,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0608deb909a2a0eb"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (November 27 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-11-30T00:30:00+00:00",
-   "title_original": "Interest Rate (November 27 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e28e38243bcc9628"
   },
   {
    "source_id": "nhk_economy",
@@ -6287,23 +6356,6 @@
    "id": "9fdfcba18f9ba912"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BREVOWWRDUjV6bjRGbXZpUHplMHhZRmROZ3NwaUxtX2toaVVGU2ZJRDlpV0E4UVdjc1FMT3N2SUVrSER5dnNlZG9BNC1KdEdVSDM1MWd2N0JXRWZaS2ZkMkNabUJEUG1ZQUhzcHNHYU5GU2dyUWEzTmMzVWo?oc=5",
-   "published_utc": "2026-11-27T06:15:15+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d91e915502641992"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Silicon 4.0 arrives as AI rewrites semiconductor economics, says Etron Chairman",
@@ -6387,6 +6439,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fdd876c7b4e578b4"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNk40MUdMWlhxVGtlUWdUcGR0R01TODBDaTlDUERtcmhFUkEzQWVUOTJ1Y1F3YzJZQkRsS2o3TmRYV3NfQVl0Qk9OUk93VjViWl9UT2ZtaHFsZk1sM1UxWnBJT0JlUjliS3VSWkl3ZVROUm00WnJUdVZZMFI?oc=5",
+   "published_utc": "2026-11-27T05:30:30+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "665d2f662767d94e"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51797,74 +51866,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c116f3053954fd1e"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "[Maeil Business TV] Semiconductors Lift the Won; What Lies Ahead?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11bzNIV1FsakxoOTRTNG1KbUhQRUFDY3pEeHNRVjRNTVB6SVo2RzVFa29sWDhGSVRNUy1leTlhRmoyTTh6RlVfUkxUMzVWb0FtcFE?oc=5",
-   "published_utc": "2026-11-05T08:26:20+00:00",
-   "title_original": "[Maeil Business TV] Semiconductors Lift the Won; What Lies Ahead?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5c53a55cfa57f1ac"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "CPI increased by 2.33% year-on-year in October, breaking through the inflation warning line for the sixth consecutive month | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uSXJjd0x0blVybS1ncWs5dTdTT2l1dXhyOWVXSlpFM3Nyb3l5V2NfbEJHQWpDYUpVaVBJQU5kSGpPVHBLa19SWFJyRWRCQXBQTUVGcXFIQWozdlk4Ymc?oc=5",
-   "published_utc": "2026-11-05T08:23:00+00:00",
-   "title_original": "10月CPI年增2.33% 連6月突破通膨警戒線 | 產經",
-   "region": "taiwan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2e9517d1150a8782"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Housing business owners' prospects for the apartment sales economy in Seoul fell to the lowest level..",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zRW9xc3Y0bnpmUUlGWjJPT2Z2ekRCV3ZhaGdSc19HWm9FVHJ6S3B2R29zNVBJaXNEMU5wVEhOVW1YckJQLXVVMzBtenh5QzFHWW9oc2VR?oc=5",
-   "published_utc": "2026-11-05T08:22:04+00:00",
-   "title_original": "Housing business owners' prospects for the apartment sales economy in Seoul fell to the lowest level..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9dce8aaa211b1db3"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan accelerates sale of stock assets, shortening period from 112 years to 43 years (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YTm1NZzRMdm1teG05dHRyeFZKS2xheE1jX09LWF8wMG94SGdnUXRvSHI4bHdpMnR2UVlqTTBWOTdpY00tdS1neFVOYlRaYUd0SHRWbnZTZHk0ektPMEpUQTAyQzBsQkpGUU5ueVEyUHFMbjk1OFNrWDc0MkZBT3M?oc=5",
-   "published_utc": "2026-11-05T08:17:58+00:00",
-   "title_original": "日銀、株資産の売却加速 期間短縮112年が43年に（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b91afaef8ca2b957"
   },
   {
    "source_id": "manual_ia",

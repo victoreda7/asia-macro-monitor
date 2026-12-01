@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T00:22:43.676378+00:00
+Última coleta: 2026-12-01T00:32:55.202557+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
+  🇯🇵 Japão          997
   🇨🇳 China          946
-  🇹🇼 Taiwan         344
+  🇹🇼 Taiwan         343
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea factory activity expands for 12th straight month, PMI shows
+  - [japan] Japan manufacturing growth picks up in November, PMI shows
+  - [korea] Samsung faces possible export ban of certain Galaxy S25 smartphones to US over patent infringement
+  - [japan] Interest Rate (November 30 2026)
+  - [japan] Japan Unemployment Rate Steady At 2.4%
   - [korea] S. Korea's monthly exports hit $121.6b in Nov. on record chip sales
   - [china] Guangdong HEC's Key Shareholder, Affiliate Raise Stake For 1.38 Bln Yuan
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Why did Micron, SK Hynix and SanDisk shares rise on Monday?
   - [korea] Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?
   - [china] Nvidia Faces Fresh Scrutiny Over China Chip Sales
-  - [korea] TLH, Advocates & Solicitors Advises Government of Andhra Pradesh on Kia India’s Second Manufacturing Facility
-  - [china] Nvidia Faces Fresh China Chip Scrutiny as Gigabyte Traces Servers to Malaysia
-  - [china] China to impose export controls on certain robots
-  - [japan] Extension and expansion of tax-exemption measures for donations of funds for home purchase approved, Liberal D
-  - [japan] Prime Minister Takaichi: “Coordination with opposition parties towards enactment of consumption tax reduction 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T00:22:43+00:00",
+      "published_utc": "2026-12-01T00:32:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
