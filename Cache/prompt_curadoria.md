@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T22:42:44.191074+00:00
+Última coleta: 2026-12-01T22:52:53.931586+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
+  🇯🇵 Japão          990
   🇨🇳 China          949
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
   - [china] US carmakers must learn from China's EV manufacturing know-how
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
+  - [japan] What to Do With the Bank of Japan’s ¥100 Trillion Windfall?
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
   - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
   - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
   - [china] Despite US scrutiny, China pours billions into optical chips for AI data centres
-  - [japan] [Changes in the “world of interest rates”] Why are credit unions and credit unions struggling behind the scene
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T22:42:44+00:00",
+      "published_utc": "2026-12-01T22:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
