@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T01:52:42.022501+00:00
+Última coleta: 2026-12-01T02:02:42.946454+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
-  🇨🇳 China          944
-  🇹🇼 Taiwan         338
+  🇨🇳 China          945
+  🇹🇼 Taiwan         337
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [china] China Private Manufacturing Gauge Shows Slowing Expansion in November
+  - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [china] China factory activity expands at slowest pace in 3 months, private PMI shows
   - [china] CHINA PBOC CONDUCTS CNY1,397 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
   - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
   - [japan] Japanese government bond yields edge higher on BOJ hike bets
+  - [china] China is imposing export controls on key technologies, including walking robots and robotic arms, th..
   - [china] CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
   - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
@@ -53,10 +56,7 @@ Total: 3000 manchetes
   - [china] Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny
   - [japan] JAPAN OCT JOBLESS RATE FLAT AS JOB CUTS/RETIREMENTS ARE UNCHANGED FROM SEPT; QUITS FOR OTHER WORK UP, MORE PEO
   - [japan] JAPAN OCT EMPLOYMENT Y/Y RISE AS HIRING INCREASES IN HEALTHCARE/WELFARE, EDUCATION/LEARNING SUPPORT, TRANSPORT
-  - [japan] Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications
   - [japan] JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT
-  - [japan] JAPAN OCT S/A UNEMPLOYMENT RATE 2.4% (SEPT 2.4%); MEDIAN FORECAST 2.4% (RANGE: 2.4% TO 2.5%)
-  - [japan] Strengthening export controls for NVIDIA AI semiconductors
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T01:52:42+00:00",
+      "published_utc": "2026-12-01T02:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
