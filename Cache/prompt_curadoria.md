@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T14:52:43.155295+00:00
+Última coleta: 2026-12-01T15:02:43.964441+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          947
+  🇨🇳 China          946
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145
   - [taiwan] AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel
   - [japan] Yen on the brink as Japan weighs December rate hike
   - [china] US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Renault Korea's sales surge 15.5% in November on strong exports
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
-  - [korea] S. Korean won weakens slightly against US dollar
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T14:52:43+00:00",
+      "published_utc": "2026-12-01T15:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

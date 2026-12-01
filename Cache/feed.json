@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T14:52:43.155295+00:00",
- "collected_at_utc": "2026-12-01T14:52:43.155295+00:00",
+ "generated_at_utc": "2026-12-01T15:02:43.964441+00:00",
+ "collected_at_utc": "2026-12-01T15:02:43.964441+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 993,
-  "china": 947,
+  "china": 946,
   "taiwan": 330,
-  "korea": 730
+  "korea": 731
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T14:48:56+00:00"
+   "newest": "2026-12-01T14:46:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T05:54:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T14:03:46+00:00"
+   "newest": "2026-12-01T14:36:24+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T13:37:57+00:00"
+   "newest": "2026-12-01T07:39:00+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T10:00:54+00:00"
+   "newest": "2026-12-01T12:38:02+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-01T14:52:07+00:00"
+   "newest": "2026-12-01T15:02:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T14:39:00+00:00"
+   "newest": "2026-12-01T14:54:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145",
+   "url": "https://www.tradingview.com/news/tradingview:22f94d68fb9fe:0-jp-morgan-maintains-bok-financial-at-neutral-lowers-price-target-to-140-from-145/",
+   "published_utc": "2026-12-01T14:52:26+00:00",
+   "title_original": "JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "092432a9c6976767"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "PR Newswire",
@@ -726,8 +743,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -741,7 +758,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1691,23 +1708,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ad4855a0d1391d86"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China, HK stocks decline as investors await more stimulus",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C0AA:0-china-hk-stocks-decline-as-investors-await-more-stimulus/",
-   "published_utc": "2026-12-01T05:14:23+00:00",
-   "title_original": "China, HK stocks decline as investors await more stimulus",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f58f0389f8f53db"
   },
   {
    "source_id": "gn_asia_ft",
@@ -8465,23 +8465,6 @@
    "id": "9fdfcba18f9ba912"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BREVOWWRDUjV6bjRGbXZpUHplMHhZRmROZ3NwaUxtX2toaVVGU2ZJRDlpV0E4UVdjc1FMT3N2SUVrSER5dnNlZG9BNC1KdEdVSDM1MWd2N0JXRWZaS2ZkMkNabUJEUG1ZQUhzcHNHYU5GU2dyUWEzTmMzVWo?oc=5",
-   "published_utc": "2026-11-27T06:15:15+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d91e915502641992"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Silicon 4.0 arrives as AI rewrites semiconductor economics, says Etron Chairman",
@@ -8583,6 +8566,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fdd876c7b4e578b4"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNk40MUdMWlhxVGtlUWdUcGR0R01TODBDaTlDUERtcmhFUkEzQWVUOTJ1Y1F3YzJZQkRsS2o3TmRYV3NfQVl0Qk9OUk93VjViWl9UT2ZtaHFsZk1sM1UxWnBJT0JlUjliS3VSWkl3ZVROUm00WnJUdVZZMFI?oc=5",
+   "published_utc": "2026-11-27T05:30:30+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "665d2f662767d94e"
   },
   {
    "source_id": "gn_kr_mk",
@@ -9612,7 +9612,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -9624,7 +9624,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
