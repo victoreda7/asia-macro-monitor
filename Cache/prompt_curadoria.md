@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T22:22:44.985772+00:00
+Última coleta: 2026-12-01T22:33:03.704316+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          989
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's manufacturing slows amid concerns over AI development
   - [china] The important, yet untold, story of Chinese students abroad
   - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
+  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
   - [korea] President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative i
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
   - [china] Despite US scrutiny, China pours billions into optical chips for AI data centres
   - [japan] [Changes in the “world of interest rates”] Why are credit unions and credit unions struggling behind the scene
-  - [japan] USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T22:22:45+00:00",
+      "published_utc": "2026-12-01T22:33:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
