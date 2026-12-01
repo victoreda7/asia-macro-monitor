@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T03:52:53.279048+00:00
+Última coleta: 2026-12-01T04:03:05.405097+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          945
+  🇯🇵 Japão          996
+  🇨🇳 China          944
   🇹🇼 Taiwan         333
   🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
   - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [china] Nvidia chief faces Congress over Alice Huang and China chip flows
   - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
-  - [china] Why China Wants to Slow Down the Yuan’s Rise
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T03:52:53+00:00",
+      "published_utc": "2026-12-01T04:03:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
