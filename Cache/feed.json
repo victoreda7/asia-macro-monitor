@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-01T12:24:00.187265+00:00",
- "collected_at_utc": "2026-12-01T12:24:00.187265+00:00",
+ "generated_at_utc": "2026-12-01T12:31:24.693881+00:00",
+ "collected_at_utc": "2026-12-01T12:31:24.693881+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 996,
-  "china": 949,
-  "taiwan": 326,
-  "korea": 729
+  "japan": 994,
+  "china": 951,
+  "taiwan": 327,
+  "korea": 728
  },
- "elapsed_s": 42.2,
+ "elapsed_s": 37.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:48:00+00:00"
+   "newest": "2026-12-01T09:50:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-01T12:13:02+00:00"
+   "newest": "2026-12-01T12:25:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T07:00:54+00:00"
+   "newest": "2026-12-01T09:39:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-11-29T05:06:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:02:31+00:00"
+   "newest": "2026-12-01T07:39:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T11:00:13+00:00"
+   "newest": "2026-12-01T12:30:09+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T09:00:33+00:00"
+   "newest": "2026-12-01T10:00:54+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T11:31:47+00:00"
+   "newest": "2026-12-01T11:06:06+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,12 +345,29 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's BYD sales growth slows as export momentum weakens",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C0K2:0-china-s-byd-sales-growth-slows-as-export-momentum-weakens/",
-   "published_utc": "2026-12-01T12:15:15+00:00",
-   "title_original": "China's BYD sales growth slows as export momentum weakens",
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "The important, yet untold, story of Chinese students abroad",
+   "url": "https://www.scmp.com/opinion/china-opinion/article/3376320/important-yet-untold-story-chinese-students-abroad",
+   "published_utc": "2026-12-01T12:30:09+00:00",
+   "title_original": "The important, yet untold, story of Chinese students abroad",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "07bcaa479e96f110"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China’s BYD sales growth slows as export momentum weakens",
+   "url": "https://www.investing.com/news/stock-market-news/chinas-byd-sales-growth-slows-as-export-momentum-weakens-5058298",
+   "published_utc": "2026-12-01T12:18:22+00:00",
+   "title_original": "China’s BYD sales growth slows as export momentum weakens",
    "region": "china",
    "topics": [
     "trade"
@@ -359,7 +376,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "b8270cc6e118bfbe"
+   "id": "3405991826b8431a"
   },
   {
    "source_id": "tradingview_live",
@@ -467,6 +484,23 @@
    "id": "cfbfd3c67cf2f723"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Multi-national festival central banks take a look at images of Trinidad and Tobago carnival banknotes | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WWlpGYlphY1VBak5tTThCSG42Sk16LUhrRFR6VGs1TnhRZGF6eGs4ZmNsZ0NwWWVFYkFObDQ1bEJockd6dVM5LURLdC1lSnVhQWFjQWhkV2pNZUxmSnc?oc=5",
+   "published_utc": "2026-12-01T11:10:00+00:00",
+   "title_original": "多國節慶央行帶路一窺千里達及托巴哥狂歡節鈔券圖像| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "618501958225d06b"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China and Hong Kong stocks halt three days of gains as investors await more stimulus",
@@ -569,6 +603,23 @@
    "live_wire": true,
    "manual": false,
    "id": "0ff92e390b67b965"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Despite US scrutiny, China pours billions into optical chips for AI data centres",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHEzYlhqV2pySmxRZzFybHc0S0I4UUJoSzc1SUdiUDQ4TXNNWG1SU0lyMGU3R2pMQldrZGNoVmFTaTdsbFZIcnBSVEw1YlMwYkxlb0U5eDl3S1lHejFtNHlhN2J0dmNjNzlwZGNYNnhiSXBYV29YQm00dXZlX0VKX0hMYjlOQThNNjYxNDZjNnoxLUUtVXptck9UQ1l1UldBS3hBRk04NWxic0lKTFVNUUgzSU5QTTNHQV9kcW5naDFCbGJlVXZN0gHHAUFVX3lxTE5iM3drc1E0UVNidnk3MHJHcmxhRmVPTEtpaGpZRi00UEsxcXBuQWFqVnJwczRJVXRndzVXaVNyTmxZMlJpYnJya2Yxc3RTZlVlQVBweWN5RExBZ2ZwZ0wwY3Z0eG4tRV9pWV9MTE9JTGVoYlNsbTVQQWUwd005Vm0wNENScUpqdF9pcmV5QmtUYjNLS053cUFPOFd2bnFSemtRajVTeTR1YWw1RjUxS04tQTVkSVlhSWNYQmFrUzFQOG16VHhQOGc?oc=5",
+   "published_utc": "2026-12-01T10:00:54+00:00",
+   "title_original": "Despite US scrutiny, China pours billions into optical chips for AI data centres",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7934a4040dd917e9"
   },
   {
    "source_id": "toyo_keizai",
@@ -9336,7 +9387,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -9348,7 +9399,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51807,58 +51858,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c6f028c9747af911"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan Q3 GDP growth seen slowing sharply as consumption, external demand drag: Reuters poll",
-   "url": "https://www.investing.com/news/economy-news/japan-q3-gdp-growth-seen-slowing-sharply-as-consumption-external-demand-drag-reuters-poll-5006357",
-   "published_utc": "2026-11-06T03:06:24+00:00",
-   "title_original": "Japan Q3 GDP growth seen slowing sharply as consumption, external demand drag: Reuters poll",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7110a9cecdde4d9a"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Mr. Takaichi considers the proceeds from the sale of Bank of Japan ETFs as a source of funding for bridging government bonds, a ``fruit of growth'' (Mainichi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wVVIxaGQ4MldmYmFueGhRaXpzN1NQRnRpMkktdGd1bGc3bTd5OTR5NEJtSk9jVzEwTDhmOFozRTFlbzlJZUFteTJIMVdZaUFhdERNdnJ6MXZQc08tYmM4a210eEExWU5MaEZTX2RvUXdUZF9KZks1OVUwVlNzVEE?oc=5",
-   "published_utc": "2026-11-06T03:03:51+00:00",
-   "title_original": "高市氏、日銀ETF売却益は「成長の果実」つなぎ国債財源に検討（毎日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "09f879441c08b4be"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "www.famtimes.co.kr",
-   "title_en": "Bank of England increases to 4.00%, vote 8 to 1… 1.00%p gap with Bank of Korea",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jOEJZWFVUUFpCSG5NWGU5OVlYS000QzZLU25nWVZhbllmdTl2QnJLTHJma0hCYU9vM19uU0tfc19RbjdlcnZwcnJTT2NtQVVBNXZiUmZPd2Uyc01PeXVJeGtoZ0xXQTZLNndGQkln?oc=5",
-   "published_utc": "2026-11-06T02:56:09+00:00",
-   "title_original": "영란은행 4.00%로 인상, 8대1 표결…한국은행과 1.00%p 격차",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "06dc0a39a423808f"
   },
   {
    "source_id": "manual_ia",

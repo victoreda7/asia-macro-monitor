@@ -7,29 +7,32 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T12:24:00.187265+00:00
+Última coleta: 2026-12-01T12:31:24.693881+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          949
-  🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  729
+  🇯🇵 Japão          994
+  🇨🇳 China          951
+  🇹🇼 Taiwan         327
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
-  - [china] China's BYD sales growth slows as export momentum weakens
+  - [china] The important, yet untold, story of Chinese students abroad
+  - [china] China’s BYD sales growth slows as export momentum weakens
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
   - [japan] France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister
   - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
+  - [taiwan] Multi-national festival central banks take a look at images of Trinidad and Tobago carnival banknotes | Sankei
   - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
   - [china] Atividade industrial na China cresce no ritmo mais lento em três meses, mostra PMI privado
   - [japan] Loss of about 11 million yen on FX on the day of the Bank of Japan meeting...A trader who traded in large lots
   - [japan] Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically 
   - [china] China Manufacturing Gauge Shows Slowest Activity in Three Months
   - [china] Hundsun Technologies plans 300 million yuan investment in Ant Group affiliate OceanBase
+  - [china] Despite US scrutiny, China pours billions into optical chips for AI data centres
   - [japan] [Changes in the “world of interest rates”] Why are credit unions and credit unions struggling behind the scene
   - [japan] USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160
   - [taiwan] In line with international traceability management, the eel fry fishing traceability and export system will be
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Main Points of the Study Group on Government Debt Management (11th Round)
   - [japan] Key Points of the 121st Meeting of JGB Market Special Participants
   - [taiwan] SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth 
-  - [china] The People's Bank of China's reverse repurchase operation net invested 313.5 billion yuan on the day
-  - [korea] SK Hynix denies report it plans to build DRAM chip plant in Ohio
-  - [japan] Food supermarkets are in a 30% deficit in fiscal 2025
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T12:24:00+00:00",
+      "published_utc": "2026-12-01T12:31:24+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
