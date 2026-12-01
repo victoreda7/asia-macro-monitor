@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T09:12:43.245331+00:00
+Última coleta: 2026-12-01T09:22:45.147225+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          947
+  🇨🇳 China          948
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  729
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
   - [korea] SK Hynix nega notícia de que planeja iniciar a construção de uma fábrica de chips em Ohio ainda este ano
   - [korea] SK Hynix denies report it plans to start building Ohio chip plant this year
+  - [china] China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait
+  - [japan] Miki Watanabe, Managers' Perspective (Sankei Shimbun): Bank of Japan is worried about excessive debt and hyper
   - [china] China, Hong Kong stocks snap three-day rally as investors await more stimulus
   - [korea] Renault Korea's sales surge 15.5% in November on strong exports
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts
   - [china] Nscale's AI business in China faces scrutiny amid new US restrictions on chips, according to FT
   - [china] Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports
-  - [china] Nscale’s Chinese AI Deals Face Scrutiny Amid New US Chip Controls- FT
-  - [china] China, HK stocks decline as investors await more stimulus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T09:12:43+00:00",
+      "published_utc": "2026-12-01T09:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
