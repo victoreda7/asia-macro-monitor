@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T10:42:42.423733+00:00
+Última coleta: 2026-12-01T10:52:42.195698+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          948
-  🇹🇼 Taiwan         329
+  🇨🇳 China          949
+  🇹🇼 Taiwan         328
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
@@ -35,6 +35,7 @@ Total: 3000 manchetes
   - [japan] Japan manufacturing PMI rises to 53.6 in November on AI demand
   - [korea] S. Korean won weakens slightly against US dollar
   - [korea] South Korea's Mortgage Lending Rises Only Among Borrowers in Their 20s Despite Curbs
+  - [korea] North Korea’s Kim Jong Un in China for talks with Xi Jinping
   - [china] China Imposes Export Controls on Legged Robots
   - [japan] Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says
   - [japan] Main Points of the Study Group on Government Debt Management (12th Round)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
   - [korea] How Busan benefits from hosting Korea's next budget airline giant
   - [japan] BOJ Hikes May Add Upward Pressure on Front-End and Intermediate JGB Yields — Market Talk
-  - [japan] Ngk Says It Will Invest 206.5 Billion Yen To Expand Global Production Capacity Of Components Used To Manufactu
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T10:42:42+00:00",
+      "published_utc": "2026-12-01T10:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
