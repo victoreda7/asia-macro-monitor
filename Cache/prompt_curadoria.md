@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T02:02:42.946454+00:00
+Última coleta: 2026-12-01T02:12:44.472348+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
@@ -27,8 +27,10 @@ Total: 3000 manchetes
   - [japan] Japan Manufacturing PMI Ticks Higher In November - S&P Global
   - [korea] Korean Won Rides AI Tailwind — Market Talk
   - [china] On December 1, the central bank launched a 1.397 billion yuan overnight reverse repurchase operation.
+  - [china] The central bank launched a 1.397 billion yuan overnight reverse repurchase operation today
   - [japan] Announcement of 30-year JGBs to Be Issued in December 2026
   - [japan] Japan MOF To Auction Y600.0B Of 30-Year Govt Bonds Dec 8
+  - [korea] (2nd LD) S. Korea's monthly exports hit record US$121.6 bln in Nov. on soaring chip sales
   - [china] China controls the export of humanoid and legged robots to strengthen its scientific and technological strateg
   - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
   - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] The government's tax reform plan, which applies the basic real estate tax deduction for single-famil..
   - [china] Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny
   - [japan] JAPAN OCT JOBLESS RATE FLAT AS JOB CUTS/RETIREMENTS ARE UNCHANGED FROM SEPT; QUITS FOR OTHER WORK UP, MORE PEO
-  - [japan] JAPAN OCT EMPLOYMENT Y/Y RISE AS HIRING INCREASES IN HEALTHCARE/WELFARE, EDUCATION/LEARNING SUPPORT, TRANSPORT
-  - [japan] JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T02:02:43+00:00",
+      "published_utc": "2026-12-01T02:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
