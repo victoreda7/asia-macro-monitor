@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T04:32:59.791078+00:00
+Última coleta: 2026-12-01T04:42:45.416291+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
-  🇨🇳 China          945
-  🇹🇼 Taiwan         333
-  🇰🇷 Coreia do Sul  728
+  🇨🇳 China          944
+  🇹🇼 Taiwan         331
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
   - [korea] Korea's exports top $1tr for 1st time as November shipments hit record
   - [china] China's yuan steady at 4-week high on strong fixing, expectations of continued strength
+  - [korea] South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the firs
   - [korea] Why is Samsung Electronics stock climbing today?
   - [japan] Sources of Changes in Current Account Balances and Market Operations (Nov.)
+  - [korea] AI boom boosts South Korea’s annual exports to $1tn for first time
   - [china] Chinese robotics stocks slide as Beijing imposes export controls
+  - [china] China Curbs Some Humanoid Robot Exports Over Security Concerns
   - [china] China to Face Chip Equipment Shortage If U.S. Passes MATCH Act — Market Talk
   - [china] China's crude imports to rebound in 2027, but remain below peak - CNOOC think tank
   - [korea] Institutions' foreign securities holdings rise to all-time high in Q3: BOK
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China controls the export of humanoid and legged robots to strengthen its scientific and technological strateg
   - [china] Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan
   - [china] US Warns on Rising Risks as China Rules Target Supply Chains
-  - [korea] South Korea president says interest rate adjustment inevitable to stabilise prices
-  - [korea] South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge — Update
-  - [japan] Japanese government bond yields edge higher on BOJ hike bets
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T04:33:00+00:00",
+      "published_utc": "2026-12-01T04:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
