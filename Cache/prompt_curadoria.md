@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T22:52:43.670753+00:00
+Última coleta: 2026-12-02T23:03:34.411497+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
+  🇯🇵 Japão          975
   🇨🇳 China          945
-  🇹🇼 Taiwan         329
+  🇹🇼 Taiwan         328
   🇰🇷 Coreia do Sul  752
 
 ## O que já está no feed (não repita)
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
   - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
   - [japan] Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting
+  - [japan] "Prices in France are high" In my home country "about 870 yen" → less than half the price in Japan What surpri
   - [taiwan] Inflation employment data supports European stocks to close higher | Securities
   - [china] China's Crude Imports Return to Prewar Levels in November, Data Shows
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger
   - [korea] Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026
-  - [japan] Yen intervention could be a bit further off
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T22:52:43+00:00",
+      "published_utc": "2026-12-02T23:03:34+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
