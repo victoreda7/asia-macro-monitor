@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T00:33:15.930348+00:00",
- "collected_at_utc": "2026-12-02T00:33:15.930348+00:00",
+ "generated_at_utc": "2026-12-02T00:42:42.615050+00:00",
+ "collected_at_utc": "2026-12-02T00:42:42.615050+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 985,
-  "china": 946,
+  "china": 945,
   "taiwan": 331,
-  "korea": 738
+  "korea": 739
  },
- "elapsed_s": 62.3,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-02T00:24:49+00:00"
+   "newest": "2026-12-02T00:30:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T08:54:17+00:00"
+   "newest": "2026-12-02T00:40:58+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:15:00+00:00"
+   "newest": "2026-11-29T22:02:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 20,
+   "count": 28,
    "error": "",
    "newest": "2026-12-01T07:39:55+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T00:31:04+00:00"
+   "newest": "2026-12-02T00:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T22:06:09+00:00"
+   "newest": "2026-12-01T19:02:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T00:15:03+00:00"
+   "newest": "2026-12-02T00:38:34+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-02T09:00:00+09:00"
+   "newest": "2026-12-02T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korea close to becoming world's 4th-largest exporter: finance minister",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NenZsdGJVZnBxdlU5QUdQQ18wZEt0YmxPRW5JZkFEb3NyNlZhTjY1c25GRWc0VUtrNzJNcy1vWTJ2R0RRME5Ya2h5TnBaYTFCX3YzRXowZHZpdw?oc=5",
+   "published_utc": "2026-12-02T00:38:34+00:00",
+   "title_original": "S. Korea close to becoming world's 4th-largest exporter: finance minister",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c54b66782a1b7cc0"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-cpi-hits-7mth-low-in-nov-core-cpi-rises-further-above-bok-target-5060081",
+   "published_utc": "2026-12-02T00:28:40+00:00",
+   "title_original": "South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9abe5b53584a45dc"
+  },
   {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
@@ -736,6 +772,23 @@
    "live_wire": true,
    "manual": false,
    "id": "58e0a90b5b7171d8"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEV5N2s1aFpqMmZmRllzalpKNlRWSXVXeW5lLURsRWVkcHpPb0Q3UjVVZHc0bkJ2X0hZcGtYbWtwVHh1cC05S2xKTDFXWTM4Q2xFZGhQdnFIYnN0WFRLNDVpNmxyT3dWU1pUNW1VSi1pSFc1bmxpcEhvQW82bk5weE9wSlhLdzh5aTYtVElzY1QwWHc?oc=5",
+   "published_utc": "2026-12-01T16:30:00+00:00",
+   "title_original": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eb19c89300bdcf2e"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1187,8 +1240,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -1202,7 +1255,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8513,10 +8566,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
+   "source_name": "新浪财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
+   "published_utc": "2026-11-27T08:38:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -8527,7 +8580,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3a319a2095d3cf0a"
+   "id": "71b59b20eaca38ba"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10075,7 +10128,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10087,7 +10140,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51813,57 +51866,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2bc21f92febf90ef"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Consumer Price Pressure Likely Remained Subdued — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261106002794:0-china-s-consumer-price-pressure-likely-remained-subdued-market-talk/",
-   "published_utc": "2026-11-06T08:31:00+00:00",
-   "title_original": "China's Consumer Price Pressure Likely Remained Subdued — Market Talk",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d3112e08a00da05b"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Amid the growing burden of taxes and financial costs in the housing market in the Gangnam area of Se..",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nSGFhRnRuZlZUdndWSmtnVVpaSGYtanhxSFNVdmN1SDJCblItTTFhZzV2bWRqN1FBdjhwLUlaNEw0eVo1cVYxM1ZFS01SeXJneXNWdkln?oc=5",
-   "published_utc": "2026-11-06T08:25:16+00:00",
-   "title_original": "Amid the growing burden of taxes and financial costs in the housing market in the Gangnam area of Se..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9e8affff414bf25d"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Taiwan’s Currency Weakens Past 33 Per US Dollar on AI Jitters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQXB1cFN4S0FZMFNHN21qX2dXdHAydHpGRzlZR0dYVldpdGMwWUcweXJfeUVVVnFNbkhSSzlwaE9qN1NRQkNhQy1aY2dJSTNDLWVpOGEtM0JxXzlnNEd3Rm5MTUdQYjdub3kzckxvQXVsUWFjYVBoenIxVnVqbjVhWWxYWlpWX1ZQdjJFZlp5U1Y0a25NTmNVS2FYd0ZrVEQ4ME9kX2JkTHp2VkhEeTZjVUJ3?oc=5",
-   "published_utc": "2026-11-06T08:17:26+00:00",
-   "title_original": "Taiwan’s Currency Weakens Past 33 Per US Dollar on AI Jitters",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "26700c72fa3bb454"
   },
   {
    "source_id": "manual_ia",

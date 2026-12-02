@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T00:33:15.930348+00:00
+Última coleta: 2026-12-02T00:42:42.615050+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          946
+  🇨🇳 China          945
   🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  738
+  🇰🇷 Coreia do Sul  739
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
+  - [korea] South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target
   - [taiwan] Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production
   - [japan] Japan May Opt to Save Firepower Despite Yen Slide — Market Talk
   - [korea] (3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
@@ -40,6 +42,7 @@ Total: 3000 manchetes
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
   - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
   - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
+  - [taiwan] TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
   - [china] Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan
   - [japan] Japan to set first defense export target at $6.3bn by 2035
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's manufacturing slows amid concerns over AI development
   - [china] The important, yet untold, story of Chinese students abroad
   - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
-  - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
-  - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
-  - [korea] President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative i
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T00:33:16+00:00",
+      "published_utc": "2026-12-02T00:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
