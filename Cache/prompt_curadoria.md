@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T16:32:45.884570+00:00
+Última coleta: 2026-12-02T16:43:11.611940+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          972
+  🇯🇵 Japão          973
   🇨🇳 China          949
   🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  754
+  🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
-  - [china] China stocks consolidate, tech shares outperform on chipmaker gains
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T16:32:46+00:00",
+      "published_utc": "2026-12-02T16:43:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
