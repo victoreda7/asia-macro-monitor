@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T10:22:48.272580+00:00",
- "collected_at_utc": "2026-12-02T10:22:48.272580+00:00",
+ "generated_at_utc": "2026-12-02T10:33:02.103766+00:00",
+ "collected_at_utc": "2026-12-02T10:33:02.103766+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 974,
-  "china": 947,
+  "japan": 973,
+  "china": 949,
   "taiwan": 323,
-  "korea": 756
+  "korea": 755
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 48.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T19:36:00+00:00"
+   "newest": "2026-12-02T04:18:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:49:00+00:00"
+   "newest": "2026-12-02T09:38:26+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:00:25+00:00"
+   "newest": "2026-12-02T05:57:52+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T10:07:24+00:00"
+   "newest": "2026-12-02T10:24:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:38:00+00:00"
+   "newest": "2026-12-02T08:43:31+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T09:14:06+00:00"
+   "newest": "2026-12-02T10:21:45+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T19:11:37+09:00"
+   "newest": "2026-12-02T19:26:37+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 20,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-02T10:07:50+00:00"
+   "newest": "2026-12-02T10:24:43+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T10:22:12+00:00"
+   "newest": "2026-12-02T10:31:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:05:44+00:00"
+   "newest": "2026-12-02T07:06:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:52:00+00:00"
+   "newest": "2026-12-02T10:20:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:41:04+00:00"
+   "newest": "2026-12-02T08:41:56+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -345,11 +345,47 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Yen Falls Against Majors",
+   "url": "https://www.tradingview.com/news/dpa_afx:acdfd74aba9fd:0-yen-falls-against-majors/",
+   "published_utc": "2026-12-02T10:31:17+00:00",
+   "title_original": "Yen Falls Against Majors",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3bf44cf74691913"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's central bank buys net 150 billion yuan of sovereign bonds in November",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TXZQI:0-china-s-central-bank-buys-net-150-billion-yuan-of-sovereign-bonds-in-november/",
+   "published_utc": "2026-12-02T10:28:47+00:00",
+   "title_original": "China's central bank buys net 150 billion yuan of sovereign bonds in November",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6a01386844bc3f57"
+  },
+  {
    "source_id": "gn_cn_pboc",
-   "source_name": "www.caiwennews.com",
+   "source_name": "Sohu",
    "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVmx2c1JKcnIwSV9adG1UbWlPTGd3VmhaRkVHV3E2ZnRhbmZnQ2NOaTgyajQyVldPSGkzNVBQcE1jSHprdkswN3JjSXc4Qms4aTVhbE1MLUpTYi05?oc=5",
-   "published_utc": "2026-12-02T10:07:50+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVNqdVdYUnFCaTdzQ2VfNEtOMHZyTjdTRjBRVUtCUnFCQzl6dzIzUVJ6X3V0VUlPMXBic3lXWmNrMVRoa0ZSQlI5X20weURfMW8tM1VEX2lrSmtCRkY5czZibkwxNks2OW5Zd0pTWUdDRmdJQjRob0hmTV8xTkRFRS00NjFreWxVT3BnOQ?oc=5",
+   "published_utc": "2026-12-02T10:24:43+00:00",
    "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
    "region": "china",
    "topics": [
@@ -361,7 +397,25 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e4f42c694287a293"
+   "id": "0d52a2703092bfa0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWFleWk4QUFxQUNIRlJJcmRkRTFCazJKcEZ1TndvUEVjMlBYOG5Ddm9tRXlEeFFMYng1aUcza0VVbnBRLWU3QWZiLUpLUjBaMlJWU0JSaFVSdk5PUGJBenBERjF3WnFiQ1BNRkVnOU1NY3duMFphLVdqMlBORHNiOHNVYXpnSUNk?oc=5",
+   "published_utc": "2026-12-02T10:16:43+00:00",
+   "title_original": "央行：11月中期借贷便利（MLF）净回笼2000亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5a849c45634747bd"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -976,7 +1030,7 @@
    "source_name": "Financial Times",
    "title_en": "China hits back at US ‘risk’ warning as trade truce deadline looms",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDMzNXlvdGczX3ZkZ0NmNTBzSWtQdXM0ekNLX0dXUDFNRkRZRElHbjVQQm1udU8yTVNVNDdzNEtFbTJDS3ZvUmRlTE9oWXZocmlSS3VNYTVHVUoyeGk1eUJycVQzWkhjakQ0NjM0RGUzdVZmQ1J1eGFIOHJucnplMUxOeHk?oc=5",
-   "published_utc": "2026-12-02T06:00:25+00:00",
+   "published_utc": "2026-12-02T05:57:52+00:00",
    "title_original": "China hits back at US ‘risk’ warning as trade truce deadline looms",
    "region": "china",
    "topics": [
@@ -1511,10 +1565,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网财经",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -1525,7 +1579,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "208c2129ab813ae2"
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -1616,24 +1670,6 @@
    "id": "d21eae9f2392e9e2"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201010075:0-jgb-yields-rise-across-curve-as-chip-stocks-jump-market-talk/",
-   "published_utc": "2026-12-02T02:47:00+00:00",
-   "title_original": "JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a8f4d082ad4208b2"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR",
@@ -1666,24 +1702,6 @@
    "live_wire": true,
    "manual": false,
    "id": "24f6a2d165d7ce72"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall",
-   "url": "https://www.tradingview.com/news/binance_news:5d947da40094b:0-south-korea-to-expand-record-2027-budget-trim-net-bond-issuance-on-chip-tax-windfall/",
-   "published_utc": "2026-12-02T02:34:05+00:00",
-   "title_original": "South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dd0b6f8b5e4e97f1"
   },
   {
    "source_id": "korea_herald_biz",
@@ -3965,24 +3983,6 @@
    "id": "941b01d94bae2241"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
-   "published_utc": "2026-12-01T02:41:00+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "88c20f6a173b886f"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications",
@@ -4190,6 +4190,24 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
+   "published_utc": "2026-12-01T01:28:17+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -11782,7 +11800,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11794,7 +11812,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -19068,23 +19086,6 @@
    "live_wire": false,
    "manual": false,
    "id": "010b1bd2b13a6bf3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Falls Against Majors",
-   "url": "https://www.tradingview.com/news/dpa_afx:594e69925a568:0-yen-falls-against-majors/",
-   "published_utc": "2026-11-24T11:21:48+00:00",
-   "title_original": "Yen Falls Against Majors",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5d1b7eba5bc41c21"
   },
   {
    "source_id": "gn_cn_pboc",
