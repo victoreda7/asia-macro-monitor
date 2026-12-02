@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T19:42:42.214637+00:00",
- "collected_at_utc": "2026-12-02T19:42:42.214637+00:00",
+ "generated_at_utc": "2026-12-02T19:52:47.114254+00:00",
+ "collected_at_utc": "2026-12-02T19:52:47.114254+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 969,
-  "china": 951,
+  "china": 950,
   "taiwan": 327,
-  "korea": 753
+  "korea": 754
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T19:38:02+00:00"
+   "newest": "2026-12-02T19:51:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T18:19:03+00:00"
+   "newest": "2026-12-02T19:35:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:34:00+00:00"
+   "newest": "2026-12-02T11:38:28+00:00"
   },
   {
    "source_id": "ked_global",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T18:00:36+00:00"
+   "newest": "2026-12-02T18:00:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T19:42:00+00:00"
+   "newest": "2026-12-02T19:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T16:10:19+00:00"
+   "newest": "2026-12-02T13:07:03+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:06:11+00:00"
+   "newest": "2026-12-02T08:30:21+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:52:28+00:00"
+   "newest": "2026-12-02T10:03:12+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Dollar gains on Fed expectations, yen eyed for intervention",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D16G:0-dollar-gains-on-fed-expectations-yen-eyed-for-intervention/",
+   "published_utc": "2026-12-02T19:51:32+00:00",
+   "title_original": "Dollar gains on Fed expectations, yen eyed for intervention",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "19b93c137837d97a"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -1275,23 +1292,6 @@
    "id": "09dd47c24baa516f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-   "url": "https://www.tradingview.com/news/stocktwits:15c593805094b:0-nvda-amd-mu-smci-slide-overnight-retail-weighs-doj-s-move-to-subpoena-nvidia-in-china-chip-smuggling-probes/",
-   "published_utc": "2026-12-02T07:54:11+00:00",
-   "title_original": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aef8f85bf60405be"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
@@ -1415,6 +1415,24 @@
    "live_wire": false,
    "manual": false,
    "id": "35013e29538aa372"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "에너지경제신문",
+   "title_en": "‘Core inflation’ scarier than oil prices...BOK’s base interest rate is 3.75% in Ghana",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lYVBrTkNnVTd5WlVBTF9ONVBIUFFMNkJDSTZlandPNTB1bUh2NjFILXNPUjJPUS0xTGxrem1fVENsTUY4di1ma1B3UVM5Z2djTWduaWdOa0VhdWs?oc=5",
+   "published_utc": "2026-12-02T06:24:56+00:00",
+   "title_original": "유가보다 무서운 ‘근원물가’...한은 기준금리 3.75% 가나",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fbd020a64031bf18"
   },
   {
    "source_id": "investing_live",
@@ -3283,8 +3301,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3298,7 +3316,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12224,7 +12242,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -12236,7 +12254,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51853,23 +51871,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fbc2016eb25aca41"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "International Reserves/Foreign Currency Liquidity (as of the end of October 2026)",
-   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0810.html",
-   "published_utc": "2026-11-08T23:50:00+00:00",
-   "title_original": "International Reserves/Foreign Currency Liquidity (as of the end of October 2026)",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "22c9716407ac5d03"
   },
   {
    "source_id": "manual_ia",
