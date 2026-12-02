@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T06:12:43.493590+00:00
+Última coleta: 2026-12-02T06:22:41.813280+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
-  🇨🇳 China          944
+  🇨🇳 China          945
   🇹🇼 Taiwan         323
-  🇰🇷 Coreia do Sul  754
+  🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [china] Sunac China registers computing-power unit as developers eye AI infrastructure
   - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
   - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
   - [japan] Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
   - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
-  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T06:12:43+00:00",
+      "published_utc": "2026-12-02T06:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

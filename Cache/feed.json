@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T06:12:43.493590+00:00",
- "collected_at_utc": "2026-12-02T06:12:43.493590+00:00",
+ "generated_at_utc": "2026-12-02T06:22:41.813280+00:00",
+ "collected_at_utc": "2026-12-02T06:22:41.813280+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 979,
-  "china": 944,
+  "china": 945,
   "taiwan": 323,
-  "korea": 754
+  "korea": 753
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T06:00:57+00:00"
+   "newest": "2026-12-02T06:17:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 18,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T06:12:09+00:00"
+   "newest": "2026-12-02T06:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:05:44+00:00"
+   "newest": "2026-12-02T01:04:41+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:56:00+00:00"
+   "newest": "2026-12-02T06:03:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Sunac China registers computing-power unit as developers eye AI infrastructure",
+   "url": "https://www.investing.com/news/stock-market-news/sunac-china-registers-computing-power-unit-as-property-market-outlook-dims-5060412",
+   "published_utc": "2026-12-02T06:17:22+00:00",
+   "title_original": "Sunac China registers computing-power unit as developers eye AI infrastructure",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ee3fa8ba511d467e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -2487,8 +2504,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -2502,7 +2519,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3542,6 +3559,24 @@
    "id": "941b01d94bae2241"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
+   "published_utc": "2026-12-01T02:41:00+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "88c20f6a173b886f"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications",
@@ -3749,24 +3784,6 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
-   "published_utc": "2026-12-01T01:28:17+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -12978,6 +12995,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14216,23 +14250,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51848,23 +51865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "681d0f86dc28732d"
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "source_name": "The Korea Herald",
-   "title_en": "Lee hails Korea’s first persimmon export to China in 17 years",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OVXEwNzhycU9hbFh0WU1PRGk2U2RQV2dGQ0E2eXMxWktMbnY3Rm8yUG1VZ2l6UjlhYkhLV3FnXzl1U3VIOVFSSXRtZ2I0bUkxekJ3SVgxOA?oc=5",
-   "published_utc": "2026-11-07T08:00:00+00:00",
-   "title_original": "Lee hails Korea’s first persimmon export to China in 17 years",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7801b9acd6ffe0a0"
   },
   {
    "source_id": "manual_ia",
