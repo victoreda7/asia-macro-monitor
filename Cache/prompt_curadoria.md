@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T07:12:43.062097+00:00
+Última coleta: 2026-12-02T07:22:42.703968+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          945
+  🇨🇳 China          943
   🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  755
+  🇰🇷 Coreia do Sul  757
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan futures rebound to two-week high as oil jumps, yen weakens
+  - [japan] Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves
+  - [korea] BOK Estimated South Korea's Potential Growth Rate at 2.3% a Year in 2021-2025
+  - [korea] BOK Estimates South Korea's Potential Growth Rate at 2.4% a Year in 2026-2028
+  - [korea] Bank of Korea Raises Estimates of South Korea's Potential Economic Growth
   - [china] China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Jensen Huang Says Nvidia AI Chips Were Diverted to China
   - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
   - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
-  - [japan] Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%
-  - [taiwan] Nvidia to expand U.S. manufacturing with TSMC, Hon Hai, Wistron
-  - [china] Robot export controls show signs of divergence between the U.S. and China. Taiwanese manufacturers are targeti
-  - [china] Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg
-  - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T07:12:43+00:00",
+      "published_utc": "2026-12-02T07:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
