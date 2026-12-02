@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T03:32:50.477589+00:00
+Última coleta: 2026-12-02T03:42:42.628269+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
@@ -17,10 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg
   - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
   - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
+  - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
   - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target
   - [taiwan] Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production
   - [japan] Japan May Opt to Save Firepower Despite Yen Slide — Market Talk
-  - [korea] (3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
-  - [korea] Consumer price inflation rate 2.7% in November, lowest level in 7 months due to decline in vegetables, etc. = 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T03:32:50+00:00",
+      "published_utc": "2026-12-02T03:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

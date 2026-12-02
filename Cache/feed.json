@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T03:32:50.477589+00:00",
- "collected_at_utc": "2026-12-02T03:32:50.477589+00:00",
+ "generated_at_utc": "2026-12-02T03:42:42.628269+00:00",
+ "collected_at_utc": "2026-12-02T03:42:42.628269+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 327,
   "korea": 746
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 165,
    "error": "",
-   "newest": "2026-12-02T03:24:22+00:00"
+   "newest": "2026-12-02T03:34:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T16:02:00+00:00"
+   "newest": "2026-12-01T16:16:56+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-01T08:15:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 19,
+   "count": 21,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:25:42+00:00"
+   "newest": "2026-12-01T23:34:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T18:24:49+00:00"
+   "newest": "2026-12-01T23:34:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-01T23:55:31+00:00"
+   "newest": "2026-12-02T03:39:59+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T01:04:41+00:00"
+   "newest": "2026-12-01T22:06:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:29:45+00:00"
+   "newest": "2026-12-02T03:30:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg",
+   "url": "https://www.investing.com/news/pro/rep-meeks-says-huang-agrees-some-nvidia-chips-diverted-to-china--bloomberg-432SI-5060268",
+   "published_utc": "2026-12-02T03:34:02+00:00",
+   "title_original": "Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4565df8d85f8308e"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
@@ -414,6 +431,24 @@
    "live_wire": true,
    "manual": false,
    "id": "86c85a3990215e4e"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decision meeting (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtYmR0Tmo5M1Uwd29pdWh5VXNPbktGNUpPelNtZmNuN0p0Qi1HanpDeFROZEY5SWZqMGJJbEpkMmFDc21zSjFMSVJVa0wtdmlpdVE2aVZiS0NUd0NXR05RbzRkVUtXQ3Nzc2Y3NVBpUV9kNFdMb3h2ZVRsR0JkMlk?oc=5",
+   "published_utc": "2026-12-02T02:53:25+00:00",
+   "title_original": "金融政策の具体的手法、日銀に委ねられるべき＝次回決定会合で官房長官（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d21eae9f2392e9e2"
   },
   {
    "source_id": "tradingview_live",
@@ -1812,8 +1847,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -1827,7 +1862,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -10700,7 +10735,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10712,7 +10747,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12320,23 +12355,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -13575,6 +13593,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51833,40 +51868,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7992ef473db3c0c7"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "U.S. employment increased by 165,000 in October, exceeding expectations",
-   "url": "https://news.yahoo.co.jp/pickup/6601587?source=rss",
-   "published_utc": "2026-11-06T15:03:11+00:00",
-   "title_original": "米10月雇用16.5万人増 予想上回る",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "751567515cc153dd"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Suzano's CFO Says Chinese Debt Market Now Looks More Attractive For Bond Issuance",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N45V00G:0-suzano-s-cfo-says-chinese-debt-market-now-looks-more-attractive-for-bond-issuance/",
-   "published_utc": "2026-11-06T14:56:54+00:00",
-   "title_original": "Suzano's CFO Says Chinese Debt Market Now Looks More Attractive For Bond Issuance",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dc470aee3950cb18"
   },
   {
    "source_id": "manual_ia",
