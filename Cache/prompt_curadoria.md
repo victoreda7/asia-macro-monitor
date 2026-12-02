@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T22:42:43.219428+00:00
+Última coleta: 2026-12-02T22:52:43.670753+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          972
-  🇨🇳 China          947
+  🇯🇵 Japão          974
+  🇨🇳 China          945
   🇹🇼 Taiwan         329
   🇰🇷 Coreia do Sul  752
 
 ## O que já está no feed (não repita)
 
+  - [china] Nissan Chemical to make materials in China for local chip production
+  - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
+  - [japan] Bank of Japan likely to raise interest rate further to 1.5%
   - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger
   - [korea] Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026
   - [japan] Yen intervention could be a bit further off
-  - [japan] Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores
-  - [japan] Yen Falls Amid Risk-on Mood
-  - [china] DOJ subpoenas Nvidia as investigation into chip diversion to China intensifies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T22:42:43+00:00",
+      "published_utc": "2026-12-02T22:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
