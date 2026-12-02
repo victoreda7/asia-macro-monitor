@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T10:02:43.619350+00:00
+Última coleta: 2026-12-02T10:12:53.466843+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          974
-  🇨🇳 China          946
+  🇨🇳 China          947
   🇹🇼 Taiwan         323
-  🇰🇷 Coreia do Sul  757
+  🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
+  - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Prices rise 60% in North Korea, currency depreciates significantly, wages 20 times more likely to be an influe
   - [japan] Intervention Unlikely to Halt Yen's Latest Slide — Market Talk
   - [korea] AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand
-  - [korea] Korea's potential growth rate edges up for first time since 2000s: BOK
-  - [korea] South Korea takes smart farming export push to Argentina
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T10:02:43+00:00",
+      "published_utc": "2026-12-02T10:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
