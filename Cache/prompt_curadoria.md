@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T13:22:43.555082+00:00
+Última coleta: 2026-12-02T13:32:59.617346+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          946
+  🇯🇵 Japão          973
+  🇨🇳 China          948
   🇹🇼 Taiwan         324
-  🇰🇷 Coreia do Sul  756
+  🇰🇷 Coreia do Sul  755
 
 ## O que já está no feed (não repita)
 
+  - [japan] North Korean leader Kim visits China - Ask experts about the possibility of a US-North Korea summit meeting
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
   - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com
@@ -34,11 +35,13 @@ Total: 3000 manchetes
   - [japan] Yen Falls Against Majors
   - [china] China's central bank buys net 150 billion yuan of sovereign bonds in November
   - [china] Central Bank: Net investment in open market government bond sales in November was 150 billion yuan
+  - [china] The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in
   - [taiwan] ANZCham urges closer energy, supply chain cooperation with Taiwan
   - [china] Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
+  - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
   - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probe
   - [taiwan] Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial
   - [china] Acconeer Receives Order From Chinese Xinyuan
-  - [china] Acconeer receives USD 390,000 order from Chinese Xinyuan
-  - [korea] Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank
-  - [japan] Japan futures rebound to two-week high as oil jumps, yen weakens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T13:22:43+00:00",
+      "published_utc": "2026-12-02T13:32:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
