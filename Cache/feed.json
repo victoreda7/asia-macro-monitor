@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T08:12:44.121108+00:00",
- "collected_at_utc": "2026-12-02T08:12:44.121108+00:00",
+ "generated_at_utc": "2026-12-02T08:22:42.587419+00:00",
+ "collected_at_utc": "2026-12-02T08:22:42.587419+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 324,
   "korea": 756
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 57,
+   "count": 60,
    "error": "",
-   "newest": "2026-12-02T14:15:36+08:00"
+   "newest": "2026-12-02T15:50:44+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T07:58:13+00:00"
+   "newest": "2026-12-02T08:12:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:49:12+00:00"
+   "newest": "2026-12-02T05:44:56+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T08:10:47+00:00"
+   "newest": "2026-12-02T08:15:19+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:10:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T08:11:20+00:00"
+   "newest": "2026-12-02T08:21:25+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japanese Yen's Slide Raises Intervention Risk — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202001223:0-japanese-yen-s-slide-raises-intervention-risk-market-talk/",
+   "published_utc": "2026-12-02T08:14:00+00:00",
+   "title_original": "Japanese Yen's Slide Raises Intervention Risk — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "21901d3ceef6914c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Quartr",
@@ -448,11 +465,11 @@
    "id": "aef8f85bf60405be"
   },
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aUTREemszZnBrUXdwU0ZVeVllalJJcms5VVJmeDlCdmtBM3E4ekk4dWRsVkk2WjAzbFQ5OVVlOW9IZjhPeWc5ZnhSUDY2UGRFRklqajl0WQ?oc=5",
-   "published_utc": "2026-12-02T07:50:00+00:00",
+   "url": "https://focustaiwan.tw/business/202612020014",
+   "published_utc": "2026-12-02T07:50:44+00:00",
    "title_original": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
    "region": "taiwan",
    "topics": [
@@ -462,7 +479,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "296ac572b51e23b0"
+   "id": "241567bb96ed8d04"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -866,6 +883,23 @@
    "live_wire": false,
    "manual": false,
    "id": "002d6234f2c79735"
+  },
+  {
+   "source_id": "gn_kr_herald",
+   "source_name": "The Korea Herald",
+   "title_en": "South Korea takes smart farming export push to Argentina",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80UWRTTF90Sl9UdV9zckdPMnVUZ2J1dWt0Wjdjd2c4Nm1fekN6SDNkV2Vqa3hGVzZ2TWRKWS1KdWNPVHdWalRRSmVMLU5GOFFUX0tlcGhFbw?oc=5",
+   "published_utc": "2026-12-02T05:44:56+00:00",
+   "title_original": "South Korea takes smart farming export push to Argentina",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b39b66843286a5ef"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1682,23 +1716,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21870d82809d99d3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201009965:0-yen-weakens-past-another-key-level-as-dollar-strength-persists-market-talk/",
-   "published_utc": "2026-12-02T01:39:00+00:00",
-   "title_original": "Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "50bc8d3d0791b6b0"
   },
   {
    "source_id": "nhk_economy",
@@ -7231,7 +7248,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYm00Z0NGU3BocFVFQWJ5cVYzN2tWSjF4RUtLd3ZYekMxMS14U2hveVg0Nm1nRVB4cm4wbFdLcllKeXJGQzJDTUU1YWFLb2VuV3E1Q3dUMnpyZ1I3TXowYjJySmlrdzlXV1dwaDhnUVB4S09G?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "2026年11月中国采购经理指数运行情况",
    "region": "china",
@@ -7242,7 +7259,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bc878dad82f35759"
+   "id": "7ce2715b785063fc"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -11658,7 +11675,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11670,7 +11687,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51853,24 +51870,6 @@
    "live_wire": false,
    "manual": false,
    "id": "707ab6d734615ed6"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Kakao X's growth outlook takes shape ahead of split",
-   "url": "https://www.koreaherald.com/article/10929523",
-   "published_utc": "2026-11-08T01:35:59+00:00",
-   "title_original": "Kakao X's growth outlook takes shape ahead of split",
-   "region": "korea",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cfae463244158d09"
   },
   {
    "source_id": "manual_ia",
