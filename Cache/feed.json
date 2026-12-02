@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T11:03:00.042776+00:00",
- "collected_at_utc": "2026-12-02T11:03:00.042776+00:00",
+ "generated_at_utc": "2026-12-02T11:11:44.035113+00:00",
+ "collected_at_utc": "2026-12-02T11:11:44.035113+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 973,
+  "japan": 971,
   "china": 948,
   "taiwan": 324,
-  "korea": 755
+  "korea": 757
  },
- "elapsed_s": 45.3,
+ "elapsed_s": 38.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T19:36:00+00:00"
+   "newest": "2026-12-02T04:18:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:49:00+00:00"
+   "newest": "2026-12-02T09:38:26+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T10:49:02+00:00"
+   "newest": "2026-12-02T11:09:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T10:36:36+00:00"
+   "newest": "2026-12-02T11:00:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T10:40:04+00:00"
+   "newest": "2026-12-02T11:00:43+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:35:14+00:00"
+   "newest": "2026-12-02T04:34:14+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T19:36:23+09:00"
+   "newest": "2026-12-02T19:36:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:03:30+00:00"
+   "newest": "2026-12-02T11:04:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:30:21+00:00"
+   "newest": "2026-12-02T03:06:11+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:12:00+00:00"
+   "newest": "2026-12-02T09:17:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:46:01+00:00"
+   "newest": "2026-12-02T08:44:25+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -1285,6 +1285,23 @@
    "id": "ed5309f62d875b25"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "North Korean market prices surge 63% amid currency collapse",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LQllGRDFuZHZyZ3JTLV9mWFhsb0wyU2JyS3hjbW96S3I3UmxabGFkUWxWNGxHVU9nSGVZcm1jVTNJQ055NWVya3FUVUg3ZzlRYURsd2pGbw?oc=5",
+   "published_utc": "2026-12-02T05:17:21+00:00",
+   "title_original": "North Korean market prices surge 63% amid currency collapse",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6aa5c32631dab7d"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan may review pledge with BOJ to fight deflation as risk fades, adviser says",
@@ -1405,6 +1422,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8e1b15dc23c90c98"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan weighs 3% of GDP for defense and security",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
+   "published_utc": "2026-12-02T04:34:14+00:00",
+   "title_original": "Japan weighs 3% of GDP for defense and security",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "96461902a69c6005"
   },
   {
    "source_id": "tradingview_live",
@@ -1769,6 +1803,23 @@
    "live_wire": true,
    "manual": false,
    "id": "24f6a2d165d7ce72"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics, SK hynix rise on U.S. tech rally",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EYXBQUERGenh1ZEItcDE4UEhlYmJKZDJiQ1UyZkRhVG1SLXJzRlRwYThROVpwanVQUzl4VGlvdk56VUZYYnhGWFBYV3h6RklNTkpWakZEbw?oc=5",
+   "published_utc": "2026-12-02T02:28:37+00:00",
+   "title_original": "Samsung Electronics, SK hynix rise on U.S. tech rally",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a814681e85c59e95"
   },
   {
    "source_id": "korea_herald_biz",
@@ -2219,23 +2270,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d9b2ef13d2ada5fb"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan weighs 3% of GDP for defense and security",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
-   "published_utc": "2026-12-01T23:35:14+00:00",
-   "title_original": "Japan weighs 3% of GDP for defense and security",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "96461902a69c6005"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -11867,7 +11901,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11879,7 +11913,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -13504,6 +13538,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14475,24 +14526,6 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴데일리 경제",
-   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
-   "published_utc": "2026-11-26T03:25:00+00:00",
-   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "30e5bf209af03965"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51840,40 +51873,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b456c59174b90be5"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan bought yen at record pace in July | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HX1V1akNkMzIxUFlSMTBfUWdPQmFheXN6ZXZIemJLXzN2UldjLWJaYnVidFhJOUJuNEJtcTJTYld2dldsb0ZCNTJaeU1kb0dEemVWeWpsVDJqbGRqcXI0cGhvQQ?oc=5",
-   "published_utc": "2026-11-08T08:00:00+00:00",
-   "title_original": "Japan bought yen at record pace in July | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7235b65a1f121c5d"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan bought yen at record pace in July",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HX1V1akNkMzIxUFlSMTBfUWdPQmFheXN6ZXZIemJLXzN2UldjLWJaYnVidFhJOUJuNEJtcTJTYld2dldsb0ZCNTJaeU1kb0dEemVWeWpsVDJqbGRqcXI0cGhvQQ?oc=5",
-   "published_utc": "2026-11-08T08:00:00+00:00",
-   "title_original": "Japan bought yen at record pace in July",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cf7b038de163169b"
   },
   {
    "source_id": "manual_ia",
