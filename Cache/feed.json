@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T11:22:42.230677+00:00",
- "collected_at_utc": "2026-12-02T11:22:42.230677+00:00",
+ "generated_at_utc": "2026-12-02T11:32:55.213875+00:00",
+ "collected_at_utc": "2026-12-02T11:32:55.213875+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 972,
-  "china": 947,
+  "china": 948,
   "taiwan": 324,
-  "korea": 757
+  "korea": 756
  },
- "elapsed_s": 28.2,
+ "elapsed_s": 41.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 165,
    "error": "",
-   "newest": "2026-12-02T11:03:11+00:00"
+   "newest": "2026-12-02T11:24:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T11:00:22+00:00"
+   "newest": "2026-12-02T11:07:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:03:45+00:00"
+   "newest": "2026-12-02T11:08:23+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T10:21:45+00:00"
+   "newest": "2026-12-02T11:29:17+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:34:14+00:00"
+   "newest": "2026-12-01T22:35:14+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T19:45:36+09:00"
+   "newest": "2026-12-02T20:23:20+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 22,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T11:22:00+00:00"
+   "newest": "2026-12-02T11:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:06:11+00:00"
+   "newest": "2026-12-02T08:30:21+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202002424:0-yomiuri-trial-holdings-taps-singapore-sovereign-wealth-fund-for-36-8-billion-yen-eyes-opening-new-stores/",
+   "published_utc": "2026-12-02T11:26:00+00:00",
+   "title_original": "Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "44ce971df7eac721"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -1023,6 +1040,24 @@
    "id": "cab01e97e31259bd"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjRtR254UXhZbVlpdmg2VWl6d1F4blhVU2VsTzI3NHdrU1FkM19ZWFFISm05azkxRTRUVmw1UVhYVmZtU0ZMQk5OX2lmd1UwU2dHM3Y0NGVwTk1iVU9pYnY4cGtwMEI0NmVnSFZGbWJxMnhxODBkWlB4LUtjbWhsUThnZVJnVU8tMkZJ?oc=5",
+   "published_utc": "2026-12-02T06:58:02+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ba4934d1499cb66c"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -1441,23 +1476,6 @@
    "id": "8e1b15dc23c90c98"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan weighs 3% of GDP for defense and security",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
-   "published_utc": "2026-12-02T04:34:14+00:00",
-   "title_original": "Japan weighs 3% of GDP for defense and security",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "96461902a69c6005"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk",
@@ -1545,23 +1563,6 @@
    "id": "d6178571cde4e645"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201010226:0-yen-s-weakness-past-160-fuels-intervention-rate-hike-bets/",
-   "published_utc": "2026-12-02T04:16:00+00:00",
-   "title_original": "Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9eea85dc2f0512cc"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "财中社",
    "title_en": "The central bank launched a 706 billion yuan overnight reverse repurchase operation with an interest rate of 1.25% and a net withdrawal of 691 billion yuan.",
@@ -1578,6 +1579,23 @@
    "live_wire": false,
    "manual": false,
    "id": "40c167db08ebceae"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Busy bridge traffic shows importance of Chinese trade to North Korea",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1pCb0daSDhvMjNGNnNnY0w4WGotYWU1YTk2UEJ2WFMtWlFHWXo2dzZtYmc4WjdwYVVaZ0F0U0xKWml5alpBbkJGLTZEcTIwLXBWWFlfSVFpTk9TUFNkVDVXNm05R1ljaW15REVQWHpPUjFMMVpjeXl0U3BRZ2tQdTV0YXJtTlJHcWkxcHJqajNlWjFaTHgzT3BMdTgzeDlMMG1LeFE5ODgxQldZR1M1UmNkcw?oc=5",
+   "published_utc": "2026-12-02T04:07:00+00:00",
+   "title_original": "Busy bridge traffic shows importance of Chinese trade to North Korea",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e0c21d4529f4a92d"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1664,24 +1682,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -2391,6 +2391,23 @@
    "id": "9275811a5d569592"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan weighs 3% of GDP for defense and security",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
+   "published_utc": "2026-12-01T22:35:14+00:00",
+   "title_original": "Japan weighs 3% of GDP for defense and security",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "96461902a69c6005"
+  },
+  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags",
@@ -3046,8 +3063,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3061,7 +3078,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -10062,7 +10079,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "新浪财经",
    "title_en": "The central bank takes action, and 794 billion yuan of overnight reverse repos are coming",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XMFBHMHU0NDc0SVNENDBaWkVQS2FSQm5ZTldFdHpyOWpJenlzT2tzc29DUHRkSVRFdHJhZUp0SzMxZmVNRGtfQ0NHY1huTXEtYXQxME9meldkT2Nya0pSUWpUY1NBR0xFU3ZPeG5n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1RWMxYXBMLWZDNlotc3BkM3VaT0dEN1AzaFpzSUFTNW04NTZ6OVdfWmQwZmp6ODRYOGptVEg5SnhkMXVBd2RMQktvYlYweGdpbHljaVhGOXFuZmlBTUV2X3pCYm1ld25JeTFHMjdnV1pISjlfQ2tkMDc3M3c?oc=5",
    "published_utc": "2026-11-27T10:04:49+00:00",
    "title_original": "央行出手，7940亿元隔夜逆回购来了",
    "region": "china",
@@ -10074,7 +10091,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "015db792edfc56b6"
+   "id": "df96d743d41531e1"
   },
   {
    "source_id": "tradingview_live",
@@ -13555,6 +13572,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14526,24 +14560,6 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴데일리 경제",
-   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
-   "published_utc": "2026-11-26T03:25:00+00:00",
-   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "30e5bf209af03965"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51856,23 +51872,6 @@
    "live_wire": false,
    "manual": false,
    "id": "05bf898418cd71be"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Affiliated real estate trust companies have been in the red for the third consecutive year, with the..",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42ekVWNUR4TVF3bjA4bWtnalRNeGFvVDRVS2xIUDVkcDlCeEhZQXpQb2hfbVAwc09jV2IzS0NrUDM3ZGxHWThhLWJoRkIxX3RJV19qVWxB?oc=5",
-   "published_utc": "2026-11-08T08:35:03+00:00",
-   "title_original": "Affiliated real estate trust companies have been in the red for the third consecutive year, with the..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c209902cc0c8e37c"
   },
   {
    "source_id": "manual_ia",
