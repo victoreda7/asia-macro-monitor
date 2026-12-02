@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T11:11:44.035113+00:00
+Última coleta: 2026-12-02T11:12:44.466831+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          971
@@ -55,8 +55,8 @@ Total: 3000 manchetes
   - [korea] Bank of Korea Raises Estimates of South Korea's Potential Economic Growth
   - [china] China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
+  - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
   - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com
-  - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T11:11:44+00:00",
+      "published_utc": "2026-12-02T11:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
