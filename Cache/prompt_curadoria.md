@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T07:02:44.519345+00:00
+Última coleta: 2026-12-02T07:12:43.062097+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters
+  - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com
   - [korea] Prices rise 60% in North Korea, Bank of Korea
   - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
@@ -35,7 +37,7 @@ Total: 3000 manchetes
   - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
-  - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
+  - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels
   - [korea] Top Stock Investors Now: Top 1% Buy Hynix, Sell Samsung Electronics as Both Rise
   - [china] Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidi
   - [japan] Japan weighs 3% of GDP for defense and security
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Robot export controls show signs of divergence between the U.S. and China. Taiwanese manufacturers are targeti
   - [china] Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg
   - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
-  - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
-  - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T07:02:44+00:00",
+      "published_utc": "2026-12-02T07:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
