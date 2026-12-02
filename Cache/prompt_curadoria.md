@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T03:52:42.676887+00:00
+Última coleta: 2026-12-02T04:02:45.313723+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
-  🇨🇳 China          943
-  🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  747
+  🇯🇵 Japão          986
+  🇨🇳 China          944
+  🇹🇼 Taiwan         324
+  🇰🇷 Coreia do Sul  746
 
 ## O que já está no feed (não repita)
 
+  - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
+  - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
+  - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
+  - [china] Robot export controls show signs of divergence between the U.S. and China. Taiwanese manufacturers are targeti
   - [china] Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg
   - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
@@ -24,6 +28,7 @@ Total: 3000 manchetes
   - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
   - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
   - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
+  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar
   - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
   - [japan] Japan ready to take decisive action on forex, finance minister says
-  - [korea] South Korea's Wider Current Account Surplus Supports Won — Market Talk
-  - [korea] South Korea's ruling, opposition parties agree on 2027 budget plan, Yonhap reports
-  - [korea] South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target
-  - [taiwan] Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production
-  - [japan] Japan May Opt to Save Firepower Despite Yen Slide — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T03:52:42+00:00",
+      "published_utc": "2026-12-02T04:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
