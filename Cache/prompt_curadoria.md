@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T03:22:43.262025+00:00
+Última coleta: 2026-12-02T03:32:50.477589+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
   🇨🇳 China          942
-  🇹🇼 Taiwan         328
-  🇰🇷 Coreia do Sul  745
+  🇹🇼 Taiwan         327
+  🇰🇷 Coreia do Sul  746
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
   - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
@@ -24,10 +25,13 @@ Total: 3000 manchetes
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
+  - [korea] South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall
   - [korea] Govt. to buy existing homes to expand rental housing supply
+  - [japan] Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155
   - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
   - [japan] Japan futures rebound as oil jumps, weaker yen provides support
   - [korea] BOK expects core inflation to continue rising around 3%
+  - [china] Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing
   - [korea] Stock Price Suppression Prevention Act Could End Up Suppressing Share Prices... ‘Concern That Holding Company 
   - [korea] Rival parties reach agreement on W825tr budget for 2027
   - [japan] Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan May Opt to Save Firepower Despite Yen Slide — Market Talk
   - [korea] (3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] Consumer price inflation rate 2.7% in November, lowest level in 7 months due to decline in vegetables, etc. = 
-  - [japan] Average Contract Interest Rates on Loans and Discounts (Oct.)
-  - [korea] (2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
-  - [korea] South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias
-  - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T03:22:43+00:00",
+      "published_utc": "2026-12-02T03:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T03:22:43.262025+00:00",
- "collected_at_utc": "2026-12-02T03:22:43.262025+00:00",
+ "generated_at_utc": "2026-12-02T03:32:50.477589+00:00",
+ "collected_at_utc": "2026-12-02T03:32:50.477589+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 985,
   "china": 942,
-  "taiwan": 328,
-  "korea": 745
+  "taiwan": 327,
+  "korea": 746
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T01:05:00+00:00"
+   "newest": "2026-12-02T02:43:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T03:12:25+00:00"
+   "newest": "2026-12-02T03:24:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T12:11:41+09:00"
+   "newest": "2026-12-02T12:31:24+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 19,
    "error": "",
-   "newest": "2026-12-01T07:39:55+00:00"
+   "newest": "2026-12-02T03:22:48+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T03:19:00+00:00"
+   "newest": "2026-12-02T03:32:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:16:00+00:00"
+   "newest": "2026-12-02T03:29:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T02:52:39+00:00"
+   "newest": "2026-12-02T03:07:36+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:22:48+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "208c2129ab813ae2"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -467,6 +485,24 @@
    "id": "24f6a2d165d7ce72"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall",
+   "url": "https://www.tradingview.com/news/binance_news:5d947da40094b:0-south-korea-to-expand-record-2027-budget-trim-net-bond-issuance-on-chip-tax-windfall/",
+   "published_utc": "2026-12-02T02:34:05+00:00",
+   "title_original": "South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall",
+   "region": "korea",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dd0b6f8b5e4e97f1"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Govt. to buy existing homes to expand rental housing supply",
@@ -482,6 +518,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b5ead603de7bf4e4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155",
+   "url": "https://www.tradingview.com/news/binance_news:69a061fa0094b:0-citi-sees-yen-intervention-near-164-aiming-to-push-dollar-yen-toward-155/",
+   "published_utc": "2026-12-02T02:15:49+00:00",
+   "title_original": "Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b4bf6f3f1781dae3"
   },
   {
    "source_id": "korea_herald_biz",
@@ -535,6 +588,23 @@
    "live_wire": false,
    "manual": false,
    "id": "03e5e37f23107fcd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing",
+   "url": "https://www.tradingview.com/news/binance_news:37b59c4cf094b:0-rep-mast-jensen-huang-says-allowing-nvidia-blackwell-chips-into-china-is-a-good-thing/",
+   "published_utc": "2026-12-02T02:03:26+00:00",
+   "title_original": "Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9f239f7ae2e7e32c"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1742,8 +1812,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -1757,7 +1827,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -9068,10 +9138,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
+   "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
-   "published_utc": "2026-11-27T08:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
+   "published_utc": "2026-11-27T08:37:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -9082,7 +9152,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "71b59b20eaca38ba"
+   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10630,7 +10700,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10642,7 +10712,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12250,6 +12320,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -13488,23 +13575,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51797,75 +51867,6 @@
    "live_wire": true,
    "manual": false,
    "id": "dc470aee3950cb18"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC Weighs Making Advanced Memory Chips To Capture More AI Spending - The Information",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46N1WS:0-tsmc-weighs-making-advanced-memory-chips-to-capture-more-ai-spending-the-information/",
-   "published_utc": "2026-11-06T14:06:07+00:00",
-   "title_original": "TSMC Weighs Making Advanced Memory Chips To Capture More AI Spending - The Information",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0eb5ba345ca0a641"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Food consumption tax reduction bill passes the House of Representatives and will be debated in the House of Councilors, where the ruling party is a minority",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261106de71864",
-   "published_utc": "2026-11-06T13:30:00+00:00",
-   "title_original": "食料品の消費税減税法案 衆院通過 与党少数の参院で議論へ",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "236d96b1bb1d01ea"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Table: Yuan Jen Enterprises Oct Rev NT$741.2M Vs NT$530.9M",
-   "url": "https://www.tradingview.com/news/DJN_DN20261106007071:0-table-yuan-jen-enterprises-oct-rev-nt-741-2m-vs-nt-530-9m/",
-   "published_utc": "2026-11-06T13:09:00+00:00",
-   "title_original": "Table: Yuan Jen Enterprises Oct Rev NT$741.2M Vs NT$530.9M",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "384de28587cb920e"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Could a paused US blacklist rule signal room for progress in China trade talks?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHdyTzZwRGZDSGZLcDdSRTBpZFI4Sy1uUFliYmwwNF9oaElvOXJUQmdXNlhVYTJ2LVYwejgwbkJha29XUm0xVEQ2X0Rqb0haUDlKZUtkcEhGRVl1QVZiTVpmMV95dWFxR2xUNkZPdG1USEdJNkt6TmRON29YWURqTFk1M3lpb3hTRVhtNUp6YjRJRTBVTlN1Tkd4aXg5SUxETXdlbVNyTldJUWY1N0J0dTlRdl9FZjZPM3c?oc=5",
-   "published_utc": "2026-11-06T13:00:10+00:00",
-   "title_original": "Could a paused US blacklist rule signal room for progress in China trade talks?",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5bc9ed1b33719344"
   },
   {
    "source_id": "manual_ia",
