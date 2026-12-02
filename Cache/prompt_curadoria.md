@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T01:12:45.303618+00:00
+Última coleta: 2026-12-02T01:22:43.306025+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Dec 9
+  - [korea] BOK expects core inflation to continue rising around 3 pct
   - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
   - [japan] Bank of Japan Accounts (November 30)
   - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145
   - [taiwan] AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel
   - [japan] Yen on the brink as Japan weighs December rate hike
-  - [china] US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads
-  - [taiwan] Eurozone inflation fell to 3.7% in November, still above central bank target | International
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T01:12:45+00:00",
+      "published_utc": "2026-12-02T01:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
