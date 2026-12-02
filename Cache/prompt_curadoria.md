@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T05:12:41.161791+00:00
+Última coleta: 2026-12-02T05:22:41.944286+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
-  🇨🇳 China          945
-  🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  748
+  🇯🇵 Japão          980
+  🇨🇳 China          946
+  🇹🇼 Taiwan         325
+  🇰🇷 Coreia do Sul  749
 
 ## O que já está no feed (não repita)
 
+  - [korea] Dividend outflows pose fresh test for Korean won
+  - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
   - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
+  - [korea] Top Stock Investors Now: Top 1% Buy Hynix, Sell Samsung Electronics as Both Rise
   - [japan] Japan weighs 3% of GDP for defense and security
   - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
   - [taiwan] Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's 2027 budget proposal of 100 trillion yen more than government proposal = ruling and opposition p
   - [china] Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing
   - [korea] Stock Price Suppression Prevention Act Could End Up Suppressing Share Prices... ‘Concern That Holding Company 
-  - [korea] Rival parties reach agreement on W825tr budget for 2027
-  - [japan] Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk
-  - [korea] Jin Air carries free Starlink Wi-Fi into budget travel
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T05:12:41+00:00",
+      "published_utc": "2026-12-02T05:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
