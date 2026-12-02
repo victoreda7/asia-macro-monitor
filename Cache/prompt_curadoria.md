@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T17:02:51.843860+00:00
+Última coleta: 2026-12-02T17:12:42.663531+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
+  🇯🇵 Japão          972
   🇨🇳 China          949
-  🇹🇼 Taiwan         325
+  🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
+  - [taiwan] Buffett's TSMC puzzle: out of the stock, not out of Arizona
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] SY: Aesthetic revenue doubled, while restructuring charges drove a CNY 290m net loss
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
   - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
-  - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
-  - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T17:02:52+00:00",
+      "published_utc": "2026-12-02T17:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
