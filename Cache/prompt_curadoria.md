@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T04:22:44.341848+00:00
+Última coleta: 2026-12-02T04:32:41.426832+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
-  🇨🇳 China          943
+  🇯🇵 Japão          984
+  🇨🇳 China          944
   🇹🇼 Taiwan         325
   🇰🇷 Coreia do Sul  747
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028
+  - [china] Huang testifies on China chip diversion; Meeks says Huang cites ballroom donation ask before H200 approval
   - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
   - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
+  - [china] Jensen Huang Says Nvidia AI Chips Were Diverted to China
   - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
   - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
   - [japan] Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] On December 2, the central bank launched a 706 billion yuan overnight reverse repurchase operation.
   - [korea] South Korea's October Commercial Property Sales Rise 83.9% to Nearly 4 Trillion Won
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Dec 9
-  - [korea] BOK expects core inflation to continue rising around 3 pct
-  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
-  - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T04:22:44+00:00",
+      "published_utc": "2026-12-02T04:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
