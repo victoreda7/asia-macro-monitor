@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T02:02:43.195484+00:00
+Última coleta: 2026-12-02T02:12:45.140028+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
-  🇨🇳 China          946
-  🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  740
+  🇯🇵 Japão          985
+  🇨🇳 China          945
+  🇹🇼 Taiwan         329
+  🇰🇷 Coreia do Sul  741
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
+  - [japan] Japan futures rebound as oil jumps, weaker yen provides support
+  - [korea] BOK expects core inflation to continue rising around 3%
   - [korea] Rival parties reach agreement on W825tr budget for 2027
   - [japan] Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk
   - [korea] Jin Air carries free Starlink Wi-Fi into budget travel
@@ -28,13 +31,13 @@ Total: 3000 manchetes
   - [korea] South Korea's October Commercial Property Sales Rise 83.9% to Nearly 4 Trillion Won
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Dec 9
   - [korea] BOK expects core inflation to continue rising around 3 pct
+  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
   - [japan] Bank of Japan Accounts (November 30)
   - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
   - [japan] Japan ready to take decisive action on forex, finance minister says
   - [korea] South Korea's Wider Current Account Surplus Supports Won — Market Talk
   - [korea] South Korea's ruling, opposition parties agree on 2027 budget plan, Yonhap reports
-  - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
   - [korea] South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target
   - [taiwan] Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production
   - [japan] Japan May Opt to Save Firepower Despite Yen Slide — Market Talk
@@ -44,7 +47,6 @@ Total: 3000 manchetes
   - [korea] (2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
   - [korea] South Korea's Inflation Eases in November — Update
-  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [korea] South Korea November inflation softens to 7-month low
   - [japan] Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap
   - [korea] (LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
   - [china] US carmakers must learn from China's EV manufacturing know-how
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
-  - [japan] What to Do With the Bank of Japan’s ¥100 Trillion Windfall?
-  - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T02:02:43+00:00",
+      "published_utc": "2026-12-02T02:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
