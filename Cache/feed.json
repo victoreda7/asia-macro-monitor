@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T00:22:43.141039+00:00",
- "collected_at_utc": "2026-12-02T00:22:43.141039+00:00",
+ "generated_at_utc": "2026-12-02T00:33:15.930348+00:00",
+ "collected_at_utc": "2026-12-02T00:33:15.930348+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 986,
+  "japan": 985,
   "china": 946,
-  "taiwan": 330,
+  "taiwan": 331,
   "korea": 738
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 62.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:49:16+00:00"
+   "newest": "2026-12-02T00:23:38+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T00:12:44+00:00"
+   "newest": "2026-12-02T00:24:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-01T22:19:50+00:00"
+   "newest": "2026-12-02T00:07:02+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-01T17:00:00+09:00"
+   "newest": "2026-12-02T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-01T07:39:55+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T00:11:00+00:00"
+   "newest": "2026-12-02T00:31:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T19:02:08+00:00"
+   "newest": "2026-12-01T22:06:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T00:16:34+00:00"
+   "newest": "2026-12-02T00:15:03+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T00:11:21+00:00"
+   "newest": "2026-12-01T20:52:29+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEw5NmhhRW9tYmUxNUYyRGo0OURkc203YVVpYmJYdTBCTThZdWxONTlsTExTSkFYVnJCWHBGRGlrNldzbGRrV29uWjVBUXpGUUpnTXBRRW9Wci1OcktaU1dDRExxY0sxWkZiajBPc2JsZHVTOWoxRkxFclZfeThBM3kxRUtyVl92czN3dUtTN3Q?oc=5",
+   "published_utc": "2026-12-02T00:23:38+00:00",
+   "title_original": "Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "91e2f633cf8d9052"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan May Opt to Save Firepower Despite Yen Slide — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201009743:0-japan-may-opt-to-save-firepower-despite-yen-slide-market-talk/",
+   "published_utc": "2026-12-02T00:21:00+00:00",
+   "title_original": "Japan May Opt to Save Firepower Despite Yen Slide — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ae1c3f17badd706f"
+  },
   {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
@@ -10041,7 +10075,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10053,7 +10087,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -11661,6 +11695,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12916,23 +12967,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51830,41 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "26700c72fa3bb454"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Asian FX mixed as yen pares gains, Aussie hits 18-week low ahead of U.S. payrolls By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjk2QlJaSUJleGpYaloyVWQycGVTRERxSzJUVHQwTDRUelYxanYwMVR0QjUwcHZmeEY1Vnl5Q3dhdllFNTY0cTMwbHItbXFfb2dBbTM0NnhWTFhFcktld1QwQkN5YjZZZDJER1ZJQkNndGhwWUhCbWNQQzlTVkVjYmx2VHJTNzk4TWY2ZWYtWTZWdWhZN3pzZ3VUTXJ3ZnNIMWxjWDdsaE85dmNyRW9YR1Y0ZEpIYnZsMV9CS3N5X2hoZkVY?oc=5",
-   "published_utc": "2026-11-06T08:04:20+00:00",
-   "title_original": "Asian FX mixed as yen pares gains, Aussie hits 18-week low ahead of U.S. payrolls By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3c584c134ba2d040"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "BOJ to hike in December, seek terminal rate of 2%, says ex-central bank top economist By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzlPOTFaV29PYzhid1JPTHVtQ090ejVMUHVhNVVxalljcG1wZGVpcHQ0ZG0tX3hrbHp3M1JxMkY0Sk54eUFWRDkzeXhaQVNfeUw4d01CaFEzYVJmSGVVSm9DNDRqbVNrMzFtTGk2UG56eHE3TFJVQTlXVXRhSEhGWjRIdDZBaUs3YUR0SmhFbEFwaWYwT3pmaGgxaWs5WlVzRDdrT2haNmY3LVVmYk9uTTU5UU1ub3dmTThaQkNuVXRBRzhsdE1NSE5rNll5QQ?oc=5",
-   "published_utc": "2026-11-06T08:01:03+00:00",
-   "title_original": "BOJ to hike in December, seek terminal rate of 2%, says ex-central bank top economist By Reuters",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4f8457da776698bd"
   },
   {
    "source_id": "manual_ia",

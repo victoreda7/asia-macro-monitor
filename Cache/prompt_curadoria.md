@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T00:22:43.141039+00:00
+Última coleta: 2026-12-02T00:33:15.930348+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          986
+  🇯🇵 Japão          985
   🇨🇳 China          946
-  🇹🇼 Taiwan         330
+  🇹🇼 Taiwan         331
   🇰🇷 Coreia do Sul  738
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production
+  - [japan] Japan May Opt to Save Firepower Despite Yen Slide — Market Talk
   - [korea] (3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] Consumer price inflation rate 2.7% in November, lowest level in 7 months due to decline in vegetables, etc. = 
   - [japan] Average Contract Interest Rates on Loans and Discounts (Oct.)
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister
   - [china] The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation
   - [korea] President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative i
-  - [japan] France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister
-  - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T00:22:43+00:00",
+      "published_utc": "2026-12-02T00:33:16+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
