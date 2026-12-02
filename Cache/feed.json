@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T17:32:44.685530+00:00",
- "collected_at_utc": "2026-12-02T17:32:44.685530+00:00",
+ "generated_at_utc": "2026-12-02T17:42:43.208109+00:00",
+ "collected_at_utc": "2026-12-02T17:42:43.208109+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 972,
-  "china": 949,
+  "japan": 971,
+  "china": 950,
   "taiwan": 326,
   "korea": 753
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-02T17:26:19+00:00"
+   "newest": "2026-12-02T17:33:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:14:27+00:00"
+   "newest": "2026-12-02T14:32:17+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 25,
+   "count": 29,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:33:42+00:00"
+   "newest": "2026-12-02T16:42:05+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T17:31:20+00:00"
+   "newest": "2026-12-02T17:41:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T16:10:19+00:00"
+   "newest": "2026-12-02T13:07:03+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:30:21+00:00"
+   "newest": "2026-12-02T03:06:11+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Crude Imports Return to Prewar Levels in November, Data Shows",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202005965_20261202005965:0-china-s-crude-imports-return-to-prewar-levels-in-november-data-shows/",
+   "published_utc": "2026-12-02T17:37:00+00:00",
+   "title_original": "China's Crude Imports Return to Prewar Levels in November, Data Shows",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9c42b00f6192d636"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -635,6 +652,23 @@
    "id": "d4563a3097169e3a"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "Nvidia shares fall in pre-market after Jensen Huang admits diverting chips to China",
+   "url": "https://www.tradingview.com/news/invezz:5d5ba638cbc81:0/",
+   "published_utc": "2026-12-02T13:33:14+00:00",
+   "title_original": "Ações da Nvidia caem no pré-mercado após Jensen Huang admitir desvio de chips para a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "df34f9f5c16b1c2a"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "North Korean leader Kim visits China - Ask experts about the possibility of a US-North Korea summit meeting",
@@ -769,6 +803,23 @@
    "live_wire": true,
    "manual": false,
    "id": "67770179e7e0b025"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "DOJ subpoenas Nvidia as investigation into chip diversion to China intensifies",
+   "url": "https://www.tradingview.com/news/invezz:be96c34a5bc81:0/",
+   "published_utc": "2026-12-02T11:08:24+00:00",
+   "title_original": "DOJ intima Nvidia enquanto investigação por desvio de chips à China se intensifica",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "133cbb887209360e"
   },
   {
    "source_id": "tradingview_live",
@@ -1257,40 +1308,6 @@
    "id": "241567bb96ed8d04"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Acconeer Receives Order From Chinese Xinyuan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC9JRRD4:0-acconeer-receives-order-from-chinese-xinyuan/",
-   "published_utc": "2026-12-02T07:45:22+00:00",
-   "title_original": "Acconeer Receives Order From Chinese Xinyuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0af65072f3e75d38"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "MFN by Modular Finance",
-   "title_en": "Acconeer receives USD 390,000 order from Chinese Xinyuan",
-   "url": "https://www.tradingview.com/news/modular_finance:8228c0538fe19:0-acconeer-receives-usd-390-000-order-from-chinese-xinyuan/",
-   "published_utc": "2026-12-02T07:45:00+00:00",
-   "title_original": "Acconeer receives USD 390,000 order from Chinese Xinyuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "109fcdeea08ea2ce"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank",
@@ -1306,23 +1323,6 @@
    "live_wire": false,
    "manual": false,
    "id": "36446cfc2a196ede"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan futures rebound to two-week high as oil jumps, yen weakens",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D08C:0-japan-futures-rebound-to-two-week-high-as-oil-jumps-yen-weakens/",
-   "published_utc": "2026-12-02T07:20:00+00:00",
-   "title_original": "Japan futures rebound to two-week high as oil jumps, yen weakens",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0cb4af3fd0e42555"
   },
   {
    "source_id": "gn_jp_investing",
@@ -1835,10 +1835,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网财经",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -1849,7 +1849,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "208c2129ab813ae2"
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -3282,8 +3282,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3297,7 +3297,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -7195,24 +7195,6 @@
    "id": "6fad6a50bcd173a0"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经_金融信息服务商",
-   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZNRUFOendUUFJiU09BOWR6d0hGT3VwQXN4QjBtSEYzLTFFQmFtU1pqMkU3Y1RYbFpRc0J0Y3lwTF9iQm9lcXFoSDV6ekdJWWxIY0E5ZUFNcDhMcUk0Y2pIZjZPUEFYU1Z3dU9ISmhMN2NzbkZqV2I3a2ZyelVOR0xVa2FFUQ?oc=5",
-   "published_utc": "2026-11-30T04:07:30+00:00",
-   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b826726eee6deaf"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Samsung foundry could land Amazon, Google server CPU orders",
@@ -7228,6 +7210,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f89401e5aac01457"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CU010anRrY05qOVVlTGJiVTFWeFM3NEFRRWNoTXZtMDlJX2NRVXNVTFIxNUR6QndfMWNUQTJYU0dvZHU4Q3ZpS3JvYlZHMjVPUWozb2Nic1RsQ1FJd3RSel9vWkFLMVByT09ER0tMTE9VVTJHbWR1RzRsaXVjUWM?oc=5",
+   "published_utc": "2026-11-30T03:52:50+00:00",
+   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "de52c5dd4229fa7d"
   },
   {
    "source_id": "mof_jp",
@@ -12188,7 +12188,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -12200,7 +12200,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",

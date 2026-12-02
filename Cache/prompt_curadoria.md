@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T17:32:44.685530+00:00
+Última coleta: 2026-12-02T17:42:43.208109+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          972
-  🇨🇳 China          949
+  🇯🇵 Japão          971
+  🇨🇳 China          950
   🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Crude Imports Return to Prewar Levels in November, Data Shows
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
@@ -34,6 +35,7 @@ Total: 3000 manchetes
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
   - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
   - [taiwan] AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy
+  - [china] Nvidia shares fall in pre-market after Jensen Huang admits diverting chips to China
   - [japan] North Korean leader Kim visits China - Ask experts about the possibility of a US-North Korea summit meeting
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com
   - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
@@ -42,6 +44,7 @@ Total: 3000 manchetes
   - [japan] Yen intervention could be a bit further off
   - [japan] Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores
   - [japan] Yen Falls Amid Risk-on Mood
+  - [china] DOJ subpoenas Nvidia as investigation into chip diversion to China intensifies
   - [china] Lawmakers set to grill Nvidia general counsel on chip smuggling to China
   - [japan] On Yen-tervention Watch Again — WSJ
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
-  - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
-  - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
-  - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T17:32:44+00:00",
+      "published_utc": "2026-12-02T17:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
