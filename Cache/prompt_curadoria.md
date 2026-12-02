@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T07:42:44.528244+00:00
+Última coleta: 2026-12-02T07:52:43.932422+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          944
+  🇯🇵 Japão          976
+  🇨🇳 China          946
   🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  757
+  🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
+  - [china] Acconeer Receives Order From Chinese Xinyuan
+  - [china] Acconeer receives USD 390,000 order from Chinese Xinyuan
   - [japan] Japan futures rebound to two-week high as oil jumps, yen weakens
   - [japan] Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves
   - [korea] BOK Estimated South Korea's Potential Growth Rate at 2.3% a Year in 2021-2025
@@ -27,7 +30,6 @@ Total: 3000 manchetes
   - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com
   - [korea] Prices rise 60% in North Korea, Bank of Korea
-  - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
   - [china] Sunac China registers computing-power unit as developers eye AI infrastructure
   - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
   - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
   - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
   - [china] The central bank launched a 706 billion yuan overnight reverse repurchase operation with an interest rate of 1
-  - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
-  - [china] Jensen Huang Says Nvidia AI Chips Were Diverted to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T07:42:44+00:00",
+      "published_utc": "2026-12-02T07:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

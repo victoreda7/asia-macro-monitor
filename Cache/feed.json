@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-02T07:42:44.528244+00:00",
- "collected_at_utc": "2026-12-02T07:42:44.528244+00:00",
+ "generated_at_utc": "2026-12-02T07:52:43.932422+00:00",
+ "collected_at_utc": "2026-12-02T07:52:43.932422+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 977,
-  "china": 944,
+  "japan": 976,
+  "china": 946,
   "taiwan": 322,
-  "korea": 757
+  "korea": 756
  },
  "elapsed_s": 28.5,
  "sources": [
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T07:40:17+00:00"
+   "newest": "2026-12-02T07:45:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:56:15+00:00"
+   "newest": "2026-12-02T06:57:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-02T07:10:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T16:22:45+09:00"
+   "newest": "2026-12-02T16:47:19+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 18,
    "error": "",
-   "newest": "2026-12-02T04:07:00+00:00"
+   "newest": "2026-12-02T03:22:48+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T07:31:56+00:00"
+   "newest": "2026-12-02T07:51:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:42:04+00:00"
+   "newest": "2026-12-02T07:46:05+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:10:54+00:00"
+   "newest": "2026-12-02T07:21:37+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,64 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Korea reports",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5aUpWd2pSREJiU2RMSzUwaGw4U0poQ2ZEblZpZEpfbl9BZHZQcDM4aGRvdXhiTTA4M1g5d19JQzNjVXVlT2ViNVFtVFZhWmEz?oc=5",
+   "published_utc": "2026-12-02T07:46:05+00:00",
+   "title_original": "北朝鮮で物価60％上昇 通貨は大幅安 賃金20倍が影響か 韓国銀行が報告",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "35013e29538aa372"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Acconeer Receives Order From Chinese Xinyuan",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC9JRRD4:0-acconeer-receives-order-from-chinese-xinyuan/",
+   "published_utc": "2026-12-02T07:45:22+00:00",
+   "title_original": "Acconeer Receives Order From Chinese Xinyuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0af65072f3e75d38"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "MFN by Modular Finance",
+   "title_en": "Acconeer receives USD 390,000 order from Chinese Xinyuan",
+   "url": "https://www.tradingview.com/news/modular_finance:8228c0538fe19:0-acconeer-receives-usd-390-000-order-from-chinese-xinyuan/",
+   "published_utc": "2026-12-02T07:45:00+00:00",
+   "title_original": "Acconeer receives USD 390,000 order from Chinese Xinyuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "109fcdeea08ea2ce"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -520,25 +573,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8118815ed73469ea"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Korea reports",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5aUpWd2pSREJiU2RMSzUwaGw4U0poQ2ZEblZpZEpfbl9BZHZQcDM4aGRvdXhiTTA4M1g5d19JQzNjVXVlT2ViNVFtVFZhWmEz?oc=5",
-   "published_utc": "2026-12-02T06:42:04+00:00",
-   "title_original": "北朝鮮で物価60％上昇 通貨は大幅安 賃金20倍が影響か 韓国銀行が報告",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "35013e29538aa372"
   },
   {
    "source_id": "investing_live",
@@ -1752,41 +1786,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ea5224afbbd5872e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan ready to take decisive action on forex, finance minister says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D02E:0-japan-ready-to-take-decisive-action-on-forex-finance-minister-says/",
-   "published_utc": "2026-12-02T00:46:53+00:00",
-   "title_original": "Japan ready to take decisive action on forex, finance minister says",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "649e4923a40a27ff"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea's Wider Current Account Surplus Supports Won — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201009811:0-south-korea-s-wider-current-account-surplus-supports-won-market-talk/",
-   "published_utc": "2026-12-02T00:46:00+00:00",
-   "title_original": "South Korea's Wider Current Account Surplus Supports Won — Market Talk",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e479bf523d023baf"
   },
   {
    "source_id": "investing_live",
@@ -9717,7 +9716,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "新浪财经",
    "title_en": "The central bank takes action, and 794 billion yuan of overnight reverse repos are coming",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1RWMxYXBMLWZDNlotc3BkM3VaT0dEN1AzaFpzSUFTNW04NTZ6OVdfWmQwZmp6ODRYOGptVEg5SnhkMXVBd2RMQktvYlYweGdpbHljaVhGOXFuZmlBTUV2X3pCYm1ld25JeTFHMjdnV1pISjlfQ2tkMDc3M3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XMFBHMHU0NDc0SVNENDBaWkVQS2FSQm5ZTldFdHpyOWpJenlzT2tzc29DUHRkSVRFdHJhZUp0SzMxZmVNRGtfQ0NHY1huTXEtYXQxME9meldkT2Nya0pSUWpUY1NBR0xFU3ZPeG5n?oc=5",
    "published_utc": "2026-11-27T10:04:49+00:00",
    "title_original": "央行出手，7940亿元隔夜逆回购来了",
    "region": "china",
@@ -9729,7 +9728,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "df96d743d41531e1"
+   "id": "015db792edfc56b6"
   },
   {
    "source_id": "tradingview_live",
@@ -13210,6 +13209,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14147,24 +14163,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ee8bd4e887a8c924"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국경제",
-   "title_en": "[Photo] Bank of Korea governor holding press conference on monetary policy direction",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeENFV0hXeXFGLWhHekJxRGwzZ2RWMGE4RUpVRm1TaGxsMGs4MjZKX0J3XzJ1S1ByUXFQcld5UG1URHR0U0tnVTZjY1RCMWh4a3pJeUFqR05VZw?oc=5",
-   "published_utc": "2026-11-26T03:47:40+00:00",
-   "title_original": "[포토] 통화정책방향 기자간담회 하는 한국은행 총재",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d8f4551b153d4e9"
   },
   {
    "source_id": "gn_asia_bloomberg",
