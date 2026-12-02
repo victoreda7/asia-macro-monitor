@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T14:42:52.415615+00:00
+Última coleta: 2026-12-02T14:52:42.757460+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
-  🇨🇳 China          948
+  🇨🇳 China          947
   🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  755
+  🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [korea] Uber adds Motional's driverless Hyundai robotaxis in Las Vegas
   - [korea] South Korea takes measures to counter the flood of Chinese EVs
   - [china] Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant
   - [japan] Collateral Accepted by the Bank of Japan (End of Nov.)
   - [japan] Japanese Government Bonds Held by the Bank of Japan
-  - [japan] Key Points of the 101st Meeting of JGB Investors
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T14:42:52+00:00",
+      "published_utc": "2026-12-02T14:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
