@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T08:42:42.684239+00:00
+Última coleta: 2026-12-02T08:52:44.453210+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] China stocks consolidate, tech shares outperform on chipmaker gains
   - [japan] Japanese Yen's Slide Raises Intervention Risk — Market Talk
   - [taiwan] Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn
+  - [korea] South Korean Won-Yen Rate Hits 19-Year Low for Second Day
   - [korea] Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant
   - [japan] Collateral Accepted by the Bank of Japan (End of Nov.)
   - [japan] Japanese Government Bonds Held by the Bank of Japan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
   - [korea] Dividend outflows pose fresh test for Korean won
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
-  - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T08:42:42+00:00",
+      "published_utc": "2026-12-02T08:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
