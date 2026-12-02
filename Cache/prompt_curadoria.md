@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T23:32:41.581427+00:00
+Última coleta: 2026-12-02T23:42:52.998554+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -20,8 +20,8 @@ Total: 3000 manchetes
   - [china] Nissan Chemical to make materials in China for local chip production
   - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
   - [japan] Bank of Japan likely to raise interest rate further to 1.5%
-  - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
+  - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T23:32:41+00:00",
+      "published_utc": "2026-12-02T23:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
