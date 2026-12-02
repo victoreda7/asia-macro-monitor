@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T12:42:43.679997+00:00",
- "collected_at_utc": "2026-12-02T12:42:43.679997+00:00",
+ "generated_at_utc": "2026-12-02T12:52:42.132497+00:00",
+ "collected_at_utc": "2026-12-02T12:52:42.132497+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 323,
   "korea": 756
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -67,15 +67,15 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T19:09:04+08:00"
+   "newest": "2026-12-02T20:15:08+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T12:38:03+00:00"
+   "newest": "2026-12-02T12:42:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T12:24:22+00:00"
+   "newest": "2026-12-02T12:37:27+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T11:00:43+00:00"
+   "newest": "2026-12-02T12:37:45+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:10:00+00:00"
+   "newest": "2026-12-01T08:15:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T12:42:19+00:00"
+   "newest": "2026-12-02T12:51:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-02T12:07:53+00:00"
+   "newest": "2026-12-02T12:48:58+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -347,26 +347,9 @@
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
-   "title_en": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0K5:0-dollar-firm-on-fed-hike-bets-yen-at-161-puts-japan-intervention-in-focus/",
-   "published_utc": "2026-12-02T12:32:44+00:00",
-   "title_original": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "42328715c79267ba"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
    "title_en": "Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0GX:0/",
-   "published_utc": "2026-12-02T12:31:01+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0SC:0/",
+   "published_utc": "2026-12-02T12:46:52+00:00",
    "title_original": "Vendas de veículos elétricos da Tesla fabricados na China caem 1,1% em novembro na comparação anual",
    "region": "china",
    "topics": [
@@ -376,7 +359,41 @@
    "translated": true,
    "live_wire": true,
    "manual": false,
-   "id": "26d4a81826f34c29"
+   "id": "cfb404fba22a76c3"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
+   "url": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
+   "published_utc": "2026-12-02T12:37:45+00:00",
+   "title_original": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0a6099bba4eea645"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
+   "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+   "published_utc": "2026-12-02T12:37:10+00:00",
+   "title_original": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "90591df61fb3fd66"
   },
   {
    "source_id": "tradingview_live",
@@ -588,9 +605,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQWpkN05FQkZlbGpWMGlBN0hkR2NVemZDZlcwa0o5eXVkWTVQd3loZFdDRV9vQ05DTHkxeHRYSURhWXZnTG45a3pZVkk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWFleWk4QUFxQUNIRlJJcmRkRTFCazJKcEZ1TndvUEVjMlBYOG5Ddm9tRXlEeFFMYng1aUcza0VVbnBRLWU3QWZiLUpLUjBaMlJWU0JSaFVSdk5PUGJBenBERjF3WnFiQ1BNRkVnOU1NY3duMFphLVdqMlBORHNiOHNVYXpnSUNk?oc=5",
    "published_utc": "2026-12-02T10:16:43+00:00",
    "title_original": "央行：11月中期借贷便利（MLF）净回笼2000亿元",
    "region": "china",
@@ -602,7 +619,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "dfc52a40d4db77a9"
+   "id": "5a849c45634747bd"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -898,25 +915,6 @@
    "id": "241567bb96ed8d04"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Korea reports",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5aUpWd2pSREJiU2RMSzUwaGw4U0poQ2ZEblZpZEpfbl9BZHZQcDM4aGRvdXhiTTA4M1g5d19JQzNjVXVlT2ViNVFtVFZhWmEz?oc=5",
-   "published_utc": "2026-12-02T07:46:05+00:00",
-   "title_original": "北朝鮮で物価60％上昇 通貨は大幅安 賃金20倍が影響か 韓国銀行が報告",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "35013e29538aa372"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Acconeer Receives Order From Chinese Xinyuan",
@@ -1074,23 +1072,6 @@
    "id": "dc333d1fd456ec4d"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar holds near 21-month high, yen faces rising intervention risk",
-   "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
-   "published_utc": "2026-12-02T07:00:42+00:00",
-   "title_original": "Dollar holds near 21-month high, yen faces rising intervention risk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cab01e97e31259bd"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -1161,6 +1142,25 @@
    "live_wire": false,
    "manual": false,
    "id": "8118815ed73469ea"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Korea reports",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5aUpWd2pSREJiU2RMSzUwaGw4U0poQ2ZEblZpZEpfbl9BZHZQcDM4aGRvdXhiTTA4M1g5d19JQzNjVXVlT2ViNVFtVFZhWmEz?oc=5",
+   "published_utc": "2026-12-02T06:42:04+00:00",
+   "title_original": "北朝鮮で物価60％上昇 通貨は大幅安 賃金20倍が影響か 韓国銀行が報告",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "35013e29538aa372"
   },
   {
    "source_id": "investing_live",
@@ -1855,6 +1855,23 @@
    "live_wire": true,
    "manual": false,
    "id": "24f6a2d165d7ce72"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Dollar holds near 21-month high on Fed bets as yen breaches 160",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
+   "published_utc": "2026-12-02T02:34:00+00:00",
+   "title_original": "Dollar holds near 21-month high on Fed bets as yen breaches 160",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31d7b09aa81d09ba"
   },
   {
    "source_id": "gn_kr_mk",
@@ -3098,8 +3115,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3113,7 +3130,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51856,23 +51873,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6b1d4370b1a83f2d"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "A major blunder at DoCoMo, where a series of troubles occurred in less than a month... Just when the president was enthusiastic about increasing capital investment, there was a communication failure that lasted 14 hours | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963979?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-08T20:45:00+00:00",
-   "title_original": "ドコモ《1カ月足らずで\"トラブル連発\"》の大失態…社長が設備投資増額を意気込んだ矢先の｢14時間続いた通信障害｣ | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4297c687183c89fb"
   },
   {
    "source_id": "manual_ia",

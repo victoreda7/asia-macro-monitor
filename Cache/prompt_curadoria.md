@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T12:42:43.679997+00:00
+Última coleta: 2026-12-02T12:52:42.132497+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -17,8 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus
   - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
+  - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger
+  - [japan] Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus
   - [korea] Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026
   - [japan] Yen intervention could be a bit further off
   - [japan] Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores
@@ -49,7 +50,6 @@ Total: 3000 manchetes
   - [japan] Key Points of the 101st Meeting of JGB Investors
   - [china] NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probe
   - [taiwan] Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial
-  - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
   - [china] Acconeer Receives Order From Chinese Xinyuan
   - [china] Acconeer receives USD 390,000 order from Chinese Xinyuan
   - [korea] Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T12:42:43+00:00",
+      "published_utc": "2026-12-02T12:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
