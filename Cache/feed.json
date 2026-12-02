@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T10:33:02.103766+00:00",
- "collected_at_utc": "2026-12-02T10:33:02.103766+00:00",
+ "generated_at_utc": "2026-12-02T10:42:42.973197+00:00",
+ "collected_at_utc": "2026-12-02T10:42:42.973197+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 973,
+  "japan": 972,
   "china": 949,
-  "taiwan": 323,
+  "taiwan": 324,
   "korea": 755
  },
- "elapsed_s": 48.4,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:18:00+00:00"
+   "newest": "2026-12-02T10:35:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:57:52+00:00"
+   "newest": "2026-12-02T10:11:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T17:07:54+08:00"
+   "newest": "2026-12-02T18:16:57+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T10:24:10+00:00"
+   "newest": "2026-12-02T10:29:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T19:26:37+09:00"
+   "newest": "2026-12-02T19:36:23+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T18:45:38+09:00"
+   "newest": "2026-12-02T19:38:39+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T08:30:08+00:00"
+   "newest": "2026-12-02T10:31:53+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:30:21+00:00"
+   "newest": "2026-12-02T03:06:11+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:41:56+00:00"
+   "newest": "2026-12-02T08:46:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to save money?",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
+   "published_utc": "2026-12-02T10:38:39+00:00",
+   "title_original": "今年の一皿は「背徳グルメ」 物価高・節約志向の反動が背景か",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0f91ceea0e814961"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -398,6 +415,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0d52a2703092bfa0"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "ANZCham urges closer energy, supply chain cooperation with Taiwan",
+   "url": "https://focustaiwan.tw/business/202612020019",
+   "published_utc": "2026-12-02T10:16:57+00:00",
+   "title_original": "ANZCham urges closer energy, supply chain cooperation with Taiwan",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "41652d91ee12c4f4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -472,23 +506,6 @@
    "id": "486d472d3b809c66"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to save money?",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
-   "published_utc": "2026-12-02T09:27:13+00:00",
-   "title_original": "今年の一皿は「背徳グルメ」 物価高・節約志向の反動が背景か",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f91ceea0e814961"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
@@ -521,6 +538,23 @@
    "live_wire": true,
    "manual": false,
    "id": "999f7552d2db98f6"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wWXoxcmpSSUFjenJhOWNBVll3a0VYcXdUbEphVGtaUVFqU0xJT1RGRkdvb3k0SVdvSjZoVmxONHl6dDBiUEhMcDdqX0pmU1N2MFE?oc=5",
+   "published_utc": "2026-12-02T08:44:25+00:00",
+   "title_original": "South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "35d99c068f9d94f7"
   },
   {
    "source_id": "tradingview_live",
@@ -1685,6 +1719,23 @@
    "live_wire": false,
    "manual": false,
    "id": "112b69d34c7e0fc7"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Dollar holds near 21-month high, yen faces rising intervention risk By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3dFYU1QRkZHczRvNnFsbjhPLUpkc1hyWGgtYTVVYlkwT1lucXlRNW1pUDg1VENMODgzeE1fN0FvT21KcVNic1FvQS1BbUxvY3N1NW92c3ZFa21kMWxHUXA0VHg0ci1venRoamJTb0d5emxZaUdySV9Ea2I5cmV3UmUtRExmdW1KZ3dQOFZMU0tOSXFrVjRwVEktVE8wS0gtR1RibV9sRmhReWYtY2theWFXczhBV3Vz?oc=5",
+   "published_utc": "2026-12-02T02:39:40+00:00",
+   "title_original": "Dollar holds near 21-month high, yen faces rising intervention risk By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5c8dc9f94632a59e"
   },
   {
    "source_id": "investing_live",
@@ -13437,6 +13488,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14408,24 +14476,6 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴데일리 경제",
-   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
-   "published_utc": "2026-11-26T03:25:00+00:00",
-   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "30e5bf209af03965"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51824,57 +51874,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c9afbd4d9cf7620e"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "아주경제",
-   "title_en": "With the stock market plummeting, the calculation of the Bank of Korea's interest rate hike is complicated... Additional burden of austerity",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91YmpPRmRyMGdWX3BtTllIMUJiejlzZ3NkZzEzX3dkRUIxSENkZ2N2UWdiWEpmNXljd29iUlpCUkRkcWkyNVM4b2dQcEVGU1RSOUs2WGFwUXdwQdIBWEFVX3lxTE5zSmtWaTBIelZvTDh5VnlkcTJGZTBiMXVaTlZXS0U1eFpMbDJBdmpLV3VsQ01FbFY1cHhoYm5xMG00Z09EZ0xYWW1BMFFJbXR4MkFzUDhWUlI?oc=5",
-   "published_utc": "2026-11-08T06:54:34+00:00",
-   "title_original": "증시 급락에 한은 금리 인상 셈법 복잡…추가 긴축 부담 가중",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74539beea0d6987f"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Piles of old rice in the warehouse, sold at a loss",
-   "url": "https://news.yahoo.co.jp/pickup/6601793?source=rss",
-   "published_utc": "2026-11-08T06:42:20+00:00",
-   "title_original": "倉庫には古米の山 赤字覚悟で販売",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5cd53c58552cf26"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Are prices in the area you live higher than the national average? Only nine prefectures have a higher rate, and Tokyo has a rate of 93.7 for utilities and water [published in September 2026]",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSMXh1TDd4bFVJWEdoUG5VODdwWld5aGpvQUxxOExPWjRDRG1LZkJIZ3R1WWRQYXVueGY3UVNZU2c5Q0hJTS0tV1VQQ1ZqMzMzcF8xaTgzMkRvNTBWWW1BZFBBVllaNGgtXzVObHpRTWZwT3R1eHVURnRtZ3dram8?oc=5",
-   "published_utc": "2026-11-08T06:25:50+00:00",
-   "title_original": "自分が住んでいる地域の物価は全国平均より高い？ 上回るのは9都道府県だけ、東京都も光熱・水道は93.7【2026年9月公表】",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "122bf16cc929319d"
   },
   {
    "source_id": "manual_ia",

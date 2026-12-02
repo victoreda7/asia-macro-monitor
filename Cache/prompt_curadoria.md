@@ -7,26 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T10:33:02.103766+00:00
+Última coleta: 2026-12-02T10:42:42.973197+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
+  🇯🇵 Japão          972
   🇨🇳 China          949
-  🇹🇼 Taiwan         323
+  🇹🇼 Taiwan         324
   🇰🇷 Coreia do Sul  755
 
 ## O que já está no feed (não repita)
 
+  - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
   - [japan] Yen Falls Against Majors
   - [china] China's central bank buys net 150 billion yuan of sovereign bonds in November
   - [china] Central Bank: Net investment in open market government bond sales in November was 150 billion yuan
+  - [taiwan] ANZCham urges closer energy, supply chain cooperation with Taiwan
   - [china] Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
-  - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
   - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
+  - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
   - [china] China stocks consolidate, tech shares outperform on chipmaker gains
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Prices rise 60% in North Korea, Bank of Korea
   - [china] Sunac China registers computing-power unit as developers eye AI infrastructure
   - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
-  - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
-  - [china] China hits back at US ‘risk’ warning as trade truce deadline looms
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T10:33:02+00:00",
+      "published_utc": "2026-12-02T10:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
