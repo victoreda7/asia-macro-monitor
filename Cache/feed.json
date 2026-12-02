@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T08:22:42.587419+00:00",
- "collected_at_utc": "2026-12-02T08:22:42.587419+00:00",
+ "generated_at_utc": "2026-12-02T08:32:45.909273+00:00",
+ "collected_at_utc": "2026-12-02T08:32:45.909273+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 975,
-  "china": 945,
+  "japan": 974,
+  "china": 946,
   "taiwan": 324,
   "korea": 756
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T08:12:40+00:00"
+   "newest": "2026-12-02T08:25:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T07:00:42+00:00"
+   "newest": "2026-12-02T08:18:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:24:42+00:00"
+   "newest": "2026-12-02T07:33:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:44:56+00:00"
+   "newest": "2026-12-02T05:49:12+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T16:58:49+09:00"
+   "newest": "2026-12-02T17:28:54+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T06:05:51+00:00"
+   "newest": "2026-12-02T08:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T08:21:25+00:00"
+   "newest": "2026-12-02T08:31:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:21:37+00:00"
+   "newest": "2026-12-02T07:10:54+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China stocks consolidate, tech shares outperform on chipmaker gains",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D09D:0-china-stocks-consolidate-tech-shares-outperform-on-chipmaker-gains/",
+   "published_utc": "2026-12-02T08:26:19+00:00",
+   "title_original": "China stocks consolidate, tech shares outperform on chipmaker gains",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d7860904ab7c143e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1684,23 +1701,6 @@
    "id": "162adec3fb9d5f31"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201009981:0-mid-160s-seen-as-tokyo-s-red-line-for-yen-market-talk/",
-   "published_utc": "2026-12-02T01:56:00+00:00",
-   "title_original": "Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "318986a23eb31833"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Jin Air carries free Starlink Wi-Fi into budget travel",
@@ -1861,7 +1861,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFpKN1dGWVFkTHRiRG9icWJEWjU4X2I0c0k4ZUVXcTl0Qm01RUtJN1gzZHFGOWNoNmFDLUZ0clJVa0U3cFhHSUFPNjdmMGl2akJ5SU1fSklhNm84MUxXc2JKQlppZVNQVzJ5Y21aX1ZJYmd3anNWR0h4aGk5V0l4NEI3cjZmeDE3eWtLV193Z0RXMmN3SDluYUMtN3pyQUYxQ2xfVklmR1pfY2ZlLW1XVXBGRFY?oc=5",
-   "published_utc": "2026-12-02T00:58:57+00:00",
+   "published_utc": "2026-12-02T00:58:00+00:00",
    "title_original": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
    "region": "japan",
    "topics": [
@@ -9819,7 +9819,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "新浪财经",
    "title_en": "The central bank takes action, and 794 billion yuan of overnight reverse repos are coming",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XMFBHMHU0NDc0SVNENDBaWkVQS2FSQm5ZTldFdHpyOWpJenlzT2tzc29DUHRkSVRFdHJhZUp0SzMxZmVNRGtfQ0NHY1huTXEtYXQxME9meldkT2Nya0pSUWpUY1NBR0xFU3ZPeG5n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1RWMxYXBMLWZDNlotc3BkM3VaT0dEN1AzaFpzSUFTNW04NTZ6OVdfWmQwZmp6ODRYOGptVEg5SnhkMXVBd2RMQktvYlYweGdpbHljaVhGOXFuZmlBTUV2X3pCYm1ld25JeTFHMjdnV1pISjlfQ2tkMDc3M3c?oc=5",
    "published_utc": "2026-11-27T10:04:49+00:00",
    "title_original": "央行出手，7940亿元隔夜逆回购来了",
    "region": "china",
@@ -9831,7 +9831,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "015db792edfc56b6"
+   "id": "df96d743d41531e1"
   },
   {
    "source_id": "tradingview_live",
@@ -11675,7 +11675,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11687,7 +11687,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",

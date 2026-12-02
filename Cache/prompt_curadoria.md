@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T08:22:42.587419+00:00
+Última coleta: 2026-12-02T08:32:45.909273+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          945
+  🇯🇵 Japão          974
+  🇨🇳 China          946
   🇹🇼 Taiwan         324
   🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [china] China stocks consolidate, tech shares outperform on chipmaker gains
   - [japan] Japanese Yen's Slide Raises Intervention Risk — Market Talk
   - [taiwan] Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn
   - [korea] Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
   - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
-  - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T08:22:42+00:00",
+      "published_utc": "2026-12-02T08:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
