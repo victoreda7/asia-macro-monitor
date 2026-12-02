@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T04:52:47.216174+00:00
+Última coleta: 2026-12-02T05:03:45.794756+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          944
+  🇯🇵 Japão          981
+  🇨🇳 China          945
   🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  748
 
 ## O que já está no feed (não repita)
 
+  - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
+  - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
   - [japan] Japan weighs 3% of GDP for defense and security
   - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
   - [taiwan] Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the 
@@ -35,6 +37,7 @@ Total: 3000 manchetes
   - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
+  - [korea] Woori Bank raises deposit and savings interest rates by up to 0.25%p... Reflection of base interest rate incre
   - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Rival parties reach agreement on W825tr budget for 2027
   - [japan] Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk
   - [korea] Jin Air carries free Starlink Wi-Fi into budget travel
-  - [japan] Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk
-  - [china] CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7079 WEDS VS 6.7069
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T04:52:47+00:00",
+      "published_utc": "2026-12-02T05:03:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

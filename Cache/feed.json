@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T04:52:47.216174+00:00",
- "collected_at_utc": "2026-12-02T04:52:47.216174+00:00",
+ "generated_at_utc": "2026-12-02T05:03:45.794756+00:00",
+ "collected_at_utc": "2026-12-02T05:03:45.794756+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 982,
-  "china": 944,
+  "japan": 981,
+  "china": 945,
   "taiwan": 326,
   "korea": 748
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 91.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 53,
    "error": "",
-   "newest": "2026-12-02T11:44:20+08:00"
+   "newest": "2026-12-02T12:06:25+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T04:45:44+00:00"
+   "newest": "2026-12-02T05:01:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T04:47:59+00:00"
+   "newest": "2026-12-02T04:55:44+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-02T03:18:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 19,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T02:53:00+00:00"
+   "newest": "2026-12-01T23:34:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T04:52:04+00:00"
+   "newest": "2026-12-02T05:01:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+   "url": "https://www.investing.com/news/stock-market-news/tencent-alibaba-bytedance-shift-nvidia-budgets-to-chinese-chips-reuters-report-5060340",
+   "published_utc": "2026-12-02T04:54:02+00:00",
+   "title_original": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "11769152f3fb0112"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -361,6 +379,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f8a04665129ba503"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338",
+   "published_utc": "2026-12-02T04:51:19+00:00",
+   "title_original": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8df1c7757f1607e0"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -655,6 +691,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8048ffb735b9c5e0"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "이코노미톡뉴스",
+   "title_en": "Woori Bank raises deposit and savings interest rates by up to 0.25%p... Reflection of base interest rate increase",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HRHk0N196N09nU3plV1htTjd2X2MyRkpQVkgyMWlYNFNNMEJrQUdxTGh0WXZDMExzUktQcnluTi1mQVFld2pPSEM3NXZFMHVkRjRtMThYTU12RS0zV015YnVEeEMwRms3eUJBV25B?oc=5",
+   "published_utc": "2026-12-02T03:03:46+00:00",
+   "title_original": "우리은행, 예·적금 금리 최대 0.25%p 올린다…기준금리 인상 반영",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5ef86ec6642786e1"
   },
   {
    "source_id": "tradingview_live",
@@ -12684,6 +12737,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -13621,24 +13691,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ee8bd4e887a8c924"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국경제",
-   "title_en": "[Photo] Bank of Korea governor holding press conference on monetary policy direction",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeENFV0hXeXFGLWhHekJxRGwzZ2RWMGE4RUpVRm1TaGxsMGs4MjZKX0J3XzJ1S1ByUXFQcld5UG1URHR0U0tnVTZjY1RCMWh4a3pJeUFqR05VZw?oc=5",
-   "published_utc": "2026-11-26T03:47:40+00:00",
-   "title_original": "[포토] 통화정책방향 기자간담회 하는 한국은행 총재",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d8f4551b153d4e9"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51818,57 +51870,6 @@
    "live_wire": false,
    "manual": false,
    "id": "badbb7133e83a4ee"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Treasury Secretary George Bessent and Vice Premier He discuss the status of the trade war ``truce''",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261107de72007",
-   "published_utc": "2026-11-06T23:46:00+00:00",
-   "title_original": "ベッセント財務長官と何副首相 貿易摩擦“休戦”の状況を協議",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b1ab59ae3f4dab8f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan decides to speed up ETF sales (Hiroyuki Kubota) - Expert",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkdXaHRTdUV1Z2FBMENLeEhyaUgtUHROYzU1RWlyM3lOUldTUXBfcWdGWG11V21RTEZTb1FQTzE3Y2hzNVBYRGdoREM1V01OS2swR0JHdkZZa24xOXlLRHRnZlBjT01tZUNwYlFEbDZZQ3YyZFJrdlR1NmdDVVk5OHRkZk9TdWt1?oc=5",
-   "published_utc": "2026-11-06T22:48:50+00:00",
-   "title_original": "日銀はETFの売却速度を速めることを決定（久保田博幸） - エキスパート",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c0768dc5e928e62"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KB Think",
-   "title_en": "“Confidence in the final interest rate of 3.5% is weakening due to sluggish stock prices.”",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLa1VoXzZfS2I2ZXNPUDl6a1VGU3NrQWZFdklxeEpER0hPdktzLWRZREJyMmFLTFI3bFkwb3d3RERZNGZiUVFBVjBJMGVYNzUwTG9NeUNkekl3amd4NWZuLVNmc1FldU81QmhiMzlCbXJzUQ?oc=5",
-   "published_utc": "2026-11-06T22:25:01+00:00",
-   "title_original": "\"주가 부진으로 최종금리 3.5% 확신 약해져\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa458670a5d2bb80"
   },
   {
    "source_id": "manual_ia",
