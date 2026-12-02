@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T12:32:44.874229+00:00
+Última coleta: 2026-12-02T12:42:43.679997+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          947
+  🇯🇵 Japão          975
+  🇨🇳 China          946
   🇹🇼 Taiwan         323
   🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus
   - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
   - [korea] Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026
   - [japan] Yen intervention could be a bit further off
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves
   - [korea] BOK Estimated South Korea's Potential Growth Rate at 2.3% a Year in 2021-2025
   - [korea] BOK Estimates South Korea's Potential Growth Rate at 2.4% a Year in 2026-2028
-  - [korea] Bank of Korea Raises Estimates of South Korea's Potential Economic Growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T12:32:45+00:00",
+      "published_utc": "2026-12-02T12:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
