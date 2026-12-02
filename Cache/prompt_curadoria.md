@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T01:52:42.506342+00:00
+Última coleta: 2026-12-02T02:02:43.195484+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
+  🇯🇵 Japão          984
   🇨🇳 China          946
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  739
+  🇰🇷 Coreia do Sul  740
 
 ## O que já está no feed (não repita)
 
+  - [korea] Rival parties reach agreement on W825tr budget for 2027
+  - [japan] Mid-160s Seen as Tokyo's Red Line for Yen — Market Talk
   - [korea] Jin Air carries free Starlink Wi-Fi into budget travel
   - [japan] Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
   - [japan] What to Do With the Bank of Japan’s ¥100 Trillion Windfall?
   - [korea] Homeplus’ sole suitor bets on real estate to rescue Korean retailer
-  - [japan] Japan's Shionogi to buy UK antifungal developer for $800mn
-  - [korea] Micron in Focus as South Korean Chip Exports Soar 265% on AI Demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T01:52:42+00:00",
+      "published_utc": "2026-12-02T02:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
