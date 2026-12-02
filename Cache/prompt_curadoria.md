@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T16:22:44.257685+00:00
+Última coleta: 2026-12-02T16:32:45.884570+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -34,7 +34,6 @@ Total: 3000 manchetes
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com
   - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger
-  - [japan] Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus
   - [korea] Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026
   - [japan] Yen intervention could be a bit further off
   - [japan] Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
+  - [china] China stocks consolidate, tech shares outperform on chipmaker gains
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T16:22:44+00:00",
+      "published_utc": "2026-12-02T16:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
