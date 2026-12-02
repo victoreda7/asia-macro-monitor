@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T08:03:43.345745+00:00",
- "collected_at_utc": "2026-12-02T08:03:43.345745+00:00",
+ "generated_at_utc": "2026-12-02T08:12:44.121108+00:00",
+ "collected_at_utc": "2026-12-02T08:12:44.121108+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 975,
-  "china": 946,
-  "taiwan": 323,
+  "china": 945,
+  "taiwan": 324,
   "korea": 756
  },
- "elapsed_s": 89.3,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:36:00+00:00"
+   "newest": "2026-12-02T08:03:02+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T19:36:00+00:00"
+   "newest": "2026-12-02T04:18:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T07:45:17+00:00"
+   "newest": "2026-12-02T07:58:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:57:00+00:00"
+   "newest": "2026-12-02T07:47:40+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:33:00+00:00"
+   "newest": "2026-12-02T07:24:42+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T07:56:07+00:00"
+   "newest": "2026-12-02T08:10:47+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 25,
+   "count": 17,
    "error": "",
-   "newest": "2026-12-02T04:07:00+00:00"
+   "newest": "2026-12-02T03:22:48+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T08:02:41+00:00"
+   "newest": "2026-12-02T08:11:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T01:04:41+00:00"
+   "newest": "2026-12-02T04:05:44+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:46:05+00:00"
+   "newest": "2026-12-02T07:57:39+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-02T06:46:49+00:00"
+   "newest": "2026-12-02T08:08:10+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Quartr",
+   "title_en": "Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn",
+   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4993040:0-fubon-financial-record-9m-subsidiary-growth-and-fvoci-gains-lifted-total-earnings-to-twd-249-98bn/",
+   "published_utc": "2026-12-02T08:11:08+00:00",
+   "title_original": "Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn",
+   "region": "taiwan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "80270da075d62c79"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1683,23 +1701,6 @@
    "id": "50bc8d3d0791b6b0"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS",
-   "url": "https://www.tradingview.com/news/dpa_afx:149f899be0424:0-china-pboc-conducts-cny706-bln-via-o-n-reverse-repo-weds/",
-   "published_utc": "2026-12-02T01:38:28+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ca3df6b9f40f68b7"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "The yen continues to weaken, at the highest level since July 31 of coordinated intervention due to expectations of US interest rate hikes.",
@@ -2560,6 +2561,23 @@
    "id": "7f01284e1e0f86e9"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-12-01T11:48:31+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
@@ -2768,8 +2786,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -2783,7 +2801,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3666,23 +3684,6 @@
    "id": "c52362d3841966f5"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
-   "published_utc": "2026-12-01T04:57:57+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6d67bba34b5c91cf"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
@@ -3838,6 +3839,24 @@
    "live_wire": false,
    "manual": false,
    "id": "941b01d94bae2241"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
+   "published_utc": "2026-12-01T02:41:00+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "88c20f6a173b886f"
   },
   {
    "source_id": "nhk_politics",
@@ -4047,24 +4066,6 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
-   "published_utc": "2026-12-01T01:28:17+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -7230,7 +7231,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYm00Z0NGU3BocFVFQWJ5cVYzN2tWSjF4RUtLd3ZYekMxMS14U2hveVg0Nm1nRVB4cm4wbFdLcllKeXJGQzJDTUU1YWFLb2VuV3E1Q3dUMnpyZ1I3TXowYjJySmlrdzlXV1dwaDhnUVB4S09G?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "2026年11月中国采购经理指数运行情况",
    "region": "china",
@@ -7241,7 +7242,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7ce2715b785063fc"
+   "id": "bc878dad82f35759"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -11657,7 +11658,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11669,7 +11670,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -14267,6 +14268,24 @@
    "id": "db7c5d70ddcc621b"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴데일리 경제",
+   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
+   "published_utc": "2026-11-26T03:25:00+00:00",
+   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "30e5bf209af03965"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(URGENT) BOK chief sees improvement in S. Korea's potential growth rate",
@@ -14532,23 +14551,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
