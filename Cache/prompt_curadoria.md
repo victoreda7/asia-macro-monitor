@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T04:32:41.426832+00:00
+Última coleta: 2026-12-02T04:42:44.283277+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
+  🇯🇵 Japão          983
   🇨🇳 China          944
-  🇹🇼 Taiwan         325
+  🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  747
 
 ## O que já está no feed (não repita)
 
   - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
+  - [taiwan] Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the 
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028
   - [china] Huang testifies on China chip diversion; Meeks says Huang cites ballroom donation ask before H200 approval
   - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The yen continues to weaken, at the highest level since July 31 of coordinated intervention due to expectation
   - [china] On December 2, the central bank launched a 706 billion yuan overnight reverse repurchase operation.
   - [korea] South Korea's October Commercial Property Sales Rise 83.9% to Nearly 4 Trillion Won
-  - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Dec 9
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T04:32:41+00:00",
+      "published_utc": "2026-12-02T04:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

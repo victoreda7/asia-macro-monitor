@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T04:32:41.426832+00:00",
- "collected_at_utc": "2026-12-02T04:32:41.426832+00:00",
+ "generated_at_utc": "2026-12-02T04:42:44.283277+00:00",
+ "collected_at_utc": "2026-12-02T04:42:44.283277+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 984,
+  "japan": 983,
   "china": 944,
-  "taiwan": 325,
+  "taiwan": 326,
   "korea": 747
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-30T09:29:00+00:00"
+   "newest": "2026-12-01T11:51:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T04:27:48+00:00"
+   "newest": "2026-12-02T04:33:17+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T13:07:40+09:00"
+   "newest": "2026-12-02T13:40:41+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T13:11:49+09:00"
+   "newest": "2026-12-02T13:34:17+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 20,
+   "count": 18,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T04:31:05+00:00"
+   "newest": "2026-12-02T04:41:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T22:06:09+00:00"
+   "newest": "2026-12-02T01:04:41+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:07:36+00:00"
+   "newest": "2026-12-02T04:14:13+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:43:00+00:00"
+   "newest": "2026-12-02T04:29:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -360,6 +360,24 @@
    "live_wire": true,
    "manual": false,
    "id": "a0610bdd8e182983"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the economic growth rate next year is expected to reach 6%.",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aN25iZHVObnFUcVRvTV9UbE9udjJCbkVRY2RTT0lCeGdrTTY0dURLRm5hbi1zMjE1SVZHOVlzX1Fza3dmdXQyTk55VklFTk5memxNV29ycTVPaGZROWc?oc=5",
+   "published_utc": "2026-12-02T04:22:00+00:00",
+   "title_original": "富邦金估央行今明年各升息半碼 明年經濟成長率有望達6%",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e09155588f1b5a67"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1467,23 +1485,6 @@
    "id": "9275811a5d569592"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Will the Bank of Japan take the ``narrow path'' towards financial normalization? Governor Ueda will face even more difficult steering next year",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BbFpxY1R0Y0pERUVfUlpvUGljNUFkS3JFNzktUzRqTHliMGd1b2hWd0FuNkliLTlGUmVxNS1ad1NheXg0TlNuZ0FVSVM0UXQ4d1B0ekRZOEpXTkR3MDFZUTNsMWZMX2trVWtWbklUZ3NfVVg1Vkw1d2lGUEd3Q3M?oc=5",
-   "published_utc": "2026-12-01T22:21:54+00:00",
-   "title_original": "日銀は金融正常化の「細い道」を進めるか 植田総裁、来年は一段と難しい舵取りに",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "75dacf512f24ccb4"
-  },
-  {
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags",
@@ -1499,6 +1500,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ba2a5d02b133c7e3"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Bank of Japan take the ``narrow path'' towards financial normalization? Governor Ueda will face even more difficult steering next year",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BbFpxY1R0Y0pERUVfUlpvUGljNUFkS3JFNzktUzRqTHliMGd1b2hWd0FuNkliLTlGUmVxNS1ad1NheXg0TlNuZ0FVSVM0UXQ4d1B0ekRZOEpXTkR3MDFZUTNsMWZMX2trVWtWbklUZ3NfVVg1Vkw1d2lGUEd3Q3M?oc=5",
+   "published_utc": "2026-12-01T22:00:00+00:00",
+   "title_original": "日銀は金融正常化の「細い道」を進めるか 植田総裁、来年は一段と難しい舵取りに",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75dacf512f24ccb4"
   },
   {
    "source_id": "nikkei_asia",
@@ -2122,8 +2140,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -2137,7 +2155,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3528,7 +3546,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "Why China Wants to Slow Down the Yuan’s Rise",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczByNjdtQ0lsQ3U4dEZTWTVlOHhUN01SaHRsaUgtMDdzSno5eUxHRXFCdk1JMGRtY1JMOTNMdXJOZnNEMkI2cTFhMVV1UjhTbl9haDdBMm55ZWdRUzc5NzU2YWhUMkladEFzc1ZyTXBZSU9NbXFfeHkxN0RiNWh3cmo0QXFNUXNGemItRG5yZmhTLUhMcG5mdkFZTlVqTDAxVGNkTGY0RHZDUDBzQmZBYzlPMjM3ZVZH?oc=5",
-   "published_utc": "2026-12-01T00:49:43+00:00",
+   "published_utc": "2026-12-01T00:49:00+00:00",
    "title_original": "Why China Wants to Slow Down the Yuan’s Rise",
    "region": "china",
    "topics": [
@@ -10993,7 +11011,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11005,7 +11023,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -13552,6 +13570,24 @@
    "id": "ee8bd4e887a8c924"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국경제",
+   "title_en": "[Photo] Bank of Korea governor holding press conference on monetary policy direction",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeENFV0hXeXFGLWhHekJxRGwzZ2RWMGE4RUpVRm1TaGxsMGs4MjZKX0J3XzJ1S1ByUXFQcld5UG1URHR0U0tnVTZjY1RCMWh4a3pJeUFqR05VZw?oc=5",
+   "published_utc": "2026-11-26T03:47:40+00:00",
+   "title_original": "[포토] 통화정책방향 기자간담회 하는 한국은행 총재",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1d8f4551b153d4e9"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Trump’s China Tariffs Raise Threat of New Test for Trade Truce",
@@ -13851,23 +13887,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51850,24 +51869,6 @@
    "live_wire": false,
    "manual": false,
    "id": "70842264e3e2374e"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "[Asahi Shimbun answers 10,000 characters (part 3)] Supporting the digital deficit with real estate and stock dividends...What is the true meaning of the company president's \"all-out AI initiative\" | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963201?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-06T20:30:00+00:00",
-   "title_original": "【朝日新聞が1万字回答（第3回）】デジタルの赤字を不動産と株式配当で下支え…社長が掲げる｢AI全振り｣の真意とは | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e8f2cbc20f514a31"
   },
   {
    "source_id": "manual_ia",
