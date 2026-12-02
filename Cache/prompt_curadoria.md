@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T13:52:51.019209+00:00
+Última coleta: 2026-12-02T14:03:03.366032+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
-  🇨🇳 China          948
+  🇨🇳 China          949
   🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  755
+  🇰🇷 Coreia do Sul  754
 
 ## O que já está no feed (não repita)
 
+  - [china] Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
   - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
   - [taiwan] AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japanese Government Bonds Held by the Bank of Japan
   - [japan] Key Points of the 101st Meeting of JGB Investors
   - [china] NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probe
-  - [taiwan] Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T13:52:51+00:00",
+      "published_utc": "2026-12-02T14:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
