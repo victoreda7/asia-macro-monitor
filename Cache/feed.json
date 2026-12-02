@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T05:52:43.333682+00:00",
- "collected_at_utc": "2026-12-02T05:52:43.333682+00:00",
+ "generated_at_utc": "2026-12-02T06:03:56.436041+00:00",
+ "collected_at_utc": "2026-12-02T06:03:56.436041+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 979,
-  "china": 945,
-  "taiwan": 325,
-  "korea": 751
+  "china": 944,
+  "taiwan": 324,
+  "korea": 753
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 98.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T05:48:57+00:00"
+   "newest": "2026-12-02T05:36:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T05:49:12+00:00"
+   "newest": "2026-12-02T05:52:58+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-02T04:46:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T10:20:00+09:00"
+   "newest": "2026-12-02T15:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T14:43:51+09:00"
+   "newest": "2026-12-02T14:55:14+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 18,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T05:50:58+00:00"
+   "newest": "2026-12-02T06:02:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:46:45+00:00"
+   "newest": "2026-12-02T05:47:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:28:34+00:00"
+   "newest": "2026-12-02T05:34:33+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T04:20:37+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202000102:0-south-korea-s-core-inflation-could-accelerate-to-3-through-april-market-talk/",
+   "published_utc": "2026-12-02T06:01:00+00:00",
+   "title_original": "South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "36dc9d7827bf0326"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Intervention Unlikely to Halt Yen's Latest Slide — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202000073:0-intervention-unlikely-to-halt-yen-s-latest-slide-market-talk/",
+   "published_utc": "2026-12-02T05:54:00+00:00",
+   "title_original": "Intervention Unlikely to Halt Yen's Latest Slide — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5cfbc3ff882574cd"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand",
+   "url": "https://www.koreaherald.com/article/10956863",
+   "published_utc": "2026-12-02T05:52:48+00:00",
+   "title_original": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01ed20aee8f59e08"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -2035,6 +2086,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9626dea0512286f3"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "US firms’ Chinese AI, Nvidia return, new tariffs: 7 US-China relations reads",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWFsWWpoVy1tanRCeVJhN243ZW01MUtzQ3NiVHIxOXlPWnptaGVvbzRzWXFfdXhGeWNZeTV3bmJtUzdMcXpvLW14MzlYbmh1V29Sc2NoQ3BETEtPaS0xREFmTXliMDJqMzZpUmZ2XzBkZlNkOWdQWkZSSHZicllEWkNYLTdwRmFvUWdJRjN5STlaODBMbjU4US1BTXVZeTlwaWoyUTR3NXp2OXZqOFVQVDBkUHBKMzZaaVRHSmdjc2twV1FWc1E2ZEJpWE9rLTkyQndfbDBSMnPSAdgBQVVfeXFMTkpGbE9UUHZ0bFJUSThaRTZUdzdXRjI4VlV1ZDUyVHE4bzQ1VDRoVzZYSTZQRTh4dDhxdURCWFJOV1JiZkRmUFRNS2J1VWFKRXd1Nm9zUEdFTFJfTEdZV0ZvdDVsMlU2cFlpLXVwU2xxUTF2ZnRkeVJoSVpzaUQtWDJ5MU9aSkJaRzJkb2ktSUZtZDdRYmI0OVY5eDlJdWJqcmVnX1NYWFBkeWtJSjg2OTBoa011SEVQMXhyZU5DM01Ubm95dU5VYkNwRW9EMmh4MTdyT0FmN2hI?oc=5",
+   "published_utc": "2026-12-01T14:00:14+00:00",
+   "title_original": "US firms’ Chinese AI, Nvidia return, new tariffs: 7 US-China relations reads",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "32abf175f43a227f"
   },
   {
    "source_id": "gn_tw_cna",
@@ -11254,7 +11322,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11266,7 +11334,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12874,6 +12942,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14112,23 +14197,6 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
-   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
-   "published_utc": "2026-11-26T02:07:00+00:00",
-   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51796,75 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "41a23b3812fefef7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Forex Reserves Edged Up in October — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261106013339:0-china-forex-reserves-edged-up-in-october-wsj/",
-   "published_utc": "2026-11-07T04:31:00+00:00",
-   "title_original": "China Forex Reserves Edged Up in October — WSJ",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dcfd28f71798540f"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China airs ‘serious concern’ over US sanctions ahead of Xi, Trump Apec meeting",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONU02TlFaYk1wWnYxdmdGT2NKX3FpM3h0VmtzZ1o5SlhZelJWZjNpVmM3MWVjMklkNlNFeFFRY1V6d2I2aVA4X3Y2cnVqVUh0NjNoc0RXdlFKR2FCRGRvV3l6RUpRUnJ5a2ItSklEVXhQZVBUd1BZdDdxOTlGR2loMWVxbTBiZlJzNkt5UEN6ZEExeWJYcEhUU0x6MXozQ3UzVVZCTU5DTE9sYlJBM2syTzhvZE5tUXp0aHR2cl9tUWhqVmNrU0VlSnpjMEh6QdIBzgFBVV95cUxNWHBVZmNpdVE0UFU2NExlQzBEUm4xVzJjMDU1VlE1OUY5VGRWU09TNnp0bzg2UDJ2WG1uZXVpc2NsRzlSLTVhVnBkMHVfRVh0cG9jWmc1QnJxa0NTd2NDcnBVREZqcUxjQ2ctNVZFakIyamNFUXdPMGZjOE9uU19uUlVZWDFudkRVaTVwdjUzdDFZOGNxZ295TDFTa1JDV2hUeHBZZjFnWEtnZkJKdXFIX0ZDMEJBTEp2TUFxM3pQb1lrRzlEb0FXVzdROTd2UQ?oc=5",
-   "published_utc": "2026-11-07T04:09:13+00:00",
-   "title_original": "China airs ‘serious concern’ over US sanctions ahead of Xi, Trump Apec meeting",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8c529442db8f41fe"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Foreign assets reached nearly 3 times the bottom of foreign exchange deposits. Taiwan stock market turbulence set off a capital influx to test the central bank's stabilization of foreign exchange |",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sYUVTLS1EWkZXZjB0R0xUM1A5WENYZW1lSkIwUFVyS3luMjczTkRTcnZrZHF3cHJEZU5NcTd1VzUxWmFyd1FmdnJfTFdJMnZMZTlvVVNrSzE1NnZhMVE?oc=5",
-   "published_utc": "2026-11-07T02:32:00+00:00",
-   "title_original": "外資資產達外匯存底近3倍台股震盪掀資金潮考驗央行穩匯| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6a4ee1ff319a18c9"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "``Added Value of Managers'' ``What is Foreign Exchange Intervention? The Mystery of the Birth of the 200 Trillion Yen Foreign Exchange Special Association'' ``Conditions for a Liberal Revival'' | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963630?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-07T02:00:00+00:00",
-   "title_original": "〈書評〉『経営者の〈付加価値〉』『為替介入とは何か 200兆円規模｢外為特会｣が生まれた謎』『リベラル再起の条件』 | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b30cd4a7a26f2917"
   },
   {
    "source_id": "manual_ia",

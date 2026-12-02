@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T05:52:43.333682+00:00
+Última coleta: 2026-12-02T06:03:56.436041+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
-  🇨🇳 China          945
-  🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  751
+  🇨🇳 China          944
+  🇹🇼 Taiwan         324
+  🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
+  - [japan] Intervention Unlikely to Halt Yen's Latest Slide — Market Talk
+  - [korea] AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand
   - [korea] Korea's potential growth rate edges up for first time since 2000s: BOK
   - [japan] Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
   - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [korea] South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall
-  - [korea] Govt. to buy existing homes to expand rental housing supply
-  - [japan] Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155
-  - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T05:52:43+00:00",
+      "published_utc": "2026-12-02T06:03:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
