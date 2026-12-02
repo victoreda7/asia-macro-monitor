@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T04:42:44.283277+00:00
+Última coleta: 2026-12-02T04:52:47.216174+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
+  🇯🇵 Japão          982
   🇨🇳 China          944
   🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  747
+  🇰🇷 Coreia do Sul  748
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
+  - [japan] Japan weighs 3% of GDP for defense and security
   - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
   - [taiwan] Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the 
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028
@@ -46,6 +48,7 @@ Total: 3000 manchetes
   - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
   - [japan] Japan futures rebound as oil jumps, weaker yen provides support
   - [korea] BOK expects core inflation to continue rising around 3%
+  - [korea] South Korea's 2027 budget proposal of 100 trillion yen more than government proposal = ruling and opposition p
   - [china] Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing
   - [korea] Stock Price Suppression Prevention Act Could End Up Suppressing Share Prices... ‘Concern That Holding Company 
   - [korea] Rival parties reach agreement on W825tr budget for 2027
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7079 WEDS VS 6.7069
-  - [japan] The yen continues to weaken, at the highest level since July 31 of coordinated intervention due to expectation
-  - [china] On December 2, the central bank launched a 706 billion yuan overnight reverse repurchase operation.
-  - [korea] South Korea's October Commercial Property Sales Rise 83.9% to Nearly 4 Trillion Won
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T04:42:44+00:00",
+      "published_utc": "2026-12-02T04:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
