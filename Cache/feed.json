@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T09:12:43.413255+00:00",
- "collected_at_utc": "2026-12-02T09:12:43.413255+00:00",
+ "generated_at_utc": "2026-12-02T09:22:41.919633+00:00",
+ "collected_at_utc": "2026-12-02T09:22:41.919633+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 975,
+  "japan": 974,
   "china": 946,
   "taiwan": 323,
-  "korea": 756
+  "korea": 757
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T09:03:54+00:00"
+   "newest": "2026-12-02T09:04:28+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T09:03:42+00:00"
+   "newest": "2026-12-02T09:14:06+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T17:37:03+09:00"
+   "newest": "2026-12-02T18:13:07+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T18:09:28+09:00"
+   "newest": "2026-12-02T18:20:28+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 17,
+   "count": 24,
    "error": "",
-   "newest": "2026-12-02T03:22:48+00:00"
+   "newest": "2026-12-02T04:07:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T09:10:00+00:00"
+   "newest": "2026-12-02T09:21:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:05:44+00:00"
+   "newest": "2026-12-02T07:06:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AASTOCKS",
+   "title_en": "S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers",
+   "url": "https://www.tradingview.com/news/moodys:b0f848b0627fe:0-s-korea-plans-reform-of-ev-subsidies-and-tax-relief-policies-to-counter-cn-carmakers/",
+   "published_utc": "2026-12-02T09:11:56+00:00",
+   "title_original": "S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "999f7552d2db98f6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1611,23 +1628,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b5ead603de7bf4e4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155",
-   "url": "https://www.tradingview.com/news/binance_news:69a061fa0094b:0-citi-sees-yen-intervention-near-164-aiming-to-push-dollar-yen-toward-155/",
-   "published_utc": "2026-12-02T02:15:49+00:00",
-   "title_original": "Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b4bf6f3f1781dae3"
   },
   {
    "source_id": "korea_herald_biz",
