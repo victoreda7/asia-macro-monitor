@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T05:32:42.242044+00:00
+Última coleta: 2026-12-02T05:42:43.833377+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
-  🇨🇳 China          946
+  🇯🇵 Japão          978
+  🇨🇳 China          947
   🇹🇼 Taiwan         325
   🇰🇷 Coreia do Sul  750
 
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [china] Huang testifies on China chip diversion; Meeks says Huang cites ballroom donation ask before H200 approval
   - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
   - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
+  - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [china] Jensen Huang Says Nvidia AI Chips Were Diverted to China
   - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
   - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan futures rebound as oil jumps, weaker yen provides support
   - [korea] BOK expects core inflation to continue rising around 3%
   - [korea] South Korea's 2027 budget proposal of 100 trillion yen more than government proposal = ruling and opposition p
-  - [china] Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T05:32:42+00:00",
+      "published_utc": "2026-12-02T05:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
