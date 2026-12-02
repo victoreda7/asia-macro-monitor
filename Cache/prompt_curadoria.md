@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T22:12:43.508892+00:00
+Última coleta: 2026-12-02T22:22:46.931069+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          970
-  🇨🇳 China          948
-  🇹🇼 Taiwan         328
-  🇰🇷 Coreia do Sul  754
+  🇯🇵 Japão          972
+  🇨🇳 China          947
+  🇹🇼 Taiwan         329
+  🇰🇷 Coreia do Sul  752
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
+  - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
+  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
@@ -30,7 +33,6 @@ Total: 3000 manchetes
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
   - [japan] 160 yen level again! The weak yen is putting an end to the Takaichi administration. Shift to aggressive fiscal
-  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
   - [taiwan] Buffett's TSMC puzzle: out of the stock, not out of Arizona
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Falls Amid Risk-on Mood
   - [china] DOJ subpoenas Nvidia as investigation into chip diversion to China intensifies
   - [china] Lawmakers set to grill Nvidia general counsel on chip smuggling to China
-  - [japan] On Yen-tervention Watch Again — WSJ
-  - [japan] Dollar clings near 21-month peak as yen breaches Tokyo’s red line
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T22:12:43+00:00",
+      "published_utc": "2026-12-02T22:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
