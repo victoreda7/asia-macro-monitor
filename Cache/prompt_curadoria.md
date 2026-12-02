@@ -7,19 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T07:52:43.932422+00:00
+Última coleta: 2026-12-02T08:03:43.345745+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          976
+  🇯🇵 Japão          975
   🇨🇳 China          946
-  🇹🇼 Taiwan         322
+  🇹🇼 Taiwan         323
   🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [korea] Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant
+  - [japan] Collateral Accepted by the Bank of Japan (End of Nov.)
+  - [japan] Japanese Government Bonds Held by the Bank of Japan
+  - [japan] Key Points of the 101st Meeting of JGB Investors
+  - [china] NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probe
+  - [taiwan] Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial
   - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
   - [china] Acconeer Receives Order From Chinese Xinyuan
   - [china] Acconeer receives USD 390,000 order from Chinese Xinyuan
+  - [korea] Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank
   - [japan] Japan futures rebound to two-week high as oil jumps, yen weakens
   - [japan] Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves
   - [korea] BOK Estimated South Korea's Potential Growth Rate at 2.3% a Year in 2021-2025
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [korea] Top Stock Investors Now: Top 1% Buy Hynix, Sell Samsung Electronics as Both Rise
   - [china] Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidi
   - [japan] Japan weighs 3% of GDP for defense and security
-  - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
-  - [taiwan] Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the 
-  - [korea] BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028
-  - [china] Huang testifies on China chip diversion; Meeks says Huang cites ballroom donation ask before H200 approval
-  - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
-  - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
-  - [china] The central bank launched a 706 billion yuan overnight reverse repurchase operation with an interest rate of 1
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T07:52:44+00:00",
+      "published_utc": "2026-12-02T08:03:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
