@@ -1,33 +1,25 @@
 {
- "generated_at_utc": "2026-12-02T23:42:52.998554+00:00",
- "collected_at_utc": "2026-12-02T23:42:52.998554+00:00",
+ "generated_at_utc": "2026-12-02T23:52:43.711988+00:00",
+ "collected_at_utc": "2026-12-02T23:52:43.711988+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 975,
-  "china": 945,
-  "taiwan": 328,
+  "japan": 978,
+  "china": 944,
+  "taiwan": 326,
   "korea": 752
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 28.5,
  "sources": [
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 47,
+   "count": 48,
    "error": "",
-   "newest": "2026-12-02T17:00:00+09:00"
+   "newest": "2026-12-03T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-02T23:31:16+00:00"
+   "newest": "2026-12-02T23:49:12+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:38:28+00:00"
+   "newest": "2026-12-02T22:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -163,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T17:00:00+09:00"
+   "newest": "2026-12-03T08:50:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -179,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:34:14+00:00"
+   "newest": "2026-12-02T23:34:07+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -209,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 27,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -259,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:45:28+00:00"
+   "newest": "2026-12-02T13:12:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -275,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T23:41:00+00:00"
+   "newest": "2026-12-02T23:50:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +331,121 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T23:37:48+00:00"
+   "newest": "2026-12-02T23:45:02+00:00"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_kr_bok": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+   "published_utc": "2026-12-02T23:50:00+00:00",
+   "title_original": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4dd1bb53a4b0f5b"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Sources of Changes in Current Account Balances (Projections for Dec.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+   "published_utc": "2026-12-02T23:50:00+00:00",
+   "title_original": "Sources of Changes in Current Account Balances (Projections for Dec.)",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef17abf01ded5d86"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202009034:0-nikkei-may-remain-rangebound-amid-uncertainty-over-energy-costs-market-talk/",
+   "published_utc": "2026-12-02T23:46:00+00:00",
+   "title_original": "Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1fa62d3222102ca3"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "‘Record-High’ 825 Trillion Won Budget Bill Passes National Assembly ... 4 Trillion Won Higher Than Government Proposal",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByQ0tWUWZIekpZTHBCOFNQdy1mRUdJQ1JFeTZfVUgzRjVXcGowamx6eTgxR0ZWdEVYTVVYNjN1eU9VZjRGMEFaVThrU1dQd3d1LXRV?oc=5",
+   "published_utc": "2026-12-02T23:45:02+00:00",
+   "title_original": "‘Record-High’ 825 Trillion Won Budget Bill Passes National Assembly ... 4 Trillion Won Higher Than Government Proposal",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8215e0eae95a90da"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea's Bigger 2027 Budget May Have Limited Growth Impact — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202009025:0-south-korea-s-bigger-2027-budget-may-have-limited-growth-impact-market-talk/",
+   "published_utc": "2026-12-02T23:44:00+00:00",
+   "title_original": "South Korea's Bigger 2027 Budget May Have Limited Growth Impact — Market Talk",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5bec726c743279f8"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US expects Japan to increase defense spending",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
+   "published_utc": "2026-12-02T23:34:07+00:00",
+   "title_original": "US expects Japan to increase defense spending",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d9fc274552a8c3c"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -402,7 +502,7 @@
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZ1gtUC1SeEQxZ0c5OERsNkdpS0wyMjIxem91UVdacGctYzJZckV3MjI1VWNKUDF3M3VRTThqeHp5d01RdlJDQ0daNll4VUJTbUlvQUI1TDdBSTNfOWpiWF9jdGg4UnU2bVh6RnBhMU5JY0dUS1B6UnJ3Wmt5WXc?oc=5",
-   "published_utc": "2026-12-02T22:14:28+00:00",
+   "published_utc": "2026-12-02T22:14:27+00:00",
    "title_original": "日銀、追加利上げの公算 物価上振れ抑制、1．5％に 12月会合（時事通信）",
    "region": "japan",
    "topics": [
@@ -1485,24 +1585,6 @@
    "id": "21901d3ceef6914c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Quartr",
-   "title_en": "Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn",
-   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4993040:0-fubon-financial-record-9m-subsidiary-growth-and-fvoci-gains-lifted-total-earnings-to-twd-249-98bn/",
-   "published_utc": "2026-12-02T08:11:08+00:00",
-   "title_original": "Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn",
-   "region": "taiwan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "80270da075d62c79"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "South Korean Won-Yen Rate Hits 19-Year Low for Second Day",
@@ -1518,23 +1600,6 @@
    "live_wire": false,
    "manual": false,
    "id": "60929a3f57f55db7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D097:0-tmc-co-ltd-to-invest-41-7-billion-won-in-mv-cable-manufacturing-plant/",
-   "published_utc": "2026-12-02T08:00:22+00:00",
-   "title_original": "Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "12cea13c37a7d5a1"
   },
   {
    "source_id": "boj_whatsnew",
@@ -2132,10 +2197,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -2146,7 +2211,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -7527,6 +7592,24 @@
    "id": "6fad6a50bcd173a0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经_金融信息服务商",
+   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZNRUFOendUUFJiU09BOWR6d0hGT3VwQXN4QjBtSEYzLTFFQmFtU1pqMkU3Y1RYbFpRc0J0Y3lwTF9iQm9lcXFoSDV6ekdJWWxIY0E5ZUFNcDhMcUk0Y2pIZjZPUEFYU1Z3dU9ISmhMN2NzbkZqV2I3a2ZyelVOR0xVa2FFUQ?oc=5",
+   "published_utc": "2026-11-30T04:07:30+00:00",
+   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9b826726eee6deaf"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Samsung foundry could land Amazon, Google server CPU orders",
@@ -7542,24 +7625,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f89401e5aac01457"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CU010anRrY05qOVVlTGJiVTFWeFM3NEFRRWNoTXZtMDlJX2NRVXNVTFIxNUR6QndfMWNUQTJYU0dvZHU4Q3ZpS3JvYlZHMjVPUWozb2Nic1RsQ1FJd3RSel9vWkFLMVByT09ER0tMTE9VVTJHbWR1RzRsaXVjUWM?oc=5",
-   "published_utc": "2026-11-30T03:52:50+00:00",
-   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "de52c5dd4229fa7d"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -12223,23 +12288,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7062d34466b1f4d2"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
-   "published_utc": "2026-11-26T23:50:00+00:00",
-   "title_original": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4dd1bb53a4b0f5b"
   },
   {
    "source_id": "mof_jp",
@@ -51816,58 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "03e972be0ab4a3b4"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "Citi: \"If the semiconductor industry declines, interest rates will be cut in the second half of next year... It could be lowered to 2.5% per year in 2028.\"",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFbm5Ec1BxYmVzY1Y0cGFOVVI0YlotSnZwempDanp2Ymx6M3NHV01acXptdnpDSmVENFhTRUJzOGprQ2M4NGpvMTJNYTZjcEM0b2lJTnEwYjE3OWNUS2ZUaGFzX0xRUGc4YzUycDhyNnlTYlFaV3dUadIBeEFVX3lxTFBFbm5Ec1BxYmVzY1Y0cGFOVVI0YlotSnZwempDanp2Ymx6M3NHV01acXptdnpDSmVENFhTRUJzOGprQ2M4NGpvMTJNYTZjcEM0b2lJTnEwYjE3OWNUS2ZUaGFzX0xRUGc4YzUycDhyNnlTYlFaV3dUaQ?oc=5",
-   "published_utc": "2026-11-09T01:53:43+00:00",
-   "title_original": "씨티 \"반도체 꺾이면, 내년 하반기 금리인하…2028년 연 2.5%까지 낮출 수도\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d30d9e463be3e7c"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "China's consumer price index rose 0.7% in October (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNV90THFYRnhiQ2VHTFBUdnAwbDFJeEJUUmI2UU1ZcDJTX3BLcFMxZXFTQnpwejRUR3BkOGJ2TUNFS1JsZUNrRmtha0lzMndKZ0ljSzZTSTNmZk1zMjUwY1Q5b05OS0VMcDdpcF9jdXBNZEhvdDhfQjRqNk9HZ0U?oc=5",
-   "published_utc": "2026-11-09T01:46:02+00:00",
-   "title_original": "中国10月消費者物価は0.7％上昇（共同通信）",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "12d880231659ff55"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Nittobo's T-Glass supply crunch deepens despite 3.6-fold capacity expansion plan for AI chips",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdzFxRFlCVENoUGdWV21IU195dmtQZnc3ZkJUVXhBVUJRbWUzS3dwRERuQzBELVFFZEl4N2VBU2c1eHZWVWFwMWpBSUhxdjlETU1QTUVUMFBGdDFqX3NwUHRfX092MlN5XzF2WXpIeElGS1BaYU13eXZUZEhYbEV5OE1QR2sweTFQam9XSnpnd0VpbWRRMzRFZnBCM3ZmX003S1E?oc=5",
-   "published_utc": "2026-11-09T01:45:32+00:00",
-   "title_original": "Nittobo's T-Glass supply crunch deepens despite 3.6-fold capacity expansion plan for AI chips",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "060d375012188fa2"
   },
   {
    "source_id": "manual_ia",

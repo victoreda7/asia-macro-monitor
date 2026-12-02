@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T23:42:52.998554+00:00
+Última coleta: 2026-12-02T23:52:43.711988+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          945
-  🇹🇼 Taiwan         328
+  🇯🇵 Japão          978
+  🇨🇳 China          944
+  🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  752
 
 ## O que já está no feed (não repita)
 
+  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
+  - [japan] Sources of Changes in Current Account Balances (Projections for Dec.)
+  - [japan] Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk
+  - [korea] ‘Record-High’ 825 Trillion Won Budget Bill Passes National Assembly ... 4 Trillion Won Higher Than Government 
+  - [korea] South Korea's Bigger 2027 Budget May Have Limited Growth Impact — Market Talk
+  - [japan] US expects Japan to increase defense spending
   - [china] Nissan Chemical to make materials in China for local chip production
   - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
   - [japan] Bank of Japan likely to raise interest rate further to 1.5%
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
   - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
   - [taiwan] AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy
-  - [china] Nvidia shares fall in pre-market after Jensen Huang admits diverting chips to China
-  - [japan] North Korean leader Kim visits China - Ask experts about the possibility of a US-North Korea summit meeting
-  - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com
-  - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
-  - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger
-  - [korea] Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T23:42:53+00:00",
+      "published_utc": "2026-12-02T23:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
