@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T01:32:43.909790+00:00
+Última coleta: 2026-12-02T01:42:44.338927+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          945
+  🇨🇳 China          947
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  740
+  🇰🇷 Coreia do Sul  738
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk
+  - [china] CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7079 WEDS VS 6.7069
+  - [japan] The yen continues to weaken, at the highest level since July 31 of coordinated intervention due to expectation
   - [japan] Japan MOF To Auction Y3.0T Of TD-Bills Dec 9
   - [korea] BOK expects core inflation to continue rising around 3 pct
   - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
   - [china] Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan
   - [japan] Japan to set first defense export target at $6.3bn by 2035
-  - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
-  - [korea] JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145
-  - [taiwan] AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel
-  - [japan] Yen on the brink as Japan weighs December rate hike
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T01:32:44+00:00",
+      "published_utc": "2026-12-02T01:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

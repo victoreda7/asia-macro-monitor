@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T01:32:43.909790+00:00",
- "collected_at_utc": "2026-12-02T01:32:43.909790+00:00",
+ "generated_at_utc": "2026-12-02T01:42:44.338927+00:00",
+ "collected_at_utc": "2026-12-02T01:42:44.338927+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 985,
-  "china": 945,
+  "china": 947,
   "taiwan": 330,
-  "korea": 740
+  "korea": 738
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 29.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-01T08:15:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T10:12:28+09:00"
+   "newest": "2026-12-02T10:35:55+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T01:31:00+00:00"
+   "newest": "2026-12-02T01:42:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,80 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201009965:0-yen-weakens-past-another-key-level-as-dollar-strength-persists-market-talk/",
+   "published_utc": "2026-12-02T01:39:00+00:00",
+   "title_original": "Yen Weakens Past Another Key Level as Dollar Strength Persists — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "50bc8d3d0791b6b0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS",
+   "url": "https://www.tradingview.com/news/dpa_afx:149f899be0424:0-china-pboc-conducts-cny706-bln-via-o-n-reverse-repo-weds/",
+   "published_utc": "2026-12-02T01:38:28+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY706 BLN VIA O/N REVERSE REPO WEDS",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ca3df6b9f40f68b7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7079 WEDS VS 6.7069",
+   "url": "https://www.tradingview.com/news/dpa_afx:689758ebae4dd:0-china-sets-yuan-central-parity-at-6-7079-weds-vs-6-7069/",
+   "published_utc": "2026-12-02T01:37:19+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7079 WEDS VS 6.7069",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dd98db15cbd15536"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "The yen continues to weaken, at the highest level since July 31 of coordinated intervention due to expectations of US interest rate hikes.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84790",
+   "published_utc": "2026-12-02T01:35:55+00:00",
+   "title_original": "円安進行 アメリカ利上げ観測で 協調介入の7月31日以来の水準",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "01b84a16eb3712f4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -10266,7 +10335,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10278,7 +10347,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -11886,23 +11955,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -13158,6 +13210,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51795,75 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "20e94162941e356d"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Citi sees two rate hike scenarios for South Korea’s BoK",
-   "url": "https://www.investing.com/news/economy-news/citi-sees-two-rate-hike-scenarios-for-south-koreas-bok-93CH-5007076",
-   "published_utc": "2026-11-06T09:58:52+00:00",
-   "title_original": "Citi sees two rate hike scenarios for South Korea’s BoK",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fdbabefeab6e286b"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax reduction bill to be debated in the House of Councilors on the 11th",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261106de71664",
-   "published_utc": "2026-11-06T09:47:11+00:00",
-   "title_original": "消費税減税法案 参議院では11日審議入りへ",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "64f02842f689e851"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Domestic financial experts raised a series of concerns over the government's budget plan for next ye..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8td2ktdzFUdVJUVmlUczFSNnhxRkw2ZzBJcF9BY3I4VmM1ZjNQMno2a1RqVVItME5OaXRzc3ptc2N3NUlmSUJObmU0XzJFb2V5aWc?oc=5",
-   "published_utc": "2026-11-06T09:31:10+00:00",
-   "title_original": "Domestic financial experts raised a series of concerns over the government's budget plan for next ye..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6878509cafda6dba"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Bill on food tax cut clears Lower House",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkYlF5SkEta19PWjlBbTRDaUNkZUNnNUZPeEZTbU5PRXRmZlg1eE9QaXltZUJBYkdtVmZoTHUxTXFaLUFla3ZpYWZSLUVVaFRRNGNtV0pCemVOcEV6eXhmaUhRYw?oc=5",
-   "published_utc": "2026-11-06T09:29:22+00:00",
-   "title_original": "Bill on food tax cut clears Lower House",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9bf190d9e8df4310"
   },
   {
    "source_id": "manual_ia",
