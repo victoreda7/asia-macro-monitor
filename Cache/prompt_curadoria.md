@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T19:12:43.307763+00:00
+Última coleta: 2026-12-02T19:22:45.135314+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          969
@@ -22,7 +22,6 @@ Total: 3000 manchetes
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
-  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
   - [taiwan] Buffett's TSMC puzzle: out of the stock, not out of Arizona
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [taiwan] ANZCham urges closer energy, supply chain cooperation with Taiwan
   - [china] Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
+  - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T19:12:43+00:00",
+      "published_utc": "2026-12-02T19:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
