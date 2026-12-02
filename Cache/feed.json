@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T00:02:42.420247+00:00",
- "collected_at_utc": "2026-12-02T00:02:42.420247+00:00",
+ "generated_at_utc": "2026-12-02T00:13:01.901004+00:00",
+ "collected_at_utc": "2026-12-02T00:13:01.901004+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 330,
   "korea": 736
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 30.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:21:09+00:00"
+   "newest": "2026-12-02T00:01:15+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-01T23:51:03+00:00"
+   "newest": "2026-12-02T00:08:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:15:00+00:00"
+   "newest": "2026-11-29T22:02:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-01T07:39:55+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T00:01:44+00:00"
+   "newest": "2026-12-02T00:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-02T08:30:00+09:00"
+   "newest": "2026-12-02T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -411,6 +411,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d9b2ef13d2ada5fb"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
+   "published_utc": "2026-12-01T23:29:47+00:00",
+   "title_original": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "00e70048cc0ae3f7"
   },
   {
    "source_id": "tradingview_live",
@@ -530,23 +547,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c35a21b823769d95"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen at Weakest Since July Puts Traders on Intervention Watch",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
-   "published_utc": "2026-12-01T21:05:37+00:00",
-   "title_original": "Yen at Weakest Since July Puts Traders on Intervention Watch",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "00e70048cc0ae3f7"
   },
   {
    "source_id": "toyo_keizai",
@@ -1119,8 +1119,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -1134,7 +1134,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1429,6 +1429,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0463cfa284d622ea"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "NVIDIA to Track Exported Chips Ahead of Huang's Congressional Hearing",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QcGZpN1RwUUlKYm15U0tXYUxJTGhqNWZ6R2F4aHVJWF95LWtSWmVobWJ4SFE1eThCZ2lyTTlYOWVtUGc4dEFFUm5fUQ?oc=5",
+   "published_utc": "2026-12-01T08:21:56+00:00",
+   "title_original": "NVIDIA to Track Exported Chips Ahead of Huang's Congressional Hearing",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "67d6b171cafc032c"
   },
   {
    "source_id": "gn_kr_mk",
@@ -8430,7 +8448,7 @@
    "source_name": "21财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:00+00:00",
+   "published_utc": "2026-11-27T08:37:58+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -9989,7 +10007,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10001,7 +10019,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51848,23 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "03ec96c991dcde18"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Finance minister vows timely actions to ease stock market volatility",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2cXJYNFBWRXdXYmJzSGpyODhRX3FaOHZfbHYtNE51ZzJOVDVENDVnRFExaUh3VUJwYWpaREhNeTR4S2JwT3U4aFVxZ0lYT1dFZGNKV0g4VGU2UQ?oc=5",
-   "published_utc": "2026-11-06T08:00:00+00:00",
-   "title_original": "Finance minister vows timely actions to ease stock market volatility",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3864ca2b227f6607"
   },
   {
    "source_id": "manual_ia",

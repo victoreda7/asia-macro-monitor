@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T00:02:42.420247+00:00
+Última coleta: 2026-12-02T00:13:01.901004+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          987
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] (2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
   - [korea] South Korea's Inflation Eases in November — Update
+  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [korea] South Korea November inflation softens to 7-month low
   - [japan] Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap
   - [korea] (LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
@@ -28,7 +29,6 @@ Total: 3000 manchetes
   - [korea] South Korea November inflation +2.7% y/y, below forecast
   - [japan] Will the Bank of Japan take the ``narrow path'' towards financial normalization? Governor Ueda will face even 
   - [japan] Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts
-  - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [japan] Defense-labeled bonds that do not rely on taxes or government bonds and defense funds for individuals, which h
   - [china] US carmakers must learn from China's EV manufacturing know-how
   - [japan] Fixed number reduction, consumption tax cut Ruling party “conduct parallel deliberations” Opposition party “pu
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T00:02:42+00:00",
+      "published_utc": "2026-12-02T00:13:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
