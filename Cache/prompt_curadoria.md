@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T13:03:14.130945+00:00
+Última coleta: 2026-12-02T13:12:52.797163+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          946
+  🇯🇵 Japão          974
+  🇨🇳 China          947
   🇹🇼 Taiwan         323
   🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
+  - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
+  - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com
   - [china] Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year
   - [japan] USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger
   - [japan] Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Acconeer receives USD 390,000 order from Chinese Xinyuan
   - [korea] Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank
   - [japan] Japan futures rebound to two-week high as oil jumps, yen weakens
-  - [japan] Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves
-  - [korea] BOK Estimated South Korea's Potential Growth Rate at 2.3% a Year in 2021-2025
-  - [korea] BOK Estimates South Korea's Potential Growth Rate at 2.4% a Year in 2026-2028
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T13:03:14+00:00",
+      "published_utc": "2026-12-02T13:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
