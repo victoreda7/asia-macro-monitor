@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T05:22:41.944286+00:00
+Última coleta: 2026-12-02T05:32:42.242044+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
+  🇯🇵 Japão          979
   🇨🇳 China          946
   🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  749
+  🇰🇷 Coreia do Sul  750
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
   - [korea] Dividend outflows pose fresh test for Korean won
+  - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
   - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
   - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
-  - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
   - [korea] Top Stock Investors Now: Top 1% Buy Hynix, Sell Samsung Electronics as Both Rise
   - [japan] Japan weighs 3% of GDP for defense and security
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK expects core inflation to continue rising around 3%
   - [korea] South Korea's 2027 budget proposal of 100 trillion yen more than government proposal = ruling and opposition p
   - [china] Rep. Mast: Jensen Huang Says Allowing NVIDIA Blackwell Chips Into China Is a Good Thing
-  - [korea] Stock Price Suppression Prevention Act Could End Up Suppressing Share Prices... ‘Concern That Holding Company 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T05:22:42+00:00",
+      "published_utc": "2026-12-02T05:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
