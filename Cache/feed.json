@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-02T12:52:42.132497+00:00",
- "collected_at_utc": "2026-12-02T12:52:42.132497+00:00",
+ "generated_at_utc": "2026-12-02T13:03:14.130945+00:00",
+ "collected_at_utc": "2026-12-02T13:03:14.130945+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 323,
   "korea": 756
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 53.2,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -35,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:18:00+00:00"
+   "newest": "2026-12-01T19:36:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +89,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 165,
    "error": "",
-   "newest": "2026-12-02T12:42:15+00:00"
+   "newest": "2026-12-02T12:54:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:15:00+00:00"
+   "newest": "2026-12-02T07:10:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-02T04:34:14+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-02T20:54:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-02T20:54:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T12:51:41+00:00"
+   "newest": "2026-12-02T13:02:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,10 +339,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "tradingview_live",
@@ -605,9 +608,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWFleWk4QUFxQUNIRlJJcmRkRTFCazJKcEZ1TndvUEVjMlBYOG5Ddm9tRXlEeFFMYng1aUcza0VVbnBRLWU3QWZiLUpLUjBaMlJWU0JSaFVSdk5PUGJBenBERjF3WnFiQ1BNRkVnOU1NY3duMFphLVdqMlBORHNiOHNVYXpnSUNk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQWpkN05FQkZlbGpWMGlBN0hkR2NVemZDZlcwa0o5eXVkWTVQd3loZFdDRV9vQ05DTHkxeHRYSURhWXZnTG45a3pZVkk?oc=5",
    "published_utc": "2026-12-02T10:16:43+00:00",
    "title_original": "央行：11月中期借贷便利（MLF）净回笼2000亿元",
    "region": "china",
@@ -619,7 +622,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5a849c45634747bd"
+   "id": "dfc52a40d4db77a9"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1218,7 +1221,7 @@
    "source_name": "Financial Times",
    "title_en": "China hits back at US ‘risk’ warning as trade truce deadline looms",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDMzNXlvdGczX3ZkZ0NmNTBzSWtQdXM0ekNLX0dXUDFNRkRZRElHbjVQQm1udU8yTVNVNDdzNEtFbTJDS3ZvUmRlTE9oWXZocmlSS3VNYTVHVUoyeGk1eUJycVQzWkhjakQ0NjM0RGUzdVZmQ1J1eGFIOHJucnplMUxOeHk?oc=5",
-   "published_utc": "2026-12-02T05:57:52+00:00",
+   "published_utc": "2026-12-02T06:00:25+00:00",
    "title_original": "China hits back at US ‘risk’ warning as trade truce deadline looms",
    "region": "china",
    "topics": [
@@ -4170,24 +4173,6 @@
    "id": "941b01d94bae2241"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
-   "published_utc": "2026-12-01T02:41:00+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "88c20f6a173b886f"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications",
@@ -4395,6 +4380,24 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
+   "published_utc": "2026-12-01T01:28:17+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -13624,23 +13627,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14612,6 +14598,24 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴데일리 경제",
+   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
+   "published_utc": "2026-11-26T03:25:00+00:00",
+   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "30e5bf209af03965"
   },
   {
    "source_id": "gn_kr_yonhap",
