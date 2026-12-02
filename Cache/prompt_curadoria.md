@@ -7,25 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T17:42:43.208109+00:00
+Última coleta: 2026-12-02T17:52:46.524680+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
+  🇯🇵 Japão          970
   🇨🇳 China          950
-  🇹🇼 Taiwan         326
+  🇹🇼 Taiwan         327
   🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Inflation employment data supports European stocks to close higher | Securities
   - [china] China's Crude Imports Return to Prewar Levels in November, Data Shows
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
+  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
   - [taiwan] Buffett's TSMC puzzle: out of the stock, not out of Arizona
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
-  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] SY: Aesthetic revenue doubled, while restructuring charges drove a CNY 290m net loss
   - [japan] SMBC Nikko aims to hit 100 billion yen revenue with Jefferies JV, CEO says
   - [korea] South Korea’s Budget Backs 210,000 More Jobs, 6% Childcare Subsidy Rise
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] ANZCham urges closer energy, supply chain cooperation with Taiwan
   - [china] Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
-  - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T17:42:43+00:00",
+      "published_utc": "2026-12-02T17:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
