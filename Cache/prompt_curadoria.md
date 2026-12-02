@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T04:02:45.313723+00:00
+Última coleta: 2026-12-02T04:12:46.954128+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          986
+  🇯🇵 Japão          985
   🇨🇳 China          944
-  🇹🇼 Taiwan         324
+  🇹🇼 Taiwan         325
   🇰🇷 Coreia do Sul  746
 
 ## O que já está no feed (não repita)
@@ -20,6 +20,8 @@ Total: 3000 manchetes
   - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
   - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
   - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
+  - [japan] Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%
+  - [taiwan] Nvidia to expand U.S. manufacturing with TSMC, Hon Hai, Wistron
   - [china] Robot export controls show signs of divergence between the U.S. and China. Taiwanese manufacturers are targeti
   - [china] Rep. Meeks says Huang Agrees Some Nvidia Chips Diverted To China - Bloomberg
   - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
   - [japan] Bank of Japan Accounts (November 30)
   - [japan] BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar
-  - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
-  - [japan] Japan ready to take decisive action on forex, finance minister says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T04:02:45+00:00",
+      "published_utc": "2026-12-02T04:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
