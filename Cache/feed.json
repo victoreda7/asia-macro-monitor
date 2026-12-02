@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T13:42:48.658078+00:00",
- "collected_at_utc": "2026-12-02T13:42:48.658078+00:00",
+ "generated_at_utc": "2026-12-02T13:52:51.019209+00:00",
+ "collected_at_utc": "2026-12-02T13:52:51.019209+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 973,
+  "japan": 972,
   "china": 948,
-  "taiwan": 324,
+  "taiwan": 325,
   "korea": 755
  },
- "elapsed_s": 35.5,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:18:00+00:00"
+   "newest": "2026-12-01T19:36:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T13:40:07+00:00"
+   "newest": "2026-12-02T13:45:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T12:54:32+00:00"
+   "newest": "2026-12-02T13:42:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T13:25:39+00:00"
+   "newest": "2026-12-02T13:38:10+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 22,
+   "count": 25,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:17:09+00:00"
+   "newest": "2026-12-02T12:43:51+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T13:32:26+00:00"
+   "newest": "2026-12-02T13:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T12:05:15+00:00"
+   "newest": "2026-12-02T13:44:52+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -345,6 +345,57 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US parliamentarians will question Nvidia's legal director about chip smuggling to China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0KL:0/",
+   "published_utc": "2026-12-02T13:45:05+00:00",
+   "title_original": "Parlamentares dos EUA vão interrogar o diretor jurídico da Nvidia sobre o contrabando de chips para a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "d1e87ed03894b377"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0UK:0-us-lawmakers-to-question-nvidia-general-counsel-over-chip-smuggling-to-china/",
+   "published_utc": "2026-12-02T13:44:29+00:00",
+   "title_original": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "469a53a5c2ebe226"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "PR Newswire",
+   "title_en": "AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy",
+   "url": "https://www.tradingview.com/news/prnewswire:1bbfcffc60743:0-amtd-digital-s-subsidiary-tge-announces-expansion-on-taiwan-strategy/",
+   "published_utc": "2026-12-02T13:35:00+00:00",
+   "title_original": "AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy",
+   "region": "taiwan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d4563a3097169e3a"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "North Korean leader Kim visits China - Ask experts about the possibility of a US-North Korea summit meeting",
@@ -360,40 +411,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2e8f8e9fdcbe3876"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US parliamentarians will question Nvidia's legal director about chip smuggling to China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0IY:0/",
-   "published_utc": "2026-12-02T13:11:04+00:00",
-   "title_original": "Parlamentares dos EUA vão interrogar o diretor jurídico da Nvidia sobre o contrabando de chips para a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "8b3bb052f135ea35"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0OH:0-us-lawmakers-to-question-nvidia-general-counsel-over-chip-smuggling-to-china/",
-   "published_utc": "2026-12-02T13:10:32+00:00",
-   "title_original": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7ecf9f170bbfdbbd"
   },
   {
    "source_id": "gn_jp_investing",
@@ -1368,23 +1385,6 @@
    "live_wire": false,
    "manual": false,
    "id": "254e823e959fe57c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Intervention Unlikely to Halt Yen's Latest Slide — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202000073:0-intervention-unlikely-to-halt-yen-s-latest-slide-market-talk/",
-   "published_utc": "2026-12-02T05:54:00+00:00",
-   "title_original": "Intervention Unlikely to Halt Yen's Latest Slide — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5cfbc3ff882574cd"
   },
   {
    "source_id": "korea_herald_biz",
@@ -7097,6 +7097,24 @@
    "id": "6fad6a50bcd173a0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经_金融信息服务商",
+   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZNRUFOendUUFJiU09BOWR6d0hGT3VwQXN4QjBtSEYzLTFFQmFtU1pqMkU3Y1RYbFpRc0J0Y3lwTF9iQm9lcXFoSDV6ekdJWWxIY0E5ZUFNcDhMcUk0Y2pIZjZPUEFYU1Z3dU9ISmhMN2NzbkZqV2I3a2ZyelVOR0xVa2FFUQ?oc=5",
+   "published_utc": "2026-11-30T04:07:30+00:00",
+   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9b826726eee6deaf"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Samsung foundry could land Amazon, Google server CPU orders",
@@ -7112,24 +7130,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f89401e5aac01457"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CU010anRrY05qOVVlTGJiVTFWeFM3NEFRRWNoTXZtMDlJX2NRVXNVTFIxNUR6QndfMWNUQTJYU0dvZHU4Q3ZpS3JvYlZHMjVPUWozb2Nic1RsQ1FJd3RSel9vWkFLMVByT09ER0tMTE9VVTJHbWR1RzRsaXVjUWM?oc=5",
-   "published_utc": "2026-11-30T03:52:50+00:00",
-   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "de52c5dd4229fa7d"
   },
   {
    "source_id": "mof_jp",
