@@ -7,25 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T06:03:56.436041+00:00
+Última coleta: 2026-12-02T06:12:43.493590+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
   🇨🇳 China          944
-  🇹🇼 Taiwan         324
-  🇰🇷 Coreia do Sul  753
+  🇹🇼 Taiwan         323
+  🇰🇷 Coreia do Sul  754
 
 ## O que já está no feed (não repita)
 
+  - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
   - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
+  - [japan] Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
+  - [korea] Prices rise 60% in North Korea, currency depreciates significantly, wages 20 times more likely to be an influe
   - [japan] Intervention Unlikely to Halt Yen's Latest Slide — Market Talk
   - [korea] AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand
   - [korea] Korea's potential growth rate edges up for first time since 2000s: BOK
-  - [japan] Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
   - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
   - [korea] Dividend outflows pose fresh test for Korean won
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
   - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
+  - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
   - [korea] Top Stock Investors Now: Top 1% Buy Hynix, Sell Samsung Electronics as Both Rise
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
   - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
-  - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
-  - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
-  - [korea] South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T06:03:56+00:00",
+      "published_utc": "2026-12-02T06:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

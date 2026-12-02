@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T06:03:56.436041+00:00",
- "collected_at_utc": "2026-12-02T06:03:56.436041+00:00",
+ "generated_at_utc": "2026-12-02T06:12:43.493590+00:00",
+ "collected_at_utc": "2026-12-02T06:12:43.493590+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 979,
   "china": 944,
-  "taiwan": 324,
-  "korea": 753
+  "taiwan": 323,
+  "korea": 754
  },
- "elapsed_s": 98.6,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:06:00+00:00"
+   "newest": "2026-12-02T04:22:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 165,
    "error": "",
-   "newest": "2026-12-02T05:36:34+00:00"
+   "newest": "2026-12-02T06:00:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T05:36:34+00:00"
+   "newest": "2026-12-02T05:54:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:27:33+00:00"
+   "newest": "2026-12-02T05:49:12+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 18,
+   "count": 26,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T03:39:59+00:00"
+   "newest": "2026-12-02T06:05:51+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T06:02:32+00:00"
+   "newest": "2026-12-02T06:12:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T01:04:41+00:00"
+   "newest": "2026-12-02T04:05:44+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:20:39+00:00"
+   "newest": "2026-12-02T05:54:40+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-02T05:27:33+00:00"
+   "newest": "2026-12-02T06:09:38+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:34:33+00:00"
+   "newest": "2026-12-02T05:46:18+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures",
+   "url": "https://www.tradingview.com/news/seekingalpha:f7e5fd2d9094b:0-asian-equities-advance-on-u-s-tech-strength-as-investors-await-china-pmi-and-u-s-jobs-figures/",
+   "published_utc": "2026-12-02T06:07:13+00:00",
+   "title_original": "Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1dd00a0ad9447124"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -360,6 +377,42 @@
    "live_wire": true,
    "manual": false,
    "id": "36dc9d7827bf0326"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+   "url": "https://www.investing.com/news/economy-news/analysisbank-of-japan-faces-pressure-on-messaging-ratehike-plans-from-hawkish-fed-and-strong-dollar-5060384",
+   "published_utc": "2026-12-02T05:54:40+00:00",
+   "title_original": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e37db1cd7155547"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prices rise 60% in North Korea, currency depreciates significantly, wages 20 times more likely to be an influence, Bank of Korea reports (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMcEhxbGUtMHVWY1JkUnR1U0tDOVQ4QldjVkNnOGpjcWxGMWNZaUxSQnR0ay1QUlg1aE8zVmV2TnFwbDRkTGpwQlhpdXpmZlF0a1FjT3FiUUZRaG9PWnZ1YV9TV2dSS3VKY2xRUV95dDJieDA3WEJZcWNUbGNvb1U?oc=5",
+   "published_utc": "2026-12-02T05:54:40+00:00",
+   "title_original": "北朝鮮で物価60％上昇 通貨は大幅安 賃金20倍が影響か 韓国銀行が報告（テレビ朝日系（ANN））",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "254e823e959fe57c"
   },
   {
    "source_id": "tradingview_live",
@@ -412,23 +465,6 @@
    "live_wire": false,
    "manual": false,
    "id": "002d6234f2c79735"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C1ZM:0-bank-of-japan-faces-pressure-on-messaging-rate-hike-plans-from-hawkish-fed-and-strong-dollar/",
-   "published_utc": "2026-12-02T05:42:32+00:00",
-   "title_original": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6e9c7948a0e54527"
   },
   {
    "source_id": "korea_herald_biz",
@@ -498,6 +534,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d1851a5abbfc438f"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
+   "published_utc": "2026-12-02T04:55:00+00:00",
+   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "afd6fa52c67af93b"
   },
   {
    "source_id": "investing_live",
@@ -1368,23 +1421,6 @@
    "id": "781ed5d37e14a1ae"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen at Weakest Since July Puts Traders on Intervention Watch",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
-   "published_utc": "2026-12-02T01:05:00+00:00",
-   "title_original": "Yen at Weakest Since July Puts Traders on Intervention Watch",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "00e70048cc0ae3f7"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "S. Korea to cut import duties on 88 items by an estimated W927.8b next year",
@@ -1951,6 +1987,23 @@
    "id": "58e0a90b5b7171d8"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
+   "published_utc": "2026-12-01T16:55:23+00:00",
+   "title_original": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "00e70048cc0ae3f7"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
@@ -2000,23 +2053,6 @@
    "live_wire": false,
    "manual": false,
    "id": "27665df80a332a47"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
-   "published_utc": "2026-12-01T16:02:00+00:00",
-   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "afd6fa52c67af93b"
   },
   {
    "source_id": "tradingview_live",
@@ -3506,24 +3542,6 @@
    "id": "941b01d94bae2241"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
-   "published_utc": "2026-12-01T02:41:00+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "88c20f6a173b886f"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications",
@@ -3731,6 +3749,24 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
+   "published_utc": "2026-12-01T01:28:17+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -11322,7 +11358,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -11334,7 +11370,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "77395d1dfddeb88f"
+   "id": "8645cc1d3a719761"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -12942,23 +12978,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14197,6 +14216,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -16646,7 +16682,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "The People's Bank of China launched an MLF operation of 800 billion yuan, which reduced the maturity amount by 200 billion yuan, and the unmatured balance dropped to 7.2 trillion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNUJEWEFsbmR2N1ZUMDFUeEV2NWE5REVpMnJmR2VWc2JYU0d3R29Hd2puZE5NUFAyam5BTzVGRDQtMUl0eV80ZEtZSTNEZHdUb2YtTHZXdHF1QlJQZXd1YklKMlVqT2hJS0xIdlJheDZhQUllRk9J?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3bXVmbU4tdXZlVlNwV1g1bW5pM010VTlpMlpiUG1OU040WXAxQXpWZGxQZzN5ejM4LW9vNzVKckd0TUNodVdPZXFlMnhKdzFDd3VIcHhiTV9MQVRQbWJ3VXJIT2VVRUNaX2stUHZLRmk5bkhJanVjYg?oc=5",
    "published_utc": "2026-11-25T06:14:00+00:00",
    "title_original": "中国央行开展8,000亿MLF操作较到期量减2,000亿，未到期余额降至72,000亿元",
    "region": "china",
@@ -16658,7 +16694,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "767d8f5b93c7c60c"
+   "id": "a6c8fe6f92f97656"
   },
   {
    "source_id": "nikkei_asia",
@@ -51829,41 +51865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7801b9acd6ffe0a0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "Taiwan Temple Abbot and Son Accused of Embezzling Nearly 70 Million Yuan and Laundering Funds Through Crypto",
-   "url": "https://www.tradingview.com/news/binance_news:658966196094b:0-taiwan-temple-abbot-and-son-accused-of-embezzling-nearly-70-million-yuan-and-laundering-funds-through-crypto/",
-   "published_utc": "2026-11-07T07:11:40+00:00",
-   "title_original": "Taiwan Temple Abbot and Son Accused of Embezzling Nearly 70 Million Yuan and Laundering Funds Through Crypto",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "677b81672c038f99"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank's interest rate \"changes the anchor\": new changes in monetary policy transmission from 7 days to overnight_Domestic Economy",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fMHlyYzc1MEE0OGgtZ3BjN2JPTTQxcjFRdUJfcmZtRTVNLV8tbElldC1zWjJBR1ZPaDU4aTFPRzE2OHZhZmxoMFpReUgyUDhSejFwYjk0djIxRlZHXzVkdnFCTTE?oc=5",
-   "published_utc": "2026-11-07T06:35:16+00:00",
-   "title_original": "央行利率“换锚”：从7天到隔夜货币政策传导新变化_国内经济",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "41a23b3812fefef7"
   },
   {
    "source_id": "manual_ia",
