@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T21:42:42.805288+00:00
+Última coleta: 2026-12-02T21:52:43.199630+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
+  🇯🇵 Japão          970
   🇨🇳 China          948
   🇹🇼 Taiwan         328
-  🇰🇷 Coreia do Sul  753
+  🇰🇷 Coreia do Sul  754
 
 ## O que já está no feed (não repita)
 
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
+  - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
   - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
+  - [japan] 160 yen level again! The weak yen is putting an end to the Takaichi administration. Shift to aggressive fiscal
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Lawmakers set to grill Nvidia general counsel on chip smuggling to China
   - [japan] On Yen-tervention Watch Again — WSJ
   - [japan] Dollar clings near 21-month peak as yen breaches Tokyo’s red line
-  - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
-  - [korea] Chip boom lifts South Korea’s potential growth for first time in two decades
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T21:42:43+00:00",
+      "published_utc": "2026-12-02T21:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
