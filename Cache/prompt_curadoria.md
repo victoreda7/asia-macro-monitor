@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T11:42:42.430087+00:00
+Última coleta: 2026-12-02T11:53:05.946524+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -31,7 +31,6 @@ Total: 3000 manchetes
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
-  - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
   - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [korea] Bank of Korea Raises Estimates of South Korea's Potential Economic Growth
   - [china] China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
+  - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T11:42:42+00:00",
+      "published_utc": "2026-12-02T11:53:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
