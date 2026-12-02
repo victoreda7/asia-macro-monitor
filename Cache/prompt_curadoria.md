@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T02:52:48.376212+00:00
+Última coleta: 2026-12-02T03:02:42.819733+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
   - [japan] Bank of Japan Accounts (November 30)
+  - [japan] BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar
   - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
   - [japan] Japan ready to take decisive action on forex, finance minister says
   - [korea] South Korea's Wider Current Account Surplus Supports Won — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Inflation Eases in November — Update
   - [korea] South Korea November inflation softens to 7-month low
   - [japan] Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap
-  - [korea] (LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T02:52:48+00:00",
+      "published_utc": "2026-12-02T03:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
