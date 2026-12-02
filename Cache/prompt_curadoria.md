@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T16:04:28.190758+00:00
+Última coleta: 2026-12-02T16:12:42.558407+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [china] SY: Aesthetic revenue doubled, while restructuring charges drove a CNY 290m net loss
   - [japan] SMBC Nikko aims to hit 100 billion yen revenue with Jefferies JV, CEO says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
   - [china] China stocks consolidate, tech shares outperform on chipmaker gains
   - [japan] Japanese Yen's Slide Raises Intervention Risk — Market Talk
-  - [taiwan] Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T16:04:28+00:00",
+      "published_utc": "2026-12-02T16:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
