@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T20:52:42.866037+00:00
+Última coleta: 2026-12-02T21:02:46.148867+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          970
   🇨🇳 China          948
-  🇹🇼 Taiwan         327
-  🇰🇷 Coreia do Sul  755
+  🇹🇼 Taiwan         328
+  🇰🇷 Coreia do Sul  754
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
+  - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
   - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
   - [japan] Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
   - [korea] Chip boom lifts South Korea’s potential growth for first time in two decades
   - [japan] Yen Falls Against Majors
-  - [china] China's central bank buys net 150 billion yuan of sovereign bonds in November
-  - [china] Central Bank: Net investment in open market government bond sales in November was 150 billion yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T20:52:43+00:00",
+      "published_utc": "2026-12-02T21:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
