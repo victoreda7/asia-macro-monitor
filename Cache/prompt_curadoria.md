@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T08:32:45.909273+00:00
+Última coleta: 2026-12-02T08:42:42.684239+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
+  🇯🇵 Japão          975
   🇨🇳 China          946
-  🇹🇼 Taiwan         324
+  🇹🇼 Taiwan         323
   🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
+  - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
+  - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
   - [china] China stocks consolidate, tech shares outperform on chipmaker gains
   - [japan] Japanese Yen's Slide Raises Intervention Risk — Market Talk
   - [taiwan] Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Dividend outflows pose fresh test for Korean won
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
   - [china] Lutnick to testify after refusal amid Nvidia China chip probe: report
-  - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
-  - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T08:32:46+00:00",
+      "published_utc": "2026-12-02T08:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
