@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T10:12:53.466843+00:00
+Última coleta: 2026-12-02T10:22:48.272580+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          974
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: Net investment in open market government bond sales in November was 150 billion yuan
   - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
   - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
   - [korea] Prices rise 60% in North Korea, currency depreciates significantly, wages 20 times more likely to be an influe
   - [japan] Intervention Unlikely to Halt Yen's Latest Slide — Market Talk
-  - [korea] AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T10:12:53+00:00",
+      "published_utc": "2026-12-02T10:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
