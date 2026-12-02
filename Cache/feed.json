@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T10:52:44.171520+00:00",
- "collected_at_utc": "2026-12-02T10:52:44.171520+00:00",
+ "generated_at_utc": "2026-12-02T11:03:00.042776+00:00",
+ "collected_at_utc": "2026-12-02T11:03:00.042776+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 972,
+  "japan": 973,
   "china": 948,
   "taiwan": 324,
-  "korea": 756
+  "korea": 755
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 45.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:18:00+00:00"
+   "newest": "2026-12-01T19:36:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T10:47:02+00:00"
+   "newest": "2026-12-02T10:49:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:47:40+00:00"
+   "newest": "2026-12-02T09:04:55+00:00"
   },
   {
    "source_id": "ked_global",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T10:52:13+00:00"
+   "newest": "2026-12-02T11:02:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T10:20:00+00:00"
+   "newest": "2026-12-02T10:42:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:17:00+00:00"
+   "newest": "2026-12-02T09:12:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Lawmakers set to grill Nvidia general counsel on chip smuggling to China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N479053:0-lawmakers-set-to-grill-nvidia-general-counsel-on-chip-smuggling-to-china/",
+   "published_utc": "2026-12-02T11:00:00+00:00",
+   "title_original": "Lawmakers set to grill Nvidia general counsel on chip smuggling to China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "be68fac169f85bd9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "On Yen-tervention Watch Again — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202002055:0-on-yen-tervention-watch-again-wsj/",
+   "published_utc": "2026-12-02T10:54:00+00:00",
+   "title_original": "On Yen-tervention Watch Again — WSJ",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2beb72c8a4a2cfc8"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1529,23 +1563,6 @@
    "id": "65c8ca46d2bd3dec"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yuan slips against dollar, climbs to strongest trade-weighted level since 2022",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D09O:0-yuan-slips-against-dollar-climbs-to-strongest-trade-weighted-level-since-2022/",
-   "published_utc": "2026-12-02T03:58:00+00:00",
-   "title_original": "Yuan slips against dollar, climbs to strongest trade-weighted level since 2022",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "16be9e748f4f1101"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%",
@@ -1683,24 +1700,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5ef86ec6642786e1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D020:0-south-korea-central-bank-sees-2026-2028-potential-economic-growth-rate-at-2-4-on-ai-boom/",
-   "published_utc": "2026-12-02T03:00:00+00:00",
-   "title_original": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "86c85a3990215e4e"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1980,6 +1979,23 @@
    "live_wire": false,
    "manual": false,
    "id": "53bf0d14ed3bf838"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
+   "published_utc": "2026-12-02T01:05:00+00:00",
+   "title_original": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "00e70048cc0ae3f7"
   },
   {
    "source_id": "korea_herald_biz",
@@ -2496,23 +2512,6 @@
    "id": "58e0a90b5b7171d8"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen at Weakest Since July Puts Traders on Intervention Watch",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
-   "published_utc": "2026-12-01T16:55:23+00:00",
-   "title_original": "Yen at Weakest Since July Puts Traders on Intervention Watch",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "00e70048cc0ae3f7"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
@@ -2996,8 +2995,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3011,7 +3010,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -4708,23 +4707,6 @@
    "id": "9502cc83d1fd72ff"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Wa3BGSHFkX1BfaDkwLVBIVndhbVU3TTNGdlBxUGhuUE5ORVI1aVI3YzBQdGFGRmd1VDM1ekw3QjRaNTV6MTZVRnNBa3BHMFZCTFZZc0dQbUJoRkJCZUh4cXpqVQ?oc=5",
-   "published_utc": "2026-11-30T21:52:06+00:00",
-   "title_original": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d19361c8c22e47c"
-  },
-  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
@@ -6085,6 +6067,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fa1a19e81441b560"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Wa3BGSHFkX1BfaDkwLVBIVndhbVU3TTNGdlBxUGhuUE5ORVI1aVI3YzBQdGFGRmd1VDM1ekw3QjRaNTV6MTZVRnNBa3BHMFZCTFZZc0dQbUJoRkJCZUh4cXpqVQ?oc=5",
+   "published_utc": "2026-11-30T07:52:06+00:00",
+   "title_original": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d19361c8c22e47c"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -13505,23 +13504,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14493,6 +14475,24 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴데일리 경제",
+   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
+   "published_utc": "2026-11-26T03:25:00+00:00",
+   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "30e5bf209af03965"
   },
   {
    "source_id": "gn_kr_yonhap",
