@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T17:22:43.244508+00:00
+Última coleta: 2026-12-02T17:32:44.685530+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Takaichi's tax cut push crowds out plans for more defense spending
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
   - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
-  - [korea] South Korea's Parties Reach 825 Trillion-Won Budget Deal, Compromise on Future Fund
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T17:22:43+00:00",
+      "published_utc": "2026-12-02T17:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
