@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T11:12:44.466831+00:00",
- "collected_at_utc": "2026-12-02T11:12:44.466831+00:00",
+ "generated_at_utc": "2026-12-02T11:22:42.230677+00:00",
+ "collected_at_utc": "2026-12-02T11:22:42.230677+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 971,
-  "china": 948,
+  "japan": 972,
+  "china": 947,
   "taiwan": 324,
   "korea": 757
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:26:14+00:00"
+   "newest": "2026-12-02T10:45:38+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:18:00+00:00"
+   "newest": "2026-12-01T19:36:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T11:07:01+00:00"
+   "newest": "2026-12-02T11:03:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:04:55+00:00"
+   "newest": "2026-12-02T11:03:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 22,
+   "count": 29,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T11:12:21+00:00"
+   "newest": "2026-12-02T11:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:06:14+00:00"
+   "newest": "2026-12-02T04:05:44+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:30:21+00:00"
+   "newest": "2026-12-02T03:06:11+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Yen Falls Amid Risk-on Mood",
+   "url": "https://www.tradingview.com/news/dpa_afx:ab9139d073cfb:0-yen-falls-amid-risk-on-mood/",
+   "published_utc": "2026-12-02T11:20:21+00:00",
+   "title_original": "Yen Falls Amid Risk-on Mood",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "67770179e7e0b025"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1006,24 +1023,6 @@
    "id": "cab01e97e31259bd"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjRtR254UXhZbVlpdmg2VWl6d1F4blhVU2VsTzI3NHdrU1FkM19ZWFFISm05azkxRTRUVmw1UVhYVmZtU0ZMQk5OX2lmd1UwU2dHM3Y0NGVwTk1iVU9pYnY4cGtwMEI0NmVnSFZGbWJxMnhxODBkWlB4LUtjbWhsUThnZVJnVU8tMkZJ?oc=5",
-   "published_utc": "2026-12-02T06:58:02+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ba4934d1499cb66c"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -1598,23 +1597,6 @@
    "id": "49793f4230adad63"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Busy bridge traffic shows importance of Chinese trade to North Korea",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C063:0-busy-bridge-traffic-shows-importance-of-chinese-trade-to-north-korea/",
-   "published_utc": "2026-12-02T04:01:00+00:00",
-   "title_original": "Busy bridge traffic shows importance of Chinese trade to North Korea",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "65c8ca46d2bd3dec"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%",
@@ -1682,6 +1664,24 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网财经",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -10062,7 +10062,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "新浪财经",
    "title_en": "The central bank takes action, and 794 billion yuan of overnight reverse repos are coming",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1RWMxYXBMLWZDNlotc3BkM3VaT0dEN1AzaFpzSUFTNW04NTZ6OVdfWmQwZmp6ODRYOGptVEg5SnhkMXVBd2RMQktvYlYweGdpbHljaVhGOXFuZmlBTUV2X3pCYm1ld25JeTFHMjdnV1pISjlfQ2tkMDc3M3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XMFBHMHU0NDc0SVNENDBaWkVQS2FSQm5ZTldFdHpyOWpJenlzT2tzc29DUHRkSVRFdHJhZUp0SzMxZmVNRGtfQ0NHY1huTXEtYXQxME9meldkT2Nya0pSUWpUY1NBR0xFU3ZPeG5n?oc=5",
    "published_utc": "2026-11-27T10:04:49+00:00",
    "title_original": "央行出手，7940亿元隔夜逆回购来了",
    "region": "china",
@@ -10074,7 +10074,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "df96d743d41531e1"
+   "id": "015db792edfc56b6"
   },
   {
    "source_id": "tradingview_live",
@@ -13555,23 +13555,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -14543,6 +14526,24 @@
    "live_wire": false,
    "manual": false,
    "id": "db7c5d70ddcc621b"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴데일리 경제",
+   "title_en": "[Photo] Bank of Korea monetary policy direction press conference",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bWNkejZ2cUhmWC1OYUIzX2dSZlBTWWtwR2dBVHo3WWFaWHhpLXVEaUxrUU1jWG5zMlRRV3YzcEViSjRHNEhDWmFydE1XMHNFcVQzQWpZSHBXZ0NDZVRFSXJoZWdadm92TVpRSEQ4RnIzNkdLMHNzZEJqQdIBgAFBVV95cUxNZE5zQ3JKd2YxQ3MtQm4wZ0J5WGVSdkgzd29HWkhRY3dMRFhxMFFpOXFwRGg0UUZCTU1VZlI3V0FjUUF2UHBlTjkwZDg0Y2MxdWhvWUtjeXg2ZkVWeld0Z2NTYjQxeGxSd0xIdFlqZ3Q4X0J4QVhBT3BrdXdqclludg?oc=5",
+   "published_utc": "2026-11-26T03:25:00+00:00",
+   "title_original": "[포토] 한국은행 통화정책방향 기자간담회",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "30e5bf209af03965"
   },
   {
    "source_id": "gn_kr_yonhap",

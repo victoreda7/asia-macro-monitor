@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T11:12:44.466831+00:00
+Última coleta: 2026-12-02T11:22:42.230677+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
-  🇨🇳 China          948
+  🇯🇵 Japão          972
+  🇨🇳 China          947
   🇹🇼 Taiwan         324
   🇰🇷 Coreia do Sul  757
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Falls Amid Risk-on Mood
   - [china] Lawmakers set to grill Nvidia general counsel on chip smuggling to China
   - [japan] On Yen-tervention Watch Again — WSJ
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
@@ -55,7 +56,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea Raises Estimates of South Korea's Potential Economic Growth
   - [china] China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
-  - [china] The central bank launches 706 billion yuan overnight reverse repurchase operation
   - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T11:12:44+00:00",
+      "published_utc": "2026-12-02T11:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
