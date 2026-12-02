@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T06:42:43.164435+00:00",
- "collected_at_utc": "2026-12-02T06:42:43.164435+00:00",
+ "generated_at_utc": "2026-12-02T06:52:49.308215+00:00",
+ "collected_at_utc": "2026-12-02T06:52:49.308215+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 979,
+  "japan": 978,
   "china": 945,
-  "taiwan": 323,
-  "korea": 753
+  "taiwan": 322,
+  "korea": 755
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:22:00+00:00"
+   "newest": "2026-12-02T05:36:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T06:31:24+00:00"
+   "newest": "2026-12-02T06:47:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T05:54:40+00:00"
+   "newest": "2026-12-02T06:36:50+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 26,
    "error": "",
-   "newest": "2026-12-02T03:22:48+00:00"
+   "newest": "2026-12-02T04:07:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T06:42:00+00:00"
+   "newest": "2026-12-02T06:51:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:54:40+00:00"
+   "newest": "2026-12-02T06:42:04+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-02T06:09:38+00:00"
+   "newest": "2026-12-02T06:46:49+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T05:54:19+00:00"
+   "newest": "2026-12-02T06:31:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,43 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Prices rise 60% in North Korea, Bank of Korea",
+   "url": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
+   "published_utc": "2026-12-02T06:42:04+00:00",
+   "title_original": "北朝鮮で物価が60%上昇 韓国銀行",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8118815ed73469ea"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Korea reports",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5aUpWd2pSREJiU2RMSzUwaGw4U0poQ2ZEblZpZEpfbl9BZHZQcDM4aGRvdXhiTTA4M1g5d19JQzNjVXVlT2ViNVFtVFZhWmEz?oc=5",
+   "published_utc": "2026-12-02T06:42:04+00:00",
+   "title_original": "北朝鮮で物価60％上昇 通貨は大幅安 賃金20倍が影響か 韓国銀行が報告",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "35013e29538aa372"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -482,6 +519,24 @@
    "live_wire": false,
    "manual": false,
    "id": "002d6234f2c79735"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5",
+   "published_utc": "2026-12-02T05:36:00+00:00",
+   "title_original": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
+   "region": "korea",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1448cb8959497334"
   },
   {
    "source_id": "korea_herald_biz",
@@ -761,6 +816,24 @@
    "id": "9eea85dc2f0512cc"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财中社",
+   "title_en": "The central bank launched a 706 billion yuan overnight reverse repurchase operation with an interest rate of 1.25% and a net withdrawal of 691 billion yuan.",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IdjF6cFhVZ2ZadTREUHlrcWtEMWtWa1BjSUI4YXZRenJnWjYwdFBoamxTMlZDRW5lMVR5TEZTSE9fY3JEMnFOalF4SXBhaXJGck1hd01kcW5xa3F0VTZNakhaMXM?oc=5",
+   "published_utc": "2026-12-02T04:07:00+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作 利率1.25% 净回笼6910亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "40c167db08ebceae"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
@@ -984,24 +1057,6 @@
    "live_wire": true,
    "manual": false,
    "id": "86c85a3990215e4e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5",
-   "published_utc": "2026-12-02T02:56:00+00:00",
-   "title_original": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1448cb8959497334"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51814,58 +51869,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7d7ffc058bdbf3d9"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Wave of rising prices, including university festivals Waseda Festival management ``As cheap as possible''",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261107de72163",
-   "published_utc": "2026-11-07T10:45:54+00:00",
-   "title_original": "物価高の波 大学の学園祭にも 早稲田祭の運営「少しでも安く」",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "71900de2957edae3"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China flags weak domestic demand as policymakers prepare 2027 growth measures",
-   "url": "https://www.investing.com/news/economy-news/china-flags-weak-domestic-demand-as-policymakers-prepare-2027-growth-measures-5009793",
-   "published_utc": "2026-11-07T09:54:30+00:00",
-   "title_original": "China flags weak domestic demand as policymakers prepare 2027 growth measures",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d1fba57bcd9a1d0"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Central bank faces issues in curbing Taiwan dollar volatility: Experts",
-   "url": "https://focustaiwan.tw/business/202611070008",
-   "published_utc": "2026-11-07T08:40:34+00:00",
-   "title_original": "Central bank faces issues in curbing Taiwan dollar volatility: Experts",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "41e52cb028c85d81"
   },
   {
    "source_id": "manual_ia",

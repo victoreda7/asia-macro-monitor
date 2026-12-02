@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T06:42:43.164435+00:00
+Última coleta: 2026-12-02T06:52:49.308215+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
+  🇯🇵 Japão          978
   🇨🇳 China          945
-  🇹🇼 Taiwan         323
-  🇰🇷 Coreia do Sul  753
+  🇹🇼 Taiwan         322
+  🇰🇷 Coreia do Sul  755
 
 ## O que já está no feed (não repita)
 
+  - [korea] Prices rise 60% in North Korea, Bank of Korea
+  - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
   - [china] Sunac China registers computing-power unit as developers eye AI infrastructure
   - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
   - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
@@ -25,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Intervention Unlikely to Halt Yen's Latest Slide — Market Talk
   - [korea] AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand
   - [korea] Korea's potential growth rate edges up for first time since 2000s: BOK
+  - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
   - [korea] Dividend outflows pose fresh test for Korean won
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
@@ -41,6 +44,7 @@ Total: 3000 manchetes
   - [china] Huang testifies on China chip diversion; Meeks says Huang cites ballroom donation ask before H200 approval
   - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
   - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
+  - [china] The central bank launched a 706 billion yuan overnight reverse repurchase operation with an interest rate of 1
   - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [china] Jensen Huang Says Nvidia AI Chips Were Diverted to China
   - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
   - [korea] Woori Bank raises deposit and savings interest rates by up to 0.25%p... Reflection of base interest rate incre
-  - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
-  - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
-  - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
-  - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T06:42:43+00:00",
+      "published_utc": "2026-12-02T06:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
