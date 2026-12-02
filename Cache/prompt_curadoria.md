@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T00:42:42.615050+00:00
+Última coleta: 2026-12-02T00:52:43.420812+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
   🇨🇳 China          945
-  🇹🇼 Taiwan         331
-  🇰🇷 Coreia do Sul  739
+  🇹🇼 Taiwan         330
+  🇰🇷 Coreia do Sul  740
 
 ## O que já está no feed (não repita)
 
+  - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
+  - [japan] Japan ready to take decisive action on forex, finance minister says
+  - [korea] South Korea's Wider Current Account Surplus Supports Won — Market Talk
+  - [korea] South Korea's ruling, opposition parties agree on 2027 budget plan, Yonhap reports
   - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
   - [korea] South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target
   - [taiwan] Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Eurozone inflation fell to 3.7% in November, still above central bank target | International
   - [china] Australian Dollar Rises After China PMI Data
   - [china] China's BYD sales growth slows as export momentum weakens
-  - [taiwan] Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan
-  - [taiwan] Taiwan's manufacturing slows amid concerns over AI development
-  - [china] The important, yet untold, story of Chinese students abroad
-  - [japan] Chubu economic community orders monetary policy to Bank of Japan governor, calls for attention to small and me
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T00:42:42+00:00",
+      "published_utc": "2026-12-02T00:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
