@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T05:42:43.833377+00:00
+Última coleta: 2026-12-02T05:52:43.333682+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          947
+  🇯🇵 Japão          979
+  🇨🇳 China          945
   🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  750
+  🇰🇷 Coreia do Sul  751
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's potential growth rate edges up for first time since 2000s: BOK
+  - [japan] Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
   - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
   - [korea] Dividend outflows pose fresh test for Korean won
   - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
@@ -24,6 +26,7 @@ Total: 3000 manchetes
   - [china] Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist
   - [korea] Top Stock Investors Now: Top 1% Buy Hynix, Sell Samsung Electronics as Both Rise
+  - [china] Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidi
   - [japan] Japan weighs 3% of GDP for defense and security
   - [china] U.S.-China Chip Supply Dynamics Unlikely to Change Fundamentally — Market Talk
   - [taiwan] Fubon Financial estimates that the central bank will raise interest rates by half this year and next, and the 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Govt. to buy existing homes to expand rental housing supply
   - [japan] Citi Sees Yen Intervention Near 164, Aiming to Push Dollar-Yen Toward 155
   - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
-  - [japan] Japan futures rebound as oil jumps, weaker yen provides support
-  - [korea] BOK expects core inflation to continue rising around 3%
-  - [korea] South Korea's 2027 budget proposal of 100 trillion yen more than government proposal = ruling and opposition p
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T05:42:44+00:00",
+      "published_utc": "2026-12-02T05:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
