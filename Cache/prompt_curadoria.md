@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T09:02:41.994165+00:00
+Última coleta: 2026-12-02T09:12:43.413255+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar holds near 21-month high on Fed bets as yen breaches 160
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
   - [china] China stocks consolidate, tech shares outperform on chipmaker gains
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [korea] Samsung’s DRAM investment to nearly triple as production gains lag
   - [korea] Dividend outflows pose fresh test for Korean won
-  - [japan] Japan may review pledge with BOJ to fight deflation as risk fades, adviser says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T09:02:42+00:00",
+      "published_utc": "2026-12-02T09:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
