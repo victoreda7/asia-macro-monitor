@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T10:42:42.973197+00:00
+Última coleta: 2026-12-02T10:52:44.171520+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
-  🇨🇳 China          949
+  🇨🇳 China          948
   🇹🇼 Taiwan         324
-  🇰🇷 Coreia do Sul  755
+  🇰🇷 Coreia do Sul  756
 
 ## O que já está no feed (não repita)
 
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
+  - [korea] Chip boom lifts South Korea’s potential growth for first time in two decades
   - [japan] Yen Falls Against Majors
   - [china] China's central bank buys net 150 billion yuan of sovereign bonds in November
   - [china] Central Bank: Net investment in open market government bond sales in November was 150 billion yuan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com
   - [korea] Prices rise 60% in North Korea, Bank of Korea
   - [china] Sunac China registers computing-power unit as developers eye AI infrastructure
-  - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T10:42:43+00:00",
+      "published_utc": "2026-12-02T10:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
