@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T03:16:48.633547+00:00
+Última coleta: 2026-12-02T03:22:43.262025+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          943
+  🇨🇳 China          942
   🇹🇼 Taiwan         328
-  🇰🇷 Coreia do Sul  744
+  🇰🇷 Coreia do Sul  745
 
 ## O que já está no feed (não repita)
 
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
+  - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
   - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
   - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias
   - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
-  - [korea] South Korea's Inflation Eases in November — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T03:16:48+00:00",
+      "published_utc": "2026-12-02T03:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
