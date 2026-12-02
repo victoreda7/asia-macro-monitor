@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T14:52:42.757460+00:00
+Última coleta: 2026-12-02T15:04:46.800391+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] SMBC Nikko aims to hit 100 billion yen revenue with Jefferies JV, CEO says
+  - [korea] South Korea’s Budget Backs 210,000 More Jobs, 6% Childcare Subsidy Rise
   - [korea] Uber adds Motional's driverless Hyundai robotaxis in Las Vegas
   - [korea] South Korea takes measures to counter the flood of Chinese EVs
   - [china] Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Fubon Financial: Record 9M subsidiary growth and FVOCI gains lifted total earnings to TWD 249.98bn
   - [korea] South Korean Won-Yen Rate Hits 19-Year Low for Second Day
   - [korea] Tmc Co Ltd To Invest 41.7 Billion Won In Mv Cable Manufacturing Plant
-  - [japan] Collateral Accepted by the Bank of Japan (End of Nov.)
-  - [japan] Japanese Government Bonds Held by the Bank of Japan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T14:52:42+00:00",
+      "published_utc": "2026-12-02T15:04:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
