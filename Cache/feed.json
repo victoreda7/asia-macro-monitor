@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T09:52:42.214245+00:00",
- "collected_at_utc": "2026-12-02T09:52:42.214245+00:00",
+ "generated_at_utc": "2026-12-02T10:02:43.619350+00:00",
+ "collected_at_utc": "2026-12-02T10:02:43.619350+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 323,
   "korea": 757
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T09:48:34+00:00"
+   "newest": "2026-12-02T09:54:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:38:00+00:00"
+   "newest": "2026-12-02T08:43:31+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-02T07:10:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 25,
+   "count": 16,
    "error": "",
-   "newest": "2026-12-02T04:07:00+00:00"
+   "newest": "2026-12-02T03:29:46+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T09:41:19+00:00"
+   "newest": "2026-12-02T10:02:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T07:57:39+00:00"
+   "newest": "2026-12-02T09:52:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-02T09:46:27+00:00"
+   "newest": "2026-12-02T09:51:27+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:06:11+00:00"
+   "newest": "2026-12-02T08:30:21+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:36:51+00:00"
+   "newest": "2026-12-02T08:39:02+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Falls Sharply, Putting Markets on Intervention Watch — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202001676:0-yen-falls-sharply-putting-markets-on-intervention-watch-update/",
+   "published_utc": "2026-12-02T09:58:00+00:00",
+   "title_original": "Yen Falls Sharply, Putting Markets on Intervention Watch — Update",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cd696f8e4a5db0f1"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -3911,6 +3928,24 @@
    "id": "941b01d94bae2241"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
+   "published_utc": "2026-12-01T02:41:00+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "88c20f6a173b886f"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications",
@@ -4118,24 +4153,6 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
-   "published_utc": "2026-12-01T01:28:17+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51854,24 +51871,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f171a282b05a433b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The recent economic situation in Akita Prefecture is \"moderately recovering\" Bank of Japan Akita Branch leaves judgment unchanged for 24 consecutive months (Akita TV)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ZGN0bHhLQV9pbm1rdVNmbTNCNGt4MXExUGZSaHZ6bDZMd1hFT2kzem13SUhFVGtKWk5fNzZXSWV5dm5mQ1VEaElCWl95UFo0WU01YVdIeUhuNThwQkk1WVdwZldoWDA2NEluVzQxWTlOWXczNjczdDNKdmQyMU0?oc=5",
-   "published_utc": "2026-11-08T03:45:01+00:00",
-   "title_original": "最近の秋田県内の景気は「緩やかに回復」 日銀秋田支店が24カ月連続で判断据え置き（秋田テレビ）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "779664463c25b897"
   },
   {
    "source_id": "manual_ia",

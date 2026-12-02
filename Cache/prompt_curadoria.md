@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T09:52:42.214245+00:00
+Última coleta: 2026-12-02T10:02:43.619350+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          974
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
   - [japan] Minister of Finance considers the form of support for people who are not eligible for the consumption tax redu
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand
   - [korea] Korea's potential growth rate edges up for first time since 2000s: BOK
   - [korea] South Korea takes smart farming export push to Argentina
-  - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T09:52:42+00:00",
+      "published_utc": "2026-12-02T10:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
