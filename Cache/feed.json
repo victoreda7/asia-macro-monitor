@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T02:42:47.414340+00:00",
- "collected_at_utc": "2026-12-02T02:42:47.414340+00:00",
+ "generated_at_utc": "2026-12-02T02:52:48.376212+00:00",
+ "collected_at_utc": "2026-12-02T02:52:48.376212+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 984,
+  "japan": 985,
   "china": 944,
   "taiwan": 328,
-  "korea": 744
+  "korea": 743
  },
- "elapsed_s": 28.2,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,17 +65,17 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 47,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-01T21:01:52+08:00"
+   "newest": "2026-12-02T10:16:15+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-02T02:36:21+00:00"
+   "newest": "2026-12-02T02:42:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T00:07:02+00:00"
+   "newest": "2026-12-02T02:42:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T02:27:12+00:00"
+   "newest": "2026-12-02T02:51:46+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T08:15:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T22:50:22+00:00"
+   "newest": "2026-12-01T20:56:51+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T02:41:00+00:00"
+   "newest": "2026-12-02T02:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T00:06:56+00:00"
+   "newest": "2026-12-02T02:41:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T22:12:00+00:00"
+   "newest": "2026-12-02T02:41:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T02:01:55+00:00"
+   "newest": "2026-12-02T02:33:14+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -346,10 +346,28 @@
  "items": [
   {
    "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201010075:0-jgb-yields-rise-across-curve-as-chip-stocks-jump-market-talk/",
+   "published_utc": "2026-12-02T02:47:00+00:00",
+   "title_original": "JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a8f4d082ad4208b2"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Dollar holds near 21-month high, yen faces rising intervention risk",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D06K:0-dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk/",
-   "published_utc": "2026-12-02T02:31:40+00:00",
+   "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
+   "published_utc": "2026-12-02T02:42:55+00:00",
    "title_original": "Dollar holds near 21-month high, yen faces rising intervention risk",
    "region": "japan",
    "topics": [
@@ -357,17 +375,34 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "6fca2db063ce804f"
+   "id": "cab01e97e31259bd"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nvidia faces new congressional push to curb China's access to AI chips",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C2I7:0-nvidia-faces-new-congressional-push-to-curb-china-s-access-to-ai-chips/",
-   "published_utc": "2026-12-02T02:30:42+00:00",
-   "title_original": "Nvidia faces new congressional push to curb China's access to AI chips",
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
+   "published_utc": "2026-12-02T02:41:00+00:00",
+   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "afd6fa52c67af93b"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
+   "url": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215",
+   "published_utc": "2026-12-02T02:36:51+00:00",
+   "title_original": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
    "region": "china",
    "topics": [
     "industrial"
@@ -376,7 +411,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "dfc00e9ea8e70d16"
+   "id": "24f6a2d165d7ce72"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1237,23 +1272,6 @@
    "live_wire": false,
    "manual": false,
    "id": "27665df80a332a47"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
-   "published_utc": "2026-12-01T16:02:00+00:00",
-   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "afd6fa52c67af93b"
   },
   {
    "source_id": "tradingview_live",
@@ -10542,7 +10560,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2VkejdJTlpXZzNYeEd4SUptZHlQdkRiNWRaVThITHZHZ1RCREpDQlc5dldIVWZvS1NfeGJLd01TRXRTY2RNV0JTZERIVjZTcWM4NWF5TFVSWUdqeEZlbFlXWEl6YzhrV0cxYnRUcktrcWprZWZkbGw2R2pnX2JYLU0zbTBENE11VW5kU1VBdm56S0lVNmRub1RIQ21hVWlTejNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNQ05abXFnN3MyYVRMVTRqb2hDZlRNdDhqZDR1X2dOTTZQWDJhZXRzNmxyN1ZLQTBKQmlaR0QyejIzYkY0SUtCZmZxT3haTmZSVWxEVklpT1NzcXduUVA0ckZWeGEtOGt3WUUtNUdqQ2M3ZC1qSGk0WTRVcWxoM2UyM2dTdUlvNGJKalJVaERYc3ZnU0ZJVS1qTE41RUpYVEE?oc=5",
    "published_utc": "2026-11-26T22:41:23+00:00",
    "title_original": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
    "region": "taiwan",
@@ -10554,7 +10572,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8645cc1d3a719761"
+   "id": "77395d1dfddeb88f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51847,23 +51865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fbb9b350ba018c21"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "NPS tightens stewardship rules on treasury shares, $157 bn Korean equity mandates",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IQmo1MWh5NTA2ZUtFTHo3bDhVbmQ0bTduM3N2Q1A2ZGZyLWtlN1JIaUNxWGtWMncwYUJqQnhPUktiYkVVdDdpcGo2RVBMSDZmQWpYRXZGcU5QMXVXUG5QN0gxRlFwUll2OHQycQ?oc=5",
-   "published_utc": "2026-11-06T11:39:00+00:00",
-   "title_original": "NPS tightens stewardship rules on treasury shares, $157 bn Korean equity mandates",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "57fb596e25b808ec"
   },
   {
    "source_id": "manual_ia",

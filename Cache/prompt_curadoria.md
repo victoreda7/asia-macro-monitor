@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T02:42:47.414340+00:00
+Última coleta: 2026-12-02T02:52:48.376212+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
+  🇯🇵 Japão          985
   🇨🇳 China          944
   🇹🇼 Taiwan         328
-  🇰🇷 Coreia do Sul  744
+  🇰🇷 Coreia do Sul  743
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
-  - [china] Nvidia faces new congressional push to curb China's access to AI chips
+  - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
+  - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [korea] Govt. to buy existing homes to expand rental housing supply
   - [korea] S. Korea close to becoming world's 4th-largest exporter: finance minister
   - [japan] Japan futures rebound as oil jumps, weaker yen provides support
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea November inflation softens to 7-month low
   - [japan] Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap
   - [korea] (LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
-  - [korea] South Korea's Inflation Eases in November
-  - [korea] South Korea November inflation +2.7% y/y, below forecast
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T02:42:47+00:00",
+      "published_utc": "2026-12-02T02:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
