@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T07:22:42.703968+00:00
+Última coleta: 2026-12-02T07:32:46.662734+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          943
+  🇯🇵 Japão          977
+  🇨🇳 China          944
   🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  757
 
@@ -24,12 +24,14 @@ Total: 3000 manchetes
   - [korea] Bank of Korea Raises Estimates of South Korea's Potential Economic Growth
   - [china] China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
+  - [japan] Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com
   - [japan] Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com
   - [korea] Prices rise 60% in North Korea, Bank of Korea
   - [korea] Prices rise 60% in North Korea, currency depreciates significantly, 20x wages may be an influence, Bank of Kor
   - [china] Sunac China registers computing-power unit as developers eye AI infrastructure
   - [china] Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures
   - [korea] South Korea's Core Inflation Could Accelerate to 3% Through April — Market Talk
+  - [china] China hits back at US ‘risk’ warning as trade truce deadline looms
   - [japan] Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar
   - [korea] Prices rise 60% in North Korea, currency depreciates significantly, wages 20 times more likely to be an influe
   - [japan] Intervention Unlikely to Halt Yen's Latest Slide — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 706 billion yuan overnight reverse repurchase operation with an interest rate of 1
   - [china] Huang Says Nvidia Chips Were Diverted to China, Reversing Denials
   - [china] Jensen Huang Says Nvidia AI Chips Were Diverted to China
-  - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
-  - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T07:22:42+00:00",
+      "published_utc": "2026-12-02T07:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
