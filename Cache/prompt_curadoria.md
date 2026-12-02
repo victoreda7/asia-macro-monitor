@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T04:12:46.954128+00:00
+Última coleta: 2026-12-02T04:22:44.341848+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          944
+  🇨🇳 China          943
   🇹🇼 Taiwan         325
-  🇰🇷 Coreia do Sul  746
+  🇰🇷 Coreia do Sul  747
 
 ## O que já está no feed (não repita)
 
-  - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
+  - [korea] BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028
+  - [china] Nvidia CEO Jensen Huang testifies on China chip diversion
   - [japan] Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets
+  - [china] Busy bridge traffic shows importance of Chinese trade to North Korea
   - [china] Yuan slips against dollar, climbs to strongest trade-weighted level since 2022
   - [japan] Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%
   - [taiwan] Nvidia to expand U.S. manufacturing with TSMC, Hon Hai, Wistron
@@ -28,11 +30,11 @@ Total: 3000 manchetes
   - [japan] Nikkei average stock price rises, buy orders centered on semiconductor-related stocks
   - [korea] BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028
   - [korea] South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom
+  - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
   - [japan] Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decis
   - [japan] JGB Yields Rise Across Curve as Chip Stocks Jump — Market Talk
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [japan] Dollar holds near 21-month high, yen faces rising intervention risk
-  - [china] Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [korea] South Korea to Expand Record 2027 Budget, Trim Net Bond Issuance on Chip Tax Windfall
   - [korea] Govt. to buy existing homes to expand rental housing supply
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK expects core inflation to continue rising around 3 pct
   - [japan] Yen at Weakest Since July Puts Traders on Intervention Watch
   - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
-  - [japan] Bank of Japan Accounts (November 30)
-  - [japan] BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T04:12:47+00:00",
+      "published_utc": "2026-12-02T04:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

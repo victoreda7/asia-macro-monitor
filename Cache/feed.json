@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T04:12:46.954128+00:00",
- "collected_at_utc": "2026-12-02T04:12:46.954128+00:00",
+ "generated_at_utc": "2026-12-02T04:22:44.341848+00:00",
+ "collected_at_utc": "2026-12-02T04:22:44.341848+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 985,
-  "china": 944,
+  "china": 943,
   "taiwan": 325,
-  "korea": 746
+  "korea": 747
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T04:11:46+00:00"
+   "newest": "2026-12-02T04:13:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T04:06:44+00:00"
+   "newest": "2026-12-02T04:20:24+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-02T12:31:24+09:00"
+   "newest": "2026-12-02T13:11:49+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 19,
    "error": "",
    "newest": "2026-12-02T03:22:48+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T00:02:00+00:00"
+   "newest": "2026-12-02T02:53:00+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:34:00+00:00"
+   "newest": "2026-12-02T02:53:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T04:11:52+00:00"
+   "newest": "2026-12-02T04:19:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,58 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028",
+   "url": "https://www.koreaherald.com/article/10956684",
+   "published_utc": "2026-12-02T04:20:24+00:00",
+   "title_original": "BOK estimates S. Korea's potential growth rate at 2.4% for 2026-2028",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "47b5a6bd0b91e44d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Nvidia CEO Jensen Huang testifies on China chip diversion",
+   "url": "https://www.tradingview.com/news/seekingalpha:28c899426094b:0-nvidia-ceo-jensen-huang-testifies-on-china-chip-diversion/",
+   "published_utc": "2026-12-02T04:16:34+00:00",
+   "title_original": "Nvidia CEO Jensen Huang testifies on China chip diversion",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d6178571cde4e645"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201010226:0-yen-s-weakness-past-160-fuels-intervention-rate-hike-bets/",
+   "published_utc": "2026-12-02T04:16:00+00:00",
+   "title_original": "Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9eea85dc2f0512cc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Busy bridge traffic shows importance of Chinese trade to North Korea",
@@ -360,23 +412,6 @@
    "live_wire": true,
    "manual": false,
    "id": "65c8ca46d2bd3dec"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201010195:0-yen-s-weakness-past-160-fuels-intervention-rate-hike-bets/",
-   "published_utc": "2026-12-02T04:01:00+00:00",
-   "title_original": "Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1c219ca2b44801cb"
   },
   {
    "source_id": "tradingview_live",
@@ -536,6 +571,24 @@
    "id": "86c85a3990215e4e"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5",
+   "published_utc": "2026-12-02T02:56:00+00:00",
+   "title_original": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
+   "region": "korea",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1448cb8959497334"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decision meeting (Reuters)",
@@ -604,23 +657,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cab01e97e31259bd"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
-   "published_utc": "2026-12-02T02:41:00+00:00",
-   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "afd6fa52c67af93b"
   },
   {
    "source_id": "investing_live",
@@ -1603,6 +1639,23 @@
    "id": "27665df80a332a47"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
+   "published_utc": "2026-12-01T16:02:00+00:00",
+   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "afd6fa52c67af93b"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
    "title_en": "JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145",
@@ -1791,6 +1844,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7f01284e1e0f86e9"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-12-01T11:48:31+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "tradingview_live",
@@ -2001,8 +2071,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -2016,7 +2086,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3001,23 +3071,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2bdb65a28ef032cb"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-12-01T03:31:19+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "investing_live",
@@ -51815,57 +51868,6 @@
    "live_wire": true,
    "manual": false,
    "id": "79fb9460a208c0f5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia's Quiet New Ultimatum to Stop China Chip Smuggling",
-   "url": "https://www.tradingview.com/news/gurufocus:854969626094b:0-nvidia-s-quiet-new-ultimatum-to-stop-china-chip-smuggling/",
-   "published_utc": "2026-11-06T18:09:57+00:00",
-   "title_original": "Nvidia's Quiet New Ultimatum to Stop China Chip Smuggling",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a9378886f2647063"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "BOK Financial Posts Investor Presentation Highlighting Q3 Loan Growth and 2026 Outlook",
-   "url": "https://www.tradingview.com/news/tradingview:d0280aff974db:0-bok-financial-posts-investor-presentation-highlighting-q3-loan-growth-and-2026-outlook/",
-   "published_utc": "2026-11-06T18:03:00+00:00",
-   "title_original": "BOK Financial Posts Investor Presentation Highlighting Q3 Loan Growth and 2026 Outlook",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0d4014e5a6910db1"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "US urges China to meet rare earths, agriculture commitments ahead of Trump-Xi meetings",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY1NQbGhDdzBnZUVPRWxZMzdCdlUxcTdxTlhaVXYwclNRTm92UXdGanlUVmpxQUczWFItME5kaWp3NWFKVDZUWW5GVlowUnFrYktvOEdvYTNlclhVRUQxbWlia18zQW1RRzhJMlhoRjE3b2xIdlllYXZCSm5BUTR1SFdudTNfS0ZRWUtjenNLS0NwOUMyN0gtb3JkX0NQaE1EdjluMkI3aFhscEplOWVXM0FIZTI4N3IxV3pLWGhsNUZLUQ?oc=5",
-   "published_utc": "2026-11-06T17:53:00+00:00",
-   "title_original": "US urges China to meet rare earths, agriculture commitments ahead of Trump-Xi meetings",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "28b7513b8463f5d8"
   },
   {
    "source_id": "manual_ia",
