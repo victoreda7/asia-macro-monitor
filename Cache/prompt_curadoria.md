@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T22:22:46.931069+00:00
+Última coleta: 2026-12-02T22:33:17.812358+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
+  - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores
   - [japan] Yen Falls Amid Risk-on Mood
   - [china] DOJ subpoenas Nvidia as investigation into chip diversion to China intensifies
-  - [china] Lawmakers set to grill Nvidia general counsel on chip smuggling to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T22:22:47+00:00",
+      "published_utc": "2026-12-02T22:33:18+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
