@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T21:22:45.996870+00:00
+Última coleta: 2026-12-02T21:32:46.465931+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          970
+  🇯🇵 Japão          971
   🇨🇳 China          948
   🇹🇼 Taiwan         328
-  🇰🇷 Coreia do Sul  754
+  🇰🇷 Coreia do Sul  753
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan blue chips lost in translation as 10% make English reporting errors
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
   - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar clings near 21-month peak as yen breaches Tokyo’s red line
   - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
   - [korea] Chip boom lifts South Korea’s potential growth for first time in two decades
-  - [japan] Yen Falls Against Majors
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T21:22:46+00:00",
+      "published_utc": "2026-12-02T21:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
