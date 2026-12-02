@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T20:22:48.448431+00:00
+Última coleta: 2026-12-02T20:32:47.523268+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
-  🇨🇳 China          950
+  🇯🇵 Japão          970
+  🇨🇳 China          948
   🇹🇼 Taiwan         327
-  🇰🇷 Coreia do Sul  754
+  🇰🇷 Coreia do Sul  755
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
+  - [japan] Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting
   - [taiwan] Inflation employment data supports European stocks to close higher | Securities
   - [china] China's Crude Imports Return to Prewar Levels in November, Data Shows
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in
   - [taiwan] ANZCham urges closer energy, supply chain cooperation with Taiwan
   - [china] Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
-  - [china] 18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November
-  - [japan] Yen Falls Sharply, Putting Markets on Intervention Watch — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T20:22:48+00:00",
+      "published_utc": "2026-12-02T20:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

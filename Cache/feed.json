@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T20:22:48.448431+00:00",
- "collected_at_utc": "2026-12-02T20:22:48.448431+00:00",
+ "generated_at_utc": "2026-12-02T20:32:47.523268+00:00",
+ "collected_at_utc": "2026-12-02T20:32:47.523268+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 969,
-  "china": 950,
+  "japan": 970,
+  "china": 948,
   "taiwan": 327,
-  "korea": 754
+  "korea": 755
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 32.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-02T20:18:16+00:00"
+   "newest": "2026-12-02T20:22:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:38:28+00:00"
+   "newest": "2026-12-02T13:34:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:14:27+00:00"
+   "newest": "2026-12-02T14:32:17+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-02T07:10:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T04:58:55+09:00"
+   "newest": "2026-12-03T05:23:28+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 30,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-02T20:20:51+00:00"
+   "newest": "2026-12-02T20:32:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T08:30:21+00:00"
+   "newest": "2026-12-02T03:06:11+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-03T05:15:00+09:00"
+   "newest": "2026-12-03T05:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:52:28+00:00"
+   "newest": "2026-12-02T10:03:12+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervention",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85393",
+   "published_utc": "2026-12-02T20:23:28+00:00",
+   "title_original": "円相場 一時1ドル＝161円台半ば 市場介入への警戒感も高まる",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "45f101902bf68f9f"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85370",
+   "published_utc": "2026-12-02T20:22:00+00:00",
+   "title_original": "片山財務相と米ベッセント財務長官 オンライン会談へ調整",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e039c826e0556e66"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -1837,10 +1871,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -1851,7 +1885,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "208c2129ab813ae2"
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -3301,8 +3335,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3316,7 +3350,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -4735,6 +4769,23 @@
    "live_wire": false,
    "manual": false,
    "id": "45b6e1e36cb00b4b"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korea factory activity expands for 12th straight month, PMI shows",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmc5YWt2d1hDNmc1b3p3QnExcmJOeEVpTmpZalM5OWhkZFVEQUUwVGtBcU9yUDI4dXFmYWdsN002VkthWnhOSGplblY1ck1aWmlfUWcwUVgzRktOM2p1cDhjdlV1R1hVc2MwWlV0U1d4Z2ZVZ3VGY1U5WXZtR1I4M2xaS0RZdnpzYTBIamxydVdLM1JScHBDQkVxZkdRLUFyblBENW9nNUtqR2VYOGRXU3YwaTdYRVRkRVUyb1ZB?oc=5",
+   "published_utc": "2026-12-01T00:36:00+00:00",
+   "title_original": "South Korea factory activity expands for 12th straight month, PMI shows",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4530c7ac996e95b7"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -7215,24 +7266,6 @@
    "id": "6fad6a50bcd173a0"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经_金融信息服务商",
-   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZNRUFOendUUFJiU09BOWR6d0hGT3VwQXN4QjBtSEYzLTFFQmFtU1pqMkU3Y1RYbFpRc0J0Y3lwTF9iQm9lcXFoSDV6ekdJWWxIY0E5ZUFNcDhMcUk0Y2pIZjZPUEFYU1Z3dU9ISmhMN2NzbkZqV2I3a2ZyelVOR0xVa2FFUQ?oc=5",
-   "published_utc": "2026-11-30T04:07:30+00:00",
-   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b826726eee6deaf"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Samsung foundry could land Amazon, Google server CPU orders",
@@ -7248,6 +7281,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f89401e5aac01457"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CU010anRrY05qOVVlTGJiVTFWeFM3NEFRRWNoTXZtMDlJX2NRVXNVTFIxNUR6QndfMWNUQTJYU0dvZHU4Q3ZpS3JvYlZHMjVPUWozb2Nic1RsQ1FJd3RSel9vWkFLMVByT09ER0tMTE9VVTJHbWR1RzRsaXVjUWM?oc=5",
+   "published_utc": "2026-11-30T03:52:50+00:00",
+   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "de52c5dd4229fa7d"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51819,58 +51870,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ab779b2d31c049c3"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Watch Nvidia’s Jensen Huang: China Is 'Not Our Enemy,' US Chip Policy a 'Mistake'",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzV0ZDlKMmFieW1JajFTSkJhU0pjUlNEbUdEbU1lVm9HNHM0YzdFYy1nay1lb0E4TDlhZnRORndGOUtqUkNGRzRFT2d3QThSemsyWDg1a3g5ZklOLVhZNzZveDd4S2lwNlQ0aF9VSzktTXd4SENYeXNGMGZKaXB5QVdnQUM1ZUlRT1lWTWtvdHo5WkN2TzVfSEp1aklBNXFmRTRLdWtaOA?oc=5",
-   "published_utc": "2026-11-09T00:00:00+00:00",
-   "title_original": "Watch Nvidia’s Jensen Huang: China Is 'Not Our Enemy,' US Chip Policy a 'Mistake'",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d54cadb3a7d7f4f6"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "英为财情 Investing.com",
-   "title_en": "Zhitong Hong Kong stocks had known earlier | The Standing Committee of the State Council proposed improving the capital market stabilization mechanism for the first time. The gold reserves of the People’s Bank of China increased for “24 consecutive years”. Provided by Zhitong Finance.",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DdVphRTNwOHh0bG80bmZaMEVSalVSdGZWVHB4SWo4VDFJLWx2X2FRVmNreDJGYjNnU0NWZWpVcHExU2NXOXBTdy1pNUJxLWpxQlRwX3g5ZnNzRXdXNmYzTXRrWlRPU3lyQkpKcEJGQmQ?oc=5",
-   "published_utc": "2026-11-08T23:52:41+00:00",
-   "title_original": "智通港股早知道 | 国常会首提完善资本市场稳市机制 中国央行黄金储备“24连增” 提供者 智通财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fbc2016eb25aca41"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Monetary Base and the Bank of Japan's Transactions (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2610.pdf",
-   "published_utc": "2026-11-08T23:50:00+00:00",
-   "title_original": "Monetary Base and the Bank of Japan's Transactions (Oct.)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d7648d7bcff2bcaa"
   },
   {
    "source_id": "manual_ia",
