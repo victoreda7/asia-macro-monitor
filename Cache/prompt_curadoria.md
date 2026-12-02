@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T00:52:43.420812+00:00
+Última coleta: 2026-12-02T01:02:42.628778+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea to cut import duties on 88 items by an estimated W927.8b next year
+  - [japan] Bank of Japan Accounts (November 30)
   - [korea] Consumer prices up 2.7% in November, remain in 2% range for 3rd month
   - [japan] Japan ready to take decisive action on forex, finance minister says
   - [korea] South Korea's Wider Current Account Surplus Supports Won — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen on the brink as Japan weighs December rate hike
   - [china] US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads
   - [taiwan] Eurozone inflation fell to 3.7% in November, still above central bank target | International
-  - [china] Australian Dollar Rises After China PMI Data
-  - [china] China's BYD sales growth slows as export momentum weakens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T00:52:43+00:00",
+      "published_utc": "2026-12-02T01:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
