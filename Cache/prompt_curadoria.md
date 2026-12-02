@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-01T23:52:42.079494+00:00
+Última coleta: 2026-12-02T00:02:42.420247+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          986
-  🇨🇳 China          948
+  🇯🇵 Japão          987
+  🇨🇳 China          947
   🇹🇼 Taiwan         330
   🇰🇷 Coreia do Sul  736
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
   - [korea] South Korea's Inflation Eases in November — Update
   - [korea] South Korea November inflation softens to 7-month low
+  - [japan] Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap
   - [korea] (LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] South Korea's Inflation Eases in November
   - [korea] South Korea November inflation +2.7% y/y, below forecast
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
   - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
   - [taiwan] Multi-national festival central banks take a look at images of Trinidad and Tobago carnival banknotes | Sankei
-  - [china] China and Hong Kong stocks halt three days of gains as investors await more stimulus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-01T23:52:42+00:00",
+      "published_utc": "2026-12-02T00:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
