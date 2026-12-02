@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-02T00:13:41.789806+00:00",
- "collected_at_utc": "2026-12-02T00:13:41.789806+00:00",
+ "generated_at_utc": "2026-12-02T00:22:43.141039+00:00",
+ "collected_at_utc": "2026-12-02T00:22:43.141039+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 987,
-  "china": 947,
+  "japan": 986,
+  "china": 946,
   "taiwan": 330,
-  "korea": 736
+  "korea": 738
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-02T00:08:04+00:00"
+   "newest": "2026-12-02T00:12:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-11-29T22:02:00+00:00"
+   "newest": "2026-12-01T08:15:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": "",
    "newest": "2026-12-01T07:39:55+00:00"
   },
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T22:21:54+00:00"
+   "newest": "2026-12-02T00:06:56+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T23:46:50+00:00"
+   "newest": "2026-12-02T00:16:34+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T20:52:29+00:00"
+   "newest": "2026-12-02T00:11:21+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-11-29T04:20:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd0hNRzA2aUhGSHJCVW5iVEcyTUJ5ZkRNeUJNYXF1U21ReWVPWlBVakxSWFVzZmRtMnZlZXdtRUk2cURhdXVDVFFQZVNqaGJzcjNRZnlGSU9odw?oc=5",
+   "published_utc": "2026-12-02T00:16:34+00:00",
+   "title_original": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8b5ffc85d6c6feb"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Consumer price inflation rate 2.7% in November, lowest level in 7 months due to decline in vegetables, etc. = South Korea",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ma3ZuOFJoemp0ajJ2SmJwdmhqdGVkdmN0LXVTbEM4YTRYZmhvQ0xtbzl2TlRNeXRIQkVkQ3lwODdxVElzUndRU1BWLXNGUUY0YVpTTTlFM1NLTnZFRHVjVnVvWlpndXhXMC1LazdlWUJCSFpOYzFUWjNZanFHU2M?oc=5",
+   "published_utc": "2026-12-02T00:06:56+00:00",
+   "title_original": "11月の消費者物価上昇率2.7％ 野菜など下落で7か月ぶり低水準＝韓国",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a50c3492bd0b0567"
+  },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
@@ -11627,23 +11661,6 @@
    "id": "b65a43eca42dac79"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b22563cd238303e"
-  },
-  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -12899,6 +12916,23 @@
    "live_wire": false,
    "manual": false,
    "id": "058b7a6bfe858e0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스TV",
+   "title_en": "Bank of Korea raises base interest rate... 3.25% per annum decision",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5",
+   "published_utc": "2026-11-26T02:07:00+00:00",
+   "title_original": "한국은행, 기준금리 인상…연 3.25% 결정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab6d85505d8267b2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51831,41 +51865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4f8457da776698bd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "The central bank carried out 226 billion yuan in overnight reverse repurchases, with net withdrawals from reverse repurchases for five consecutive trading days.",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHFkRTgtY21xdkhSYjEzNXRJTVEzQVRVSWtBZi1kU1lvWGFtaUNaVDl4VS1xQzREdk9hU0FDVUxJcGxfd2VLMklOeHVOZExMOWZMRGRKV3hOdTJlUjFFVUpuZVd3Wlp5SjZKSUZSaDdQODAwNHEyNmlWMjRISlR6ZUJmYm9MalVLNk5zdFUtc29xcW43?oc=5",
-   "published_utc": "2026-11-06T08:00:00+00:00",
-   "title_original": "央行开展2260亿元隔夜逆回购 连续五个交易日逆回购净回笼",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "04cb28092718bf41"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Japan to use 10 bil. yen from reserve funds for cybersecurity measures",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xTXlzQVNvU29pdzljSnJLb216Z2FWbEtZRHRENTZCUEU4UTZhRkVRZjB5aWZDZllhbTNGSU52cEZxOVh2NnJDY1BaUGR0SkZOak8zODlUdlc3UQ?oc=5",
-   "published_utc": "2026-11-06T08:00:00+00:00",
-   "title_original": "BREAKING NEWS: Japan to use 10 bil. yen from reserve funds for cybersecurity measures",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "03ec96c991dcde18"
   },
   {
    "source_id": "manual_ia",

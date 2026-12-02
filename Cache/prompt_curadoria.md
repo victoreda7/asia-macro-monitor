@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T00:13:41.789806+00:00
+Última coleta: 2026-12-02T00:22:43.141039+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          987
-  🇨🇳 China          947
+  🇯🇵 Japão          986
+  🇨🇳 China          946
   🇹🇼 Taiwan         330
-  🇰🇷 Coreia do Sul  736
+  🇰🇷 Coreia do Sul  738
 
 ## O que já está no feed (não repita)
 
+  - [korea] (3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
+  - [korea] Consumer price inflation rate 2.7% in November, lowest level in 7 months due to decline in vegetables, etc. = 
   - [japan] Average Contract Interest Rates on Loans and Discounts (Oct.)
   - [korea] (2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month
   - [korea] S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] President Lee Jae-myung said, “It is inevitable, but we must actively seek measures to minimize the negative i
   - [japan] France opposes extension of Made in Europe car scheme to Japan, South Korea, says industry minister
   - [japan] Proposed tax reduction of up to 100,000 yen per year for use of babysitters, etc. Tax reform next year
-  - [china] GDS Holdings: Xu Ye Is Currently CEO and Executive Director of True Light (Shanghai) Private Equity Fund Manag
-  - [taiwan] Multi-national festival central banks take a look at images of Trinidad and Tobago carnival banknotes | Sankei
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T00:13:41+00:00",
+      "published_utc": "2026-12-02T00:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
