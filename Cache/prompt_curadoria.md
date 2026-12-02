@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T09:22:41.919633+00:00
+Última coleta: 2026-12-02T09:32:43.711055+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          974
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to s
   - [korea] S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers
-  - [japan] Dollar holds near 21-month high on Fed bets as yen breaches 160
   - [china] Syngenta Group to raise $300 million in yuan bond, term sheet shows
   - [japan] Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administr
   - [china] China stocks consolidate, tech shares outperform on chipmaker gains
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T09:22:42+00:00",
+      "published_utc": "2026-12-02T09:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
