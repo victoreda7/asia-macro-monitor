@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-03T11:33:17.338202+00:00",
- "collected_at_utc": "2026-12-03T11:33:17.338202+00:00",
+ "generated_at_utc": "2026-12-03T11:42:49.602541+00:00",
+ "collected_at_utc": "2026-12-03T11:42:49.602541+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 309,
   "korea": 781
  },
- "elapsed_s": 54.3,
+ "elapsed_s": 31.0,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T11:15:41+00:00"
+   "newest": "2026-12-03T11:33:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T11:12:27+00:00"
+   "newest": "2026-12-03T11:30:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:59:00+00:00"
+   "newest": "2026-12-03T11:38:39+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -163,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:06:18+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-03T00:03:37+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-03T20:29:10+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-03T20:29:10+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:15:31+00:00"
+   "newest": "2026-12-03T04:13:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:03:48+00:00"
+   "newest": "2026-12-03T07:00:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,20 +339,17 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E080:0-dollar-rallies-on-fed-rate-hike-bets-holds-above-160-yen/",
-   "published_utc": "2026-12-03T11:27:26+00:00",
+   "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+   "published_utc": "2026-12-03T11:30:20+00:00",
    "title_original": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
    "region": "japan",
    "topics": [
@@ -361,9 +358,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "1f6d18a517859d3f"
+   "id": "e5ddc597021d2368"
   },
   {
    "source_id": "tradingview_live",
@@ -714,6 +711,24 @@
    "id": "c73bbf5a13083c9a"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "上观新闻",
+   "title_en": "Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTzFxM2htaTc2dXF0VWZTTEh2VXFqc1hGRk1Vd0Q3Wl9hTWJhOEJBSTZabmg1cGtKVmNmNHVBVFZrR05qcGJsaHUtUFV6NUdGWHdpLS1wemVSUQ?oc=5",
+   "published_utc": "2026-12-03T09:31:00+00:00",
+   "title_original": "央行：将开展8000亿元买断式逆回购操作，期限为3个月",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "18dea9e541d28375"
+  },
+  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Cool Japan Mechanism in the red to be abolished",
@@ -799,24 +814,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7612c5ea688d06d5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "第一财经",
-   "title_en": "Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uOWh0b3E1aEcwZjQza3VTTnFzb09ROVl5MFE2dmVOT211dW5RUzlZZEVkd1Z0alJ0cHVvaHp3RUVPLW9OZHE3cjhIRURjM2J1YkpENg?oc=5",
-   "published_utc": "2026-12-03T09:05:37+00:00",
-   "title_original": "央行：将开展8000亿元买断式逆回购操作，期限为3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e3978a0118adcc04"
   },
   {
    "source_id": "focus_taiwan",
@@ -14963,6 +14960,24 @@
    "id": "b75a8ec33ebb7ba6"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "시사프리즘",
+   "title_en": "The Bank of Korea's base interest rate hike of 3.25% is not the end... Household debt of 2,030 trillion amid semiconductor boom, 'austerity dilemma'",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45N0FZcjlDZ1lXSDRxUUdycnZGNFV4bkVtTWYwekp5ZVNJQVREb3AxbUxXaER5MWhzRTlOUm0zNEF5QmhXOXNkVThxWFhvd2lIbmlHRGhWQm1oVFNjbG9XVGhVQUdELW54?oc=5",
+   "published_utc": "2026-11-26T23:44:00+00:00",
+   "title_original": "한은 기준금리 3.25% 인상, 끝이 아니다…반도체 호황 속 가계부채 2,030조 '긴축 딜레마'",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "19ee04d841f65f38"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "JAPAN NOV TOKYO CPI: PROCESSED FOOD +3.1% (+0.73 POINT) VS. +3.0% (+0.71 POINT) IN OCT",
@@ -16885,23 +16900,6 @@
    "live_wire": false,
    "manual": false,
    "id": "674daeb34b42d3ab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "The Bank of Korea raised its base interest rate to 3.25%. Why did it choose to raise it this time?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWUV5SkJHSUhQUk5qVUUtQ1NlbVAyTXA1ZFJUdW5HbjQyNkRveTBvNVNYMWl2X3h5eVFzYlVxd2xoT2dxS0E5b3h3MFhhWHpTTXc?oc=5",
-   "published_utc": "2026-11-26T08:15:17+00:00",
-   "title_original": "기준금리 3.25%로 올린 한은, 이번엔 왜 인상을 택했을까?",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "33d3d6f1142e1e9d"
   },
   {
    "source_id": "nhk_economy",
