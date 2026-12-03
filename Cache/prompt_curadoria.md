@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T09:02:44.777430+00:00
+Última coleta: 2026-12-03T09:12:44.963808+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
+  - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
   - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
   - [japan] [Topics on Yahoo! Comments] "The limits of the Bank of Japan's interest rate hikes and measures to counter hig
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] FX Daily: Tokyo’s 161 Dilemma—The Intervention Threat Is Getting Harder to Ignore
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
-  - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
-  - [china] China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T09:02:45+00:00",
+      "published_utc": "2026-12-03T09:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
