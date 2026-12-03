@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T10:02:44.453850+00:00
+Última coleta: 2026-12-03T10:12:44.274478+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
+  🇯🇵 Japão          988
   🇨🇳 China          927
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  775
+  🇰🇷 Coreia do Sul  776
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
   - [japan] Cool Japan Mechanism in the red to be abolished
+  - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
   - [korea] Korea must look beyond chips to shape AI era
   - [china] China Services PMI rises to 51.4 in November, beating market expectations
-  - [japan] Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T10:02:44+00:00",
+      "published_utc": "2026-12-03T10:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
