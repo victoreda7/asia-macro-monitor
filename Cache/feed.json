@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T23:22:48.540350+00:00",
- "collected_at_utc": "2026-12-03T23:22:48.540350+00:00",
+ "generated_at_utc": "2026-12-03T23:32:44.258544+00:00",
+ "collected_at_utc": "2026-12-03T23:32:44.258544+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 930,
+  "japan": 977,
+  "china": 931,
   "taiwan": 303,
   "korea": 789
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T23:11:02+00:00"
+   "newest": "2026-12-03T23:31:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T23:00:39+00:00"
+   "newest": "2026-12-03T23:06:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:23:05+00:00"
+   "newest": "2026-12-03T18:53:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T23:03:58+00:00"
+   "newest": "2026-12-03T23:32:01+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T23:21:45+00:00"
+   "newest": "2026-12-03T23:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:46:13+00:00"
+   "newest": "2026-12-03T10:26:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "Jiemian Morning Post | The central bank will launch an 800 billion yuan buyout reverse repurchase operation; DeepSeek releases AI systemic risk management policy",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12a1VWQnZRN2FGdUpkMTliRFZObDRFbkVCbG02MkM1UnVKNE52WUJNYnpzVGt0UXYxS3BHZWtlV29xRXVtSHplQ0gweFYzVDNzRTBnMVR3?oc=5",
+   "published_utc": "2026-12-03T23:32:01+00:00",
+   "title_original": "界面早报 | 央行将开展8000亿元买断式逆回购操作；DeepSeek发布AI系统性风险管理政策",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ccc63b8e0e688457"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Economic 'fundamentals' don't warrant yen intervention: McGeever",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0V5:0-economic-fundamentals-don-t-warrant-yen-intervention-mcgeever/",
+   "published_utc": "2026-12-03T23:30:00+00:00",
+   "title_original": "Economic 'fundamentals' don't warrant yen intervention: McGeever",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8eceaaf94141b068"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "天津日报",
@@ -809,23 +844,6 @@
    "live_wire": false,
    "manual": false,
    "id": "977c1c57c5095f7a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Economic 'fundamentals' don't warrant yen intervention: McGeever",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D11P:0-economic-fundamentals-don-t-warrant-yen-intervention-mcgeever/",
-   "published_utc": "2026-12-03T14:00:00+00:00",
-   "title_original": "Economic 'fundamentals' don't warrant yen intervention: McGeever",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e2ac973db9c2c9b3"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6417,8 +6435,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6432,7 +6450,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51865,23 +51883,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad67c57088768955"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Central Government Debt(As of September 30, 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/gbb/e202609.html",
-   "published_utc": "2026-11-10T05:00:00+00:00",
-   "title_original": "Central Government Debt(As of September 30, 2026)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ee656a1f3749394"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T23:22:48.540350+00:00
+Última coleta: 2026-12-03T23:32:44.258544+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          930
+  🇯🇵 Japão          977
+  🇨🇳 China          931
   🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  789
 
 ## O que já está no feed (não repita)
 
+  - [china] Jiemian Morning Post | The central bank will launch an 800 billion yuan buyout reverse repurchase operation; D
+  - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
@@ -44,7 +46,6 @@ Total: 3000 manchetes
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
   - [korea] [At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per yea
-  - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan scales back gasoline subsidies
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
-  - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T23:22:48+00:00",
+      "published_utc": "2026-12-03T23:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
