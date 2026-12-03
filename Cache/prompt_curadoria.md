@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T00:22:43.080090+00:00
+Última coleta: 2026-12-03T00:33:50.789082+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          945
+  🇯🇵 Japão          980
+  🇨🇳 China          943
   🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  751
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's services expansion slows to six-month low in November, PMI shows
+  - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
   - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Sources of Changes in Current Account Balances (Projections for Dec.)
@@ -34,7 +36,7 @@ Total: 3000 manchetes
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
-  - [china] US lawmakers say Nvidia's top lawyer was candid in answering questions about chip flow to China
+  - [china] US lawmakers say Nvidia's top lawyer was frank when answering questions about chip flow to China
   - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
   - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea’s Budget Backs 210,000 More Jobs, 6% Childcare Subsidy Rise
   - [korea] Uber adds Motional's driverless Hyundai robotaxis in Las Vegas
   - [korea] South Korea takes measures to counter the flood of Chinese EVs
-  - [china] Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen
-  - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T00:22:43+00:00",
+      "published_utc": "2026-12-03T00:33:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

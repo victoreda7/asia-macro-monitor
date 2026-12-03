@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T00:22:43.080090+00:00",
- "collected_at_utc": "2026-12-03T00:22:43.080090+00:00",
+ "generated_at_utc": "2026-12-03T00:33:50.789082+00:00",
+ "collected_at_utc": "2026-12-03T00:33:50.789082+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 945,
+  "japan": 980,
+  "china": 943,
   "taiwan": 326,
   "korea": 751
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 96.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T00:06:57+00:00"
+   "newest": "2026-12-03T00:29:06+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:38:28+00:00"
+   "newest": "2026-12-02T22:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-02T11:29:17+00:00"
+   "newest": "2026-12-03T00:29:37+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T08:50:00+09:00"
+   "newest": "2026-12-03T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T20:49:04+00:00"
+   "newest": "2026-12-02T22:55:35+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:12:36+00:00"
+   "newest": "2026-12-02T13:00:12+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T00:21:00+00:00"
+   "newest": "2026-12-03T00:31:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:00:10+00:00"
+   "newest": "2026-12-02T04:36:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-03T09:00:00+09:00"
+   "newest": "2026-12-03T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's services expansion slows to six-month low in November, PMI shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZF4:0-japan-s-services-expansion-slows-to-six-month-low-in-november-pmi-shows/",
+   "published_utc": "2026-12-03T00:31:41+00:00",
+   "title_original": "Japan's services expansion slows to six-month low in November, PMI shows",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "39cfed9e66ba1744"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmRuLTh1MFVjMzkxTzRSVDBZRG05dllYajZ2NFhRdlgyX09Ia3dHc3ZUc2dCcEFnbldROC1oaXFqMFV0YnZqZExBWXhmM0QtVEZGRmJIcjlfc2FFQVo3dnB0Mmt5Z2hNSm9xM3dHMVNUUlNVdXZjYm4wdWkwa2dQakFrRENNTlZiZzFhUVdR?oc=5",
+   "published_utc": "2026-12-03T00:11:23+00:00",
+   "title_original": "日銀、追加利上げの公算 物価上振れ抑制、1．5％に 12月会合 (時事通信)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d0d9144c7f88f10a"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -639,10 +674,10 @@
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
-   "title_en": "US lawmakers say Nvidia's top lawyer was candid in answering questions about chip flow to China",
+   "title_en": "US lawmakers say Nvidia's top lawyer was frank when answering questions about chip flow to China",
    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D11T:0/",
    "published_utc": "2026-12-02T20:55:51+00:00",
-   "title_original": "Parlamentares dos EUA afirmam que o principal advogado da Nvidia foi franco ao responder a perguntas sobre o fluxo de chips para a China",
+   "title_original": "Parlamentares dos EUA afirmam que principal advogado da Nvidia foi franco ao responder a perguntas sobre fluxo de chips para a China",
    "region": "china",
    "topics": [
     "industrial"
@@ -651,7 +686,7 @@
    "translated": true,
    "live_wire": true,
    "manual": false,
-   "id": "f9fdf2c760ca8434"
+   "id": "b288ae07b6d36f21"
   },
   {
    "source_id": "toyo_keizai",
@@ -3662,8 +3697,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3677,7 +3712,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -11058,10 +11093,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
+   "source_name": "新浪财经",
    "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUktEb0dua1djeTR6VDB1WlRIWW5PbXFRT21QVzlneGFtWjhpZ3BDUjdqRHJ1QzhKMm5CM1BJb3JRVWxXdm5CM2hBYW1ZR3JOa2dTU3FxUlljdW15T3AzTTdOSVBJWlBKX08tVC12Qy00RThTVXZTag?oc=5",
+   "published_utc": "2026-11-27T08:38:00+00:00",
    "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
    "region": "china",
    "topics": [
@@ -11072,7 +11107,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3a319a2095d3cf0a"
+   "id": "71b59b20eaca38ba"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51828,41 +51863,6 @@
    "live_wire": true,
    "manual": false,
    "id": "57f8b2eeed9d8363"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s factory gate inflation accelerates with highest PPI increase since 2022",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZFRCVmdLTzF5aFZWMWRoUWkzWEgwZ0xwLUhkVFBGT3gzRlZqaW1pUlJ5Ui1lTzBRY05Fd1FQQXdCblZWU1VIVHhQR0Izd1RKMFJFNXpnQ3kxM3pNQkw2dTlseDBqRzdobHJkb0tyd0lPNTJDcnJPalhmVmNPaFBmOXlFaE1VWVc4U2s1NUNuNDJKLUdMVkc0Z0lhQ0djbkxGbTJMX2dsOTBjZWt3N0dBSFpvTV9qUjdKRjNqZE1VRjNwcktUVjlPVFMwbWhEd9IBzgFBVV95cUxNeGY1TG5UYVczZzhrSVNVVlNYX3g5SkxWTkVwLWVjNnAzQnRSd1dNQ1dmT3Z0dG5QREdfTmVjai1OWGpSZjJGekNma3plZUtzWjhPTzR1aWJpVTZEdlJ3djJPTWFDdE1QMkVJcUhPaEFaQWxCY1dXa1R1UTF3aGZhNVRxcS10S3pVN0tWMHRQbUo3WWVZZXZ4d2txMjN5VW01RE1aaUFLUUpwYzRvT0tRakJrN1BpSzFBaHpfSmpPc3RIUHA5WHpwdFVMMk5qUQ?oc=5",
-   "published_utc": "2026-11-09T02:05:49+00:00",
-   "title_original": "China’s factory gate inflation accelerates with highest PPI increase since 2022",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed08d27bd43b044c"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s imported inflation accelerates as PPI up most since 2022 amid Iran war",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZFRCVmdLTzF5aFZWMWRoUWkzWEgwZ0xwLUhkVFBGT3gzRlZqaW1pUlJ5Ui1lTzBRY05Fd1FQQXdCblZWU1VIVHhQR0Izd1RKMFJFNXpnQ3kxM3pNQkw2dTlseDBqRzdobHJkb0tyd0lPNTJDcnJPalhmVmNPaFBmOXlFaE1VWVc4U2s1NUNuNDJKLUdMVkc0Z0lhQ0djbkxGbTJMX2dsOTBjZWt3N0dBSFpvTV9qUjdKRjNqZE1VRjNwcktUVjlPVFMwbWhEd9IBzgFBVV95cUxNeGY1TG5UYVczZzhrSVNVVlNYX3g5SkxWTkVwLWVjNnAzQnRSd1dNQ1dmT3Z0dG5QREdfTmVjai1OWGpSZjJGekNma3plZUtzWjhPTzR1aWJpVTZEdlJ3djJPTWFDdE1QMkVJcUhPaEFaQWxCY1dXa1R1UTF3aGZhNVRxcS10S3pVN0tWMHRQbUo3WWVZZXZ4d2txMjN5VW01RE1aaUFLUUpwYzRvT0tRakJrN1BpSzFBaHpfSmpPc3RIUHA5WHpwdFVMMk5qUQ?oc=5",
-   "published_utc": "2026-11-09T02:05:49+00:00",
-   "title_original": "China’s imported inflation accelerates as PPI up most since 2022 amid Iran war",
-   "region": "china",
-   "topics": [
-    "inflation",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "daadb8dd9cc80d28"
   },
   {
    "source_id": "manual_ia",
