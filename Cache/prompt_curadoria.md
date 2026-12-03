@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T13:44:41.626710+00:00
+Última coleta: 2026-12-03T13:53:03.810898+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters
+  - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
   - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
   - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
-  - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T13:44:41+00:00",
+      "published_utc": "2026-12-03T13:53:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
