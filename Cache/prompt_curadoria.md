@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T15:12:43.419967+00:00
+Última coleta: 2026-12-03T15:23:08.966981+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
   - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
   - [japan] Finance Minister Katayama and Treasury Secretary Bessent meet online
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
   - [japan] Cool Japan Mechanism in the red to be abolished
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
-  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T15:12:43+00:00",
+      "published_utc": "2026-12-03T15:23:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
