@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T10:32:46.027358+00:00
+Última coleta: 2026-12-03T10:42:44.981555+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          929
+  🇯🇵 Japão          980
+  🇨🇳 China          930
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  778
+  🇰🇷 Coreia do Sul  780
 
 ## O que já está no feed (não repita)
 
@@ -32,9 +32,11 @@ Total: 3000 manchetes
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
+  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
+  - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
   - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
   - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
   - [korea] 30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside
   - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com
-  - [japan] Japan’s Rapidus delays production start for some cutting-edge chips
-  - [korea] South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T10:32:46+00:00",
+      "published_utc": "2026-12-03T10:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
