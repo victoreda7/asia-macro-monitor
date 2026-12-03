@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T04:52:43.834751+00:00",
- "collected_at_utc": "2026-12-03T04:52:43.834751+00:00",
+ "generated_at_utc": "2026-12-03T05:03:10.151245+00:00",
+ "collected_at_utc": "2026-12-03T05:03:10.151245+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
+  "japan": 994,
   "china": 927,
   "taiwan": 315,
-  "korea": 763
+  "korea": 764
  },
- "elapsed_s": 30.0,
+ "elapsed_s": 56.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T03:26:18+00:00"
+   "newest": "2026-12-03T03:27:12+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-03T04:31:12+00:00"
+   "newest": "2026-12-03T04:46:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-02T20:42:06+00:00"
+   "newest": "2026-12-03T04:34:23+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:34:00+00:00"
+   "newest": "2026-12-02T13:50:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:20:34+00:00"
+   "newest": "2026-12-03T01:59:19+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T04:51:23+00:00"
+   "newest": "2026-12-03T04:58:58+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T04:18:05+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T13:30:44+09:00"
+   "newest": "2026-12-03T13:56:16+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 24,
    "error": "",
-   "newest": "2026-12-03T01:50:24+00:00"
+   "newest": "2026-12-03T04:31:45+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T04:39:12+00:00"
+   "newest": "2026-12-03T05:02:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:36:48+00:00"
+   "newest": "2026-12-02T21:00:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -379,8 +379,8 @@
    "id": "d4a60a5a18d3a689"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
    "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
    "published_utc": "2026-12-03T04:34:23+00:00",
@@ -392,9 +392,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "820ab12bd128a964"
+   "id": "22c87d3ac95ea865"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3144,10 +3144,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3158,7 +3158,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -4608,8 +4608,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -4623,7 +4623,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5764,6 +5764,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1a371edbabd41fed"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "엠에스투데이",
+   "title_en": "Bank deposit interest rates rise again... Product expansion of 4% per year",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SbHJBeUt5bTljZDREUHRtZXJCeXRUVVA2MllUQURrZ3JXV2cwajhFNllLczdRNzRXR25vZmtPcC1pN0lhbElkRmF0Zjhab25HejhXRjVGc21iei0wU3hMbl9xYjFxbVc4UTZxckJ2SzLSAXBBVV95cUxNUmxyQXlLeW05Y2Q0RFB0bWVyQnl0VFVQNjJZVEFEa2dyV1dnMGo4RTZZS3M3UTc0V0dub2ZrT3AtaTdJYWxJZEZhdGY4Wm9uR3o4V0Y1RnNtYnotMFN4TG5fcWIxcW1XOFE2cXJCdksy?oc=5",
+   "published_utc": "2026-12-01T02:19:34+00:00",
+   "title_original": "은행 예금금리 다시 오른다…연 4%대 상품 확대",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9ffd22609a4e432d"
   },
   {
    "source_id": "nhk_politics",
@@ -51838,23 +51855,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cfa7fd749353a7a2"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Russia’s Japan Tobacco Grab Is Risk for Takaichi’s Spending Plan",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaThLOTlja0txbHhiaktuVmFBYU1FSnlHUUdGejItMVdLS1FzUm9LWXNWQ1RJcEt2TUo2QlRndmNLZlE1YjExQ2hqXzhTbVZXU2NwQ1NqSFhjVVdLMEMxRGk2RVI4V1o2R3lnU2VvRkcwSmM5MWtaUFdpRkY4eGVBSmc5R003MGdla1RhalUtcmpLand0a2RvY3BJYWZvcmpQZjlZblJ5a1pIel9JNUIwOWo1UlIxZw?oc=5",
-   "published_utc": "2026-11-09T08:25:36+00:00",
-   "title_original": "Russia’s Japan Tobacco Grab Is Risk for Takaichi’s Spending Plan",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9a02455c809486d"
   },
   {
    "source_id": "manual_ia",
