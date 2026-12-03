@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T09:32:45.712414+00:00
+Última coleta: 2026-12-03T09:42:45.709159+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          990
-  🇨🇳 China          925
+  🇨🇳 China          926
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  776
+  🇰🇷 Coreia do Sul  775
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
+  - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
+  - [japan] Cool Japan Mechanism in the red to be abolished
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won
   - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
   - [japan] Japan services PMI slips to six-month low in November By Investing.com
-  - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
-  - [japan] Japan services PMI slips to six-month low in November
-  - [japan] FX Daily: Tokyo’s 161 Dilemma—The Intervention Threat Is Getting Harder to Ignore
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T09:32:45+00:00",
+      "published_utc": "2026-12-03T09:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
