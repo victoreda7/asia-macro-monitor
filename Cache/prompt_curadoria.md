@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T23:02:55.039846+00:00
+Última coleta: 2026-12-03T23:12:48.438559+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
   🇨🇳 China          930
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  788
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  789
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
-  - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T23:02:55+00:00",
+      "published_utc": "2026-12-03T23:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
