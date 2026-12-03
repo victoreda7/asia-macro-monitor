@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T12:43:10.488931+00:00
+Última coleta: 2026-12-03T12:52:50.861852+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
+  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [japan] Japan scales back gasoline subsidies
@@ -45,10 +46,9 @@ Total: 3000 manchetes
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
   - [japan] Cool Japan Mechanism in the red to be abolished
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
-  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
+  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
-  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [japan] Prime Minister Takaichi held the 18th Economic and Fiscal Council Meeting in 2026
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T12:43:10+00:00",
+      "published_utc": "2026-12-03T12:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
