@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T04:22:43.299532+00:00
+Última coleta: 2026-12-03T04:32:43.390841+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
-  🇨🇳 China          928
-  🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  762
+  🇯🇵 Japão          994
+  🇨🇳 China          929
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  761
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
   - [japan] Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Para
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
   - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
   - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
+  - [japan] Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News
   - [japan] Katayama, Bessent may meet amid weakening yen
   - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Japan services PMI hits six-month low in November
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap
-  - [japan] Japan's services expansion slows to six-month low in November, PMI shows
-  - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T04:22:43+00:00",
+      "published_utc": "2026-12-03T04:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T04:22:43.299532+00:00",
- "collected_at_utc": "2026-12-03T04:22:43.299532+00:00",
+ "generated_at_utc": "2026-12-03T04:32:43.390841+00:00",
+ "collected_at_utc": "2026-12-03T04:32:43.390841+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 993,
-  "china": 928,
-  "taiwan": 317,
-  "korea": 762
+  "japan": 994,
+  "china": 929,
+  "taiwan": 316,
+  "korea": 761
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:24:00+00:00"
+   "newest": "2026-12-03T04:02:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T04:06:41+00:00"
+   "newest": "2026-12-03T04:29:28+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-02T15:00:00+09:00"
+   "newest": "2026-12-03T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:28:15+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T13:20:13+09:00"
+   "newest": "2026-12-03T13:30:44+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
-   "newest": "2026-12-03T01:50:24+00:00"
+   "newest": "2026-12-03T04:31:45+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:24:00+00:00"
+   "newest": "2026-12-03T02:27:00+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:33:42+00:00"
+   "newest": "2026-12-02T11:25:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T22:13:25+00:00"
+   "newest": "2026-12-03T01:13:37+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:00:10+00:00"
+   "newest": "2026-12-02T04:36:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "币界网",
+   "title_en": "The central bank's reverse repurchase operation net withdrawn 255 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fcEtMUm1Zb1Z0QzJ2d2lRYWN6eDlKX0NUSGVaQVczd05pRHo4Q0NOT01laVJCQzQwUEpwQkh3M1BVNURWc1RCUkFiZy13cmU4?oc=5",
+   "published_utc": "2026-12-03T04:31:45+00:00",
+   "title_original": "中国央行逆回购操作净回笼2550亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "91cdc6b9eec18a01"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -499,6 +517,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d2cd94537b3fa9be"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
+   "published_utc": "2026-12-03T02:52:55+00:00",
+   "title_original": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5809bc37cd085187"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -4504,8 +4539,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -4519,7 +4554,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51820,40 +51855,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2124c518b96560ff"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Taiwan's Export Growth Stays Robust Despite AI Selloff",
-   "url": "https://www.tradingview.com/news/DJN_DN20261109001446:0-taiwan-s-export-growth-stays-robust-despite-ai-selloff/",
-   "published_utc": "2026-11-09T08:13:00+00:00",
-   "title_original": "Taiwan's Export Growth Stays Robust Despite AI Selloff",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "057dbeae09dacaa9"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The government has set aside 1.4 trillion won in budget to supply 10,000 public rental homes for you..",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45UG9WUXNGNTVLbFJ1UFhXYkpfMW1MNUw2LXlVT2FWX0lTWGJLdVBveE1WMlF4OERLcXN5OERBa2xVc3A5ck1JZm1jSC15MUdHeHRWLWdR?oc=5",
-   "published_utc": "2026-11-09T08:10:17+00:00",
-   "title_original": "The government has set aside 1.4 trillion won in budget to supply 10,000 public rental homes for you..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "516d1b5e3981507d"
   },
   {
    "source_id": "manual_ia",
