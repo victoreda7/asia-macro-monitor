@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T13:23:03.051037+00:00",
- "collected_at_utc": "2026-12-03T13:23:03.051037+00:00",
+ "generated_at_utc": "2026-12-03T13:32:44.456266+00:00",
+ "collected_at_utc": "2026-12-03T13:32:44.456266+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 978,
-  "china": 934,
+  "china": 933,
   "taiwan": 307,
-  "korea": 781
+  "korea": 782
  },
- "elapsed_s": 29.5,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:39:08+00:00"
+   "newest": "2026-12-03T12:19:42+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:40:00+00:00"
+   "newest": "2026-12-03T05:33:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T12:26:24+00:00"
+   "newest": "2026-12-03T13:30:10+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T13:22:10+00:00"
+   "newest": "2026-12-03T13:31:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:26:30+00:00"
+   "newest": "2026-12-03T12:00:41+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:46:13+00:00"
+   "newest": "2026-12-03T10:26:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -5947,8 +5947,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -5962,7 +5962,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -7434,6 +7434,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2bbda890245a29e5"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "주간한국",
+   "title_en": "The era of high interest rates has opened again... Woori Bank raises deposit and savings interest rates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTW93NTRWSFp6WWtQQ1ZvS1o5Mjc4enJCdllNNzY0VVNXdl9TUEJ3cHNvNldsVzllbW13R19jR1NrRE5RQnJYbzlLYVVlbVVKZUZwU0puS1ZJSERkbkdOeU1YQ3pqRWdidWlIcWhnNGzSAXRBVV95cUxOUGRZTEVaa0RFMGNuaDhwelE0WnUtdjBtdzd6bXpEMlROTGRUNUZjZTZUbGdQOVVLdUh5WkRQSTg1c2xralZiOFBIYnlNMEtnSjV4R0N2Yzc2bzBPcC1KUjVIRXN4MkNmVnVBVjk5WUN3dmI5Zw?oc=5",
+   "published_utc": "2026-12-01T01:11:09+00:00",
+   "title_original": "다시 열린 고금리 시대…우리은행, 예·적금 금리 인상",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8344945fc012d108"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51862,23 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ecdd0a8ad2b41718"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese chipmakers Denglin, Xinde end mixed in Hong Kong debuts",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZTdYcndFd2JWMHByLXBtQjdzbEZZUGtYVHZvU2JiQ0FGYlRmZ09ZLWJvNjlaUjEyZTVQNTYxMk96bVBUMlJneDZ6dUtoTDlNbzJrdWRiNlEtbnBObERJT0N4dUpWSWdGZFNCRUtJTDNrRy1QRFF3eHJSQjFiRDZrVDdHOV9EMjMzdnAxNDh2cWtmamZBTWxYSk5tMFhTOWdJb0dRdXBPaU5CSjYxQ2FhV1NGX3BwUQ?oc=5",
-   "published_utc": "2026-11-10T01:36:00+00:00",
-   "title_original": "Chinese chipmakers Denglin, Xinde end mixed in Hong Kong debuts",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "92dece12f09cec4a"
   },
   {
    "source_id": "manual_ia",
