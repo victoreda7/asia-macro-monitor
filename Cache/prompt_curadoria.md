@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T17:43:13.855613+00:00
+Última coleta: 2026-12-03T17:52:42.385621+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          930
+  🇯🇵 Japão          979
+  🇨🇳 China          929
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  786
 
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
   - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
+  - [japan] Japan, US finance chiefs reaffirm FX cooperation as yen slumps
   - [china] Nvidia CEO Jensen Huang testifies to US Congress on chip exports to China
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
@@ -40,8 +41,8 @@ Total: 3000 manchetes
   - [china] People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase
   - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
   - [china] 800 billion yuan! Central Bank Announcement
-  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
+  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
-  - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T17:43:14+00:00",
+      "published_utc": "2026-12-03T17:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

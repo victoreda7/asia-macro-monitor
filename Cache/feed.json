@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T17:43:13.855613+00:00",
- "collected_at_utc": "2026-12-03T17:43:13.855613+00:00",
+ "generated_at_utc": "2026-12-03T17:52:42.385621+00:00",
+ "collected_at_utc": "2026-12-03T17:52:42.385621+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 930,
+  "japan": 979,
+  "china": 929,
   "taiwan": 306,
   "korea": 786
  },
- "elapsed_s": 55.3,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T17:36:18+00:00"
+   "newest": "2026-12-03T17:46:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T17:19:11+00:00"
+   "newest": "2026-12-03T17:43:03+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:40:13+00:00"
+   "newest": "2026-12-03T11:39:53+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:27:01+00:00"
+   "newest": "2026-12-03T07:05:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T17:42:19+00:00"
+   "newest": "2026-12-03T17:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T13:16:46+00:00"
+   "newest": "2026-12-03T15:29:23+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:26:22+00:00"
+   "newest": "2026-12-03T10:46:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -345,11 +345,11 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
    "url": "https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
-   "published_utc": "2026-12-03T17:36:18+00:00",
+   "published_utc": "2026-12-03T17:42:44+00:00",
    "title_original": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
    "region": "japan",
    "topics": [
@@ -357,9 +357,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "ce32211511971367"
+   "id": "8de204feaba8f337"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -480,6 +480,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0a7ec9b9c89b9bf8"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDFKTG1JOHNZcG5LaFd5MnhhcTBtSVFWSlpoTkhxbmNZblJSTzB1UHR6Vk9Ed2dxanIySFpVNzFodEVlTXhIeF9QcXFmVU1SRkJnYXR3ZXVpT0JZVlB4cUJ2YTE1N21tNnI2QTdUTUVSUm80cDExQW93bEJNX2poeTNNZjR2UU9ITGpDa2IxVnVuTjE0MFRmQnFxNzZwU3FhLW8wLTh6Y0lyQk1GNHJKWXk3c3JRXzNrUVZSSUd1RQ?oc=5",
+   "published_utc": "2026-12-03T15:32:17+00:00",
+   "title_original": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "29aa3fa5fda0eee4"
   },
   {
    "source_id": "scmp_business",
@@ -746,23 +763,6 @@
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
-   "title_en": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
-   "published_utc": "2026-12-03T11:40:13+00:00",
-   "title_original": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0bea03e7fd46b051"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
    "title_en": "Japan scales back gasoline subsidies",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
    "published_utc": "2026-12-03T11:40:13+00:00",
@@ -776,6 +776,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a4b8a26a1fe5e0fa"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
+   "published_utc": "2026-12-03T11:39:53+00:00",
+   "title_original": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0bea03e7fd46b051"
   },
   {
    "source_id": "gn_kr_bok",
@@ -4201,7 +4218,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjRtR254UXhZbVlpdmg2VWl6d1F4blhVU2VsTzI3NHdrU1FkM19ZWFFISm05azkxRTRUVmw1UVhYVmZtU0ZMQk5OX2lmd1UwU2dHM3Y0NGVwTk1iVU9pYnY4cGtwMEI0NmVnSFZGbWJxMnhxODBkWlB4LUtjbWhsUThnZVJnVU8tMkZJ?oc=5",
    "published_utc": "2026-12-02T06:58:02+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
@@ -4213,7 +4230,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "906466635386ceda"
+   "id": "ba4934d1499cb66c"
   },
   {
    "source_id": "gn_jp_investing",
@@ -6244,8 +6261,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6259,7 +6276,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51865,23 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "204c4ea7cd35baa1"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Developing | China’s imports outpace exports in October amid efforts to tackle record surplus",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWZWdno2R1M1NGQxZ1FoMi1PVTBsblN5Qk9Ia0hadnVKU05NbFBBbmk1U0hDRFZ2Nmg3aFE0LUxyLWdKRTlKVmt4TnB0Z3JUVzJUcFAxS1huTnluakhBMWYxM1ctb0lXWjVfZjdVN0dGRUFlb2t4cW5ra2MwQklYSTZYV1RCUkJRMTRxUWdOcmhqVW5xalp1YkhlUUFlT3ZyTXNuUTNaa202UHJiREI3RkFLM3MwUllzNkgwOE5OeVFIQnY5YkhISjdVNG8tUXBL0gHQAUFVX3lxTE1uOFJFVTFUYTI1NmUwZEt0aUdVR3J5R0N3Z0x0MXUzZ1RqaHhJN1F0eVQtTElXSDUyT1NSZlloQ3Z4Skw4WWN4M1p3clZaWlBVeDBNMmJuWU5fTFlUai1Oc0hpaFBPSzVPUi1HanN2djJIY21ieGlnczROWWQ0VHFyczhHdzBlSmJ0ci1feGVNZXp2QVRteGN3cVd5ZHpscVZkVFhZYXNKaDBweHRkRGlBMEdRV3RBX25EZnBZVzY4RDQ2TkpvcFBfR2NhZkV0dG0?oc=5",
-   "published_utc": "2026-11-10T03:51:51+00:00",
-   "title_original": "Developing | China’s imports outpace exports in October amid efforts to tackle record surplus",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "772cdb41be05f367"
   },
   {
    "source_id": "manual_ia",
