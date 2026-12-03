@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T05:03:10.151245+00:00
+Última coleta: 2026-12-03T05:12:42.988857+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
   - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
-  - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T05:03:10+00:00",
+      "published_utc": "2026-12-03T05:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
