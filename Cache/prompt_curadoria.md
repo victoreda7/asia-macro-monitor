@@ -7,18 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T16:42:41.759868+00:00
+Última coleta: 2026-12-03T16:52:43.759135+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
-  🇨🇳 China          932
+  🇨🇳 China          931
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  783
+  🇰🇷 Coreia do Sul  784
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan, US finance chiefs affirm currency vigilance as yen weakens
   - [japan] Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook
+  - [japan] Japan, US finance chiefs affirm currency vigilance as yen weakens
   - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
   - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T16:42:41+00:00",
+      "published_utc": "2026-12-03T16:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

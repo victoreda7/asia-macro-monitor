@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T16:42:41.759868+00:00",
- "collected_at_utc": "2026-12-03T16:42:41.759868+00:00",
+ "generated_at_utc": "2026-12-03T16:52:43.759135+00:00",
+ "collected_at_utc": "2026-12-03T16:52:43.759135+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 979,
-  "china": 932,
+  "china": 931,
   "taiwan": 306,
-  "korea": 783
+  "korea": 784
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-03T16:30:59+00:00"
+   "newest": "2026-12-03T16:48:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T16:18:23+00:00"
+   "newest": "2026-12-03T16:42:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T16:31:55+00:00"
+   "newest": "2026-12-03T16:50:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203006666:0-treasury-s-bessent-japan-finance-minister-katayama-discuss-yen-outlook/",
+   "published_utc": "2026-12-03T16:46:00+00:00",
+   "title_original": "Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "68ead05d75493e0a"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
@@ -360,24 +378,6 @@
    "live_wire": false,
    "manual": false,
    "id": "96e9caa26b347591"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203006559:0-treasury-s-bessent-japan-finance-minister-katayama-discuss-yen-outlook/",
-   "published_utc": "2026-12-03T16:31:00+00:00",
-   "title_original": "Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "55be9f3f482e32ef"
   },
   {
    "source_id": "tradingview_live",
@@ -4146,6 +4146,24 @@
    "id": "ab13fb49c8b3674b"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjRtR254UXhZbVlpdmg2VWl6d1F4blhVU2VsTzI3NHdrU1FkM19ZWFFISm05azkxRTRUVmw1UVhYVmZtU0ZMQk5OX2lmd1UwU2dHM3Y0NGVwTk1iVU9pYnY4cGtwMEI0NmVnSFZGbWJxMnhxODBkWlB4LUtjbWhsUThnZVJnVU8tMkZJ?oc=5",
+   "published_utc": "2026-12-02T06:58:02+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ba4934d1499cb66c"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -4653,24 +4671,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "906466635386ceda"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6192,8 +6192,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6207,7 +6207,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -11599,6 +11599,24 @@
    "live_wire": false,
    "manual": false,
    "id": "77d3842e8591c3e7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Mortgage loans are more expensive than mid-term loans... The interest rate reversal is at the highest level ever",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45X2RNVE11bHlHbjQtdmg2bC1ZbzlmN0NoLXlHQTc1S3NrMzUtMnY1ZGptM1lhUDh5MHNsZG9WQnJJWVUzdjltcmpEeVhMVnYtLWJUbm9YcVlnR2kzeE5TbQ?oc=5",
+   "published_utc": "2026-11-29T21:13:01+00:00",
+   "title_original": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9fba65055706e846"
   },
   {
    "source_id": "nhk_politics",
@@ -51862,23 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "01533db957fbad78"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "CXMT chairman's reported DeepSeek investment spotlights China's semiconductor capital network",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOG1BZTRYLVVaSTVuNi1aaTBuQkNhVVkxRjA0Ml9WT2J4bVhHNDREd2dIQlpNTGE1OTFod3k0b1dSb3lMZG1EVmZMb2dPUjV6OGFaZFE1Sko4QnJ1d3ZpTlF2Ymt5YS15ZHFKdFJMX0t0YUtKS2xmRlk0LThCLXFYTnVVTURlbGg0Z1lXVnFIYw?oc=5",
-   "published_utc": "2026-11-10T03:11:24+00:00",
-   "title_original": "CXMT chairman's reported DeepSeek investment spotlights China's semiconductor capital network",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dea6b815a2bf237a"
   },
   {
    "source_id": "manual_ia",
