@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T06:03:03.690474+00:00
+Última coleta: 2026-12-03T06:12:49.599204+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          998
-  🇨🇳 China          925
-  🇹🇼 Taiwan         314
+  🇨🇳 China          926
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  763
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan services PMI slips to six-month low in November By Investing.com
+  - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
+  - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
+  - [china] NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story
+  - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
   - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
+  - [japan] Japan services PMI slips to six-month low in November By Investing.com
   - [japan] Japan services PMI slips to six-month low in November
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
@@ -32,7 +36,6 @@ Total: 3000 manchetes
   - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
-  - [japan] Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Para
   - [japan] Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026
   - [taiwan] Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 451 billion yuan overnight reverse repurchase operation today
   - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
-  - [china] On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7052 THURS VS 6.7079
-  - [japan] Announcement of 5-year JGBs to Be Issued in December 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T06:03:03+00:00",
+      "published_utc": "2026-12-03T06:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

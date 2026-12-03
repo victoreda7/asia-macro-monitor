@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T06:03:03.690474+00:00",
- "collected_at_utc": "2026-12-03T06:03:03.690474+00:00",
+ "generated_at_utc": "2026-12-03T06:12:49.599204+00:00",
+ "collected_at_utc": "2026-12-03T06:12:49.599204+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 998,
-  "china": 925,
-  "taiwan": 314,
+  "china": 926,
+  "taiwan": 313,
   "korea": 763
  },
- "elapsed_s": 48.2,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T06:02:21+00:00"
+   "newest": "2026-12-03T06:10:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:55:56+00:00"
+   "newest": "2026-12-03T05:48:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-03T11:00:00+09:00"
+   "newest": "2026-12-03T13:50:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T05:12:22+00:00"
+   "newest": "2026-12-03T06:02:26+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T14:35:00+09:00"
+   "newest": "2026-12-03T15:08:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-03T04:31:45+00:00"
+   "newest": "2026-12-03T05:56:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T23:43:33+00:00"
+   "newest": "2026-12-02T13:12:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T06:01:59+00:00"
+   "newest": "2026-12-03T06:12:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,27 +339,80 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVc2MjdlUzZUR0t2OGRkRVNwMENROXNKbm9MMUNtdU43cWZ2VlJ5NXVSeXJ6d2Rybm56R3NNWERpQXk5S3ZBR2FaQXU1TUNpUjJuSHZiMHhQaGc2TUt0STJBUmJFSm1zMkFpTXBUajVqUEVKdWNWc0pWeE9BdzJEcm14TnV0NTgxUnV4d0VDNGMxZHctN1p4ZklaaDdNdTdoeGs3elVqQkNQUDZ2SndlRm1kYw?oc=5",
-   "published_utc": "2026-12-03T05:55:56+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction bill agreed to question-and-answer session tomorrow",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85511",
+   "published_utc": "2026-12-03T06:08:00+00:00",
+   "title_original": "参院 自民・立民 国対委員長 消費税減税法案 あす質疑で合意",
    "region": "japan",
    "topics": [
+    "fiscal",
     "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1ba250d56ac52671"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources for consumption tax reduction",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85650",
+   "published_utc": "2026-12-03T06:07:58+00:00",
+   "title_original": "自民 消費税減税の財源確保へ 基金残高の原則返納求める提言",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "750396aff1df0c69"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story",
+   "url": "https://www.tradingview.com/news/tradingview:75a74ae81094b:0-nvda-nvidia-stock-drops-after-top-lawyer-contradicts-jensen-huang-s-chips-china-story/",
+   "published_utc": "2026-12-03T06:07:55+00:00",
+   "title_original": "NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story",
+   "region": "china",
+   "topics": [
+    "industrial"
    ],
    "lang_original": "en",
    "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "827097a6003dcc14"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社",
+   "title_en": "The central bank continues to \"collect water\", which is difficult to prevent funds from being loosened more than expected at the beginning of the month, and DR007 fell below 1.30%",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WWEwwTXpqS0FzWkktZzkxY29fRk9FczdieWlTRDBUdjBqTTFtdW9wMGg4alVmT1NNYVFqMU9NNmFCUFVpNGRRMQ?oc=5",
+   "published_utc": "2026-12-03T05:56:00+00:00",
+   "title_original": "央行持续“收水”，难阻月初资金面超预期宽松，DR007下破1.30%",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3718b35a6a3904a7"
+   "id": "a5cd6faa29c4440c"
   },
   {
    "source_id": "gn_kr_ked",
@@ -377,6 +430,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmtSMDlqVENqS3dzbnhYSktlUFhQbkVhaV96OEx4ejlIZ3NJRk1YSDJwYnNiZVU3eW5scVhQbkVIRXhERmFqR0o2VE5uQnNHVndhV05RWFBGZUVVSlc5a2NSUTMyREJUQm92RHNOSG1Mc000N2NfSFB6dlZGQ2UyQmVDOFJ5ejRPbXFkdlJDbzhnOGladTAwcjF2NjZSTW9qbDdKU2dRaWRPNy00bHVCSFV3WQ?oc=5",
+   "published_utc": "2026-12-03T05:48:00+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4bcc712bf0e13fb1"
   },
   {
    "source_id": "investing_live",
@@ -601,24 +671,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1328012474b64d56"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Parallel deliberations will not be allowed”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85511",
-   "published_utc": "2026-12-03T03:44:43+00:00",
-   "title_original": "参院 野党6党 消費税減税・定数削減“並行審議は認めず”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea58764742430d07"
   },
   {
    "source_id": "tradingview_live",
@@ -1149,6 +1201,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b8226764749374ea"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "MK Pick | MARRYING, “Newlyweds’ Financial Lives Analyzed Using Wedding Gift Data” ... Average Available Budget: 3 Million Won",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaTJjWEdLRmFUWHIxQWFvOEhXX1RQT0doZHhKR0tHNF90R2w1OV9ZbmFhQUNaQWxyU3hva2FXWmUtYmMzMjRKVmFELWdZQQ?oc=5",
+   "published_utc": "2026-12-03T01:00:00+00:00",
+   "title_original": "MK Pick | MARRYING, “Newlyweds’ Financial Lives Analyzed Using Wedding Gift Data” ... Average Available Budget: 3 Million Won",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8eae0baaab6b3d9c"
   },
   {
    "source_id": "tradingview_live",
@@ -2442,9 +2511,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "www.mrjjxw.com",
    "title_en": "Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQWpkN05FQkZlbGpWMGlBN0hkR2NVemZDZlcwa0o5eXVkWTVQd3loZFdDRV9vQ05DTHkxeHRYSURhWXZnTG45a3pZVkk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SSnRpNlJPaWllU1VPaEVhNGlYX3VSMGxxMTlJV2h1RjlZSzI2azNkOWJtb2d3djdpYmE1NWtpMVhIaTNOTGNxcFlwUXJTN041UmVyTU80MzVYcU54NUhmN0M4aFo1dw?oc=5",
    "published_utc": "2026-12-02T10:16:43+00:00",
    "title_original": "央行：11月中期借贷便利（MLF）净回笼2000亿元",
    "region": "china",
@@ -2456,7 +2525,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "dfc52a40d4db77a9"
+   "id": "0f8e0c4ad3fd8b6d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3606,6 +3675,24 @@
    "live_wire": false,
    "manual": false,
    "id": "162adec3fb9d5f31"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "On December 2, the central bank launched a 706 billion yuan overnight reverse repurchase operation_Dafenghao",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tNGRrbF9MeFVYdFUtdWtaQmp6TGhuNHdIR0QxQ09UdC1OamlQV29KSmdpcVdNNXhIVlMtcDd5cVJ3M0NTMTdJOG1fRUw?oc=5",
+   "published_utc": "2026-12-02T01:48:48+00:00",
+   "title_original": "12月2日央行开展7060亿元隔夜逆回购操作_大风号",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bac5e32f71b2017c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -5885,24 +5972,6 @@
    "id": "94169ae1d0318adc"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
-   "published_utc": "2026-12-01T02:41:00+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "88c20f6a173b886f"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "주간한국",
    "title_en": "President Lee “Seek measures to minimize the impact of high interest rates”… Bank of Korea raises base interest rate by 3.25%",
@@ -6161,6 +6230,24 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
+   "published_utc": "2026-12-01T01:28:17+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -14534,23 +14621,6 @@
    "id": "ae7dfe8f646a8844"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "YTN",
-   "title_en": "Base interest rate increased to 3.25% per annum... Will the interest rate rise early next year as well?",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GSEJvTHIyMnpqblM0NnV3dTUyY0xkV0poOG80ZzlhOGZwNXZadXAxVE5XejhWczF2ZGY1WlJkZVdnLWFhbkFNNWgyOEtGeHM4bndLTWxBWnhIbC1IMlE?oc=5",
-   "published_utc": "2026-11-26T13:06:00+00:00",
-   "title_original": "기준금리 연 3.25%로 인상...내년 초도 금리 오를까?",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1107fbc6d0e1ea40"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "What to know about the latest U.S. tariff proposals for Taiwan",
@@ -15189,6 +15259,23 @@
    "live_wire": false,
    "manual": false,
    "id": "11783b80ad4bd92f"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "YTN",
+   "title_en": "Base interest rate increased to 3.25% per annum... Will the interest rate rise early next year as well?",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kelQ1Uzl4SE5BSzA2Yk4xZ0w3X2MyUEpWTnVfdUlJUnh4T1hjMDZlVHBDamw0SHlxNUFtaVJObWdNMjlZLTdGcVpENTB2S0J4ZFJMUW5jemQ5WFRNeWc?oc=5",
+   "published_utc": "2026-11-26T09:13:00+00:00",
+   "title_original": "기준금리 연 3.25%로 인상...내년 초도 금리 오를까?",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aadb5d0386a97794"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51770,91 +51857,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7f1f6df54c0ed5b7"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Lam Research, Comet bid for S.Korean chip equipment maker Dawon Powertron",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQUh6LW5PWkQxVml6TUFtNnBrb3p5UWk0bTVCVXh5YTViMGRFS3dXOUlXRXUtS3lQcnBDalpabmlLTVFPU3lJZUNaSC1RVTZJamstSmhKUWI5ME5fWVRzTm9pUE1qanViMlRWRzNNMkdydTFPMDN3?oc=5",
-   "published_utc": "2026-11-09T08:56:46+00:00",
-   "title_original": "Lam Research, Comet bid for S.Korean chip equipment maker Dawon Powertron",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "702959a206b870d0"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "``Party support rate'' for about 30 years The key to elections revealed by NHK opinion poll",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261106de71396",
-   "published_utc": "2026-11-09T08:56:00+00:00",
-   "title_original": "「政党支持率」約30年 NHK世論調査で見えた選挙の鍵は",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a68aa0a06475f752"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiex posts 2nd-largest daily point gain on intervention pledge",
-   "url": "https://focustaiwan.tw/business/202611090017",
-   "published_utc": "2026-11-09T08:54:43+00:00",
-   "title_original": "Taiex posts 2nd-largest daily point gain on intervention pledge",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "962ded1d7fdad9a8"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Extends Pause on US Tariffs and Trade Curbs for Two Months",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkVXSkNKNzRBdXBNUlFmNVlEZ3gtUVhRbVVZcENiS3B6RXBlMDNvQ2lrU19fMXoyYkdSQWc5amg5OXlhcmtKX0JHZHR2amtKY2hzZllpQUhWS3lTNndnT2NDZFdYUHNCeG1MVHZmMWV5RjEwTXJqVmlLQTJDU0d3SHN2aHVOZ291bTNqNnprR3U2TndhUEs0ZHdDTVM2NlRsZW5VQUxKd25JLXV0MlJ6aXRR?oc=5",
-   "published_utc": "2026-11-09T08:52:55+00:00",
-   "title_original": "China Extends Pause on US Tariffs and Trade Curbs for Two Months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1ee7a7d1ffba356a"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "China's consumer price index rose 0.7% in October, positive for 13 consecutive months, affected by rising fuel prices (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUVfRW1MZDU1enFSUEc1WjViLUpvb2VtTXdSZW1JZFd4a29zT3BENFBQRkFVNVQ3U2Q5TFFmNGdpVlhYYU5ZeklQX1BNcGliU1B1c3FscUlLdjBMMVVHZjZTc2xrVXdaWjA5YlVYM05OUG5sRG5YZlhpVlUtZEFnNUU3WGEtSGdtb2VoczRB?oc=5",
-   "published_utc": "2026-11-09T08:46:15+00:00",
-   "title_original": "中国 10月の消費者物価指数0.7％上昇 13か月連続でプラス 燃料価格の上昇が影響 (TBS NEWS DIG Powered by JNN)",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "397ab2ffb65dfdad"
   },
   {
    "source_id": "manual_ia",
