@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T07:02:58.762576+00:00
+Última coleta: 2026-12-03T07:12:43.082778+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
@@ -30,8 +30,8 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
   - [korea] Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won
   - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
-  - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
   - [japan] Japan services PMI slips to six-month low in November By Investing.com
+  - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
   - [japan] Japan services PMI slips to six-month low in November
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T07:02:58+00:00",
+      "published_utc": "2026-12-03T07:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
