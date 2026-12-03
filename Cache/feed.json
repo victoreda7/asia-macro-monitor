@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T08:52:46.228824+00:00",
- "collected_at_utc": "2026-12-03T08:52:46.228824+00:00",
+ "generated_at_utc": "2026-12-03T09:02:44.777430+00:00",
+ "collected_at_utc": "2026-12-03T09:02:44.777430+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 994,
+  "japan": 992,
   "china": 924,
   "taiwan": 309,
-  "korea": 773
+  "korea": 775
  },
- "elapsed_s": 30.9,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 165,
    "error": "",
-   "newest": "2026-12-03T08:31:59+00:00"
+   "newest": "2026-12-03T08:54:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:43:34+00:00"
+   "newest": "2026-12-03T08:13:05+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T08:25:00+00:00"
+   "newest": "2026-12-03T08:53:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
    "newest": "2026-12-03T05:56:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T08:44:00+00:00"
+   "newest": "2026-12-03T09:02:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:43:00+00:00"
+   "newest": "2026-12-03T08:42:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -3884,10 +3884,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3898,7 +3898,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -5401,8 +5401,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -5416,7 +5416,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5728,6 +5728,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0463cfa284d622ea"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일경제 마켓",
+   "title_en": "[Exclusive] If the interest rate is raised by 0.25%P, the house price increase rate decreases by 0.27%P",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aOUI3ZUtPU25zZVZXdUFMRUJ3RElla2Z5d1RhaFF2enY1SWhiS09PQXhiZDY4Z3g0cVRmdFdoZUFvZ0VsaFFzSWpOYzNJTGxhcWc?oc=5",
+   "published_utc": "2026-12-01T08:29:26+00:00",
+   "title_original": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9369a1e4a3d6a8b4"
   },
   {
    "source_id": "gn_kr_mk",
@@ -7041,6 +7059,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e721d6daee4fe1b0"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴데일리 경제",
+   "title_en": "Raising the base interest rate and ‘releasing malicious money’, putting pressure on prices again… Double hardship for ordinary people due to ‘populist poison’",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEYWVJNnFCUDdvMFMyajBZWHRKU0w3Z2ZnNjVCQnFwQVROZUF4dGpabElCeFVzcTdYdXczc3h3RkE5eF91cFFOVm02WWlGWUVvaXlLaVRRWGdJbHdWZGhSQ3AtcjRNU1RNZFRUZVN4ckwtTmc1ZlJVVmVuUdIBgAFBVV95cUxNRnBsRnd2cE4wVjU3eWtJMXVmZUNMU3Z4RDFNN3E1NHRPWm5RUnJvY0xMN2FNTFJYT0ZWdUFlQTBYcVY3VXNHM2IzS0ozNkpVTE50YWI5VWxUdVVEQ2k5UDUxSEdDNFZOa1ZTYVg1Sm9Zc1NyMnhUWDZ3RkRnc0xsQQ?oc=5",
+   "published_utc": "2026-12-01T00:17:00+00:00",
+   "title_original": "기준금리 올려놓고 與 '악성 돈 풀기', 또 물가 압박 … '포퓰리즘 독약'에 서민 이중고",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aca4fe885004529c"
   },
   {
    "source_id": "investing_live",
@@ -51830,40 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "46b8022fff2c199e"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's Mitsui Chemicals to buy chip materials maker JSR for $11.6bn",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-mitsui-chemicals-to-buy-chip-materials-maker-jsr-for-11.6bn",
-   "published_utc": "2026-11-09T17:32:43.183463+00:00",
-   "title_original": "Japan's Mitsui Chemicals to buy chip materials maker JSR for $11.6bn",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ebd70d0401f5f0a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar weakens against euro, yen as Iran talks lift risk appetite",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N46Q0WF:0-dollar-weakens-against-euro-yen-as-iran-talks-lift-risk-appetite/",
-   "published_utc": "2026-11-09T17:30:32+00:00",
-   "title_original": "Dollar weakens against euro, yen as Iran talks lift risk appetite",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "58eb8bd5b74810f6"
   },
   {
    "source_id": "manual_ia",
