@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T18:12:57.681561+00:00
+Última coleta: 2026-12-03T18:22:42.391680+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -27,7 +27,7 @@ Total: 3000 manchetes
   - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
   - [japan] Japan, US finance chiefs reaffirm FX cooperation as yen slumps
-  - [china] Nvidia CEO Jensen Huang testifies to US Congress on chip exports to China
+  - [china] Jensen Huang in US Congress grilling over Nvidia China chip sales, Alice Huang affair
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T18:12:57+00:00",
+      "published_utc": "2026-12-03T18:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
