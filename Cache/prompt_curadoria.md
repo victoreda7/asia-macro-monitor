@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T16:06:39.210377+00:00
+Última coleta: 2026-12-03T16:13:05.802574+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
+  🇯🇵 Japão          977
   🇨🇳 China          935
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  781
+  🇰🇷 Coreia do Sul  782
 
 ## O que já está no feed (não repita)
 
   - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
   - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
+  - [china] Nvidia CEO Jensen Huang testifies to US Congress on chip exports to China
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taoyuan airport passenger traffic expected to hit 50 million in December
   - [china] Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports
   - [japan] Informants questioned at House of Councilors special committee Opinions on support payments based on income an
-  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T16:06:39+00:00",
+      "published_utc": "2026-12-03T16:13:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
