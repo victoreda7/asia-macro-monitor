@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-03T14:42:42.961971+00:00",
- "collected_at_utc": "2026-12-03T14:42:42.961971+00:00",
+ "generated_at_utc": "2026-12-03T14:52:44.751236+00:00",
+ "collected_at_utc": "2026-12-03T14:52:44.751236+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 979,
   "china": 935,
-  "taiwan": 308,
-  "korea": 778
+  "taiwan": 307,
+  "korea": 779
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 30.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-03T14:39:47+00:00"
+   "newest": "2026-12-03T14:47:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T14:18:55+00:00"
+   "newest": "2026-12-03T14:42:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:20:37+00:00"
+   "newest": "2026-12-03T13:59:21+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:06:18+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T20:29:00+09:00"
+   "newest": "2026-12-03T23:43:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:29:45+00:00"
+   "newest": "2026-12-03T14:43:27+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:19:42+00:00"
+   "newest": "2026-12-03T06:40:00+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T14:42:06+00:00"
+   "newest": "2026-12-03T14:51:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:30:15+00:00"
+   "newest": "2026-12-03T14:50:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -345,11 +345,45 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203005538:0-china-chip-smuggling-concerns-date-back-to-biden-administration-wsj/",
+   "published_utc": "2026-12-03T14:49:00+00:00",
+   "title_original": "China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "75114d083df1daaf"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Finance Minister Katayama and Treasury Secretary Bessent meet online",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
+   "published_utc": "2026-12-03T14:43:00+00:00",
+   "title_original": "片山財務相とベッセント財務長官 オンラインで会談",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8640123582123bfa"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
    "url": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726",
-   "published_utc": "2026-12-03T14:19:09+00:00",
+   "published_utc": "2026-12-03T14:24:25+00:00",
    "title_original": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
    "region": "china",
    "topics": [
@@ -2178,23 +2212,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f6be803ae96df47d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N452024:0-october-shipments-of-foreign-branded-phones-in-china-rise-25-y-y-caict-data-shows/",
-   "published_utc": "2026-12-03T02:42:46+00:00",
-   "title_original": "October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "36605a056cff4e0c"
   },
   {
    "source_id": "investing_econ",
@@ -6087,8 +6104,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6102,7 +6119,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13991,6 +14008,23 @@
    "live_wire": false,
    "manual": false,
    "id": "005ac2426c69b9fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "마켓인",
+   "title_en": "It will grow by 4.1% next year...interest rates will be raised again next year",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpS1IxX3R5aWQ4UnVvYzFLa1pib0xqenktQjJYd1lYMVRrWGlrUDN5VVJhMTZSSnMwNHdnTHEtMkVUU2xoMzUzWVJ1QjkzOTlJZGFxbURxRlNHeks5UUFwb0VGWWVBMm1CN1ZNeWdNRzBCUkU?oc=5",
+   "published_utc": "2026-11-27T08:00:00+00:00",
+   "title_original": "내년 4.1% 성장한다...내년에도 또 금리 올린다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9d5fcf1961e559cb"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51845,41 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bc10ecd998b59958"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "IEAT and the Export-Import Bank of China signed an MOU to join forces to help enterprises expand into international markets.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sNFFSSzNPamVjMlJYTUdOYzhHbzFkMEpMNlk3RmFjZGhfSC1qQWNsUTJvUXZGTHRKQUJJdUxDNmFVOEdnSl9XR3NUekhaV3NzeE5FZ2hB?oc=5",
-   "published_utc": "2026-11-10T02:24:04+00:00",
-   "title_original": "IEAT與輸出入銀行簽署MOU 強強聯手助力企業拓展國際市場",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc227c930996a5d0"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "``I ate 180,000 yen sushi with my wife'' and ``Prices are rising.'' Pros and cons of Shinjuku ward councilor's post... Why is ``bragging wrapped in ``complaints'''' so hostile | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964185?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-10T02:20:00+00:00",
-   "title_original": "｢妻と18万円の鮨食べた｣｢物価高騰｣新宿区議の投稿に賛否…《\"苦情\"に包んだ自慢》がこんなにも反感を持たれるワケ | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a25eaab556a03d18"
   },
   {
    "source_id": "manual_ia",
