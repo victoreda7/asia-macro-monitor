@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T20:22:42.935739+00:00
+Última coleta: 2026-12-03T20:32:45.742847+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          929
-  🇹🇼 Taiwan         305
+  🇨🇳 China          930
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
   - [china] PBOC chief warns of global risks from debt-driven AI investment
   - [china] BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente
-  - [japan] Yen Rises Against Majors
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T20:22:43+00:00",
+      "published_utc": "2026-12-03T20:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

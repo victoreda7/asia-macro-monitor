@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T20:22:42.935739+00:00",
- "collected_at_utc": "2026-12-03T20:22:42.935739+00:00",
+ "generated_at_utc": "2026-12-03T20:32:45.742847+00:00",
+ "collected_at_utc": "2026-12-03T20:32:45.742847+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 978,
-  "china": 929,
-  "taiwan": 305,
+  "china": 930,
+  "taiwan": 304,
   "korea": 788
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T20:21:02+00:00"
+   "newest": "2026-12-03T20:32:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T19:42:49+00:00"
+   "newest": "2026-12-03T20:18:42+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T04:04:17+09:00"
+   "newest": "2026-12-04T04:04:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T20:21:00+00:00"
+   "newest": "2026-12-03T20:30:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T13:16:46+00:00"
+   "newest": "2026-12-03T19:20:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:45:17+00:00"
+   "newest": "2026-12-03T07:03:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:09:00+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Cointelegraph",
+   "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
+   "url": "https://www.tradingview.com/news/cointelegraph:dc444d626bc81:0/",
+   "published_utc": "2026-12-03T20:19:09+00:00",
+   "title_original": "CEO da Nvidia diz ao Senado acreditar que chips da empresa estão sendo contrabandeados para a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "1efeab43a41684eb"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
@@ -366,7 +383,7 @@
    "source_name": "NHK 経済",
    "title_en": "Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange issues, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
-   "published_utc": "2026-12-03T19:04:17+00:00",
+   "published_utc": "2026-12-03T19:04:00+00:00",
    "title_original": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
    "region": "japan",
    "topics": [
@@ -1919,23 +1936,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f4e02e5af90e415b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate",
-   "url": "https://www.tradingview.com/news/seekingalpha:341563245094b:0-japan-services-pmi-eases-to-six-month-low-of-50-9-in-november-above-flash-estimate/",
-   "published_utc": "2026-12-03T06:19:35+00:00",
-   "title_original": "Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5f9200210cee0cf3"
   },
   {
    "source_id": "mof_jp",
@@ -4285,6 +4285,23 @@
    "id": "09dd47c24baa516f"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Amid reports that the Bank of Japan is likely to raise interest rates, can I apply for the fixed deposit winter campaign even after seeing the results of the meeting? Application Deadline for 4 Banks (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNQUtaOEVHNkVFdEptU1VZZWpta09jMVREbFREQmw4c1FuOHVFN3FjbF9NemlrcjJycFZBNnlCM0xBQmx6M1k1SXZLSmxqQlhSMGpwdmU5MkpMX3FDbW9Ub1JNZkdWelJYMDNtbmh4SGp3ZzBKcVR2RHlfTW1feGc?oc=5",
+   "published_utc": "2026-12-02T08:00:00+00:00",
+   "title_original": "日銀の利上げの公算が報じられるなか、定期預金の冬キャンペーンは会合の結果を見てからでも申し込める？4つの銀行の申込期限（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f859dc07912cdc60"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
@@ -4334,24 +4351,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ab13fb49c8b3674b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
-   "published_utc": "2026-12-02T06:58:00+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "906466635386ceda"
   },
   {
    "source_id": "gn_jp_investing",
@@ -4861,6 +4860,24 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "906466635386ceda"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51865,23 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b2ef930485c38fd7"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Demand for gold reserves increases as Singapore launches central bank custody service to tap international market | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LRnREeGtXUEZhck00Q3RsajRQUEMxcVU3ZXpRbnVrSG1fQ0JiRHF3YmstbmwzUHlGYUhWWDlDemNHZ2FXd0lmb3FEb2FsZmVZWEVJTVNaYWRRUS1IZGMw?oc=5",
-   "published_utc": "2026-11-10T04:42:00+00:00",
-   "title_original": "黃金儲備需求增新加坡推央行保管服務搶攻國際市場| 國際",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "08af5bf362019d71"
   },
   {
    "source_id": "manual_ia",
