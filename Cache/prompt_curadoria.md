@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T05:42:43.053688+00:00
+Última coleta: 2026-12-03T05:52:51.351900+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
+  🇯🇵 Japão          996
   🇨🇳 China          926
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  764
+  🇰🇷 Coreia do Sul  763
 
 ## O que já está no feed (não repita)
 
   - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
+  - [japan] Japan services PMI slips to six-month low in November
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Announcement of 5-year JGBs to Be Issued in December 2026
   - [japan] Japan MOF To Auction Y2.5T Of 5-Year Govt Bonds Dec 10
   - [korea] Kospi, Nikkei rise; Asian markets edge higher even as chip sell-off weighs on AI stocks
-  - [korea] South Korea approves record budget increase for next year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T05:42:43+00:00",
+      "published_utc": "2026-12-03T05:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

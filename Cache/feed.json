@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T05:42:43.053688+00:00",
- "collected_at_utc": "2026-12-03T05:42:43.053688+00:00",
+ "generated_at_utc": "2026-12-03T05:52:51.351900+00:00",
+ "collected_at_utc": "2026-12-03T05:52:51.351900+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
+  "japan": 996,
   "china": 926,
   "taiwan": 315,
-  "korea": 764
+  "korea": 763
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-03T05:32:30+00:00"
+   "newest": "2026-12-03T05:47:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T05:17:48+00:00"
+   "newest": "2026-12-03T05:36:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:38:38+00:00"
+   "newest": "2026-12-03T05:51:24+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T14:35:38+09:00"
+   "newest": "2026-12-03T14:35:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 23,
    "error": "",
-   "newest": "2026-12-03T01:50:24+00:00"
+   "newest": "2026-12-03T04:31:45+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T23:43:33+00:00"
+   "newest": "2026-12-02T13:12:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T05:41:09+00:00"
+   "newest": "2026-12-03T05:51:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -349,7 +349,7 @@
    "source_name": "KED Global",
    "title_en": "Kospi reclaims 5,500 as power equipment, chip stocks rally",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMV94QkhranBfZG9TdG00dDRFWFk3LWN2N0Z1MGZGOWtScHJqbWJWaEdHSTZiQ1IyQkp2OFFRQlBkdmZBajZILUFXUm5DWDF2eG1jV1V6QXl1eUpDWTdoN3JwdmlHN3ZKdk9RczJIZkZjemFlRkdLcEh3?oc=5",
-   "published_utc": "2026-12-03T05:27:46+00:00",
+   "published_utc": "2026-12-03T05:51:24+00:00",
    "title_original": "Kospi reclaims 5,500 as power equipment, chip stocks rally",
    "region": "korea",
    "topics": [
@@ -360,6 +360,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan services PMI slips to six-month low in November",
+   "url": "https://www.investing.com/news/economic-indicators/japan-services-pmi-slips-to-sixmonth-low-in-november-93CH-5063321",
+   "published_utc": "2026-12-03T05:47:46+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7e121c452f5cd8e3"
   },
   {
    "source_id": "tradingview_live",
@@ -1444,23 +1461,6 @@
    "id": "3bb5b674a0708b78"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US expects Japan to increase defense spending",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
-   "published_utc": "2026-12-02T22:43:46+00:00",
-   "title_original": "US expects Japan to increase defense spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5d9fc274552a8c3c"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Bank of Japan likely to raise interest rate further to 1.5%",
@@ -1683,6 +1683,23 @@
    "live_wire": false,
    "manual": false,
    "id": "54fdbff825b19dee"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US expects Japan to increase defense spending",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
+   "published_utc": "2026-12-02T19:29:37+00:00",
+   "title_original": "US expects Japan to increase defense spending",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d9fc274552a8c3c"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3229,10 +3246,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3243,7 +3260,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -7717,6 +7734,23 @@
    "id": "a457b73ff65b5b3a"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Premium yellowtail fetches 3 million yen in Japan auction",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcmpidmFuRy1NN2xFVjVMSG5TY29TVVFLSmtrV1hUNGM3aHAxZk4yaVRHVHFCc0h1d2s1V25MSHRIUTJGYVF1aXlHbHZ2MWpPZk1zNm1SRFdlNXN1MVV6MHlVbw?oc=5",
+   "published_utc": "2026-11-30T08:52:02+00:00",
+   "title_original": "Premium yellowtail fetches 3 million yen in Japan auction",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a82366cf216a5bd5"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "North Korea’s Kim to Visit China for Possible Summit With Xi",
@@ -10013,23 +10047,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65c9b46eea6f4898"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Premium yellowtail fetches 3 million yen in Japan auction",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcmpidmFuRy1NN2xFVjVMSG5TY29TVVFLSmtrV1hUNGM3aHAxZk4yaVRHVHFCc0h1d2s1V25MSHRIUTJGYVF1aXlHbHZ2MWpPZk1zNm1SRFdlNXN1MVV6MHlVbw?oc=5",
-   "published_utc": "2026-11-29T17:00:00+00:00",
-   "title_original": "Premium yellowtail fetches 3 million yen in Japan auction",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a82366cf216a5bd5"
   },
   {
    "source_id": "investing_live",
@@ -51838,23 +51855,6 @@
    "live_wire": true,
    "manual": false,
    "id": "894e3438af4b5bdd"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "As international energy prices soar, concerns are growing over the financial deterioration of state",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZ0hYaDhycDM1RXNUWEdRc2g4STBybzBnWXRmWm83NFVSNXcwQnJrMHk3b2lmbkVfUm9LYjJrclVBdFRpSjB2ZE5FQ2pyOGFOeWc?oc=5",
-   "published_utc": "2026-11-09T08:39:13+00:00",
-   "title_original": "As international energy prices soar, concerns are growing over the financial deterioration of state",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "91e5031ef47ffd38"
   },
   {
    "source_id": "manual_ia",
