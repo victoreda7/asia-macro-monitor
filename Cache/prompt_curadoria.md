@@ -7,23 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T06:33:38.381198+00:00
+Última coleta: 2026-12-03T06:43:37.937805+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1000
-  🇨🇳 China          924
-  🇹🇼 Taiwan         312
+  🇨🇳 China          925
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  764
 
 ## O que já está no feed (não repita)
 
+  - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
   - [korea] Korea must look beyond chips to shape AI era
   - [china] China Services PMI rises to 51.4 in November, beating market expectations
   - [japan] Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)
-  - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [china] NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story
   - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
   - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
   - [japan] Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD
   - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
+  - [china] China Forms Specialty Chemicals Giant to Bolster Supply Chains
   - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
   - [korea] South Korean won up, Philippine peso down among Asian currencies
   - [china] China RatingDog services PMI rises as official gauge slips into contraction
-  - [korea] “300,000 won a month for lunch alone”… Service prices are a drag on price stability in South Korea (JoongAng I
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T06:33:38+00:00",
+      "published_utc": "2026-12-03T06:43:38+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
