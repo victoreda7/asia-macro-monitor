@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T17:32:43.608467+00:00",
- "collected_at_utc": "2026-12-03T17:32:43.608467+00:00",
+ "generated_at_utc": "2026-12-03T17:43:13.855613+00:00",
+ "collected_at_utc": "2026-12-03T17:43:13.855613+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 977,
-  "china": 932,
+  "japan": 978,
+  "china": 930,
   "taiwan": 306,
-  "korea": 785
+  "korea": 786
  },
- "elapsed_s": 29.5,
+ "elapsed_s": 55.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T17:24:47+00:00"
+   "newest": "2026-12-03T17:36:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T15:06:00+00:00"
+   "newest": "2026-12-03T12:23:05+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T13:59:21+00:00"
+   "newest": "2026-12-03T17:38:40+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T16:57:36+00:00"
+   "newest": "2026-12-03T17:12:19+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T16:02:50+00:00"
+   "newest": "2026-12-03T17:37:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:05:00+00:00"
+   "newest": "2026-12-03T07:27:01+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T17:32:11+00:00"
+   "newest": "2026-12-03T17:42:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:46:13+00:00"
+   "newest": "2026-12-03T10:26:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
+   "url": "https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
+   "published_utc": "2026-12-03T17:36:18+00:00",
+   "title_original": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ce32211511971367"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -4181,6 +4198,24 @@
    "id": "ab13fb49c8b3674b"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
+   "published_utc": "2026-12-02T06:58:02+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "906466635386ceda"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -4688,24 +4723,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "906466635386ceda"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -15446,6 +15463,24 @@
    "live_wire": true,
    "manual": false,
    "id": "3a9a5b56ed9182f9"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스핌",
+   "title_en": "Hee-yong Jeong, “Despite the interest rate hike by the Bank of Korea, the government is expanding its budget… The misalignment must stop.”",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5weHIzQlVBamc5VlhTLVNRdGlKTjgyVzA5anlJRENvdmF6ZmoyWnN3QVN6bXVxM0V1OGVTNXB5YzUxU0d5RlpoZHV5V1VEeGpxNHJqdXpvWkpTemFj?oc=5",
+   "published_utc": "2026-11-27T00:03:00+00:00",
+   "title_original": "정희용 \"한은 금리 인상에도 정부는 확장재정…엇박자 멈춰야\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f8bff8e9df662a0d"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51847,40 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "772cdb41be05f367"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Oil Imports Rebound as More Crude Flows From Persian Gulf",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZkRCUDFad3kwMXkxb3VBVXY2OXY4UzNqTXp5dHlXSzB3Q3BOaXZ0RGVKWmFMNXNvT0ZfSWpQUUM2dWQzVlliTldDWWZqTlZ4X2l0S3BfMXZ5VVFhaGhqRU1kdzNrWG1WTzN3dkh0bzNPODV3d1NHTmVLTW9XR3U4b1pPSVJzZ1NfUjlFX09rSUVvV21oVzdtRVBYYjBQZWJPdktTcHkzZHk3aFhrN19sUjhzMi0?oc=5",
-   "published_utc": "2026-11-10T03:42:00+00:00",
-   "title_original": "China Oil Imports Rebound as More Crude Flows From Persian Gulf",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6b8945eca79c4f5c"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's October crude oil imports rise to highest level since March amid Middle East war",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQzh4VnBTdUVqdmI5cnpOUTJlY1hZSHFTV29RYVpZZXVfRnRFclBrSG9xSjJReDRkS1hEUDhvNGtOMk81YmZ3blZYT0wwZGthaHhMdi1Hc3JDZFVEQXhuSGxmRDhFb0syQnhkNm9Vc1N5Wmw2dTk4RXE3LVNjaDRvRjVvNkZzZWVWNjBDN0pCWEg1SVdqQ1JqQUJYd1Fjc2FSUFJ4SEFWMFA0SkZYOXNKQU5BbUZ0VGlhVS1Pc1ZjMmY2MDh6dHN5RGRreXc?oc=5",
-   "published_utc": "2026-11-10T03:37:00+00:00",
-   "title_original": "China's October crude oil imports rise to highest level since March amid Middle East war",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7a5d684483cf47d3"
   },
   {
    "source_id": "manual_ia",

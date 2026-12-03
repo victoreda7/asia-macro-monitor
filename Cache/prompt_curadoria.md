@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T17:32:43.608467+00:00
+Última coleta: 2026-12-03T17:43:13.855613+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          932
+  🇯🇵 Japão          978
+  🇨🇳 China          930
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  785
+  🇰🇷 Coreia do Sul  786
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bitcoin tumbles on security fears; US, Japan pledge yen cooperation
   - [china] China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change
   - [china] Sen. Britt Spars With Huang Over Chip Sales to China — WSJ
   - [japan] Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
   - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
-  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T17:32:43+00:00",
+      "published_utc": "2026-12-03T17:43:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
