@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T13:32:44.456266+00:00
+Última coleta: 2026-12-03T13:42:58.194378+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          933
+  🇨🇳 China          934
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  782
+  🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
@@ -29,6 +29,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
   - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
   - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
+  - [china] PBOC chief warns of global risks from debt-driven AI investment
   - [china] BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente
   - [japan] Yen Rises Against Majors
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
   - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
   - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
-  - [korea] 30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T13:32:44+00:00",
+      "published_utc": "2026-12-03T13:42:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
