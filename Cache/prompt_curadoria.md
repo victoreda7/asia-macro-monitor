@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T23:42:43.315848+00:00
+Última coleta: 2026-12-03T23:52:50.325339+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
+  🇯🇵 Japão          975
   🇨🇳 China          931
-  🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  789
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
@@ -53,10 +53,10 @@ Total: 3000 manchetes
   - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] 800 billion yuan! Central Bank Announcement
-  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
+  - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T23:42:43+00:00",
+      "published_utc": "2026-12-03T23:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
