@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T21:42:43.230544+00:00
+Última coleta: 2026-12-03T21:52:51.628246+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
+  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
@@ -34,7 +36,6 @@ Total: 3000 manchetes
   - [japan] Japan, US finance chiefs reaffirm FX cooperation as yen slumps
   - [china] Jensen Huang in US Congress grilling over Nvidia China chip sales, Alice Huang affair
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
-  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
   - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
   - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
   - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
-  - [china] PBOC chief warns of global risks from debt-driven AI investment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T21:42:43+00:00",
+      "published_utc": "2026-12-03T21:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
