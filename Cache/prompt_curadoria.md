@@ -7,25 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T04:02:43.716812+00:00
+Última coleta: 2026-12-03T04:12:44.771689+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          930
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  761
+  🇨🇳 China          928
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  762
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
   - [japan] Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Para
   - [japan] Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026
+  - [taiwan] Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over 
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
   - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
   - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
-  - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Katayama, Bessent may meet amid weakening yen
+  - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Japan services PMI hits six-month low in November
   - [china] October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows
   - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap
   - [japan] Japan's services expansion slows to six-month low in November, PMI shows
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
-  - [korea] Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Fami
-  - [korea] KONA I Shares Hit Limit as Local Currency Budget Rises 123%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T04:02:43+00:00",
+      "published_utc": "2026-12-03T04:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
