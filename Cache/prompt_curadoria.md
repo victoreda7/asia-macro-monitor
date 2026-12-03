@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T03:32:49.426867+00:00
+Última coleta: 2026-12-03T03:42:43.456129+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          991
+  🇯🇵 Japão          992
   🇨🇳 China          929
-  🇹🇼 Taiwan         318
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  762
 
 ## O que já está no feed (não repita)
 
+  - [japan] Auction Result of 10-Year JGBs on December 3, 2026
+  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
   - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
   - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
-  - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Katayama, Bessent may meet amid weakening yen
+  - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Japan services PMI hits six-month low in November
   - [china] October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows
   - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
@@ -32,7 +34,6 @@ Total: 3000 manchetes
   - [china] China’s services activity growth quickens, but employment falls, private PMI shows
   - [japan] US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation
   - [china] The central bank launched a 451 billion yuan overnight reverse repurchase operation today
-  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
   - [china] On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
   - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
   - [korea] [Beyond the Rainbow Gate] Recent news on the base interest rate, which rose three times in the second half of 
-  - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T03:32:49+00:00",
+      "published_utc": "2026-12-03T03:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

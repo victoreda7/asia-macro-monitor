@@ -1,14 +1,14 @@
 {
- "generated_at_utc": "2026-12-03T03:32:49.426867+00:00",
- "collected_at_utc": "2026-12-03T03:32:49.426867+00:00",
+ "generated_at_utc": "2026-12-03T03:42:43.456129+00:00",
+ "collected_at_utc": "2026-12-03T03:42:43.456129+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 991,
+  "japan": 992,
   "china": 929,
-  "taiwan": 318,
+  "taiwan": 317,
   "korea": 762
  },
  "elapsed_s": 28.8,
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 166,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-03T03:25:41+00:00"
+   "newest": "2026-12-03T03:31:12+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T02:30:17+00:00"
+   "newest": "2026-12-03T03:18:56+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:20:34+00:00"
+   "newest": "2026-12-03T01:59:19+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:28:15+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T10:30:00+09:00"
+   "newest": "2026-12-03T12:35:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:47:55+00:00"
+   "newest": "2026-12-03T02:52:55+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-03T01:50:24+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T03:29:00+00:00"
+   "newest": "2026-12-03T03:40:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 10-Year JGBs on December 3, 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm",
+   "published_utc": "2026-12-03T03:35:00+00:00",
+   "title_original": "Auction Result of 10-Year JGBs on December 3, 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0fff3b58899364b4"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+   "url": "https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
+   "published_utc": "2026-12-03T03:18:45+00:00",
+   "title_original": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "547bdb1ffb522000"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Hyundai Motor opens US$2 billion electric vehicle factory in South Korea",
@@ -397,6 +431,23 @@
    "id": "d2cd94537b3fa9be"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Katayama, Bessent may meet amid weakening yen",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
+   "published_utc": "2026-12-03T02:52:55+00:00",
+   "title_original": "Katayama, Bessent may meet amid weakening yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab557da390742990"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's yuan firms after premier signals confidence on growth",
@@ -412,23 +463,6 @@
    "live_wire": true,
    "manual": false,
    "id": "adfa39e4ea8591a7"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Katayama, Bessent may meet amid weakening yen",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
-   "published_utc": "2026-12-03T02:47:55+00:00",
-   "title_original": "Katayama, Bessent may meet amid weakening yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab557da390742990"
   },
   {
    "source_id": "investing_live",
@@ -600,23 +634,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2e0446de39464bca"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
-   "url": "https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
-   "published_utc": "2026-12-03T01:48:39+00:00",
-   "title_original": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "547bdb1ffb522000"
   },
   {
    "source_id": "tradingview_live",
@@ -51837,23 +51854,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8533d9c7ff648527"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan President taps chip strengths for self-reliant space push",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEtrQ2x0dnFYREh4NTd0SHFGMmdvQUVHejIzUWNfZTJYWEJSSW1WSl9kWkxoZGZUUjVmODM1eUlOYnZlWHNlajltcDJJUGFjbEppV1dHNVp6aDRmS0Z6RHR0R05JMldDTUE5ZVJ2REhLbmVhdUVrTEZqNDdrVlYxblJRNmdCcHZhcFNSQW5HZWZReWExUHBtaw?oc=5",
-   "published_utc": "2026-11-09T08:00:00+00:00",
-   "title_original": "Taiwan President taps chip strengths for self-reliant space push",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "725de47a7ef344ec"
   },
   {
    "source_id": "manual_ia",
