@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T16:32:50.649755+00:00",
- "collected_at_utc": "2026-12-03T16:32:50.649755+00:00",
+ "generated_at_utc": "2026-12-03T16:42:41.759868+00:00",
+ "collected_at_utc": "2026-12-03T16:42:41.759868+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 933,
+  "japan": 979,
+  "china": 932,
   "taiwan": 306,
   "korea": 783
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T09:25:23+00:00"
+   "newest": "2026-12-03T03:33:39+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-03T16:21:51+00:00"
+   "newest": "2026-12-03T16:30:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T13:59:21+00:00"
+   "newest": "2026-12-03T14:20:37+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:00:48+00:00"
+   "newest": "2026-12-03T07:03:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
+   "url": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens",
+   "published_utc": "2026-12-03T16:42:40.979479+00:00",
+   "title_original": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "96e9caa26b347591"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -51862,23 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dea6b815a2bf237a"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China exports stay resilient as trade surplus tops $1tn",
-   "url": "https://asia.nikkei.com/economy/trade/china-exports-stay-resilient-as-trade-surplus-tops-1tn",
-   "published_utc": "2026-11-10T03:02:42.121519+00:00",
-   "title_original": "China exports stay resilient as trade surplus tops $1tn",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d3bdd1c149bfa8d4"
   },
   {
    "source_id": "manual_ia",
