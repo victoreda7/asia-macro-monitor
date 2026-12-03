@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T19:02:42.804166+00:00
+Última coleta: 2026-12-03T19:12:51.182566+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          931
+  🇯🇵 Japão          978
+  🇨🇳 China          930
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [japan] Bitcoin tumbles on security fears; US, Japan pledge yen cooperation
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase today
   - [china] China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change
@@ -28,7 +29,6 @@ Total: 3000 manchetes
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
   - [japan] Japan, US finance chiefs reaffirm FX cooperation as yen slumps
   - [china] Jensen Huang in US Congress grilling over Nvidia China chip sales, Alice Huang affair
-  - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T19:02:42+00:00",
+      "published_utc": "2026-12-03T19:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

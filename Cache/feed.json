@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T19:02:42.804166+00:00",
- "collected_at_utc": "2026-12-03T19:02:42.804166+00:00",
+ "generated_at_utc": "2026-12-03T19:12:51.182566+00:00",
+ "collected_at_utc": "2026-12-03T19:12:51.182566+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 977,
-  "china": 931,
+  "japan": 978,
+  "china": 930,
   "taiwan": 305,
   "korea": 787
  },
- "elapsed_s": 29.5,
+ "elapsed_s": 37.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T18:45:48+00:00"
+   "newest": "2026-12-03T19:09:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T18:24:24+00:00"
+   "newest": "2026-12-03T19:00:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T15:06:00+00:00"
+   "newest": "2026-12-03T12:23:05+00:00"
   },
   {
    "source_id": "ked_global",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T00:27:11+09:00"
+   "newest": "2026-12-04T04:04:17+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T19:01:31+00:00"
+   "newest": "2026-12-03T19:11:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:00:48+00:00"
+   "newest": "2026-12-03T05:45:17+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:26:22+00:00"
+   "newest": "2026-12-03T10:46:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange issues, etc.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
+   "published_utc": "2026-12-03T19:04:17+00:00",
+   "title_original": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4eaf130949f3e438"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -534,24 +552,6 @@
    "id": "b6aba27e5e352e60"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange issues, etc.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
-   "published_utc": "2026-12-03T15:27:11+00:00",
-   "title_original": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4eaf130949f3e438"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "“Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party member explains",
@@ -675,7 +675,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "동아일보",
    "title_en": "[At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per year.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxTjdKSDE2OExqRVkxZ0VkRTBOX25RU0t1c25PZExJb3N2ZWdtNXpCSXBfUElRWmFfQXNMb240V3EyZDhWTVpBSXFQYW56R29TWDV3RHhNQ1BXdlk5bWIycFhqOHh5Rlk3dThhWkxZMzJmSHBLdEHSAWZBVV95cUxPUGU5MWxubjd6emdFSGlaalNQWTY5RkZaVzI5RWNaNEdsb0NsU04xOFRDQjVYaTZiU0k0OGZKOVNob3hGNHJCaG0zZDY3U1pMUkhWVTNTS2dPZDM3S2pDQzYybDg4WWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcEpBUm5SSkRBOThDZEU5ZUhQS2JTdUQtVHBVZHAwbWEzVTF3X19JVElNcFB1Wmdzd01iV1NQRThqSlB6QVppS3JZcERDVTJuVTdoSkVLalZhTGFnWXdyd3VOSnhKSHowUF9xYWR0MWlfSWpQWFHSAWZBVV95cUxOODNGd042bVRsTGtxZW91VlVhZWhJUm1Bal84Y2pLR2VKc2lteExVazZ1V2xOUW5odlppZHc0WDBSb2lkcWpNXzBGQjN3d3NRc2cxNHlKZFh0VldDSVUyS2N3S3RKNXc?oc=5",
    "published_utc": "2026-12-03T14:09:00+00:00",
    "title_original": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
    "region": "korea",
@@ -686,7 +686,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "90d84c69759bdf68"
+   "id": "977c1c57c5095f7a"
   },
   {
    "source_id": "tradingview_live",
@@ -2610,6 +2610,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8eae0baaab6b3d9c"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaVBaakQyR09YaVRZSjFGTG92bklRa0htOWFiZWtfMDIzTFQ2VEZZSUs4dGl0Qmg5czB6dnNDcU54SmFrNUx4WV8yZVZYSWpYdjd6MU1DZVRBbFZLV2lxN1ZQQVk2RzlxQjVDY2VmUERjQ0Izc2lwZDFTVHBGUHZESDIzRnNQU2d5N1MtRXg2TFJGRThnTnlhU1psVkNzcE5sTkIzUnRXR1NvcXBIRksxWGFLeEtvRXl5cENFM2JMbVYxU2JVaUVZWTJPTVJzOHhX?oc=5",
+   "published_utc": "2026-12-03T00:57:37+00:00",
+   "title_original": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "86d0d26793a6e4c5"
   },
   {
    "source_id": "gn_jp_investing",
@@ -51865,24 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "69c6819bdb3ad8b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 190 billion yuan reverse repurchase on November 10, with a net investment of 8 billion yuan_Company News",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zWlhiRnlWUWJyT0VoNG5wRHdvNHBaMWhMMkxUX2RGZDJZNlVPVVJEQWl2Z3pfZE8yaUdVNzBiRXRVdlkzWmc3WUlxNFJicXlrUFVXUF9ENzN5UWNGWFU1ajRqLVY?oc=5",
-   "published_utc": "2026-11-10T04:27:00+00:00",
-   "title_original": "央行11月10日开展1900亿元逆回购净投放80亿元_公司新闻",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c9ada783fb86a076"
   },
   {
    "source_id": "manual_ia",
