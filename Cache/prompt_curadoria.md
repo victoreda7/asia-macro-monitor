@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T00:03:04.945841+00:00
+Última coleta: 2026-12-03T00:12:44.221432+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
+  🇯🇵 Japão          978
   🇨🇳 China          945
   🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  752
+  🇰🇷 Coreia do Sul  751
 
 ## O que já está no feed (não repita)
 
+  - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Sources of Changes in Current Account Balances (Projections for Dec.)
   - [japan] Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea takes measures to counter the flood of Chinese EVs
   - [china] Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
-  - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T00:03:05+00:00",
+      "published_utc": "2026-12-03T00:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
