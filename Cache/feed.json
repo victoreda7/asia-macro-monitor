@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T19:22:43.002355+00:00",
- "collected_at_utc": "2026-12-03T19:22:43.002355+00:00",
+ "generated_at_utc": "2026-12-03T19:32:58.572433+00:00",
+ "collected_at_utc": "2026-12-03T19:32:58.572433+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 978,
-  "china": 930,
+  "china": 929,
   "taiwan": 305,
-  "korea": 787
+  "korea": 788
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 43.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T19:20:06+00:00"
+   "newest": "2026-12-03T19:30:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T19:00:26+00:00"
+   "newest": "2026-12-03T19:20:06+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:23:05+00:00"
+   "newest": "2026-12-03T15:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T18:24:08+00:00"
+   "newest": "2026-12-03T18:52:45+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:00:13+00:00"
+   "newest": "2026-12-03T14:00:15+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T19:21:06+00:00"
+   "newest": "2026-12-03T19:31:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -2473,6 +2473,23 @@
    "id": "2ed97c9e09de8f82"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3lkM0ZySlZkdm1YVkxvcFNkcjJoaXdCcWFDajdGMzZ3SWNMV1R3SE1CdmNIZ1N6UUh2YWxUZlh0dDA1ZTJhdVVkdzRiRkxvdjFvNmxVVE9lMHQyX1lXcGU0UEhoUW5Ub0wydl9xNkRmTzdtMG8wNXl1QTNGbXJkWWFTejBJNzBKeVdFR1FNaURJWnVyb1ZCb0M1TDhSQTVMb1J6eEpZVFRvZGlrYVhqVE0zR0VQdlJCSEJpdC1UQThBUQ?oc=5",
+   "published_utc": "2026-12-03T01:50:47+00:00",
+   "title_original": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4b932eaa6a904f4a"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "资鲸",
    "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
@@ -3178,6 +3195,23 @@
    "live_wire": false,
    "manual": false,
    "id": "771fe33f4df01dfb"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XR0tzTGZlNEJybkNRZjVWaHdSeW9uTmFKdHFWZVpwZUlSVmNRWlgzUE4xcWpVRnRXN3NSRDl1WkxxWElWZ1NLdGZaZzlZU1V5dDhPTE5ZS2trZw?oc=5",
+   "published_utc": "2026-12-02T20:37:27+00:00",
+   "title_original": "Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "66aa49b5cc942dcd"
   },
   {
    "source_id": "nhk_economy",
@@ -51847,41 +51881,6 @@
    "live_wire": false,
    "manual": false,
    "id": "28b663d73972d7db"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Analysis-Market rout tests BOJ’s upbeat view of financial conditions",
-   "url": "https://www.investing.com/news/economy-news/analysismarket-rout-tests-bojs-upbeat-view-of-financial-conditions-5014065",
-   "published_utc": "2026-11-10T04:36:18+00:00",
-   "title_original": "Analysis-Market rout tests BOJ’s upbeat view of financial conditions",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5a2b8913bbbaddad"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "观点网",
-   "title_en": "The central bank launched a 190 billion yuan reverse repurchase program on November 10, with a net investment of 8 billion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kU292WjRsTXhhajJtZFRPU3dOZjdJamwxZG44eHMwRngzTVA2Wl9zX3FIN05VOFBqTENmSlhtLWlKSndOa3dYcG9vS282QQ?oc=5",
-   "published_utc": "2026-11-10T04:27:02+00:00",
-   "title_original": "央行11月10日开展1900亿元逆回购 净投放80亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "69c6819bdb3ad8b5"
   },
   {
    "source_id": "manual_ia",
