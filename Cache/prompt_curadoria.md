@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T01:12:45.833011+00:00
+Última coleta: 2026-12-03T01:22:43.306580+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
@@ -17,10 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [korea] South Korea approves record budget increase for next year
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
-  - [japan] Inflation is latest buzzkill for Japan's year-end party season
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
   - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T01:12:46+00:00",
+      "published_utc": "2026-12-03T01:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
