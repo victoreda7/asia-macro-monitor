@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T20:52:45.682904+00:00
+Última coleta: 2026-12-03T21:03:22.319299+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase operation
+  - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [japan] Bitcoin tumbles on security fears; US, Japan pledge yen cooperation
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase today
   - [china] China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change
@@ -50,7 +51,6 @@ Total: 3000 manchetes
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
-  - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
   - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T20:52:45+00:00",
+      "published_utc": "2026-12-03T21:03:22+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
