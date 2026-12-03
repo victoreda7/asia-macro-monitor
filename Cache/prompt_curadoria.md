@@ -7,25 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T06:43:37.937805+00:00
+Última coleta: 2026-12-03T06:52:42.664974+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1000
-  🇨🇳 China          925
-  🇹🇼 Taiwan         311
+  🇨🇳 China          926
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  764
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Rapidus delays production start for some cutting-edge chips
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
+  - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
   - [korea] Korea must look beyond chips to shape AI era
   - [china] China Services PMI rises to 51.4 in November, beating market expectations
   - [japan] Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate
-  - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)
   - [china] NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story
   - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
+  - [korea] Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won
   - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
   - [japan] Japan services PMI slips to six-month low in November By Investing.com
   - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
@@ -47,6 +49,7 @@ Total: 3000 manchetes
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026
   - [taiwan] Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over 
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
+  - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
   - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
   - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
   - [japan] Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Japan services PMI hits six-month low in November
   - [china] October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows
-  - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
-  - [korea] South Korean won up, Philippine peso down among Asian currencies
-  - [china] China RatingDog services PMI rises as official gauge slips into contraction
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T06:43:38+00:00",
+      "published_utc": "2026-12-03T06:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

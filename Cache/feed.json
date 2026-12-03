@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T06:43:37.937805+00:00",
- "collected_at_utc": "2026-12-03T06:43:37.937805+00:00",
+ "generated_at_utc": "2026-12-03T06:52:42.664974+00:00",
+ "collected_at_utc": "2026-12-03T06:52:42.664974+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1000,
-  "china": 925,
-  "taiwan": 311,
+  "china": 926,
+  "taiwan": 310,
   "korea": 764
  },
- "elapsed_s": 83.8,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T06:30:57+00:00"
+   "newest": "2026-12-03T06:38:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:55:56+00:00"
+   "newest": "2026-12-03T04:03:34+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T06:29:45+00:00"
+   "newest": "2026-12-03T06:50:07+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T06:39:40+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T06:32:26+00:00"
+   "newest": "2026-12-03T06:51:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T04:45:40+00:00"
+   "newest": "2026-12-03T05:59:20+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Rapidus delays production start for some cutting-edge chips",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E05T:0-japan-s-rapidus-delays-production-start-for-some-cutting-edge-chips/",
+   "published_utc": "2026-12-03T06:38:02+00:00",
+   "title_original": "Japan's Rapidus delays production start for some cutting-edge chips",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "59098f483617e66e"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -361,6 +378,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1ba250d56ac52671"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Central Bank Warns Against AI-Related Financial Risks",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203000810:0-china-central-bank-warns-against-ai-related-financial-risks/",
+   "published_utc": "2026-12-03T06:34:00+00:00",
+   "title_original": "China Central Bank Warns Against AI-Related Financial Risks",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dae5619b65d2872a"
   },
   {
    "source_id": "tradingview_live",
@@ -431,23 +465,6 @@
    "id": "5f9200210cee0cf3"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Central Bank Warns Against AI-Related Financial Risks",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203000456:0-china-central-bank-warns-against-ai-related-financial-risks/",
-   "published_utc": "2026-12-03T06:19:00+00:00",
-   "title_original": "China Central Bank Warns Against AI-Related Financial Risks",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "533eae9b50b834eb"
-  },
-  {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
    "title_en": "Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)",
@@ -498,6 +515,23 @@
    "live_wire": false,
    "manual": false,
    "id": "750396aff1df0c69"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44UUN1VU5TendJTVBITExvWkNjb0d3WVFtZjcwSXh5Uk9zUDBtWUY2MEtqa3I0Qm5rbWlTV3l5TVVueUhwMGM0d0JwWUV1aFprUk44?oc=5",
+   "published_utc": "2026-12-03T05:59:20+00:00",
+   "title_original": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "08c6cc67e32cf34a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -858,6 +892,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b683ba7f5b656b5c"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFdabW56eFJDZnFmWjNVb3JfZmh1TXdaMXZKaG1sNXhhdGpsbXVkMUxJaDZEWEd2VXBJZm1DaS1xVHlkWndHQjFFc2tiUmhKOXZKZ21wZ3dESGpmbE1GRkVDQ19mOVd6MUU3TEZkSkVwcENaamxHVGVXeTJvS1RhNGpCd2x4bDNfSHJwN3JXZzZDRHk3Rk1iUXBETl94WDc5czB0S012bFFnZDhtNDBVR2JYaw?oc=5",
+   "published_utc": "2026-12-03T03:11:00+00:00",
+   "title_original": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b7b044b957f1e0c6"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -12590,23 +12641,6 @@
    "id": "3a319a2095d3cf0a"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국부동산뉴스",
-   "title_en": "The 'hawkish Bank of Korea' set the base interest rate at 3.75%... Confidence in growth in the 4% range",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DQWY0azRfdll6b05OcUhJZTJxQmVQVjBhVXBTOVFJOS1RTzdmYUl0R1lQUWR0VHFjeklIZmVxOWVuYkg0LUd1UFNDR3k4Zi1IRm9CUVJ6SDdpYjZLaXNGejNWVl9qeHBQSWxj?oc=5",
-   "published_utc": "2026-11-27T08:31:00+00:00",
-   "title_original": "기준금리 3.75%까지 점 찍은 '매파 한은'…4%대 성장 자신감",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "13dee39016c85d1f"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Confirmed before the Bank of Japan meeting, 5-year term deposits in Osaka and Kanto are around 2% per year. Conditions of Kansai Mirai Bank 2.4%, Chiba Kogyo Bank 2.3%, Mito Shinkin Bank 2.0%, Towa Bank 1.8% and interest of 3 million yen (LIMO)",
@@ -15571,6 +15605,23 @@
    "id": "11fe577cd76e9c93"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스1",
+   "title_en": "The 'hawkish Bank of Korea' set the base interest rate at 3.75%... Confidence in growth in the 4% range",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ldFR1VlA5XzZ5T3Zlc1BiYzhvSUJLZG13WnU3YUN2bmxSeWEtY3RTeFEwN1htQzlMbFBYV3VsYWxZb3pYLXhLS21hWWNPdHBlNW13RQ?oc=5",
+   "published_utc": "2026-11-26T08:52:45+00:00",
+   "title_original": "기준금리 3.75%까지 점 찍은 '매파 한은'…4%대 성장 자신감",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8eec03ce3d0a360"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Trump Riles Trade Partners With Tariffs That Undercut ‘China+1’",
@@ -15997,24 +16048,6 @@
    "live_wire": false,
    "manual": false,
    "id": "67fe07b53b7e93ab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸스뉴스 I 파이낸스뉴스TV",
-   "title_en": "[Issue] Bank of Korea raises base interest rate to 3.25%... Resumption of austerity amid semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRkczRFZfVmlReDJMRWRTb2lDSWdsS1JUSUlNdDhIbnpnUTZzQnVaNXFTR21Id09KOEExSzNjY3ViS0hMNlgtN3hSZGZKMldPY21aRkFvU0NSeks1RnFKN3NqWUYzMUE0YUJzSjB30gFuQVVfeXFMTUdGRzNEVl9WaVF4MkxFZFNvaUNJZ2xLUlRJSU10OEhuemdRNnNCdVo1cVNHbUh3T0o4QTFLM2NjdWJLSEw2WC03eFJkZkoyV09jbVpGQW9TQ1J6SzVGcUo3c2pZRjMxQTRhQnNKMHc?oc=5",
-   "published_utc": "2026-11-26T08:00:00+00:00",
-   "title_original": "[이슈] 한은, 기준금리 3.25%로 인상...반도체 호황 속 긴축 재개",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "24c7ea4fde18c086"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -27750,6 +27783,23 @@
    "id": "549c76bf0aacf83d"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Why is the Japanese yen rising today? By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM25VNWQ1ME5DcVRMMGRHY3U1d1hCbm9wb0pyaUpqdzZZZ3k2QUNSOW9xakZyN3BGeDRQVldQMmxUNVVQUWRtdjV5RHB2ZzVSUXVXMTV0YVRBMDNVNDVVQ2RlNEVBQTg1T1RMcnBQbmlMOFdmMVhjOXBVUmd6TUV1c1RwaXNPM0ZvYVpzLTVtZmNUWTI0Z3V4d0RjQVZRdw?oc=5",
+   "published_utc": "2026-11-20T08:00:00+00:00",
+   "title_original": "Why is the Japanese yen rising today? By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4fc9a02b1faa9b8b"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Taiwan chip distributors see supply-chain risks after Huang's exit",
@@ -27973,23 +28023,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fc61b97d42d82852"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "Why is the Japanese yen rising today? By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM25VNWQ1ME5DcVRMMGRHY3U1d1hCbm9wb0pyaUpqdzZZZ3k2QUNSOW9xakZyN3BGeDRQVldQMmxUNVVQUWRtdjV5RHB2ZzVSUXVXMTV0YVRBMDNVNDVVQ2RlNEVBQTg1T1RMcnBQbmlMOFdmMVhjOXBVUmd6TUV1c1RwaXNPM0ZvYVpzLTVtZmNUWTI0Z3V4d0RjQVZRdw?oc=5",
-   "published_utc": "2026-11-20T05:42:00+00:00",
-   "title_original": "Why is the Japanese yen rising today? By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4fc9a02b1faa9b8b"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51822,41 +51855,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b4e7b888bb106f39"
-  },
-  {
-   "source_id": "kantei_jnews",
-   "source_name": "Kantei 首相官邸",
-   "title_en": "Prime Minister Takaichi held a summit meeting with Mr. Tho Lam, General Secretary of the Central Committee of the Communist Party of the Socialist Republic of Vietnam and President of the State (2)",
-   "url": "https://www.kantei.go.jp/jp/105/actions/202611/09vietnam2.html",
-   "published_utc": "2026-11-09T10:00:00+00:00",
-   "title_original": "高市総理は、ベトナム社会主義共和国のトー・ラム共産党中央委員会書記長兼国家主席と首脳会談を行いました（２）",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "303f5d891dbb37ef"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Ministry of Finance: Exports to the United States accounted for 31.7% in the first 10 months, setting a new high for the same period in nearly 36 years | Industry and Economics",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZU0tzVm1ETzBFSW9wWVVtcHpuN2tjSVdnX2JTRW95azhPQ1NoYUZwMVZWeENpR0UzdmVWcUt3UlBmSDF3dmJHZUMzRTctUFRyaWR0U2p0V1RKc0RZdXc?oc=5",
-   "published_utc": "2026-11-09T09:53:00+00:00",
-   "title_original": "財部：前10月對美出口占比31.7% 寫近36年同期新高| 產經",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "896e42c43d08ecfb"
   },
   {
    "source_id": "manual_ia",
