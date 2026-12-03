@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T15:32:54.762225+00:00
+Última coleta: 2026-12-03T15:42:46.697969+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
-  🇨🇳 China          934
+  🇨🇳 China          933
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  781
+  🇰🇷 Coreia do Sul  782
 
 ## O que já está no feed (não repita)
 
@@ -33,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
+  - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
-  - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T15:32:54+00:00",
+      "published_utc": "2026-12-03T15:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

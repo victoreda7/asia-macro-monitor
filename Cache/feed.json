@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T15:32:54.762225+00:00",
- "collected_at_utc": "2026-12-03T15:32:54.762225+00:00",
+ "generated_at_utc": "2026-12-03T15:42:46.697969+00:00",
+ "collected_at_utc": "2026-12-03T15:42:46.697969+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 979,
-  "china": 934,
+  "china": 933,
   "taiwan": 306,
-  "korea": 781
+  "korea": 782
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 31.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T13:59:21+00:00"
+   "newest": "2026-12-03T14:20:37+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:43:27+00:00"
+   "newest": "2026-12-03T15:29:38+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T14:41:31+00:00"
+   "newest": "2026-12-03T15:35:49+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T15:32:00+00:00"
+   "newest": "2026-12-03T15:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:00:48+00:00"
+   "newest": "2026-12-03T07:03:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-03T11:35:00+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -620,6 +620,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a4b8a26a1fe5e0fa"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "비즈월드",
+   "title_en": "The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41eGRLLWQ5M1ZDWkRjTmRqMHJ4M051REhZOWt4QnR3ak5VV2RHX3pOckZoTjlTb250LXM0bGpGVVJSZG5QcmFralIyQ3JEbWxRWEwweWpVUVJoWGNLZVI4MHFScnZsVFQ2Rmpr?oc=5",
+   "published_utc": "2026-12-03T11:35:00+00:00",
+   "title_original": "기준금리 인상에 주담대 5% 목전…은행 4분기 NIM 는다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c9604356005e7545"
   },
   {
    "source_id": "gn_jp_investing",
@@ -3730,6 +3747,25 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96Q2hTeEtDekxzdmZZODQ2SWpDVzA0UTdnZHF1al8tNTU5RUZRQ3RyQXhYWmlqcktINEpTY2hBVnNOZHN6eW9IZDBPdm9zSXZLTUZweTdidm9nVkpzYV9NV2hvMjRoSzdfYjJnTHNaY0ZseTI4NUNUNFlzd0FicGs?oc=5",
+   "published_utc": "2026-12-02T10:24:41+00:00",
+   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e3cf04c18d94b01c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in structural instruments_Company News_Finance",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40S0dFTzlCc1I3Q2VJcFZWUFM4NDNUVlZHUUhSLTRyVjlmakhaRHNENlFfQi1uQk9xWHFBOW8xN05OTHNIMlFWd0Z3d0g4bkVqbmc4eGltNE0yRS1VVm9mTw?oc=5",
@@ -3780,25 +3816,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0f8e0c4ad3fd8b6d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUEhycnU5WGRuTlFrbkM0OU5kaG83bm1sOWhMNlZlcnItNmx3LU5KVjJHdUFMTnpCSXRxbVVXdDB6eTdabFhjX3ZvVU9aV3dPT3JrTm9yUQ?oc=5",
-   "published_utc": "2026-12-02T10:07:29+00:00",
-   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a47ebd7b6ffb1f6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51861,23 +51878,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a42aaa6f47bd0f23"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s imports outpace exports in October as trade surplus passes US$1 trillion",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWZWdno2R1M1NGQxZ1FoMi1PVTBsblN5Qk9Ia0hadnVKU05NbFBBbmk1U0hDRFZ2Nmg3aFE0LUxyLWdKRTlKVmt4TnB0Z3JUVzJUcFAxS1huTnluakhBMWYxM1ctb0lXWjVfZjdVN0dGRUFlb2t4cW5ra2MwQklYSTZYV1RCUkJRMTRxUWdOcmhqVW5xalp1YkhlUUFlT3ZyTXNuUTNaa202UHJiREI3RkFLM3MwUllzNkgwOE5OeVFIQnY5YkhISjdVNG8tUXBL0gHQAUFVX3lxTE1uOFJFVTFUYTI1NmUwZEt0aUdVR3J5R0N3Z0x0MXUzZ1RqaHhJN1F0eVQtTElXSDUyT1NSZlloQ3Z4Skw4WWN4M1p3clZaWlBVeDBNMmJuWU5fTFlUai1Oc0hpaFBPSzVPUi1HanN2djJIY21ieGlnczROWWQ0VHFyczhHdzBlSmJ0ci1feGVNZXp2QVRteGN3cVd5ZHpscVZkVFhZYXNKaDBweHRkRGlBMEdRV3RBX25EZnBZVzY4RDQ2TkpvcFBfR2NhZkV0dG0?oc=5",
-   "published_utc": "2026-11-10T02:43:24+00:00",
-   "title_original": "China’s imports outpace exports in October as trade surplus passes US$1 trillion",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3c7f9fe3be10b38a"
   },
   {
    "source_id": "manual_ia",
