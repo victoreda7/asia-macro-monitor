@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T08:32:46.728447+00:00
+Última coleta: 2026-12-03T08:47:04.951677+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
+  🇯🇵 Japão          996
   🇨🇳 China          923
-  🇹🇼 Taiwan         308
+  🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  772
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
   - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
   - [japan] [Topics on Yahoo! Comments] "The limits of the Bank of Japan's interest rate hikes and measures to counter hig
   - [china] China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
   - [china] China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs
-  - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T08:32:46+00:00",
+      "published_utc": "2026-12-03T08:47:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
