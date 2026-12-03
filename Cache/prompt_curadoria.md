@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T12:52:50.861852+00:00
+Última coleta: 2026-12-03T13:02:44.276299+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          976
-  🇨🇳 China          936
-  🇹🇼 Taiwan         307
+  🇯🇵 Japão          978
+  🇨🇳 China          935
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Climbs Amid Rising Intervention Risks
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
+  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
   - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
   - [korea] 30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year
-  - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
-  - [japan] [Topics on Yahoo! Comments] "The limits of the Bank of Japan's interest rate hikes and measures to counter hig
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T12:52:51+00:00",
+      "published_utc": "2026-12-03T13:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

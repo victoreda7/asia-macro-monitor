@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T12:52:50.861852+00:00",
- "collected_at_utc": "2026-12-03T12:52:50.861852+00:00",
+ "generated_at_utc": "2026-12-03T13:02:44.276299+00:00",
+ "collected_at_utc": "2026-12-03T13:02:44.276299+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 976,
-  "china": 936,
-  "taiwan": 307,
+  "japan": 978,
+  "china": 935,
+  "taiwan": 306,
   "korea": 781
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-03T12:33:06+00:00"
+   "newest": "2026-12-03T12:59:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T11:06:18+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T12:52:00+00:00"
+   "newest": "2026-12-03T13:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:00:41+00:00"
+   "newest": "2026-12-03T12:26:30+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:26:22+00:00"
+   "newest": "2026-12-03T10:46:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Yen Climbs Amid Rising Intervention Risks",
+   "url": "https://www.tradingview.com/news/dpa_afx:41a3e79ecaf94:0-yen-climbs-amid-rising-intervention-risks/",
+   "published_utc": "2026-12-03T12:53:23+00:00",
+   "title_original": "Yen Climbs Amid Rising Intervention Risks",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b92489dae69b2e40"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
@@ -414,6 +431,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3b30a49b8e6c3af0"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
+   "published_utc": "2026-12-03T11:40:13+00:00",
+   "title_original": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0bea03e7fd46b051"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -51845,41 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "44d5ee3334424afa"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中新经纬",
-   "title_en": "The central bank launches 190 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zZnZLYlVlRzZqcThGT190Y3YwNlNJUjFPLWhlRVdGSnlSQWdsQ0habzV1U19vU2JMRmt1WXpWME1Ya1hIOHVrbEhKR2xBTGFfQjV5SnNMSmVCM1Mta3d6RWhMZkU?oc=5",
-   "published_utc": "2026-11-10T01:26:00+00:00",
-   "title_original": "央行开展1900亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "073fddb6cee47ad4"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Semiconductor test-interface supplier WinWay revenue falls 11.51% MoM, rises 62.62% YoY",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTBHcFRpcXp3LV9USldFb3Q5MVhqejVETV82eDRsdzJZM19TNjUyelI1Zy1Zb05sTjdwNVZCdXNUMXJnLXI3R0xFMGJia0o3NXRCRTVFWlFjdmNPZHdoRGhhcWgyU3J5T184WjJ0V2ktM0ZaZTZ5LXhUSWlXWXpHQXhxV3kyTFVPc19XU01HUW54Zw?oc=5",
-   "published_utc": "2026-11-10T01:22:35+00:00",
-   "title_original": "Semiconductor test-interface supplier WinWay revenue falls 11.51% MoM, rises 62.62% YoY",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ec815adfd9f07e4a"
   },
   {
    "source_id": "manual_ia",
