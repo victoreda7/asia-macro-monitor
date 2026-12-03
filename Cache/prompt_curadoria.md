@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T03:02:56.929935+00:00
+Última coleta: 2026-12-03T03:12:43.470077+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
-  🇨🇳 China          933
+  🇯🇵 Japão          990
+  🇨🇳 China          930
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  759
+  🇰🇷 Coreia do Sul  761
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
   - [china] China's yuan firms after premier signals confidence on growth
+  - [japan] Katayama, Bessent may meet amid weakening yen
   - [japan] Japan services PMI hits six-month low in November
   - [china] October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows
   - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Sources of Changes in Current Account Balances (Projections for Dec.)
-  - [japan] Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk
-  - [korea] ‘Record-High’ 825 Trillion Won Budget Bill Passes National Assembly ... 4 Trillion Won Higher Than Government 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T03:02:57+00:00",
+      "published_utc": "2026-12-03T03:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

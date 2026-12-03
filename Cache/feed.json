@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T03:02:56.929935+00:00",
- "collected_at_utc": "2026-12-03T03:02:56.929935+00:00",
+ "generated_at_utc": "2026-12-03T03:12:43.470077+00:00",
+ "collected_at_utc": "2026-12-03T03:12:43.470077+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 989,
-  "china": 933,
+  "japan": 990,
+  "china": 930,
   "taiwan": 319,
-  "korea": 759
+  "korea": 761
  },
- "elapsed_s": 42.3,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 50,
+   "count": 53,
    "error": "",
-   "newest": "2026-12-03T09:11:25+08:00"
+   "newest": "2026-12-03T10:40:36+08:00"
   },
   {
    "source_id": "investing_live",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:34:00+00:00"
+   "newest": "2026-12-02T13:50:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:28:15+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T23:34:07+00:00"
+   "newest": "2026-12-03T02:47:55+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T05:23:28+09:00"
+   "newest": "2026-12-03T12:05:48+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-03T01:50:24+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T03:01:09+00:00"
+   "newest": "2026-12-03T03:12:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-03T02:25:35+00:00"
+   "newest": "2026-12-03T03:10:31+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85535",
+   "published_utc": "2026-12-03T03:05:48+00:00",
+   "title_original": "株価 値上がり 円安基調背景に幅広い銘柄に買い注文",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d2cd94537b3fa9be"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,6 +377,23 @@
    "live_wire": true,
    "manual": false,
    "id": "adfa39e4ea8591a7"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Katayama, Bessent may meet amid weakening yen",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
+   "published_utc": "2026-12-03T02:47:55+00:00",
+   "title_original": "Katayama, Bessent may meet amid weakening yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab557da390742990"
   },
   {
    "source_id": "investing_live",
@@ -2304,6 +2338,23 @@
    "live_wire": false,
    "manual": false,
    "id": "36446cfc2a196ede"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korean won steady against U.S. dollar",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqOGlrZFFTdHhERW1IMnB3YkZUS3dVMU93UjZRS0ExQXJJNy1ZXzZ1RXZsZmEyQk5Zalc0RnFTeFItVUdOdHVuY21uX3diSlROVXROc21tUmxSZw?oc=5",
+   "published_utc": "2026-12-02T07:16:06+00:00",
+   "title_original": "S. Korean won steady against U.S. dollar",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab13fb49c8b3674b"
   },
   {
    "source_id": "gn_jp_investing",
@@ -5487,6 +5538,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bf3b6509ec036564"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Morgan Stanley: “The Bank of Korea will raise interest rates two more times next year… up to 3.75%.”",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZQTFEMGJDZ1RqcnNUNTAycU5yRFVITGs2TWU3LXFxVzBOb1N3QnFSTi1IOWlpLUlvZHNjWElYQ2ZBN0FEOExwamhSM0JQbFJrRkpGcllOVTFlblXSAWBBVV95cUxOYVI1c3Z3RUM0R1E0eDl6cVMyQzJreldneV9Zcl9sNkJjNjFnaEVYZExfLU1KejkwbDBEVmFObDJJQnpPMGRkRUtVajlCVWJrakdIaXVyTEMzOXYzbWotejI?oc=5",
+   "published_utc": "2026-12-01T01:50:46+00:00",
+   "title_original": "모건스탠리 \"한은 내년 금리 2번 더 인상…3.75%까지 올릴 것\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3db1b595e43dffb"
   },
   {
    "source_id": "gn_kr_mk",
@@ -14624,6 +14692,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "매일경제",
+   "title_en": "“On payday, the bank is robbed”… Young people hit hard by interest rate hike",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRGVON0NUek4tLXFuZ3UzSTFXSFp2UzRuY2lZUXAyMkp2NFBlcDAtWkR2R0hoTFN2aTN3N1lSTUxobV8tajlMaHIwZndlQjhTcGhJYQ?oc=5",
+   "published_utc": "2026-11-26T09:16:00+00:00",
+   "title_original": "“월급날 은행이 다 털어갑니다”…기준금리 인상 폭탄맞은 영끌족들",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "11783b80ad4bd92f"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "더스쿠프",
    "title_en": "Interest rate increase in the era of 5% loan interest rate... ‘Heavy bill’ sent by the Bank of Korea",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrZm9xYUN6MThYbWVtZHdscHU3MUFzMWJPUWVyNVZ2WURxOFgxYTdmOWpuSEtucjk1SVRWeURfc1A3LTZRSFBUOVVPWTRrakxEamM1Z0VkQ2l6TUROWlpHb1RzMEV2eG1OUlgxQjZB?oc=5",
@@ -15297,24 +15382,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5b3167f00a131a1b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KB Think",
-   "title_en": "Bank of Korea's optimistic economic outlook, interest rate hike cycle entering phase of completion",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZcjFORVJGR3N4ZVBCb3hNOG11MTdrRXZpY09EdmNGZVUtYXR1MUdZMWlLVkRITWNET3BlRHI4R2VWX29fNWZIN1Q2Q0VKaXVvOERlUEtaUmgybjl6T0JlbFZRcw?oc=5",
-   "published_utc": "2026-11-26T07:48:16+00:00",
-   "title_original": "한은의 낙관적 경제전망, 금리인상 사이클 마무리 국면 진입",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4f67f2abcf7f46c5"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51786,76 +51853,6 @@
    "live_wire": false,
    "manual": false,
    "id": "799bb9b5e260d7a1"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "China inflation rate stays below 1% in October",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxM1NHZjJPdzV1R0U1WVpqRTYyV3hWQ1FDNjdOMzlFZlpTcFhNUDZzZ3pIakJRNjF2VXJhcHBFUWF0VFpNcmExOW5zMzBka1hMODZtRFpSbjdrVF93U3h1SHJybw?oc=5",
-   "published_utc": "2026-11-09T08:00:00+00:00",
-   "title_original": "China inflation rate stays below 1% in October",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dc6f8acd2f07e2a4"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Opinion: Building a Virtuous Cycle Between Consumption and Investment",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHAxNHFvLXpBODlBai0tdkRTVjFoczhaTkpaZjM1VXR6M1RCeFpwcUV0SW5rbm5mVUtBZ25HWFJYQUJISGdMcWtPTWlJS2RYMjZFTFVaTnlSelk2Y3pDUENySUN2UnhkaEh0VDJXSGQ1aHEyTm1GRXBGVkFocnF4OS1VbkR1RE9UM3pia2VuMnZPZ3BrZy1Ma1lwUGR4Z285TzlzR3owMVJMbXFib25VQVc0WmNZOTc0VjJVTlJNQnk?oc=5",
-   "published_utc": "2026-11-09T07:59:00+00:00",
-   "title_original": "Opinion: Building a Virtuous Cycle Between Consumption and Investment",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1c71fd8823f8b968"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Mr. Ishiba and four others respond to the consumption tax reduction bill by giving their reasons for leaving their seats, and the executive department will consider how to respond.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261109de72848",
-   "published_utc": "2026-11-09T07:58:29+00:00",
-   "title_original": "石破氏ら4人 消費税減税法案 退席理由を回答 執行部が対応検討",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b8e0941335fc6b95"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Wholesale prices of manufactured goods in China and the Middle East rise to the highest level in 4 years and 4 months due to the tense situation in the Middle East, rising 5.7% in October (Sankei Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XWnNkSTdkZVV6dEx6YWpkaVU5Vl9nQ3o0LTFpS0lmUDFiWGc4MkVUdHhtT2paV1ZPN0F2Nk1JeG5DMlhyc3JJUzZhN0dHTGNOdEVJYVUxZnNDVlRlRE55Mksxb3FsR0ViT251NzUyNXNObXlyZklnZTVQd2RHVlk?oc=5",
-   "published_utc": "2026-11-09T07:50:44+00:00",
-   "title_original": "中国、中東情勢の緊迫化受け工業品卸売物価が4年4カ月ぶり高水準 10月は5.7％上昇（産経新聞）",
-   "region": "china",
-   "topics": [
-    "inflation",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "200d4471632f6986"
   },
   {
    "source_id": "manual_ia",
