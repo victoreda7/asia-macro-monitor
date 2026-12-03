@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T08:22:45.097022+00:00",
- "collected_at_utc": "2026-12-03T08:22:45.097022+00:00",
+ "generated_at_utc": "2026-12-03T08:32:46.728447+00:00",
+ "collected_at_utc": "2026-12-03T08:32:46.728447+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
-  "china": 924,
+  "japan": 997,
+  "china": 923,
   "taiwan": 308,
-  "korea": 773
+  "korea": 772
  },
- "elapsed_s": 30.6,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T08:13:31+00:00"
+   "newest": "2026-12-03T08:22:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T08:20:35+00:00"
+   "newest": "2026-12-03T08:25:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:39:40+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": "",
    "newest": "2026-12-03T05:56:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T08:21:34+00:00"
+   "newest": "2026-12-03T08:32:21+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:13:37+00:00"
+   "newest": "2026-12-03T07:15:31+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:52:16+00:00"
+   "newest": "2026-12-03T08:18:30+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-03T05:19:49+00:00"
+   "newest": "2026-12-03T08:29:52+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:28:06+00:00"
+   "newest": "2026-12-03T07:41:18+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -360,6 +360,25 @@
    "live_wire": true,
    "manual": false,
    "id": "b4b59045ac1b8308"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
+   "published_utc": "2026-12-03T08:18:30+00:00",
+   "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf18ca4d190a9e5a"
   },
   {
    "source_id": "tradingview_live",
@@ -534,6 +553,23 @@
    "live_wire": true,
    "manual": false,
    "id": "7a5f24250791adc3"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZZ1N6NlprN1dSWGxxREtPWldrLWwtZUdTb1NMMFp5OC1fT0ZDS2NTZUplM29DNUNJNWFWRGlRZ2xDMzE1aWxLcldsY2Izc1o1YWc?oc=5",
+   "published_utc": "2026-12-03T07:23:25+00:00",
+   "title_original": "South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9624b961090ad8a3"
   },
   {
    "source_id": "tradingview_live",
@@ -893,6 +929,23 @@
    "live_wire": true,
    "manual": false,
    "id": "7e121c452f5cd8e3"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "FX Daily: Tokyo’s 161 Dilemma—The Intervention Threat Is Getting Harder to Ignore",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV0MxdUhlNkpYcHRBcnViYXpTVm45bnVJMjU0TFVISjdWZHhlYmwyUW1OR1VsTlFjYzZwWHhwRndmc2UwUkxaalBnRm00RFRreFlRNUZwVmpDbGRSWlJOWEVGMHdnWTd0eUxrSVlyNTEyNldwRVNyRTQ3enptR1RrV3RuYVFRMmpKM1pWVDlSRzF6am5wd0w4R0Fxa0xKVGJhTHdNTkdSZl91NG9Ebm12OHNHSGxVbE5HX1RUUmhVRQ?oc=5",
+   "published_utc": "2026-12-03T05:23:00+00:00",
+   "title_original": "FX Daily: Tokyo’s 161 Dilemma—The Intervention Threat Is Getting Harder to Ignore",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a3715c9bd0c342c9"
   },
   {
    "source_id": "tradingview_live",
@@ -5330,8 +5383,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -5345,7 +5398,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -16003,6 +16056,26 @@
    "id": "e8eec03ce3d0a360"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국경제",
+   "title_en": "“With the semiconductor boom, recovery in consumption is only a matter of time”... Skepticism within the Monetary Policy Committee",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ1BoZFJ0X3pYSG9xUUsxOEFQalBJQkhQb19TSlN6cUNsWFBIb3FNdlV4Ti1YandoOGZTaXdMWWdqbmRsYjdRekhhVjYtWElPSnVWODBXREhUUQ?oc=5",
+   "published_utc": "2026-11-26T08:50:32+00:00",
+   "title_original": "\"반도체 호황發 소비 회복은 시간문제\"…금통위 내부선 회의론도",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity",
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1b925169934a20bd"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Trump Riles Trade Partners With Tariffs That Undercut ‘China+1’",
@@ -16344,23 +16417,6 @@
    "live_wire": false,
    "manual": false,
    "id": "14f4e82f20206859"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "경북일보",
-   "title_en": "The interest rate on household loans was over 5%... The Bank of Korea raised its benchmark interest rate again",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fcFpMc1d4aEJhWlBXeE5nbjZyN1k4QUJEUzV6Nk9HS2EzQk1xc3pIckRjSDZTR0RtdFhPMHA0ZE9WaTVxdFJENEZISjdrYWtsM1VBbm00b25WemlKb1M3VE1wNy1nRWF1eTFNcFQ1cw?oc=5",
-   "published_utc": "2026-11-26T08:09:09+00:00",
-   "title_original": "가계대출 금리 5% 넘었는데…한은, 기준금리 또 올렸다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f87dd682b9f8c1b"
   },
   {
    "source_id": "gn_kr_ked",
@@ -51804,57 +51860,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b0576c924d147b69"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "NAVER D2SF-backed MOVIN Raises KRW 10 Bln Series A Led By IMM Investment",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N46Q1ZE:0-naver-d2sf-backed-movin-raises-krw-10-bln-series-a-led-by-imm-investment/",
-   "published_utc": "2026-11-09T16:11:12+00:00",
-   "title_original": "NAVER D2SF-backed MOVIN Raises KRW 10 Bln Series A Led By IMM Investment",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dda9f119f209137f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "MP Stock Rises as China Extends Rare-Earth Reprieve Ahead of Trump-Xi Meeting — Barrons.com",
-   "url": "https://www.tradingview.com/news/DJN_DN20261109007372:0-mp-stock-rises-as-china-extends-rare-earth-reprieve-ahead-of-trump-xi-meeting-barrons-com/",
-   "published_utc": "2026-11-09T16:06:00+00:00",
-   "title_original": "MP Stock Rises as China Extends Rare-Earth Reprieve Ahead of Trump-Xi Meeting — Barrons.com",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9ca444507cfc135f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "NAVER D2SF-backed MOVIN Raises KRW 10 Billion Series A to Expand from Motion Capture to Motion Data Infrastructure",
-   "url": "https://www.tradingview.com/news/prnewswire:620924e84fd65:0-naver-d2sf-backed-movin-raises-krw-10-billion-series-a-to-expand-from-motion-capture-to-motion-data-infrastructure/",
-   "published_utc": "2026-11-09T16:00:00+00:00",
-   "title_original": "NAVER D2SF-backed MOVIN Raises KRW 10 Billion Series A to Expand from Motion Capture to Motion Data Infrastructure",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "59df024dc5e4b22a"
   },
   {
    "source_id": "manual_ia",

@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T08:22:45.097022+00:00
+Última coleta: 2026-12-03T08:32:46.728447+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          924
+  🇯🇵 Japão          997
+  🇨🇳 China          923
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  773
+  🇰🇷 Coreia do Sul  772
 
 ## O que já está no feed (não repita)
 
   - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
+  - [japan] [Topics on Yahoo! Comments] "The limits of the Bank of Japan's interest rate hikes and measures to counter hig
   - [china] China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk
   - [japan] Warren Buffett "repeatedly recommended investments" during his lifetime: 10% of his cash goes into short-term 
   - [japan] Sendai City Council December regular meeting opens to submit supplementary budget bill that includes costs to 
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Mabuchi Motor - To Buy Back Up To 3.0% Own Shares Worth 12.789 Billion Yen On Tostnet-3
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [korea] Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won
+  - [korea] South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch
   - [korea] Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside
   - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com
@@ -49,14 +51,12 @@ Total: 3000 manchetes
   - [japan] Japan services PMI slips to six-month low in November By Investing.com
   - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
   - [japan] Japan services PMI slips to six-month low in November
+  - [japan] FX Daily: Tokyo’s 161 Dilemma—The Intervention Threat Is Getting Harder to Ignore
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
   - [china] China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs
   - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
-  - [china] Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'
-  - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
-  - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T08:22:45+00:00",
+      "published_utc": "2026-12-03T08:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
