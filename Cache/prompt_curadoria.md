@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T19:52:42.694406+00:00
+Última coleta: 2026-12-03T20:03:51.085671+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
+  - [china] The central bank launches 800 billion yuan buyout reverse repurchase operation
   - [japan] Bitcoin tumbles on security fears; US, Japan pledge yen cooperation
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase today
   - [china] China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente
   - [japan] Yen Rises Against Majors
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert
-  - [china] The central bank will launch an 800 billion yuan three-month buyout reverse repurchase operation on December 4
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T19:52:42+00:00",
+      "published_utc": "2026-12-03T20:03:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
