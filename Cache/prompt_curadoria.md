@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T06:22:43.520917+00:00
+Última coleta: 2026-12-03T06:33:38.381198+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          999
-  🇨🇳 China          926
+  🇯🇵 Japão          1000
+  🇨🇳 China          924
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  763
+  🇰🇷 Coreia do Sul  764
 
 ## O que já está no feed (não repita)
 
+  - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
+  - [korea] Korea must look beyond chips to shape AI era
+  - [china] China Services PMI rises to 51.4 in November, beating market expectations
   - [japan] Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korean won up, Philippine peso down among Asian currencies
   - [china] China RatingDog services PMI rises as official gauge slips into contraction
   - [korea] “300,000 won a month for lunch alone”… Service prices are a drag on price stability in South Korea (JoongAng I
-  - [japan] Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Ni
-  - [china] China’s services activity growth quickens, but employment falls, private PMI shows
-  - [japan] US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T06:22:43+00:00",
+      "published_utc": "2026-12-03T06:33:38+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

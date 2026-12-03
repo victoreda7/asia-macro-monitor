@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T06:22:43.520917+00:00",
- "collected_at_utc": "2026-12-03T06:22:43.520917+00:00",
+ "generated_at_utc": "2026-12-03T06:33:38.381198+00:00",
+ "collected_at_utc": "2026-12-03T06:33:38.381198+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 999,
-  "china": 926,
+  "japan": 1000,
+  "china": 924,
   "taiwan": 312,
-  "korea": 763
+  "korea": 764
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 83.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T03:27:12+00:00"
+   "newest": "2026-12-03T03:26:18+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T06:14:49+00:00"
+   "newest": "2026-12-03T06:29:45+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T04:22:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 25,
    "error": "",
    "newest": "2026-12-03T05:56:00+00:00"
   },
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:12:36+00:00"
+   "newest": "2026-12-03T04:06:52+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T06:21:20+00:00"
+   "newest": "2026-12-03T06:32:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T03:03:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203000802_20261203000803:0-kospi-rises-for-sixth-straight-session-defense-chip-stocks-advance/",
+   "published_utc": "2026-12-03T06:31:00+00:00",
+   "title_original": "Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2010c9d97229c5dc"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Korea must look beyond chips to shape AI era",
+   "url": "https://www.koreaherald.com/article/10958337",
+   "published_utc": "2026-12-03T06:29:45+00:00",
+   "title_original": "Korea must look beyond chips to shape AI era",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "16c84fdea0cf8f9c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China Services PMI rises to 51.4 in November, beating market expectations",
+   "url": "https://www.tradingview.com/news/seekingalpha:90c3e2c92094b:0-china-services-pmi-rises-to-51-4-in-november-beating-market-expectations/",
+   "published_utc": "2026-12-03T06:25:48+00:00",
+   "title_original": "China Services PMI rises to 51.4 in November, beating market expectations",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f4e02e5af90e415b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -3400,10 +3451,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3414,7 +3465,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -3536,6 +3587,23 @@
    "live_wire": false,
    "manual": false,
    "id": "33245f984a1e032a"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Dollar gains on Fed expectations, yen eyed for intervention By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3dFYU1QRkZHczRvNnFsbjhPLUpkc1hyWGgtYTVVYlkwT1lucXlRNW1pUDg1VENMODgzeE1fN0FvT21KcVNic1FvQS1BbUxvY3N1NW92c3ZFa21kMWxHUXA0VHg0ci1venRoamJTb0d5emxZaUdySV9Ea2I5cmV3UmUtRExmdW1KZ3dQOFZMU0tOSXFrVjRwVEktVE8wS0gtR1RibV9sRmhReWYtY2theWFXczhBV3Vz?oc=5",
+   "published_utc": "2026-12-02T02:39:40+00:00",
+   "title_original": "Dollar gains on Fed expectations, yen eyed for intervention By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e814f796d5f81221"
   },
   {
    "source_id": "investing_live",
@@ -4900,8 +4968,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -4915,7 +4983,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -6023,6 +6091,24 @@
    "id": "94169ae1d0318adc"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
+   "published_utc": "2026-12-01T02:41:00+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "88c20f6a173b886f"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "주간한국",
    "title_en": "President Lee “Seek measures to minimize the impact of high interest rates”… Bank of Korea raises base interest rate by 3.25%",
@@ -6281,24 +6367,6 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
-   "published_utc": "2026-12-01T01:28:17+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51789,74 +51857,6 @@
    "live_wire": false,
    "manual": false,
    "id": "313ddfd827a40f5e"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The Trade Remedy Review Committee of the Ministry of Economic Affairs made a positive determination of industrial damage in my country's anti-dumping case against non-directional electromagnetic steel products from South Korea and Mainland China and the sunset investigation case against specific aluminum foil in Mainland China.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12TDltd0VFS3kxaWdodThvelVkWU1pRVNjdE5FczZCcEhQSUwyWjFIOUFCNC10ZDNxbkI5N2YyeTF0bmJ3bzNNRkhxZDBySzZ6WlQtckx3?oc=5",
-   "published_utc": "2026-11-09T09:45:41+00:00",
-   "title_original": "經濟部貿易救濟審議會就我國對韓國及中國大陸非方向性電磁鋼品反傾銷案與對中國大陸特定鋁箔落日調查案作成產業損害之肯定認定",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1c307ce0890fce30"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Will Extend U.S. Tariff Suspensions for Two Months as Trump Visit Looms — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261109002045:0-china-will-extend-u-s-tariff-suspensions-for-two-months-as-trump-visit-looms-update/",
-   "published_utc": "2026-11-09T09:25:00+00:00",
-   "title_original": "China Will Extend U.S. Tariff Suspensions for Two Months as Trump Visit Looms — Update",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "40efed4330616b52"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China extends suspensions of 24% tariff on US goods, port fees on US ships for two months",
-   "url": "https://www.investing.com/news/commodities-news/china-extends-suspension-of-24-tariff-on-us-imports-for-two-months-5010427",
-   "published_utc": "2026-11-09T09:24:22+00:00",
-   "title_original": "China extends suspensions of 24% tariff on US goods, port fees on US ships for two months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3d5a86eaef10a956"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Shenzhen Qingyi Photomask's Unit To Invest In Semiconductor Photomask Production Base Project",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46Q0NA:0-shenzhen-qingyi-photomask-s-unit-to-invest-in-semiconductor-photomask-production-base-project/",
-   "published_utc": "2026-11-09T09:16:05+00:00",
-   "title_original": "Shenzhen Qingyi Photomask's Unit To Invest In Semiconductor Photomask Production Base Project",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "de407ecbc23881d9"
   },
   {
    "source_id": "manual_ia",
