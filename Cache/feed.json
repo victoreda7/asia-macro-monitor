@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T10:52:43.456858+00:00",
- "collected_at_utc": "2026-12-03T10:52:43.456858+00:00",
+ "generated_at_utc": "2026-12-03T11:04:36.204264+00:00",
+ "collected_at_utc": "2026-12-03T11:04:36.204264+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 979,
+  "japan": 980,
   "china": 930,
-  "taiwan": 310,
+  "taiwan": 309,
   "korea": 781
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 140.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:55:22+00:00"
+   "newest": "2026-12-03T07:53:41+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-03T10:51:02+00:00"
+   "newest": "2026-12-03T11:00:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T09:44:09+00:00"
+   "newest": "2026-12-03T10:50:59+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T09:00:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T18:57:27+09:00"
+   "newest": "2026-12-03T18:57:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:12:48+00:00"
+   "newest": "2026-12-03T10:31:54+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T10:42:13+00:00"
+   "newest": "2026-12-03T11:03:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,58 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0NT:0/",
+   "published_utc": "2026-12-03T10:56:30+00:00",
+   "title_original": "BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2f982d585b7ba46d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Yen Rises Against Majors",
+   "url": "https://www.tradingview.com/news/dpa_afx:7cdecc3e1724d:0-yen-rises-against-majors/",
+   "published_utc": "2026-12-03T10:51:19+00:00",
+   "title_original": "Yen Rises Against Majors",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e12d021c00449d84"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+   "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
+   "published_utc": "2026-12-03T10:50:59+00:00",
+   "title_original": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6aeec61625315b71"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
@@ -398,6 +450,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
+   "published_utc": "2026-12-03T10:16:50+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "29f33c80399af1e5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "21财经",
    "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFp5TG8xVzN4X2RWZTcwV3ZicUE0eHRwRjlBdHFxNnZqeHNMMldVRHJ0dFAzMEYxb0NiaXEtMFllQWdrSTMtQkZZZERCYWdBcVdXcVBzeHZwVERlN2U5elNfdFBUQTU0SU15SHVhSGN1UkJEN1p2SmxEenFOZGFLTk84ODk4ZDlFZnY1WVJBOA?oc=5",
@@ -413,6 +483,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e821d966998bfb5e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kYUd3azlydUFQbmhiMVBsaTRJMnlOdWloeEZZUGlwT0x0TnA3QjVTcG5VTFNjeHRBUHNYMTM5SGtIeVRqLTc1ZkNHU1dhd3AtUWVXd2hidnA2RlJweGc?oc=5",
+   "published_utc": "2026-12-03T10:12:48+00:00",
+   "title_original": "央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f26055fcac8bd79"
   },
   {
    "source_id": "tradingview_live",
@@ -622,24 +710,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e3978a0118adcc04"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wbGZXbGF3SmVTTV9ERVFDV3FOV1dia2pmb1dMMlkzZHZRY1d6ZnZkTkNjZncyRGN0UzE4NnRFYXExZ2VMQkdud3VNaGFHTERaZUtYOVZjTWxTU0VzQV8tZFMxekVsOEVvUlE?oc=5",
-   "published_utc": "2026-12-03T09:04:01+00:00",
-   "title_original": "央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2cb704ab068b4ab"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1469,24 +1539,6 @@
    "id": "1086dce044ef8a65"
   },
   {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
-   "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
-   "published_utc": "2026-12-03T04:34:23+00:00",
-   "title_original": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "22c87d3ac95ea865"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "币界网",
    "title_en": "The central bank's reverse repurchase operation net withdrawn 255 billion yuan",
@@ -1916,23 +1968,6 @@
    "id": "6e386bf1a097ebc8"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS",
-   "url": "https://www.tradingview.com/news/dpa_afx:b1f0f0733b3e3:0-china-pboc-conducts-cny451-bln-via-o-n-reverse-repo-thurs/",
-   "published_utc": "2026-12-03T01:38:37+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e1af8be0b1eea50c"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.",
@@ -1949,23 +1984,6 @@
    "live_wire": false,
    "manual": false,
    "id": "08e8e39cb8e64a5b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7052 THURS VS 6.7079",
-   "url": "https://www.tradingview.com/news/dpa_afx:188ea1958bb41:0-china-sets-yuan-central-parity-at-6-7052-thurs-vs-6-7079/",
-   "published_utc": "2026-12-03T01:31:04+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7052 THURS VS 6.7079",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7673ba8693095b71"
   },
   {
    "source_id": "mof_jp",
@@ -7618,6 +7636,23 @@
    "id": "9502cc83d1fd72ff"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스후플러스",
+   "title_en": "Bank of Korea raises base interest rate to 3.25%... Home loan interest burden increases",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yZlEwTHlqcWJ4ZW51elJHQm9DOTJNU3RrU19mSkY5MzBfSGlJVXVTZUhRdmlIQ043djRHRl80eHVVTmFkTjhBU19yckM3RzdHR2FhNU5aQnJGdzJhcUIwbUhvYm9OVG9WRllENkpn?oc=5",
+   "published_utc": "2026-11-30T23:15:00+00:00",
+   "title_original": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8fa4d27e206c46e7"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
@@ -10918,23 +10953,6 @@
    "id": "07fb9d119f243cc4"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스후플러스",
-   "title_en": "Bank of Korea raises base interest rate to 3.25%... Home loan interest burden increases",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yZlEwTHlqcWJ4ZW51elJHQm9DOTJNU3RrU19mSkY5MzBfSGlJVXVTZUhRdmlIQ043djRHRl80eHVVTmFkTjhBU19yckM3RzdHR2FhNU5aQnJGdzJhcUIwbUhvYm9OVG9WRllENkpn?oc=5",
-   "published_utc": "2026-11-29T22:30:00+00:00",
-   "title_original": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8fa4d27e206c46e7"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Interview: If there are no market turbulence, interest rates will be raised in December, final interest rate 2% ━ 2.25% = Maeda, former Bank of Japan board member (Reuters)",
@@ -13154,7 +13172,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "新浪财经",
    "title_en": "The central bank takes action, and 794 billion yuan of overnight reverse repos are coming",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XMFBHMHU0NDc0SVNENDBaWkVQS2FSQm5ZTldFdHpyOWpJenlzT2tzc29DUHRkSVRFdHJhZUp0SzMxZmVNRGtfQ0NHY1huTXEtYXQxME9meldkT2Nya0pSUWpUY1NBR0xFU3ZPeG5n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1RWMxYXBMLWZDNlotc3BkM3VaT0dEN1AzaFpzSUFTNW04NTZ6OVdfWmQwZmp6ODRYOGptVEg5SnhkMXVBd2RMQktvYlYweGdpbHljaVhGOXFuZmlBTUV2X3pCYm1ld25JeTFHMjdnV1pISjlfQ2tkMDc3M3c?oc=5",
    "published_utc": "2026-11-27T10:04:49+00:00",
    "title_original": "央行出手，7940亿元隔夜逆回购来了",
    "region": "china",
@@ -13166,7 +13184,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "015db792edfc56b6"
+   "id": "df96d743d41531e1"
   },
   {
    "source_id": "tradingview_live",
@@ -51856,23 +51874,6 @@
    "live_wire": false,
    "manual": false,
    "id": "71b226c4f74738a8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan exports hit record US$96.76 billion in October",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjN2R2JQUTdBUVp4al9iTzBFd05aUDMzSVZ3WXdhZ0FiaF9fcV9Xc0xsRHQ4VzNxNk5KbC1kN0Q1b3dlOVdHYmJTeFdEclE3WmZzYzkzaTdKQWhxTjB6a3d2UkQxeldyNTAzRjhvcjdfbUNXTEtZR01rdmtHaExnTlRZZ0JTYzdZbnN0eWI1blpHX2dMbTFNS09B?oc=5",
-   "published_utc": "2026-11-10T00:23:47+00:00",
-   "title_original": "Taiwan exports hit record US$96.76 billion in October",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0fadab4754c9f3c2"
   },
   {
    "source_id": "manual_ia",

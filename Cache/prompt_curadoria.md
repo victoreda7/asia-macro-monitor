@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T10:52:43.456858+00:00
+Última coleta: 2026-12-03T11:04:36.204264+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
+  🇯🇵 Japão          980
   🇨🇳 China          930
-  🇹🇼 Taiwan         310
+  🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [china] BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente
+  - [japan] Yen Rises Against Majors
+  - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
+  - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4
+  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] China's service sector growth accelerates, but employment falls, private PMI shows
   - [taiwan] Taoyuan airport passenger traffic expected to hit 50 million in December
   - [japan] Informants questioned at House of Councilors special committee Opinions on support payments based on income an
@@ -33,7 +38,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
-  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [korea] Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won
   - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
-  - [korea] South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch
-  - [korea] Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside
-  - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside
-  - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T10:52:43+00:00",
+      "published_utc": "2026-12-03T11:04:36+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
