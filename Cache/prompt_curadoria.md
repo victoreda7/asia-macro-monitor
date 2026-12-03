@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T22:52:42.932761+00:00
+Última coleta: 2026-12-03T23:02:55.039846+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
   - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
-  - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T22:52:43+00:00",
+      "published_utc": "2026-12-03T23:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
