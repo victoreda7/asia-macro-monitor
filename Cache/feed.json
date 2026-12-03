@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T16:22:46.946180+00:00",
- "collected_at_utc": "2026-12-03T16:22:46.946180+00:00",
+ "generated_at_utc": "2026-12-03T16:32:50.649755+00:00",
+ "collected_at_utc": "2026-12-03T16:32:50.649755+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 977,
-  "china": 935,
+  "japan": 978,
+  "china": 933,
   "taiwan": 306,
-  "korea": 782
+  "korea": 783
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:31:00+00:00"
+   "newest": "2026-12-03T07:04:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T03:33:39+00:00"
+   "newest": "2026-12-02T09:25:23+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-03T16:19:37+00:00"
+   "newest": "2026-12-03T16:21:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T15:36:36+00:00"
+   "newest": "2026-12-03T16:18:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:28:05+00:00"
+   "newest": "2026-12-03T12:23:05+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:20:37+00:00"
+   "newest": "2026-12-03T13:59:21+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T15:15:00+09:00"
+   "newest": "2026-12-04T01:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:18:26+00:00"
+   "newest": "2026-12-03T11:39:16+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T16:22:00+00:00"
+   "newest": "2026-12-03T16:31:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:14:53+00:00"
+   "newest": "2026-12-03T13:16:46+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:26:22+00:00"
+   "newest": "2026-12-03T10:46:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-03T11:35:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203006559:0-treasury-s-bessent-japan-finance-minister-katayama-discuss-yen-outlook/",
+   "published_utc": "2026-12-03T16:31:00+00:00",
+   "title_original": "Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "55be9f3f482e32ef"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2021,23 +2039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d4a60a5a18d3a689"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
-   "url": "https://www.tradingview.com/news/benzinga:e0402feee094b:0-jensen-huang-wants-china-hooked-on-nvidia-chips-but-tom-cotton-says-it-s-not-a-credible-argument/",
-   "published_utc": "2026-12-03T04:34:27+00:00",
-   "title_original": "Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1086dce044ef8a65"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4638,6 +4639,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "906466635386ceda"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank launches a 706 billion yuan overnight reverse repurchase operation_Domestic Economy_Finance",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UnFUWlZWNEVHTi0tajdIeWFLSkpHdDlydVFJMnBlNzhueEN6d3ZFLTV5UHRzSGp1amV5Z18yV0VpeG1jZV9oeEZVLUY5MGNtX1FGSno3MmhNTVMxbjktQg?oc=5",
@@ -4671,24 +4690,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21bebfc5cda1f314"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -11667,6 +11668,23 @@
    "live_wire": true,
    "manual": false,
    "id": "c916f329b9e71159"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스1",
+   "title_en": "They say they will raise the base interest rate further to 3.25%... Kim Young-ik \"Possibility of a cut in the second half of next year\"",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
+   "published_utc": "2026-11-29T18:50:00+00:00",
+   "title_original": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "659e0ed317357ee7"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -51861,23 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d3bdd1c149bfa8d4"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China trade balance shrinks more than expected in Oct; imports surge",
-   "url": "https://www.investing.com/news/economic-indicators/china-trade-balance-shrinks-more-than-expected-in-oct-imports-surge-5013983",
-   "published_utc": "2026-11-10T02:59:52+00:00",
-   "title_original": "China trade balance shrinks more than expected in Oct; imports surge",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "22d4d95a215cf488"
   },
   {
    "source_id": "manual_ia",
