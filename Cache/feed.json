@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T08:04:50.403672+00:00",
- "collected_at_utc": "2026-12-03T08:04:50.403672+00:00",
+ "generated_at_utc": "2026-12-03T08:12:45.868731+00:00",
+ "collected_at_utc": "2026-12-03T08:12:45.868731+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
-  "china": 924,
+  "japan": 996,
+  "china": 923,
   "taiwan": 309,
   "korea": 772
  },
- "elapsed_s": 156.4,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T14:45:55+08:00"
+   "newest": "2026-12-03T15:42:05+08:00"
   },
   {
    "source_id": "investing_live",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:39:40+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T16:03:59+09:00"
+   "newest": "2026-12-03T17:02:21+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 27,
    "error": "",
    "newest": "2026-12-03T05:56:00+00:00"
   },
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:00:10+00:00"
+   "newest": "2026-12-03T07:00:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-03T13:00:00+09:00"
+   "newest": "2026-12-03T17:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Warren Buffett \"repeatedly recommended investments\" during his lifetime: 10% of his cash goes into short-term government bonds, the remaining 90%... | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/966659?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-03T08:00:00+00:00",
+   "title_original": "ウォーレン･バフェットが生前に｢繰り返し勧めていた投資先｣ 現金の10％を短期国債に､残りの90％は… | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b2663b5cf51e7bcb"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -3778,10 +3795,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3792,7 +3809,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -11168,6 +11185,24 @@
    "live_wire": false,
    "manual": false,
    "id": "1aa4c4a3c0ebb1ec"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버 프리미엄콘텐츠",
+   "title_en": "Terminology of the day: Monetary policy direction decision - paragraph order of the document left by the Monetary Policy Committee",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXA1UDBabWFqX0c4b2U1R1lXUVg0SU5yUEZUMEtDSndYamlSZXFrTXFaUTlOS0lycGRYSlVMWFFhUTNkaGdpT3YtVEg2Q01tS2NIOGQ0azQ5WUxEX1R5Q19rck0yTlB1YzEtckxXRERXSU9WS1lLbENTUUlOY0I0ekxYUnlabGl3OU5ibG95UmlXTWJVQ2pjMktUSQ?oc=5",
+   "published_utc": "2026-11-29T00:46:35+00:00",
+   "title_original": "오늘의 용어: 통화정책방향 결정문 — 금통위가 남기는 문서의 문단 순서",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "93a5636db6c3eb85"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51818,41 +51853,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8739676fc0a4da1d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Longyuan Power Posts October 2026 Power Generation Up 22.64% To 6.9 Million Mwh",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46Q173:0-china-longyuan-power-posts-october-2026-power-generation-up-22-64-to-6-9-million-mwh/",
-   "published_utc": "2026-11-09T14:59:59+00:00",
-   "title_original": "China Longyuan Power Posts October 2026 Power Generation Up 22.64% To 6.9 Million Mwh",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9660380c41fff516"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "애플경제",
-   "title_en": "On the 26th, the Monetary Policy Committee raised the base interest rate by 0.25%… ‘3.25% expected’",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kamRLaFg4SHF2dFlyMW1KVDdYdWVSdUNMTEsxd0ZJYU9UNzdWaGl6LV9SbHYzbGUtM1Nzd1FqXzZTcFhzZkxnVjNvV09oS2ZGdk1FX2tMejFETFQ5Q0tXTFpyRnNpQUJ2?oc=5",
-   "published_utc": "2026-11-09T14:53:24+00:00",
-   "title_original": "26일 금통위, 기준금리 0.25%↑…‘3.25% 예상’",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3ac50eb342b0c9c0"
   },
   {
    "source_id": "manual_ia",
