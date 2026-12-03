@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T02:03:17.408605+00:00
+Última coleta: 2026-12-03T02:12:50.434408+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
@@ -29,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y2.5T Of 5-Year Govt Bonds Dec 10
   - [korea] Kospi, Nikkei rise; Asian markets edge higher even as chip sell-off weighs on AI stocks
   - [korea] South Korea approves record budget increase for next year
+  - [taiwan] Taiwan machinery industry sees stronger growth ahead as machine tools recover
   - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
@@ -42,6 +43,7 @@ Total: 3000 manchetes
   - [korea] KONA I Shares Hit Limit as Local Currency Budget Rises 123%
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
   - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
+  - [korea] [Beyond the Rainbow Gate] Recent news on the base interest rate, which rose three times in the second half of 
   - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Sources of Changes in Current Account Balances (Projections for Dec.)
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
-  - [japan] Japan blue chips lost in translation as 10% make English reporting errors
-  - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T02:03:17+00:00",
+      "published_utc": "2026-12-03T02:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
