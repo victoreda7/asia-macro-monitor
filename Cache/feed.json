@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T01:32:43.513104+00:00",
- "collected_at_utc": "2026-12-03T01:32:43.513104+00:00",
+ "generated_at_utc": "2026-12-03T01:42:42.794977+00:00",
+ "collected_at_utc": "2026-12-03T01:42:42.794977+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 985,
-  "china": 932,
-  "taiwan": 322,
+  "china": 933,
+  "taiwan": 321,
   "korea": 761
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-02T20:15:08+08:00"
+   "newest": "2026-12-03T09:11:25+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T01:18:38+00:00"
+   "newest": "2026-12-03T01:31:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T01:12:23+00:00"
+   "newest": "2026-12-03T01:18:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T22:06:00+00:00"
+   "newest": "2026-12-02T11:38:28+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:32:17+00:00"
+   "newest": "2026-12-02T14:14:27+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T01:28:15+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
-   "newest": "2026-12-02T10:24:43+00:00"
+   "newest": "2026-12-03T01:36:02+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T01:31:29+00:00"
+   "newest": "2026-12-03T01:41:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:00:10+00:00"
+   "newest": "2026-12-02T04:36:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:53:26+00:00"
+   "newest": "2026-12-03T01:28:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202009279:0-long-term-jgb-yields-rise-as-ai-stocks-gain-market-talk/",
+   "published_utc": "2026-12-03T01:39:00+00:00",
+   "title_original": "Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6e386bf1a097ebc8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS",
+   "url": "https://www.tradingview.com/news/dpa_afx:b1f0f0733b3e3:0-china-pboc-conducts-cny451-bln-via-o-n-reverse-repo-thurs/",
+   "published_utc": "2026-12-03T01:38:37+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e1af8be0b1eea50c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNTFwNmJpQkV2RUdZcUllUk5zVUNNY05FRk5uS2QyX1h6eEhzZHJrLWRCUVVpTjllOHkyWkVidDV6RkpIdmNhY2JBdUs5QnYxMUpUazlHOUhEVDhHbEwzdy1yc21EamM1?oc=5",
+   "published_utc": "2026-12-03T01:36:02+00:00",
+   "title_original": "12月3日央行开展4510亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "08e8e39cb8e64a5b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -415,6 +467,23 @@
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
+   "title_en": "South Korea approves record budget increase for next year",
+   "url": "https://www.investing.com/news/economy-news/south-korea-approves-record-budget-increase-for-next-year-5063025",
+   "published_utc": "2026-12-03T01:18:55+00:00",
+   "title_original": "South Korea approves record budget increase for next year",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "70b4aac55ff099d9"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Inflation is latest buzzkill for Japan’s year-end party season",
    "url": "https://www.investing.com/news/economy-news/inflation-is-latest-buzzkill-for-japans-yearend-party-season-5063009",
    "published_utc": "2026-12-03T01:12:23+00:00",
@@ -428,23 +497,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d132cc89432bd65a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea approves record budget increase for next year",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E00F:0-south-korea-approves-record-budget-increase-for-next-year/",
-   "published_utc": "2026-12-03T01:09:08+00:00",
-   "title_original": "South Korea approves record budget increase for next year",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "24c998c7edfe4f80"
   },
   {
    "source_id": "tradingview_live",
@@ -4142,6 +4194,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5db7a75a7d3d5ad1"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "에너지경제신문",
+   "title_en": "“They say 3.25% is the end”...Morgan Stanley sets the Bank of Korea interest rate at 3.75%",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84Sm5WdEtEaGh4UG40ZGxnSmhmTVhoMmhtSDdFVW1jQTFDNVpjX1lZcEdwUDJJR1k1eUhZQTJWdmxFM29ocUNEWnREQVEwb09RTVBpLXRTMXA3UDQ?oc=5",
+   "published_utc": "2026-12-01T09:06:13+00:00",
+   "title_original": "“3.25%면 끝이라는데”...모건스탠리는 한은 금리 3.75% 찍었다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "613fad30985b0c63"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51794,75 +51863,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2d529f44b20a1b60"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Nvidia, SK Telecom, Rebellions forge AI chip alliance",
-   "url": "https://www.koreaherald.com/article/10930773",
-   "published_utc": "2026-11-09T05:18:42+00:00",
-   "title_original": "Nvidia, SK Telecom, Rebellions forge AI chip alliance",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8e42a5b597653dea"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Nvidia probe of CEO unlikely to disrupt Taiwan AI supply chain: TIER head",
-   "url": "https://focustaiwan.tw/business/202611090006",
-   "published_utc": "2026-11-09T05:15:15+00:00",
-   "title_original": "Nvidia probe of CEO unlikely to disrupt Taiwan AI supply chain: TIER head",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b8bc9c3dd6c0b91"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Consumption Activity Index",
-   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
-   "published_utc": "2026-11-09T05:00:00+00:00",
-   "title_original": "Consumption Activity Index",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "59b2bbbcbbf50853"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 182 billion yuan reverse repurchase operation on November 9, with a net withdrawal of 44 billion yuan that day_Company News_Finance",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13NS01b1h2TE1TWmhJVVlLODRqTm9QRGNxUF93R1NHUzNIOHRwQVpfeDcyS0FrXzNhVDMxVnl4X19Sc0xPTG5CeTdtcTRpX0tMRDFrdkFmQlFndWZGZnk4bA?oc=5",
-   "published_utc": "2026-11-09T04:53:00+00:00",
-   "title_original": "央行11月9日开展1820亿元逆回购操作当日净回笼440亿元_公司新闻_财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c11a4fed189830ad"
   },
   {
    "source_id": "manual_ia",

@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T01:32:43.513104+00:00
+Última coleta: 2026-12-03T01:42:42.794977+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          932
-  🇹🇼 Taiwan         322
+  🇨🇳 China          933
+  🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  761
 
 ## O que já está no feed (não repita)
 
+  - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
+  - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
+  - [china] On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7052 THURS VS 6.7079
   - [japan] Announcement of 5-year JGBs to Be Issued in December 2026
   - [japan] Japan MOF To Auction Y2.5T Of 5-Year Govt Bonds Dec 10
   - [korea] Kospi, Nikkei rise; Asian markets edge higher even as chip sell-off weighs on AI stocks
-  - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [korea] South Korea approves record budget increase for next year
+  - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
   - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
   - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
-  - [japan] Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting
-  - [japan] "Prices in France are high" In my home country "about 870 yen" → less than half the price in Japan What surpri
-  - [taiwan] Inflation employment data supports European stocks to close higher | Securities
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T01:32:43+00:00",
+      "published_utc": "2026-12-03T01:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
