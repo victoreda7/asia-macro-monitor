@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T18:42:44.216493+00:00
+Última coleta: 2026-12-03T18:53:02.743378+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
+  🇯🇵 Japão          977
   🇨🇳 China          931
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  786
+  🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
+  - [korea] [광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
@@ -44,7 +45,6 @@ Total: 3000 manchetes
   - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
   - [china] 800 billion yuan! Central Bank Announcement
   - [japan] Japan scales back gasoline subsidies
-  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T18:42:44+00:00",
+      "published_utc": "2026-12-03T18:53:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
