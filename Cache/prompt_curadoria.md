@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T02:12:50.434408+00:00
+Última coleta: 2026-12-03T02:22:41.899459+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
   🇨🇳 China          933
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  758
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  759
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean won up, Philippine peso down among Asian currencies
+  - [china] China RatingDog services PMI rises as official gauge slips into contraction
+  - [korea] “300,000 won a month for lunch alone”… Service prices are a drag on price stability in South Korea (JoongAng I
+  - [japan] Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Ni
+  - [china] China’s services activity growth quickens, but employment falls, private PMI shows
   - [japan] US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation
   - [china] The central bank launched a 451 billion yuan overnight reverse repurchase operation today
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
-  - [china] China's services activity growth quickens, but employment falls, private PMI shows
   - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
   - [china] On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] US expects Japan to increase defense spending
   - [china] Nissan Chemical to make materials in China for local chip production
   - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
-  - [japan] Bank of Japan likely to raise interest rate further to 1.5%
-  - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
-  - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
-  - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T02:12:50+00:00",
+      "published_utc": "2026-12-03T02:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-03T02:12:50.434408+00:00",
- "collected_at_utc": "2026-12-03T02:12:50.434408+00:00",
+ "generated_at_utc": "2026-12-03T02:22:41.899459+00:00",
+ "collected_at_utc": "2026-12-03T02:22:41.899459+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 988,
   "china": 933,
-  "taiwan": 321,
-  "korea": 758
+  "taiwan": 320,
+  "korea": 759
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-03T01:48:39+00:00"
+   "newest": "2026-12-03T02:12:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T01:48:39+00:00"
+   "newest": "2026-12-03T01:54:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:34:00+00:00"
+   "newest": "2026-12-02T13:50:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:59:19+00:00"
+   "newest": "2026-12-03T02:20:34+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T02:10:28+00:00"
+   "newest": "2026-12-03T02:20:54+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 30,
    "error": "",
    "newest": "2026-12-03T01:50:24+00:00"
   },
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:00:12+00:00"
+   "newest": "2026-12-02T23:43:33+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T02:00:00+00:00"
+   "newest": "2026-12-03T02:20:39+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:27:09+00:00"
+   "newest": "2026-12-03T02:05:41+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -346,6 +346,91 @@
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korean won up, Philippine peso down among Asian currencies",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E020:0-south-korean-won-up-philippine-peso-down-among-asian-currencies/",
+   "published_utc": "2026-12-03T02:11:32+00:00",
+   "title_original": "South Korean won up, Philippine peso down among Asian currencies",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b7a2c7de8e5bfcf1"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China RatingDog services PMI rises as official gauge slips into contraction",
+   "url": "https://www.investing.com/news/economic-indicators/china-ratingdog-services-pmi-rises-as-official-gauge-slips-into-contraction-5063072",
+   "published_utc": "2026-12-03T02:08:36+00:00",
+   "title_original": "China RatingDog services PMI rises as official gauge slips into contraction",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "264ebc1e41d2ad6d"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "“300,000 won a month for lunch alone”… Service prices are a drag on price stability in South Korea (JoongAng Ilbo Japanese version)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfbXNNUGZqTm0tZldzdGNERjRDLWhscGVsa1RGS1hJWngyZ2RabXM3dTNLMU16QU51REJyTl9fTGdPM0FRRDVQUXVieGFRVW1RQnp4YmJ0Q19BQXN3ZVBPNS1Ua25QN2RpUF9jMUhrUV9vWkR6ZkVqNlcxS3AtWXM?oc=5",
+   "published_utc": "2026-12-03T02:05:41+00:00",
+   "title_original": "「昼食代だけで月30万ウォン」…韓国、物価安定の足引っ張るサービス物価（中央日報日本語版）",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8f997428255832a2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Nikkei Reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46U00X:0-tepco-to-establish-a-new-holding-company-to-consolidate-its-subsidiaries-in-areas-other-than-nuclear-power-nikkei-reports/",
+   "published_utc": "2026-12-03T02:05:04+00:00",
+   "title_original": "Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Nikkei Reports",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8b5446563c88fe59"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China’s services activity growth quickens, but employment falls, private PMI shows",
+   "url": "https://www.investing.com/news/economy-news/chinas-services-activity-growth-quickens-but-employment-falls-private-pmi-shows-5063055",
+   "published_utc": "2026-12-03T01:54:26+00:00",
+   "title_original": "China’s services activity growth quickens, but employment falls, private PMI shows",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ed97c9e09de8f82"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "AASTOCKS",
    "title_en": "US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation",
    "url": "https://www.tradingview.com/news/moodys:e6166238b3d60:0-us-jp-finance-ministers-to-hold-online-meeting-today-expected-to-discuss-yen-depreciation/",
@@ -395,23 +480,6 @@
    "live_wire": false,
    "manual": false,
    "id": "547bdb1ffb522000"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's services activity growth quickens, but employment falls, private PMI shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZFB:0-china-s-services-activity-growth-quickens-but-employment-falls-private-pmi-shows/",
-   "published_utc": "2026-12-03T01:48:11+00:00",
-   "title_original": "China's services activity growth quickens, but employment falls, private PMI shows",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3fbfb11cd51faae8"
   },
   {
    "source_id": "tradingview_live",
@@ -2680,10 +2748,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -2694,7 +2762,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "208c2129ab813ae2"
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -51788,76 +51856,6 @@
    "live_wire": false,
    "manual": false,
    "id": "06e29c7d6f1f2051"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "TIER raises Taiwan's 2026 growth forecast to 12.34% on AI demand",
-   "url": "https://focustaiwan.tw/business/202611090009",
-   "published_utc": "2026-11-09T06:52:24+00:00",
-   "title_original": "TIER raises Taiwan's 2026 growth forecast to 12.34% on AI demand",
-   "region": "taiwan",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3ebf87deaa98c5af"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, SK Hynix, Micron forge rare alliance to pave way for unmanned chip fabs",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQl9NVVRCdS1LTno4YjM4eGF3MDFmX3ZVdTB3VHBBbmpmOWJ6bDJYZzU3Y1ZBYTAwWDVqZ2hyaTZkajk5bXRXTlBqLWFUOFI3T0l0am9naFRJaTl5MzVScXFfTXFZTllabVRVZzB1NjRWRnUwRkIzWnVSelJwR3dXOEoxcnhhRlB5aUg2bkMwM25qUkdSMzRqcU1KemUwZw?oc=5",
-   "published_utc": "2026-11-09T06:51:32+00:00",
-   "title_original": "Samsung, SK Hynix, Micron forge rare alliance to pave way for unmanned chip fabs",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "63f6ed482b8b01d5"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Government/BOJ yen buying intervention hits record high of approximately 8 trillion yen on July 30th (ABEMA TIMES)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41SmVOSHZ6eVMtWmdrVUtha041cjFyejdlZVpzV2RzUnE1NjJFa19YcnBjWlNMUHE3amtMSWc4Z3phVEtGUjVwZXU5blVXRUltSUgxSHlYNThwcGx4S0V0R0xBR0JQLUxhUFJ6alh3cXJFbkFObFRXU1BNaUJyUHM?oc=5",
-   "published_utc": "2026-11-09T06:45:30+00:00",
-   "title_original": "政府・日銀の円買い介入、7月30日は約8兆円で過去最大を更新（ABEMA TIMES）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "955be0d7de8f4c0d"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China’s Factory-Gate Inflation Hits Highest in More Than Four Years",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXROWWlyLU4xeDFlUWRqX2U4cVNuTU9oZzR3aTVRMXc5bXVVV3F3RkZ0UXZZNmlpb0pzandyQzdwN29qc2pvNG81QjY0WnZuRmhRMWdzYkw2cW0tcXEyTnhENjhpXzFpRDdkbjc0ODZDcWR6cXE5Skt1dWR3Z0YzcXJuM2s4TUxwTVlrS3lSRzQzWXhWN2xGS2hhdldxQ2xLb2RlVVFUX2xrcGRFdDFMQmM0eWFnM0dWNzRIdDFn?oc=5",
-   "published_utc": "2026-11-09T06:43:00+00:00",
-   "title_original": "China’s Factory-Gate Inflation Hits Highest in More Than Four Years",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "81b46005278ab7e7"
   },
   {
    "source_id": "manual_ia",
