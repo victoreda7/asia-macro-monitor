@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T05:32:42.861899+00:00
+Última coleta: 2026-12-03T05:42:43.053688+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
-  🇨🇳 China          925
+  🇨🇳 China          926
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  765
+  🇰🇷 Coreia do Sul  764
 
 ## O que já está no feed (não repita)
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
   - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
+  - [china] Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
   - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
   - [japan] Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y2.5T Of 5-Year Govt Bonds Dec 10
   - [korea] Kospi, Nikkei rise; Asian markets edge higher even as chip sell-off weighs on AI stocks
   - [korea] South Korea approves record budget increase for next year
-  - [taiwan] Taiwan machinery industry sees stronger growth ahead as machine tools recover
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T05:32:43+00:00",
+      "published_utc": "2026-12-03T05:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
