@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T03:52:47.556382+00:00
+Última coleta: 2026-12-03T04:02:43.716812+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
-  🇨🇳 China          929
+  🇨🇳 China          930
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  762
+  🇰🇷 Coreia do Sul  761
 
 ## O que já está no feed (não repita)
 
@@ -24,8 +24,8 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
   - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
   - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
-  - [japan] Katayama, Bessent may meet amid weakening yen
   - [china] China's yuan firms after premier signals confidence on growth
+  - [japan] Katayama, Bessent may meet amid weakening yen
   - [japan] Japan services PMI hits six-month low in November
   - [china] October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows
   - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
@@ -52,11 +52,11 @@ Total: 3000 manchetes
   - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
+  - [japan] Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap
   - [japan] Japan's services expansion slows to six-month low in November, PMI shows
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
   - [korea] Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Fami
   - [korea] KONA I Shares Hit Limit as Local Currency Budget Rises 123%
-  - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T03:52:47+00:00",
+      "published_utc": "2026-12-03T04:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
