@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T01:42:42.794977+00:00",
- "collected_at_utc": "2026-12-03T01:42:42.794977+00:00",
+ "generated_at_utc": "2026-12-03T01:52:44.841520+00:00",
+ "collected_at_utc": "2026-12-03T01:52:44.841520+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 985,
-  "china": 933,
+  "japan": 986,
+  "china": 934,
   "taiwan": 321,
-  "korea": 761
+  "korea": 759
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:00:00+00:00"
+   "newest": "2026-12-03T00:25:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:38:28+00:00"
+   "newest": "2026-12-02T13:50:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:28:15+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 28,
    "error": "",
-   "newest": "2026-12-03T01:36:02+00:00"
+   "newest": "2026-12-03T01:48:01+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T01:41:28+00:00"
+   "newest": "2026-12-03T01:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-03T01:22:11+00:00"
+   "newest": "2026-12-03T01:48:38+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:36:48+00:00"
+   "newest": "2026-12-02T21:00:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:28:01+00:00"
+   "newest": "2026-12-03T00:55:56+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's services activity growth quickens, but employment falls, private PMI shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZFB:0-china-s-services-activity-growth-quickens-but-employment-falls-private-pmi-shows/",
+   "published_utc": "2026-12-03T01:48:11+00:00",
+   "title_original": "China's services activity growth quickens, but employment falls, private PMI shows",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3fbfb11cd51faae8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "m.capwhale.com",
+   "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHRfTFVkbm1YRTZ6UGViWTBGLWd6Q2MyUF9KU1Z6TFdIMUZ2Zko0VlhRaFVXTnZlUk5JNjdvU3duel9PQmpWdjZvRUlDTE5QVWhxdlRSNHc5UzdqNzZRYkF3ODZwMWQ0c1lHUVZvaXFubU5wLTd3VEs4NEhCb1BxcHF3aXM5ZGdYcTRvbHcwWFM?oc=5",
+   "published_utc": "2026-12-03T01:48:01+00:00",
+   "title_original": "央行今日开展4510亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d3aaf173359ea7e0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -533,24 +568,6 @@
    "id": "b8226764749374ea"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZ1gtUC1SeEQxZ0c5OERsNkdpS0wyMjIxem91UVdacGctYzJZckV3MjI1VWNKUDF3M3VRTThqeHp5d01RdlJDQ0daNll4VUJTbUlvQUI1TDdBSTNfOWpiWF9jdGg4UnU2bVh6RnBhMU5JY0dUS1B6UnJ3Wmt5WXc?oc=5",
-   "published_utc": "2026-12-03T00:56:19+00:00",
-   "title_original": "日銀、追加利上げの公算 物価上振れ抑制、1．5％に 12月会合（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3cc20633d08e749c"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Intervention Trigger Not Yet in Sight for Yen — Market Talk",
@@ -601,6 +618,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d4c8fc764040ce50"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E00B:0-japan-us-finance-chiefs-to-hold-online-meeting-thursday-as-yen-slumps/",
+   "published_utc": "2026-12-03T00:40:44+00:00",
+   "title_original": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ae9a5c6972658360"
   },
   {
    "source_id": "korea_herald_biz",
@@ -894,6 +928,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0f80b00f41e40929"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZ1gtUC1SeEQxZ0c5OERsNkdpS0wyMjIxem91UVdacGctYzJZckV3MjI1VWNKUDF3M3VRTThqeHp5d01RdlJDQ0daNll4VUJTbUlvQUI1TDdBSTNfOWpiWF9jdGg4UnU2bVh6RnBhMU5JY0dUS1B6UnJ3Wmt5WXc?oc=5",
+   "published_utc": "2026-12-02T22:11:59+00:00",
+   "title_original": "日銀、追加利上げの公算 物価上振れ抑制、1．5％に 12月会合（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3cc20633d08e749c"
   },
   {
    "source_id": "gn_jp_investing",
@@ -4024,8 +4076,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -4039,7 +4091,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -14813,6 +14865,24 @@
    "id": "67fe07b53b7e93ab"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "MBC 뉴스",
+   "title_en": "Base interest rate raised to 3.25%… “Next year’s growth rate will be 4.1%”",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54ckkzS1FGSVlLbkZ2al83NDliSlprdTdQbVFLbXlxUXdUQllqeUlBLXlRNGItVVJVUVNEam9mdkEwaDBsMEp0YzAtMmlma2tYV2lCbzd5R2JWcGx4T0M2RmlPemxsMGw5d056LUlHMEt0M1V6dDZnSNIBeEFVX3lxTE1WclA4a0hyMGlRLWZ3ODlOTW1ReUpYNUZWbHhtWUdoRklXZUpRWUdIRVFQZGE5eFhCRURhMkp4NGpPeExhTWlLVEdJMHdPSmhtSkpMNG5RS2JHX3ZBX1hfTmF5Yi1VTkc5U0p2WWxOY1RCUmVZb0NuSA?oc=5",
+   "published_utc": "2026-11-26T07:58:38+00:00",
+   "title_original": "기준금리 3.25%로 인상‥\"내년 성장률 4.1%\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "978edad60133c973"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Micron, Samsung, SK Hynix strike multiyear memory deals",
@@ -14954,6 +15024,23 @@
    "live_wire": false,
    "manual": false,
    "id": "49a9cac44241a8a3"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스워치",
+   "title_en": "[Hot Issue] Bank of Korea raises base interest rate to 3.25% per annum... 0.25%p↑",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5neHBTTEdsVUo1Y21OckV2elZlVzRQYzFiRHBDdFpLZW9jZEpvMkRIUDlqVk1DVlEtZlAzRDFENjdSX2Y0b08tVS1fMVB2QTdaeDRRYVM4ZG9vZnNONmhJYmtRX0s4cWl0RHc?oc=5",
+   "published_utc": "2026-11-26T07:28:12+00:00",
+   "title_original": "[핫이슈] 한은, 기준금리 연 3.25%로 인상…0.25%p↑",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f3f3900ef622308"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -15165,41 +15252,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f345918bb8ff4ed2"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Bank of Korea Governor Shin Hyun-song remarks at press conference on monetary policy direction",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52MGg2MEgzNmZWSmZMNF9KOERkZE1hWnc3UEtpaFVTTFlKWEI1VWZSaVhpUVBBMVkzTDVwRTFlYmRMV1RGN0RXN2NJZldNWFEyQ0VETnExN09oSzlk?oc=5",
-   "published_utc": "2026-11-26T06:51:00+00:00",
-   "title_original": "신현송 한국은행 총재, 통화정책방향 기자간담회 발언",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "abe2f8d740ab2644"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "시사저널e",
-   "title_en": "After taking a breather, the Bank of Korea raised its base interest rate to 3.25%... the upper end of austerity.",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1US0NBY2t1UTZndWtWSWQ2aW1aeTZyYWItSUljejlmZTU5dXNSY0IxUExKQ1kxb2o1N3Y0RGpNV1loMGZFakp5TF80cmpmclNOSWJILXBwZ1dBSldSTDd6T0szSlVub2M2N2FxaXBHaGU3d9IBdkFVX3lxTFBrZ2I0R0xMQ3Y1UzFYNzR2NVZhaGVIOGlPT3Y2NGFwS0VkME9GVkhsOTR5STY5QlVkeEhuRVdQU2xlSVZpRUtmdjIxQ0RwLTVHWTBwc1ZualhFdzhYbUxIY05UUDVYc0Z4OHdYdDV1dENjUTdXVWc?oc=5",
-   "published_utc": "2026-11-26T06:47:51+00:00",
-   "title_original": "숨 고르기 끝낸 한은, 기준금리 3.25%로···긴축의 상단이 높아졌다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d9412c38d22ee292"
   },
   {
    "source_id": "focus_taiwan",
@@ -51812,57 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93870afbd8af0c9e"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China extends suspension of 24 pct additional tariff on U.S. goods for two months",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WOVhDeXVGWDFwRjdrM281dGtGNmhCRGM3WDdqTGxKN09WV3hXSXJVWU5hQ0tQVVl4UGRiTUtPaTFOaDB2MWl3MmpLaEZ2akplVUJaM2RYTVpmRnVKck5FRS11MGMya1FWUWNMNVUzTWVKRGlBbXIxbTg1YzI?oc=5",
-   "published_utc": "2026-11-09T05:47:15+00:00",
-   "title_original": "China extends suspension of 24 pct additional tariff on U.S. goods for two months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e2caff6c665e4f9d"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korean food exporters sign $15 million in preliminary deals at Melbourne fair",
-   "url": "https://www.koreaherald.com/article/10930798",
-   "published_utc": "2026-11-09T05:27:47+00:00",
-   "title_original": "Korean food exporters sign $15 million in preliminary deals at Melbourne fair",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "76a6684c1f66d19f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸셜신문",
-   "title_en": "Woori Financial Group: \"The direct impact of the U.S. midterm elections is limited... The Bank of Korea will raise the benchmark interest rate by 25 basis points.\"",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zQkY5ZTRiZXExRFRfc1lfSEdmcHFxTWxDNmd6VHJUcHpoeHl6cGlkeTdXV1l3d29UU3VlS0hQNUFqMGxmVjc0Z3plXzNSSWlvRmktUWJ1eUZWYWRPVkJUSGV4elpKbnhYNmhN?oc=5",
-   "published_utc": "2026-11-09T05:20:00+00:00",
-   "title_original": "우리금융硏 \"미 중간선거 직접적인 영향 제한적 ... 한은, 기준금리 25bp 인상할 것\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2d529f44b20a1b60"
   },
   {
    "source_id": "manual_ia",

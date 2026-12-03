@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T01:42:42.794977+00:00
+Última coleta: 2026-12-03T01:52:44.841520+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
-  🇨🇳 China          933
+  🇯🇵 Japão          986
+  🇨🇳 China          934
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  761
+  🇰🇷 Coreia do Sul  759
 
 ## O que já está no feed (não repita)
 
+  - [china] China's services activity growth quickens, but employment falls, private PMI shows
+  - [china] The central bank launched a 451 billion yuan overnight reverse repurchase operation today
   - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
   - [china] On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.
@@ -28,10 +30,10 @@ Total: 3000 manchetes
   - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
-  - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
   - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
+  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Japan's services expansion slows to six-month low in November, PMI shows
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
@@ -49,14 +51,12 @@ Total: 3000 manchetes
   - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
   - [japan] Bank of Japan likely to raise interest rate further to 1.5%
   - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
+  - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
   - [china] US lawmakers say Nvidia's top lawyer was frank when answering questions about chip flow to China
-  - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
-  - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
-  - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T01:42:43+00:00",
+      "published_utc": "2026-12-03T01:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
