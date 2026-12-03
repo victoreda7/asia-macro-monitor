@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T14:40:46.954659+00:00
+Última coleta: 2026-12-03T14:42:42.961971+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          936
+  🇯🇵 Japão          979
+  🇨🇳 China          935
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  779
+  🇰🇷 Coreia do Sul  778
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [japan] Yen Climbs Amid Rising Intervention Risks
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase
+  - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
-  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T14:40:47+00:00",
+      "published_utc": "2026-12-03T14:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
