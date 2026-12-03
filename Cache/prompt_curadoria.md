@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T10:12:44.274478+00:00
+Última coleta: 2026-12-03T10:23:11.639584+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          988
-  🇨🇳 China          927
+  🇯🇵 Japão          987
+  🇨🇳 China          928
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  776
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] China's service sector growth accelerates, but employment falls, private PMI shows
   - [japan] Informants questioned at House of Councilors special committee Opinions on support payments based on income an
+  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
@@ -44,6 +45,7 @@ Total: 3000 manchetes
   - [japan] Mabuchi Motor - To Buy Back Up To 3.0% Own Shares Worth 12.789 Billion Yen On Tostnet-3
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [korea] Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won
+  - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
   - [korea] South Korea’s Financial Services Commission Budget More Than Doubles as 3% Loans Launch
   - [korea] Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside
   - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Gangwon State Secures Record 11.373 Trillion Won for 2027 Budget
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
-  - [korea] Korea must look beyond chips to shape AI era
-  - [china] China Services PMI rises to 51.4 in November, beating market expectations
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T10:12:44+00:00",
+      "published_utc": "2026-12-03T10:23:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

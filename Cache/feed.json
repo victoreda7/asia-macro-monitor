@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T10:12:44.274478+00:00",
- "collected_at_utc": "2026-12-03T10:12:44.274478+00:00",
+ "generated_at_utc": "2026-12-03T10:23:11.639584+00:00",
+ "collected_at_utc": "2026-12-03T10:23:11.639584+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 988,
-  "china": 927,
+  "japan": 987,
+  "china": 928,
   "taiwan": 309,
   "korea": 776
  },
- "elapsed_s": 29.5,
+ "elapsed_s": 57.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-03T09:54:10+00:00"
+   "newest": "2026-12-03T10:15:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T09:30:21+00:00"
+   "newest": "2026-12-03T10:07:13+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:00:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:13:36+00:00"
+   "newest": "2026-12-03T09:49:15+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T10:11:51+00:00"
+   "newest": "2026-12-03T10:22:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:15:31+00:00"
+   "newest": "2026-12-03T09:19:37+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:48:00+00:00"
+   "newest": "2026-12-03T10:06:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -380,6 +380,24 @@
    "id": "420b7cb61713f95b"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtal9mZDZTXzRTdWJfVkI1M0lyeXpjcEVhOE1udjF1bHB5emZXVlV5QlRhRUhMOG5TY0h3aUVZa3ZBNk5ZOXNFVFdnMEVOY1lZLXc?oc=5",
+   "published_utc": "2026-12-03T09:49:15+00:00",
+   "title_original": "央行12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a498980d9c041ba4"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
@@ -417,7 +435,7 @@
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203001841:0-japanese-yen-could-strengthen-against-dollar-after-fed-rate-decision-market-talk/",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203001842:0-japanese-yen-could-strengthen-against-dollar-after-fed-rate-decision-market-talk/",
    "published_utc": "2026-12-03T09:39:00+00:00",
    "title_original": "Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk",
    "region": "japan",
@@ -429,7 +447,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "d7929f031e525bab"
+   "id": "63cb91d570ebfabc"
   },
   {
    "source_id": "tradingview_live",
@@ -813,6 +831,23 @@
    "live_wire": true,
    "manual": false,
    "id": "7a5f24250791adc3"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFdabW56eFJDZnFmWjNVb3JfZmh1TXdaMXZKaG1sNXhhdGpsbXVkMUxJaDZEWEd2VXBJZm1DaS1xVHlkWndHQjFFc2tiUmhKOXZKZ21wZ3dESGpmbE1GRkVDQ19mOVd6MUU3TEZkSkVwcENaamxHVGVXeTJvS1RhNGpCd2x4bDNfSHJwN3JXZzZDRHk3Rk1iUXBETl94WDc5czB0S012bFFnZDhtNDBVR2JYaw?oc=5",
+   "published_utc": "2026-12-03T07:27:00+00:00",
+   "title_original": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b7b044b957f1e0c6"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1517,23 +1552,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b683ba7f5b656b5c"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFdabW56eFJDZnFmWjNVb3JfZmh1TXdaMXZKaG1sNXhhdGpsbXVkMUxJaDZEWEd2VXBJZm1DaS1xVHlkWndHQjFFc2tiUmhKOXZKZ21wZ3dESGpmbE1GRkVDQ19mOVd6MUU3TEZkSkVwcENaamxHVGVXeTJvS1RhNGpCd2x4bDNfSHJwN3JXZzZDRHk3Rk1iUXBETl94WDc5czB0S012bFFnZDhtNDBVR2JYaw?oc=5",
-   "published_utc": "2026-12-03T03:11:00+00:00",
-   "title_original": "China Central Bank Chief Touts Sound Financing for Nation’s AI",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b7b044b957f1e0c6"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3186,6 +3204,25 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96Q2hTeEtDekxzdmZZODQ2SWpDVzA0UTdnZHF1al8tNTU5RUZRQ3RyQXhYWmlqcktINEpTY2hBVnNOZHN6eW9IZDBPdm9zSXZLTUZweTdidm9nVkpzYV9NV2hvMjRoSzdfYjJnTHNaY0ZseTI4NUNUNFlzd0FicGs?oc=5",
+   "published_utc": "2026-12-02T10:24:41+00:00",
+   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e3cf04c18d94b01c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in structural instruments_Company News_Finance",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40S0dFTzlCc1I3Q2VJcFZWUFM4NDNUVlZHUUhSLTRyVjlmakhaRHNENlFfQi1uQk9xWHFBOW8xN05OTHNIMlFWd0Z3d0g4bkVqbmc4eGltNE0yRS1VVm9mTw?oc=5",
@@ -3236,25 +3273,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0f8e0c4ad3fd8b6d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUEhycnU5WGRuTlFrbkM0OU5kaG83bm1sOWhMNlZlcnItNmx3LU5KVjJHdUFMTnpCSXRxbVVXdDB6eTdabFhjX3ZvVU9aV3dPT3JrTm9yUQ?oc=5",
-   "published_utc": "2026-12-02T10:07:29+00:00",
-   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a47ebd7b6ffb1f6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4059,10 +4077,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -4073,7 +4091,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -5576,8 +5594,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -5591,7 +5609,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51852,23 +51870,6 @@
    "live_wire": true,
    "manual": false,
    "id": "280578b9294ecb37"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN SEPT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -7.5% Y/Y VS. -4.2% IN JULY WHEN OVERALL SPENDING FELL 3.1%",
-   "url": "https://www.tradingview.com/news/macenews:a47ba13b4094b:0-japan-sept-real-core-household-spending-ex-housing-vehicles-gift-money-7-5-y-y-vs-4-2-in-july-when-overall-spending-fell-3-1/",
-   "published_utc": "2026-11-09T23:34:00+00:00",
-   "title_original": "JAPAN SEPT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -7.5% Y/Y VS. -4.2% IN JULY WHEN OVERALL SPENDING FELL 3.1%",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b059b64dbf413bc0"
   },
   {
    "source_id": "manual_ia",
