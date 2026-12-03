@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T05:12:42.988857+00:00
+Última coleta: 2026-12-03T05:22:49.152788+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          927
+  🇯🇵 Japão          995
+  🇨🇳 China          925
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  764
+  🇰🇷 Coreia do Sul  765
 
 ## O que já está no feed (não repita)
 
+  - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
   - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
   - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
+  - [japan] Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD
   - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea approves record budget increase for next year
   - [taiwan] Taiwan machinery industry sees stronger growth ahead as machine tools recover
   - [japan] Inflation is latest buzzkill for Japan’s year-end party season
-  - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
-  - [japan] Japan’s inflation mindset
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T05:12:43+00:00",
+      "published_utc": "2026-12-03T05:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

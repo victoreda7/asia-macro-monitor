@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T05:12:42.988857+00:00",
- "collected_at_utc": "2026-12-03T05:12:42.988857+00:00",
+ "generated_at_utc": "2026-12-03T05:22:49.152788+00:00",
+ "collected_at_utc": "2026-12-03T05:22:49.152788+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 994,
-  "china": 927,
+  "japan": 995,
+  "china": 925,
   "taiwan": 315,
-  "korea": 764
+  "korea": 765
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:24:00+00:00"
+   "newest": "2026-12-03T05:00:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 166,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-03T05:02:37+00:00"
+   "newest": "2026-12-03T05:12:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T04:06:41+00:00"
+   "newest": "2026-12-03T05:12:27+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:20:34+00:00"
+   "newest": "2026-12-03T01:59:19+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T05:11:38+00:00"
+   "newest": "2026-12-03T05:12:22+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T04:18:05+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 24,
    "error": "",
-   "newest": "2026-12-03T01:50:24+00:00"
+   "newest": "2026-12-03T04:31:45+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T05:02:23+00:00"
+   "newest": "2026-12-03T05:20:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-03T03:10:31+00:00"
+   "newest": "2026-12-03T05:19:49+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:36:48+00:00"
+   "newest": "2026-12-02T21:00:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+   "url": "https://www.tradingview.com/news/stocktwits:56ab22665094b:0-jim-cramer-picks-micron-over-sk-hynix-analyst-sees-nvda-and-goog-driving-75-of-ai-memory-demand-next-year/",
+   "published_utc": "2026-12-03T05:14:50+00:00",
+   "title_original": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "260af2864d0f6431"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -430,6 +447,23 @@
    "live_wire": false,
    "manual": false,
    "id": "91cdc6b9eec18a01"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
+   "published_utc": "2026-12-03T04:28:00+00:00",
+   "title_original": "Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ffb5b6f2de4db712"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -3161,10 +3195,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3175,7 +3209,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -51822,40 +51856,6 @@
    "live_wire": false,
    "manual": false,
    "id": "674818d73f8a00ad"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Will Extend U.S. Tariff Suspensions for Two Months as Trump Visit Looms",
-   "url": "https://www.tradingview.com/news/DJN_DN20261109001665:0-china-will-extend-u-s-tariff-suspensions-for-two-months-as-trump-visit-looms/",
-   "published_utc": "2026-11-09T08:28:00+00:00",
-   "title_original": "China Will Extend U.S. Tariff Suspensions for Two Months as Trump Visit Looms",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "596d2737d4bb89f1"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Car Exports Forecast to Slow From ‘Supercharged’ Pace",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTIybTNrSFI1MEhfcURwSl93OGVJalh6UTFVVnpKMmgyTEFid3ZQeExBcjlTYjdRRDVjWWE1eXFhVDd6aHJGMWdkdk5sQUVXWU05YWxfNnhNT1ZabHhTbDhIUzhLaVQ0eXBEdldnTDl3NmI0UllCQVk5SkduTnY1OGQ3blpiclZOSUp4c2NYeUlfSEVqUVB3ZW5zRTNmRWh4OVV6ZGszamJKOTBTanlpbTZB?oc=5",
-   "published_utc": "2026-11-09T08:27:14+00:00",
-   "title_original": "China Car Exports Forecast to Slow From ‘Supercharged’ Pace",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "58f515a88240da60"
   },
   {
    "source_id": "manual_ia",
