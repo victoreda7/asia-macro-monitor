@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T07:43:10.045569+00:00
+Última coleta: 2026-12-03T07:52:49.590065+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          998
-  🇨🇳 China          925
+  🇯🇵 Japão          997
+  🇨🇳 China          924
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  768
+  🇰🇷 Coreia do Sul  770
 
 ## O que já está no feed (não repita)
 
+  - [japan] Fed Signals Key For Direction of Yen — Market Talk
+  - [korea] S. Korean won hits 26-month high against US dollar
+  - [japan] Huang Faces Senate and USD/JPY Nears Intervention Territory
   - [japan] Mabuchi Motor - To Buy Back Up To 3.0% Own Shares Worth 12.789 Billion Yen On Tostnet-3
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [korea] Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won
@@ -27,6 +30,7 @@ Total: 3000 manchetes
   - [korea] South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk
   - [taiwan] MediaTek-Denso car chip project stalls as Toyota holds back
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
+  - [korea] Gangwon State Secures Record 11.373 Trillion Won for 2027 Budget
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China Forms Specialty Chemicals Giant to Bolster Supply Chains
   - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
-  - [japan] Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk
-  - [japan] Auction Result of 10-Year JGBs on December 3, 2026
-  - [taiwan] Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over 
-  - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T07:43:10+00:00",
+      "published_utc": "2026-12-03T07:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
