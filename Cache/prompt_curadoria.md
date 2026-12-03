@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T17:52:42.385621+00:00
+Última coleta: 2026-12-03T18:02:51.947694+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
+  - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch an 800 billion yuan three-month buyout reverse repurchase operation on December 4
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
-  - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T17:52:42+00:00",
+      "published_utc": "2026-12-03T18:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
