@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T12:22:44.390423+00:00
+Última coleta: 2026-12-03T12:32:43.215324+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
-  🇨🇳 China          935
-  🇹🇼 Taiwan         308
+  🇨🇳 China          936
+  🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [japan] Japan scales back gasoline subsidies
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [china] BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente
   - [japan] Yen Rises Against Majors
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert
+  - [china] The central bank will launch an 800 billion yuan three-month buyout reverse repurchase operation on December 4
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
@@ -41,11 +43,11 @@ Total: 3000 manchetes
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
+  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
   - [japan] Cool Japan Mechanism in the red to be abolished
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
-  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [japan] Prime Minister Takaichi held the 18th Economic and Fiscal Council Meeting in 2026
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] 30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year
   - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
   - [japan] [Topics on Yahoo! Comments] "The limits of the Bank of Japan's interest rate hikes and measures to counter hig
-  - [china] China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk
-  - [japan] Warren Buffett "repeatedly recommended investments" during his lifetime: 10% of his cash goes into short-term 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T12:22:44+00:00",
+      "published_utc": "2026-12-03T12:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
