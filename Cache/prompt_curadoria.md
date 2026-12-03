@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T11:52:41.666070+00:00
+Última coleta: 2026-12-03T12:02:47.676474+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
-  🇨🇳 China          934
-  🇹🇼 Taiwan         309
+  🇨🇳 China          935
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
   - [japan] Japan scales back gasoline subsidies
+  - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk
   - [japan] Warren Buffett "repeatedly recommended investments" during his lifetime: 10% of his cash goes into short-term 
   - [japan] Sendai City Council December regular meeting opens to submit supplementary budget bill that includes costs to 
-  - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T11:52:41+00:00",
+      "published_utc": "2026-12-03T12:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
