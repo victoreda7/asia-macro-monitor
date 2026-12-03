@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T17:12:44.377402+00:00",
- "collected_at_utc": "2026-12-03T17:12:44.377402+00:00",
+ "generated_at_utc": "2026-12-03T17:22:44.442811+00:00",
+ "collected_at_utc": "2026-12-03T17:22:44.442811+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 979,
+  "japan": 978,
   "china": 931,
   "taiwan": 306,
-  "korea": 784
+  "korea": 785
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T17:03:50+00:00"
+   "newest": "2026-12-03T17:19:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T17:12:08+00:00"
+   "newest": "2026-12-03T17:21:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:46:13+00:00"
+   "newest": "2026-12-03T10:26:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:35:00+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Sen. Britt Spars With Huang Over Chip Sales to China — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203007092:0-sen-britt-spars-with-huang-over-chip-sales-to-china-wsj/",
+   "published_utc": "2026-12-03T17:20:00+00:00",
+   "title_original": "Sen. Britt Spars With Huang Over Chip Sales to China — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b0f0eea6c6081d3e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -485,7 +502,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
    "published_utc": "2026-12-03T15:18:17+00:00",
@@ -1955,23 +1972,6 @@
    "id": "a3715c9bd0c342c9"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-   "url": "https://www.tradingview.com/news/stocktwits:56ab22665094b:0-jim-cramer-picks-micron-over-sk-hynix-analyst-sees-nvda-and-goog-driving-75-of-ai-memory-demand-next-year/",
-   "published_utc": "2026-12-03T05:14:50+00:00",
-   "title_original": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "260af2864d0f6431"
-  },
-  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "China Tightens Oversight of AI Short Drama Boom",
@@ -1990,7 +1990,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan’s Supply Chain Needs Better Cyberdefense, Trend Micro Says",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb09JYjZhR2J6UGhtYXBmVDlIZVZQR2o4T3V1N1c2YUxwTnU2MURyMmNTMjFuNjZMR1R2MGNxSUVXZ2VuR0FpWjZoMW82bk9iTzBaZW9jd0k1dDczOXV2cVZhSjRBX25uR1o0Z0lPSF9rNVdXbjQ1dXdzSzdybTFDVWdVRkV3MVppTUlKTkhiaGhyaDk4TEdSTGxJZGZNaFVpOEkyck0wd2Z1UDdXbElVVHZPSGg?oc=5",
    "published_utc": "2026-12-03T04:56:00+00:00",
@@ -2371,6 +2371,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "资鲸",
+   "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1FzeHFzVkJDZnRXVE1EMjd1Ymo4MGRUbUFXbW54cVU2eG9tSnNkZWhrSWF2YkhjWUxIVXVkQ3ZGSElrdTF4M21QQzNtUHgwX2lzUnNUSlFKRHBQdmxEQW5mVXVrOF94YXd5X3pXc24xOVMzU043REEzRG1URnE3ZDQ0QVpXRzIwNEdNd1dnc3ZSUQ?oc=5",
+   "published_utc": "2026-12-03T01:50:24+00:00",
+   "title_original": "央行今日开展4510亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2e0446de39464bca"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNTFwNmJpQkV2RUdZcUllUk5zVUNNY05FRk5uS2QyX1h6eEhzZHJrLWRCUVVpTjllOHkyWkVidDV6RkpIdmNhY2JBdUs5QnYxMUpUazlHOUhEVDhHbEwzdy1yc21EamM1?oc=5",
@@ -2403,24 +2421,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c6be6bf7667678a0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财华智库网",
-   "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yRndjNWhEVDBBbnFaZ1R1Ui15dURUOW9vVkw2ZFY5MTgwLUtHLW40bEJ2dnZibWNlQkZmSHJJYUdseGd5YndkQWJpekxLVGc5VHd5Q05ua2lyUHIzMUNUSThTNjE2OF9BQmxj?oc=5",
-   "published_utc": "2026-12-03T01:26:00+00:00",
-   "title_original": "央行今日开展4510亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "45e726a3809444e6"
   },
   {
    "source_id": "investing_econ",
@@ -3909,7 +3909,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5",
    "published_utc": "2026-12-02T09:26:14+00:00",
@@ -7159,6 +7159,23 @@
    "id": "c52362d3841966f5"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "테크M",
+   "title_en": "Woori Bank also increased interest rates on deposits and savings... Spreading to '4% per annum' due to rise in base interest rate",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3UmtvQk40aHpzLVZzRUprSUItLUJTM2k2XzBSMzlWNTdwcWR4MFFxZVVZbjdJcVpBdEp3RlkxWUtVREJkbmJTZFBQTi1yLXU0ai1YcHZoZldJMkxxSEJsSGFJN1BJZ9IBakFVX3lxTE03bll0N1k1dXg2emdGLTUtSHBUdVk0ZTJaRTF1cmNMZjNOdHhSTkpiVk01bXZ5eTBIZENnM09LNVljamhQUno2ZFhSRmtpbmdRMlpZZWY5SElsZzhRUEFqNE5OR1FQcmxLUEE?oc=5",
+   "published_utc": "2026-12-01T05:26:14+00:00",
+   "title_original": "우리은행도 예·적금 금리 인상...기준금리 상승에 '연 4%대' 확산",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "efe87b7d41bce41a"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
@@ -7434,6 +7451,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bd0bee7052fcf59a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "주간시사매거진",
+   "title_en": "Lee Jae-myung, “The negative impact on domestic demand must be minimized” in response to the Bank of Korea’s base interest rate hike.",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSWRFODZqOTdmaXMxOFRwbWlBRU9uWGZGN2ozdFFLVW1UTUdhR2M5OE56b0VUNDlKRU5hUWJLVUhPV0dxbmlGa0VSMnRzV3cyNk1CdV95WFRsdlJLai14UDJUU2RyWnVzX0YtTWh3?oc=5",
+   "published_utc": "2026-12-01T01:56:49+00:00",
+   "title_original": "이재명, 한은 기준금리 인상에 “내수 부정적 파장 최소화해야”",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0432d18879bc2307"
   },
   {
    "source_id": "gn_kr_mk",
@@ -13089,7 +13123,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
    "published_utc": "2026-11-27T19:18:51+00:00",
@@ -51846,40 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9a5a4f1c666db944"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The Trump-Xi APEC summit paved the way for China to extend its suspension of rare earth and other export controls for 2 months | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ENURKNGZreVR5aDdfd1QyaEZ6T2FOYVlobS00dDhmdXctLXNtOURmZWpYckhUS0c1RFBqZl9jVlF0M28tXzhuY2NRaVZ2Wk44MU9xSS1UNWdxUnNvRkE?oc=5",
-   "published_utc": "2026-11-10T03:22:00+00:00",
-   "title_original": "川習APEC峰會鋪路中國延長暫停稀土等出口管制2個月| 兩岸",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a0ba2604e82cec95"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Breakingviews - COMMENTARY: In Japan chip deal, everyone wins except the buyer",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzJmd0tZZDZvRnM1QTlTUHh2WFhuR0d3Smtvek9vOVRUc0ltZGMzZmsyU2U3VnhKbDFBRzd0ZjViemxkT2h1Uk9kNWJKY0lYaGFfVjRoQ0R0dTdUaHZDU01ReEdvX1FBRnJEbnBDRGFadU9XZzRaeTRCeWgxYWJzRWdmSUNsbmNLLXFzVjJRMkl1dFVCZE8yeUhZVXBqcHNSMVlrQjNB?oc=5",
-   "published_utc": "2026-11-10T03:16:00+00:00",
-   "title_original": "Breakingviews - COMMENTARY: In Japan chip deal, everyone wins except the buyer",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f3120e0de8d6d831"
   },
   {
    "source_id": "manual_ia",
