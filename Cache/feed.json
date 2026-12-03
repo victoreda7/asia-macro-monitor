@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-03T12:12:42.953548+00:00",
- "collected_at_utc": "2026-12-03T12:12:42.953548+00:00",
+ "generated_at_utc": "2026-12-03T12:22:44.390423+00:00",
+ "collected_at_utc": "2026-12-03T12:22:44.390423+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 781
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-03T12:04:07+00:00"
+   "newest": "2026-12-03T12:12:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T11:48:56+00:00"
+   "newest": "2026-12-03T12:12:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:38:39+00:00"
+   "newest": "2026-12-03T12:13:03+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-03T15:00:00+09:00"
+   "newest": "2026-12-03T18:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T16:56:36+00:00"
+   "newest": "2026-12-03T01:18:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T12:12:13+00:00"
+   "newest": "2026-12-03T12:22:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:14:53+00:00"
+   "newest": "2026-12-03T07:15:31+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:17:11+00:00"
+   "newest": "2026-12-03T12:00:41+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:03:48+00:00"
+   "newest": "2026-12-03T07:00:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:26:22+00:00"
+   "newest": "2026-12-03T10:46:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
+   "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+   "published_utc": "2026-12-03T12:12:25+00:00",
+   "title_original": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5ddc597021d2368"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "中国基金报",
@@ -396,24 +414,6 @@
    "live_wire": false,
    "manual": false,
    "id": "48ed09540f3f09bc"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
-   "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
-   "published_utc": "2026-12-03T11:30:20+00:00",
-   "title_original": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5ddc597021d2368"
   },
   {
    "source_id": "tradingview_live",
@@ -763,24 +763,6 @@
    "id": "c73bbf5a13083c9a"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "上观新闻",
-   "title_en": "Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTzFxM2htaTc2dXF0VWZTTEh2VXFqc1hGRk1Vd0Q3Wl9hTWJhOEJBSTZabmg1cGtKVmNmNHVBVFZrR05qcGJsaHUtUFV6NUdGWHdpLS1wemVSUQ?oc=5",
-   "published_utc": "2026-12-03T09:31:00+00:00",
-   "title_original": "央行：将开展8000亿元买断式逆回购操作，期限为3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "18dea9e541d28375"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Cool Japan Mechanism in the red to be abolished",
@@ -813,24 +795,6 @@
    "live_wire": false,
    "manual": false,
    "id": "90a3dcd719bee0db"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "m.capwhale.com",
-   "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 months",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeW5CdWRjNWd0dGpwLXJCUkE5SVhSWGpieUZyUUtSZ29XRDJRTWQ1dkMzQVAzd0JrRmFQUDVaSFhyRUVPdWNRT2RHMkR4cGotX1FFb1F0YVE3QjJPSkN4MjQySWRkSEpWcFpNSWFha1JxYWM1dWlTR2JPU1U2MkYxc3RlQVNwNHVQeUI3SWM3ektKdw?oc=5",
-   "published_utc": "2026-12-03T09:17:11+00:00",
-   "title_original": "央行：12月4日开展8000亿元买断式逆回购操作 期限3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7128df8f1c55a5e8"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -866,6 +830,60 @@
    "live_wire": false,
    "manual": false,
    "id": "7612c5ea688d06d5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "第一财经",
+   "title_en": "Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uOWh0b3E1aEcwZjQza3VTTnFzb09ROVl5MFE2dmVOT211dW5RUzlZZEVkd1Z0alJ0cHVvaHp3RUVPLW9OZHE3cjhIRURjM2J1YkpENg?oc=5",
+   "published_utc": "2026-12-03T09:05:37+00:00",
+   "title_original": "央行：将开展8000亿元买断式逆回购操作，期限为3个月",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e3978a0118adcc04"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "www.mrjjxw.com",
+   "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 months",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QTmNxMjc5WlgtUzVFNDlQbWlBdFBrUDFmRkJzRGlBUjRLS1VSdjFNRThUeXFrelFfUmViYjhxYlF5U2RoSHlqSmhTWUJKT19CdjRmREJ4Q21tLW1wVGMxcGJxdVhzdw?oc=5",
+   "published_utc": "2026-12-03T09:04:52+00:00",
+   "title_original": "央行：12月4日开展8000亿元买断式逆回购操作 期限为3个月",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a73385ac73aff4eb"
+  },
+  {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi held the 18th Economic and Fiscal Council Meeting in 2026",
+   "url": "https://www.kantei.go.jp/jp/105/actions/202612/03keizai.html",
+   "published_utc": "2026-12-03T09:00:00+00:00",
+   "title_original": "高市総理は令和８年第１８回経済財政諮問会議を開催しました",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7198e87c0a8d8d24"
   },
   {
    "source_id": "focus_taiwan",
@@ -51861,23 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "865b44b85f97b2a5"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Japanese chipmaker Rapidus targets Taiwan’s chip cluster model, plans 3 more Hokkaido plants",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVhhMzdtazh1TEM0ME5WWTUxdm9zbW5wNzRteFRyWVdjeTZCRWE0NE45NGJWZXNGNjZRRGFsRUVZTGhIclBSMlYyRTZtMFJDLUt4Y3RYTVdzVXRqejkySU4tRk8zZTNvOHFzM0FkTE5MZnhwcm5SWmdQaGVjLXJjMERUdmVTMFJZM19hNXlobw?oc=5",
-   "published_utc": "2026-11-10T01:20:20+00:00",
-   "title_original": "Japanese chipmaker Rapidus targets Taiwan’s chip cluster model, plans 3 more Hokkaido plants",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "75a24684934202e2"
   },
   {
    "source_id": "manual_ia",
