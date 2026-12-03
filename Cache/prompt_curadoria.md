@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T12:02:47.676474+00:00
+Última coleta: 2026-12-03T12:12:42.953548+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [japan] Japan scales back gasoline subsidies
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
@@ -32,7 +33,6 @@ Total: 3000 manchetes
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
   - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4
-  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] China's service sector growth accelerates, but employment falls, private PMI shows
   - [taiwan] Taoyuan airport passenger traffic expected to hit 50 million in December
   - [china] Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports
@@ -41,12 +41,12 @@ Total: 3000 manchetes
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
+  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
   - [japan] Cool Japan Mechanism in the red to be abolished
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
-  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
   - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T12:02:47+00:00",
+      "published_utc": "2026-12-03T12:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
