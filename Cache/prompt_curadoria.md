@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-02T23:52:43.711988+00:00
+Última coleta: 2026-12-03T00:03:04.945841+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          944
+  🇯🇵 Japão          977
+  🇨🇳 China          945
   🇹🇼 Taiwan         326
   🇰🇷 Coreia do Sul  752
 
@@ -33,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
   - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
+  - [china] US lawmakers say Nvidia's top lawyer was candid in answering questions about chip flow to China
   - [japan] Hon Hai prepares for the end of "NVIDIA's strongest", all-out strategy to fully support Google's proprietary s
   - [japan] Dollar pinned at near 21-month high, yen consolidates in intervention territory
   - [japan] Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervent
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen
   - [china] US parliamentarians will question Nvidia's legal director about chip smuggling to China
   - [china] US lawmakers to question Nvidia general counsel over chip smuggling to China
-  - [taiwan] AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-02T23:52:43+00:00",
+      "published_utc": "2026-12-03T00:03:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
