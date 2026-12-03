@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T08:12:45.868731+00:00",
- "collected_at_utc": "2026-12-03T08:12:45.868731+00:00",
+ "generated_at_utc": "2026-12-03T08:22:45.097022+00:00",
+ "collected_at_utc": "2026-12-03T08:22:45.097022+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 996,
-  "china": 923,
-  "taiwan": 309,
-  "korea": 772
+  "japan": 995,
+  "china": 924,
+  "taiwan": 308,
+  "korea": 773
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 30.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-03T07:51:11+00:00"
+   "newest": "2026-12-03T08:13:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:59:20+00:00"
+   "newest": "2026-12-03T08:20:35+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T07:58:40+00:00"
+   "newest": "2026-12-03T08:17:18+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T06:39:40+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": "",
    "newest": "2026-12-03T05:56:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T08:03:22+00:00"
+   "newest": "2026-12-03T08:21:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:00:48+00:00"
+   "newest": "2026-12-02T21:00:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:53:01+00:00"
+   "newest": "2026-12-03T06:28:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203001440:0-beone-medicines-likely-shielded-from-trade-tensions-with-china-market-talk/",
+   "published_utc": "2026-12-03T08:20:00+00:00",
+   "title_original": "BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b4b59045ac1b8308"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203001429:0-china-could-cut-next-year-s-growth-target-at-december-political-meetings-market-talk/",
+   "published_utc": "2026-12-03T08:16:00+00:00",
+   "title_original": "China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk",
+   "region": "china",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "138610b29a32dc18"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -1016,6 +1051,23 @@
    "id": "ffb5b6f2de4db712"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
+   "published_utc": "2026-12-03T04:28:00+00:00",
+   "title_original": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ecf41cab08a45a25"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan mulls 300 bil. yen for rare earth development off remote island",
@@ -1649,23 +1701,6 @@
    "id": "8eae0baaab6b3d9c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Intervention Trigger Not Yet in Sight for Yen — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202009171:0-intervention-trigger-not-yet-in-sight-for-yen-market-talk/",
-   "published_utc": "2026-12-03T00:48:00+00:00",
-   "title_original": "Intervention Trigger Not Yet in Sight for Yen — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0c86b49c10b91151"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and increase rate in 5 years",
@@ -1733,23 +1768,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8457708cc883e01b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's services expansion slows to six-month low in November, PMI shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZF4:0-japan-s-services-expansion-slows-to-six-month-low-in-november-pmi-shows/",
-   "published_utc": "2026-12-03T00:31:41+00:00",
-   "title_original": "Japan's services expansion slows to six-month low in November, PMI shows",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "39cfed9e66ba1744"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5312,8 +5330,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -5327,7 +5345,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13451,6 +13469,24 @@
    "live_wire": false,
    "manual": false,
    "id": "665d2f662767d94e"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴시스",
+   "title_en": "The Bank of Korea raised its benchmark interest rate on the back of semiconductors... When is the next ‘homijil’?",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90MkdMaTNmSG9LSG93bnduUFdLV19FSUcxNFV5cXNVdWtwMlhhZ2R5LUptWVJyRlp6NXZYY3NFU2t3WjJfSzRfcGJCSk5PZ3lEOGR1S0lCeTBJTmR0TXhlWNIBeEFVX3lxTE92U0tJQW5jVURlZVZmSVZMWURpZ1RVUE5VUkZFaUhMd3d5M1FkWklwUWkwLWJjeHJ1THdMMmE5ZkRmcE1oVnlZRUp3dzBvcFFCLTdXZEtRWl93QWlUMnBqb1E3UFFFZXZDNkFiQzJvdWJMUVhLdF9aNQ?oc=5",
+   "published_utc": "2026-11-27T05:30:14+00:00",
+   "title_original": "반도체 올라타 기준금리 올린 한은…다음 '호미질'은 언제일까",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2034b651ebd17fd5"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51819,40 +51855,6 @@
    "live_wire": true,
    "manual": false,
    "id": "59df024dc5e4b22a"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Exports expand 58.9% to record US$96.76 billion",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jdHJjZDQxTDhNT1lZWUFvX01tVjE1VTFGTDlSRHdFYUotNkgtVjdMRzdpUHd2TlpKSDNuLXp3dDF0YlBXNlkxd2tWcmtxczcyNEk3VlNqS0hvTG5ZSU51OTV6RUowN2NMWHdURHMxdFBIVWJWVGUxZg?oc=5",
-   "published_utc": "2026-11-09T16:00:00+00:00",
-   "title_original": "Exports expand 58.9% to record US$96.76 billion",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "333229bfd5661454"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "U.S. Extends Tariff Exclusions for 178 Chinese Product Categories",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWs1UFc5SWxCb2hwQUtZc2s0YUdTc1k5VFVaamZHZkhWOHdRRFVFSnlZWVdYTFd4UnVTZF9mTEpycFhYYlM2WGwwbUtEY3B6bTVKQ3JjNGd0UDVVUC16c1lNZC0tTVNyblcwQ3VTM3JiQVhwRy1tQ1lGTUJxcWpBemUxNHlyOXdtX3B6LVBpWHlkbkxGeEFpWEI3TnRGcVY5emVwRzgyWm9wOVRndGZ1S2N3V2NiMjRrSXc?oc=5",
-   "published_utc": "2026-11-09T15:30:00+00:00",
-   "title_original": "U.S. Extends Tariff Exclusions for 178 Chinese Product Categories",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8739676fc0a4da1d"
   },
   {
    "source_id": "manual_ia",

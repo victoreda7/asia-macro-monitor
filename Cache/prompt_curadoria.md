@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T08:12:45.868731+00:00
+Última coleta: 2026-12-03T08:22:45.097022+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          923
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  772
+  🇯🇵 Japão          995
+  🇨🇳 China          924
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  773
 
 ## O que já está no feed (não repita)
 
+  - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
+  - [china] China Could Cut Next Year's Growth Target at December Political Meetings — Market Talk
   - [japan] Warren Buffett "repeatedly recommended investments" during his lifetime: 10% of his cash goes into short-term 
   - [japan] Sendai City Council December regular meeting opens to submit supplementary budget bill that includes costs to 
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
   - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
-  - [japan] Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD
-  - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T08:12:46+00:00",
+      "published_utc": "2026-12-03T08:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
