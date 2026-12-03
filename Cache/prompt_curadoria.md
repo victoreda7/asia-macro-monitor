@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T00:42:43.895132+00:00
+Última coleta: 2026-12-03T00:52:47.397945+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
-  🇨🇳 China          942
-  🇹🇼 Taiwan         326
-  🇰🇷 Coreia do Sul  751
+  🇯🇵 Japão          980
+  🇨🇳 China          937
+  🇹🇼 Taiwan         324
+  🇰🇷 Coreia do Sul  759
 
 ## O que já está no feed (não repita)
 
+  - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
+  - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Japan's services expansion slows to six-month low in November, PMI shows
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
+  - [korea] Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Fami
   - [korea] KONA I Shares Hit Limit as Local Currency Budget Rises 123%
   - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
   - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
   - [taiwan] Buffett's TSMC puzzle: out of the stock, not out of Arizona
   - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
-  - [china] SY: Aesthetic revenue doubled, while restructuring charges drove a CNY 290m net loss
-  - [japan] SMBC Nikko aims to hit 100 billion yen revenue with Jefferies JV, CEO says
-  - [korea] South Korea’s Budget Backs 210,000 More Jobs, 6% Childcare Subsidy Rise
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T00:42:44+00:00",
+      "published_utc": "2026-12-03T00:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
