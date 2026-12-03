@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T06:52:42.664974+00:00
+Última coleta: 2026-12-03T07:02:58.762576+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1000
+  🇯🇵 Japão          999
   🇨🇳 China          926
-  🇹🇼 Taiwan         310
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  764
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan's Rapidus delays production start for some cutting-edge chips
+  - [taiwan] MediaTek-Denso car chip project stalls as Toyota holds back
+  - [japan] Japan’s Rapidus delays production start for some cutting-edge chips
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
@@ -29,8 +30,8 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
   - [korea] Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won
   - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
-  - [japan] Japan services PMI slips to six-month low in November By Investing.com
   - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
+  - [japan] Japan services PMI slips to six-month low in November By Investing.com
   - [japan] Japan services PMI slips to six-month low in November
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Katayama, Bessent may meet amid weakening yen
   - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Japan services PMI hits six-month low in November
-  - [china] October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T06:52:42+00:00",
+      "published_utc": "2026-12-03T07:02:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
