@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-03T11:23:04.198205+00:00",
- "collected_at_utc": "2026-12-03T11:23:04.198205+00:00",
+ "generated_at_utc": "2026-12-03T11:33:17.338202+00:00",
+ "collected_at_utc": "2026-12-03T11:33:17.338202+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 980,
-  "china": 931,
-  "taiwan": 308,
+  "japan": 977,
+  "china": 933,
+  "taiwan": 309,
   "korea": 781
  },
- "elapsed_s": 49.7,
+ "elapsed_s": 54.3,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -73,9 +89,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-03T11:17:05+00:00"
+   "newest": "2026-12-03T11:15:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T11:06:18+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -163,7 +179,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:18:00+00:00"
+   "newest": "2026-12-01T16:56:36+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-03T00:03:37+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-03T19:11:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-03T18:57:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T11:21:35+00:00"
+   "newest": "2026-12-03T11:32:27+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-03T11:09:15+00:00"
+   "newest": "2026-12-03T11:30:22+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -342,8 +342,97 @@
    "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E080:0-dollar-rallies-on-fed-rate-hike-bets-holds-above-160-yen/",
+   "published_utc": "2026-12-03T11:27:26+00:00",
+   "title_original": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1f6d18a517859d3f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "PR Newswire",
+   "title_en": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+   "url": "https://www.tradingview.com/news/prnewswire:f5b07600cf05b:0-hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
+   "published_utc": "2026-12-03T11:23:00+00:00",
+   "title_original": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7274b30c51f71140"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+   "url": "https://www.tradingview.com/news/gurufocus:4dffb9fb7094b:0-tsmc-stocks-slide-2-62-as-china-curbs-and-nvidia-scrutiny-rattle-chips/",
+   "published_utc": "2026-12-03T11:21:50+00:00",
+   "title_original": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "111cda4b99d20abb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens",
+   "url": "https://www.tradingview.com/news/gurufocus:dbc8ad1a3094b:0-nvidia-ceo-jensen-huang-faces-senate-showdown-as-china-chip-scandal-deepens/",
+   "published_utc": "2026-12-03T11:18:13+00:00",
+   "title_original": "Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "60d68744a92bae28"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan mulls 300 bil. yen for rare earth development off remote island",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZzZDem9IQ2ZST3E0T2hRTkRXbXIzc1pDVlJSZUh1SkRLT09BdGhueUJWUjhuX3ZocUJfSkIzbndmNGUySm1BRFNQWF91ZHVUZTUwb1FxZEV0dw?oc=5",
+   "published_utc": "2026-12-03T11:06:18+00:00",
+   "title_original": "Japan mulls 300 bil. yen for rare earth development off remote island",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79b99d8566d1cff9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -659,6 +748,24 @@
    "id": "90a3dcd719bee0db"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "m.capwhale.com",
+   "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 months",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeW5CdWRjNWd0dGpwLXJCUkE5SVhSWGpieUZyUUtSZ29XRDJRTWQ1dkMzQVAzd0JrRmFQUDVaSFhyRUVPdWNRT2RHMkR4cGotX1FFb1F0YVE3QjJPSkN4MjQySWRkSEpWcFpNSWFha1JxYWM1dWlTR2JPU1U2MkYxc3RlQVNwNHVQeUI3SWM3ektKdw?oc=5",
+   "published_utc": "2026-12-03T09:17:11+00:00",
+   "title_original": "央行：12月4日开展8000亿元买断式逆回购操作 期限3个月",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7128df8f1c55a5e8"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
@@ -710,24 +817,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e3978a0118adcc04"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "www.mrjjxw.com",
-   "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 months",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QTmNxMjc5WlgtUzVFNDlQbWlBdFBrUDFmRkJzRGlBUjRLS1VSdjFNRThUeXFrelFfUmViYjhxYlF5U2RoSHlqSmhTWUJKT19CdjRmREJ4Q21tLW1wVGMxcGJxdVhzdw?oc=5",
-   "published_utc": "2026-12-03T09:04:52+00:00",
-   "title_original": "央行：12月4日开展8000亿元买断式逆回购操作 期限为3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a73385ac73aff4eb"
   },
   {
    "source_id": "focus_taiwan",
@@ -990,23 +1079,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3f8c8b2bb2ea71f8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "url": "https://www.tradingview.com/news/prnewswire:6902654fe8598:0-hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
-   "published_utc": "2026-12-03T07:32:00+00:00",
-   "title_original": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fc09df62380f1544"
   },
   {
    "source_id": "tradingview_live",
@@ -1609,23 +1681,6 @@
    "id": "ffb5b6f2de4db712"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan mulls 300 bil. yen for rare earth development off remote island",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SZzZDem9IQ2ZST3E0T2hRTkRXbXIzc1pDVlJSZUh1SkRLT09BdGhueUJWUjhuX3ZocUJfSkIzbndmNGUySm1BRFNQWF91ZHVUZTUwb1FxZEV0dw?oc=5",
-   "published_utc": "2026-12-03T04:22:00+00:00",
-   "title_original": "Japan mulls 300 bil. yen for rare earth development off remote island",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79b99d8566d1cff9"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Forms Specialty Chemicals Giant to Bolster Supply Chains",
@@ -1935,23 +1990,6 @@
    "id": "8f997428255832a2"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Nikkei Reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46U00X:0-tepco-to-establish-a-new-holding-company-to-consolidate-its-subsidiaries-in-areas-other-than-nuclear-power-nikkei-reports/",
-   "published_utc": "2026-12-03T02:05:04+00:00",
-   "title_original": "Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Nikkei Reports",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8b5446563c88fe59"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "China’s services activity growth quickens, but employment falls, private PMI shows",
@@ -1967,40 +2005,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ed97c9e09de8f82"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "AASTOCKS",
-   "title_en": "US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation",
-   "url": "https://www.tradingview.com/news/moodys:e6166238b3d60:0-us-jp-finance-ministers-to-hold-online-meeting-today-expected-to-discuss-yen-depreciation/",
-   "published_utc": "2026-12-03T01:53:22+00:00",
-   "title_original": "US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f96308bcb24eee18"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202009279:0-long-term-jgb-yields-rise-as-ai-stocks-gain-market-talk/",
-   "published_utc": "2026-12-03T01:39:00+00:00",
-   "title_original": "Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6e386bf1a097ebc8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4250,6 +4254,24 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launches 706 billion yuan of overnight reverse repurchase operations_Domestic Economy",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yZVcyUzctZ1RYbEl0OGdxeXk5bU1TMnRnQmFZcEstOVNoeVF1LTV4NzB2Zk1mNjB2Zk9HRl8zQTZHaVRyQXRiUGsyYnRJODdMQ045aS1PbTJsMGZHUVVXYUlUSkc?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作_国内经济",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "21bebfc5cda1f314"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51856,24 +51878,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4f1eb543e87fd6c8"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "As underlying inflation reaches 2%, multiple opinions say it is necessary to raise interest rates to a neutral level as soon as possible - Bank of Japan October meeting (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEcl9Bd241UE85LXRFVFAzajZXUFNXQjQ3eHhwbG0xajBuQnl5bnRaM2htWC1DWEZ2OU44bEtHUjlocDFkRVhjcXE4UzQzMVBfRGJ0UjQ3cmpkZGtPV0xMTEF5Q0NuUFBPbFgweUtFeGdjb3NZRFpTVm5FWEpwN1E?oc=5",
-   "published_utc": "2026-11-10T00:36:26+00:00",
-   "title_original": "基調物価2％到達、「早期に中立水準までの利上げ必要」と複数の意見＝日銀10月会合（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "00ed94f63884b97a"
   },
   {
    "source_id": "manual_ia",

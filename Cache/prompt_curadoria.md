@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T11:23:04.198205+00:00
+Última coleta: 2026-12-03T11:33:17.338202+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          931
-  🇹🇼 Taiwan         308
+  🇯🇵 Japão          977
+  🇨🇳 China          933
+  🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
+  - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
+  - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
+  - [china] Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens
+  - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
   - [china] BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente
   - [japan] Yen Rises Against Majors
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert
@@ -35,10 +40,10 @@ Total: 3000 manchetes
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
   - [japan] Cool Japan Mechanism in the red to be abolished
   - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
+  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
-  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
   - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [japan] Fed Signals Key For Direction of Yen — Market Talk
   - [korea] S. Korean won hits 26-month high against US dollar
-  - [japan] Huang Faces Senate and USD/JPY Nears Intervention Territory
-  - [japan] Mabuchi Motor - To Buy Back Up To 3.0% Own Shares Worth 12.789 Billion Yen On Tostnet-3
-  - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
-  - [korea] Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won
-  - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T11:23:04+00:00",
+      "published_utc": "2026-12-03T11:33:17+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
