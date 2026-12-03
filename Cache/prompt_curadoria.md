@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T02:32:49.751750+00:00
+Última coleta: 2026-12-03T02:42:43.812209+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
@@ -17,7 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [china] China's central bank to assess AI impact, keep policy supportive, governor says
+  - [china] China’s central bank to assess AI impact, keep policy supportive, governor says
   - [korea] South Korean won up, Philippine peso down among Asian currencies
   - [china] China RatingDog services PMI rises as official gauge slips into contraction
   - [korea] “300,000 won a month for lunch alone”… Service prices are a drag on price stability in South Korea (JoongAng I
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T02:32:49+00:00",
+      "published_utc": "2026-12-03T02:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
