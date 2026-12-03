@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T06:12:49.599204+00:00
+Última coleta: 2026-12-03T06:22:43.520917+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          998
+  🇯🇵 Japão          999
   🇨🇳 China          926
-  🇹🇼 Taiwan         313
+  🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  763
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate
+  - [china] China Central Bank Warns Against AI-Related Financial Risks
+  - [japan] Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
-  - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
   - [china] NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story
+  - [japan] Liberal Democratic Party proposes to request return of fund balance in principle to secure financial resources
   - [china] The central bank continues to "collect water", which is difficult to prevent funds from being loosened more th
-  - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
   - [japan] Japan services PMI slips to six-month low in November By Investing.com
+  - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
   - [japan] Japan services PMI slips to six-month low in November
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Tepco To Establish A New Holding Company To Consolidate Its Subsidiaries In Areas Other Than Nuclear Power, Ni
   - [china] China’s services activity growth quickens, but employment falls, private PMI shows
   - [japan] US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation
-  - [china] The central bank launched a 451 billion yuan overnight reverse repurchase operation today
-  - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
-  - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T06:12:49+00:00",
+      "published_utc": "2026-12-03T06:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
