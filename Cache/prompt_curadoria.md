@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T15:42:46.697969+00:00
+Última coleta: 2026-12-03T15:52:42.929588+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
-  🇨🇳 China          933
+  🇨🇳 China          934
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  782
+  🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
+  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
   - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
@@ -30,7 +32,6 @@ Total: 3000 manchetes
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase
   - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
-  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Informants questioned at House of Councilors special committee Opinions on support payments based on income an
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
-  - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T15:42:46+00:00",
+      "published_utc": "2026-12-03T15:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
