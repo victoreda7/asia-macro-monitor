@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T13:53:03.810898+00:00",
- "collected_at_utc": "2026-12-03T13:53:03.810898+00:00",
+ "generated_at_utc": "2026-12-03T14:02:45.769030+00:00",
+ "collected_at_utc": "2026-12-03T14:02:45.769030+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 978,
-  "china": 934,
+  "china": 936,
   "taiwan": 307,
-  "korea": 781
+  "korea": 779
  },
- "elapsed_s": 47.5,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-03T13:43:59+00:00"
+   "newest": "2026-12-03T14:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T13:30:37+00:00"
+   "newest": "2026-12-03T13:54:37+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T10:50:59+00:00"
+   "newest": "2026-12-03T13:36:34+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:13:03+00:00"
+   "newest": "2026-12-03T13:59:21+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T08:47:43+00:00"
+   "newest": "2026-12-03T14:00:00+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:06:18+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:26:00+00:00"
+   "newest": "2026-12-03T13:52:25+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:33:00+00:00"
+   "newest": "2026-12-03T06:40:00+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T13:52:13+00:00"
+   "newest": "2026-12-03T14:01:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:03:48+00:00"
+   "newest": "2026-12-03T07:00:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:46:13+00:00"
+   "newest": "2026-12-03T10:26:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Economic 'fundamentals' don't warrant yen intervention: McGeever",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D11P:0-economic-fundamentals-don-t-warrant-yen-intervention-mcgeever/",
+   "published_utc": "2026-12-03T14:00:00+00:00",
+   "title_original": "Economic 'fundamentals' don't warrant yen intervention: McGeever",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e2ac973db9c2c9b3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "同花顺",
+   "title_en": "The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1Z28xYTNwZkdlVVA5RnZlWW1uZGVsaC04MmZISnNETGFuNmtfOVhvMXp4WWRhU0hmY2NleUZXeWJiOWpsYUNOUVJfdEpwdV9zbmlVR1cxck9lR1o4Z3FsS1FB?oc=5",
+   "published_utc": "2026-12-03T13:52:25+00:00",
+   "title_original": "央行宣布，将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7567953735fdef5f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -365,8 +400,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
    "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlhqLURSQjk4dFNTY0hnT01QQ1hRWW02UHlDeEtlV2NUSm81UnExLWZyWTV2bjZyek03WVhmMS1uck9kV1dzZDdSSUZKY0U0cWpNRHBfMlFtNV9BWE85dWdSWXFXdmx3Sjh1el9lRWRLdnFYLTJwTV9RZXc0ZFZLd211Y196cEMwYmtGZA?oc=5",
-   "published_utc": "2026-12-03T12:26:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2JLVEZQUndYM1o1NS1xdHFBR3RVTGl3THYxaUJUYzBFUHdzNWxDV2UyWURLOHNONFp3MW9NaFVkRnRyRlRoaDFQNEV5SVVMdEo3bG9fb3diaWdrbjg3akM4STN2d2xhUGs2MUtic3ExNmwyeGNYNXFXQmxNbXVwNWtUclpwbDk1?oc=5",
+   "published_utc": "2026-12-03T12:26:27+00:00",
    "title_original": "中国央行将开展8000亿元买断式逆回购操作",
    "region": "china",
    "topics": [
@@ -377,7 +412,25 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5269c4ea34967d42"
+   "id": "c2d34050338a94d2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新京报",
+   "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
+   "published_utc": "2026-12-03T12:25:00+00:00",
+   "title_original": "中国人民银行：将操作8000亿元买断式逆回购",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75ba2a04523fb84e"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -413,24 +466,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e5ddc597021d2368"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国基金报",
-   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Wml6WEZaSGF2ZTVXeVJEZUZLa051OUIyX016Nmd6ZldYczRoVktWbnRZdS1TZHdVWXh4TTZDelc4dnBwZVN5ZDVaQm1mTW9oZXVxRTZJZDJDbTRwUzk4YXkxa1l5akQ5VXd1ajJBdUdLUlhXV0hvM0x3?oc=5",
-   "published_utc": "2026-12-03T11:53:00+00:00",
-   "title_original": "央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b30a49b8e6c3af0"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -743,6 +778,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e821d966998bfb5e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kYUd3azlydUFQbmhiMVBsaTRJMnlOdWloeEZZUGlwT0x0TnA3QjVTcG5VTFNjeHRBUHNYMTM5SGtIeVRqLTc1ZkNHU1dhd3AtUWVXd2hidnA2RlJweGc?oc=5",
+   "published_utc": "2026-12-03T10:12:48+00:00",
+   "title_original": "央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f26055fcac8bd79"
   },
   {
    "source_id": "tradingview_live",
@@ -2126,23 +2179,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b2fd90d43074e312"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korean won up, Philippine peso down among Asian currencies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E020:0-south-korean-won-up-philippine-peso-down-among-asian-currencies/",
-   "published_utc": "2026-12-03T02:11:32+00:00",
-   "title_original": "South Korean won up, Philippine peso down among Asian currencies",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b7a2c7de8e5bfcf1"
   },
   {
    "source_id": "investing_live",
@@ -5999,8 +6035,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6014,7 +6050,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51846,40 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f1a777f04395e968"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan debated need for faster rate hikes, October summary shows",
-   "url": "https://www.investing.com/news/economy-news/some-in-boj-called-for-faster-rate-hikes-october-summary-shows-5013794",
-   "published_utc": "2026-11-10T02:00:25+00:00",
-   "title_original": "Bank of Japan debated need for faster rate hikes, October summary shows",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "31f70e414993ff5c"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "“$40,000 export contract”... KOMIPO supports overseas expansion of AI and robotics SMEs at Robotworld",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tSUtnZXhEU1FPNDRMNzF0a1I0WUVjVlc4dE5RS3U1Vlotb0FURThJc29kbkVaR1liOWdIbHdaZUc0Y3V1LUNvcUItcmdRR0F3eGlJ?oc=5",
-   "published_utc": "2026-11-10T01:51:52+00:00",
-   "title_original": "“$40,000 export contract”... KOMIPO supports overseas expansion of AI and robotics SMEs at Robotworld",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f647520c66f40de0"
   },
   {
    "source_id": "manual_ia",

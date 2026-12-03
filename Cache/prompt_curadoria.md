@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T13:53:03.810898+00:00
+Última coleta: 2026-12-03T14:02:45.769030+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          934
+  🇨🇳 China          936
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  781
+  🇰🇷 Coreia do Sul  779
 
 ## O que já está no feed (não repita)
 
+  - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
+  - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
+  - [china] People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
-  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters
@@ -40,6 +42,7 @@ Total: 3000 manchetes
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
   - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4
+  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] China's service sector growth accelerates, but employment falls, private PMI shows
   - [taiwan] Taoyuan airport passenger traffic expected to hit 50 million in December
   - [china] Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
   - [japan] Prime Minister Takaichi held the 18th Economic and Fiscal Council Meeting in 2026
-  - [china] MAC questions Beijing's motives behind Taitung fruit import measures
-  - [korea] Semiconductor Boom Pushes South Korean Won-Dollar Rate Into 1,310s for First Time in Two Years
-  - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T13:53:04+00:00",
+      "published_utc": "2026-12-03T14:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
