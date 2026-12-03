@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T09:12:44.963808+00:00
+Última coleta: 2026-12-03T09:23:03.384090+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
-  🇨🇳 China          924
+  🇯🇵 Japão          990
+  🇨🇳 China          925
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  775
+  🇰🇷 Coreia do Sul  776
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
+  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
   - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
   - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Kospi reclaims 5,500 as power equipment, chip stocks rally
   - [japan] Japan services PMI slips to six-month low in November
   - [japan] FX Daily: Tokyo’s 161 Dilemma—The Intervention Threat Is Getting Harder to Ignore
-  - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
-  - [china] China Tightens Oversight of AI Short Drama Boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T09:12:45+00:00",
+      "published_utc": "2026-12-03T09:23:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
