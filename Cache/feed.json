@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T01:02:46.945221+00:00",
- "collected_at_utc": "2026-12-03T01:02:46.945221+00:00",
+ "generated_at_utc": "2026-12-03T01:12:45.833011+00:00",
+ "collected_at_utc": "2026-12-03T01:12:45.833011+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 982,
-  "china": 935,
+  "japan": 983,
+  "china": 933,
   "taiwan": 323,
-  "korea": 760
+  "korea": 761
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 30.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T20:12:00+00:00"
+   "newest": "2026-12-03T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T00:54:36+00:00"
+   "newest": "2026-12-03T01:10:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 26,
    "error": "",
    "newest": "2026-12-02T10:24:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T01:01:52+00:00"
+   "newest": "2026-12-03T01:12:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea approves record budget increase for next year",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E00F:0-south-korea-approves-record-budget-increase-for-next-year/",
+   "published_utc": "2026-12-03T01:09:08+00:00",
+   "title_original": "South Korea approves record budget increase for next year",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "24c998c7edfe4f80"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1T9:0-japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips-nikkei-reports/",
+   "published_utc": "2026-12-03T01:08:04+00:00",
+   "title_original": "Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "83fdb3e5decb5992"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Business Line",
@@ -2406,10 +2440,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -2420,7 +2454,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -3870,8 +3904,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -3885,7 +3919,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -4800,6 +4834,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7f2fc7a7440709f8"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "금융소비자뉴스",
+   "title_en": "Morgan Stanley: “The Bank of Korea will raise the benchmark interest rate two more times next year to 3.75%.”",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdVR5VGVIR295S2pLRy1iN1NRQmFvTFVHT3QtcjAyM19iRFQxek5GakFqd1RHNXlseHBUNTFyUnh0TjhnZmwtRjE2YkNpeFlFbW1MN2lwWGhzZTdraHBCZUIyT3JBVDhqNnc?oc=5",
+   "published_utc": "2026-12-01T04:53:00+00:00",
+   "title_original": "모건스탠리 \"한은 내년 기준금리 2번 더 인상‥3.75%까지 올릴 것\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b906a306367f210e"
   },
   {
    "source_id": "gn_kr_bok",
@@ -7818,6 +7869,24 @@
    "id": "6fad6a50bcd173a0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经_金融信息服务商",
+   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZNRUFOendUUFJiU09BOWR6d0hGT3VwQXN4QjBtSEYzLTFFQmFtU1pqMkU3Y1RYbFpRc0J0Y3lwTF9iQm9lcXFoSDV6ekdJWWxIY0E5ZUFNcDhMcUk0Y2pIZjZPUEFYU1Z3dU9ISmhMN2NzbkZqV2I3a2ZyelVOR0xVa2FFUQ?oc=5",
+   "published_utc": "2026-11-30T04:07:30+00:00",
+   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9b826726eee6deaf"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Samsung foundry could land Amazon, Google server CPU orders",
@@ -7833,24 +7902,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f89401e5aac01457"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CU010anRrY05qOVVlTGJiVTFWeFM3NEFRRWNoTXZtMDlJX2NRVXNVTFIxNUR6QndfMWNUQTJYU0dvZHU4Q3ZpS3JvYlZHMjVPUWozb2Nic1RsQ1FJd3RSel9vWkFLMVByT09ER0tMTE9VVTJHbWR1RzRsaXVjUWM?oc=5",
-   "published_utc": "2026-11-30T03:52:50+00:00",
-   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "de52c5dd4229fa7d"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -13297,6 +13348,25 @@
    "id": "ebcbea1d9d8cf029"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "한겨레",
+   "title_en": "Growth rate and inflation expected to rise for the time being... Open interest rates up to 3.75%",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CeWEtLUdIUEt0a0ozcTVhUkxSMXVsMnpvZVExMjY1cXd6Y2VkV3RpVURBejl3Z0ZmeTRQaVdHRFZKd2Y5ckNfWVFidVI1YWpyd1c3d3RtTVV6OU43X2RYVXVJSmFONWNvbUpOSXhaWDJCdw?oc=5",
+   "published_utc": "2026-11-26T16:53:00+00:00",
+   "title_original": "성장률·물가 당분간 상승 전망…금리 3.75%까지 열어놔",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "de132ad5ade5a067"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "Japan Data Forecast: Exports, AI Buildout to Lift Industrial Output in October Report",
@@ -15244,23 +15314,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f810fbe02aeb3a8f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한겨레",
-   "title_en": "The Bank of Korea raises the base interest rate by 0.25%p... 3.25% per annum in 2 years",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kaWJkTjM5bmJlYUh1RFVHbWdhSTdLOVRLY2oxTDZhNFE0QTJMTzlLV0VoSGVpRmg3NVZoYUR2dWVra0VIdnEtakJTUFR1N0IwbzBETlBNNXRMMTlRYUlmUFcyb2xsVGJXMWhjbWVDM09tZw?oc=5",
-   "published_utc": "2026-11-26T04:52:00+00:00",
-   "title_original": "한은, 기준금리 0.25%p 인상…2년 만에 연 3.25%",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc3e1e2a0e0d1871"
   },
   {
    "source_id": "investing_fx",
@@ -51813,57 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b59ae266a255c878"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China’s factory-gate inflation at fastest in nearly 4-1/2 years in October, while CPI rise moderates",
-   "url": "https://www.investing.com/news/economy-news/chinas-october-producer-inflation-quickens-further-consumer-prices-edge-down-5010403",
-   "published_utc": "2026-11-09T04:00:20+00:00",
-   "title_original": "China’s factory-gate inflation at fastest in nearly 4-1/2 years in October, while CPI rise moderates",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b3c37885956582fe"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "In the Gangnam area, where ultra-high-priced housing is concentrated, urgent sales are driving the d..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBreDVLZFUzSUU3Szc0WEd1YU50VWpCaGQxdHF3bXBYUVliNEVLUDg2MzNOai1kM1kxSDI1TFFmS2NEaWJobEM2V0ZDdFR3RnZVWUE?oc=5",
-   "published_utc": "2026-11-09T03:56:01+00:00",
-   "title_original": "In the Gangnam area, where ultra-high-priced housing is concentrated, urgent sales are driving the d..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c1a779322595275c"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "China October consumer price index +0.7% 1% lower for 4th consecutive month",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261109de72834",
-   "published_utc": "2026-11-09T03:37:00+00:00",
-   "title_original": "中国 10月の消費者物価指数+0.7% 4か月連続で1%下回る",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "24bc87a952f2543b"
   },
   {
    "source_id": "manual_ia",

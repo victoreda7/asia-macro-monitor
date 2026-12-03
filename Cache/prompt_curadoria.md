@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T01:02:46.945221+00:00
+Última coleta: 2026-12-03T01:12:45.833011+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          935
+  🇯🇵 Japão          983
+  🇨🇳 China          933
   🇹🇼 Taiwan         323
-  🇰🇷 Coreia do Sul  760
+  🇰🇷 Coreia do Sul  761
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea approves record budget increase for next year
+  - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
   - [japan] Inflation is latest buzzkill for Japan's year-end party season
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Takaichi's tax cut push crowds out plans for more defense spending
   - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
-  - [japan] 160 yen level again! The weak yen is putting an end to the Takaichi administration. Shift to aggressive fiscal
-  - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T01:02:47+00:00",
+      "published_utc": "2026-12-03T01:12:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
