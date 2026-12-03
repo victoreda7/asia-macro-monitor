@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T03:42:43.456129+00:00",
- "collected_at_utc": "2026-12-03T03:42:43.456129+00:00",
+ "generated_at_utc": "2026-12-03T03:52:47.556382+00:00",
+ "collected_at_utc": "2026-12-03T03:52:47.556382+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 992,
+  "japan": 993,
   "china": 929,
-  "taiwan": 317,
+  "taiwan": 316,
   "korea": 762
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:00:00+00:00"
+   "newest": "2026-12-03T03:32:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-03T03:31:12+00:00"
+   "newest": "2026-12-03T03:47:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T09:59:36+09:00"
+   "newest": "2026-12-03T12:44:43+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-03T01:50:24+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T03:40:14+00:00"
+   "newest": "2026-12-03T03:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T03:06:17+00:00"
+   "newest": "2026-12-03T03:45:21+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Parallel deliberations will not be allowed”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85511",
+   "published_utc": "2026-12-03T03:44:43+00:00",
+   "title_original": "参院 野党6党 消費税減税・定数削減“並行審議は認めず”",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ea58764742430d07"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261202009512:0-yen-treads-water-as-markets-eye-possible-katayama-bessent-call-market-talk/",
+   "published_utc": "2026-12-03T03:44:00+00:00",
+   "title_original": "Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "508b119b0c6a6dca"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -1134,23 +1169,6 @@
    "id": "5bec726c743279f8"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US expects Japan to increase defense spending",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
-   "published_utc": "2026-12-02T23:34:07+00:00",
-   "title_original": "US expects Japan to increase defense spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5d9fc274552a8c3c"
-  },
-  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Nissan Chemical to make materials in China for local chip production",
@@ -1183,6 +1201,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3bb5b674a0708b78"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US expects Japan to increase defense spending",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
+   "published_utc": "2026-12-02T22:43:46+00:00",
+   "title_original": "US expects Japan to increase defense spending",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d9fc274552a8c3c"
   },
   {
    "source_id": "yahoo_business",
@@ -1563,6 +1598,23 @@
    "live_wire": false,
    "manual": false,
    "id": "50cdfe3a59bf681f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "手机新浪网",
+   "title_en": "The central bank’s major adjustment is happening today",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MakthZS1DVmpGOE1rLWZJazRnbDRPbXdpLWJsVHBtUzlRaEQxT0pEX0JsNV9FaHFKNGNDVVdPOThsSWp5Y0xvS0d0QVRqZ19tZTh3WHJUS3diTWo5Tmo5MWV1Y1E4VmRQeE95OHExVQ?oc=5",
+   "published_utc": "2026-12-02T15:45:54+00:00",
+   "title_original": "央行重大调整，就在今日",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a12ebcb282fb6c1f"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -4383,8 +4435,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -4398,7 +4450,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -39121,23 +39173,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "The central bank’s major adjustment is happening today",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OX1NYeGlxNWdQMlNqUGttREQ2YnNtZkNpNXo5bS0wYldaWkNqcGVtZEpmR3J0ck55d2doaGJtb0JfMzFFS0V3d25ZSlQ?oc=5",
-   "published_utc": "2026-11-15T07:48:51+00:00",
-   "title_original": "央行重大调整，就在今日",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d767457f5ca6429e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
    "title_en": "Central Bank: The foreign exchange deposit reserve ratio of financial institutions will be increased to 6% starting today",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGQ3QlhIVVdwUFRjY1ZWZ0hsa3FKQWMyekpBaUhEcjNtMklSMThsMk50cC1DSm41U05fQVgybWpQb2YyclI3RVZTZ0YzOXQwZDVlYkVnVF8teVNvSU9WSmJTa3BVOUJ3QmpEMXgtRG9ObnQ0RXVMRVJmNDBZSmRvNmpOelVPd3ZV?oc=5",
@@ -51820,40 +51855,6 @@
    "live_wire": false,
    "manual": false,
    "id": "44c6ed9fdb58936f"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan stepped in to buy one-day record 7.98 tril. yen in July: gov't data",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aMUpYejFLdktScklsU3QxMXpBUDN2VE9HaW9leHR5d05TWk9ZYWtRZ2lQYUtWLU0zYW9TSEdYM2d6aXdoTGpiWnZOdHFVcE96bXRLWkVBTW0xUQ?oc=5",
-   "published_utc": "2026-11-09T08:00:00+00:00",
-   "title_original": "Japan stepped in to buy one-day record 7.98 tril. yen in July: gov't data",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d2733c51a3bc8466"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC reaffirms foundry focus after report of 3D DRAM plans for Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWpKNER6aVI2QnZvRDRmT2ctVF9PdVhrZFZWOE1yVkY3SXVCMFkteEd3czZYdUJJdkR6b3dkekQ0RW9yWXB6cmx3b1AwaTdqMFQyUl9NY1FhSmpCZkxuckJ3LXM5NDFJQ2lqcjRFelQwdEItSEF6c1Q2aFQtVEZydHg0VQ?oc=5",
-   "published_utc": "2026-11-09T08:00:00+00:00",
-   "title_original": "TSMC reaffirms foundry focus after report of 3D DRAM plans for Nvidia",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8533d9c7ff648527"
   },
   {
    "source_id": "manual_ia",

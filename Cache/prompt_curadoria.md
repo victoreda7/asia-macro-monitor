@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T03:42:43.456129+00:00
+Última coleta: 2026-12-03T03:52:47.556382+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          992
+  🇯🇵 Japão          993
   🇨🇳 China          929
-  🇹🇼 Taiwan         317
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  762
 
 ## O que já está no feed (não repita)
 
+  - [japan] Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Para
+  - [japan] Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Fami
   - [korea] KONA I Shares Hit Limit as Local Currency Budget Rises 123%
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
-  - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
-  - [korea] [Beyond the Rainbow Gate] Recent news on the base interest rate, which rose three times in the second half of 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T03:42:43+00:00",
+      "published_utc": "2026-12-03T03:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
