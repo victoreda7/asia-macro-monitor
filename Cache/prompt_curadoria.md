@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T07:22:41.608020+00:00
+Última coleta: 2026-12-03T07:33:05.738492+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          999
-  🇨🇳 China          924
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  767
+  🇯🇵 Japão          998
+  🇨🇳 China          925
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  768
 
 ## O que já está no feed (não repita)
 
+  - [korea] Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won
+  - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [korea] Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside
   - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside
-  - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com
   - [japan] Japan’s Rapidus delays production start for some cutting-edge chips
   - [korea] South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over 
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
   - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
-  - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T07:22:41+00:00",
+      "published_utc": "2026-12-03T07:33:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

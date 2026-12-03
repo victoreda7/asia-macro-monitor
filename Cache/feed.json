@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T07:22:41.608020+00:00",
- "collected_at_utc": "2026-12-03T07:22:41.608020+00:00",
+ "generated_at_utc": "2026-12-03T07:33:05.738492+00:00",
+ "collected_at_utc": "2026-12-03T07:33:05.738492+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 999,
-  "china": 924,
-  "taiwan": 310,
-  "korea": 767
+  "japan": 998,
+  "china": 925,
+  "taiwan": 309,
+  "korea": 768
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 48.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T07:09:38+00:00"
+   "newest": "2026-12-03T07:26:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:13:10+00:00"
+   "newest": "2026-12-03T07:23:05+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:57:03+00:00"
+   "newest": "2026-12-03T07:22:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 26,
    "error": "",
    "newest": "2026-12-03T05:56:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T07:22:00+00:00"
+   "newest": "2026-12-03T07:32:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:59:20+00:00"
+   "newest": "2026-12-03T06:28:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1U2:0-paradise-co-ltd-to-acquire-real-estate-worth-220-billion-won/",
+   "published_utc": "2026-12-03T07:28:46+00:00",
+   "title_original": "Paradise Co Ltd To Acquire Real Estate Worth 220 Billion Won",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7a5f24250791adc3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "PR Newswire",
+   "title_en": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+   "url": "https://www.tradingview.com/news/prnewswire:b5640779e1011:0-hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
+   "published_utc": "2026-12-03T07:27:00+00:00",
+   "title_original": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9183ebec381a4c7e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -377,23 +411,6 @@
    "live_wire": true,
    "manual": false,
    "id": "34a6c2878064cf41"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "url": "https://www.tradingview.com/news/prnewswire:280ef7ecf7192:0-hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
-   "published_utc": "2026-12-03T07:15:00+00:00",
-   "title_original": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e44a4b00878c135f"
   },
   {
    "source_id": "gn_jp_investing",
@@ -1716,6 +1733,23 @@
    "live_wire": false,
    "manual": false,
    "id": "19f9dc0a9e5baa1b"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "BT财经",
+   "title_en": "MLF net withdrawal of 200 billion: There is no shortage of money in the market, but the pockets have changed - Capital Market",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xZDl0SzFqeVROaFhSQVI4T3JzVkE5SzQ4WkltYkF6RVBHd0F5OVhsOUM1d0RIdnYxNXhoTXc0emxCM3FWWk1RdXNNUzF4WGlxRWlVRnBEV2dEbV9o?oc=5",
+   "published_utc": "2026-12-02T23:51:08+00:00",
+   "title_original": "MLF净回笼2000亿：市场的钱没少，只是换了口袋- 资本市场",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f37e1d695a662d92"
   },
   {
    "source_id": "mof_jp",
@@ -3622,10 +3656,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "Sohu",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3636,7 +3670,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7dec6db1ac029d4a"
+   "id": "208c2129ab813ae2"
   },
   {
    "source_id": "nhk_economy",
@@ -5139,8 +5173,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -5154,7 +5188,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51819,41 +51853,6 @@
    "live_wire": false,
    "manual": false,
    "id": "734c013faa2b47d0"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan's October exports hit high, jump nearly 60% on AI demand",
-   "url": "https://focustaiwan.tw/business/202611090020",
-   "published_utc": "2026-11-09T11:26:52+00:00",
-   "title_original": "Taiwan's October exports hit high, jump nearly 60% on AI demand",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d78a86239a91c874"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Six opposition parties in the House of Councilors urge the prime minister to attend consumption tax reduction bill when it enters committee deliberation",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261109de72947",
-   "published_utc": "2026-11-09T11:23:26+00:00",
-   "title_original": "参院 野党6党 消費税減税法案“委員会審議入りは首相出席を”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc49093dab9e37aa"
   },
   {
    "source_id": "manual_ia",
