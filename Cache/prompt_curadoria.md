@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T14:22:43.905981+00:00
+Última coleta: 2026-12-03T14:40:46.954659+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          977
@@ -17,13 +17,14 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
+  - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
-  - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
   - [japan] Japan scales back gasoline subsidies
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation for a period of 3 months
   - [china] Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months
-  - [japan] Prime Minister Takaichi held the 18th Economic and Fiscal Council Meeting in 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T14:22:44+00:00",
+      "published_utc": "2026-12-03T14:40:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
