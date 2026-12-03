@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T17:22:44.442811+00:00",
- "collected_at_utc": "2026-12-03T17:22:44.442811+00:00",
+ "generated_at_utc": "2026-12-03T17:32:43.608467+00:00",
+ "collected_at_utc": "2026-12-03T17:32:43.608467+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 931,
+  "japan": 977,
+  "china": 932,
   "taiwan": 306,
   "korea": 785
  },
- "elapsed_s": 29.7,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T16:35:00+00:00"
+   "newest": "2026-12-03T17:26:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-03T17:19:11+00:00"
+   "newest": "2026-12-03T17:24:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T17:01:00+00:00"
+   "newest": "2026-12-03T17:19:11+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:23:05+00:00"
+   "newest": "2026-12-03T15:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:20:37+00:00"
+   "newest": "2026-12-03T13:59:21+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T15:32:17+00:00"
+   "newest": "2026-12-03T16:02:50+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T17:21:47+00:00"
+   "newest": "2026-12-03T17:32:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T10:26:22+00:00"
+   "newest": "2026-12-03T10:46:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmh5UUJHNTdMdGNFN3Q3X19HTWU2QVNXYm1zU3E2RS1oWmYwNVRLb3E3SWtwOENEdDJzS2JGQTFLdjhrOWZENVMtWTJNODA2UkdFWGNVTng1eWQ5OENubkxzUHQ5Mmtoa053VFE5WllEbUdYS0xwUVFXUWpOSlVWekNQaEtON1UwWGFiQzlXZGE3eU12YXRLZFJMcHVWdHRUMEh6dnFaLS1wa0ZMbV9lbXZuYjJUSk5sb3c?oc=5",
+   "published_utc": "2026-12-03T17:26:00+00:00",
+   "title_original": "China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1200a8ff7af6d86d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -690,6 +707,24 @@
    "live_wire": false,
    "manual": false,
    "id": "077d4ee97b927ae3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "800 billion yuan! Central Bank Announcement",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jQ3dUWDdrT0dsX3piN2dVcDlPcWIydFRsR0hwYmFZSEhnWmctWFgwUFFTNk90TTY5NWVKaGxkOHVIbTlJSXBVeTVIR1h2TFEycVFtVk85anVPY1kwWk1zSm5R?oc=5",
+   "published_utc": "2026-12-03T11:46:48+00:00",
+   "title_original": "8000亿元！央行公告",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d000de05ed42a727"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1056,7 +1091,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUFYUWszbXVhbzMxMDk4TzNpQ09ERVROeGIyVDR1TndiYS1nRE5YUDJuUndGZHcwRGR4bjU5THlLSFNkMEVMQ1c4enNmOXJTbmhORzE1YzhEdFp3blMwLWUzZDJnT3V1elZKX1EzdVZmblRjYUp1a3lfVmE5clRjS0NfeWZfUkJMVVptQjd3SkdkS3VDUzNhNlBDRVE4SzQtNWZHLTdtYm9TUDhyXzY2dkxWc2E?oc=5",
    "published_utc": "2026-12-03T09:52:09+00:00",
@@ -4146,24 +4181,6 @@
    "id": "ab13fb49c8b3674b"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjRtR254UXhZbVlpdmg2VWl6d1F4blhVU2VsTzI3NHdrU1FkM19ZWFFISm05azkxRTRUVmw1UVhYVmZtU0ZMQk5OX2lmd1UwU2dHM3Y0NGVwTk1iVU9pYnY4cGtwMEI0NmVnSFZGbWJxMnhxODBkWlB4LUtjbWhsUThnZVJnVU8tMkZJ?oc=5",
-   "published_utc": "2026-12-02T06:58:02+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ba4934d1499cb66c"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -4671,6 +4688,24 @@
    "live_wire": true,
    "manual": false,
    "id": "4565df8d85f8308e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
+   "published_utc": "2026-12-02T03:29:46+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "906466635386ceda"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6192,8 +6227,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6207,7 +6242,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12412,6 +12447,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c4c00835a49fa432"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "쿠키뉴스",
+   "title_en": "The Bank of Korea turns hawkish... Will interest rates be raised in succession in July and August?",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11a3FYcGxCTXR1Nm96ektRMXoxZW01SWRZZ1BEem1GZGhTeEVIVzVtSmd2bkh3b3AwNnNITE9FQk81NkdlQTBxYk5TMHFlQkN5Wm1MM1NWby0tOHpKQkpTRWpISQ?oc=5",
+   "published_utc": "2026-11-28T22:57:51+00:00",
+   "title_original": "매파로 돌변한 한은…7월·8월 연속 금리 인상 나설까",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff714d91aaa548c2"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -41160,23 +41212,6 @@
    "id": "0a2ea9f8e91d8924"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "쿠키뉴스",
-   "title_en": "The Bank of Korea turns hawkish... Will interest rates be raised in succession in July and August?",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11a3FYcGxCTXR1Nm96ektRMXoxZW01SWRZZ1BEem1GZGhTeEVIVzVtSmd2bkh3b3AwNnNITE9FQk81NkdlQTBxYk5TMHFlQkN5Wm1MM1NWby0tOHpKQkpTRWpISQ?oc=5",
-   "published_utc": "2026-11-15T10:09:19+00:00",
-   "title_original": "매파로 돌변한 한은…7월·8월 연속 금리 인상 나설까",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff714d91aaa548c2"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Fukuoka mayoral election vote counting and exit poll election information is here [Breaking news]",
@@ -51846,40 +51881,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7a5d684483cf47d3"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's October crude oil imports rise to highest level since March",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQzh4VnBTdUVqdmI5cnpOUTJlY1hZSHFTV29RYVpZZXVfRnRFclBrSG9xSjJReDRkS1hEUDhvNGtOMk81YmZ3blZYT0wwZGthaHhMdi1Hc3JDZFVEQXhuSGxmRDhFb0syQnhkNm9Vc1N5Wmw2dTk4RXE3LVNjaDRvRjVvNkZzZWVWNjBDN0pCWEg1SVdqQ1JqQUJYd1Fjc2FSUFJ4SEFWMFA0SkZYOXNKQU5BbUZ0VGlhVS1Pc1ZjMmY2MDh6dHN5RGRreXc?oc=5",
-   "published_utc": "2026-11-10T03:37:00+00:00",
-   "title_original": "China's October crude oil imports rise to highest level since March",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0307973d10710aa6"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 30-Year JGBs on November 10, 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261110.htm",
-   "published_utc": "2026-11-10T03:35:00+00:00",
-   "title_original": "Auction Result of 30-Year JGBs on November 10, 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a5a4f1c666db944"
   },
   {
    "source_id": "manual_ia",
