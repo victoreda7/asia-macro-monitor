@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T10:42:44.981555+00:00",
- "collected_at_utc": "2026-12-03T10:42:44.981555+00:00",
+ "generated_at_utc": "2026-12-03T10:52:43.456858+00:00",
+ "collected_at_utc": "2026-12-03T10:52:43.456858+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 980,
+  "japan": 979,
   "china": 930,
   "taiwan": 310,
-  "korea": 780
+  "korea": 781
  },
- "elapsed_s": 30.6,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T03:26:18+00:00"
+   "newest": "2026-12-03T07:55:22+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-03T10:30:40+00:00"
+   "newest": "2026-12-03T10:51:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:00:00+00:00"
+   "newest": "2026-12-01T06:31:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T08:49:32+00:00"
+   "newest": "2026-12-03T10:35:45+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T06:14:02+00:00"
+   "newest": "2026-12-03T10:45:45+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T09:19:37+00:00"
+   "newest": "2026-12-03T07:15:31+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-03T09:30:51+00:00"
+   "newest": "2026-12-03T10:48:12+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T07:00:48+00:00"
+   "newest": "2026-12-03T07:03:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-03T00:10:04+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails-5063758",
+   "published_utc": "2026-12-03T10:36:24+00:00",
+   "title_original": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cbc86c1d4d145c55"
+  },
   {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
@@ -378,23 +395,6 @@
    "live_wire": false,
    "manual": false,
    "id": "689996f145aaa9c7"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails-5063758",
-   "published_utc": "2026-12-03T10:18:35+00:00",
-   "title_original": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cbc86c1d4d145c55"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -10660,6 +10660,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "서울파이낸스",
+   "title_en": "As the base interest rate rises, bank deposit interest rates are also reduced... term deposits in the 4% per annum range one after another.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YRlR2RWFjY2VSVEN5Z1AwdnpENGo1Mm5uSWNwR1Vpazgzelo1UVlTWktlcTlOdmt4WGYyUHFWUjI4OWs0NXRvM1JPOExZRWxNWHgwTjM3al9UMWlCZUhrZVFYNjVRVEduTXc?oc=5",
+   "published_utc": "2026-11-30T00:10:19+00:00",
+   "title_original": "기준금리 오르자 은행 예금금리도 줄인상···연 4%대 정기예금 속속",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "824770d28c807d70"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "서울경제TV",
    "title_en": "In response to the Bank of Korea's base interest rate hike, commercial banks are reducing interest rates on deposits and savings.",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tcWR5ekxPNnlFaUd4bFZ6NWF3SnlDNzljOWpFM0lVdUVyQUZqVGRpSWNWZ1ZiQmlJLUtUTXk2dWVHWE90YVdlNkZ2bVZyRW11YmoxcXlfUHJtdnkycXRyODNFcGY?oc=5",
@@ -13137,7 +13154,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "新浪财经",
    "title_en": "The central bank takes action, and 794 billion yuan of overnight reverse repos are coming",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1RWMxYXBMLWZDNlotc3BkM3VaT0dEN1AzaFpzSUFTNW04NTZ6OVdfWmQwZmp6ODRYOGptVEg5SnhkMXVBd2RMQktvYlYweGdpbHljaVhGOXFuZmlBTUV2X3pCYm1ld25JeTFHMjdnV1pISjlfQ2tkMDc3M3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XMFBHMHU0NDc0SVNENDBaWkVQS2FSQm5ZTldFdHpyOWpJenlzT2tzc29DUHRkSVRFdHJhZUp0SzMxZmVNRGtfQ0NHY1huTXEtYXQxME9meldkT2Nya0pSUWpUY1NBR0xFU3ZPeG5n?oc=5",
    "published_utc": "2026-11-27T10:04:49+00:00",
    "title_original": "央行出手，7940亿元隔夜逆回购来了",
    "region": "china",
@@ -13149,7 +13166,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "df96d743d41531e1"
+   "id": "015db792edfc56b6"
   },
   {
    "source_id": "tradingview_live",
@@ -51856,23 +51873,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0fadab4754c9f3c2"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan member says rate hike should be done when possible (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsSTZ0M3hSZ0UtQnhVYll1ZXEwQjFob1NqbTVPYlJ0UVZ2dFRhUUpORmt4S040OVA5SnN3Szhfd19SNjJvYTBhdFFWaHcxWkNHTW05S3JnbzF2M3NNa0xmMWFPNWtaaWRCZnBHRkhBYzRLWVVHVkpaeG1meUxRNlU?oc=5",
-   "published_utc": "2026-11-10T00:16:01+00:00",
-   "title_original": "日銀委員、利上げ「できるときに実施を」（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddefbbeb3daee07d"
   },
   {
    "source_id": "manual_ia",

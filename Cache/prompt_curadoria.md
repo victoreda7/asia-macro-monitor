@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T10:42:44.981555+00:00
+Última coleta: 2026-12-03T10:52:43.456858+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
+  🇯🇵 Japão          979
   🇨🇳 China          930
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  780
+  🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
   - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
-  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] China's service sector growth accelerates, but employment falls, private PMI shows
   - [taiwan] Taoyuan airport passenger traffic expected to hit 50 million in December
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T10:42:45+00:00",
+      "published_utc": "2026-12-03T10:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
