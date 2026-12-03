@@ -7,18 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T07:12:43.082778+00:00
+Última coleta: 2026-12-03T07:22:41.608020+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
-  🇨🇳 China          926
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  764
+  🇨🇳 China          924
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  767
 
 ## O que já está no feed (não repita)
 
-  - [taiwan] MediaTek-Denso car chip project stalls as Toyota holds back
+  - [korea] Hyundai Motor Company Stock 12‑Month Price Target Cut to KRW 478,166.67, Implies 75% Upside
+  - [japan] NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside
+  - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
+  - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com
   - [japan] Japan’s Rapidus delays production start for some cutting-edge chips
+  - [korea] South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk
+  - [taiwan] MediaTek-Denso car chip project stalls as Toyota holds back
+  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
@@ -44,7 +50,6 @@ Total: 3000 manchetes
   - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
   - [china] China Forms Specialty Chemicals Giant to Bolster Supply Chains
   - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
-  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
   - [japan] Yen Treads Water as Markets Eye Possible Katayama-Bessent Call — Market Talk
   - [japan] Auction Result of 10-Year JGBs on December 3, 2026
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
   - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
   - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
-  - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
-  - [japan] Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News
-  - [japan] Katayama, Bessent may meet amid weakening yen
-  - [china] China's yuan firms after premier signals confidence on growth
-  - [japan] Japan services PMI hits six-month low in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T07:12:43+00:00",
+      "published_utc": "2026-12-03T07:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
