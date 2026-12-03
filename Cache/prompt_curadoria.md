@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T09:52:54.212556+00:00
+Última coleta: 2026-12-03T10:02:44.453850+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
-  🇨🇳 China          926
+  🇯🇵 Japão          989
+  🇨🇳 China          927
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  775
 
 ## O que já está no feed (não repita)
 
+  - [china] China's service sector growth accelerates, but employment falls, private PMI shows
   - [japan] Informants questioned at House of Councilors special committee Opinions on support payments based on income an
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea must look beyond chips to shape AI era
   - [china] China Services PMI rises to 51.4 in November, beating market expectations
   - [japan] Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate
-  - [japan] Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T09:52:54+00:00",
+      "published_utc": "2026-12-03T10:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
