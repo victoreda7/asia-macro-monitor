@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T00:52:47.397945+00:00
+Última coleta: 2026-12-03T01:02:46.945221+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          937
-  🇹🇼 Taiwan         324
-  🇰🇷 Coreia do Sul  759
+  🇯🇵 Japão          982
+  🇨🇳 China          935
+  🇹🇼 Taiwan         323
+  🇰🇷 Coreia do Sul  760
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s inflation mindset
+  - [japan] Inflation is latest buzzkill for Japan's year-end party season
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
+  - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Japan's services expansion slows to six-month low in November, PMI shows
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
   - [japan] 160 yen level again! The weak yen is putting an end to the Takaichi administration. Shift to aggressive fiscal
   - [china] QSR: Growth targets remain intact as franchising, China expansion, and brand execution drive the next phase
-  - [japan] Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus
-  - [taiwan] Buffett's TSMC puzzle: out of the stock, not out of Arizona
-  - [korea] South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T00:52:47+00:00",
+      "published_utc": "2026-12-03T01:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

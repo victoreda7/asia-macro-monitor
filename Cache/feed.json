@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T00:52:47.397945+00:00",
- "collected_at_utc": "2026-12-03T00:52:47.397945+00:00",
+ "generated_at_utc": "2026-12-03T01:02:46.945221+00:00",
+ "collected_at_utc": "2026-12-03T01:02:46.945221+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 980,
-  "china": 937,
-  "taiwan": 324,
-  "korea": 759
+  "japan": 982,
+  "china": 935,
+  "taiwan": 323,
+  "korea": 760
  },
- "elapsed_s": 32.3,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T23:00:12+00:00"
+   "newest": "2026-12-03T00:00:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T00:48:07+00:00"
+   "newest": "2026-12-03T00:54:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T00:06:57+00:00"
+   "newest": "2026-12-03T00:48:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T11:38:28+00:00"
+   "newest": "2026-12-02T22:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:14:27+00:00"
+   "newest": "2026-12-02T14:32:17+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T06:19:03+09:00"
+   "newest": "2026-12-03T09:59:36+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T00:50:13+00:00"
+   "newest": "2026-12-03T01:01:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:16:29+00:00"
+   "newest": "2026-12-03T00:44:35+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-03T09:30:00+09:00"
+   "newest": "2026-12-03T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T06:24:56+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Business Line",
+   "title_en": "Japan’s inflation mindset",
+   "url": "https://www.tradingview.com/news/moodys:1a5c8d63d1949:0-japan-s-inflation-mindset/",
+   "published_utc": "2026-12-03T01:01:52+00:00",
+   "title_original": "Japan’s inflation mindset",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b8226764749374ea"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Inflation is latest buzzkill for Japan's year-end party season",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B08M:0-inflation-is-latest-buzzkill-for-japan-s-year-end-party-season/",
+   "published_utc": "2026-12-03T01:00:00+00:00",
+   "title_original": "Inflation is latest buzzkill for Japan's year-end party season",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "61daf6e366ade925"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -360,6 +394,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0c86b49c10b91151"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and increase rate in 5 years",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQU9uWHpXSXpYeUY4RnpvQ2pTbGtsc0pCWGxQWXQ5cTRlQkVfS2JJRGVmdXJHUi1xR1ZZSEtVdkxYaUVPMzVhLTNrS0NDbG9KUE5XNjNoLWZ6STdKRW9hS0tYVVg5NXMyclhxc3BZRVlyZWlfMW5PVnJQQmVEajA?oc=5",
+   "published_utc": "2026-12-03T00:44:35+00:00",
+   "title_original": "過去最大100兆円規模の27年予算案可決 5年ぶり純増・増加率最高＝韓国",
+   "region": "korea",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf1a0595f2afeb9f"
   },
   {
    "source_id": "korea_herald_biz",
@@ -2541,6 +2593,23 @@
    "live_wire": false,
    "manual": false,
    "id": "31d7b09aa81d09ba"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Dollar gains on Fed expectations, yen eyed for intervention",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
+   "published_utc": "2026-12-02T02:34:00+00:00",
+   "title_original": "Dollar gains on Fed expectations, yen eyed for intervention",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0c6f6a8aec45b31d"
   },
   {
    "source_id": "gn_kr_mk",
@@ -13709,6 +13778,24 @@
    "id": "c9125109dd33b684"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "KBS 뉴스",
+   "title_en": "The Bank of Korea raises the base interest rate to 3.25% per annum... Growth rate expected to be 4.1% next year",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FZV8tN3ZGeDdORFZlRXNRYk1YQkZLNmZpQUt1ZHBRX0hqWlVidkhJalZHSGhEbmF6R0dxbFlYRm92djVoUDVZX1M4d1U2cVNDZGt1bHFrME5nQlk?oc=5",
+   "published_utc": "2026-11-26T10:03:00+00:00",
+   "title_original": "한은, 기준금리 연 3.25%로 올려…내년 성장률 4.1% 전망",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7bd15adac2df2834"
+  },
+  {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
    "title_en": "Could EU delisting of Chinese firm pave way for wider sanctions relief?",
@@ -14468,6 +14555,23 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increase: It has risen to 3.25%. How much will my loan interest rate rise?",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VNDM1Uk55VnE4RXZOeTFzSDZvREoyd284TEdDRFhTRDF3cVh6Y3VFWllEYUZQV3d0X0d2U1BIX1YzRTFGc05ucUNMX2xWblQ3WVE?oc=5",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "기준금리 인상 : 3.25%로 올랐어요, 내 대출 이자는 얼마나 오를까요",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b22563cd238303e"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -15143,24 +15247,6 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "KBS 뉴스",
-   "title_en": "The Bank of Korea raises the base interest rate to 3.25% per annum... Growth rate expected to be 4.1% next year",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wT08zREVoVS0zRFdOb1BXZ3NaakNsemRGd3JkdEg1c1lic2lEd0lQeGlMZVRlODhTMFV3WXcybjN5RU1fazJRRkxVOE0wcnY5bTFPUzhQZjlNbUk?oc=5",
-   "published_utc": "2026-11-26T05:16:00+00:00",
-   "title_original": "한은, 기준금리 연 3.25%로 올려…내년 성장률 4.1% 전망",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8cc83d14d986a64b"
-  },
-  {
-   "source_id": "gn_kr_bok",
    "source_name": "한겨레",
    "title_en": "The Bank of Korea raises the base interest rate by 0.25%p... 3.25% per annum in 2 years",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kaWJkTjM5bmJlYUh1RFVHbWdhSTdLOVRLY2oxTDZhNFE0QTJMTzlLV0VoSGVpRmg3NVZoYUR2dWVra0VIdnEtakJTUFR1N0IwbzBETlBNNXRMMTlRYUlmUFcyb2xsVGJXMWhjbWVDM09tZw?oc=5",
@@ -15332,24 +15418,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e4b7294dd046e9d1"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Shin Hyun-song, Governor of the Bank of Korea, press conference on monetary policy direction",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUENWWF95Z2pvamtVcVVvLVJpWG5Lemh6N3FCWE9iMFlhZlRFLW9LbzhzaUMtbmtSTFVUSy05eGROM0FYQjZxUWVWNzZWemFuallzMDFkUEFXTkZnZTNPS9IBYEFVX3lxTE1TUENWWF95Z2pvamtVcVVvLVJpWG5Lemh6N3FCWE9iMFlhZlRFLW9LbzhzaUMtbmtSTFVUSy05eGROM0FYQjZxUWVWNzZWemFuallzMDFkUEFXTkZnZTNPSw?oc=5",
-   "published_utc": "2026-11-26T04:21:44+00:00",
-   "title_original": "신현송 한국은행 총재, 통화정책방향 기자간담회",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2cdf42fa446f6044"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51796,74 +51864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "24bc87a952f2543b"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Mitsui O.S.K Q2 profit flat as higher shipping rates, weak yen boost revenue",
-   "url": "https://www.investing.com/news/earnings/mitsui-osk-q2-profit-flat-as-higher-shipping-rates-weak-yen-boost-revenue-5010430",
-   "published_utc": "2026-11-09T03:36:42+00:00",
-   "title_original": "Mitsui O.S.K Q2 profit flat as higher shipping rates, weak yen boost revenue",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a6237ad813d6cc15"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Malaysia-Taiwan fraying ties threaten future chip investments",
-   "url": "https://asia.nikkei.com/politics/international-relations/malaysia-taiwan-fraying-ties-threaten-future-chip-investments",
-   "published_utc": "2026-11-09T03:22:42.082291+00:00",
-   "title_original": "Malaysia-Taiwan fraying ties threaten future chip investments",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3f708cc6730598f2"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "High-rise residential fire kills 14 in China's northern city of Taiyuan",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTVrbGRoRzEzTE1mN0o3Ni05R3BCWGNXR29DcHpEbjFhaVdwQVBLMHEyeTZYVXptOGRpODByM0FSZkp5Rm8yWkhwSWpOaVJSdkRIS04tMER5NGg5NWxCd3FLb1JNb3I2M3RCYzdHYUxuZjBiZXNaZGt5N0Z1YlJobTZ3TFd6SzlNTG9Ydkt2Q2tmeHR0bkl6WkRVcw?oc=5",
-   "published_utc": "2026-11-09T03:18:00+00:00",
-   "title_original": "High-rise residential fire kills 14 in China's northern city of Taiyuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ca976e607be580b2"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Building fire kills 14 in China's northern city of Taiyuan",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTVrbGRoRzEzTE1mN0o3Ni05R3BCWGNXR29DcHpEbjFhaVdwQVBLMHEyeTZYVXptOGRpODByM0FSZkp5Rm8yWkhwSWpOaVJSdkRIS04tMER5NGg5NWxCd3FLb1JNb3I2M3RCYzdHYUxuZjBiZXNaZGt5N0Z1YlJobTZ3TFd6SzlNTG9Ydkt2Q2tmeHR0bkl6WkRVcw?oc=5",
-   "published_utc": "2026-11-09T03:18:00+00:00",
-   "title_original": "Building fire kills 14 in China's northern city of Taiyuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d35f3478de9cbc6b"
   },
   {
    "source_id": "manual_ia",
