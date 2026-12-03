@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T15:23:08.966981+00:00
+Última coleta: 2026-12-03T15:32:54.762225+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
+  🇯🇵 Japão          979
   🇨🇳 China          934
-  🇹🇼 Taiwan         307
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
+  - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
+  - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
   - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
   - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
-  - [japan] Finance Minister Katayama and Treasury Secretary Bessent meet online
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
-  - [japan] Cool Japan Mechanism in the red to be abolished
-  - [korea] Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T15:23:09+00:00",
+      "published_utc": "2026-12-03T15:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
