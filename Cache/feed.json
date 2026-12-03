@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T03:12:43.470077+00:00",
- "collected_at_utc": "2026-12-03T03:12:43.470077+00:00",
+ "generated_at_utc": "2026-12-03T03:22:43.629907+00:00",
+ "collected_at_utc": "2026-12-03T03:22:43.629907+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 990,
-  "china": 930,
-  "taiwan": 319,
-  "korea": 761
+  "japan": 991,
+  "china": 929,
+  "taiwan": 318,
+  "korea": 762
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T02:48:18+00:00"
+   "newest": "2026-12-03T03:01:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:50:45+00:00"
+   "newest": "2026-12-02T21:34:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T01:28:15+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-03T12:05:48+09:00"
+   "newest": "2026-12-03T12:12:42+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:00:12+00:00"
+   "newest": "2026-12-02T13:12:36+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T03:12:07+00:00"
+   "newest": "2026-12-03T03:21:27+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:26:00+00:00"
+   "newest": "2026-12-03T03:06:17+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T21:00:10+00:00"
+   "newest": "2026-12-02T04:36:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Hyundai Motor opens US$2 billion electric vehicle factory in South Korea",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E03C:0/",
+   "published_utc": "2026-12-03T03:13:08+00:00",
+   "title_original": "Hyundai Motor inaugura fábrica de veículos elétricos de US$ 2 bilhões na Coreia do Sul",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "b683ba7f5b656b5c"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki Broadcasting)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kdEJ3TU9hX2hUSHlBWUswczdkSEl3QVlvUlpUc2d3dW5NdWtJdzQ0NXFKN09zVm5xalI5cVBscjRaNzBUVUVzQi1GRDBYOEpaSTU1Y1VJVUctSGpETUY1d2R0RWMtOUxEd0EtSkl5WTI4ZUNjcUpiQ1c0eTdDUFU?oc=5",
+   "published_utc": "2026-12-03T03:06:17+00:00",
+   "title_original": "【景気判断】41か月連続で「緩やかに回復」日銀長崎支店（NBC長崎放送）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c548065ab9fa0495"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -4331,8 +4366,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -4346,7 +4381,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51819,40 +51854,6 @@
    "live_wire": false,
    "manual": false,
    "id": "725de47a7ef344ec"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Consumer prices in October 2026 increased by 0.7% year-on-year",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UWDV2cXVOVHhaRFdrUzcxSEZXdU00WUgycl9QOEZuMjFRZHFUSjJBU3FRTDdQSGdZYllMeHdHMU05V1E2UXhxRGg5R2oxVVNDZUJtUXZpOE8yQkR0ZndvRXVSclRfSlhELWpDbnVmRXB1aEYw?oc=5",
-   "published_utc": "2026-11-09T08:00:00+00:00",
-   "title_original": "2026年10月份居民消费价格同比上涨0.7%",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6ebef108a44170b"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "UKSC highlights three UK semiconductor strengths for Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmVPdHV2bF9RaVNxXy1aWS1HUjJCNHZGS1B0TEpsRGJNczBOVWNNa3RPRlExVVpIenpMenhEUnB3RWxLSTlBZlh3SjN3R0RrRkJRODlRZnFMc1FCV0I3ZDF6bDZJOEV1YnhrU0VqV1hrbHprMkxzWTQ5eWZTRjN0dWVzZjQ4Tk5QM0ZOaF9HcTl3cTQ?oc=5",
-   "published_utc": "2026-11-09T08:00:00+00:00",
-   "title_original": "UKSC highlights three UK semiconductor strengths for Taiwan",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "799bb9b5e260d7a1"
   },
   {
    "source_id": "manual_ia",

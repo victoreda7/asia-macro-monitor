@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T03:12:43.470077+00:00
+Última coleta: 2026-12-03T03:22:43.629907+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
-  🇨🇳 China          930
-  🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  761
+  🇯🇵 Japão          991
+  🇨🇳 China          929
+  🇹🇼 Taiwan         318
+  🇰🇷 Coreia do Sul  762
 
 ## O que já está no feed (não repita)
 
+  - [korea] Hyundai Motor opens US$2 billion electric vehicle factory in South Korea
+  - [japan] [Economic judgment] “Moderate recovery” for 41 consecutive months, Bank of Japan Nagasaki Branch (NBC Nagasaki
   - [japan] Stock prices rise Buy orders for a wide range of stocks against the backdrop of a weak yen
   - [china] China's yuan firms after premier signals confidence on growth
   - [japan] Katayama, Bessent may meet amid weakening yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
   - [korea] [Beyond the Rainbow Gate] Recent news on the base interest rate, which rose three times in the second half of 
   - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
-  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
-  - [japan] Sources of Changes in Current Account Balances (Projections for Dec.)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T03:12:43+00:00",
+      "published_utc": "2026-12-03T03:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
