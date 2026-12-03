@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T07:52:49.590065+00:00
+Última coleta: 2026-12-03T08:04:50.403672+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
+  🇯🇵 Japão          995
   🇨🇳 China          924
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  770
+  🇰🇷 Coreia do Sul  772
 
 ## O que já está no feed (não repita)
 
+  - [japan] Sendai City Council December regular meeting opens to submit supplementary budget bill that includes costs to 
+  - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [japan] Fed Signals Key For Direction of Yen — Market Talk
   - [korea] S. Korean won hits 26-month high against US dollar
   - [japan] Huang Faces Senate and USD/JPY Nears Intervention Territory
@@ -31,7 +33,6 @@ Total: 3000 manchetes
   - [taiwan] MediaTek-Denso car chip project stalls as Toyota holds back
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] Gangwon State Secures Record 11.373 Trillion Won for 2027 Budget
-  - [japan] House of Councilors Liberal Democratic Party, National Relations Committee Chairman, consumption tax reduction
   - [china] China Central Bank Warns Against AI-Related Financial Risks
   - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
   - [korea] Korea must look beyond chips to shape AI era
@@ -48,6 +49,7 @@ Total: 3000 manchetes
   - [korea] Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year
   - [china] China Tightens Oversight of AI Short Drama Boom
   - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
+  - [china] China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs
   - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
   - [china] Jensen Huang Wants China Hooked on Nvidia Chips, but Tom Cotton Says It's 'Not a Credible Argument'
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD
   - [japan] Japan mulls 300 bil. yen for rare earth development off remote island
   - [china] China Forms Specialty Chemicals Giant to Bolster Supply Chains
-  - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
-  - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T07:52:49+00:00",
+      "published_utc": "2026-12-03T08:04:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
