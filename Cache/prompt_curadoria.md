@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T04:32:43.390841+00:00
+Última coleta: 2026-12-03T04:42:42.737317+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          929
+  🇯🇵 Japão          995
+  🇨🇳 China          927
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  761
+  🇰🇷 Coreia do Sul  762
 
 ## O que já está no feed (não repita)
 
+  - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
+  - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
   - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
+  - [japan] BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island
   - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due
   - [japan] Six opposition parties in the House of Councilors: Consumption tax reduction and fixed number reduction: “Para
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s inflation mindset
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
   - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
-  - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
-  - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
-  - [japan] Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T04:32:43+00:00",
+      "published_utc": "2026-12-03T04:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

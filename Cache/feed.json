@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T04:32:43.390841+00:00",
- "collected_at_utc": "2026-12-03T04:32:43.390841+00:00",
+ "generated_at_utc": "2026-12-03T04:42:42.737317+00:00",
+ "collected_at_utc": "2026-12-03T04:42:42.737317+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 994,
-  "china": 929,
+  "japan": 995,
+  "china": 927,
   "taiwan": 316,
-  "korea": 761
+  "korea": 762
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T04:29:28+00:00"
+   "newest": "2026-12-03T04:34:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:50:45+00:00"
+   "newest": "2026-12-02T21:34:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T02:20:34+00:00"
+   "newest": "2026-12-03T01:59:19+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T04:11:11+00:00"
+   "newest": "2026-12-03T04:39:53+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T04:18:05+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-03T04:31:45+00:00"
+   "newest": "2026-12-03T01:50:24+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:44:00+00:00"
+   "newest": "2026-12-03T02:22:00+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T04:21:51+00:00"
+   "newest": "2026-12-03T04:39:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T04:36:48+00:00"
+   "newest": "2026-12-02T21:00:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:28:01+00:00"
+   "newest": "2026-12-03T03:12:46+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T03:03:46+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Imported car sales jump 12.5 pct in Nov. on strong EV demand",
+   "url": "https://www.koreaherald.com/article/10958150",
+   "published_utc": "2026-12-03T04:39:53+00:00",
+   "title_original": "Imported car sales jump 12.5 pct in Nov. on strong EV demand",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d4a60a5a18d3a689"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+   "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
+   "published_utc": "2026-12-03T04:34:23+00:00",
+   "title_original": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "820ab12bd128a964"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "币界网",
@@ -361,6 +396,23 @@
    "live_wire": false,
    "manual": false,
    "id": "91cdc6b9eec18a01"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPV1ZrcFVFb0JLdXYzb2VRQ0V6N1RWNkJlWUpwbzN4NjNPT0xVWC04Tm1ibmF2SkJMVzV2Z1lGdWd3a2k1dHRiY2V0QWlfYkJHTzZjZ3NLTW1LQQ?oc=5",
+   "published_utc": "2026-12-03T04:18:05+00:00",
+   "title_original": "BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5f934cc7d3aabc4"
   },
   {
    "source_id": "investing_econ",
@@ -3075,10 +3127,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3089,7 +3141,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "208c2129ab813ae2"
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -51804,57 +51856,6 @@
    "live_wire": false,
    "manual": false,
    "id": "826b04b6b5794c07"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "China extends sanctions suspension on US-linked units of S.Korea's Hanwha Ocean by 2 months",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFVYbkFaNVZvaS1sSWd5YXQxYnhlWW05bEZkUjhxQ1NpeXQtQl96UVV5c0JLYUhqWHlzZU52MDFDcVBNZTk4LU5qSUdxMld5YnIwb2ZpamxmSU9sc3FuTkN6UER3ZWhsc0Z1dld1NEoxLXcwVUVpaWh5QTZvcEFpS2txMXdZSmFuclFaS19paE41ekJPYzdXWEdaazBpTFZmaG1pWFVjeGJiODU5eXRIcGVsSVc3X3JyOG0zZFUtSHpfcXBDV2tXT3VCSQ?oc=5",
-   "published_utc": "2026-11-09T08:21:44+00:00",
-   "title_original": "China extends sanctions suspension on US-linked units of S.Korea's Hanwha Ocean by 2 months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "74efd84888faf74c"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua News | China extends suspension of 24 pct additional tariff on U.S. goods for two months",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83VWNPc0QxMXVUZ3A1OUFieWl0ZDlSbXhHOWZfb2NFTE9lQ3BjT2R4YnBJYVc3M1Y0QkQ1U2VZdXpmekVtY21NelVKbmxUTTIxZjUyZkJmcjBfWHpJbllsZzNna0s2N1VXTk1yRXNXZlM4bWJ5cHRqcDVxbjU?oc=5",
-   "published_utc": "2026-11-09T08:15:33+00:00",
-   "title_original": "Xinhua News | China extends suspension of 24 pct additional tariff on U.S. goods for two months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "37ca30186f030659"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "September economic trend index increased by 0.7 points from the previous month, the first increase in 2 months",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261109de73001",
-   "published_utc": "2026-11-09T08:13:00+00:00",
-   "title_original": "9月景気動向指数 前月比0.7ポイント上昇 2か月ぶり上昇",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2124c518b96560ff"
   },
   {
    "source_id": "manual_ia",
