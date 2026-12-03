@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T10:23:11.639584+00:00
+Última coleta: 2026-12-03T10:32:46.027358+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          987
-  🇨🇳 China          928
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  776
+  🇯🇵 Japão          983
+  🇨🇳 China          929
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  778
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea Budgets 1.4 Trillion Won for Strategic Export Fund, but Law Stalls
+  - [korea] Export Access for K-Home Appliances and Cosmetics in Ecuador Expands
+  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
+  - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] China's service sector growth accelerates, but employment falls, private PMI shows
+  - [taiwan] Taoyuan airport passenger traffic expected to hit 50 million in December
   - [japan] Informants questioned at House of Councilors special committee Opinions on support payments based on income an
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation on December 4
-  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month
   - [japan] Japanese Yen Could Strengthen Against Dollar After Fed Rate Decision — Market Talk
   - [china] China Southern Power Grid Energy Storage's Subsidiary To Invest In Pumped-Storage Power Station
@@ -31,6 +35,7 @@ Total: 3000 manchetes
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] MAC questions Beijing's motives behind Taitung fruit import measures
+  - [korea] South Korea's Record Budget Brings Local Funding Gains, but Airport Plans Stall
   - [taiwan] Ruentex Development: Attributable profit reached TWD 13.995bn alongside a residential pipeline above NT$150bn
   - [korea] 30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year
   - [china] BeOne Medicines Likely Shielded From Trade Tensions With China — Market Talk
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com
   - [japan] Japan’s Rapidus delays production start for some cutting-edge chips
   - [korea] South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk
-  - [taiwan] MediaTek-Denso car chip project stalls as Toyota holds back
-  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
-  - [korea] Gangwon State Secures Record 11.373 Trillion Won for 2027 Budget
-  - [china] China Central Bank Warns Against AI-Related Financial Risks
-  - [korea] Kospi Rises for Sixth Straight Session; Defense, Chip Stocks Advance
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T10:23:11+00:00",
+      "published_utc": "2026-12-03T10:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
