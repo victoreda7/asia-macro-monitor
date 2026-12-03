@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T01:22:43.306580+00:00
+Última coleta: 2026-12-03T01:32:43.513104+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          933
-  🇹🇼 Taiwan         323
+  🇯🇵 Japão          985
+  🇨🇳 China          932
+  🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  761
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7052 THURS VS 6.7079
+  - [japan] Announcement of 5-year JGBs to Be Issued in December 2026
+  - [japan] Japan MOF To Auction Y2.5T Of 5-Year Govt Bonds Dec 10
+  - [korea] Kospi, Nikkei rise; Asian markets edge higher even as chip sell-off weighs on AI stocks
   - [japan] Inflation is latest buzzkill for Japan’s year-end party season
   - [korea] South Korea approves record budget increase for next year
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
+  - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
   - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
@@ -40,7 +45,6 @@ Total: 3000 manchetes
   - [china] Nissan Chemical to make materials in China for local chip production
   - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
   - [japan] Bank of Japan likely to raise interest rate further to 1.5%
-  - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
   - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting
   - [japan] "Prices in France are high" In my home country "about 870 yen" → less than half the price in Japan What surpri
   - [taiwan] Inflation employment data supports European stocks to close higher | Securities
-  - [china] China's Crude Imports Return to Prewar Levels in November, Data Shows
-  - [japan] Takaichi's tax cut push crowds out plans for more defense spending
-  - [japan] Yen falls past 161 to dollar as strong US economy bolsters greenback-buying
-  - [japan] SBI VC Trade plans Bitcoin-backed yen loans for 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T01:22:43+00:00",
+      "published_utc": "2026-12-03T01:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
