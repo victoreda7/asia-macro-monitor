@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T02:52:41.603262+00:00",
- "collected_at_utc": "2026-12-03T02:52:41.603262+00:00",
+ "generated_at_utc": "2026-12-03T03:02:56.929935+00:00",
+ "collected_at_utc": "2026-12-03T03:02:56.929935+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 989,
-  "china": 932,
-  "taiwan": 320,
+  "china": 933,
+  "taiwan": 319,
   "korea": 759
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 42.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-03T02:43:31+00:00"
+   "newest": "2026-12-03T02:48:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:50:45+00:00"
+   "newest": "2026-12-02T21:34:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T01:28:15+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": "",
    "newest": "2026-12-03T01:50:24+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T02:40:50+00:00"
+   "newest": "2026-12-03T03:01:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-03T11:30:00+09:00"
+   "newest": "2026-12-03T12:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:10:04+00:00"
+   "newest": "2026-12-01T11:30:48+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan firms after premier signals confidence on growth",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E06B:0-china-s-yuan-firms-after-premier-signals-confidence-on-growth/",
+   "published_utc": "2026-12-03T02:48:00+00:00",
+   "title_original": "China's yuan firms after premier signals confidence on growth",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "adfa39e4ea8591a7"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -360,6 +377,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f6be803ae96df47d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N452024:0-october-shipments-of-foreign-branded-phones-in-china-rise-25-y-y-caict-data-shows/",
+   "published_utc": "2026-12-03T02:42:46+00:00",
+   "title_original": "October shipments of foreign-branded phones in China rise 25% y/y, CAICT data shows",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "36605a056cff4e0c"
   },
   {
    "source_id": "investing_econ",
@@ -12946,6 +12980,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "시사캐스트",
+   "title_en": "[Economic Issue] Bank of Korea raises base interest rate by 0.25%... Increased to 3.25%",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSWElSRDJHLWhIX0xPWW9zNXh2dFJuaGdpa2pyMUloMzVCMWs0bUU3OGJSNHNCR2RDUXhCNWc1V1hUVTJoOC1wbWQ3cHhvbThlYlJJTFVNM21HOUhpdngxSkplMHIyYmQ2?oc=5",
+   "published_utc": "2026-11-27T00:27:02+00:00",
+   "title_original": "[경제 이슈] 한국은행, 기준금리 0.25% 인상…3.25%로 상향 조정",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a136b3213239af4b"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "마켓인",
    "title_en": "“The Bank of Korea raises the base interest rate by 3.25%… the pace of further actions is expected to be adjusted” - Heungkuk News",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9US1Q3UnNHeE1aUEFrbEQyWkVoQnY5RXhielJuX1Bjd2tmWUdpOWVHaTE4RXhLcEFJQUdCa2kwZUhqd2lhR0txT2Q2bXU2aWhNd3VvUzhlVVB1N2N5YnRQWEV6YmpnMWlLRTFfQU5XSGVHOFk?oc=5",
@@ -14503,6 +14554,25 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "서울경제TV",
+   "title_en": "Bank of Korea raises base interest rate to 3.25%... Growth forecast for next year: 4.1%",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2QlR4b29QYmFlQmdkeGhOVEhLTWZTRkw1MkFRbzVjYmpVT3VLTGRTT0RjdENuMEdTZ2p4RHZCR2VvT2tuS1RJTzhzbnRlNk1mckxoQlNKb0E5TF9WRXMtQTZVWjQ?oc=5",
+   "published_utc": "2026-11-26T09:39:48+00:00",
+   "title_original": "한은, 기준금리 3.25%로 인상…내년 성장률 전망 4.1%",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "acbd8a03c50863e8"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "더나은미래",
    "title_en": "[Better Future Economic Briefing] Bank of Korea base interest rate hike of 0.25% point, third time this year... ‘Shutdown’ three months after reopening of Homeplus, business suspended from the 27th",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LZFNWWW14NTJobXpONFVCaThRck5qY3dKQzV3d19iNU1wRHdoYnh5R2lBOTJpanJ6S1FyU2FyWlFuVzZ3ZENuUFpXdVdaRFFrV1E?oc=5",
@@ -15245,25 +15315,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4f67f2abcf7f46c5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "매일경제 마켓",
-   "title_en": "[Issue & People] Bank of Korea raises base interest rate to 3.25%... Next year’s growth forecast has been significantly raised to 4.1%.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wRHcyX3pzSDQ0aFYxMVFDVWwyXzN4R2cxZk9ZQkxDb1RqUWhESUhNRTFpT09fYWs1V1ZBUHNoemljS2hiWVByX0NnX1NVejQzTnc?oc=5",
-   "published_utc": "2026-11-26T07:41:17+00:00",
-   "title_original": "[이슈앤피플] 한국은행, 기준금리 3.25%로 인상…내년 성장률 전망 4.1%로 대폭 상향",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "33e25ab604ebb955"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51805,57 +51856,6 @@
    "live_wire": false,
    "manual": false,
    "id": "200d4471632f6986"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, SK Hynix race to secure EUV tools as ASML warns of shortages",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQmVZa18zdjFCR0ZPZjVUUXhDTVhERXY0NDNSYmNZam5vOUpkSk9mTU9ob1VYU1N4MGdoUWJTRC1TUmktUXc0WndIdTVKZFR0bU43SXR0TThMYW5QYUZQRUp2UnA5QkpmTmRoTFVHTUp6dFV6TzdKYXVub2VfNkNMOWlFODBhTHZmWGx3UXNwcw?oc=5",
-   "published_utc": "2026-11-09T07:50:29+00:00",
-   "title_original": "Samsung, SK Hynix race to secure EUV tools as ASML warns of shortages",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "059ddd39a992479a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "China inflation misses estimates as food prices extend decline",
-   "url": "https://www.tradingview.com/news/seekingalpha:017042be7094b:0-china-inflation-misses-estimates-as-food-prices-extend-decline/",
-   "published_utc": "2026-11-09T07:37:20+00:00",
-   "title_original": "China inflation misses estimates as food prices extend decline",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c10aff335e1a607a"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Exclusive: Gallium oxide prepares to tackle power semiconductor market with 6-inch mass production and 8-inch breakthroughs",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakdDaUJxMWNQUXFabVpCcEhMbDdqOENsNjIyMVRyOGFtWE9UREQ0R2ItTmx4ZlZXcU55S05pa2oxdTRiWXFCbXU0SWo2QXhJOHZsaV9aamc3YUpNZzhYSHlQRkczd2t1NGZ2Y2pkMjJaWUxCVWczSHhFLVI3alFTMkswNVBxeW5WLUZVZ0VFSldxdkNHT2JxYlpicGRQSFZHcWhKRk56R0xMa0lWeHc?oc=5",
-   "published_utc": "2026-11-09T07:23:20+00:00",
-   "title_original": "Exclusive: Gallium oxide prepares to tackle power semiconductor market with 6-inch mass production and 8-inch breakthroughs",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34ee7755d79028fb"
   },
   {
    "source_id": "manual_ia",
