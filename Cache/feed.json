@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T01:52:44.841520+00:00",
- "collected_at_utc": "2026-12-03T01:52:44.841520+00:00",
+ "generated_at_utc": "2026-12-03T02:03:17.408605+00:00",
+ "collected_at_utc": "2026-12-03T02:03:17.408605+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 986,
-  "china": 934,
+  "japan": 988,
+  "china": 933,
   "taiwan": 321,
-  "korea": 759
+  "korea": 758
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 56.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:25:00+00:00"
+   "newest": "2026-12-03T00:19:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 166,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-03T01:31:13+00:00"
+   "newest": "2026-12-03T01:48:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-03T01:18:55+00:00"
+   "newest": "2026-12-03T01:48:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T13:50:45+00:00"
+   "newest": "2026-12-02T21:34:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-02T14:14:27+00:00"
+   "newest": "2026-12-03T01:59:19+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T00:44:16+00:00"
+   "newest": "2026-12-03T01:51:57+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T06:31:00+00:00"
+   "newest": "2026-12-03T01:28:15+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-03T01:48:01+00:00"
+   "newest": "2026-12-03T01:50:24+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T01:50:00+00:00"
+   "newest": "2026-12-03T02:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-03T10:30:00+09:00"
+   "newest": "2026-12-03T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:55:56+00:00"
+   "newest": "2026-12-03T01:28:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-01T11:30:48+00:00"
+   "newest": "2026-12-02T06:24:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AASTOCKS",
+   "title_en": "US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation",
+   "url": "https://www.tradingview.com/news/moodys:e6166238b3d60:0-us-jp-finance-ministers-to-hold-online-meeting-today-expected-to-discuss-yen-depreciation/",
+   "published_utc": "2026-12-03T01:53:22+00:00",
+   "title_original": "US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f96308bcb24eee18"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "https://m.capwhale.com/",
+   "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1FzeHFzVkJDZnRXVE1EMjd1Ymo4MGRUbUFXbW54cVU2eG9tSnNkZWhrSWF2YkhjWUxIVXVkQ3ZGSElrdTF4M21QQzNtUHgwX2lzUnNUSlFKRHBQdmxEQW5mVXVrOF94YXd5X3pXc24xOVMzU043REEzRG1URnE3ZDQ0QVpXRzIwNEdNd1dnc3ZSUQ?oc=5",
+   "published_utc": "2026-12-03T01:50:24+00:00",
+   "title_original": "央行今日开展4510亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2e0446de39464bca"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+   "url": "https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
+   "published_utc": "2026-12-03T01:48:39+00:00",
+   "title_original": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "547bdb1ffb522000"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,24 +412,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3fbfb11cd51faae8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "m.capwhale.com",
-   "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHRfTFVkbm1YRTZ6UGViWTBGLWd6Q2MyUF9KU1Z6TFdIMUZ2Zko0VlhRaFVXTnZlUk5JNjdvU3duel9PQmpWdjZvRUlDTE5QVWhxdlRSNHc5UzdqNzZRYkF3ODZwMWQ0c1lHUVZvaXFubU5wLTd3VEs4NEhCb1BxcHF3aXM5ZGdYcTRvbHcwWFM?oc=5",
-   "published_utc": "2026-12-03T01:48:01+00:00",
-   "title_original": "央行今日开展4510亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d3aaf173359ea7e0"
   },
   {
    "source_id": "tradingview_live",
@@ -415,9 +449,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "Sohu",
    "title_en": "On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNTFwNmJpQkV2RUdZcUllUk5zVUNNY05FRk5uS2QyX1h6eEhzZHJrLWRCUVVpTjllOHkyWkVidDV6RkpIdmNhY2JBdUs5QnYxMUpUazlHOUhEVDhHbEwzdy1yc21EamM1?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS1FsTzhhMFpueVhvdHFCSmNuUUd0ajZqcXNDZ2U3ek1tN3FrajVpMER5MUdMbmhxU0dyVkNDbkpFTUttaWszeEc4VXhVSmppdC1UdTBMMnZQYnVhWXJweW4tY3dRSnphQzk5TzRJTGVlTmdNSzd2dGtxbXp5M2MxOEhzRUw2aUd4?oc=5",
    "published_utc": "2026-12-03T01:36:02+00:00",
    "title_original": "12月3日央行开展4510亿元隔夜逆回购操作",
    "region": "china",
@@ -429,7 +463,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "08e8e39cb8e64a5b"
+   "id": "4a594d2a3f44746c"
   },
   {
    "source_id": "tradingview_live",
@@ -620,23 +654,6 @@
    "id": "d4c8fc764040ce50"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E00B:0-japan-us-finance-chiefs-to-hold-online-meeting-thursday-as-yen-slumps/",
-   "published_utc": "2026-12-03T00:40:44+00:00",
-   "title_original": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ae9a5c6972658360"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits",
@@ -721,6 +738,23 @@
    "live_wire": false,
    "manual": false,
    "id": "236e83369b302003"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest rate hike? List of comments for (everyone's opinions)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsWnkwc2dkUExPdnY2VU02c0JCRGN0RklrMWFyOV85RExudml1cFpudzV3R0pYdHY3TU0wcl9ZWGV3eHRqalRpSXFOQkdjeTVsLVFvWFBsWjQ?oc=5",
+   "published_utc": "2026-12-03T00:19:00+00:00",
+   "title_original": "日銀の追加利上げで、生活への影響として何に最も注目しますか？（みんなの意見）のコメント一覧",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "86205b70be0174c9"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -914,24 +948,6 @@
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
-   "title_en": "[Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December meeting (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhR0xaTm82MWZPOS1MSmxFMnJmX2RXWjhFR3l1WWpPekZ1TkNNUm1IanJZYktQS0R1NzlkekRwLWw5MV9YU0J3UHJsZFN6aDEyb3FqWUstUXFLZnFBdEItTkJ6cmdMTzBKajZzenZFLUFVbEo5OURsSzhWb0JXU1U?oc=5",
-   "published_utc": "2026-12-02T22:12:55+00:00",
-   "title_original": "【図解】日銀、追加利上げの公算＝物価上振れ抑制、1．5％に―12月会合（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f80b00f41e40929"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZ1gtUC1SeEQxZ0c5OERsNkdpS0wyMjIxem91UVdacGctYzJZckV3MjI1VWNKUDF3M3VRTThqeHp5d01RdlJDQ0daNll4VUJTbUlvQUI1TDdBSTNfOWpiWF9jdGg4UnU2bVh6RnBhMU5JY0dUS1B6UnJ3Wmt5WXc?oc=5",
    "published_utc": "2026-12-02T22:11:59+00:00",
@@ -946,6 +962,24 @@
    "live_wire": false,
    "manual": false,
    "id": "3cc20633d08e749c"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December meeting (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhR0xaTm82MWZPOS1MSmxFMnJmX2RXWjhFR3l1WWpPekZ1TkNNUm1IanJZYktQS0R1NzlkekRwLWw5MV9YU0J3UHJsZFN6aDEyb3FqWUstUXFLZnFBdEItTkJ6cmdMTzBKajZzenZFLUFVbEo5OURsSzhWb0JXU1U?oc=5",
+   "published_utc": "2026-12-02T22:11:52+00:00",
+   "title_original": "【図解】日銀、追加利上げの公算＝物価上振れ抑制、1．5％に―12月会合（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0f80b00f41e40929"
   },
   {
    "source_id": "gn_jp_investing",
@@ -2612,10 +2646,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
+   "source_name": "凤凰网",
    "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDVLU2w1YjhVX1djWEdORmFYc1pYRkQwNU85THBieDRTWUFjdDBhMGo3LS1ZVU9meDFRSVNBN1M0Mnd2TmwxcEpVU3ZneG44RjRpeUgyR0hqVUY5aEM3UENwUmh2R3dhWmpkaDdzSXpsMVlidy1SczFpQ19ybVpyQ0FRZjk0anNE?oc=5",
-   "published_utc": "2026-12-02T03:29:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
    "title_original": "央行开展7060亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -2626,7 +2660,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "208c2129ab813ae2"
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -5199,22 +5233,21 @@
    "id": "94169ae1d0318adc"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
-   "published_utc": "2026-12-01T02:41:00+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
+   "source_id": "gn_kr_bok",
+   "source_name": "주간한국",
+   "title_en": "President Lee “Seek measures to minimize the impact of high interest rates”… Bank of Korea raises base interest rate by 3.25%",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SM3dGNnRvN2lqemtmUFcxb044R3pRRkFYNXk4WVpId2JENkhCaUpJdG5aeWhYR3lLZ25Nbklsa1NzNGRJZEI5b0E2VHR5elRLNFB5V05fUWJDOHl1NVkzSi1LTzBKVS1ERjlEaDU4Q3fSAXRBVV95cUxQT1RNNnR3NVUtbm0wcnJTZVM1T0lRUWlFczI0eHhnelpJMlplby1VMnB0QndXUUZxZjd2S254NVE5cjYteXg3REpzMHFub0p6OEVlV0NWc2tYUUJBeThsSFpTNUNsNWpmc0lhSkJRMHJoX3ZjNg?oc=5",
+   "published_utc": "2026-12-01T02:22:36+00:00",
+   "title_original": "이 대통령 “고금리 파장 최소화할 대책 강구”…한은 기준금리 3.25% 인상",
+   "region": "korea",
    "topics": [
-    "monetary",
-    "fx"
+    "monetary"
    ],
-   "lang_original": "zh-CN",
+   "lang_original": "ko",
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "88c20f6a173b886f"
+   "id": "1a371edbabd41fed"
   },
   {
    "source_id": "nhk_politics",
@@ -5376,7 +5409,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "资鲸",
    "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2ZOSGxYWmJJVmVqemhlSmxwb0tPOHo0S0h2dkdITmFkZ05uQ3lVZEVhTlFBLUhUM25KSnJHOU82ODYzLTA4OG9GcmpkZmNCLXptNGhRZnlFdVpCWVdwZTBkY0dNdkt5ZU56QXczeTJxeUZQZXliZkl1MS1vMmN0XzJCSmhqWFVaYzYyNFdwRjJaZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjJTdUs5R293cXFlQTRuMGhPRUhWQS1pZkMwSy10R0N1UVNZM3RGc0hXSlBoWWlCeEltV2hDM2V1akdiSDhRc2NnNVgyUm85QzE1OWZ1enZUaG5uMVNlZHlxTWUza1lVSThlVWlxZUpobXdlNGExRjNNOXZsWi15NzcwOEgxaF9lMkdCRFBNQXlKdw?oc=5",
    "published_utc": "2026-12-01T01:33:17+00:00",
    "title_original": "央行今日开展13970亿元隔夜逆回购操作",
    "region": "china",
@@ -5388,7 +5421,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f83f27e3c98df08"
+   "id": "2e07debbc62a7126"
   },
   {
    "source_id": "mof_jp",
@@ -5424,6 +5457,24 @@
    "live_wire": false,
    "manual": false,
    "id": "640932e3901f85ed"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRWdYbW1yNXlJT1ROcjdLYVVVNkpXU0QwdC01UVZuam1DdmxFbmVEcmlZTll1dm1tRzNxaDMxTjk3d1hlNno2LURWblBGVFA0cTFwZ29EY0dodExIeWp2NVNPYzU3clNMeDZHRzl3cw?oc=5",
+   "published_utc": "2026-12-01T01:28:17+00:00",
+   "title_original": "央行开展13970亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e730513a4d2e5655"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8266,6 +8317,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3aa24eedf569de6f"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "SBS Biz",
+   "title_en": "‘4% per annum’ deposit money appears one after another… In addition to the base interest rate increase, bank deposit interest rates are also reduced.",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpODZ4NEM0ZkUyZXBoWWlDUF9HdENZaThEV2pvWlNPdDlpUXhINV9PLU9wYmxMVlJUQW94bEFBR0NqSHZ5WE4wUDc3WklqYVQ5Y09R0gFYQVVfeXFMTWVWSlduNWNEeHNJMnVVYkZnR2c2NW1STlhZeDZaeHhZVV9PNC1LQnZWZTNLWDJ1MEVOMDNzOXBZejVwSTdCWUcxWmcwUFFNaTJtRlNQUThjag?oc=5",
+   "published_utc": "2026-11-30T02:26:00+00:00",
+   "title_original": "'연 4%' 예적금 속속 등장…기준금리 인상에 은행 예금금리도 줄인상",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "47f4d35dbfe92e0b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -14866,6 +14934,24 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "파이낸스뉴스 I 파이낸스뉴스TV",
+   "title_en": "[Issue] Bank of Korea raises base interest rate to 3.25%... Resumption of austerity amid semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRkczRFZfVmlReDJMRWRTb2lDSWdsS1JUSUlNdDhIbnpnUTZzQnVaNXFTR21Id09KOEExSzNjY3ViS0hMNlgtN3hSZGZKMldPY21aRkFvU0NSeks1RnFKN3NqWUYzMUE0YUJzSjB30gFuQVVfeXFMTUdGRzNEVl9WaVF4MkxFZFNvaUNJZ2xLUlRJSU10OEhuemdRNnNCdVo1cVNHbUh3T0o4QTFLM2NjdWJLSEw2WC03eFJkZkoyV09jbVpGQW9TQ1J6SzVGcUo3c2pZRjMxQTRhQnNKMHc?oc=5",
+   "published_utc": "2026-11-26T08:00:00+00:00",
+   "title_original": "[이슈] 한은, 기준금리 3.25%로 인상...반도체 호황 속 긴축 재개",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "24c7ea4fde18c086"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "MBC 뉴스",
    "title_en": "Base interest rate raised to 3.25%… “Next year’s growth rate will be 4.1%”",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54ckkzS1FGSVlLbkZ2al83NDliSlprdTdQbVFLbXlxUXdUQllqeUlBLXlRNGItVVJVUVNEam9mdkEwaDBsMEp0YzAtMmlma2tYV2lCbzd5R2JWcGx4T0M2RmlPemxsMGw5d056LUlHMEt0M1V6dDZnSNIBeEFVX3lxTE1WclA4a0hyMGlRLWZ3ODlOTW1ReUpYNUZWbHhtWUdoRklXZUpRWUdIRVFQZGE5eFhCRURhMkp4NGpPeExhTWlLVEdJMHdPSmhtSkpMNG5RS2JHX3ZBX1hfTmF5Yi1VTkc5U0p2WWxOY1RCUmVZb0NuSA?oc=5",
@@ -15233,25 +15319,6 @@
    "live_wire": false,
    "manual": false,
    "id": "16c8fdb9132f63a8"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "천지일보",
-   "title_en": "Due to high growth rate and inflation, the Bank of Korea raises the base interest rate to 3.25% (comprehensive)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaSlRqSHdoTzJkVFJoSjVQNEVLUVNCTFVMbVVRTHZpUTQ3YUlYZlRBb3ktOHRDaVByY0lBLUpLOXMwTF9TT0VYUDhHeG44OEFldmhpZlAzczFZaHJOVkJXQU1wOGZabkdYQ3c?oc=5",
-   "published_utc": "2026-11-26T06:54:52+00:00",
-   "title_original": "높은 성장률·물가 부담에 한은, 기준금리 3.25%로 인상(종합)",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f345918bb8ff4ed2"
   },
   {
    "source_id": "focus_taiwan",
@@ -51793,77 +51860,6 @@
    "live_wire": false,
    "manual": false,
    "id": "13c7a6a887a5fd99"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Nvidia scandal raises export risks for Korean chipmakers",
-   "url": "https://www.koreaherald.com/article/10930899",
-   "published_utc": "2026-11-09T06:24:17+00:00",
-   "title_original": "Nvidia scandal raises export risks for Korean chipmakers",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "51e62abb0f75b794"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "메가경제",
-   "title_en": "Bank of Korea predicts interest rate hike in November... Market interest rate direction and banking calculation method complicated",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldUxfSGI0bzB5WGJCd08za2FHQ3Q0YVJGVE5ZS0NZdFlCNWR3V3VuTmZzSnpMR3V2NXFYb0E1dmN5LTVhTFd0Q2JzLW9LeU92UnRBY3JtMTJkYk91RVNvamJhb2hiN2NBUTJmTnFjcER2d9IBckFVX3lxTE5ldUxfSGI0bzB5WGJCd08za2FHQ3Q0YVJGVE5ZS0NZdFlCNWR3V3VuTmZzSnpMR3V2NXFYb0E1dmN5LTVhTFd0Q2JzLW9LeU92UnRBY3JtMTJkYk91RVNvamJhb2hiN2NBUTJmTnFjcER2dw?oc=5",
-   "published_utc": "2026-11-09T06:07:15+00:00",
-   "title_original": "한은, 11월 기준금리 인상 전망…시장금리 향방·은행권 셈법 복잡",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "121c374d8d90ec4f"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Chinese central bank pledge to probe Solana shows crypto crackdown is continuing",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOem5YNFJrRjgyb3ZBSXgxc29wOWdqZ2JBY0dPZllybWlEV0JVQms3ZW5zU1lFa25ld0tKOWl4a0FWQkJmUTFyZGNNUTlSenFMSDBWNEllSXF0OWxDLUUzbzE2T3QzTkxDLUVvYzNjRC04RE9XYm12WGdXcVVXdFlYVHVqZFljZUgtbVlyc1FQWGFCZG11ckt3TzhaZmlJemw3bUJhbzlMQkNlM2xKeWxHMGt0Mm51QXFxWU5kVnRVeWtveW9PdDdHUlZ1a3ZDZGd2VUJHU2YtRF9oaWM?oc=5",
-   "published_utc": "2026-11-09T06:00:34+00:00",
-   "title_original": "Chinese central bank pledge to probe Solana shows crypto crackdown is continuing",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bcaea92b6ee6f7b0"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴데일리 경제",
-   "title_en": "If the semiconductor industry declines, interest rates may be lowered in the second half of next year... Citibank: “There is a possibility of a sharp change in monetary policy from the Bank of Korea.”",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNenBxOEdtbzdHbnpaeFN3TTFUcVhuRi15Q01TSGRoYlBGOTk4cTBvU0pLR2FXMndWYzRqYTVXWU1qUk5scUNXb01rT2hqZ3BSZzZMd21LLU43cElLaE5MRHVSYTZlOHR6ZTk1dnIwdFBLZXhCQi1lRVpfa9IBgAFBVV95cUxOMUFTVzlxc0RPOXlQWk11SVFaZFp4UzlLdXZDSjF3XzBhZ3FPY2tiQ01LUGhYR2NkN1FiTnFzbDNReE1kbXhrV2xfbXI3cHlRQlZBM3ZnYUdrRUFuYVdINmwxTGYzX2xOSlh5ekEtRWt6ZjFzMUhFUjU5VUFzbXhFeA?oc=5",
-   "published_utc": "2026-11-09T05:53:00+00:00",
-   "title_original": "반도체 업황 꺾이면 내년 하반기 금리 인하할 수도 … 씨티銀 \"한은 통화정책 급선회 가능성\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "93870afbd8af0c9e"
   },
   {
    "source_id": "manual_ia",

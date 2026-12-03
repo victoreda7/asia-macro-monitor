@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T01:52:44.841520+00:00
+Última coleta: 2026-12-03T02:03:17.408605+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          986
-  🇨🇳 China          934
+  🇯🇵 Japão          988
+  🇨🇳 China          933
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  759
+  🇰🇷 Coreia do Sul  758
 
 ## O que já está no feed (não repita)
 
-  - [china] China's services activity growth quickens, but employment falls, private PMI shows
+  - [japan] US, JP Finance Ministers to Hold Online Meeting Today, Expected to Discuss Yen Depreciation
   - [china] The central bank launched a 451 billion yuan overnight reverse repurchase operation today
+  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
+  - [china] China's services activity growth quickens, but employment falls, private PMI shows
   - [japan] Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk
   - [china] CHINA PBOC CONDUCTS CNY451 BLN VIA O/N REVERSE REPO THURS
   - [china] On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.
@@ -33,12 +35,12 @@ Total: 3000 manchetes
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
   - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
   - [korea] Gov't tightens oversight of cross-border crypto transfers under new FX rules
-  - [japan] Japan, US finance chiefs to hold online meeting Thursday as yen slumps
   - [korea] Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits
   - [japan] Japan's services expansion slows to six-month low in November, PMI shows
   - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
   - [korea] Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Fami
   - [korea] KONA I Shares Hit Limit as Local Currency Budget Rises 123%
+  - [japan] What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest 
   - [japan] Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji
   - [japan] Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
@@ -50,13 +52,11 @@ Total: 3000 manchetes
   - [china] Nissan Chemical to make materials in China for local chip production
   - [japan] Japan's Rapidus to postpone mass production of high-end AI chips
   - [japan] Bank of Japan likely to raise interest rate further to 1.5%
-  - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] Bank of Japan likely to raise interest rate further to 1.5% in December meeting (Jiji Press)
+  - [japan] [Illustrated] Bank of Japan likely to raise interest rates further to 1.5% to curb price inflation - December 
   - [japan] USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance
   - [japan] Japan blue chips lost in translation as 10% make English reporting errors
   - [japan] Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR
-  - [taiwan] Ayar Labs And Mediatek Collaborate To Tape Out Portfolio Of Optical Engines On Tsmc’S Coupe Platform
-  - [china] US lawmakers say Nvidia's top lawyer was frank when answering questions about chip flow to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T01:52:45+00:00",
+      "published_utc": "2026-12-03T02:03:17+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
