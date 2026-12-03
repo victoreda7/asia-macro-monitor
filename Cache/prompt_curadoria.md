@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T04:42:42.737317+00:00
+Última coleta: 2026-12-03T04:52:43.834751+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
   🇨🇳 China          927
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  762
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  763
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea hosts US import fair to widen supply chains, deepen trade ties
   - [korea] Imported car sales jump 12.5 pct in Nov. on strong EV demand
   - [japan] Dollar hits 20-mth high on rate hike bets; yen on intervention watch
   - [china] The central bank's reverse repurchase operation net withdrawn 255 billion yuan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Rapidus To Postpone Mass Production Of High-End Ai Chips, Nikkei Reports
   - [japan] Japan’s inflation mindset
   - [japan] Intervention Trigger Not Yet in Sight for Yen — Market Talk
-  - [korea] South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and incr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T04:42:42+00:00",
+      "published_utc": "2026-12-03T04:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
