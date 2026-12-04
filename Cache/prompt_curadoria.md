@@ -7,18 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T01:32:47.574777+00:00
+Última coleta: 2026-12-04T01:42:44.429067+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          929
+  🇯🇵 Japão          974
+  🇨🇳 China          930
   🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
+  - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
+  - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
   - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
   - [korea] South Korean stocks surge 20% in seven sessions as AI chipmakers jump
+  - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 11
   - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
   - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
-  - [japan] Japan, US finance chiefs reaffirm FX cooperation as yen slumps
-  - [china] Jensen Huang in US Congress grilling over Nvidia China chip sales, Alice Huang affair
-  - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
-  - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
-  - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T01:32:47+00:00",
+      "published_utc": "2026-12-04T01:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
