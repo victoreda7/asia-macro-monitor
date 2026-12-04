@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T02:52:42.040282+00:00
+Última coleta: 2026-12-04T03:02:42.986014+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          973
-  🇨🇳 China          934
+  🇨🇳 China          935
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  794
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [korea] Corporate lending expansion widens in Q3: BOK
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
+  - [korea] Gyeongsangbuk-do Attracts the Most Regional Revitalization Investment Fund Projects Nationwide, Paving the Way
   - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
   - [korea] US$1 tln export milestone
   - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
@@ -36,6 +38,7 @@ Total: 3000 manchetes
   - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
   - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
+  - [china] A-share pre-market report | Nasdaq rose 0.34%, central bank's 800 billion reverse repurchase humanoid robot sp
   - [korea] Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
   - [china] Congress Moves Closer to Adopting Tougher China AI Chip Curbs
@@ -52,11 +55,8 @@ Total: 3000 manchetes
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [korea] South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge
-  - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
-  - [japan] Amid reports that the Bank of Japan is likely to raise interest rates, can I apply for the fixed deposit winte
-  - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T02:52:42+00:00",
+      "published_utc": "2026-12-04T03:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
