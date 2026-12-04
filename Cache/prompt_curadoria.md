@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T09:12:43.181058+00:00
+Última coleta: 2026-12-04T09:22:45.732561+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
+  🇯🇵 Japão          981
   🇨🇳 China          930
   🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  797
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
@@ -51,12 +51,12 @@ Total: 3000 manchetes
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
   - [china] China's yuan eases as dollar gains on Fed tightening bets
+  - [korea] Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장
   - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
   - [korea] AI storage boom lifts NAND sales to record, locks up 2028 supply
   - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
   - [korea] SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDis
   - [taiwan] IEAT 2026 International Wine Products Trade Promotion Conference Gathers Wines from 30 Countries, and the Exhi
-  - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T09:12:43+00:00",
+      "published_utc": "2026-12-04T09:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
