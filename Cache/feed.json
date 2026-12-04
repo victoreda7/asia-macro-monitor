@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T00:54:23.567050+00:00",
- "collected_at_utc": "2026-12-04T00:54:23.567050+00:00",
+ "generated_at_utc": "2026-12-04T01:02:53.348969+00:00",
+ "collected_at_utc": "2026-12-04T01:02:53.348969+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 975,
+  "japan": 976,
   "china": 930,
   "taiwan": 303,
-  "korea": 792
+  "korea": 791
  },
- "elapsed_s": 129.7,
+ "elapsed_s": 37.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T06:02:26+00:00"
+   "newest": "2026-12-03T06:14:49+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-04T00:29:02+00:00"
+   "newest": "2026-12-04T00:52:06+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T00:53:00+00:00"
+   "newest": "2026-12-04T01:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T14:50:00+00:00"
+   "newest": "2026-12-03T15:25:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T05:45:17+00:00"
+   "newest": "2026-12-03T07:03:48+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan bond yields extend weekly rise on fiscal concern, weak auction",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F00L:0-japan-bond-yields-extend-weekly-rise-on-fiscal-concern-weak-auction/",
+   "published_utc": "2026-12-04T00:59:41+00:00",
+   "title_original": "Japan bond yields extend weekly rise on fiscal concern, weak auction",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ca833be3b352b3b1"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -5768,7 +5785,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVERyYmdpTFhjbWxkNVNJdWQ5anBpUTI4bHk0d1g1Smlla1hLYUNRV0dxeTY4N1g3Sk9pSWdfZU91bnpLeWtqQ1J0WnNUR3RLODhnME9mUnpaUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHRzTHpEUjlSV1c0ZHVrdU04RjI0emRTR0dSY2wycFFHU0VfVDNKUjBDUFFWc0xBUU1pcENMUGY0Z0c4TzF1MG50NjJwUzdtbHZBQWJNd1IwSTE2LXd1ZGhsT2Q3SGFfYklNMXJKNlBSOGxQcWRPWDNmb0xCeG15ZFB3UDk?oc=5",
    "published_utc": "2026-12-01T23:44:59+00:00",
    "title_original": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
    "region": "korea",
@@ -5779,7 +5796,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "b178d209a0e68751"
+   "id": "84358e7bb0d9aa8f"
   },
   {
    "source_id": "tradingview_live",
@@ -6607,8 +6624,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6622,7 +6639,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f7d2a1eaa1a1970"
+   "id": "0d6997400f238e96"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51862,25 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c167ec0b7b947918"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "더퍼블릭",
-   "title_en": "Semiconductor exports influence the Bank of Korea’s interest rate… Expected to be lowered by 3.5% during a boom, and expected to be lowered during a slump",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaTlFXRDk3SmVIUUVOY2o2TGNDbWlOVnJVemlreEowZ2pqMVRRb2NnbFF2SjJuTjRUZUhPQkxWVE55S0lodk1rUFdGNkhaUEdtNmZ2MDdOX25TOEhOQnpVWWhrMWVyZjlTNWxNQ3psQdIBb0FVX3lxTFBaTlFXRDk3SmVIUUVOY2o2TGNDbWlOVnJVemlreEowZ2pqMVRRb2NnbFF2SjJuTjRUZUhPQkxWVE55S0lodk1rUFdGNkhaUEdtNmZ2MDdOX25TOEhOQnpVWWhrMWVyZjlTNWxNQ3psQQ?oc=5",
-   "published_utc": "2026-11-10T06:05:25+00:00",
-   "title_original": "반도체 수출이 한은 금리 좌우한다…호황 땐 3.5%, 부진 땐 인하 전망",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2ef615a1a15c4751"
   },
   {
    "source_id": "manual_ia",
