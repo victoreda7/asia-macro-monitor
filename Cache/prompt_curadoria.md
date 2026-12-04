@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T13:12:42.991183+00:00
+Última coleta: 2026-12-04T13:22:42.917899+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
+  🇯🇵 Japão          975
   🇨🇳 China          927
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  800
+  🇰🇷 Coreia do Sul  802
 
 ## O que já está no feed (não repita)
 
+  - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
+  - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
+  - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York, sources say
+  - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [korea] SK Hynix’s Solidigm drops $45B New York chip factory plan
   - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York — sources
   - [korea] SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] 500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won
   - [china] Shiseido To End Production At Shanghai Factory Of Chinese Subsidiary Shiseido Cosmetics
   - [korea] Bank of Korea Governor Shin Hyun-song "Overseas extreme weather also has an impact on monetary policy conditio
-  - [japan] Stock price below 60,000 yen Sell orders centered on AI/semiconductor related stocks
-  - [japan] (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation E
-  - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
-  - [china] Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidia
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T13:12:43+00:00",
+      "published_utc": "2026-12-04T13:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
