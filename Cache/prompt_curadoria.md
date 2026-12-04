@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T08:30:05.131079+00:00
+Última coleta: 2026-12-04T08:32:42.530461+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
+  🇯🇵 Japão          981
   🇨🇳 China          931
-  🇹🇼 Taiwan         291
+  🇹🇼 Taiwan         292
   🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
   - [japan] Japan futures dip on falling oil prices; log second weekly gain on yen slump
   - [china] Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast
   - [japan] Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [taiwan] Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub
   - [korea] Corporate lending expansion widens in Q3: BOK
-  - [china] Both outright buyouts and overnight reverse repurchases have increased in volume, and the central bank has tak
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T08:30:05+00:00",
+      "published_utc": "2026-12-04T08:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
