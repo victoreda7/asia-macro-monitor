@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T23:42:58.276299+00:00
+Última coleta: 2026-12-04T23:52:41.047984+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [taiwan] Nvidia probes Taiwan shipments, delays earnings filing
+  - [korea] SK Hynix drops plans for $45 billion chip factory in New York
   - [taiwan] Trump praises TSMC's expansion plan to focus on AI boom to bring jobs and boost economy | International
   - [taiwan] TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion
   - [taiwan] Gigante taiwanesa de semicondutores TSMC anuncia investimento adicional de US$ 100 bilhões nos EUA
@@ -30,7 +31,6 @@ Total: 3000 manchetes
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] TSMC to invest additional $100 billion in US
   - [taiwan] TSMC vai investir mais US$ 100 bilhões nos EUA
-  - [korea] SK Hynix drops plans for $45 billion chip factory in New York
   - [japan] Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``purs
   - [taiwan] Apple’s Cook, Broadcom’s Tan, Qualcomm’s Amon, AMD’s Su attending Trump event at TSMC Arizona facility - TSMC
   - [korea] SK Hynix drops $45 billion-plus New York chip factory, sources say
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T23:42:58+00:00",
+      "published_utc": "2026-12-04T23:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
