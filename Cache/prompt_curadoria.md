@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T05:02:41.933271+00:00
+Última coleta: 2026-12-04T05:12:50.300162+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          936
+  🇯🇵 Japão          973
+  🇨🇳 China          937
   🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
   - [china] China's yuan eases as dollar gains on Fed tightening bets
   - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
   - [china] Congress Moves Closer to Adopting Tougher China AI Chip Curbs
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
-  - [korea] Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T05:02:42+00:00",
+      "published_utc": "2026-12-04T05:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
