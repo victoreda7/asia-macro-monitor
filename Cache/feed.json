@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T02:32:41.805698+00:00",
- "collected_at_utc": "2026-12-04T02:32:41.805698+00:00",
+ "generated_at_utc": "2026-12-04T02:42:42.139177+00:00",
+ "collected_at_utc": "2026-12-04T02:42:42.139177+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 974,
-  "china": 933,
-  "taiwan": 298,
-  "korea": 795
+  "japan": 975,
+  "china": 932,
+  "taiwan": 299,
+  "korea": 794
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:10:00+00:00"
+   "newest": "2026-12-04T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-04T02:20:38+00:00"
+   "newest": "2026-12-04T02:32:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:56:06+00:00"
+   "newest": "2026-12-03T20:39:14+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T11:06:18+00:00"
+   "newest": "2026-12-04T01:25:17+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:21:00+00:00"
+   "newest": "2026-12-04T01:45:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T02:30:54+00:00"
+   "newest": "2026-12-04T02:41:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-04T10:00:00+09:00"
+   "newest": "2026-12-04T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T02:03:59+00:00"
+   "newest": "2026-12-04T02:11:39+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan futures on track for second weekly gain on yen slump, Tokyo equity rally",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F01N:0-japan-futures-on-track-for-second-weekly-gain-on-yen-slump-tokyo-equity-rally/",
+   "published_utc": "2026-12-04T02:41:41+00:00",
+   "title_original": "Japan futures on track for second weekly gain on yen slump, Tokyo equity rally",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8de3d783ac13e1fb"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -397,6 +414,23 @@
    "id": "c94d36dc30e17a84"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXNUFLRjA5cjQ2Ri1kZEx2XzVBenhIYzZtWjE2WEpYOXMzS1RoWU8xMnNhQXRuSXlwZ195b0ZlRjNpMkF0S0ZZMi1sQ1U3X0E?oc=5",
+   "published_utc": "2026-12-04T02:11:39+00:00",
+   "title_original": "What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3df534bb5bd8bbe3"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China",
@@ -413,6 +447,24 @@
    "live_wire": false,
    "manual": false,
    "id": "225bccb8e7b75417"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国青年网",
+   "title_en": "On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CZWtXc205OGFUMThnbF9aV0hQMk9kRnh4eHdaUmV0dlhETElIc1NyNmFHMUFZRHc0a3BmM0ZWY1IzQmtsN3dRT2thdWhxeHhMTFhNNEZxNkR0RlBPRjZBaXplUTlwT0U?oc=5",
+   "published_utc": "2026-12-04T01:45:00+00:00",
+   "title_original": "12月4日央行开展2230亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5fa62209ac945713"
   },
   {
    "source_id": "tradingview_live",
@@ -447,24 +499,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d18a7628e94af55c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqamVUUmZZd3NxTTNGQ2hGZmxCbzhNOEdrYnhYVGpoejNGSldObFlCX1hlcUQtOFlldTZ5bmlVVkVoSzFXb1JlUWl0bzdzaF9Sa04xdFJZS0dnS1VCVEEzLWI0Sl83dm9K?oc=5",
-   "published_utc": "2026-12-04T01:39:39+00:00",
-   "title_original": "12月4日央行开展2230亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "af40221a5191c4a2"
   },
   {
    "source_id": "tradingview_live",
@@ -2045,7 +2079,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -2058,7 +2092,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6bae314384187f4c"
+   "id": "bf18ca4d190a9e5a"
   },
   {
    "source_id": "tradingview_live",
@@ -6814,23 +6848,6 @@
    "id": "7f01284e1e0f86e9"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-12-01T11:48:31+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
@@ -8023,6 +8040,23 @@
    "id": "efe87b7d41bce41a"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
+   "published_utc": "2026-12-01T04:57:57+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6d67bba34b5c91cf"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
@@ -8089,6 +8123,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c176ed31fb036697"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVdCTldDUENUSmVxdHpOMlJiTUdaYmNDa01vVkx2SEZUOUk2V1BXeXIxaDZveTdxUTRBcDMyRkd4VGpZdjdHRVhqSll0cHBycUF2YTFnVTVBdkhnbzJRcm9IZk9Ud2hRTC16cWYwMDhlNHEzQ2NhRXZ3YUxWaVlGdlpUVWgwdFU3N21wLWpfOWNFQjRqbkJid1ktTF9GQ2RsN0o2Ny1XZWpOU3JncFZBU3FR?oc=5",
+   "published_utc": "2026-12-01T04:26:38+00:00",
+   "title_original": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d1d8f8a3f05a53e2"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51829,57 +51881,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b35fc32d71a7d419"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK chief Shin Hyun-song tapped to lead BIS committee on payment systems",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TNzhVWW9IWmE3SU5WclBaYTgyNFJYdnlzdEtmenAxQXNJRG9CWXlZS0F0V182X1I2aFM5UlZDd1hWQTEwM0ZwWUdUZlpEM3BLQWZjMU1mZF9hQQ?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "BOK chief Shin Hyun-song tapped to lead BIS committee on payment systems",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "47aaf72d92ee4811"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "South Korea’s defense export boom exposes cockpit display vulnerability",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54YXBiaU5oNjlZR2hnSERXcmljLThYMlhkTVlQRGhKQm5rdFdPYnJvNGFIbllEOEhtazd6bXNMLTdJdTFCc1RMRUhicnV6bl9yYi04NnZtTEx6eWhnUzBvYjNadkJ3NG14QkRsMTR0LXFyS2VfbHZJ?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "South Korea’s defense export boom exposes cockpit display vulnerability",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c7762628bc58558b"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China Opens Onshore Forex Market to Overseas Yuan Clearing Banks",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFJsa3VncS1mTkkzWjhBZ2wtRUl1ekxhZHBKT1pjWjBkV1lpQ25HQlprbzRWVFFpRDNSRnEzUUJ2UFU3MWdFNDFFTXFPdzhzWlVwcTloRTY4ZXBqR1pVaHVmVjJHNDREQ09qejFkRDZmOVVXSVQyd2FfTVA4MEs2TkFuWmgzUjhTaVdyUFNIQTdIdmhOMlZNWHpia05rblp1NXEwVUxTdVpGVEVxYkE4LWFVRDBZMHlTcUNJ?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "China Opens Onshore Forex Market to Overseas Yuan Clearing Banks",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad0103d295939285"
   },
   {
    "source_id": "manual_ia",

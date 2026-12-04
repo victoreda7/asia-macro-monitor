@@ -7,23 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T02:32:41.805698+00:00
+Última coleta: 2026-12-04T02:42:42.139177+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          933
-  🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  795
+  🇯🇵 Japão          975
+  🇨🇳 China          932
+  🇹🇼 Taiwan         299
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
   - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
   - [korea] US$1 tln export milestone
   - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
+  - [korea] What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics
   - [china] NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China
+  - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
-  - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
   - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase operation
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
-  - [japan] Bitcoin tumbles on security fears; US, Japan pledge yen cooperation
-  - [china] The central bank launches 800 billion yuan buyout reverse repurchase today
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T02:32:42+00:00",
+      "published_utc": "2026-12-04T02:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
