@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T11:42:48.024982+00:00
+Última coleta: 2026-12-04T11:52:48.312457+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
-  🇨🇳 China          928
+  🇯🇵 Japão          978
+  🇨🇳 China          929
   🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Chitose takes manufacturing, Sapporo focuses on R&D as Rapidus leads Japan's semiconductor revival
   - [japan] Japan-born imitation crab boom comes back home in higher food costs
   - [korea] Why is SK Hynix stock sliding today?
-  - [korea] Why is Samsung Electronics stock sliding today?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T11:42:48+00:00",
+      "published_utc": "2026-12-04T11:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
