@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T04:52:44.768569+00:00
+Última coleta: 2026-12-04T05:02:41.933271+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          974
-  🇨🇳 China          937
+  🇨🇳 China          936
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  790
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
   - [korea] AI storage boom lifts NAND sales to record, locks up 2028 supply
   - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
+  - [korea] SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDis
   - [taiwan] IEAT 2026 International Wine Products Trade Promotion Conference Gathers Wines from 30 Countries, and the Exhi
   - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Congress Moves Closer to Adopting Tougher China AI Chip Curbs
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
   - [korea] Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks
-  - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T04:52:45+00:00",
+      "published_utc": "2026-12-04T05:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
