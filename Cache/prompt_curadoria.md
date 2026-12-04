@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T06:02:43.254805+00:00
+Última coleta: 2026-12-04T06:12:53.114515+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          938
+  🇨🇳 China          937
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  789
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
   - [japan] Japan-born imitation crab boom comes back home in higher food costs
+  - [korea] Why is SK Hynix stock sliding today?
+  - [korea] Why is Samsung Electronics stock sliding today?
   - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 11
   - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
-  - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
-  - [china] A-share pre-market report | Nasdaq rose 0.34%, central bank's 800 billion reverse repurchase humanoid robot sp
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T06:02:43+00:00",
+      "published_utc": "2026-12-04T06:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
