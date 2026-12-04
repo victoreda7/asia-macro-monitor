@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T07:42:43.375894+00:00
+Última coleta: 2026-12-04T07:52:44.255561+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          930
+  🇯🇵 Japão          981
+  🇨🇳 China          931
   🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  798
 
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [korea] Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order
   - [japan] Japan Property Developer Eyes Cram School Deals as Costs Rise
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
+  - [china] The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
   - [china] China's yuan eases as dollar gains on Fed tightening bets
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
   - [korea] Gyeongsangbuk-do Attracts the Most Regional Revitalization Investment Fund Projects Nationwide, Paving the Way
-  - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T07:42:43+00:00",
+      "published_utc": "2026-12-04T07:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
