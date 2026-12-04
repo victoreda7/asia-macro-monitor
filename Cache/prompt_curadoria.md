@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T03:22:41.013558+00:00
+Última coleta: 2026-12-04T03:34:29.509702+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
+  🇯🇵 Japão          974
   🇨🇳 China          935
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
+  - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
   - [korea] Corporate lending expansion widens in Q3: BOK
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
@@ -27,6 +29,7 @@ Total: 3000 manchetes
   - [korea] What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics
   - [china] NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China
   - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
+  - [korea] Korean Won Advances to Two-Year High, Defying Dollar Strength
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
   - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
-  - [korea] South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge
-  - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
-  - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T03:22:41+00:00",
+      "published_utc": "2026-12-04T03:34:29+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
