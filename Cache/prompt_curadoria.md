@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T02:42:42.139177+00:00
+Última coleta: 2026-12-04T02:52:42.040282+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          932
+  🇯🇵 Japão          973
+  🇨🇳 China          934
   🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
   - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
   - [korea] US$1 tln export milestone
@@ -51,12 +52,11 @@ Total: 3000 manchetes
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [korea] South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge
+  - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
   - [japan] Amid reports that the Bank of Japan is likely to raise interest rates, can I apply for the fixed deposit winte
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
-  - [china] The central bank launches 800 billion yuan buyout reverse repurchase operation
-  - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T02:42:42+00:00",
+      "published_utc": "2026-12-04T02:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
