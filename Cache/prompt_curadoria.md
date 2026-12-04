@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T05:52:40.904039+00:00
+Última coleta: 2026-12-04T06:02:43.254805+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          937
+  🇯🇵 Japão          975
+  🇨🇳 China          938
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  789
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan-born imitation crab boom comes back home in higher food costs
   - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
@@ -31,6 +32,7 @@ Total: 3000 manchetes
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [taiwan] Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub
   - [korea] Corporate lending expansion widens in Q3: BOK
+  - [china] Both outright buyouts and overnight reverse repurchases have increased in volume, and the central bank has tak
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
   - [korea] Gyeongsangbuk-do Attracts the Most Regional Revitalization Investment Fund Projects Nationwide, Paving the Way
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
   - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
   - [china] A-share pre-market report | Nasdaq rose 0.34%, central bank's 800 billion reverse repurchase humanoid robot sp
-  - [korea] Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct
-  - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T05:52:41+00:00",
+      "published_utc": "2026-12-04T06:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

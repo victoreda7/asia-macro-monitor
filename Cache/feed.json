@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T05:52:40.904039+00:00",
- "collected_at_utc": "2026-12-04T05:52:40.904039+00:00",
+ "generated_at_utc": "2026-12-04T06:02:43.254805+00:00",
+ "collected_at_utc": "2026-12-04T06:02:43.254805+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 974,
-  "china": 937,
+  "japan": 975,
+  "china": 938,
   "taiwan": 298,
-  "korea": 791
+  "korea": 789
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T04:31:00+00:00"
+   "newest": "2026-12-04T05:37:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,15 +65,15 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 50,
+   "count": 51,
    "error": "",
-   "newest": "2026-12-04T11:18:57+08:00"
+   "newest": "2026-12-04T13:31:01+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2026-12-04T05:43:52+00:00"
   },
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T05:46:24+00:00"
+   "newest": "2026-12-03T20:39:14+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T14:35:53+09:00"
+   "newest": "2026-12-04T14:59:04+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:21:00+00:00"
+   "newest": "2026-12-04T02:57:38+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T04:30:16+00:00"
+   "newest": "2026-12-04T05:28:24+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T05:52:00+00:00"
+   "newest": "2026-12-04T06:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T05:32:24+00:00"
+   "newest": "2026-12-04T03:00:03+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan-born imitation crab boom comes back home in higher food costs",
+   "url": "https://asia.nikkei.com/business/food-beverage/japan-born-imitation-crab-boom-comes-back-home-in-higher-food-costs",
+   "published_utc": "2026-12-04T06:02:42.272940+00:00",
+   "title_original": "Japan-born imitation crab boom comes back home in higher food costs",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01b476d2ea254d9e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -585,6 +602,23 @@
    "live_wire": false,
    "manual": false,
    "id": "03e1ab96dd884f8b"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新华网客户端",
+   "title_en": "Both outright buyouts and overnight reverse repurchases have increased in volume, and the central bank has taken multiple measures to protect liquidity.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazVrcGtJelRMaV96LUJua0JTdWVKNmpVNHBNOC1XU2ZnY2dDU2JmclN1X1JTa19ib2VHTDVFU2N1Mm41endXMmtaYm5lX20xLWZSWnJ0LUxrdHlXSnFSZklmb0pReURlQXllUUY0NlNSS1VRbnpQLVFBQ3ZRTGl4NkNOb2ZFRDNXdjc0V243S285SEw1UXhYLXJn?oc=5",
+   "published_utc": "2026-12-04T02:57:38+00:00",
+   "title_original": "买断式、隔夜逆回购双双放量 央行多措并举呵护流动性",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ad8ada9a8b1ad5dc"
   },
   {
    "source_id": "nikkei_asia",
@@ -1004,7 +1038,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nMUtFTzNhTUQ5RlZsMVhGZDdYMjBDRlF2cGZPZ01xWlp3TzRoMWtDMHpWM1dPQjBrZTRoVXR4Zk1iM3R6VEtFak1SaVFKVGhtb09US2R3dnVydw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHVMb3U1SjVHWksxZkRhbHhSUk96NXQ0QnUwVjdqcnBCWHp4aExNS0paaXdmYmdaOERSaDJWbFR3dGZxODBOdXpUMG1HSGN4UWR2M19Gd2l6czhxVVhQNXhVVlpLVmV5emFVTDVoVzhYNTZxV2xnc2I0X29ReWJNVUFpVHI?oc=5",
    "published_utc": "2026-12-04T01:00:56+00:00",
    "title_original": "Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct",
    "region": "korea",
@@ -1015,7 +1049,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "221285e086da8c86"
+   "id": "5418d95205d0b022"
   },
   {
    "source_id": "tradingview_live",
@@ -1276,6 +1310,24 @@
    "live_wire": false,
    "manual": false,
    "id": "bc6d8cbcf95120d3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
+   "published_utc": "2026-12-03T20:48:45+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d48044ef05bc7481"
   },
   {
    "source_id": "tradingview_live",
@@ -2057,24 +2109,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
-   "published_utc": "2026-12-03T10:16:50+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "29f33c80399af1e5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "21财经",
    "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFp5TG8xVzN4X2RWZTcwV3ZicUE0eHRwRjlBdHFxNnZqeHNMMldVRHJ0dFAzMEYxb0NiaXEtMFllQWdrSTMtQkZZZERCYWdBcVdXcVBzeHZwVERlN2U5elNfdFBUQTU0SU15SHVhSGN1UkJEN1p2SmxEenFOZGFLTk84ODk4ZDlFZnY1WVJBOA?oc=5",
@@ -2424,7 +2458,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -2437,7 +2471,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bf18ca4d190a9e5a"
+   "id": "6bae314384187f4c"
   },
   {
    "source_id": "tradingview_live",
@@ -3652,7 +3686,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富网",
    "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHNIX0tXLVZ1THZVaW10VGxTUUtJVk42UmN1RmtYUjZtSkp1NEF2RW1BYlJHMzJBclRxaF9rbkNsRHN2ZngxNk1IV3ZsaHJyaWNVVk1jQV84TVl4VlZoWQ?oc=5",
    "published_utc": "2026-12-03T00:32:35+00:00",
    "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
    "region": "china",
@@ -3664,7 +3698,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cbebc3d12db480a8"
+   "id": "3e6f13712909b2e3"
   },
   {
    "source_id": "korea_herald_biz",
@@ -6597,7 +6631,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVERyYmdpTFhjbWxkNVNJdWQ5anBpUTI4bHk0d1g1Smlla1hLYUNRV0dxeTY4N1g3Sk9pSWdfZU91bnpLeWtqQ1J0WnNUR3RLODhnME9mUnpaUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHRzTHpEUjlSV1c0ZHVrdU04RjI0emRTR0dSY2wycFFHU0VfVDNKUjBDUFFWc0xBUU1pcENMUGY0Z0c4TzF1MG50NjJwUzdtbHZBQWJNd1IwSTE2LXd1ZGhsT2Q3SGFfYklNMXJKNlBSOGxQcWRPWDNmb0xCeG15ZFB3UDk?oc=5",
    "published_utc": "2026-12-01T23:44:59+00:00",
    "title_original": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
    "region": "korea",
@@ -6608,7 +6642,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "b178d209a0e68751"
+   "id": "84358e7bb0d9aa8f"
   },
   {
    "source_id": "tradingview_live",
@@ -51841,42 +51875,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f8ac9d82d0cf7859"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸셜뉴스",
-   "title_en": "BNP Paribas “3.25% is the peak interest rate in November”… Questioning the trickle-down effect of semiconductors [fn Market Watch]",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0cUZBSUJ4eE5YVmRrdDlLNE43eENhLXhIS1puNENtdzZPc2lSLVRQSjNjWE5xMFByNHZaVnJVWGRPb3lqNjlGTGY1S3lPM1dyU19rNm4zc1RuQQ?oc=5",
-   "published_utc": "2026-11-10T11:28:55+00:00",
-   "title_original": "BNP파리바 \"11월 3.25%가 금리 정점\"…반도체 낙수효과에 의문 [fn마켓워치]",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "eea51cf1cb98a987"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국금융신문",
-   "title_en": "'Interest Rate Freeze' October Monetary Policy Committee Member \"Adjusting the timing and speed of additional tightening is desirable\"",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtNWpVZTJ0ajVhRWc5d3NRN2pZZmt4UFEwRk1uTEh4R2gzOE8wYTVvVnVyTkxZX3JkOTR2T1dWZmdqeE9RUXhHM2xNdGRrTUdRUGJTLXlmT2lGakJjSUxpZ2NhWVc4X3EtN0YyZUhYOHBEd21ia0N1X1BXTVA?oc=5",
-   "published_utc": "2026-11-10T11:27:59+00:00",
-   "title_original": "'금리동결' 10월 금통위원 \"추가 긴축 시기와 속도 조절 바람직\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "82e42a57a1aa5d71"
   },
   {
    "source_id": "manual_ia",
