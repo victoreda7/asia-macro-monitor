@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T06:33:03.117817+00:00
+Última coleta: 2026-12-04T06:42:43.464803+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          976
+  🇯🇵 Japão          977
   🇨🇳 China          935
-  🇹🇼 Taiwan         297
+  🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [china] Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidia
+  - [japan] Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen
+  - [japan] [Today's Oha Biz Friday, December 4th] “The yen is weak for the first time in about 4 months” What is the back
   - [japan] Keio Corporation - To Buy Back Up To 2.9% Of Own Shares Worth 10 Billion Yen
   - [korea] Samsung Electronics wins record $200b export award amid AI memory boom
   - [korea] Samsung Electronics wins record US$200 bln export award amid AI memory boom
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
   - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
-  - [korea] South Korean stocks surge 20% in seven sessions as AI chipmakers jump
-  - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation today
-  - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T06:33:03+00:00",
+      "published_utc": "2026-12-04T06:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

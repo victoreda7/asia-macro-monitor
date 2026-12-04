@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T06:33:03.117817+00:00",
- "collected_at_utc": "2026-12-04T06:33:03.117817+00:00",
+ "generated_at_utc": "2026-12-04T06:42:43.464803+00:00",
+ "collected_at_utc": "2026-12-04T06:42:43.464803+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 976,
+  "japan": 977,
   "china": 935,
-  "taiwan": 297,
+  "taiwan": 296,
   "korea": 792
  },
- "elapsed_s": 47.7,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 51,
+   "count": 54,
    "error": "",
-   "newest": "2026-12-04T13:31:01+08:00"
+   "newest": "2026-12-04T14:07:08+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-04T06:24:18+00:00"
+   "newest": "2026-12-04T06:35:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:56:06+00:00"
+   "newest": "2026-12-04T05:46:24+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T15:06:59+09:00"
+   "newest": "2026-12-04T15:32:52+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T06:32:01+00:00"
+   "newest": "2026-12-04T06:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T03:33:15+00:00"
+   "newest": "2026-12-04T04:23:35+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidiary Shiseido Cosmetics Manufacturing",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E29Y:0-shiseido-company-limited-notice-regarding-the-end-of-production-at-the-shanghai-factory-of-chinese-subsidiary-shiseido-cosmetics-manufacturing/",
+   "published_utc": "2026-12-04T06:34:05+00:00",
+   "title_original": "Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidiary Shiseido Cosmetics Manufacturing",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "14230c817b3bcf57"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E2CA:0-kioxia-holdings-corporation-to-buy-back-up-to-25-own-shares-worth-2-2-trln-yen/",
+   "published_utc": "2026-12-04T06:34:02+00:00",
+   "title_original": "Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "af3ce301998f5a5f"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "[Today's Oha Biz Friday, December 4th] “The yen is weak for the first time in about 4 months” What is the background?",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86074",
+   "published_utc": "2026-12-04T06:32:52+00:00",
+   "title_original": "【きょうのおはBiz 12月4日(金)】“約4か月ぶり円安” 背景は",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "306f14d1a464b204"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1399,6 +1451,24 @@
    "id": "bc6d8cbcf95120d3"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
+   "published_utc": "2026-12-03T20:48:45+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d48044ef05bc7481"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
    "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
@@ -2178,24 +2248,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
-   "published_utc": "2026-12-03T10:16:50+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "29f33c80399af1e5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "21财经",
    "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFp5TG8xVzN4X2RWZTcwV3ZicUE0eHRwRjlBdHFxNnZqeHNMMldVRHJ0dFAzMEYxb0NiaXEtMFllQWdrSTMtQkZZZERCYWdBcVdXcVBzeHZwVERlN2U5elNfdFBUQTU0SU15SHVhSGN1UkJEN1p2SmxEenFOZGFLTk84ODk4ZDlFZnY1WVJBOA?oc=5",
@@ -2545,7 +2597,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -2558,7 +2610,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6bae314384187f4c"
+   "id": "bf18ca4d190a9e5a"
   },
   {
    "source_id": "tradingview_live",
@@ -3027,23 +3079,6 @@
    "id": "5cdbfd2302c77c97"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVc2MjdlUzZUR0t2OGRkRVNwMENROXNKbm9MMUNtdU43cWZ2VlJ5NXVSeXJ6d2Rybm56R3NNWERpQXk5S3ZBR2FaQXU1TUNpUjJuSHZiMHhQaGc2TUt0STJBUmJFSm1zMkFpTXBUajVqUEVKdWNWc0pWeE9BdzJEcm14TnV0NTgxUnV4d0VDNGMxZHctN1p4ZklaaDdNdTdoeGs3elVqQkNQUDZ2SndlRm1kYw?oc=5",
-   "published_utc": "2026-12-03T06:04:31+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3718b35a6a3904a7"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
@@ -3093,6 +3128,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmtSMDlqVENqS3dzbnhYSktlUFhQbkVhaV96OEx4ejlIZ3NJRk1YSDJwYnNiZVU3eW5scVhQbkVIRXhERmFqR0o2VE5uQnNHVndhV05RWFBGZUVVSlc5a2NSUTMyREJUQm92RHNOSG1Mc000N2NfSFB6dlZGQ2UyQmVDOFJ5ejRPbXFkdlJDbzhnOGladTAwcjF2NjZSTW9qbDdKU2dRaWRPNy00bHVCSFV3WQ?oc=5",
+   "published_utc": "2026-12-03T05:48:00+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4bcc712bf0e13fb1"
   },
   {
    "source_id": "investing_live",
@@ -3773,7 +3825,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富网",
    "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHNIX0tXLVZ1THZVaW10VGxTUUtJVk42UmN1RmtYUjZtSkp1NEF2RW1BYlJHMzJBclRxaF9rbkNsRHN2ZngxNk1IV3ZsaHJyaWNVVk1jQV84TVl4VlZoWQ?oc=5",
    "published_utc": "2026-12-03T00:32:35+00:00",
    "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
    "region": "china",
@@ -3785,7 +3837,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cbebc3d12db480a8"
+   "id": "3e6f13712909b2e3"
   },
   {
    "source_id": "korea_herald_biz",
@@ -11185,10 +11237,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVFNNXVNcUtFQkg1MHBNRHJDNDgxWTBteE9fLUtZWGtVd3RYTWVpNFprX3liU0tZQWV4SGswdnRxWWw5Q3B6Q0w2TXJfMG13Rkl4cDlLNlM2eVRidjdmbkQ0ekJ2Y1Z0NmFWc3RhVnBNRW8yazl0UmhaQ0xVX3czMHNDamZpcTNNNS1pNHppZk51b3NDRkVVWmQwWVZyVVNZN2NjVGxCLVdqUmQ2?oc=5",
-   "published_utc": "2026-11-30T07:10:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXA5dTEyTGlMaTZXZTZPcFlYRnNFM2dxQTZmM3JlVnYwUEJzdEU5ZUowREhMdnBHUWxlWm5fZXJhbDFINWJyQ0ZTTzRQTGtLdXdraXZqYjNab2lObkhQU0c5dEJmcDhOQ015a182MG1EcEdXU1Z4OVFPZUt5RzVNdE51eG03djdES2J5YTFpeUR6WjBLekNKeldxYVBUenB6NGFZS2U4b3NvSnlq?oc=5",
+   "published_utc": "2026-11-30T07:06:00+00:00",
    "title_original": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
    "region": "japan",
    "topics": [
@@ -11198,7 +11250,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "54a5f4cbe239b3fa"
+   "id": "e2ba8054e1850a35"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -51824,58 +51876,6 @@
    "live_wire": true,
    "manual": false,
    "id": "04f4bf14d85972bb"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Honda upwardly revised its earnings forecast for this fiscal year due to weaker yen and increased sales of HVs",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261110de73795",
-   "published_utc": "2026-11-10T12:15:46+00:00",
-   "title_original": "ホンダ 今年度の業績見通しを上方修正 円安やHVの販売増で",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dcb4bfde57b50af4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC Board Approves Investment of Up to $500 Million in Each of Anthropic and OpenAI",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46R0HR:0/",
-   "published_utc": "2026-11-10T12:10:05+00:00",
-   "title_original": "Conselho da TSMC aprova investimento de até US$ 500 milhões em cada uma das empresas Anthropic e OpenAI",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "4cbdfc85a22bfae6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Puya Semiconductor (Shanghai) Plans To Seek Hong Kong Listing",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46R0YP:0-puya-semiconductor-shanghai-plans-to-seek-hong-kong-listing/",
-   "published_utc": "2026-11-10T12:06:24+00:00",
-   "title_original": "Puya Semiconductor (Shanghai) Plans To Seek Hong Kong Listing",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1a4401a15357c015"
   },
   {
    "source_id": "manual_ia",
