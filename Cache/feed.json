@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-04T22:42:48.191020+00:00",
- "collected_at_utc": "2026-12-04T22:42:48.191020+00:00",
+ "generated_at_utc": "2026-12-04T22:52:42.388753+00:00",
+ "collected_at_utc": "2026-12-04T22:52:42.388753+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,16 +11,8 @@
   "taiwan": 306,
   "korea": 803
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 28.8,
  "sources": [
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -38,12 +30,20 @@
    "newest": "2026-12-04T17:57:39+00:00"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-04T08:05:00+00:00"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "name": "DIGITIMES",
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T04:05:00+00:00"
+   "newest": "2026-12-04T06:22:05+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-04T22:30:23+00:00"
+   "newest": "2026-12-04T22:45:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T13:56:08+00:00"
+   "newest": "2026-12-04T17:46:26+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T07:14:53+00:00"
+   "newest": "2026-12-04T05:50:53+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T22:41:00+00:00"
+   "newest": "2026-12-04T22:51:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T19:40:55+00:00"
+   "newest": "2026-12-04T16:31:07+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T20:09:38+00:00"
+   "newest": "2026-12-04T22:45:09+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -342,9 +342,7 @@
    "newest": "2026-12-04T07:06:59+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_cn_caixin": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -551,8 +549,8 @@
    "id": "6589e5fdad98a277"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -566,7 +564,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -2209,7 +2207,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:49+00:00",
+   "published_utc": "2026-12-04T00:22:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
