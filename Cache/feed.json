@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T04:42:41.936204+00:00",
- "collected_at_utc": "2026-12-04T04:42:41.936204+00:00",
+ "generated_at_utc": "2026-12-04T04:52:44.768569+00:00",
+ "collected_at_utc": "2026-12-04T04:52:44.768569+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 975,
-  "china": 935,
-  "taiwan": 300,
+  "japan": 974,
+  "china": 937,
+  "taiwan": 299,
   "korea": 790
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-04T04:23:02+00:00"
+   "newest": "2026-12-04T04:43:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-04T03:12:19+00:00"
+   "newest": "2026-12-04T04:43:53+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T18:53:45+00:00"
+   "newest": "2026-12-04T03:10:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:21:00+00:00"
+   "newest": "2026-12-04T00:42:19+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T03:25:43+00:00"
+   "newest": "2026-12-04T04:30:16+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T04:41:00+00:00"
+   "newest": "2026-12-04T04:51:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T03:41:37+00:00"
+   "newest": "2026-12-04T04:31:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Quartr",
+   "title_en": "LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth",
+   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5028136:0-lx-a-cny-596m-q3-loss-accompanies-a-sharp-shift-toward-asset-light-growth/",
+   "published_utc": "2026-12-04T04:51:02+00:00",
+   "title_original": "LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cc8e7bc8012c8ddb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan eases as dollar gains on Fed tightening bets",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F09S:0-china-s-yuan-eases-as-dollar-gains-on-fed-tightening-bets/",
+   "published_utc": "2026-12-04T04:50:45+00:00",
+   "title_original": "China's yuan eases as dollar gains on Fed tightening bets",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a149c27dcfacf2b9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1175,6 +1210,24 @@
    "id": "bc6d8cbcf95120d3"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
+   "published_utc": "2026-12-03T20:48:45+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d48044ef05bc7481"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
    "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
@@ -1954,24 +2007,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
-   "published_utc": "2026-12-03T10:16:50+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "29f33c80399af1e5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "21财经",
    "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFp5TG8xVzN4X2RWZTcwV3ZicUE0eHRwRjlBdHFxNnZqeHNMMldVRHJ0dFAzMEYxb0NiaXEtMFllQWdrSTMtQkZZZERCYWdBcVdXcVBzeHZwVERlN2U5elNfdFBUQTU0SU15SHVhSGN1UkJEN1p2SmxEenFOZGFLTk84ODk4ZDlFZnY1WVJBOA?oc=5",
@@ -2321,7 +2356,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -2334,7 +2369,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bf18ca4d190a9e5a"
+   "id": "6bae314384187f4c"
   },
   {
    "source_id": "tradingview_live",
@@ -3532,7 +3567,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富网",
    "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHNIX0tXLVZ1THZVaW10VGxTUUtJVk42UmN1RmtYUjZtSkp1NEF2RW1BYlJHMzJBclRxaF9rbkNsRHN2ZngxNk1IV3ZsaHJyaWNVVk1jQV84TVl4VlZoWQ?oc=5",
    "published_utc": "2026-12-03T00:32:35+00:00",
    "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
    "region": "china",
@@ -3544,7 +3579,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cbebc3d12db480a8"
+   "id": "3e6f13712909b2e3"
   },
   {
    "source_id": "korea_herald_biz",
@@ -3722,7 +3757,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
    "published_utc": "2026-12-02T23:50:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances (Projections for Dec.)",
    "region": "japan",
@@ -3733,7 +3768,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2d6a36a576dae9fd"
+   "id": "ef17abf01ded5d86"
   },
   {
    "source_id": "tradingview_live",
@@ -5136,7 +5171,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
    "published_utc": "2026-12-02T08:00:00+00:00",
    "title_original": "Collateral Accepted by the Bank of Japan (End of Nov.)",
    "region": "japan",
@@ -5147,13 +5182,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3b83ccc879766efb"
+   "id": "0b30c8da39bdaaa3"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
    "published_utc": "2026-12-02T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -5164,7 +5199,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "33d710128507579c"
+   "id": "214026b665cb7bfd"
   },
   {
    "source_id": "mof_jp",
@@ -6305,7 +6340,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 30)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
    "published_utc": "2026-12-02T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 30)",
    "region": "japan",
@@ -6316,7 +6351,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ccd57842c7edaed4"
+   "id": "428f5ecfd7f55152"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -6425,7 +6460,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
    "published_utc": "2026-12-01T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
    "region": "japan",
@@ -6436,7 +6471,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "600f2ebefec78cb0"
+   "id": "6afed31cf727034a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7975,7 +8010,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bond Market Survey (November 2026)",
-   "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+   "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
    "published_utc": "2026-12-01T07:00:00+00:00",
    "title_original": "Bond Market Survey (November 2026)",
    "region": "japan",
@@ -7986,7 +8021,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c7e460937de937e8"
+   "id": "34084cf2cb73b5e2"
   },
   {
    "source_id": "tradingview_live",
@@ -8441,7 +8476,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
    "published_utc": "2026-12-01T04:00:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
    "region": "japan",
@@ -8453,7 +8488,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c53a171db52e861e"
+   "id": "2bdb65a28ef032cb"
   },
   {
    "source_id": "investing_live",
@@ -16001,7 +16036,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-   "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
    "published_utc": "2026-11-27T05:00:00+00:00",
    "title_original": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
    "region": "japan",
@@ -16013,7 +16048,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5066ceb34605b10f"
+   "id": "411b2010d021c418"
   },
   {
    "source_id": "gn_kr_bok",
@@ -20311,7 +20346,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
-   "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
+   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
    "published_utc": "2026-11-26T01:00:00+00:00",
    "title_original": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
    "region": "japan",
@@ -20323,7 +20358,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "40bf05921ee51b03"
+   "id": "a2c3a89a2c7a7d4e"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -22469,7 +22504,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-11-25T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -22480,7 +22515,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9774b75f82219d2f"
+   "id": "549870a4319d8a4a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -23060,7 +23095,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 20)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
    "published_utc": "2026-11-25T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 20)",
    "region": "japan",
@@ -23071,7 +23106,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "b60553de54255b1d"
+   "id": "be444052708be6fb"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -23235,7 +23270,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
-   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
    "region": "japan",
@@ -23246,13 +23281,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7938c77a2dbbd364"
+   "id": "b4f8915b3b052508"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Oct.)",
    "region": "japan",
@@ -23263,7 +23298,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a678b389c279217"
+   "id": "64a6caaf258be850"
   },
   {
    "source_id": "gn_kr_bok",
@@ -33484,7 +33519,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Developments in Real Exports and Real Imports",
-   "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
    "published_utc": "2026-11-19T07:00:00+00:00",
    "title_original": "Developments in Real Exports and Real Imports",
    "region": "japan",
@@ -33495,7 +33530,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ef504da8e8250954"
+   "id": "660ca9ffa7c57e97"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -40242,7 +40277,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
-   "url": "https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+   "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
    "published_utc": "2026-11-16T08:00:00+00:00",
    "title_original": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
    "region": "japan",
@@ -40253,13 +40288,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f94245510b4dba95"
+   "id": "be0c8fcd9beaaa1d"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-11-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Oct.)",
    "region": "japan",
@@ -40271,7 +40306,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "833565277eabd29f"
+   "id": "7ddd02cc4a182e90"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -48447,7 +48482,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 10)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
    "published_utc": "2026-11-12T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 10)",
    "region": "japan",
@@ -48458,7 +48493,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "67475814a75bd2f2"
+   "id": "05d53d3dae6e17f5"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -48640,7 +48675,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Corporate Goods Price Index (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
    "published_utc": "2026-11-11T23:50:00+00:00",
    "title_original": "Corporate Goods Price Index (Oct.)",
    "region": "japan",
@@ -48651,7 +48686,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "cd19d2c2b8bf1f43"
+   "id": "727f16863a398e46"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51844,43 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b2ecf43b34fa1dc4"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The pressure on foreign capital's remittances has not subsided. The New Taiwan dollar nearly broke through 33 yuan. The central bank's defense rose by 1.7 points.",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MWFZuTlg3WFBsLXRfTDdGbFY4YkhxU2w5YUNQdVVubjhPTkFMbWEyZ0VXNkhvVFhTUEhJeTV1ZngyZXV2c1dwNWtRbGVqQVZ2UGZHalpRbVduS1pOckE?oc=5",
-   "published_utc": "2026-11-10T10:35:00+00:00",
-   "title_original": "外資匯出壓力未消新台幣險破33元 央行防守升1.7分",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f6f9ba3fe06f371"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Economy Watcher Survey: Decline for the first time in 6 months, impact on consumption due to rising prices",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261110de73686",
-   "published_utc": "2026-11-10T10:30:56+00:00",
-   "title_original": "景気ウォッチャー調査 6か月ぶり低下 物価上昇など消費に影響",
-   "region": "japan",
-   "topics": [
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "27e77dda8b70fe6c"
   },
   {
    "source_id": "manual_ia",

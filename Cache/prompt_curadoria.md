@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T04:42:41.936204+00:00
+Última coleta: 2026-12-04T04:52:44.768569+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          935
-  🇹🇼 Taiwan         300
+  🇯🇵 Japão          974
+  🇨🇳 China          937
+  🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
+  - [china] China's yuan eases as dollar gains on Fed tightening bets
   - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
   - [korea] AI storage boom lifts NAND sales to record, locks up 2028 supply
   - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
   - [korea] Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks
   - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
-  - [korea] Seoul shares start sharply higher on chip gains
-  - [china] The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Furthe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T04:42:42+00:00",
+      "published_utc": "2026-12-04T04:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
