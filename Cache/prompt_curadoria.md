@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T17:42:47.046507+00:00
+Última coleta: 2026-12-04T17:52:42.523287+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [japan] Former Foreign Minister Iwaya revised the three security documents: “Defense costs should not be covered by ta
   - [japan] Yen Risks Further Slide as Payrolls Loom After US-Japan Talks
   - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
+  - [japan] Japan approves fiscal 2027 budget policy
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Yomiuri: Daito Trust Construction Eyes 5 Billion Yen Target for Trailer Hotel Business
-  - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T17:42:47+00:00",
+      "published_utc": "2026-12-04T17:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
