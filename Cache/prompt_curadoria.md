@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T07:32:47.575280+00:00
+Última coleta: 2026-12-04T07:42:43.375894+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          932
+  🇯🇵 Japão          982
+  🇨🇳 China          930
   🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  798
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say
   - [korea] Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn
   - [china] China's Full-Year GDP Growth May Reach 4.6% for 2026 — Market Talk
   - [korea] 500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [korea] Why is SK Hynix stock sliding today?
   - [korea] Why is Samsung Electronics stock sliding today?
   - [korea] Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order
+  - [japan] Japan Property Developer Eyes Cram School Deals as Costs Rise
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
   - [korea] Gyeongsangbuk-do Attracts the Most Regional Revitalization Investment Fund Projects Nationwide, Paving the Way
   - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
-  - [korea] US$1 tln export milestone
-  - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T07:32:47+00:00",
+      "published_utc": "2026-12-04T07:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
