@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T01:12:43.085796+00:00
+Última coleta: 2026-12-04T01:22:44.858175+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          930
-  🇹🇼 Taiwan         304
+  🇨🇳 China          931
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 11
+  - [china] China's central bank to assess AI impact, keep policy supportive
+  - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
   - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
   - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
   - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
-  - [korea] [At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per yea
-  - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
-  - [japan] Yen Climbs Amid Rising Intervention Risks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T01:12:43+00:00",
+      "published_utc": "2026-12-04T01:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
