@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T03:12:48.754513+00:00
+Última coleta: 2026-12-04T03:22:41.013558+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          973
@@ -55,8 +55,8 @@ Total: 3000 manchetes
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [korea] South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge
+  - [china] Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
-  - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T03:12:48+00:00",
+      "published_utc": "2026-12-04T03:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
