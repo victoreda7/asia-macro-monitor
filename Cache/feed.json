@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T18:12:43.298448+00:00",
- "collected_at_utc": "2026-12-04T18:12:43.298448+00:00",
+ "generated_at_utc": "2026-12-04T18:22:42.689522+00:00",
+ "collected_at_utc": "2026-12-04T18:22:42.689522+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 975,
-  "china": 924,
-  "taiwan": 299,
+  "china": 923,
+  "taiwan": 300,
   "korea": 802
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T06:22:05+00:00"
+   "newest": "2026-12-04T04:05:00+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-04T18:07:16+00:00"
+   "newest": "2026-12-04T18:21:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T13:46:00+00:00"
+   "newest": "2026-12-04T10:48:13+00:00"
   },
   {
    "source_id": "ked_global",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T05:50:53+00:00"
+   "newest": "2026-12-04T07:14:53+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T10:35:20+00:00"
+   "newest": "2026-12-04T15:46:07+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-04T17:46:23+00:00"
+   "newest": "2026-12-04T18:16:23+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T18:11:51+00:00"
+   "newest": "2026-12-04T18:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Apple’s Cook, Broadcom’s Tan, Qualcomm’s Amon, AMD’s Su attending Trump event at TSMC Arizona facility - TSMC",
+   "url": "https://www.investing.com/news/pro/apples-cook-broadcoms-tan-qualcomms-amon-amds-su-attending-trump-event-at-tsmc-arizona-facility--tsmc-432SI-5067842",
+   "published_utc": "2026-12-04T18:21:01+00:00",
+   "title_original": "Apple’s Cook, Broadcom’s Tan, Qualcomm’s Amon, AMD’s Su attending Trump event at TSMC Arizona facility - TSMC",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "decbaf0480cfc2df"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1185,10 +1202,27 @@
    "id": "642cf0a54b4ddd66"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "Behind the 800 billion buyout reverse repurchase: Is it liquidity protection during the New Year, or is it the \"flooding\" expected by the market?",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDlNY2ZLT1VuekRmSGVxNG5UY0E4eHN2enI1SWxpNmtrVzNTbkNZc1FxbG5jUzlwSzRyNE42UXJpSVJkSjA5aUVaWFIzRFQ4X2JCYzQzSGJlYTdtanY4ajlaU1NDV3Z6TnJTTjdXOEtyOThHc3VVLWNyekFlb0ttd0xvcjBYZnJVd3J2MTJ6RQ?oc=5",
+   "published_utc": "2026-12-04T07:14:53+00:00",
+   "title_original": "8000亿买断式逆回购背后：是跨年流动性呵护，还是市场期待的\"大水漫灌\"？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0a6a43778377c47"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "프라임경제",
    "title_en": "Bank of Korea Governor Shin Hyun-song \"Overseas extreme weather also has an impact on monetary policy conditions.\"",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVTgwQlpIOC1sQXZtNW1XMEp6bk55Wmdrd3RuVEptaFUxOTV3cVBEUWM5S3cyZVp4cFB1UlJ6bkVYSUVUbXVpeFdON2NadjdRa2xIanVKOWJ5S0hCRFJCWg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYlZHZlZqaDJrYXhtYkRodjhRcEVGOEYyMWx4dFJfc2pEbnVscWZFV2pWRnpFd0J2VlhCWW5xUW1Vc0VqU3M4TlBZdUVZNlJ6dlFDWFducnNDY2ZTRE9zVl9rejEyUUhENGJtUThvV2haQQ?oc=5",
    "published_utc": "2026-12-04T07:06:59+00:00",
    "title_original": "신현송 한은 총재 \"해외 극한기상도 통화정책 여건에 영향\"",
    "region": "korea",
@@ -1200,7 +1234,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "60de0da4a4d10e3a"
+   "id": "73f70a3d0e85d5c4"
   },
   {
    "source_id": "nhk_economy",
@@ -1758,6 +1792,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launched a 223 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRzZmRWZEVElaR2h2dmZ5TWtTeXFYMmdDeWdXSlE0MUJkUGhpWVFNZnhVNG1oX3VLa0UzODQ2Z3VYNTk5dThmc2ZBeVJ6cWU0N1pvWkx6TWo?oc=5",
+   "published_utc": "2026-12-04T02:08:00+00:00",
+   "title_original": "央行开展2230亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5248feb675c6bd0d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "中国青年网",
    "title_en": "On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CZWtXc205OGFUMThnbF9aV0hQMk9kRnh4eHdaUmV0dlhETElIc1NyNmFHMUFZRHc0a3BmM0ZWY1IzQmtsN3dRT2thdWhxeHhMTFhNNEZxNkR0RlBPRjZBaXplUTlwT0U?oc=5",
@@ -1825,24 +1877,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0bdfa60ccb6d7412"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank launched a 223 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWDlyNTNsenJxQzBJOGczZkpQQ3I4Y2prV0NGSUtvV2JMSExNN0MzeUNNOFJ0Q2pId0hEM1RnRlBpZS1VN05vdmJldFJqQnY0QlRz?oc=5",
-   "published_utc": "2026-12-04T01:21:00+00:00",
-   "title_original": "央行开展2230亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d8aeadbfd8ac80f0"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1986,7 +2020,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:49+00:00",
+   "published_utc": "2026-12-04T00:22:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -2782,7 +2816,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "비즈월드",
    "title_en": "The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41eGRLLWQ5M1ZDWkRjTmRqMHJ4M051REhZOWt4QnR3ak5VV2RHX3pOckZoTjlTb250LXM0bGpGVVJSZG5QcmFralIyQ3JEbWxRWEwweWpVUVJoWGNLZVI4MHFScnZsVFQ2Rmpr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XUnFXekpsZjRDSDVEVlAwTmExbFJXdDlPbk5XYU9ZMlg0U3dsU0ZKeThQMWppeFV3VkpYdDh0cWo0bS1QOGd3ZlZXN2tRTVpKRzFKV3VYdkxtRXJPaU9VQ29TM1NkQWZ4dmc?oc=5",
    "published_utc": "2026-12-03T11:35:00+00:00",
    "title_original": "기준금리 인상에 주담대 5% 목전…은행 4분기 NIM 는다",
    "region": "korea",
@@ -2793,7 +2827,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c9604356005e7545"
+   "id": "7dfc0221419e43f9"
   },
   {
    "source_id": "tradingview_live",
@@ -3319,7 +3353,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -3332,7 +3366,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6bae314384187f4c"
+   "id": "bf18ca4d190a9e5a"
   },
   {
    "source_id": "tradingview_live",
@@ -3818,23 +3852,6 @@
    "id": "5cdbfd2302c77c97"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVc2MjdlUzZUR0t2OGRkRVNwMENROXNKbm9MMUNtdU43cWZ2VlJ5NXVSeXJ6d2Rybm56R3NNWERpQXk5S3ZBR2FaQXU1TUNpUjJuSHZiMHhQaGc2TUt0STJBUmJFSm1zMkFpTXBUajVqUEVKdWNWc0pWeE9BdzJEcm14TnV0NTgxUnV4d0VDNGMxZHctN1p4ZklaaDdNdTdoeGs3elVqQkNQUDZ2SndlRm1kYw?oc=5",
-   "published_utc": "2026-12-03T06:04:31+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3718b35a6a3904a7"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
@@ -3884,6 +3901,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmtSMDlqVENqS3dzbnhYSktlUFhQbkVhaV96OEx4ejlIZ3NJRk1YSDJwYnNiZVU3eW5scVhQbkVIRXhERmFqR0o2VE5uQnNHVndhV05RWFBGZUVVSlc5a2NSUTMyREJUQm92RHNOSG1Mc000N2NfSFB6dlZGQ2UyQmVDOFJ5ejRPbXFkdlJDbzhnOGladTAwcjF2NjZSTW9qbDdKU2dRaWRPNy00bHVCSFV3WQ?oc=5",
+   "published_utc": "2026-12-03T05:48:00+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4bcc712bf0e13fb1"
   },
   {
    "source_id": "investing_live",
@@ -8174,23 +8208,6 @@
    "id": "7f01284e1e0f86e9"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-12-01T11:48:31+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
@@ -9381,6 +9398,23 @@
    "live_wire": false,
    "manual": false,
    "id": "efe87b7d41bce41a"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
+   "published_utc": "2026-12-01T04:57:57+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6d67bba34b5c91cf"
   },
   {
    "source_id": "gn_kr_mk",
@@ -12027,10 +12061,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVFNNXVNcUtFQkg1MHBNRHJDNDgxWTBteE9fLUtZWGtVd3RYTWVpNFprX3liU0tZQWV4SGswdnRxWWw5Q3B6Q0w2TXJfMG13Rkl4cDlLNlM2eVRidjdmbkQ0ekJ2Y1Z0NmFWc3RhVnBNRW8yazl0UmhaQ0xVX3czMHNDamZpcTNNNS1pNHppZk51b3NDRkVVWmQwWVZyVVNZN2NjVGxCLVdqUmQ2?oc=5",
-   "published_utc": "2026-11-30T07:10:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXA5dTEyTGlMaTZXZTZPcFlYRnNFM2dxQTZmM3JlVnYwUEJzdEU5ZUowREhMdnBHUWxlWm5fZXJhbDFINWJyQ0ZTTzRQTGtLdXdraXZqYjNab2lObkhQU0c5dEJmcDhOQ015a182MG1EcEdXU1Z4OVFPZUt5RzVNdE51eG03djdES2J5YTFpeUR6WjBLekNKeldxYVBUenB6NGFZS2U4b3NvSnlq?oc=5",
+   "published_utc": "2026-11-30T07:06:00+00:00",
    "title_original": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
    "region": "japan",
    "topics": [
@@ -12040,7 +12074,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "54a5f4cbe239b3fa"
+   "id": "e2ba8054e1850a35"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -13360,7 +13394,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYm00Z0NGU3BocFVFQWJ5cVYzN2tWSjF4RUtLd3ZYekMxMS14U2hveVg0Nm1nRVB4cm4wbFdLcllKeXJGQzJDTUU1YWFLb2VuV3E1Q3dUMnpyZ1I3TXowYjJySmlrdzlXV1dwaDhnUVB4S09G?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "2026年11月中国采购经理指数运行情况",
    "region": "china",
@@ -13371,7 +13405,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7ce2715b785063fc"
+   "id": "bc878dad82f35759"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -14675,9 +14709,9 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "유스연합",
+   "source_name": "한국IT산업뉴스",
    "title_en": "Bank of Korea raises base interest rate to 3.25%... Leave open the possibility of further increases",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92Y295eVEtVWoyc2NBbkdnSWoyeEpzSDhxQ1dRQlpfZ0tVdWJCUlVLNE9XamdaSEdUTmdqeHNTOGtZRkU2TFVaWHhPZUJiY2lfZkpJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96YkJvdWlULUN4WU9ONzB2anVIa0JvYUpTVUFRSC1ZTklHUldCcFRCNUlNSVRlQXlqajJhd0dhenVEX0Zaa2p4X3N4c0M?oc=5",
    "published_utc": "2026-11-29T00:49:37+00:00",
    "title_original": "한국은행, 기준금리 3.25%로 인상…추가 인상 가능성도 열어둬",
    "region": "korea",
@@ -14688,7 +14722,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1aa4c4a3c0ebb1ec"
+   "id": "0d13d959f9a59769"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51840,42 +51874,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9529a66bd06ff571"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机网易网",
-   "title_en": "The central bank conducts 187 billion yuan in overnight reverse repurchase operations today",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hellNQlNnMzBFUFBWQXlKSTVrT0dmRWMyalJvNmFPV1NIUGh2ZzdmcVFFUDEtTUJrdFpyeE13ZV9DYVRubGNZLXRPUmNZb2pSdW9FUEdUU3V3UGVWSFkxcG1B?oc=5",
-   "published_utc": "2026-11-11T01:27:06+00:00",
-   "title_original": "央行今日进行1870亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a697cd522f0ab6c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中新经纬",
-   "title_en": "The central bank launches 187 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sN2JDRk9MMXo0Sk5wX19aaFRsZmNTeVp1NU9HeEVCVllPVEE3VkRTemFOeVA4Y2xNQ1Q4ekFoY0ZIenowOGVOZW9kTVlueDhObmJ0WkdrckJnUGtsNHF6SC0xdVU?oc=5",
-   "published_utc": "2026-11-11T01:22:00+00:00",
-   "title_original": "央行开展1870亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "04e6fd231d2a88cf"
   },
   {
    "source_id": "manual_ia",
