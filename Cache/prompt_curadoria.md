@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T02:12:45.977535+00:00
+Última coleta: 2026-12-04T02:22:42.850156+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -45,6 +45,7 @@ Total: 3000 manchetes
   - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
   - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
+  - [korea] South Korean Won Hits Two-Year High as Next Year's Forecasts Diverge
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
   - [japan] Amid reports that the Bank of Japan is likely to raise interest rates, can I apply for the fixed deposit winte
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change
   - [china] Sen. Britt Spars With Huang Over Chip Sales to China — WSJ
   - [japan] Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook
-  - [japan] Japan, US finance chiefs affirm currency vigilance as yen weakens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T02:12:46+00:00",
+      "published_utc": "2026-12-04T02:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
