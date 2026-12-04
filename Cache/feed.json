@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T23:33:00.202690+00:00",
- "collected_at_utc": "2026-12-04T23:33:00.202690+00:00",
+ "generated_at_utc": "2026-12-04T23:42:58.276299+00:00",
+ "collected_at_utc": "2026-12-04T23:42:58.276299+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 973,
+  "japan": 972,
   "china": 918,
-  "taiwan": 307,
+  "taiwan": 308,
   "korea": 802
  },
- "elapsed_s": 46.6,
+ "elapsed_s": 44.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T10:48:13+00:00"
+   "newest": "2026-12-04T13:46:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T17:46:26+00:00"
+   "newest": "2026-12-04T13:56:08+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T11:22:46+00:00"
+   "newest": "2026-12-04T04:25:38+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T23:30:00+00:00"
+   "newest": "2026-12-04T23:39:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
+   "published_utc": "2026-12-04T23:42:57.422089+00:00",
+   "title_original": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ca1732cb28fb08c1"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -566,8 +583,8 @@
    "id": "6589e5fdad98a277"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -581,7 +598,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -1043,23 +1060,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1528f828380df7e5"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan approves fiscal 2027 budget policy",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdXp1WWR6TDdrTUpDS2R3X0M3S2M1Y1ZPd3E0d0xWS2R2al83U2lnWWpvcXItMVZNWTIxcmoxUXpaLTFkdmNkcHJ2VjhPVmJaY3pIR2J0WEVmUDU1cktuZHl5Zw?oc=5",
-   "published_utc": "2026-12-04T11:22:46+00:00",
-   "title_original": "Japan approves fiscal 2027 budget policy",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6b80da440efa2f39"
   },
   {
    "source_id": "tradingview_live",
@@ -2220,11 +2220,28 @@
    "id": "34021edb074171fe"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan approves fiscal 2027 budget policy",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdXp1WWR6TDdrTUpDS2R3X0M3S2M1Y1ZPd3E0d0xWS2R2al83U2lnWWpvcXItMVZNWTIxcmoxUXpaLTFkdmNkcHJ2VjhPVmJaY3pIR2J0WEVmUDU1cktuZHl5Zw?oc=5",
+   "published_utc": "2026-12-04T00:23:46+00:00",
+   "title_original": "Japan approves fiscal 2027 budget policy",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6b80da440efa2f39"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:00+00:00",
+   "published_utc": "2026-12-04T00:22:49+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -51852,23 +51869,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1cda95ddc37ec36a"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan expects continued appropriate policy management to achieve sustainable and stable 2% target - Prime Minister Takaichi (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSW84cV84MXR5bWVDQlh0YVVaREpKV0xCclJxQWd0QXdlbUxFUFpqY190bmxhS09VQVFBYWw4aDc5dzcxdXJ0bzFObEcwbEx0a21EeEJKMlJyNHR0ZmRPZS1qS2lXLWRnQ2VNVHQ4a0FzRkRtdW9zeEc5ZVZSTHc?oc=5",
-   "published_utc": "2026-11-11T02:34:30+00:00",
-   "title_original": "日銀、2％目標の持続的・安定的実現へ適切な政策運営引き続き期待＝高市首相（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "676f40f64c8d4624"
   },
   {
    "source_id": "manual_ia",
