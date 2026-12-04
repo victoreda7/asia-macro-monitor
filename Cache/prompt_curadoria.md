@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T03:52:42.716209+00:00
+Última coleta: 2026-12-04T04:02:44.678356+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          935
+  🇨🇳 China          936
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [korea] US$1 tln export milestone
   - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
   - [korea] What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics
+  - [china] The central bank launched 800 billion yuan of buyout reverse repurchase today, with an additional 300 billion 
   - [china] NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China
   - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [korea] Korean Won Advances to Two-Year High, Defying Dollar Strength
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] "Prices in Japan are high." Belgian tourists were surprised by the cost. Google highly praised the spectacular
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
-  - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T03:52:42+00:00",
+      "published_utc": "2026-12-04T04:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
