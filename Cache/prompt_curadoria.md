@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T09:02:43.593752+00:00
+Última coleta: 2026-12-04T09:12:43.181058+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
+  🇯🇵 Japão          980
   🇨🇳 China          930
-  🇹🇼 Taiwan         292
+  🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Yomiuri: Daito Trust Construction Eyes 5 Billion Yen Target for Trailer Hotel Business
   - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDis
   - [taiwan] IEAT 2026 International Wine Products Trade Promotion Conference Gathers Wines from 30 Countries, and the Exhi
   - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
-  - [taiwan] Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T09:02:43+00:00",
+      "published_utc": "2026-12-04T09:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
