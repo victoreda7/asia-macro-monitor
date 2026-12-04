@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T06:52:42.687008+00:00
+Última coleta: 2026-12-04T07:03:08.372677+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
+  🇯🇵 Japão          978
   🇨🇳 China          934
-  🇹🇼 Taiwan         296
+  🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation E
   - [china] Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidia
   - [japan] Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen
   - [japan] [Today's Oha Biz Friday, December 4th] “The yen is weak for the first time in about 4 months” What is the back
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
   - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
-  - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T06:52:42+00:00",
+      "published_utc": "2026-12-04T07:03:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
