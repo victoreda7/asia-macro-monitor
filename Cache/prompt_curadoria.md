@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T01:22:44.858175+00:00
+Última coleta: 2026-12-04T01:32:47.574777+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          931
+  🇨🇳 China          929
   🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
+  - [korea] South Korean stocks surge 20% in seven sessions as AI chipmakers jump
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 11
-  - [china] China's central bank to assess AI impact, keep policy supportive
   - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
   - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
   - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
+  - [korea] Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
   - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
@@ -36,6 +38,7 @@ Total: 3000 manchetes
   - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
   - [china] Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China
   - [china] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China
+  - [japan] Amid reports that the Bank of Japan is likely to raise interest rates, can I apply for the fixed deposit winte
   - [japan] Finance Minister Katayama meets with Secretary Bessent, agreeing to be highly cautious on foreign exchange iss
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase operation
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] “Prime Minister Takaichi asked me to help him take down the Ministry of Finance.” Liberal Democratic Party mem
   - [china] UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders
   - [china] China Chip-Smuggling Concerns Date Back to Biden Administration — WSJ
-  - [china] Explainer-Nvidia faces new congressional push to curb China’s access to AI chips
-  - [japan] Dollar rallies on Fed rate hike bets; holds above 160 yen
-  - [china] China Central Bank Chief Touts Sound Financing for Nation’s AI
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T01:22:45+00:00",
+      "published_utc": "2026-12-04T01:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
