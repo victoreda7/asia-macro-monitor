@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T19:12:43.012019+00:00
+Última coleta: 2026-12-04T19:22:43.439013+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
+  🇯🇵 Japão          974
   🇨🇳 China          922
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  803
+  🇰🇷 Coreia do Sul  804
 
 ## O que já está no feed (não repita)
 
@@ -30,6 +30,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
+  - [korea] SK hynix Withdraws Plan to Build 59 Trillion Won NAND Plants in New York State: Reuters
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
   - [korea] SK Hynix desiste de fábrica de chips em Nova York avaliada em mais de US$ 45 bilhões, segundo fontes
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's memory chip maker Kioxia files draft registration for U.S. listing
   - [korea] [Photo] BOK, FSS and KMA Conference on Climate Response
   - [taiwan] Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant
-  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T19:12:43+00:00",
+      "published_utc": "2026-12-04T19:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
