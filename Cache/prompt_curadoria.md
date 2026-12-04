@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T07:22:43.819893+00:00
+Última coleta: 2026-12-04T07:32:47.575280+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          980
-  🇨🇳 China          933
-  🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  796
+  🇨🇳 China          932
+  🇹🇼 Taiwan         290
+  🇰🇷 Coreia do Sul  798
 
 ## O que já está no feed (não repita)
 
+  - [korea] Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn
+  - [china] China's Full-Year GDP Growth May Reach 4.6% for 2026 — Market Talk
+  - [korea] 500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won
   - [china] Shiseido To End Production At Shanghai Factory Of Chinese Subsidiary Shiseido Cosmetics
   - [korea] Bank of Korea Governor Shin Hyun-song "Overseas extreme weather also has an impact on monetary policy conditio
   - [japan] Stock price below 60,000 yen Sell orders centered on AI/semiconductor related stocks
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
   - [korea] US$1 tln export milestone
   - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
-  - [korea] What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics
-  - [china] The central bank launched 800 billion yuan of buyout reverse repurchase today, with an additional 300 billion 
-  - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T07:22:44+00:00",
+      "published_utc": "2026-12-04T07:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
