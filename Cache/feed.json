@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T09:22:45.732561+00:00",
- "collected_at_utc": "2026-12-04T09:22:45.732561+00:00",
+ "generated_at_utc": "2026-12-04T09:32:42.445473+00:00",
+ "collected_at_utc": "2026-12-04T09:32:42.445473+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 981,
-  "china": 930,
+  "china": 931,
   "taiwan": 293,
-  "korea": 796
+  "korea": 795
  },
- "elapsed_s": 30.6,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T08:53:11+00:00"
+   "newest": "2026-12-04T08:51:30+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T08:50:00+00:00"
+   "newest": "2026-12-04T09:30:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T08:03:00+00:00"
+   "newest": "2026-12-03T11:06:18+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T18:11:47+09:00"
+   "newest": "2026-12-04T18:25:30+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T17:12:00+09:00"
+   "newest": "2026-12-04T18:28:16+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T09:21:59+00:00"
+   "newest": "2026-12-04T09:31:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-04T08:33:56+00:00"
+   "newest": "2026-12-04T09:27:36+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T06:25:10+00:00"
+   "newest": "2026-12-04T07:48:55+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T09:06:15+00:00"
+   "newest": "2026-12-04T09:26:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,57 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China central bank official says trade imbalance debate too focused on surpluses",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F07Q:0-china-central-bank-official-says-trade-imbalance-debate-too-focused-on-surpluses/",
+   "published_utc": "2026-12-04T09:31:01+00:00",
+   "title_original": "China central bank official says trade imbalance debate too focused on surpluses",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "17f79aa66ebd9c00"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan's memory chip maker Kioxia files draft registration for U.S. listing",
+   "url": "https://www.tradingview.com/news/seekingalpha:5bea57e18094b:0-japan-s-memory-chip-maker-kioxia-files-draft-registration-for-u-s-listing/",
+   "published_utc": "2026-12-04T09:29:17+00:00",
+   "title_original": "Japan's memory chip maker Kioxia files draft registration for U.S. listing",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "78d786ac0e4d5c8e"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "[Photo] BOK, FSS and KMA Conference on Climate Response",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02emM2UElUWHNnUENHaVo2aVFMZnFsSFVrZ1hxYUEyNkRmZjh2OVR6WUhkVzBGTXdacHVmS2lFY3A4LV9sbUp6WWJnRkxtRTFHamc?oc=5",
+   "published_utc": "2026-12-04T09:26:22+00:00",
+   "title_original": "[Photo] BOK, FSS and KMA Conference on Climate Response",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d989e88fc9cae8d3"
+  },
   {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
@@ -1522,7 +1573,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHVMb3U1SjVHWksxZkRhbHhSUk96NXQ0QnUwVjdqcnBCWHp4aExNS0paaXdmYmdaOERSaDJWbFR3dGZxODBOdXpUMG1HSGN4UWR2M19Gd2l6czhxVVhQNXhVVlpLVmV5emFVTDVoVzhYNTZxV2xnc2I0X29ReWJNVUFpVHI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nMUtFTzNhTUQ5RlZsMVhGZDdYMjBDRlF2cGZPZ01xWlp3TzRoMWtDMHpWM1dPQjBrZTRoVXR4Zk1iM3R6VEtFak1SaVFKVGhtb09US2R3dnVydw?oc=5",
    "published_utc": "2026-12-04T01:00:56+00:00",
    "title_original": "Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct",
    "region": "korea",
@@ -1533,7 +1584,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5418d95205d0b022"
+   "id": "221285e086da8c86"
   },
   {
    "source_id": "tradingview_live",
@@ -1568,40 +1619,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2f01700a328140ef"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203010727:0-yen-s-danger-zone-seen-at-162-163-per-dollar-market-talk/",
-   "published_utc": "2026-12-04T00:46:00+00:00",
-   "title_original": "Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8851c42e0c0a6ee2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks",
-   "url": "https://www.tradingview.com/news/cnbctv:1060cbc3d094b:0/",
-   "published_utc": "2026-12-04T00:43:46+00:00",
-   "title_original": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7b472cbbc988a9da"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1811,6 +1828,24 @@
    "live_wire": false,
    "manual": false,
    "id": "bc6d8cbcf95120d3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
+   "published_utc": "2026-12-03T20:48:45+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d48044ef05bc7481"
   },
   {
    "source_id": "tradingview_live",
@@ -2609,24 +2644,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
-   "published_utc": "2026-12-03T10:16:50+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "29f33c80399af1e5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "21财经",
    "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFp5TG8xVzN4X2RWZTcwV3ZicUE0eHRwRjlBdHFxNnZqeHNMMldVRHJ0dFAzMEYxb0NiaXEtMFllQWdrSTMtQkZZZERCYWdBcVdXcVBzeHZwVERlN2U5elNfdFBUQTU0SU15SHVhSGN1UkJEN1p2SmxEenFOZGFLTk84ODk4ZDlFZnY1WVJBOA?oc=5",
@@ -2976,7 +2993,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -2989,7 +3006,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bf18ca4d190a9e5a"
+   "id": "6bae314384187f4c"
   },
   {
    "source_id": "tradingview_live",
@@ -3475,23 +3492,6 @@
    "id": "5cdbfd2302c77c97"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVc2MjdlUzZUR0t2OGRkRVNwMENROXNKbm9MMUNtdU43cWZ2VlJ5NXVSeXJ6d2Rybm56R3NNWERpQXk5S3ZBR2FaQXU1TUNpUjJuSHZiMHhQaGc2TUt0STJBUmJFSm1zMkFpTXBUajVqUEVKdWNWc0pWeE9BdzJEcm14TnV0NTgxUnV4d0VDNGMxZHctN1p4ZklaaDdNdTdoeGs3elVqQkNQUDZ2SndlRm1kYw?oc=5",
-   "published_utc": "2026-12-03T06:04:31+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3718b35a6a3904a7"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
@@ -3541,6 +3541,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmtSMDlqVENqS3dzbnhYSktlUFhQbkVhaV96OEx4ejlIZ3NJRk1YSDJwYnNiZVU3eW5scVhQbkVIRXhERmFqR0o2VE5uQnNHVndhV05RWFBGZUVVSlc5a2NSUTMyREJUQm92RHNOSG1Mc000N2NfSFB6dlZGQ2UyQmVDOFJ5ejRPbXFkdlJDbzhnOGladTAwcjF2NjZSTW9qbDdKU2dRaWRPNy00bHVCSFV3WQ?oc=5",
+   "published_utc": "2026-12-03T05:48:00+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4bcc712bf0e13fb1"
   },
   {
    "source_id": "investing_live",
@@ -11650,10 +11667,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVFNNXVNcUtFQkg1MHBNRHJDNDgxWTBteE9fLUtZWGtVd3RYTWVpNFprX3liU0tZQWV4SGswdnRxWWw5Q3B6Q0w2TXJfMG13Rkl4cDlLNlM2eVRidjdmbkQ0ekJ2Y1Z0NmFWc3RhVnBNRW8yazl0UmhaQ0xVX3czMHNDamZpcTNNNS1pNHppZk51b3NDRkVVWmQwWVZyVVNZN2NjVGxCLVdqUmQ2?oc=5",
-   "published_utc": "2026-11-30T07:10:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXA5dTEyTGlMaTZXZTZPcFlYRnNFM2dxQTZmM3JlVnYwUEJzdEU5ZUowREhMdnBHUWxlWm5fZXJhbDFINWJyQ0ZTTzRQTGtLdXdraXZqYjNab2lObkhQU0c5dEJmcDhOQ015a182MG1EcEdXU1Z4OVFPZUt5RzVNdE51eG03djdES2J5YTFpeUR6WjBLekNKeldxYVBUenB6NGFZS2U4b3NvSnlq?oc=5",
+   "published_utc": "2026-11-30T07:06:00+00:00",
    "title_original": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
    "region": "japan",
    "topics": [
@@ -11663,7 +11680,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "54a5f4cbe239b3fa"
+   "id": "e2ba8054e1850a35"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -51860,23 +51877,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f9b4758be2bfd335"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GlobeNewswire",
-   "title_en": "Exicure, Inc. Announces Agreement to Sell GPC-100 Program Assets to GPCRT Inc. for KRW 6.5 Billion",
-   "url": "https://www.tradingview.com/news/globenewswire:65b93942c094b:0-exicure-inc-announces-agreement-to-sell-gpc-100-program-assets-to-gpcrt-inc-for-krw-6-5-billion/",
-   "published_utc": "2026-11-10T20:50:00+00:00",
-   "title_original": "Exicure, Inc. Announces Agreement to Sell GPC-100 Program Assets to GPCRT Inc. for KRW 6.5 Billion",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "51a1775db9a41a16"
   },
   {
    "source_id": "manual_ia",
