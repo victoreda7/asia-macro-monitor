@@ -7,27 +7,32 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T07:03:08.372677+00:00
+Última coleta: 2026-12-04T07:12:45.785522+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          934
-  🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  793
+  🇯🇵 Japão          980
+  🇨🇳 China          933
+  🇹🇼 Taiwan         291
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea Governor Shin Hyun-song "Overseas extreme weather also has an impact on monetary policy conditio
+  - [japan] Stock price below 60,000 yen Sell orders centered on AI/semiconductor related stocks
   - [japan] (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation E
+  - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
   - [china] Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidia
   - [japan] Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen
   - [japan] [Today's Oha Biz Friday, December 4th] “The yen is weak for the first time in about 4 months” What is the back
+  - [korea] What Top Investors Are Doing Now: Buy Plunging Chips, Sell Hyundai Mobis
   - [japan] Keio Corporation - To Buy Back Up To 2.9% Of Own Shares Worth 10 Billion Yen
   - [korea] Samsung Electronics wins record $200b export award amid AI memory boom
   - [korea] Samsung Electronics wins record US$200 bln export award amid AI memory boom
+  - [japan] Chitose takes manufacturing, Sapporo focuses on R&D as Rapidus leads Japan's semiconductor revival
   - [japan] Japan-born imitation crab boom comes back home in higher food costs
   - [korea] Why is SK Hynix stock sliding today?
   - [korea] Why is Samsung Electronics stock sliding today?
-  - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
+  - [korea] Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched 800 billion yuan of buyout reverse repurchase today, with an additional 300 billion 
   - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [korea] Korean Won Advances to Two-Year High, Defying Dollar Strength
-  - [china] China's central bank to assess AI impact, keep policy supportive
-  - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
-  - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
-  - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T07:03:08+00:00",
+      "published_utc": "2026-12-04T07:12:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
