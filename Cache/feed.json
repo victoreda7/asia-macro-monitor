@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T05:42:43.789290+00:00",
- "collected_at_utc": "2026-12-04T05:42:43.789290+00:00",
+ "generated_at_utc": "2026-12-04T05:52:40.904039+00:00",
+ "collected_at_utc": "2026-12-04T05:52:40.904039+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 973,
-  "china": 938,
+  "japan": 974,
+  "china": 937,
   "taiwan": 298,
   "korea": 791
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T05:37:54+00:00"
+   "newest": "2026-12-04T05:23:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-04T05:24:19+00:00"
+   "newest": "2026-12-04T05:43:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-04T05:18:15+00:00"
+   "newest": "2026-12-04T05:43:52+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T20:39:14+00:00"
+   "newest": "2026-12-04T05:46:24+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-04T05:22:05+00:00"
+   "newest": "2026-12-04T05:43:12+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T02:00:23+00:00"
+   "newest": "2026-12-04T04:19:07+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T05:40:55+00:00"
+   "newest": "2026-12-04T05:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47E20H:0-boj-sees-rising-inflation-risks-but-no-wage-price-spiral-sources-say/",
+   "published_utc": "2026-12-04T05:48:33+00:00",
+   "title_original": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e6b60571a73b71ac"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -740,6 +758,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7370e1c2b7e45d4d"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China's central bank to assess AI impact, keep policy supportive",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5",
+   "published_utc": "2026-12-04T01:44:19+00:00",
+   "title_original": "China's central bank to assess AI impact, keep policy supportive",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7a2b3ad6064133d4"
   },
   {
    "source_id": "tradingview_live",
@@ -3735,6 +3770,23 @@
    "id": "86205b70be0174c9"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "채널PNU",
+   "title_en": "[Beyond the Rainbow Gate] Recent news on the base interest rate, which rose three times in the second half of the year alone",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKak02SFY5aUMzaTVlczBDYVpVVEg4cXN3UUNSNmRmbVJiVFJCM0dwOEg3OFNuYlpPRFpOSnl0ajNUeUZhRVJfUTI3ZzBUOTdoeC03NjRJWlRSejNUSEVtamlvT21sTlNHeFNfWUdJSW5jN0xlMUHSAXZBVV95cUxQSmpNNkhWOWlDM2k1ZXMwQ2FaVVRIOHFzd1FDUjZkZm1SYlRSQjNHcDhINzhTbmJaT0RaTkp5dGozVHlGYUVSX1EyN2cwVDk3aHgtNzY0SVpUUnozVEhFbWppb09tbE5TR3hTX1lHSUluYzdMZTFB?oc=5",
+   "published_utc": "2026-12-03T00:10:04+00:00",
+   "title_original": "[무지개문을 넘어] 하반기에만 세 번 올랐다는 기준금리 근황",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "be3f1a8bb4af6691"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "Tragedy that befell a couple in their 60s with assets of 50 million yen who moved from a high-end nursing home with a monthly cost of 650,000 yen to an old 2DK... Regret on the day they realized they were running a \"deficit of just under 300,000 yen a month\" | Life | Toyo Keizai Online",
@@ -3751,23 +3803,6 @@
    "live_wire": false,
    "manual": false,
    "id": "19f9dc0a9e5baa1b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "채널PNU",
-   "title_en": "[Beyond the Rainbow Gate] Recent news on the base interest rate, which rose three times in the second half of the year alone",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fbHE4bWdjb1VZN09VZlZIRjEzcmNPVENfb0tfUjE3MllwdzJiTl94RGtKQWVtenZlUjZlYklEQzhQd0VFVDBWVl9jWU1BY3lXVmZzSFlrNU8tWWVvZG9vZjlHYXVQcXFocDNTNGV4U0dCQdIBdkFVX3lxTFBKak02SFY5aUMzaTVlczBDYVpVVEg4cXN3UUNSNmRmbVJiVFJCM0dwOEg3OFNuYlpPRFpOSnl0ajNUeUZhRVJfUTI3ZzBUOTdoeC03NjRJWlRSejNUSEVtamlvT21sTlNHeFNfWUdJSW5jN0xlMUE?oc=5",
-   "published_utc": "2026-12-03T00:00:00+00:00",
-   "title_original": "[무지개문을 넘어] 하반기에만 세 번 올랐다는 기준금리 근황",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5fd72270d9b3a428"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51842,41 +51877,6 @@
    "live_wire": false,
    "manual": false,
    "id": "82e42a57a1aa5d71"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nvidia CEO's affair with an alleged spy contributed to $7.5 billion worth of chip shipments to China, according to a report by Information",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46R0EN:0/",
-   "published_utc": "2026-11-10T11:20:44+00:00",
-   "title_original": "O caso do presidente-executivo da Nvidia com uma suposta espiã contribuiu para remessas de chips no valor de US$ 7,5 bilhões para a China, segundo reportagem da Information",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "ddb86363bccc9b4f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's iron ore imports hit lowest level in five months",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N46R0R0:0/",
-   "published_utc": "2026-11-10T11:11:22+00:00",
-   "title_original": "Importações de minério de ferro pela China atingem menor nível em cinco meses",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "66e1e717f63e24d2"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T05:42:43.789290+00:00
+Última coleta: 2026-12-04T05:52:40.904039+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
-  🇨🇳 China          938
+  🇯🇵 Japão          974
+  🇨🇳 China          937
   🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
@@ -40,6 +41,7 @@ Total: 3000 manchetes
   - [china] The central bank launched 800 billion yuan of buyout reverse repurchase today, with an additional 300 billion 
   - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [korea] Korean Won Advances to Two-Year High, Defying Dollar Strength
+  - [china] China's central bank to assess AI impact, keep policy supportive
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
   - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] A-share pre-market report | Nasdaq rose 0.34%, central bank's 800 billion reverse repurchase humanoid robot sp
   - [korea] Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
-  - [china] Congress Moves Closer to Adopting Tougher China AI Chip Curbs
-  - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T05:42:44+00:00",
+      "published_utc": "2026-12-04T05:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
