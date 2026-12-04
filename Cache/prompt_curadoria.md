@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T11:22:45.473078+00:00
+Última coleta: 2026-12-04T11:35:04.465369+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          929
+  🇯🇵 Japão          979
+  🇨🇳 China          928
   🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  796
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
+  - [japan] Japan approves fiscal 2027 budget policy
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
   - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan-born imitation crab boom comes back home in higher food costs
   - [korea] Why is SK Hynix stock sliding today?
   - [korea] Why is Samsung Electronics stock sliding today?
-  - [korea] Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T11:22:45+00:00",
+      "published_utc": "2026-12-04T11:35:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
