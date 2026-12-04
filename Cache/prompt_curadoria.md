@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T10:42:44.556672+00:00
+Última coleta: 2026-12-04T10:52:43.985822+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          980
-  🇨🇳 China          928
-  🇹🇼 Taiwan         295
+  🇨🇳 China          929
+  🇹🇼 Taiwan         294
   🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
   - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
@@ -54,9 +55,8 @@ Total: 3000 manchetes
   - [korea] Why is Samsung Electronics stock sliding today?
   - [korea] Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order
   - [japan] Japan Property Developer Eyes Cram School Deals as Costs Rise
+  - [china] The central bank launched an 800 billion yuan buyout reverse repurchase today, and the medium-term liquidity t
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
-  - [china] The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity
-  - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T10:42:44+00:00",
+      "published_utc": "2026-12-04T10:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
