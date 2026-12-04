@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T21:02:42.460247+00:00
+Última coleta: 2026-12-04T21:12:42.184902+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          973
-  🇨🇳 China          921
-  🇹🇼 Taiwan         301
+  🇨🇳 China          920
+  🇹🇼 Taiwan         302
   🇰🇷 Coreia do Sul  805
 
 ## O que já está no feed (não repita)
@@ -33,7 +33,7 @@ Total: 3000 manchetes
   - [taiwan] Trump to break ground on fifth phase of TSMC's $265B Arizona campus
   - [korea] SK Hynix drops $45 billion New York chip factory, sources say
   - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
-  - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
+  - [taiwan] A TSMC afirma que aumentará seus investimentos nos EUA em US$ 100 bilhões, enquanto Trump dá início às obras d
   - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [korea] SK hynix Withdraws Plan to Build 59 Trillion Won NAND Plants in New York State: Reuters
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
@@ -51,12 +51,12 @@ Total: 3000 manchetes
   - [japan] Yen Risks Further Slide as Payrolls Loom After US-Japan Talks
   - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
   - [japan] Japan approves fiscal 2027 budget policy
+  - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
   - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
-  - [korea] OECD revises up S. Korea's economic growth outlook for 2026 to 3.8 pct
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T21:02:42+00:00",
+      "published_utc": "2026-12-04T21:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
