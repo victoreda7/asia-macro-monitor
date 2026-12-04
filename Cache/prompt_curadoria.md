@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T16:12:43.097762+00:00
+Última coleta: 2026-12-04T16:22:42.844733+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -30,7 +30,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
-  - [korea] SK Hynix desiste de fábrica de chips de US$ 45 bilhões em Nova York, segundo fontes
+  - [korea] SK Hynix desiste de fábrica de chips em Nova York avaliada em mais de US$ 45 bilhões, segundo fontes
   - [korea] SK Hynix’s Solidigm drops $45B New York chip factory plan
   - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York — sources
   - [korea] SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T16:12:43+00:00",
+      "published_utc": "2026-12-04T16:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
