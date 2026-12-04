@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T13:02:42.621786+00:00
+Última coleta: 2026-12-04T13:12:42.991183+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          929
+  🇯🇵 Japão          977
+  🇨🇳 China          927
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  797
+  🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix’s Solidigm drops $45B New York chip factory plan
+  - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York — sources
   - [korea] SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters
   - [japan] Idemitsu imports Chilean e-gasoline from HIF Global for Japan trials
   - [china] Zoomlion Welcomes Almost 1,000 International Customers to Its Smart Manufacturing Facilities during bauma CHIN
+  - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York- sources
   - [china] EU imposes anti-subsidy duties on some China tyre and paper products
   - [taiwan] TSMC obtains approval to invest US$1.88 billion in Sony joint venture
   - [japan] Former Foreign Minister Iwaya revised the three security documents: “Defense costs should not be covered by ta
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation E
   - [japan] BOJ sees rising inflation risks, but no wage-price spiral, sources say
   - [china] Shiseido Company, Limited - Notice Regarding The End Of Production At The Shanghai Factory Of Chinese Subsidia
-  - [japan] Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen
-  - [japan] [Today's Oha Biz Friday, December 4th] “The yen is weak for the first time in about 4 months” What is the back
-  - [korea] What Top Investors Are Doing Now: Buy Plunging Chips, Sell Hyundai Mobis
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T13:02:42+00:00",
+      "published_utc": "2026-12-04T13:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
