@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T01:52:44.866144+00:00
+Última coleta: 2026-12-04T02:02:43.542900+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          931
-  🇹🇼 Taiwan         302
+  🇯🇵 Japão          973
+  🇨🇳 China          934
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [china] NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
   - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
@@ -31,6 +32,7 @@ Total: 3000 manchetes
   - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
   - [korea] Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
+  - [china] Congress Moves Closer to Adopting Tougher China AI Chip Curbs
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
   - [korea] Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks
   - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Sen. Britt Spars With Huang Over Chip Sales to China — WSJ
   - [japan] Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook
   - [japan] Japan, US finance chiefs affirm currency vigilance as yen weakens
-  - [japan] Bessent, Katayama Discuss Markets in Call After Latest Yen Drop
-  - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T01:52:45+00:00",
+      "published_utc": "2026-12-04T02:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

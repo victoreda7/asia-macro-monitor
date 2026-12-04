@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T01:52:44.866144+00:00",
- "collected_at_utc": "2026-12-04T01:52:44.866144+00:00",
+ "generated_at_utc": "2026-12-04T02:02:43.542900+00:00",
+ "collected_at_utc": "2026-12-04T02:02:43.542900+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 974,
-  "china": 931,
-  "taiwan": 302,
+  "japan": 973,
+  "china": 934,
+  "taiwan": 300,
   "korea": 793
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 29.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-04T01:48:01+00:00"
+   "newest": "2026-12-04T01:54:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T12:23:05+00:00"
+   "newest": "2026-12-03T18:53:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T08:42:00+09:00"
+   "newest": "2026-12-04T11:01:02+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T09:17:00+09:00"
+   "newest": "2026-12-04T10:51:45+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T01:50:18+00:00"
+   "newest": "2026-12-04T02:01:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T23:46:22+00:00"
+   "newest": "2026-12-04T01:44:40+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T00:13:19+00:00"
+   "newest": "2026-12-04T01:07:59+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
+   "published_utc": "2026-12-04T01:51:45+00:00",
+   "title_original": "エヌビディア フアンCEO 中国へ半導体う回輸出の可能性認める",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "225bccb8e7b75417"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -584,6 +602,23 @@
    "live_wire": true,
    "manual": false,
    "id": "ca833be3b352b3b1"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5",
+   "published_utc": "2026-12-04T00:55:00+00:00",
+   "title_original": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2f01700a328140ef"
   },
   {
    "source_id": "tradingview_live",
@@ -1069,23 +1104,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0a7ec9b9c89b9bf8"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDFKTG1JOHNZcG5LaFd5MnhhcTBtSVFWSlpoTkhxbmNZblJSTzB1UHR6Vk9Ed2dxanIySFpVNzFodEVlTXhIeF9QcXFmVU1SRkJnYXR3ZXVpT0JZVlB4cUJ2YTE1N21tNnI2QTdUTUVSUm80cDExQW93bEJNX2poeTNNZjR2UU9ITGpDa2IxVnVuTjE0MFRmQnFxNzZwU3FhLW8wLTh6Y0lyQk1GNHJKWXk3c3JRXzNrUVZSSUd1RQ?oc=5",
-   "published_utc": "2026-12-03T15:32:17+00:00",
-   "title_original": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "29aa3fa5fda0eee4"
   },
   {
    "source_id": "scmp_business",
@@ -1958,7 +1976,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Topics on Yahoo! Comments] \"The limits of the Bank of Japan's interest rate hikes and measures to counter high prices\" \"The impact of rising interest rates on households and businesses\" - Opinions gather on monetary policy and its impact on daily life",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllpUUZjMXNpbHk3T2ZlTDJDeS1BeDQ4V25tZmN2R3VxWGFldVNvZnhhRFZjOFZnRDE1azVUSlpMOWpmYlJ2R01xRlNYNHdPZi1sRVJvbmlKNkhhb2NTV1BsWlEtM3dWRnY3cFJxVFdCZWJ2MUh6a3F2WUZZUFIxaEFUZndGMnQzM2ZzTUNn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaWVLTkdBMm9WRVdRRzkwMDFDSmk0NC1JdzFtelFESU9Jc3puOEZWRUttYUJlaWZVQjBGcVFlTmk2eWhvbFRwUHdDeGI3NU1ESXJ6M3hRUkpaaXM3ZElFMUFMci15cU5PV05GUUFScHZEZVZGbkMydDVJc0FsbjA?oc=5",
    "published_utc": "2026-12-03T08:18:30+00:00",
    "title_original": "【ヤフコメで話題】「日銀の利上げと物価高対策の限界」「金利上昇が家計や企業に与える影響」 - 金融政策と生活への波及に意見集まる",
    "region": "japan",
@@ -1971,7 +1989,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bf18ca4d190a9e5a"
+   "id": "6bae314384187f4c"
   },
   {
    "source_id": "tradingview_live",
@@ -3164,6 +3182,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d4c8fc764040ce50"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDFKTG1JOHNZcG5LaFd5MnhhcTBtSVFWSlpoTkhxbmNZblJSTzB1UHR6Vk9Ed2dxanIySFpVNzFodEVlTXhIeF9QcXFmVU1SRkJnYXR3ZXVpT0JZVlB4cUJ2YTE1N21tNnI2QTdUTUVSUm80cDExQW93bEJNX2poeTNNZjR2UU9ITGpDa2IxVnVuTjE0MFRmQnFxNzZwU3FhLW8wLTh6Y0lyQk1GNHJKWXk3c3JRXzNrUVZSSUd1RQ?oc=5",
+   "published_utc": "2026-12-03T00:42:00+00:00",
+   "title_original": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "29aa3fa5fda0eee4"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -4506,6 +4541,24 @@
    "live_wire": false,
    "manual": false,
    "id": "dfc52a40d4db77a9"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "Central Bank: Net release of medium-term lending facility (MLF) in November - 200 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1seFJPdWt5WlEyMzZUdUhpcDE4ajJyVzFQTzdhQ25NT0VGclZXVEZiR0gyLWpxcmJzTTRpMVk1WU5yanpkckw3SV9lZlBXX19IRlE?oc=5",
+   "published_utc": "2026-12-02T10:07:43+00:00",
+   "title_original": "央行：11月中期借贷便利（MLF）净投放-2000亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "73004bc72b3df18a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6674,6 +6727,23 @@
    "id": "7f01284e1e0f86e9"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-12-01T11:48:31+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
@@ -6882,8 +6952,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6897,7 +6967,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -7864,23 +7934,6 @@
    "live_wire": false,
    "manual": false,
    "id": "efe87b7d41bce41a"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
-   "published_utc": "2026-12-01T04:57:57+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6d67bba34b5c91cf"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51826,58 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dc9d02b790f093f8"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax reduction bill to be debated in the House of Councilors tomorrow; ruling and opposition parties officially reach an agreement at the Steering Committee",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261110de73298",
-   "published_utc": "2026-11-10T07:33:00+00:00",
-   "title_original": "消費税減税法案 参院であす審議入り 与野党が議運委で正式合意",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "72e76ee142b3038e"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "TSMC's October sales soar almost 60% year-on-year to hit high",
-   "url": "https://focustaiwan.tw/business/202611100014",
-   "published_utc": "2026-11-10T07:31:48+00:00",
-   "title_original": "TSMC's October sales soar almost 60% year-on-year to hit high",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34b69b019d84d618"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan sees US$10 billion in capital outflows in November",
-   "url": "https://focustaiwan.tw/business/202611100013",
-   "published_utc": "2026-11-10T07:24:45+00:00",
-   "title_original": "Taiwan sees US$10 billion in capital outflows in November",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "21cec93736ddf0a8"
   },
   {
    "source_id": "manual_ia",
