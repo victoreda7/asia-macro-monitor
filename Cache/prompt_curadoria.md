@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T05:32:43.316215+00:00
+Última coleta: 2026-12-04T05:42:43.789290+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          973
-  🇨🇳 China          937
-  🇹🇼 Taiwan         299
+  🇨🇳 China          938
+  🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
   - [china] China's yuan eases as dollar gains on Fed tightening bets
@@ -37,7 +38,6 @@ Total: 3000 manchetes
   - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
   - [korea] What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics
   - [china] The central bank launched 800 billion yuan of buyout reverse repurchase today, with an additional 300 billion 
-  - [china] NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China
   - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [korea] Korean Won Advances to Two-Year High, Defying Dollar Strength
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T05:32:43+00:00",
+      "published_utc": "2026-12-04T05:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
