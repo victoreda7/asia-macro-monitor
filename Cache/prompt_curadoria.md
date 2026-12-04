@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-03T23:52:50.325339+00:00
+Última coleta: 2026-12-04T00:02:55.719259+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          931
+  🇯🇵 Japão          976
+  🇨🇳 China          929
   🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  790
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [china] Sen. Britt Spars With Huang Over Chip Sales to China — WSJ
   - [japan] Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook
   - [japan] Japan, US finance chiefs affirm currency vigilance as yen weakens
+  - [japan] Bessent, Katayama Discuss Markets in Call After Latest Yen Drop
   - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
   - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
   - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
@@ -48,15 +49,14 @@ Total: 3000 manchetes
   - [korea] [At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per yea
   - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
+  - [korea] S.Korean investors target niche Japanese stocks as weak yen sweetens buying power
   - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase
   - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] 800 billion yuan! Central Bank Announcement
   - [japan] Japan scales back gasoline subsidies
-  - [korea] The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter
-  - [korea] Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation
-  - [taiwan] TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips
+  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-03T23:52:50+00:00",
+      "published_utc": "2026-12-04T00:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

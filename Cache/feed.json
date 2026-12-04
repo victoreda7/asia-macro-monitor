@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-03T23:52:50.325339+00:00",
- "collected_at_utc": "2026-12-03T23:52:50.325339+00:00",
+ "generated_at_utc": "2026-12-04T00:02:55.719259+00:00",
+ "collected_at_utc": "2026-12-04T00:02:55.719259+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 975,
-  "china": 931,
+  "japan": 976,
+  "china": 929,
   "taiwan": 304,
-  "korea": 790
+  "korea": 791
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-03T23:36:26+00:00"
+   "newest": "2026-12-03T23:57:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T00:40:53+00:00"
+   "newest": "2026-12-03T11:39:53+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T23:41:22+00:00"
+   "newest": "2026-12-03T23:03:58+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-03T23:40:51+00:00"
+   "newest": "2026-12-04T00:00:20+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-03T23:51:19+00:00"
+   "newest": "2026-12-04T00:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -641,6 +641,23 @@
    "id": "96e9caa26b347591"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUtnM1luMENGdXVOSXJPbG9xUU1QazgxaElWbk1EeXU5bTl4Y1JWUk5BZml3cUhGcGgwcVptTDFuY2pabGVVcmhuSnNnUVljOWU1MkFkUVl5OHhPYWJJcFMyTW9fdWxPb19pMlV3b293VURtdkNhREFyZDM4bHQ5Z1QyTFU1MkJBM3Z2Rm01Vk5nbEw1MTByZ2F1NkxaWFFncTVXd1F3clBNZEV6VF9NeFQwaw?oc=5",
+   "published_utc": "2026-12-03T16:19:19+00:00",
+   "title_original": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2b4d14904404aca6"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deutsche Bank Conference",
@@ -881,6 +898,23 @@
    "id": "2e7735a6211bbd43"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "S.Korean investors target niche Japanese stocks as weak yen sweetens buying power",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51S25nNDJKV0pPajJjUkVhZ0I2OTFnMGlVWGc1WUpnNkI2RWJEYzNFdUtMWjdBdTRYVDhpbmJwT2w0aFNkdEVGellmUE1ITFpnVEU0YVk0UDBRMmpqOHdlR1A4Z05QRXEwSnNnNWhINkxpcExFS3c?oc=5",
+   "published_utc": "2026-12-03T12:53:00+00:00",
+   "title_original": "S.Korean investors target niche Japanese stocks as weak yen sweetens buying power",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a86cf19fca6729fa"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
@@ -985,6 +1019,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a4b8a26a1fe5e0fa"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
+   "published_utc": "2026-12-03T11:39:53+00:00",
+   "title_original": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0bea03e7fd46b051"
   },
   {
    "source_id": "gn_kr_bok",
@@ -2753,23 +2804,6 @@
    "id": "d4c8fc764040ce50"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
-   "published_utc": "2026-12-03T00:40:53+00:00",
-   "title_original": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0bea03e7fd46b051"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits",
@@ -4043,25 +4077,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96Q2hTeEtDekxzdmZZODQ2SWpDVzA0UTdnZHF1al8tNTU5RUZRQ3RyQXhYWmlqcktINEpTY2hBVnNOZHN6eW9IZDBPdm9zSXZLTUZweTdidm9nVkpzYV9NV2hvMjRoSzdfYjJnTHNaY0ZseTI4NUNUNFlzd0FicGs?oc=5",
-   "published_utc": "2026-12-02T10:24:41+00:00",
-   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e3cf04c18d94b01c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in structural instruments_Company News_Finance",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40S0dFTzlCc1I3Q2VJcFZWUFM4NDNUVlZHUUhSLTRyVjlmakhaRHNENlFfQi1uQk9xWHFBOW8xN05OTHNIMlFWd0Z3d0g4bkVqbmc4eGltNE0yRS1VVm9mTw?oc=5",
@@ -4112,6 +4127,25 @@
    "live_wire": false,
    "manual": false,
    "id": "dfc52a40d4db77a9"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUEhycnU5WGRuTlFrbkM0OU5kaG83bm1sOWhMNlZlcnItNmx3LU5KVjJHdUFMTnpCSXRxbVVXdDB6eTdabFhjX3ZvVU9aV3dPT3JrTm9yUQ?oc=5",
+   "published_utc": "2026-12-02T10:07:29+00:00",
+   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a47ebd7b6ffb1f6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6469,8 +6503,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6484,7 +6518,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51848,40 +51882,6 @@
    "live_wire": true,
    "manual": false,
    "id": "873f7a45bb5dcb64"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Moonshot AI rents Nvidia’s top chips in China, Bloomberg reports",
-   "url": "https://www.investing.com/news/stock-market-news/moonshot-ai-rents-nvidias-top-chips-in-china-bloomberg-reports-5014089",
-   "published_utc": "2026-11-10T05:13:13+00:00",
-   "title_original": "Moonshot AI rents Nvidia’s top chips in China, Bloomberg reports",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6eff59281da7031d"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "COMMENTARY: China's crude oil imports recover, fuel exports not so much",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPazhScG1vNWotRURNakQ0YTRxZ2JXY180M3hPQ2VpdDF3UnBRXy1RSHcxSWRvOFJqTERXSDMteGZuSGVOYzI5Y0x3c1VPQlZpSDBJN255X3UxdGQybXFPNWw2N1BfR2l3azB4ang1Z29LMzU4MXo5RVNrMFR2XzRndDdqU3BfOHNWZ0xfNGhJOXZPV3ROXzBJWW9XSUtfWW9ja1VrU0RZQ2ZKVG9Pa0Frc0lSbnoxUkYwTFhLTnBfc05sTUxm?oc=5",
-   "published_utc": "2026-11-10T05:10:00+00:00",
-   "title_original": "COMMENTARY: China's crude oil imports recover, fuel exports not so much",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1fbe44aef9ac557"
   },
   {
    "source_id": "manual_ia",
