@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T04:22:57.323813+00:00
+Última coleta: 2026-12-04T04:32:55.191643+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          976
+  🇯🇵 Japão          975
   🇨🇳 China          935
-  🇹🇼 Taiwan         299
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [korea] AI storage boom lifts NAND sales to record, locks up 2028 supply
   - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
   - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
+  - [taiwan] IEAT 2026 International Wine Products Trade Promotion Conference Gathers Wines from 30 Countries, and the Exhi
   - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [taiwan] Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [korea] Seoul shares start sharply higher on chip gains
   - [china] The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Furthe
-  - [china] Jiemian Morning Post | The central bank will launch an 800 billion yuan buyout reverse repurchase operation; D
-  - [japan] "Prices in Japan are high." Belgian tourists were surprised by the cost. Google highly praised the spectacular
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T04:22:57+00:00",
+      "published_utc": "2026-12-04T04:32:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
