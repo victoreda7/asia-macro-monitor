@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T15:52:44.827946+00:00
+Última coleta: 2026-12-04T16:05:11.186095+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          926
-  🇹🇼 Taiwan         298
+  🇨🇳 China          925
+  🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  801
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC's massive $265 billion U.S. bet reaches a major milestone
   - [japan] U.S. employment statistics: number of employed people begins to decline, yen strengthens against dollar, lower
   - [korea] SK Hynix Unit Solidigm Reportedly Scraps $45B New York Chip Factory Plan After Earlier Regulatory Hurdles
   - [korea] SK Hynix ADRs Decline After Reportedly Quitting Plans to Build New York Chip Factory
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Yomiuri: Daito Trust Construction Eyes 5 Billion Yen Target for Trailer Hotel Business
   - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
-  - [japan] Japan futures dip on falling oil prices; log second weekly gain on yen slump
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T15:52:45+00:00",
+      "published_utc": "2026-12-04T16:05:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
