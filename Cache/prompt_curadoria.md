@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T17:22:41.674096+00:00
+Última coleta: 2026-12-04T17:32:53.174442+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -45,7 +45,6 @@ Total: 3000 manchetes
   - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
-  - [japan] Japan approves fiscal 2027 budget policy
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
   - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] Yomiuri: Daito Trust Construction Eyes 5 Billion Yen Target for Trailer Hotel Business
+  - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T17:22:41+00:00",
+      "published_utc": "2026-12-04T17:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
