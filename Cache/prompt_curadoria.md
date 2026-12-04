@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T09:52:43.002659+00:00
+Última coleta: 2026-12-04T10:03:49.568830+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
-  🇨🇳 China          931
+  🇯🇵 Japão          982
+  🇨🇳 China          930
   🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen exchange rate: Japan-U.S. finance ministers' meeting did not provide material for yen buying
   - [china] China central bank official says trade imbalance debate too focused on surpluses
   - [japan] Japan's memory chip maker Kioxia files draft registration for U.S. listing
   - [korea] [Photo] BOK, FSS and KMA Conference on Climate Response
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's yuan eases as dollar gains on Fed tightening bets
   - [korea] Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장
   - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
-  - [korea] AI storage boom lifts NAND sales to record, locks up 2028 supply
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T09:52:43+00:00",
+      "published_utc": "2026-12-04T10:03:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
