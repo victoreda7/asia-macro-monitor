@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T02:22:42.850156+00:00",
- "collected_at_utc": "2026-12-04T02:22:42.850156+00:00",
+ "generated_at_utc": "2026-12-04T02:32:41.805698+00:00",
+ "collected_at_utc": "2026-12-04T02:32:41.805698+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 972,
-  "china": 934,
-  "taiwan": 300,
-  "korea": 794
+  "japan": 974,
+  "china": 933,
+  "taiwan": 298,
+  "korea": 795
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-04T02:09:28+00:00"
+   "newest": "2026-12-04T02:20:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-04T02:01:02+00:00"
+   "newest": "2026-12-04T02:18:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-04T01:46:43+00:00"
+   "newest": "2026-12-04T02:26:11+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:25:17+00:00"
+   "newest": "2026-12-03T11:06:18+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T01:39:39+00:00"
+   "newest": "2026-12-04T01:21:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T20:03:28+00:00"
+   "newest": "2026-12-03T21:18:04+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T02:12:01+00:00"
+   "newest": "2026-12-04T02:30:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T02:08:21+00:00"
+   "newest": "2026-12-04T02:24:27+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203011001:0-reversing-yen-weakness-hinges-on-japan-s-own-policy-moves-market-talk/",
+   "published_utc": "2026-12-04T02:30:00+00:00",
+   "title_original": "Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c64168a9bf878908"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "US$1 tln export milestone",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
+   "published_utc": "2026-12-04T02:24:27+00:00",
+   "title_original": "US$1 tln export milestone",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b5370c00a2c187f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261203010975:0-measured-boj-pace-leaves-yen-vulnerable-to-rate-bets-market-talk/",
+   "published_utc": "2026-12-04T02:19:00+00:00",
+   "title_original": "Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c94d36dc30e17a84"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -5521,6 +5573,24 @@
    "id": "5ef86ec6642786e1"
   },
   {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1VXUHR6YmRlem5DMUFyYnZjOW5QU1d3V3JCaWw4anVIZ1BMY2RqVkw1a0F6VXAtTmkzTkNBMzJERmwyYnViYVZrVmp1WVMweVdNbWVITElvNzcweEwtTVR6RFN2cmFWb3dhSENOOFJvSXpsQ3pHM2F2bkl3T0ZCYlpyMThGeEgzb1dwekJuc0tpOTNnOEdRWXliS3dFVld4VUN0YjhoX0tnMEVNWXVxU3FqUXNWbVRnLV9qYnpRLThLcjA?oc=5",
+   "published_utc": "2026-12-02T03:03:00+00:00",
+   "title_original": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "16a653b62d1805c1"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decision meeting (Reuters)",
@@ -6744,6 +6814,23 @@
    "id": "7f01284e1e0f86e9"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-12-01T11:48:31+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
@@ -7934,23 +8021,6 @@
    "live_wire": false,
    "manual": false,
    "id": "efe87b7d41bce41a"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdXRDRWwyYloxNGU1UXhIRUZ0dndjQWhOR2RVc1BIXzVXRk9GaWlEeE5OdXJZRFZqVmNjZGlPTTFpRkM5N2FUai1WMG1Halc0UjYwd25MeDFYZEg5LU9mVTZiWHA0cXNmLTVzZ3p3VDc?oc=5",
-   "published_utc": "2026-12-01T04:57:57+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6d67bba34b5c91cf"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51810,74 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad0103d295939285"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC October 2026 revenue surges 59.7% on strong AI chip demand",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWd1T3VYYUNTUEFBLVJfWWFoa0hNWi1Va3hISTJ1STZBZEd5bU11RU1pdjZuVUVTYXAtT2hLUTdjQlNtTlZmNUtYNWNkZ0hrdDlLZzdsZmJRMGd6YWo4Q19JS3BEa1REampXUmhYOWtHTERlRFV0ZHpHWEl4VXpGRUFoRlRxdncwYVE?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "TSMC October 2026 revenue surges 59.7% on strong AI chip demand",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1b55b82ca927cdbe"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Louis Vuitton hit by stock slump, stronger won in South Korea",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Nbl9zdXlHVVRqTENjNkIydTl5T091emFxaXlRUjdxODVLYWJOc3N4WloycVBjRVpqeUpiY1kwd2pqX3dZOWJVcXpxeXJwcWVtNGRxcXUwLUF1WlE0bjZBeDZKdVFwdXJ3?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "Louis Vuitton hit by stock slump, stronger won in South Korea",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad086ebff3de846d"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "TIER forecasts GDP to grow 12.34% this year",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkSlB3cW5LZjNxNGRfX1pmSWNIb01LVFVacWxlcGFOMEw4X3dGMElYLVlMcU5ORm9RQ3hwbW9GdzVwNmx2UkhiV21XaDZlZUxCWGdLSGZBWW9TanpDa0RBOFRoRUVCR3ZQc0p2OHpTcnNORUowaGFkbQ?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "TIER forecasts GDP to grow 12.34% this year",
-   "region": "taiwan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cfb25120c033b90f"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China’s Exports Jump on Strong AI Trade",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUpnOS05TlUxZ0NkbmNCQXBhWUNFRjFaYmotaEhDWUVIY1R3MlUycnA4c2UtRDgwNXNWR2tYbHNsN0NlVlpId25jQ05ycFJuWEN5aFozR1hDdlhyTkNSR0xDcl9JdVhZUkhndkdCajN3WkNiTjdhN1lFeGZCV05QWF9nWDZUUTg4ekNLMDFJTXo0cE8zTWJfbg?oc=5",
-   "published_utc": "2026-11-10T08:00:00+00:00",
-   "title_original": "China’s Exports Jump on Strong AI Trade",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f3f676f3c8f6dd37"
   },
   {
    "source_id": "manual_ia",

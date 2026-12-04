@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T02:22:42.850156+00:00
+Última coleta: 2026-12-04T02:32:41.805698+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          972
-  🇨🇳 China          934
-  🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  794
+  🇯🇵 Japão          974
+  🇨🇳 China          933
+  🇹🇼 Taiwan         298
+  🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [japan] Reversing Yen Weakness Hinges on Japan's Own Policy Moves — Market Talk
+  - [korea] US$1 tln export milestone
+  - [japan] Measured BOJ Pace Leaves Yen Vulnerable to Rate Bets — Market Talk
   - [china] NVIDIA CEO Huang admits possibility of bypassing semiconductor exports to China
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert By Investing.com
   - [japan] Bitcoin tumbles on security fears; US, Japan pledge yen cooperation
   - [china] The central bank launches 800 billion yuan buyout reverse repurchase today
-  - [china] China’s Margin Borrowing Tops 2.2 Trillion Yuan After Rule Change
-  - [china] Sen. Britt Spars With Huang Over Chip Sales to China — WSJ
-  - [japan] Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T02:22:43+00:00",
+      "published_utc": "2026-12-04T02:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
