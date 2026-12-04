@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T08:02:45.383282+00:00
+Última coleta: 2026-12-04T08:12:43.118174+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
-  🇨🇳 China          931
+  🇯🇵 Japão          982
+  🇨🇳 China          932
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  798
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan futures dip on falling oil prices; log second weekly gain on yen slump
+  - [china] Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast
   - [japan] Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say
   - [korea] Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn
   - [china] China's Full-Year GDP Growth May Reach 4.6% for 2026 — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Corporate lending expansion widens in Q3: BOK
   - [china] Both outright buyouts and overnight reverse repurchases have increased in volume, and the central bank has tak
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
-  - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
-  - [korea] Gyeongsangbuk-do Attracts the Most Regional Revitalization Investment Fund Projects Nationwide, Paving the Way
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T08:02:45+00:00",
+      "published_utc": "2026-12-04T08:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
