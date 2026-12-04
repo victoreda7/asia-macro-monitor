@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T10:32:44.641011+00:00
+Última coleta: 2026-12-04T10:42:44.556672+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          980
-  🇨🇳 China          929
-  🇹🇼 Taiwan         294
+  🇨🇳 China          928
+  🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
   - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
   - [korea] OECD revises up S. Korea's economic growth outlook for 2026 to 3.8 pct
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] NVIDIA Huang CEO acknowledges the possibility of bypassing exports to China [Explanation]
   - [china] The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
-  - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T10:32:44+00:00",
+      "published_utc": "2026-12-04T10:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
