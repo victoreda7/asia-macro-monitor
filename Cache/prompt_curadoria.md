@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T16:32:42.303632+00:00
+Última coleta: 2026-12-04T16:42:42.501059+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] TSMC's massive $265 billion U.S. bet reaches a major milestone
   - [japan] U.S. employment statistics: number of employed people begins to decline, yen strengthens against dollar, lower
   - [korea] SK Hynix Unit Solidigm Reportedly Scraps $45B New York Chip Factory Plan After Earlier Regulatory Hurdles
@@ -26,7 +27,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix drops $45 billion New York chip factory, sources say
   - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
-  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T16:32:42+00:00",
+      "published_utc": "2026-12-04T16:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
