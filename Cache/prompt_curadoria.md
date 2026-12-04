@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T08:32:42.530461+00:00
+Última coleta: 2026-12-04T08:42:43.164123+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          981
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
+  - [japan] Yomiuri: Daito Trust Construction Eyes 5 Billion Yen Target for Trailer Hotel Business
   - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
   - [japan] Japan futures dip on falling oil prices; log second weekly gain on yen slump
   - [china] Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast
@@ -54,9 +56,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix Stock Rockets in Seoul, Kospi Heads Toward Third Bull Market Of 2026 As Chip Stocks Roar Back: SanDis
   - [taiwan] IEAT 2026 International Wine Products Trade Promotion Conference Gathers Wines from 30 Countries, and the Exhi
   - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
-  - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [taiwan] Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub
-  - [korea] Corporate lending expansion widens in Q3: BOK
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T08:32:42+00:00",
+      "published_utc": "2026-12-04T08:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
