@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T12:53:02.345590+00:00
+Última coleta: 2026-12-04T13:02:42.621786+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          930
+  🇯🇵 Japão          978
+  🇨🇳 China          929
   🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters
+  - [japan] Idemitsu imports Chilean e-gasoline from HIF Global for Japan trials
   - [china] Zoomlion Welcomes Almost 1,000 International Customers to Its Smart Manufacturing Facilities during bauma CHIN
   - [china] EU imposes anti-subsidy duties on some China tyre and paper products
   - [taiwan] TSMC obtains approval to invest US$1.88 billion in Sony joint venture
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Kioxia Holdings Corporation - To Buy Back Up To 25% Own Shares Worth 2.2 Trln Yen
   - [japan] [Today's Oha Biz Friday, December 4th] “The yen is weak for the first time in about 4 months” What is the back
   - [korea] What Top Investors Are Doing Now: Buy Plunging Chips, Sell Hyundai Mobis
-  - [japan] Keio Corporation - To Buy Back Up To 2.9% Of Own Shares Worth 10 Billion Yen
-  - [korea] Samsung Electronics wins record $200b export award amid AI memory boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T12:53:02+00:00",
+      "published_utc": "2026-12-04T13:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
