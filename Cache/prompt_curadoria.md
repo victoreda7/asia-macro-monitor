@@ -7,21 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T14:32:50.702383+00:00
+Última coleta: 2026-12-04T14:42:42.480689+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          928
+  🇨🇳 China          927
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  799
+  🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix ADRs Decline After Reportedly Quitting Plans to Build New York Chip Factory
   - [china] Zoomlion welcomes nearly 1,000 international customers to its smart manufacturing facilities during bauma CHIN
   - [taiwan] Trump to break ground on fifth phase of TSMC's $265B Arizona campus
-  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
+  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
@@ -35,6 +36,7 @@ Total: 3000 manchetes
   - [china] EU imposes anti-subsidy duties on some China tyre and paper products
   - [taiwan] TSMC obtains approval to invest US$1.88 billion in Sony joint venture
   - [japan] Former Foreign Minister Iwaya revised the three security documents: “Defense costs should not be covered by ta
+  - [japan] Yen Risks Further Slide as Payrolls Loom After US-Japan Talks
   - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast
   - [japan] Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say
   - [taiwan] TSMC to continue site search after Cabinet approves Longtan expansion
-  - [korea] Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn
-  - [china] China's Full-Year GDP Growth May Reach 4.6% for 2026 — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T14:32:50+00:00",
+      "published_utc": "2026-12-04T14:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
