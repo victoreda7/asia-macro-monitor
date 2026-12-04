@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T03:34:29.509702+00:00
+Última coleta: 2026-12-04T03:42:43.279857+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
+  🇯🇵 Japão          975
   🇨🇳 China          935
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  792
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
   - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
   - [korea] Corporate lending expansion widens in Q3: BOK
@@ -36,6 +37,7 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
   - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
   - [korea] South Korean stocks surge 20% in seven sessions as AI chipmakers jump
+  - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 11
   - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
-  - [japan] Dollar on five-day win streak, yen on watch after Bessent and Katayama call
-  - [japan] Japan’s Waning Power to Defend Yen Raises Intervention Bar
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T03:34:29+00:00",
+      "published_utc": "2026-12-04T03:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
