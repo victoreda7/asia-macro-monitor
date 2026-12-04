@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T21:22:42.013818+00:00
+Última coleta: 2026-12-04T21:33:04.926602+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
+  🇯🇵 Japão          972
   🇨🇳 China          920
-  🇹🇼 Taiwan         302
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  805
 
 ## O que já está no feed (não repita)
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [china] China AI companies scramble for domestic chips as US clamps down
   - [taiwan] TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion
   - [china] Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips
+  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] TSMC to invest additional $100 billion in US
   - [taiwan] TSMC vai investir mais US$ 100 bilhões nos EUA
   - [korea] SK Hynix drops plans for $45 billion chip factory in New York
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
-  - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T21:22:42+00:00",
+      "published_utc": "2026-12-04T21:33:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
