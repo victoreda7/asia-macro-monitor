@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T12:33:03.009779+00:00
+Última coleta: 2026-12-04T12:42:42.916648+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,9 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] EU imposes anti-subsidy duties on some China tyre and paper products
+  - [china] Zoomlion Welcomes Almost 1,000 International Customers to Its Smart Manufacturing Facilities during bauma CHIN
   - [japan] Former Foreign Minister Iwaya revised the three security documents: “Defense costs should not be covered by ta
   - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
-  - [china] EU imposes anti-subsidy duties on some China tyre and paper products
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Keio Corporation - To Buy Back Up To 2.9% Of Own Shares Worth 10 Billion Yen
   - [korea] Samsung Electronics wins record $200b export award amid AI memory boom
   - [korea] Samsung Electronics wins record US$200 bln export award amid AI memory boom
-  - [japan] Chitose takes manufacturing, Sapporo focuses on R&D as Rapidus leads Japan's semiconductor revival
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T12:33:03+00:00",
+      "published_utc": "2026-12-04T12:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
