@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T14:03:20.788964+00:00
+Última coleta: 2026-12-04T14:12:43.830372+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
   🇨🇳 China          927
-  🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  802
+  🇹🇼 Taiwan         297
+  🇰🇷 Coreia do Sul  801
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
+  - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
+  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
+  - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
-  - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York, sources say
   - [korea] SK Hynix’s Solidigm drops $45B New York chip factory plan
   - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York — sources
@@ -31,8 +34,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC obtains approval to invest US$1.88 billion in Sony joint venture
   - [japan] Former Foreign Minister Iwaya revised the three security documents: “Defense costs should not be covered by ta
   - [china] China Merchants Bank Plans 2026 Interim Cash Dividend Of 1.043 Yuan Per Share
-  - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
-  - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
   - [japan] Japan approves fiscal 2027 budget policy
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's Full-Year GDP Growth May Reach 4.6% for 2026 — Market Talk
   - [korea] 500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won
   - [china] Shiseido To End Production At Shanghai Factory Of Chinese Subsidiary Shiseido Cosmetics
-  - [korea] Bank of Korea Governor Shin Hyun-song "Overseas extreme weather also has an impact on monetary policy conditio
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T14:03:20+00:00",
+      "published_utc": "2026-12-04T14:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
