@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T15:03:03.789029+00:00
+Última coleta: 2026-12-04T15:13:00.112202+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix ADRs Decline After Reportedly Quitting Plans to Build New York Chip Factory
   - [china] Zoomlion welcomes nearly 1,000 international customers to its smart manufacturing facilities during bauma CHIN
   - [taiwan] Trump to break ground on fifth phase of TSMC's $265B Arizona campus
+  - [korea] SK Hynix drops $45 billion New York chip factory, sources say
   - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiex plunges over 1,000 points amid fears of tighter U.S. export controls
   - [japan] Japan futures dip on falling oil prices; log second weekly gain on yen slump
   - [china] Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast
-  - [japan] Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T15:03:04+00:00",
+      "published_utc": "2026-12-04T15:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
