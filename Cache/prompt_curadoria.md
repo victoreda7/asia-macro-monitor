@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T06:22:42.427825+00:00
+Última coleta: 2026-12-04T06:33:03.117817+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
-  🇨🇳 China          937
-  🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  790
+  🇯🇵 Japão          976
+  🇨🇳 China          935
+  🇹🇼 Taiwan         297
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] Keio Corporation - To Buy Back Up To 2.9% Of Own Shares Worth 10 Billion Yen
+  - [korea] Samsung Electronics wins record $200b export award amid AI memory boom
+  - [korea] Samsung Electronics wins record US$200 bln export award amid AI memory boom
   - [japan] Japan-born imitation crab boom comes back home in higher food costs
   - [korea] Why is SK Hynix stock sliding today?
   - [korea] Why is Samsung Electronics stock sliding today?
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korean stocks surge 20% in seven sessions as AI chipmakers jump
   - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation today
   - [china] The central bank launched a 223 billion yuan overnight reverse repurchase operation
-  - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 11
-  - [china] Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens
-  - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T06:22:42+00:00",
+      "published_utc": "2026-12-04T06:33:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
