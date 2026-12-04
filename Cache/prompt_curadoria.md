@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T11:12:42.648297+00:00
+Última coleta: 2026-12-04T11:22:45.473078+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
+  - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
   - [china] Huang Admits In Bipartisan Grilling AI Chips Were Likely Smuggled To China
   - [taiwan] The New Taiwan Dollar depreciated by 3.5 cents. Central Bank: The strong dollar will peak when the U.S. raises
   - [taiwan] The stock market crash triggered record foreign remittance outflows, and the central bank stabilized foreign e
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T11:12:42+00:00",
+      "published_utc": "2026-12-04T11:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
