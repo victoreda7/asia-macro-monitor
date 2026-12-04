@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T04:02:44.678356+00:00
+Última coleta: 2026-12-04T04:12:42.222312+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
+  🇯🇵 Japão          976
   🇨🇳 China          936
-  🇹🇼 Taiwan         299
+  🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
   - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
-  - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
   - [korea] Corporate lending expansion widens in Q3: BOK
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T04:02:44+00:00",
+      "published_utc": "2026-12-04T04:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
