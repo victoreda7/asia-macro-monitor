@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T00:22:57.963410+00:00
+Última coleta: 2026-12-04T00:33:03.090697+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
   🇨🇳 China          929
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  791
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul shares start sharply higher on chip gains
   - [china] Jiemian Morning Post | The central bank will launch an 800 billion yuan buyout reverse repurchase operation; D
+  - [japan] "Prices in Japan are high." Belgian tourists were surprised by the cost. Google highly praised the spectacular
   - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
   - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [china] 800 billion yuan! The central bank increases medium-term liquidity provision
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bitcoin selloff drives haven demand into gold, silver, bonds and yen
   - [china] Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 
   - [china] 800 billion yuan! Central Bank Announcement
-  - [japan] Japan scales back gasoline subsidies
-  - [japan] Japan scales back gasoline subsidies | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T00:22:58+00:00",
+      "published_utc": "2026-12-04T00:33:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
