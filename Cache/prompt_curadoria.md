@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T20:42:43.546164+00:00
+Última coleta: 2026-12-04T20:52:41.942420+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          973
-  🇨🇳 China          920
-  🇹🇼 Taiwan         302
+  🇨🇳 China          921
+  🇹🇼 Taiwan         301
   🇰🇷 Coreia do Sul  805
 
 ## O que já está no feed (não repita)
 
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
+  - [china] Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips
   - [taiwan] TSMC to invest additional $100 billion in US
   - [taiwan] TSMC vai investir mais US$ 100 bilhões nos EUA
   - [korea] SK Hynix drops plans for $45 billion chip factory in New York
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
   - [korea] OECD revises up S. Korea's economic growth outlook for 2026 to 3.8 pct
-  - [japan] Yen exchange rate: Japan-U.S. finance ministers' meeting did not provide material for yen buying
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T20:42:43+00:00",
+      "published_utc": "2026-12-04T20:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
