@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T01:42:44.429067+00:00
+Última coleta: 2026-12-04T01:52:44.866144+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          974
-  🇨🇳 China          930
-  🇹🇼 Taiwan         303
+  🇨🇳 China          931
+  🇹🇼 Taiwan         302
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
   - [china] CHINA PBOC CONDUCTS CNY223 BLN VIA O/N REVERSE REPO FRI
   - [japan] Impact of Any Yen Intervention Could Be Short-Lived — Market Talk
+  - [china] On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.
   - [korea] Kospi jumps 2.5%, Nikkei gains: Asia markets rise as US chip stocks rally
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7050 FRI VS 6.7052
   - [japan] Yen Faces Intervention Risk Between Fed and BOJ Decisions — Market Talk
@@ -31,6 +32,7 @@ Total: 3000 manchetes
   - [korea] Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
+  - [korea] Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks
   - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
   - [korea] Seoul shares start sharply higher on chip gains
   - [china] The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Furthe
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan, US finance chiefs affirm currency vigilance as yen weakens
   - [japan] Bessent, Katayama Discuss Markets in Call After Latest Yen Drop
   - [china] MP Materials Says Seeing Strong Interest From Humanoid & Robotics Customers Amid China Export Controls - Deuts
-  - [china] Huang: 'I Do Believe' Nvidia Chips Were Smuggled to China — WSJ
-  - [china] Jensen Huang returns to hot seat over Nvidia's chip sales to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T01:42:44+00:00",
+      "published_utc": "2026-12-04T01:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
