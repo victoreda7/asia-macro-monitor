@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T10:12:41.940777+00:00
+Última coleta: 2026-12-04T10:22:43.899201+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
+  🇯🇵 Japão          980
   🇨🇳 China          929
-  🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  796
+  🇹🇼 Taiwan         294
+  🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [korea] Sk On To Sell 49% Stake In Beijing Besk Technology To Beijing Automotive Group For 336 Million Yuan - Yonhap
+  - [taiwan] REG - Hon Hai Prec.Ind.Co - Company's Acquisition of Real Estate ROU Assets
   - [korea] OECD revises up S. Korea's economic growth outlook for 2026 to 3.8 pct
   - [japan] Yen exchange rate: Japan-U.S. finance ministers' meeting did not provide material for yen buying
   - [china] China central bank official says trade imbalance debate too focused on surpluses
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity
   - [china] Cheetah Mobile 3Q Global Enterprise SErvices Rev CNY 64.1M, Down 37.8% >CMCM
   - [china] LX: A CNY 596M Q3 loss accompanies a sharp shift toward asset-light growth
-  - [china] China's yuan eases as dollar gains on Fed tightening bets
-  - [korea] Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T10:12:42+00:00",
+      "published_utc": "2026-12-04T10:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
