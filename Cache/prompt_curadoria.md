@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T04:12:42.222312+00:00
+Última coleta: 2026-12-04T04:22:57.323813+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
-  🇨🇳 China          936
-  🇹🇼 Taiwan         298
+  🇨🇳 China          935
+  🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings
   - [japan] House of Councilors Liberal Democratic Party/Ritsunmin Consumption Tax Reduction Bill Requests Prime Minister'
   - [japan] JGB Yields Rise Ahead of U.S. Jobs Data — Market Talk
   - [china] Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails
+  - [taiwan] Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub
   - [korea] Corporate lending expansion widens in Q3: BOK
   - [china] China's carbide cutting tool exports to Japan double amid tungsten curbs
   - [japan] Japan futures on track for second weekly gain on yen slump, Tokyo equity rally
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Furthe
   - [china] Jiemian Morning Post | The central bank will launch an 800 billion yuan buyout reverse repurchase operation; D
   - [japan] "Prices in Japan are high." Belgian tourists were surprised by the cost. Google highly praised the spectacular
-  - [japan] Economic 'fundamentals' don't warrant yen intervention: McGeever
-  - [china] The central bank will launch an 800 billion yuan buyout reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T04:12:42+00:00",
+      "published_utc": "2026-12-04T04:22:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
