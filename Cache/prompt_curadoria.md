@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T14:22:51.871473+00:00
+Última coleta: 2026-12-04T14:32:50.702383+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          975
-  🇨🇳 China          927
-  🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  801
+  🇨🇳 China          928
+  🇹🇼 Taiwan         298
+  🇰🇷 Coreia do Sul  799
 
 ## O que já está no feed (não repita)
 
+  - [china] Zoomlion welcomes nearly 1,000 international customers to its smart manufacturing facilities during bauma CHIN
+  - [taiwan] Trump to break ground on fifth phase of TSMC's $265B Arizona campus
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] TSMC to accelerate US factory expansion at $265bn Arizona site
   - [taiwan] Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC to continue site search after Cabinet approves Longtan expansion
   - [korea] Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn
   - [china] China's Full-Year GDP Growth May Reach 4.6% for 2026 — Market Talk
-  - [korea] 500 Billion Won for Korean-Style Sovereign Wealth Fund ... Next Year's MOEF Budget Set at 39 Trillion Won
-  - [china] Shiseido To End Production At Shanghai Factory Of Chinese Subsidiary Shiseido Cosmetics
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T14:22:52+00:00",
+      "published_utc": "2026-12-04T14:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
