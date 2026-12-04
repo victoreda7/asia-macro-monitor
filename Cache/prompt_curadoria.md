@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T20:04:21.104792+00:00
+Última coleta: 2026-12-04T20:12:41.066267+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          974
-  🇨🇳 China          922
-  🇹🇼 Taiwan         300
+  🇯🇵 Japão          973
+  🇨🇳 China          921
+  🇹🇼 Taiwan         302
   🇰🇷 Coreia do Sul  804
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC vai investir mais US$ 100 bilhões nos EUA
+  - [taiwan] TSMC to invest additional $100 billion in US
   - [japan] Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``purs
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] Apple’s Cook, Broadcom’s Tan, Qualcomm’s Amon, AMD’s Su attending Trump event at TSMC Arizona facility - TSMC
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] OECD revises up S. Korea's economic growth outlook for 2026 to 3.8 pct
   - [japan] Yen exchange rate: Japan-U.S. finance ministers' meeting did not provide material for yen buying
   - [china] China central bank official says trade imbalance debate too focused on surpluses
-  - [japan] Japan's memory chip maker Kioxia files draft registration for U.S. listing
-  - [korea] [Photo] BOK, FSS and KMA Conference on Climate Response
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T20:04:21+00:00",
+      "published_utc": "2026-12-04T20:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
