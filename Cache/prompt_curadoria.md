@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-04T01:02:53.348969+00:00
+Última coleta: 2026-12-04T01:12:43.085796+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          976
+  🇯🇵 Japão          975
   🇨🇳 China          930
-  🇹🇼 Taiwan         303
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it
+  - [korea] SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won
   - [japan] Japan bond yields extend weekly rise on fiscal concern, weak auction
   - [japan] Yen's Danger Zone Seen at 162-163 Per Dollar — Market Talk
   - [china] Today’s Highlights | The central bank will launch an 800 billion yuan buyout reverse repurchase operation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] [At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per yea
   - [china] The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation
   - [japan] Yen Climbs Amid Rising Intervention Risks
-  - [korea] S.Korean investors target niche Japanese stocks as weak yen sweetens buying power
-  - [china] The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-04T01:02:53+00:00",
+      "published_utc": "2026-12-04T01:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

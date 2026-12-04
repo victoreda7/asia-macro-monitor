@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-04T01:02:53.348969+00:00",
- "collected_at_utc": "2026-12-04T01:02:53.348969+00:00",
+ "generated_at_utc": "2026-12-04T01:12:43.085796+00:00",
+ "collected_at_utc": "2026-12-04T01:12:43.085796+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 976,
+  "japan": 975,
   "china": 930,
-  "taiwan": 303,
+  "taiwan": 304,
   "korea": 791
  },
- "elapsed_s": 37.5,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T19:19:00+00:00"
+   "newest": "2026-12-04T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-04T00:34:17+00:00"
+   "newest": "2026-12-04T01:02:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-04T01:01:00+00:00"
+   "newest": "2026-12-04T01:11:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-03T15:25:15+00:00"
+   "newest": "2026-12-03T14:50:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-04T09:00:00+09:00"
+   "newest": "2026-12-04T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T00:31:24+00:00"
+   "newest": "2026-12-04T01:07:59+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it",
+   "url": "https://www.tradingview.com/news/cnbctv:73f4d56fd094b:0/",
+   "published_utc": "2026-12-04T01:08:57+00:00",
+   "title_original": "Foreign investor interest in TSMC is at the lowest since 2005 - Blame Nvidia for it",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8f4ce40799827443"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90M3hfd180a0RMcmM1NEZKVWFDYU1pSzZIV0hod3pucUpFc0Q2ZVF0TUdtY2ZENXpoN0JpRTEtOHpFMGU3VW1Lb2k3Q0tYaFE?oc=5",
+   "published_utc": "2026-12-04T01:07:59+00:00",
+   "title_original": "SK hynix Hits 1.4 Million Won as Samsung Targets 210,000 Won",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "be64b4197960e1b5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -485,11 +519,11 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "天津日报",
+   "source_name": "华龙网",
    "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVIzUjJXcHhSS3VjOGhKZ0NTVlh0d0RnRG1GaDF2LVVkNXpBZWI0R3lzT1FvUDVQZ2w4YlB6RnRpQXJENlMwQzU0UTVaMTFYNmlxdkxYWjljSEZUR0c2RU9fNE9NYlZzc1htQmFob3lBMFFiUTFTaGx2Z3RXQjhzTVVB?oc=5",
-   "published_utc": "2026-12-03T23:03:58+00:00",
-   "title_original": "央行将开展8000 亿元买断式逆回购操作",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tbTVPU0FvVEVXY3lzeHU5NGNMeHUyeTJ2NlgxYjVyVkxmMVBXdm9zVV9ZZGQxdEhpaU9nV2E1X0xzbVFFZmZXQ3pKSFNhMm5uQUdySlNtalphTldnNWhERVZuUkMyN0N1WmtR?oc=5",
+   "published_utc": "2026-12-03T22:40:39+00:00",
+   "title_original": "央行将开展8000亿元买断式逆回购操作",
    "region": "china",
    "topics": [
     "monetary",
@@ -499,7 +533,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5e45a72c0f70b7ac"
+   "id": "b5cdfecaae07373e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -953,7 +987,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "동아일보",
    "title_en": "[At Gwanghwamun/Jimin-gu] Unfinished base interest rate increase… We need to prepare for the era of 8% per year.",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxTjdKSDE2OExqRVkxZ0VkRTBOX25RU0t1c25PZExJb3N2ZWdtNXpCSXBfUElRWmFfQXNMb240V3EyZDhWTVpBSXFQYW56R29TWDV3RHhNQ1BXdlk5bWIycFhqOHh5Rlk3dThhWkxZMzJmSHBLdEHSAWZBVV95cUxPUGU5MWxubjd6emdFSGlaalNQWTY5RkZaVzI5RWNaNEdsb0NsU04xOFRDQjVYaTZiU0k0OGZKOVNob3hGNHJCaG0zZDY3U1pMUkhWVTNTS2dPZDM3S2pDQzYybDg4WWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcEpBUm5SSkRBOThDZEU5ZUhQS2JTdUQtVHBVZHAwbWEzVTF3X19JVElNcFB1Wmdzd01iV1NQRThqSlB6QVppS3JZcERDVTJuVTdoSkVLalZhTGFnWXdyd3VOSnhKSHowUF9xYWR0MWlfSWpQWFHSAWZBVV95cUxOODNGd042bVRsTGtxZW91VlVhZWhJUm1Bal84Y2pLR2VKc2lteExVazZ1V2xOUW5odlppZHc0WDBSb2lkcWpNXzBGQjN3d3NRc2cxNHlKZFh0VldDSVUyS2N3S3RKNXc?oc=5",
    "published_utc": "2026-12-03T14:09:00+00:00",
    "title_original": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
    "region": "korea",
@@ -964,7 +998,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "90d84c69759bdf68"
+   "id": "977c1c57c5095f7a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4198,25 +4232,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96Q2hTeEtDekxzdmZZODQ2SWpDVzA0UTdnZHF1al8tNTU5RUZRQ3RyQXhYWmlqcktINEpTY2hBVnNOZHN6eW9IZDBPdm9zSXZLTUZweTdidm9nVkpzYV9NV2hvMjRoSzdfYjJnTHNaY0ZseTI4NUNUNFlzd0FicGs?oc=5",
-   "published_utc": "2026-12-02T10:24:41+00:00",
-   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e3cf04c18d94b01c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in structural instruments_Company News_Finance",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40S0dFTzlCc1I3Q2VJcFZWUFM4NDNUVlZHUUhSLTRyVjlmakhaRHNENlFfQi1uQk9xWHFBOW8xN05OTHNIMlFWd0Z3d0g4bkVqbmc4eGltNE0yRS1VVm9mTw?oc=5",
@@ -4267,6 +4282,25 @@
    "live_wire": false,
    "manual": false,
    "id": "dfc52a40d4db77a9"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUEhycnU5WGRuTlFrbkM0OU5kaG83bm1sOWhMNlZlcnItNmx3LU5KVjJHdUFMTnpCSXRxbVVXdDB6eTdabFhjX3ZvVU9aV3dPT3JrTm9yUQ?oc=5",
+   "published_utc": "2026-12-02T10:07:29+00:00",
+   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a47ebd7b6ffb1f6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6624,8 +6658,8 @@
    "id": "f025552432337f9f"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party work team: Source of funds for consumption tax reduction: “Fund balance is basically returned to the national treasury”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
    "published_utc": "2026-12-01T10:09:54+00:00",
@@ -6639,7 +6673,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d6997400f238e96"
+   "id": "6f7d2a1eaa1a1970"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51844,41 +51878,6 @@
    "live_wire": true,
    "manual": false,
    "id": "cb00d232d50773fc"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "The current account surplus in the first half of this fiscal year is the second largest on record.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261110de73474",
-   "published_utc": "2026-11-10T06:08:00+00:00",
-   "title_original": "今年度上半期の経常収支 黒字幅は過去2番目の大きさに",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6695b4c2316e4105"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "How Posco fortifies Korea's energy, battery supply chains",
-   "url": "https://www.koreaherald.com/article/10932372",
-   "published_utc": "2026-11-10T06:06:55+00:00",
-   "title_original": "How Posco fortifies Korea's energy, battery supply chains",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c167ec0b7b947918"
   },
   {
    "source_id": "manual_ia",
