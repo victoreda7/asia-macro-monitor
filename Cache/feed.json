@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T07:29:57.819834+00:00",
- "collected_at_utc": "2026-12-05T07:29:57.819834+00:00",
+ "generated_at_utc": "2026-12-05T07:32:42.868897+00:00",
+ "collected_at_utc": "2026-12-05T07:32:42.868897+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 971,
-  "china": 917,
-  "taiwan": 313,
+  "china": 916,
+  "taiwan": 314,
   "korea": 799
  },
- "elapsed_s": 54.4,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2026-12-05T07:22:49+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T17:09:54+00:00"
+   "newest": "2026-12-04T21:44:38+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T07:20:00+00:00"
+   "newest": "2026-12-05T07:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T04:29:48+00:00"
+   "newest": "2026-12-05T01:28:43+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T02:29:40+00:00"
+   "newest": "2026-12-05T02:20:33+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
+   "url": "https://www.tradingview.com/news/stocktwits:324cefc27094b:0-trump-admin-reportedly-insists-tsmc-s-arizona-investment-is-now-at-365b-despite-denial-from-chipmaker/",
+   "published_utc": "2026-12-05T07:22:22+00:00",
+   "title_original": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b15fccd41d4264f6"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -805,8 +822,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -820,7 +837,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51849,23 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "450d12df81816e62"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China PLA-linked university bought Nvidia H200 chips despite U.S. curbs - Reuters",
-   "url": "https://www.investing.com/news/stock-market-news/china-plalinked-university-bought-nvidia-h200-chips-despite-us-curbs--reuters-5017739",
-   "published_utc": "2026-11-11T05:51:02+00:00",
-   "title_original": "China PLA-linked university bought Nvidia H200 chips despite U.S. curbs - Reuters",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cf938bde798af876"
   },
   {
    "source_id": "manual_ia",
