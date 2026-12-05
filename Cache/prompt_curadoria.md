@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T02:22:42.909369+00:00
+Última coleta: 2026-12-05T02:32:49.666317+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          971
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC says Arizona investment remains at $265 billion, contradicting Trump
   - [taiwan] TSMC says it has not increased investment in Arizona factory
   - [taiwan] TSMC says it did not increase investment in Arizona factory
   - [taiwan] TSMC says official investment in Arizona remains $265 billion
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix drops plan to build $45 billion NAND fab in upstate New York — sources
   - [korea] SK Hynix’s Solidigm drops $45B NAND factory plan in upstate New York - Reuters
   - [japan] Idemitsu imports Chilean e-gasoline from HIF Global for Japan trials
-  - [china] Zoomlion Welcomes Almost 1,000 International Customers to Its Smart Manufacturing Facilities during bauma CHIN
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T02:22:43+00:00",
+      "published_utc": "2026-12-05T02:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

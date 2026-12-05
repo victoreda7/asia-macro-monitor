@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-05T02:22:42.909369+00:00",
- "collected_at_utc": "2026-12-05T02:22:42.909369+00:00",
+ "generated_at_utc": "2026-12-05T02:32:49.666317+00:00",
+ "collected_at_utc": "2026-12-05T02:32:49.666317+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 310,
   "korea": 803
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-05T02:01:09+00:00"
+   "newest": "2026-12-05T02:18:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T00:19:49+00:00"
+   "newest": "2026-12-05T01:06:53+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T02:20:00+00:00"
+   "newest": "2026-12-05T02:32:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T00:00:31+00:00"
+   "newest": "2026-12-05T00:12:33+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T10:00:01+00:00"
+   "newest": "2026-12-04T07:48:55+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "TSMC says Arizona investment remains at $265 billion, contradicting Trump",
+   "url": "https://www.investing.com/news/company-news/tsmc-says-arizona-investment-remains-at-265-billion-contradicting-trump-5068483",
+   "published_utc": "2026-12-05T02:17:17+00:00",
+   "title_original": "TSMC says Arizona investment remains at $265 billion, contradicting Trump",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3d632957f310cad"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -651,8 +668,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -666,7 +683,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -2046,24 +2063,6 @@
    "id": "1048a769d398d292"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 223 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRzZmRWZEVElaR2h2dmZ5TWtTeXFYMmdDeWdXSlE0MUJkUGhpWVFNZnhVNG1oX3VLa0UzODQ2Z3VYNTk5dThmc2ZBeVJ6cWU0N1pvWkx6TWo?oc=5",
-   "published_utc": "2026-12-04T02:08:00+00:00",
-   "title_original": "央行开展2230亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5248feb675c6bd0d"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung Electronics, SK hynix rally for seventh straight session",
@@ -2149,6 +2148,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0bdfa60ccb6d7412"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中新经纬",
+   "title_en": "The central bank launched a 223 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TcmZnaHU2YkIxbGxTdVhQOEkybHh0NVBrZjBiV2t1d3hFamx3NllOX0N5VjFUM200T0RXU0VZcHo4bGh6RWRiNWREYWZJVkJ1VENab3d4ZU1ZNFNNS1dPRHNSOFo?oc=5",
+   "published_utc": "2026-12-04T01:24:00+00:00",
+   "title_original": "央行开展2230亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "081854608a9a78f9"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51849,23 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "94ed28bb9699a0e2"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Acer Synergy Tech rides semiconductor demand to record revenue",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONFh4bGVZLWtQOGZpMXYxUi1USDFXNks4UDZsRFlyU0VuTi1iclBVdUJFVlQ5LU5tc1diQTR2SExHa2FhNlRyZS14aEltTkdhQ1puakR3M2V2NndrNW9aWXhmcmYxcHNKSHU5MmMtdWpUNzExWVd3SVM3Y0U1ekZteTJDc0ZWbnVNa2g4dW9R?oc=5",
-   "published_utc": "2026-11-11T04:49:28+00:00",
-   "title_original": "Acer Synergy Tech rides semiconductor demand to record revenue",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "497cf7b46fb9167d"
   },
   {
    "source_id": "manual_ia",
