@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T11:12:42.636198+00:00
+Última coleta: 2026-12-05T11:22:42.661720+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] OECD: “South Korea's economy will overheat if it expands further next year...Additional tightening is inevitab
   - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
   - [taiwan] Nvidia Flags Taiwan Chip Shipments in US Compliance Review
   - [china] State Council to oversee probe into east China's deadly tunnel fire
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC to invest additional $100 billion in US
   - [taiwan] TSMC vai investir mais US$ 100 bilhões nos EUA
   - [japan] Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``purs
-  - [taiwan] Apple’s Cook, Broadcom’s Tan, Qualcomm’s Amon, AMD’s Su attending Trump event at TSMC Arizona facility - TSMC
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T11:12:42+00:00",
+      "published_utc": "2026-12-05T11:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
