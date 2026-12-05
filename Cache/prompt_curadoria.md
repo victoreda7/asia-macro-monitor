@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T09:56:45.621312+00:00
+Última coleta: 2026-12-05T10:02:43.189937+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          971
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] State Council to oversee probe into east China's deadly tunnel fire
   - [china] China central bank official says China will further expand domestic demand
   - [japan] Meiji Restoration Co-Representative Fujita “Both consumption tax reduction and quota reduction should be passe
   - [japan] Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyod
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Apple’s Cook, Broadcom’s Tan, Qualcomm’s Amon, AMD’s Su attending Trump event at TSMC Arizona facility - TSMC
   - [korea] SK Hynix drops $45 billion-plus New York chip factory, sources say
   - [taiwan] TSMC's massive $265 billion U.S. bet reaches a major milestone
-  - [japan] U.S. employment statistics: number of employed people begins to decline, yen strengthens against dollar, lower
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T09:56:45+00:00",
+      "published_utc": "2026-12-05T10:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
