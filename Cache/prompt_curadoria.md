@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T06:12:42.273877+00:00
+Última coleta: 2026-12-05T06:22:43.617037+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          971
-  🇨🇳 China          917
-  🇹🇼 Taiwan         312
+  🇨🇳 China          916
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] The financial industry sees a high chance of the central bank raising interest rates in December. Experts poin
   - [china] Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concer
   - [taiwan] Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Grou
   - [japan] Declining birthrate and rising prices: Parents' associations of private schools across the country learn about
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say
   - [korea] SK hynix Withdraws Plan to Build 59 Trillion Won NAND Plants in New York State: Reuters
   - [japan] SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 7,612.5, Implies 123% Upside
-  - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 15,085.71, Implies 65% Upside
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T06:12:42+00:00",
+      "published_utc": "2026-12-05T06:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
