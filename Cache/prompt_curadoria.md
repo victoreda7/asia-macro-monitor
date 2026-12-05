@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T13:06:39.328888+00:00
+Última coleta: 2026-12-05T13:12:49.221630+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          972
+  🇯🇵 Japão          971
   🇨🇳 China          920
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [korea] OECD: "South Korea's economy will overheat if its fiscal expansion continues next year...further tightening is
   - [korea] OECD: “South Korea's economy will overheat if it expands further next year...Additional tightening is inevitab
   - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
   - [taiwan] Nvidia Flags Taiwan Chip Shipments in US Compliance Review
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China AI companies scramble for domestic chips as US clamps down
   - [china] Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
-  - [taiwan] TSMC to invest additional $100 billion in US
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T13:06:39+00:00",
+      "published_utc": "2026-12-05T13:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
