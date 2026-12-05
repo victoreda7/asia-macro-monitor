@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T03:22:41.966954+00:00",
- "collected_at_utc": "2026-12-05T03:22:41.966954+00:00",
+ "generated_at_utc": "2026-12-05T03:32:43.053584+00:00",
+ "collected_at_utc": "2026-12-05T03:32:43.053584+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 970,
+  "japan": 971,
   "china": 916,
   "taiwan": 311,
-  "korea": 803
+  "korea": 802
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-05T03:06:22+00:00"
+   "newest": "2026-12-05T03:12:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-05T02:36:22+00:00"
+   "newest": "2026-12-05T03:12:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T03:09:50+00:00"
+   "newest": "2026-12-05T03:27:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T00:12:33+00:00"
+   "newest": "2026-12-05T03:23:11+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Declining birthrate and rising prices: Parents' associations of private schools across the country learn about the current state of schools First training session in Kagoshima (MBC South Japan Broadcasting)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwQ05yMWtKbGp1QUNuajBlZ09OVWtOenh3dzR3Y3ZPNmIxeHNSTmxiTl9BLVViLXBmZ0tTVFctOVVWaG1Fakhsdy1qZVJBd3NXS280T19MS1JTMlZPQXBSaW9nWUJTbU01OEtGNGprX25TZFl5UnRmSDB0M1NKVEU?oc=5",
+   "published_utc": "2026-12-05T03:23:11+00:00",
+   "title_original": "少子化に物価高騰も 全国の私立学校の保護者会が学校の現状を学ぶ 鹿児島で初の研修会（MBC南日本放送）",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7b2233ef5ada0071"
+  },
   {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
@@ -1580,7 +1597,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "프라임경제",
    "title_en": "Bank of Korea Governor Shin Hyun-song \"Overseas extreme weather also has an impact on monetary policy conditions.\"",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUi1mQUV4Nmd3cGhoRERLZEZHRGU5bjNaOThYa1lCUUQ1WDhDUENKQnJ2YkFpRVpLcmhCaTNIcW1kNl9xUFp4VzhSd2hUVWdqcFBJa0k3M014c05NaFcwbVE4dU04TVBpcVNsRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYlZHZlZqaDJrYXhtYkRodjhRcEVGOEYyMWx4dFJfc2pEbnVscWZFV2pWRnpFd0J2VlhCWW5xUW1Vc0VqU3M4TlBZdUVZNlJ6dlFDWFducnNDY2ZTRE9zVl9rejEyUUhENGJtUThvV2haQQ?oc=5",
    "published_utc": "2026-12-04T07:06:59+00:00",
    "title_original": "신현송 한은 총재 \"해외 극한기상도 통화정책 여건에 영향\"",
    "region": "korea",
@@ -1592,7 +1609,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a1c6721ea504a575"
+   "id": "73f70a3d0e85d5c4"
   },
   {
    "source_id": "nhk_economy",
@@ -51849,23 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "328a7e52866e2630"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung, SK hynix price targets diverge nearly threefold over AI outlook",
-   "url": "https://www.koreaherald.com/article/10933728",
-   "published_utc": "2026-11-11T04:53:51+00:00",
-   "title_original": "Samsung, SK hynix price targets diverge nearly threefold over AI outlook",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "80b987e549655f2e"
   },
   {
    "source_id": "manual_ia",
