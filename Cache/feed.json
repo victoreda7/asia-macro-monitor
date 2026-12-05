@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T03:03:07.950533+00:00",
- "collected_at_utc": "2026-12-05T03:03:07.950533+00:00",
+ "generated_at_utc": "2026-12-05T03:12:42.766941+00:00",
+ "collected_at_utc": "2026-12-05T03:12:42.766941+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 971,
+  "japan": 970,
   "china": 916,
-  "taiwan": 310,
+  "taiwan": 311,
   "korea": 803
  },
- "elapsed_s": 56.0,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T04:05:00+00:00"
+   "newest": "2026-12-05T03:04:07+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T11:04:42+00:00"
+   "newest": "2026-12-04T21:51:25+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 45,
+   "count": 47,
    "error": "",
-   "newest": "2026-12-04T20:55:44+08:00"
+   "newest": "2026-12-05T10:34:06+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-05T02:42:19+00:00"
+   "newest": "2026-12-05T03:06:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-05T11:52:23+09:00"
+   "newest": "2026-12-05T12:03:05+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-05T00:44:07+00:00"
+   "newest": "2026-12-05T03:07:53+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiN1dzdW9TT05KbGJ0RVpTUU5hOFBxYzFsUlF3Q2UwVnpRRXJ5ak5xZllibTVuYWxaaDlpRUxsald6V3dwME1CZ0ktVHFvNzgxVFBJZlRIM0NaMUs2WW1V?oc=5",
+   "published_utc": "2026-12-05T03:04:07+00:00",
+   "title_original": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e79a9ad4130f234f"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "TSMC clarifies U.S. investment remains at US$265 billion",
+   "url": "https://focustaiwan.tw/business/202612050002",
+   "published_utc": "2026-12-05T02:33:04+00:00",
+   "title_original": "TSMC clarifies U.S. investment remains at US$265 billion",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c07e8c30ff35c8cf"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -668,8 +702,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -683,7 +717,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -2343,7 +2377,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:00+00:00",
+   "published_utc": "2026-12-04T00:22:49+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -2655,7 +2689,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "zqrb.cn",
    "title_en": "The central bank launches 800 billion yuan buyout reverse repurchase today",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01RUJ1WndVRGpnckdwVDVTZUxJTVFpdjZfZmhpYldXXzlFZGhNQmo4NHdNZ3l3dWhMVEFJWEhPY2hzTEJMUTllMi1Jd2hYQUZNNlRabnVRYks0OXJ6T3VLbmhJOXNkeVk1WEVuVjl1RlVKRU9mdjdtbS1jU0c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VQVppWThDWVVpb0dVSnEzZ1VKNWVpMkdPUlZyNlo4Z1BYWDUtNFNYM1p3UHotOTd1R1BxcF9EYzQzb255d0ZuVGFTdE9EdnRVa1pwQzRGR25sdDNxbzlSdmpaMkx4NkJibnN0ZDRDeUtMcjRRZm05Zkl3?oc=5",
    "published_utc": "2026-12-03T17:32:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购",
    "region": "china",
@@ -2667,7 +2701,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8f4af05945981f17"
+   "id": "6467a54c1877f45e"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51832,40 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "80b987e549655f2e"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "TSMC to invest in Anthropic, OpenAI, raise quarterly dividend",
-   "url": "https://focustaiwan.tw/business/202611110009",
-   "published_utc": "2026-11-11T04:52:50+00:00",
-   "title_original": "TSMC to invest in Anthropic, OpenAI, raise quarterly dividend",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7434e6e484297ac6"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's Akita AI data center seen anchoring tech hub, boosting tax revenue",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-akita-ai-data-center-seen-anchoring-tech-hub-boosting-tax-revenue",
-   "published_utc": "2026-11-11T04:52:42.659690+00:00",
-   "title_original": "Japan's Akita AI data center seen anchoring tech hub, boosting tax revenue",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "94ed28bb9699a0e2"
   },
   {
    "source_id": "manual_ia",
