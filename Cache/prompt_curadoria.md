@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T08:32:47.616887+00:00
+Última coleta: 2026-12-05T08:42:43.467134+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
+  🇯🇵 Japão          972
   🇨🇳 China          917
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  796
+  🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [japan] Meiji Restoration Co-Representative Fujita “Both consumption tax reduction and quota reduction should be passe
   - [taiwan] Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
   - [china] Boosting defense budget a responsibility, not provocation against China: Lai
   - [taiwan] Central bank intervention sends Taiwan's forex reserves down for 3rd straight month
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] U.S. employment statistics: number of employed people begins to decline, yen strengthens against dollar, lower
   - [korea] SK Hynix Unit Solidigm Reportedly Scraps $45B New York Chip Factory Plan After Earlier Regulatory Hurdles
   - [korea] SK Hynix ADRs Decline After Reportedly Quitting Plans to Build New York Chip Factory
-  - [china] Zoomlion welcomes nearly 1,000 international customers to its smart manufacturing facilities during bauma CHIN
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T08:32:47+00:00",
+      "published_utc": "2026-12-05T08:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
