@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T08:42:43.467134+00:00
+Última coleta: 2026-12-05T08:52:42.270511+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -18,11 +18,11 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Meiji Restoration Co-Representative Fujita “Both consumption tax reduction and quota reduction should be passe
+  - [japan] Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyod
   - [taiwan] Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
   - [china] Boosting defense budget a responsibility, not provocation against China: Lai
   - [taiwan] Central bank intervention sends Taiwan's forex reserves down for 3rd straight month
   - [taiwan] Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker
-  - [japan] Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyod
   - [japan] Now is the time to learn about the "history of the strong yen," a clear record by the negotiating parties of t
   - [taiwan] TSMC says it has not increased investment in Arizona factory
   - [taiwan] The financial industry sees a high chance of the central bank raising interest rates in December. Experts poin
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T08:42:43+00:00",
+      "published_utc": "2026-12-05T08:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
