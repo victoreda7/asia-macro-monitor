@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T12:03:46.735279+00:00
+Última coleta: 2026-12-05T12:13:38.735347+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
+  🇯🇵 Japão          972
   🇨🇳 China          920
-  🇹🇼 Taiwan         318
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
@@ -29,6 +29,7 @@ Total: 3000 manchetes
   - [china] Boosting defense budget a responsibility, not provocation against China: Lai
   - [taiwan] Central bank intervention sends Taiwan's forex reserves down for 3rd straight month
   - [taiwan] Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker
+  - [japan] Consumption tax cut and accelerating inflation are also factors for interest rate hikes, former Bank of Japan 
   - [japan] Now is the time to learn about the "history of the strong yen," a clear record by the negotiating parties of t
   - [taiwan] TSMC says it has not increased investment in Arizona factory
   - [taiwan] The financial industry sees a high chance of the central bank raising interest rates in December. Experts poin
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips
   - [taiwan] Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push
   - [taiwan] TSMC to invest additional $100 billion in US
-  - [taiwan] TSMC vai investir mais US$ 100 bilhões nos EUA
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T12:03:46+00:00",
+      "published_utc": "2026-12-05T12:13:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

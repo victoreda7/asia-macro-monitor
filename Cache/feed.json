@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T12:03:46.735279+00:00",
- "collected_at_utc": "2026-12-05T12:03:46.735279+00:00",
+ "generated_at_utc": "2026-12-05T12:13:38.735347+00:00",
+ "collected_at_utc": "2026-12-05T12:13:38.735347+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 971,
+  "japan": 972,
   "china": 920,
-  "taiwan": 318,
+  "taiwan": 317,
   "korea": 791
  },
- "elapsed_s": 92.5,
+ "elapsed_s": 84.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-05T11:31:00+00:00"
+   "newest": "2026-12-05T12:01:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-05T08:30:09+00:00"
+   "newest": "2026-12-05T12:11:43+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T12:01:56+00:00"
+   "newest": "2026-12-05T12:05:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -556,6 +556,26 @@
    "live_wire": true,
    "manual": false,
    "id": "b15fccd41d4264f6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Consumption tax cut and accelerating inflation are also factors for interest rate hikes, former Bank of Japan Governor Kuroda says (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3AwWEdINEEtM0xQbW1LVG1Mb0JTLUUzdHJBS2dDc0lmZzRaVExIem5BMzBTdXBwdjZmbms5QW9SaC1sOE5HY0duWXM1VEJselhDMlAyYUJ3WGtMRFBJSXVfLUxOb3lOa21ObUNRZFVtdFBZMXdpUlhBVV9yRGowM1JMcDBUZEhlRHVZV0hn?oc=5",
+   "published_utc": "2026-12-05T07:15:17+00:00",
+   "title_original": "消費減税、インフレ加速も 黒田日銀前総裁、利上げ要因に (共同通信)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5f4062d1a02af0cf"
   },
   {
    "source_id": "toyo_keizai",
@@ -1035,8 +1055,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -1050,7 +1070,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -47002,23 +47022,6 @@
   {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
-   "title_en": "U.S. demands Japan triple troop-hosting costs to 3 tril. yen over 5 yrs",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSWp5cFQ0Tm5pNkpvZUdPdEZhb2dTWExCQUx6YkRCVTV1dTgzV2RjYXRGTkpKUUgwZ25LbEo2NkUxT21OdGNKSjBYbFNLTDF2YXAySE80ZVlPZw?oc=5",
-   "published_utc": "2026-11-13T08:00:00+00:00",
-   "title_original": "U.S. demands Japan triple troop-hosting costs to 3 tril. yen over 5 yrs",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "23fd112536bded6c"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
    "title_en": "Premium apples in north Japan fetch 100,000 yen in season's 1st auction",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pTDdkSmdQaFRqM0JQTUJPeXR5SUl5NmFNNlFTR19ISVMtbUpVNkdzbzBKcWMwdUFqcFVycloyYnJudi12b3BwR29ONkItXzRHb1hDdVprdS1zZw?oc=5",
    "published_utc": "2026-11-13T08:00:00+00:00",
@@ -47032,6 +47035,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8a35c85ea507b365"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "U.S. demands Japan triple troop-hosting costs to 3 tril. yen over 5 yrs",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSWp5cFQ0Tm5pNkpvZUdPdEZhb2dTWExCQUx6YkRCVTV1dTgzV2RjYXRGTkpKUUgwZ25LbEo2NkUxT21OdGNKSjBYbFNLTDF2YXAySE80ZVlPZw?oc=5",
+   "published_utc": "2026-11-13T08:00:00+00:00",
+   "title_original": "U.S. demands Japan triple troop-hosting costs to 3 tril. yen over 5 yrs",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "23fd112536bded6c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51857,23 +51877,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ed62cadc456186b5"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Finance minister supports doubling stabilization fund",
-   "url": "https://focustaiwan.tw/business/202611110014",
-   "published_utc": "2026-11-11T07:24:03+00:00",
-   "title_original": "Finance minister supports doubling stabilization fund",
-   "region": "taiwan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c218a5f93b5dc5f6"
   },
   {
    "source_id": "manual_ia",
