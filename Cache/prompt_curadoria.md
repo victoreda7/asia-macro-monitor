@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T02:02:42.081786+00:00
+Última coleta: 2026-12-05T02:12:42.628866+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          971
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [taiwan] TSMC says it did not increase investment in Arizona factory
   - [taiwan] TSMC says it has not increased investment in Arizona factory
+  - [taiwan] TSMC says it did not increase investment in Arizona factory
   - [taiwan] TSMC says official investment in Arizona remains $265 billion
   - [taiwan] Nvidia probes Taiwan shipments, delays earnings filing
   - [korea] SK Hynix drops plans for $45 billion chip factory in New York
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T02:02:42+00:00",
+      "published_utc": "2026-12-05T02:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
