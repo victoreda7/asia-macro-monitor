@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T01:42:41.124275+00:00",
- "collected_at_utc": "2026-12-05T01:42:41.124275+00:00",
+ "generated_at_utc": "2026-12-05T01:52:44.604277+00:00",
+ "collected_at_utc": "2026-12-05T01:52:44.604277+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 971,
-  "china": 917,
+  "china": 916,
   "taiwan": 310,
-  "korea": 802
+  "korea": 803
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 31.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-05T01:36:19+00:00"
+   "newest": "2026-12-05T01:40:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-05T00:20:16+00:00"
+   "newest": "2026-12-05T01:36:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T01:36:00+00:00"
+   "newest": "2026-12-05T01:48:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T00:12:33+00:00"
+   "newest": "2026-12-05T00:00:31+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC says it did not increase investment in Arizona factory",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47G01B:0/",
+   "published_utc": "2026-12-05T01:44:28+00:00",
+   "title_original": "A TSMC afirma que não aumentou o investimento na fábrica do Arizona",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "e2c4134c8963ad8b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC says it has not increased investment in Arizona factory",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47G00O:0-tsmc-says-it-has-not-increased-investment-in-arizona-factory/",
+   "published_utc": "2026-12-05T01:44:00+00:00",
+   "title_original": "TSMC says it has not increased investment in Arizona factory",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4877294a22ab5387"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -617,8 +651,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -632,7 +666,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -2292,7 +2326,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:00+00:00",
+   "published_utc": "2026-12-04T00:22:49+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -3203,6 +3237,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2f982d585b7ba46d"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The Bank of Japan may raise interest rates by another 1% in December, with the interest rate reaching 1.5%, which will hit a 31-year high | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pODU5TDF2SEhCVVlIUUd1VkR1aHJWU1RHdFQyYzVyWjl5U2JKenZaM2RTWjdEalk2R3R3amNpRUFwaWNyYUFpVUw3LWc1dWJrQUJNMlgyMHN6SXJfTXFZ?oc=5",
+   "published_utc": "2026-12-03T10:55:00+00:00",
+   "title_original": "日銀12月可能再升息1碼利率1.5%將創31年新高| 國際",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c51e7b41a57febdb"
   },
   {
    "source_id": "tradingview_live",
@@ -8858,6 +8909,23 @@
    "live_wire": false,
    "manual": false,
    "id": "aeaa11fbbb6f8b67"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "대전일보",
+   "title_en": "Although the base interest rate has risen... Bank deposit strategy based on liquidity",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SU1FlSWV2UnpCUGlWV0tYdWFZQXczaUI0eDRHYjI2cV9NdG41empFcXkwM1lNbWk2UllIanZrbVBsWGZjQXhyVEdqdV9HTkx0V0hjOHZwaXBiemJycDZVeEdoSm9VZWhMRWNmMGo0NNIBc0FVX3lxTE9YcEJJTU9fSnZlUndYazZDRC1aY1RndEE4SDJVaG9DYjQ2UFBwVlRtdTlSUy1kRU1yUjFLcTBiVUo2MW5YSmRUWmJPMUIyY2UwS3FRRk5JOXowZ094cG5rY0Z6MlFKWUpqUnNuTlBXMDJkY0U?oc=5",
+   "published_utc": "2026-12-01T09:19:36+00:00",
+   "title_original": "기준금리 올랐지만…유동성에 갈린 은행권 예금 전략",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b4e54e364e8b6806"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51798,76 +51866,6 @@
    "live_wire": false,
    "manual": false,
    "id": "497cf7b46fb9167d"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com Nigeria",
-   "title_en": "Asia FX steadies after falling on hot U.S. inflation; yen near 6-wk low",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbklMTXl4dkR2bTNUVFZNTGFWN05WbjAtN29xc043eHVrV1YxckhVc0tQN2k1Wlp5XzJlYlFGZDhHNWZQZGRyTFJ3YzVKX0lydi1PM3Y4VUpZdGVIVkZ1R0Q5SUhRYzNMOFZmY1JKaWUzWTg2WE1UQUlzeE5EZ3kxTzlla3hEZlpILWFQeGtjZDNUczl6aEFIX2h2WGE0T25tZVJpeGRiOFRvWVEtUGs2aUlJRGVtems?oc=5",
-   "published_utc": "2026-11-11T03:55:28+00:00",
-   "title_original": "Asia FX steadies after falling on hot U.S. inflation; yen near 6-wk low",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aac0890181c3bf3a"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Changs Ascending rides semiconductor expansion into AI data-center power",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzM3c2tuTXZHZ3dnSHlXR0NTYTNfWjFCUDJ4OGhqRGxxa3k5aUlaMUFxdEozWmxFUHYtYk9oaWZDUDQ0dDJNU0FobDdwdlBJWld1dEs2NldnS0dsTEtfUnRaRFE5c0pyUHA3dDJCUDY0MTg1d0RCZkYyOUhXRGx4ZzhuandZNG80Nm9YNA?oc=5",
-   "published_utc": "2026-11-11T03:47:00+00:00",
-   "title_original": "Changs Ascending rides semiconductor expansion into AI data-center power",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1a5622cc2ac52777"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 187 billion yuan overnight reverse repurchase on November 11, with a net withdrawal of 3 billion yuan that day_Company News_Finance",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QWVh5RTUwZG9nOTRzYzJIVmx3SXk3c2FRV3U0XzF5TER2TjZELVNESFpUVDJWSHlLSTNtLXAyX2U5NjR0ZTYtM0loY1lGZkdyR25VajBhYTJud2Z4LU9rVg?oc=5",
-   "published_utc": "2026-11-11T03:37:00+00:00",
-   "title_original": "央行11月11日开展1870亿元隔夜逆回购当日净回笼30亿元_公司新闻_财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e44a833bf6506c75"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "TSMC is seeing 'insatiable' demand for chips, executive tells Nikkei Forum",
-   "url": "https://asia.nikkei.com/spotlight/global-management-dialogue/global-management-dialogue-2026/tsmc-is-seeing-insatiable-demand-for-chips-executive-tells-nikkei-forum",
-   "published_utc": "2026-11-11T03:12:42.482010+00:00",
-   "title_original": "TSMC is seeing 'insatiable' demand for chips, executive tells Nikkei Forum",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7b2f3b37aecf7ee4"
   },
   {
    "source_id": "manual_ia",
