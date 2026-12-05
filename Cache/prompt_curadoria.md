@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T11:02:47.139079+00:00
+Última coleta: 2026-12-05T11:12:42.636198+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
+  - [taiwan] Nvidia Flags Taiwan Chip Shipments in US Compliance Review
   - [china] State Council to oversee probe into east China's deadly tunnel fire
   - [taiwan] Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui
   - [china] China central bank official says China will further expand domestic demand
@@ -26,7 +27,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
   - [china] Boosting defense budget a responsibility, not provocation against China: Lai
   - [taiwan] Central bank intervention sends Taiwan's forex reserves down for 3rd straight month
-  - [taiwan] Nvidia Flags Taiwan Chip Shipments in US Compliance Review
   - [taiwan] Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker
   - [japan] Now is the time to learn about the "history of the strong yen," a clear record by the negotiating parties of t
   - [taiwan] TSMC says it has not increased investment in Arizona factory
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T11:02:47+00:00",
+      "published_utc": "2026-12-05T11:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
