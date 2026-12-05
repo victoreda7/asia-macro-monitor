@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T10:52:42.310623+00:00",
- "collected_at_utc": "2026-12-05T10:52:42.310623+00:00",
+ "generated_at_utc": "2026-12-05T11:02:47.139079+00:00",
+ "collected_at_utc": "2026-12-05T11:02:47.139079+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 971,
+  "japan": 972,
   "china": 919,
-  "taiwan": 317,
-  "korea": 793
+  "taiwan": 318,
+  "korea": 791
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-05T10:36:23+00:00"
+   "newest": "2026-12-05T10:56:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-05T16:55:00+09:00"
+   "newest": "2026-12-05T20:00:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T15:00:11+00:00"
+   "newest": "2026-12-04T12:00:14+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T10:34:37+00:00"
+   "newest": "2026-12-05T11:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "NVIDIA Semiconductor “Remote access regulations” in focus",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261205de86785",
+   "published_utc": "2026-12-05T11:00:00+00:00",
+   "title_original": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1b961adc6ae173a2"
+  },
   {
    "source_id": "gn_cn_xinhua",
    "source_name": "Xinhua",
@@ -982,8 +999,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -997,7 +1014,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -1015,6 +1032,23 @@
    "live_wire": true,
    "manual": false,
    "id": "decbaf0480cfc2df"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWt5RzNEM1ZBSjdkT0QtTGFXa0U3VHczdHpsMzBsdUxxR1dSZFU4V3l6TGJBVi1KR2g4NlFGS3F6cEU4b0liQkEyNlBGU2dmY282UWs5UE81dTEwU0JLNHpXaG4tRGVhVnQ0WmhNNm1lNGdwajNpZkh5bGl6bjIwQ0M2UGpjQQ?oc=5",
+   "published_utc": "2026-12-04T17:48:00+00:00",
+   "title_original": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b161098995b7739b"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -51838,40 +51872,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5c7d45a9454ac650"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Seoul shares rise for 2nd day on tech rally amid rate hike woes",
-   "url": "https://www.koreaherald.com/article/10934030",
-   "published_utc": "2026-11-11T07:17:34+00:00",
-   "title_original": "Seoul shares rise for 2nd day on tech rally amid rate hike woes",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa636e4af65ede37"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Quartr",
-   "title_en": "NC: FY2026 revenue guidance raised to KRW 2.8T as Core Game and Mobile Casual gain traction",
-   "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4274520:0-nc-fy2026-revenue-guidance-raised-to-krw-2-8t-as-core-game-and-mobile-casual-gain-traction/",
-   "published_utc": "2026-11-11T07:16:04+00:00",
-   "title_original": "NC: FY2026 revenue guidance raised to KRW 2.8T as Core Game and Mobile Casual gain traction",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a16f659df6d82138"
   },
   {
    "source_id": "manual_ia",
