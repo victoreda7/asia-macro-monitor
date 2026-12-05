@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-05T00:12:42.445116+00:00",
- "collected_at_utc": "2026-12-05T00:12:42.445116+00:00",
+ "generated_at_utc": "2026-12-05T00:22:46.612024+00:00",
+ "collected_at_utc": "2026-12-05T00:22:46.612024+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,16 @@
   "taiwan": 308,
   "korea": 802
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 33.3,
  "sources": [
+  {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-05T00:04:35+00:00"
+   "newest": "2026-12-05T00:18:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T13:46:00+00:00"
+   "newest": "2026-12-04T10:48:13+00:00"
   },
   {
    "source_id": "ked_global",
@@ -124,14 +132,6 @@
    "count": 25,
    "error": "",
    "newest": "2026-12-04T09:00:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-04T01:34:01+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T00:10:01+00:00"
+   "newest": "2026-12-05T00:15:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T07:48:55+00:00"
+   "newest": "2026-12-04T10:00:01+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -342,7 +342,9 @@
    "newest": "2026-12-04T07:06:59+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_kr_herald": 1
+ },
  "items": [
   {
    "source_id": "nikkei_asia",
