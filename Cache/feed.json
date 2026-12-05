@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T08:52:42.270511+00:00",
- "collected_at_utc": "2026-12-05T08:52:42.270511+00:00",
+ "generated_at_utc": "2026-12-05T09:04:47.233218+00:00",
+ "collected_at_utc": "2026-12-05T09:04:47.233218+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 972,
-  "china": 917,
-  "taiwan": 316,
-  "korea": 795
+  "japan": 971,
+  "china": 918,
+  "taiwan": 317,
+  "korea": 794
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 154.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T05:25:00+00:00"
+   "newest": "2026-12-05T07:25:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T08:40:50+00:00"
+   "newest": "2026-12-05T09:03:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China central bank official says China will further expand domestic demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N3OY0RJ:0-china-central-bank-official-says-china-will-further-expand-domestic-demand/",
+   "published_utc": "2026-12-05T08:37:18+00:00",
+   "title_original": "China central bank official says China will further expand domestic demand",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2d749ddc5155961f"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -434,6 +451,24 @@
    "live_wire": false,
    "manual": false,
    "id": "702195d05ae12fc5"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
+   "published_utc": "2026-12-05T07:25:00+00:00",
+   "title_original": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "16bd64bdb999a75c"
   },
   {
    "source_id": "tradingview_live",
@@ -5540,23 +5575,6 @@
    "id": "a7e565061d58b705"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdHItaFZPQ0JhWTlpMWxIY0dSb2NXVmlmQ1FJMTRKMnpOQVVESGhacF9lU1NqUlJJZkhPZmlsTEl1T1Zxc2V5UldfNnlxUGt6aUpWWHBHNUNBZV9VQTlFcmN5aW5OeUVtTmlWYTJlbXBjRDlsUUlLTk1WTWp2U3prRzR0VW96RjFsS3RCNkFXWUsycUdpU1FJejJXZGh0X3dQTEpDakFlNXNlT2M2TnM0?oc=5",
-   "published_utc": "2026-12-02T22:21:40+00:00",
-   "title_original": "USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "61f4538e8168de4d"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji Press)",
@@ -5609,6 +5627,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0f80b00f41e40929"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnBlZEpuakE4b0tEQm90QUV1TXA4TlN1YWswNkNENU13Q0JHYVdnZW5PNWZPMTFWLXY2SFcwUGgxZkJWRVBOUFJZYkdKZ1hJNHJ4OVB5YWRUajF6MG9SN3FjM1lYMVlWU0xIWUhTQW1WX1c5dENNT09vbjVuQXlleFBldF9tMjltcEhyR2lDeUNxWGtuWUplQ2hYUmVUZTZlaTNaMDJzRXNsM0JYMVBz?oc=5",
+   "published_utc": "2026-12-02T21:34:00+00:00",
+   "title_original": "USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c9d20ea48bfd7f16"
   },
   {
    "source_id": "nikkei_asia",
@@ -12714,10 +12749,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVFNNXVNcUtFQkg1MHBNRHJDNDgxWTBteE9fLUtZWGtVd3RYTWVpNFprX3liU0tZQWV4SGswdnRxWWw5Q3B6Q0w2TXJfMG13Rkl4cDlLNlM2eVRidjdmbkQ0ekJ2Y1Z0NmFWc3RhVnBNRW8yazl0UmhaQ0xVX3czMHNDamZpcTNNNS1pNHppZk51b3NDRkVVWmQwWVZyVVNZN2NjVGxCLVdqUmQ2?oc=5",
-   "published_utc": "2026-11-30T07:10:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXA5dTEyTGlMaTZXZTZPcFlYRnNFM2dxQTZmM3JlVnYwUEJzdEU5ZUowREhMdnBHUWxlWm5fZXJhbDFINWJyQ0ZTTzRQTGtLdXdraXZqYjNab2lObkhQU0c5dEJmcDhOQ015a182MG1EcEdXU1Z4OVFPZUt5RzVNdE51eG03djdES2J5YTFpeUR6WjBLekNKeldxYVBUenB6NGFZS2U4b3NvSnlq?oc=5",
+   "published_utc": "2026-11-30T07:06:00+00:00",
    "title_original": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
    "region": "japan",
    "topics": [
@@ -12727,7 +12762,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "54a5f4cbe239b3fa"
+   "id": "e2ba8054e1850a35"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -51836,40 +51871,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5ab9bc2b2d6c7651"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(LEAD) Seoul shares rise for 2nd day on tech rally amid rate hike woes",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41amVjcXJvZllTNGxXajNXZkZwbVBtRDlDeWNrQ3JOVE8yUmtNUGlqUS1RRGpkVFkwU2JrMXR0d2JIclFlRWJSQ1hWQ3J3bTV3el9aam9zZjNiQQ?oc=5",
-   "published_utc": "2026-11-11T07:06:27+00:00",
-   "title_original": "(LEAD) Seoul shares rise for 2nd day on tech rally amid rate hike woes",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d93da2a2e64ec7e7"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Who will bear the costs of national universities and when? Things to consider when reviewing national university tuition fees that started due to inflation | Politics, Economics, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963455?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-11T07:00:00+00:00",
-   "title_original": "国立大学のコストを誰が､いつ負担するのか…インフレで始まった国立大学授業料の見直しで考えるべきこと | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f5d20bcc4835140e"
   },
   {
    "source_id": "manual_ia",
