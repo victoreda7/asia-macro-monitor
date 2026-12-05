@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T07:32:42.868897+00:00",
- "collected_at_utc": "2026-12-05T07:32:42.868897+00:00",
+ "generated_at_utc": "2026-12-05T07:42:42.901894+00:00",
+ "collected_at_utc": "2026-12-05T07:42:42.901894+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 971,
+  "japan": 972,
   "china": 916,
   "taiwan": 314,
-  "korea": 799
+  "korea": 798
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-05T07:22:49+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T21:44:38+00:00"
+   "newest": "2026-12-04T17:09:54+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T07:30:00+00:00"
+   "newest": "2026-12-05T07:39:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T03:23:11+00:00"
+   "newest": "2026-12-05T07:15:17+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-05T07:05:46+00:00"
+   "newest": "2026-12-05T07:38:15+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T07:48:55+00:00"
+   "newest": "2026-12-04T10:00:01+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -360,6 +360,26 @@
    "live_wire": true,
    "manual": false,
    "id": "b15fccd41d4264f6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zTk9DQ3U3WkhleUJHSnBwenhVTlE0RlhpYlpSWE42b0ItdnVjTk4tMF9XWUlnejMtb1NERmVjdXNYNnhXZmw0cVd2ZlFuZ2N3Wkhjd1V6bEhEMzV4VnZJeW4wTXR2S2Y4X3hEbmJMUFMxREtWUy04MmZUYUpBR1k?oc=5",
+   "published_utc": "2026-12-05T07:15:17+00:00",
+   "title_original": "消費減税、インフレ加速の恐れ 日銀前総裁、利上げ要因に（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8be8a5665d386440"
   },
   {
    "source_id": "toyo_keizai",
@@ -822,8 +842,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -837,7 +857,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51848,24 +51868,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c0082646e9effe5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Big step mentioned in the US high prices... Bank of Korea counts down further interest rate hike in November",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ld09RWjMxc05VQVRyYzhVSWZPUW1kdkUtcjRDVDZJX0tTQzRWaF9mRjhzRDVxOWRFbm05ZEU3dFJoeklvaTljRXUtVk9iVWZ3QUI2U0JqRHQ3Q1Y3?oc=5",
-   "published_utc": "2026-11-11T05:57:00+00:00",
-   "title_original": "美 고물가에 빅스텝 거론…한은, 11월 금리 추가 인상 초읽기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "450d12df81816e62"
   },
   {
    "source_id": "manual_ia",
