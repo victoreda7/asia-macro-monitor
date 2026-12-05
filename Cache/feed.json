@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T19:32:44.586453+00:00",
- "collected_at_utc": "2026-12-05T19:32:44.586453+00:00",
+ "generated_at_utc": "2026-12-05T19:42:42.922322+00:00",
+ "collected_at_utc": "2026-12-05T19:42:42.922322+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 973,
+  "japan": 974,
   "china": 921,
-  "taiwan": 319,
+  "taiwan": 318,
   "korea": 787
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-05T19:01:16+00:00"
+   "newest": "2026-12-05T19:31:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T06:13:13+00:00"
+   "newest": "2026-12-05T18:29:39+00:00"
   },
   {
    "source_id": "ked_global",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T23:18:50+00:00"
+   "newest": "2026-12-05T14:04:30+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-05T14:56:59+00:00"
+   "newest": "2026-12-05T19:40:59+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T19:26:21+00:00"
+   "newest": "2026-12-05T19:37:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T07:48:55+00:00"
+   "newest": "2026-12-04T06:25:10+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Demand",
+   "url": "https://www.tradingview.com/news/macenews:251bff6ba094b:0-japan-data-preview-forecasters-see-another-weak-household-spending-report-as-inflation-dampens-consumer-demand/",
+   "published_utc": "2026-12-05T19:36:00+00:00",
+   "title_original": "Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Demand",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fede010b33d7c964"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -2037,7 +2054,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "프라임경제",
    "title_en": "Bank of Korea Governor Shin Hyun-song \"Overseas extreme weather also has an impact on monetary policy conditions.\"",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYlZHZlZqaDJrYXhtYkRodjhRcEVGOEYyMWx4dFJfc2pEbnVscWZFV2pWRnpFd0J2VlhCWW5xUW1Vc0VqU3M4TlBZdUVZNlJ6dlFDWFducnNDY2ZTRE9zVl9rejEyUUhENGJtUThvV2haQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUi1mQUV4Nmd3cGhoRERLZEZHRGU5bjNaOThYa1lCUUQ1WDhDUENKQnJ2YkFpRVpLcmhCaTNIcW1kNl9xUFp4VzhSd2hUVWdqcFBJa0k3M014c05NaFcwbVE4dU04TVBpcVNsRQ?oc=5",
    "published_utc": "2026-12-04T07:06:59+00:00",
    "title_original": "신현송 한은 총재 \"해외 극한기상도 통화정책 여건에 영향\"",
    "region": "korea",
@@ -2049,7 +2066,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "73f70a3d0e85d5c4"
+   "id": "a1c6721ea504a575"
   },
   {
    "source_id": "nhk_economy",
@@ -51859,23 +51876,6 @@
    "live_wire": false,
    "manual": false,
    "id": "04f0f42f9fff71ee"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Nvidia security probe puts Taiwan supply chain orders under scrutiny",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3FvY3YzMXBpQ21jMm1vX3JScEk0RUk1Rnd4ZjdkQ2hQQjFhV2J0UWxqc1M0MzdlNloyS3hfZzlIZUZtMW9KeXU0aVl2VXk3UWNjNGljZWdaQmxtN1EtZ1MyaC00bkF0cE1KUkZfRjk2ejF4cmRET2hiLVBRamllMGdMLURmWnFnRFFjcGJsaUNYNEFMWThEcldzMmZjc3ZtWVZmelN3?oc=5",
-   "published_utc": "2026-11-11T08:00:00+00:00",
-   "title_original": "Nvidia security probe puts Taiwan supply chain orders under scrutiny",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "af0a2a2ada331a7f"
   },
   {
    "source_id": "manual_ia",
