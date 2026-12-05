@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-05T06:52:42.860925+00:00",
- "collected_at_utc": "2026-12-05T06:52:42.860925+00:00",
+ "generated_at_utc": "2026-12-05T07:02:42.718213+00:00",
+ "collected_at_utc": "2026-12-05T07:02:42.718213+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 971,
-  "china": 916,
+  "china": 917,
   "taiwan": 313,
-  "korea": 800
+  "korea": 799
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-05T13:07:13+08:00"
+   "newest": "2026-12-05T14:52:17+08:00"
   },
   {
    "source_id": "investing_live",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-05T05:11:37+00:00"
+   "newest": "2026-12-05T07:00:00+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-05T06:35:06+00:00"
+   "newest": "2026-12-05T07:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-05T13:00:00+09:00"
+   "newest": "2026-12-05T16:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Now is the time to learn about the \"history of the strong yen,\" a clear record by the negotiating parties of the Plaza Accord and the Louvre Accord. Read Toyoo Gyoten's ``Rise and Fall of the Yen'' (Part 1) | Life | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/966604?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-05T07:00:00+00:00",
+   "title_original": "今こそ学びたい｢円高の歴史｣､プラザ合意､ルーブル合意の交渉当事者による克明な記録 行天豊雄『円の興亡』を読む(上) | ライフ | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d38e031634bf650b"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -377,6 +394,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8c36b4d9ebcc822b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
+   "url": "https://www.tradingview.com/news/benzinga:c19434990094b:0-it-s-literally-war-senator-kevin-cramer-says-jensen-huang-is-too-cozy-with-china-questions-nvidia-ceo-s-chip-export-stance/",
+   "published_utc": "2026-12-05T05:52:05+00:00",
+   "title_original": "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "daafb2a8f2013a68"
   },
   {
    "source_id": "tradingview_live",
@@ -51831,41 +51866,6 @@
    "live_wire": true,
    "manual": false,
    "id": "867b337bdc4bc180"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Google's AI chip expansion opens new doors for Samsung, SK hynix",
-   "url": "https://www.koreaherald.com/article/10933783",
-   "published_utc": "2026-11-11T05:24:11+00:00",
-   "title_original": "Google's AI chip expansion opens new doors for Samsung, SK hynix",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6e62d3e1d0ed5f8e"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The true meaning of Governor Ueda's ``no declaration of victory'' despite the Bank of Japan's ``reaching 2%'' after 2013 The ``guardian of prices'' confronts inflation and fumbles with additional interest rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wOEh3VzV0YzNNUmJTRW5xMHJiUWVJWGhVazBBcFBBLUhEYjZXQTNITlltUmcxWnJtVXNTdVBfVUVaeEhaZnRtc1FqOEZObURRc1BVS3ItV2FZcG1RSlZaWmlBZlpydm9WaVVIQ2pJdXpRWVlXWjkwMjV3OVVzSEE?oc=5",
-   "published_utc": "2026-11-11T05:17:00+00:00",
-   "title_original": "日銀が13年越し「2％到達」も植田総裁「勝利宣言なし」の真意 “物価の番人”が直面するインフレへの対峙と手探りの追加利上げ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4cb6c0437ff7d4d6"
   },
   {
    "source_id": "manual_ia",
