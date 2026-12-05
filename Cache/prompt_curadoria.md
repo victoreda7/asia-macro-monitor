@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-05T19:12:42.193639+00:00
+Última coleta: 2026-12-05T19:22:41.751109+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          972
+  🇯🇵 Japão          973
   🇨🇳 China          921
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  788
+  🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Data Preview: Forecasters See Slight Downward Revision in Q3 GDP Report
   - [korea] OECD: "South Korea's economy will overheat if its fiscal expansion continues next year...further tightening is
   - [korea] OECD: “South Korea's economy will overheat if it expands further next year...Additional tightening is inevitab
   - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] EVs top 5% of Japan's new-car sales for 1st time as subsidies near end
   - [japan] Sales have halved in 11 years, and the company continues to be in the red...The reason why the huge mall in Ne
   - [china] China AI companies scramble for domestic chips as US clamps down
-  - [china] Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-05T19:12:42+00:00",
+      "published_utc": "2026-12-05T19:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
