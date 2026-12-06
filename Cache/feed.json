@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T06:22:42.216997+00:00",
- "collected_at_utc": "2026-12-06T06:22:42.216997+00:00",
+ "generated_at_utc": "2026-12-06T06:32:42.543123+00:00",
+ "collected_at_utc": "2026-12-06T06:32:42.543123+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 967,
+  "japan": 968,
   "china": 919,
-  "taiwan": 317,
+  "taiwan": 316,
   "korea": 797
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T05:01:09+00:00"
+   "newest": "2026-12-06T05:00:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-06T06:12:20+00:00"
+   "newest": "2026-12-06T06:24:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-06T06:04:28+00:00"
+   "newest": "2026-12-06T06:24:49+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T04:35:05+00:00"
+   "newest": "2026-12-06T01:35:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T05:19:00+00:00"
+   "newest": "2026-12-06T06:11:48+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ has told Japan government it plans to raise rate to 1.5% this month, Kyodo reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47H008:0-boj-has-told-japan-government-it-plans-to-raise-rate-to-1-5-this-month-kyodo-reports/",
+   "published_utc": "2026-12-06T06:20:03+00:00",
+   "title_original": "BOJ has told Japan government it plans to raise rate to 1.5% this month, Kyodo reports",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "22ca8ae96512ff60"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan communicates interest rate hike policy to government this month (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTkFUdWdwSzhuQktQTFRkZFFuaVhLSmZCZ09ZT0Z5OXZqcEF1eEYtanlZOExsVHlVRW1OeUNNSU9mMHRTa1gxdjNETVZKMHlWeUx4RmRrNl9lZHUtbUJRMG16OEs4Vk9NSE5JRE1kZFNHWXp3M0g2dHYtXzRKOG8?oc=5",
+   "published_utc": "2026-12-06T06:11:48+00:00",
+   "title_original": "日銀、今月利上げ方針を政府に伝達（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "58074188a820abf7"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -1458,8 +1492,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -1473,7 +1507,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -3219,7 +3253,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:49+00:00",
+   "published_utc": "2026-12-04T00:22:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -51847,40 +51881,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9fe4ad79015e5b9e"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan's Jan.-Sept. regular wage growth hits 2nd highest in 26 years: DGBAS",
-   "url": "https://focustaiwan.tw/business/202611110021",
-   "published_utc": "2026-11-11T12:08:24+00:00",
-   "title_original": "Taiwan's Jan.-Sept. regular wage growth hits 2nd highest in 26 years: DGBAS",
-   "region": "taiwan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e7869276292cc4b6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "ShareCast",
-   "title_en": "Asia report: AI and chip stocks provide a boost in Tokyo, Seoul, Taipei",
-   "url": "https://www.tradingview.com/news/sharecast:84d6be4b9094b:0-asia-report-ai-and-chip-stocks-provide-a-boost-in-tokyo-seoul-taipei/",
-   "published_utc": "2026-11-11T12:04:59+00:00",
-   "title_original": "Asia report: AI and chip stocks provide a boost in Tokyo, Seoul, Taipei",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "07d63b6b920c9c79"
   },
   {
    "source_id": "manual_ia",
