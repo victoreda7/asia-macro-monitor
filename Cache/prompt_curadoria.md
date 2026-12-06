@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T03:52:40.892859+00:00
+Última coleta: 2026-12-06T04:02:41.429708+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
+  🇯🇵 Japão          972
   🇨🇳 China          920
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
   - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
   - [japan] U.S. inflation hit a three-year high in October and the market expects the Fed to restart interest rate hikes 
   - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC says Arizona investment remains at $265 billion, contradicting Trump
   - [taiwan] TSMC says it did not increase investment in Arizona factory
   - [taiwan] TSMC says official investment in Arizona remains $265 billion
-  - [taiwan] Nvidia probes Taiwan shipments, delays earnings filing
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T03:52:41+00:00",
+      "published_utc": "2026-12-06T04:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
