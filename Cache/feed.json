@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T18:52:42.734069+00:00",
- "collected_at_utc": "2026-12-06T18:52:42.734069+00:00",
+ "generated_at_utc": "2026-12-06T19:03:43.095082+00:00",
+ "collected_at_utc": "2026-12-06T19:03:43.095082+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 957,
-  "china": 917,
+  "japan": 956,
+  "china": 919,
   "taiwan": 319,
-  "korea": 807
+  "korea": 806
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 89.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T21:39:00+00:00"
+   "newest": "2026-12-06T18:53:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T03:04:07+00:00"
+   "newest": "2026-12-05T03:46:37+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
    "newest": "2026-12-06T18:36:22+00:00"
   },
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T16:01:54+00:00"
+   "newest": "2026-12-06T14:03:45+00:00"
   },
   {
    "source_id": "ked_global",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T07:14:53+00:00"
+   "newest": "2026-12-05T10:55:07+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T18:41:15+00:00"
+   "newest": "2026-12-06T18:56:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T13:36:56+00:00"
+   "newest": "2026-12-06T16:38:34+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China's trend inflation turns negative, IMF research shows",
+   "url": "https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows",
+   "published_utc": "2026-12-06T19:03:41.961982+00:00",
+   "title_original": "China's trend inflation turns negative, IMF research shows",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c333ca4d296ef804"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -1297,6 +1314,24 @@
    "live_wire": false,
    "manual": false,
    "id": "1b961adc6ae173a2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase program and invested a net 300 billion yuan to protect liquidity at the end of the year.",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2VyOUs1N25LUDFERExfY1dxR1ZlV29XLXZJUlRVZ2JoQkViMS1xRVlpSHFqZFhYVnRoVXplNzZwTTB2U1VaMkcxOGdhaXhKX191NF9XYWZnZ2xzYWphbk1mTGdrSk95UHB6RjRKcW1xV1lBalJVYk82ZzV4RlhvNnN2WlRHMWlSRnh6dQ?oc=5",
+   "published_utc": "2026-12-05T10:55:07+00:00",
+   "title_original": "央行开展8000亿元买断式逆回购 净投放3000亿元呵护年末流动性",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c177faadb8b19fb1"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3838,7 +3873,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:49+00:00",
+   "published_utc": "2026-12-04T00:22:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -3920,24 +3955,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8eceaaf94141b068"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "天津日报",
-   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVIzUjJXcHhSS3VjOGhKZ0NTVlh0d0RnRG1GaDF2LVVkNXpBZWI0R3lzT1FvUDVQZ2w4YlB6RnRpQXJENlMwQzU0UTVaMTFYNmlxdkxYWjljSEZUR0c2RU9fNE9NYlZzc1htQmFob3lBMFFiUTFTaGx2Z3RXQjhzTVVB?oc=5",
-   "published_utc": "2026-12-03T23:05:24+00:00",
-   "title_original": "央行将开展8000 亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5e45a72c0f70b7ac"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4683,6 +4700,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国基金报",
+   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Wml6WEZaSGF2ZTVXeVJEZUZLa051OUIyX016Nmd6ZldYczRoVktWbnRZdS1TZHdVWXh4TTZDelc4dnBwZVN5ZDVaQm1mTW9oZXVxRTZJZDJDbTRwUzk4YXkxa1l5akQ5VXd1ajJBdUdLUlhXV0hvM0x3?oc=5",
+   "published_utc": "2026-12-03T11:53:00+00:00",
+   "title_original": "央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3b30a49b8e6c3af0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -41649,6 +41684,23 @@
    "id": "2be8a4e6d669ae31"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korea set to achieve US$1 trillion export milestone for 1st time",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tcVhsWVFncGlMSGJaR2pUT2xyc1JsbGlRRG15WDlRUl9SaFR2aUx5clVBQkJrWXlibjIxRFFxdzA3dzFLN1dwR1JRRXVoYXk3VG9nVk9FdUxsdw?oc=5",
+   "published_utc": "2026-11-17T08:00:00+00:00",
+   "title_original": "S. Korea set to achieve US$1 trillion export milestone for 1st time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f3760c7b6dc9a9b5"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Chip boom could lift Korea’s 2027 growth to 4.6%: Bloomberg",
@@ -41786,23 +41838,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a2ee802d935559cd"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "S. Korea set to achieve US$1 trillion export milestone for 1st time",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tcVhsWVFncGlMSGJaR2pUT2xyc1JsbGlRRG15WDlRUl9SaFR2aUx5clVBQkJrWXlibjIxRFFxdzA3dzFLN1dwR1JRRXVoYXk3VG9nVk9FdUxsdw?oc=5",
-   "published_utc": "2026-11-17T06:30:02+00:00",
-   "title_original": "S. Korea set to achieve US$1 trillion export milestone for 1st time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f3760c7b6dc9a9b5"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51842,40 +51877,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4108eb9b9847b701"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Nissan Motor's interim financial results show a final deficit for the second consecutive term despite narrowing the deficit",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261112de74555",
-   "published_utc": "2026-11-12T01:22:00+00:00",
-   "title_original": "日産自動車 中間決算 赤字幅縮小も2期連続の最終赤字",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c66a1c66e5377a8b"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Foreign student boom puts Seoul housing on global investors' radar",
-   "url": "https://www.koreaherald.com/article/10934781",
-   "published_utc": "2026-11-12T01:17:16+00:00",
-   "title_original": "Foreign student boom puts Seoul housing on global investors' radar",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "585659ff5f61a191"
   },
   {
    "source_id": "manual_ia",

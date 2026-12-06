@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T18:52:42.734069+00:00
+Última coleta: 2026-12-06T19:03:43.095082+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          957
-  🇨🇳 China          917
+  🇯🇵 Japão          956
+  🇨🇳 China          919
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  807
+  🇰🇷 Coreia do Sul  806
 
 ## O que já está no feed (não repita)
 
+  - [china] China's trend inflation turns negative, IMF research shows
   - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
   - [japan] Japan to let drone developers use defense training sites for testing
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank term deposit interest rates rise in tandem... products in the 4% range per annum appear one after another
   - [japan] US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending
   - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
-  - [korea] Won-Yen Rate Hits 19-Year Low as 700-Won Range Looms Despite U.S.-Japan Coordination
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T18:52:42+00:00",
+      "published_utc": "2026-12-06T19:03:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
