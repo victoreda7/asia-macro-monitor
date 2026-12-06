@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T07:52:44.686864+00:00
+Última coleta: 2026-12-06T08:02:47.107460+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
-  🇨🇳 China          914
+  🇯🇵 Japão          970
+  🇨🇳 China          915
   🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  799
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
   - [japan] The plight of izakaya owners due to high prices and bankruptcy
   - [japan] Samyang Foods’ Buldak Curry in Japan, Mac and Cheese in the U.S. ... Country-Tailored Export Strategy Pays Off
   - [japan] Bank of Japan to raise interest rates to around 1.5% this month
@@ -45,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Japan Week Ahead: BOJ Board Members Seeking Further Rate Hike as Wage Growth Stays on Uptrend, Giving Some Rel
   - [japan] Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Deman
   - [japan] Japan Data Preview: Forecasters See Slight Downward Revision in Q3 GDP Report
+  - [taiwan] Nvidia flags Taiwan chip shipments in compliance review
   - [taiwan] TSMC reiterates US$265 billion investment in US
   - [korea] OECD: "South Korea's economy will overheat if its fiscal expansion continues next year...further tightening is
   - [korea] OECD: “South Korea's economy will overheat if it expands further next year...Additional tightening is inevitab
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui
   - [china] China central bank official says China will further expand domestic demand
   - [japan] Meiji Restoration Co-Representative Fujita “Both consumption tax reduction and quota reduction should be passe
-  - [japan] Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyod
-  - [taiwan] Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T07:52:44+00:00",
+      "published_utc": "2026-12-06T08:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

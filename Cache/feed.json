@@ -1,23 +1,23 @@
 {
- "generated_at_utc": "2026-12-06T07:52:44.686864+00:00",
- "collected_at_utc": "2026-12-06T07:52:44.686864+00:00",
+ "generated_at_utc": "2026-12-06T08:02:47.107460+00:00",
+ "collected_at_utc": "2026-12-06T08:02:47.107460+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 971,
-  "china": 914,
+  "japan": 970,
+  "china": 915,
   "taiwan": 316,
   "korea": 799
  },
- "elapsed_s": 30.9,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 45,
+   "count": 43,
    "error": "",
    "newest": "2026-12-04T16:00:00+09:00"
   },
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T04:36:50+00:00"
+   "newest": "2026-12-05T03:04:07+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-06T07:45:55+00:00"
+   "newest": "2026-12-06T07:55:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T07:49:30+00:00"
+   "newest": "2026-12-06T08:01:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-06T07:32:19+00:00"
+   "newest": "2026-12-06T07:50:54+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T02:28:39+00:00"
+   "newest": "2026-12-04T10:00:01+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47H014:0-boj-has-told-japan-government-it-plans-to-raise-rate-to-1-5-next-week-kyodo-reports/",
+   "published_utc": "2026-12-06T07:55:53+00:00",
+   "title_original": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9e4d28bdca2140ee"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -829,6 +846,24 @@
    "live_wire": true,
    "manual": false,
    "id": "23dcd369abb4297e"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Nvidia flags Taiwan chip shipments in compliance review",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZlNSYmdoY01DNkRpTEJubVFCb29CQUxoRFZCbWdmd1dtb1lyVFpvcHhmQ1hHLW02bVRjbUh1dEpveGc2TkNXamVHWnM1R09fc2NYb1JYd1AwUHY0V2w1WDlLUzhfalZYNGY5TExfZmJQSkVaUnA4cw?oc=5",
+   "published_utc": "2026-12-05T16:00:00+00:00",
+   "title_original": "Nvidia flags Taiwan chip shipments in compliance review",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fb13da9f47bc576f"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -1612,8 +1647,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -1627,7 +1662,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -1679,6 +1714,23 @@
    "live_wire": false,
    "manual": false,
    "id": "69318a3d9de63c28"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazIwSmlYVndtWVVPYzJJT01OQnE1alhBN3JVVkJ6QlpEZFhXUXZRcURHc3d1WU5BM1Voc3Z1ZGJkS2FhSGhkdGd3a194dDBkakR5TW9IQWFuRnVwdmRXdW5seTdGRW5wRWJfVkdyMzl1NzRRNHg3ZXg3MzA1Vkg0VDd4RHlyVEFXR2xiSkpn?oc=5",
+   "published_utc": "2026-12-04T16:05:00+00:00",
+   "title_original": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bdba0dd2f5e560be"
   },
   {
    "source_id": "tradingview_live",
@@ -2348,6 +2400,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e87c0c77119b0e8f"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "US tightens AI chip controls, pushing China's CSPs toward domestic sourcing",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObE1zUHNjdzhKcHVIQ0dDWEpTOTd5NmM5X2g1cFRMR3ZFNUE1Y09GcUFxcXlIb2IxQWgwUUVJR2tHX19Kdlh5OFBqcnR4cWR1MXFFYjRFQnFqbG5sbDcwdTl0ZDZKZVVtck1nQnNubFNQZ3h2TGRCNE1RdVBMX0ZDVlE5cmRvbW9h?oc=5",
+   "published_utc": "2026-12-04T08:55:52+00:00",
+   "title_original": "US tightens AI chip controls, pushing China's CSPs toward domestic sourcing",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "903086f673299c0a"
   },
   {
    "source_id": "investing_live",
@@ -3458,6 +3528,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "天津日报",
+   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVIzUjJXcHhSS3VjOGhKZ0NTVlh0d0RnRG1GaDF2LVVkNXpBZWI0R3lzT1FvUDVQZ2w4YlB6RnRpQXJENlMwQzU0UTVaMTFYNmlxdkxYWjljSEZUR0c2RU9fNE9NYlZzc1htQmFob3lBMFFiUTFTaGx2Z3RXQjhzTVVB?oc=5",
+   "published_utc": "2026-12-03T23:05:24+00:00",
+   "title_original": "央行将开展8000 亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5e45a72c0f70b7ac"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "800 billion yuan! The central bank increases medium-term liquidity provision",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55U0xvTk0yOFpJR3c3SW9mOGRkMTRyZk0yV2pxdkZqTmZodWU5SHNwS3BSVWZ3ZkF4a3JIZ0JGcFY2S0ROZXBXaXdfaVFYUE00SlRaZ1NXMjVhaGdlTkZTdDNuVWU?oc=5",
@@ -4183,24 +4271,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国基金报",
-   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Wml6WEZaSGF2ZTVXeVJEZUZLa051OUIyX016Nmd6ZldYczRoVktWbnRZdS1TZHdVWXh4TTZDelc4dnBwZVN5ZDVaQm1mTW9oZXVxRTZJZDJDbTRwUzk4YXkxa1l5akQ5VXd1ajJBdUdLUlhXV0hvM0x3?oc=5",
-   "published_utc": "2026-12-03T11:53:00+00:00",
-   "title_original": "央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b30a49b8e6c3af0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51812,74 +51882,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2b26145e12a08405"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Quartr",
-   "title_en": "NC: Three growth pillars lifted Q3 operating profit and 2026 revenue expectations to ~KRW 2.8T",
-   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4575623:0-nc-three-growth-pillars-lifted-q3-operating-profit-and-2026-revenue-expectations-to-krw-2-8t/",
-   "published_utc": "2026-11-11T17:07:14+00:00",
-   "title_original": "NC: Three growth pillars lifted Q3 operating profit and 2026 revenue expectations to ~KRW 2.8T",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "235d253a9849d16b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC Stocks Climb 3.37% After Record NT$586.9 Billion October Revenue",
-   "url": "https://www.tradingview.com/news/gurufocus:63cc1cfee094b:0-tsmc-stocks-climb-3-37-after-record-nt-586-9-billion-october-revenue/",
-   "published_utc": "2026-11-11T16:55:36+00:00",
-   "title_original": "TSMC Stocks Climb 3.37% After Record NT$586.9 Billion October Revenue",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "458fd15b9eb15b92"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 377.81, Implies 34% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:02f60c9df269f:0-nissan-motor-co-ltd-stock-12-month-price-target-cut-to-jpy-377-81-implies-34-upside/",
-   "published_utc": "2026-11-11T16:20:00+00:00",
-   "title_original": "Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 377.81, Implies 34% Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d4d9bf297bd491fd"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Asian News International",
-   "title_en": "Odisha, Japan's Tottori Prefecture sign agreement to boost investment, startups and overseas employment",
-   "url": "https://www.tradingview.com/news/moodys:0fe26be33be24:0-odisha-japan-s-tottori-prefecture-sign-agreement-to-boost-investment-startups-and-overseas-employment/",
-   "published_utc": "2026-11-11T15:50:44+00:00",
-   "title_original": "Odisha, Japan's Tottori Prefecture sign agreement to boost investment, startups and overseas employment",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bf39f6c0128faad9"
   },
   {
    "source_id": "manual_ia",
