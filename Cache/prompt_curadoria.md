@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T11:52:42.090683+00:00
+Última coleta: 2026-12-06T12:02:48.765617+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          966
-  🇨🇳 China          915
+  🇨🇳 China          916
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  800
+  🇰🇷 Coreia do Sul  799
 
 ## O que já está no feed (não repita)
 
+  - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
   - [taiwan] TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
   - [japan] Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Data Preview: Forecasters See Slight Downward Revision in Q3 GDP Report
   - [taiwan] Nvidia flags Taiwan chip shipments in compliance review
   - [taiwan] TSMC reiterates US$265 billion investment in US
-  - [korea] OECD: "South Korea's economy will overheat if its fiscal expansion continues next year...further tightening is
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T11:52:42+00:00",
+      "published_utc": "2026-12-06T12:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
