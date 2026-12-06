@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T09:02:42.504331+00:00",
- "collected_at_utc": "2026-12-06T09:02:42.504331+00:00",
+ "generated_at_utc": "2026-12-06T09:12:43.095876+00:00",
+ "collected_at_utc": "2026-12-06T09:12:43.095876+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 969,
+  "japan": 968,
   "china": 915,
   "taiwan": 316,
-  "korea": 800
+  "korea": 801
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-06T08:19:52+00:00"
+   "newest": "2026-12-06T09:05:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-06T14:14:36+09:00"
+   "newest": "2026-12-06T18:07:44+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T09:00:23+00:00"
+   "newest": "2026-12-06T09:11:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T08:31:32+00:00"
+   "newest": "2026-12-06T09:00:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
+   "url": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+   "published_utc": "2026-12-06T09:05:02+00:00",
+   "title_original": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6647f98c245bc5d0"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zNGgtRlJVYzQwY2YtZHhWWFpqcWZZSTJRQk1tTnRHX2ttWC14MFJvbWtodWdDQ042NmFLMXYybFNILXRiSjRCTTRYMXF0RmJtYkIw?oc=5",
+   "published_utc": "2026-12-06T08:19:09+00:00",
+   "title_original": "South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "60bacd1e1a785215"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -691,7 +725,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYWFnU3dXZkNXUk50SlctdjlQM0dWR1BHTzZTcnBSS19TaXZFZ21PWmstRTI2ZWFGZjNRbnBWUzdfcWlZNjFTcktrbUxwZldvSjJJMnRtN3g3d25NTmRfLUg0QW9EdFpyUlI1dGZ3ZEhoT1ZaRm9QckIzWlRsZU9iUVJ1a3FGcTZMejJyNTRoQzZCUk16anNZLUM5c3VGcEpGcmlTRjlBVnl2bGE0Wi11VEFKbGZvQQ?oc=5",
    "published_utc": "2026-12-06T03:04:00+00:00",
@@ -1698,8 +1732,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -1713,7 +1747,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -3494,7 +3528,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:49+00:00",
+   "published_utc": "2026-12-04T00:22:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -7763,7 +7797,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5",
    "published_utc": "2026-12-02T09:26:14+00:00",
@@ -13930,10 +13964,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVFNNXVNcUtFQkg1MHBNRHJDNDgxWTBteE9fLUtZWGtVd3RYTWVpNFprX3liU0tZQWV4SGswdnRxWWw5Q3B6Q0w2TXJfMG13Rkl4cDlLNlM2eVRidjdmbkQ0ekJ2Y1Z0NmFWc3RhVnBNRW8yazl0UmhaQ0xVX3czMHNDamZpcTNNNS1pNHppZk51b3NDRkVVWmQwWVZyVVNZN2NjVGxCLVdqUmQ2?oc=5",
-   "published_utc": "2026-11-30T07:10:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXA5dTEyTGlMaTZXZTZPcFlYRnNFM2dxQTZmM3JlVnYwUEJzdEU5ZUowREhMdnBHUWxlWm5fZXJhbDFINWJyQ0ZTTzRQTGtLdXdraXZqYjNab2lObkhQU0c5dEJmcDhOQ015a182MG1EcEdXU1Z4OVFPZUt5RzVNdE51eG03djdES2J5YTFpeUR6WjBLekNKeldxYVBUenB6NGFZS2U4b3NvSnlq?oc=5",
+   "published_utc": "2026-11-30T07:06:00+00:00",
    "title_original": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
    "region": "japan",
    "topics": [
@@ -13943,7 +13977,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "54a5f4cbe239b3fa"
+   "id": "e2ba8054e1850a35"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -18574,7 +18608,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
    "published_utc": "2026-11-27T08:00:00+00:00",
@@ -51846,42 +51880,6 @@
    "live_wire": false,
    "manual": false,
    "id": "86af3fd254d368fd"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax reduction bill begins deliberation in the House of Councilors and will be questioned by a special committee from the 13th",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261112de74498",
-   "published_utc": "2026-11-11T21:26:00+00:00",
-   "title_original": "消費税減税法案 参院で審議入り 13日から特別委員会で質疑へ",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3891ad2aedf5ce28"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Worst ranking of credit unions and credit unions in terms of net profit...While they continue to post deficits due to unrealized losses on government bonds, Kansai companies perform well, and the gap in management ability widens due to rising interest rates | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964383?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-11T21:00:00+00:00",
-   "title_original": "信金･信組｢純利益｣ワーストランキング…国債含み損処理で赤字続出の一方､関西勢は好業績､金利上昇で広がる経営力格差 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f945d775dcc32401"
   },
   {
    "source_id": "manual_ia",

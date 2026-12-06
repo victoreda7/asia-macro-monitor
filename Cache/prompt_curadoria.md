@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T09:02:42.504331+00:00
+Última coleta: 2026-12-06T09:12:43.095876+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
+  🇯🇵 Japão          968
   🇨🇳 China          915
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  800
+  🇰🇷 Coreia do Sul  801
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo
+  - [korea] South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
   - [korea] South Korea's Science-Focused AI Faces Early Crisis on Meager Budget
   - [japan] The plight of izakaya owners due to high prices and bankruptcy
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Comments on the impact on prices if the Bank of Japan does not raise interest rates and concerns that upward p
   - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
   - [taiwan] Nvidia Flags Taiwan Chip Shipments in US Compliance Review
-  - [china] State Council to oversee probe into east China's deadly tunnel fire
-  - [taiwan] Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T09:02:42+00:00",
+      "published_utc": "2026-12-06T09:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
