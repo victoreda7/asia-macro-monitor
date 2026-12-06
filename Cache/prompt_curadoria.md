@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T21:22:41.726286+00:00
+Última coleta: 2026-12-06T21:27:15.765391+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          958
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
   - [japan] Fukuoka FG President Goto reveals the odds of success in the rapid expansion of "Vary" and a reversal of the d
   - [china] EU imposes emergency import restrictions on hybrid cars...Up to 190,000 units made in China, Japan also subjec
+  - [korea] South Korean Worker’s 10 Million Won Raise Lost to Mortgage and Taxes
   - [china] China's trend inflation turns negative, IMF research shows
   - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
   - [japan] Japan to let drone developers use defense training sites for testing
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
   - [japan] Hegseth urges Japan to boost defense spending ahead of security review
   - [korea] Deposit interest rates 'float' due to base interest rate increase... Forecast of competition to attract bankin
-  - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T21:22:41+00:00",
+      "published_utc": "2026-12-06T21:27:16+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
