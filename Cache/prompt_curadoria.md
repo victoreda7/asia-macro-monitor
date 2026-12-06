@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T22:52:43.037286+00:00
+Última coleta: 2026-12-06T23:02:42.713427+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          956
@@ -30,6 +30,7 @@ Total: 3000 manchetes
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters
   - [korea] SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters
   - [taiwan] Ministry of Economic Affairs: Study on expanding supporting measures for export control of high-end chips and 
+  - [japan] BOJ set for 3rd rate hike this year, to 1.5%: sources
   - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [korea] K-beauty M&A stays hot even years into export boom
   - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Trump’s 300% tariff threat piles pressure on Samsung, SK hynix
   - [korea] Korea International Trade Association Forecasts Exports to Reach $1.4 Trillion in 2027
   - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
-  - [japan] Hegseth urges Japan to boost defense spending ahead of security review
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T22:52:43+00:00",
+      "published_utc": "2026-12-06T23:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
