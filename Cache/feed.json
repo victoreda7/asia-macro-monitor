@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T10:22:42.416672+00:00",
- "collected_at_utc": "2026-12-06T10:22:42.416672+00:00",
+ "generated_at_utc": "2026-12-06T10:32:41.646632+00:00",
+ "collected_at_utc": "2026-12-06T10:32:41.646632+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 967,
+  "japan": 966,
   "china": 915,
-  "taiwan": 317,
-  "korea": 801
+  "taiwan": 319,
+  "korea": 800
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 42,
+   "count": 43,
    "error": "",
-   "newest": "2026-12-06T16:50:19+08:00"
+   "newest": "2026-12-06T17:58:22+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-06T10:00:02+00:00"
+   "newest": "2026-12-06T10:26:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-06T09:42:12+00:00"
+   "newest": "2026-12-06T10:20:44+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-06T06:04:28+00:00"
+   "newest": "2026-12-06T10:30:47+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T10:19:04+00:00"
+   "newest": "2026-12-06T10:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
+   "url": "https://focustaiwan.tw/politics/202612060008",
+   "published_utc": "2026-12-06T09:58:22+00:00",
+   "title_original": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ee206748deaae025"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -9716,6 +9733,23 @@
    "live_wire": true,
    "manual": false,
    "id": "58e0a90b5b7171d8"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Tech Forum 2027: TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDhGM0czT0lxZ2lBZFpLYThGS21uZFdFNXNHU3BOTUY5akhQUUpNYUozX0dPOEZlU2lNeDNGV293QWN5QUplZE04VHMtQkdBVlUzVHRLb25vV19wRjN1N1pGakZFVHlnSUZ6YTlyTk9ZN2Y4a1U4VHFrckEtUVpHMEE1ZDhSM1Y1dUVMeGtkM2dUZw?oc=5",
+   "published_utc": "2026-12-01T16:30:00+00:00",
+   "title_original": "Tech Forum 2027: TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "29db2a4fb18f0016"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51845,41 +51879,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bcb19f56cf3c2ed7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Producer Price Data Due On Thursday",
-   "url": "https://www.tradingview.com/news/dpa_afx:c07ebf5047f8b:0-japan-producer-price-data-due-on-thursday/",
-   "published_utc": "2026-11-11T22:48:30+00:00",
-   "title_original": "Japan Producer Price Data Due On Thursday",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "373b0fa245b36713"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "https://www.thedailyeconomy.kr/",
-   "title_en": "The majority of the Monetary Policy Committee mentioned the need for additional interest rate increases... October base interest rate frozen at 3.00%",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oYi1QZFJhQ3hwMXZac3EtWnBvV0FhZ2Roc0NFQTVuTkxEUUVERG5Kc0tFSUdlaDVncUVuSWxkZHk3NXRhUEpKUXNyQXJ6SHl3bXRJTnhQd2FyWlYyQ1ZvS2J2aUtiMDZIR0FBSzU3S1Y?oc=5",
-   "published_utc": "2026-11-11T22:44:21+00:00",
-   "title_original": "금통위원 과반, 추가 금리인상 필요성 언급…10월 기준금리는 3.00% 동결",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6abc957cfe99e51c"
   },
   {
    "source_id": "manual_ia",
