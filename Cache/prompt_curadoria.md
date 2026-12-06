@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T12:02:48.765617+00:00
+Última coleta: 2026-12-06T12:12:43.771386+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          966
   🇨🇳 China          916
-  🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  799
+  🇹🇼 Taiwan         318
+  🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
+  - [korea] K-beauty M&A stays hot even years into export boom
   - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
   - [taiwan] TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
@@ -28,7 +30,6 @@ Total: 3000 manchetes
   - [japan] Samyang Foods’ Buldak Curry in Japan, Mac and Cheese in the U.S. ... Country-Tailored Export Strategy Pays Off
   - [japan] Bank of Japan to raise interest rates to around 1.5% this month
   - [china] China’s data centres are turning into money spinners as AI is exported overseas
-  - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [japan] [Original] Bank of Japan to raise interest rate to 1.5% this month, curbing prices three times a year for the 
   - [japan] Bank of Japan Plans Third Rate Hike of Year, Raising Policy Rate to 1.5%
   - [korea] Bank of Korea raises three times... Borrower's interest is estimated to increase by 490,000 won per year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Deman
   - [japan] Japan Data Preview: Forecasters See Slight Downward Revision in Q3 GDP Report
   - [taiwan] Nvidia flags Taiwan chip shipments in compliance review
-  - [taiwan] TSMC reiterates US$265 billion investment in US
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T12:02:48+00:00",
+      "published_utc": "2026-12-06T12:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
