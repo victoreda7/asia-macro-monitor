@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T02:42:42.389881+00:00
+Última coleta: 2026-12-06T02:52:40.762143+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          973
+  🇯🇵 Japão          972
   🇨🇳 China          921
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  790
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [korea] Won-Yen Rate Hits 19-Year Low as 700-Won Range Looms Despite U.S.-Japan Coordination
   - [korea] Vietnam takes over 14% of South Korea’s chip exports
   - [japan] Marvell Technology, a semiconductor company for data centers, raises its sales forecast for next fiscal year a
   - [korea] 2 of 5 major banks exceed annual household loan growth targets
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Trump, tech giants turn out for TSMC's Arizona expansion
   - [korea] SK Hynix drops plans for $45 billion chip factory in New York
   - [taiwan] Trump praises TSMC's expansion plan to focus on AI boom to bring jobs and boost economy | International
-  - [japan] Japanese toymakers ramping up Christmas toy lineups amid rising budgets
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T02:42:42+00:00",
+      "published_utc": "2026-12-06T02:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
