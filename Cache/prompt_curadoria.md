@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T15:12:50.641129+00:00
+Última coleta: 2026-12-06T15:22:45.887130+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          962
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to let drone developers use defense training sites for testing
   - [taiwan] Ministry of Economic Affairs: Study on expanding supporting measures for export control of high-end chips and 
   - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [korea] K-beauty M&A stays hot even years into export boom
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Marvell Technology, a semiconductor company for data centers, raises its sales forecast for next fiscal year a
   - [korea] 2 of 5 major banks exceed annual household loan growth targets
   - [korea] Despite the Bank of Korea’s forecast of growth in the 4% range, global IB perspectives differ... Semiconductor
-  - [korea] Bank term deposit interest rates continue to rise... Products in the 4% range per year appear one after anothe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T15:12:50+00:00",
+      "published_utc": "2026-12-06T15:22:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
