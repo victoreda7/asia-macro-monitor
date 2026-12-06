@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T02:12:42.553792+00:00
+Última coleta: 2026-12-06T02:22:42.394058+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
   🇨🇳 China          921
-  🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  789
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
   - [korea] 2 of 5 major banks exceed annual household loan growth targets
+  - [korea] Despite the Bank of Korea’s forecast of growth in the 4% range, global IB perspectives differ... Semiconductor
   - [japan] Local governments struggling with real estate advertisements that violate ordinances
   - [japan] Japan Week Ahead: BOJ Board Members Seeking Further Rate Hike as Wage Growth Stays on Uptrend, Giving Some Rel
   - [japan] Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Deman
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japanese toymakers ramping up Christmas toy lineups amid rising budgets
   - [taiwan] TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion
   - [taiwan] Trump: TSMC to Raise U.S. Investment Commitment to $365 Billion
-  - [taiwan] Gigante taiwanesa de semicondutores TSMC anuncia investimento adicional de US$ 100 bilhões nos EUA
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T02:12:42+00:00",
+      "published_utc": "2026-12-06T02:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
