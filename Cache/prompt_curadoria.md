@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T04:12:40.844305+00:00
+Última coleta: 2026-12-06T04:22:43.693308+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          972
@@ -33,6 +33,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC reiterates US$265 billion investment in US
   - [korea] OECD: "South Korea's economy will overheat if its fiscal expansion continues next year...further tightening is
   - [korea] OECD: “South Korea's economy will overheat if it expands further next year...Additional tightening is inevitab
+  - [japan] Comments on the impact on prices if the Bank of Japan does not raise interest rates and concerns that upward p
   - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
   - [taiwan] Nvidia Flags Taiwan Chip Shipments in US Compliance Review
   - [china] State Council to oversee probe into east China's deadly tunnel fire
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC clarifies U.S. investment remains at US$265 billion
   - [taiwan] TSMC says Arizona investment remains at $265 billion, contradicting Trump
   - [taiwan] TSMC says it did not increase investment in Arizona factory
-  - [taiwan] TSMC says official investment in Arizona remains $265 billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T04:12:41+00:00",
+      "published_utc": "2026-12-06T04:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
