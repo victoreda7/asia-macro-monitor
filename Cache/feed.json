@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T19:03:43.095082+00:00",
- "collected_at_utc": "2026-12-06T19:03:43.095082+00:00",
+ "generated_at_utc": "2026-12-06T19:12:41.564730+00:00",
+ "collected_at_utc": "2026-12-06T19:12:41.564730+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 956,
-  "china": 919,
+  "china": 918,
   "taiwan": 319,
-  "korea": 806
+  "korea": 807
  },
- "elapsed_s": 89.3,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T03:46:37+00:00"
+   "newest": "2026-12-05T03:04:07+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T10:55:07+00:00"
+   "newest": "2026-12-04T07:14:53+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T09:07:09+00:00"
+   "newest": "2026-12-06T11:57:04+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-06T18:14:26+00:00"
+   "newest": "2026-12-06T19:10:10+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T16:38:34+00:00"
+   "newest": "2026-12-06T13:36:56+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1172,6 +1172,23 @@
    "live_wire": true,
    "manual": false,
    "id": "1665ce857e60c3df"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "직썰",
+   "title_en": "[Financial News] Is the Fed's tightening clock getting longer? Bank of Korea, interest rates and market funding costs ‘emergency’",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZGhoVHQ3UWJMRWJrUE85YjF6aEtfclNfQTNMOEhtdGQ3SVJSaEl6b2stZjY0c0lTbVphM1Z6alBZamFVMzNLeXVXUXpfb21EdUwyalhEMC1fRDlwdjh6c2ozYkFpRzdn0gFsQVVfeXFMTlgzQlhqdjlmVXh6TGxSbEpHQ3lUc1M0M1JpU0VPR1VMVVJ6cVBTQndsN19Lem1FQkstdnB6MEZlMXZLVDFMS3JOb1ZUVFpMbGRwbldEUnlBM0RGWTMxTUp0VGUxc2FHa19oZ2FH?oc=5",
+   "published_utc": "2026-12-05T21:00:00+00:00",
+   "title_original": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ‘비상’",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d87239ad85dcf1a0"
   },
   {
    "source_id": "tradingview_live",
@@ -3958,6 +3975,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "天津日报",
+   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVIzUjJXcHhSS3VjOGhKZ0NTVlh0d0RnRG1GaDF2LVVkNXpBZWI0R3lzT1FvUDVQZ2w4YlB6RnRpQXJENlMwQzU0UTVaMTFYNmlxdkxYWjljSEZUR0c2RU9fNE9NYlZzc1htQmFob3lBMFFiUTFTaGx2Z3RXQjhzTVVB?oc=5",
+   "published_utc": "2026-12-03T23:05:24+00:00",
+   "title_original": "央行将开展8000 亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5e45a72c0f70b7ac"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "800 billion yuan! The central bank increases medium-term liquidity provision",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55U0xvTk0yOFpJR3c3SW9mOGRkMTRyZk0yV2pxdkZqTmZodWU5SHNwS3BSVWZ3ZkF4a3JIZ0JGcFY2S0ROZXBXaXdfaVFYUE00SlRaZ1NXMjVhaGdlTkZTdDNuVWU?oc=5",
@@ -4700,24 +4735,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国基金报",
-   "title_en": "The central bank will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Wml6WEZaSGF2ZTVXeVJEZUZLa051OUIyX016Nmd6ZldYczRoVktWbnRZdS1TZHdVWXh4TTZDelc4dnBwZVN5ZDVaQm1mTW9oZXVxRTZJZDJDbTRwUzk4YXkxa1l5akQ5VXd1ajJBdUdLUlhXV0hvM0x3?oc=5",
-   "published_utc": "2026-12-03T11:53:00+00:00",
-   "title_original": "央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b30a49b8e6c3af0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51859,24 +51876,6 @@
    "live_wire": false,
    "manual": false,
    "id": "de0022ceb011be2a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "Central Bank: Today it launched a 384 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTU1reU1PSG96bTNnV3ZzWnFLTGZXMWYtNzFjaHJYWFhuVUZuT0pIbTU5dkxBRE1MOU1GZU4ySmRvclV1V01wSGFLNWJxV3FGZi1IVUhvUEp5dm9GTDRmeFhTUHd5T2NjN1k2d290bXhMRFFfa2NzMTVfbFhvWTYzZXRCaGhka25aVUxaeg?oc=5",
-   "published_utc": "2026-11-12T01:30:00+00:00",
-   "title_original": "央行：今日开展了3840亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4108eb9b9847b701"
   },
   {
    "source_id": "manual_ia",
