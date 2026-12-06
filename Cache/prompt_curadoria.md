@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T15:52:48.238437+00:00
+Última coleta: 2026-12-06T16:03:08.308636+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          960
+  🇯🇵 Japão          959
   🇨🇳 China          918
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  803
+  🇰🇷 Coreia do Sul  804
 
 ## O que já está no feed (não repita)
 
@@ -46,6 +46,7 @@ Total: 3000 manchetes
   - [korea] Korea International Trade Association Forecasts Exports to Reach $1.4 Trillion in 2027
   - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
   - [japan] Hegseth urges Japan to boost defense spending ahead of security review
+  - [korea] Deposit interest rates 'float' due to base interest rate increase... Forecast of competition to attract bankin
   - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
   - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
   - [japan] U.S. inflation hit a three-year high in October and the market expects the Fed to restart interest rate hikes 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Vietnam takes over 14% of South Korea’s chip exports
   - [japan] Marvell Technology, a semiconductor company for data centers, raises its sales forecast for next fiscal year a
   - [korea] 2 of 5 major banks exceed annual household loan growth targets
-  - [korea] Despite the Bank of Korea’s forecast of growth in the 4% range, global IB perspectives differ... Semiconductor
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T15:52:48+00:00",
+      "published_utc": "2026-12-06T16:03:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
