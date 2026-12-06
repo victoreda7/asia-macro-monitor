@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T08:27:31.552803+00:00
+Última coleta: 2026-12-06T08:32:59.785561+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          970
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
   - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
   - [japan] U.S. inflation hit a three-year high in October and the market expects the Fed to restart interest rate hikes 
+  - [japan] US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending
   - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
   - [korea] Won-Yen Rate Hits 19-Year Low as 700-Won Range Looms Despite U.S.-Japan Coordination
   - [korea] Vietnam takes over 14% of South Korea’s chip exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] State Council to oversee probe into east China's deadly tunnel fire
   - [taiwan] Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui
   - [china] China central bank official says China will further expand domestic demand
-  - [japan] Meiji Restoration Co-Representative Fujita “Both consumption tax reduction and quota reduction should be passe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T08:27:31+00:00",
+      "published_utc": "2026-12-06T08:33:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
