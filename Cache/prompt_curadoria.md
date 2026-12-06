@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T12:52:46.466975+00:00
+Última coleta: 2026-12-06T13:02:41.470812+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          963
-  🇨🇳 China          917
+  🇯🇵 Japão          962
+  🇨🇳 China          918
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  801
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [korea] K-beauty M&A stays hot even years into export boom
   - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
+  - [china] China Regulator Presses Shareholders at 37 Listed Firms to Return 19.6 Billion Yuan
   - [china] China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds
   - [taiwan] TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] 2 of 5 major banks exceed annual household loan growth targets
   - [korea] Despite the Bank of Korea’s forecast of growth in the 4% range, global IB perspectives differ... Semiconductor
   - [japan] Local governments struggling with real estate advertisements that violate ordinances
-  - [japan] Japan Week Ahead: BOJ Board Members Seeking Further Rate Hike as Wage Growth Stays on Uptrend, Giving Some Rel
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T12:52:46+00:00",
+      "published_utc": "2026-12-06T13:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
