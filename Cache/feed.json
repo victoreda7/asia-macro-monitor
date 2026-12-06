@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T18:02:59.654409+00:00",
- "collected_at_utc": "2026-12-06T18:02:59.654409+00:00",
+ "generated_at_utc": "2026-12-06T18:12:42.227331+00:00",
+ "collected_at_utc": "2026-12-06T18:12:42.227331+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 958,
+  "japan": 957,
   "china": 917,
   "taiwan": 319,
-  "korea": 806
+  "korea": 807
  },
- "elapsed_s": 46.1,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-06T17:14:11+00:00"
+   "newest": "2026-12-06T17:45:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T13:32:00+00:00"
+   "newest": "2026-12-06T13:40:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T18:00:37+00:00"
+   "newest": "2026-12-06T18:05:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -394,6 +394,24 @@
    "live_wire": false,
    "manual": false,
    "id": "3817a3025fdb9923"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MWEIwa2U3bTVFMkN3emtETGVSNFRkVjN3c00tZDlQbndFbWl6dFJ2RjJvNUd0YkVVNElyTVpBYUUyUEpSTm1ZTnJ2QlBvdFJmZV9RYW1ENm1KbTU4YWdTWllxMnQ0M0ljVWdzOFpCeGtEOGhuWjhF?oc=5",
+   "published_utc": "2026-12-06T13:40:00+00:00",
+   "title_original": "SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "99c4895971524996"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1989,8 +2007,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -2004,7 +2022,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51858,23 +51876,6 @@
    "live_wire": false,
    "manual": false,
    "id": "585659ff5f61a191"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan’s top currency diplomat renews volatility warning as yen nears key 160 level",
-   "url": "https://www.investing.com/news/economy-news/japans-top-currency-diplomat-renews-volatility-warning-as-yen-nears-key-160-level-5020140",
-   "published_utc": "2026-11-12T01:12:38+00:00",
-   "title_original": "Japan’s top currency diplomat renews volatility warning as yen nears key 160 level",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c8ff73f46d6dd01"
   },
   {
    "source_id": "manual_ia",
