@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T03:46:35.993841+00:00
+Última coleta: 2026-12-06T03:52:40.892859+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          973
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
   - [japan] U.S. inflation hit a three-year high in October and the market expects the Fed to restart interest rate hikes 
   - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
   - [korea] Won-Yen Rate Hits 19-Year Low as 700-Won Range Looms Despite U.S.-Japan Coordination
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC says it did not increase investment in Arizona factory
   - [taiwan] TSMC says official investment in Arizona remains $265 billion
   - [taiwan] Nvidia probes Taiwan shipments, delays earnings filing
-  - [taiwan] Trump, tech giants turn out for TSMC's Arizona expansion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T03:46:36+00:00",
+      "published_utc": "2026-12-06T03:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
