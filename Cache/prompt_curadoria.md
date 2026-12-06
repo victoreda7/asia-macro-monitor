@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T07:22:40.403541+00:00
+Última coleta: 2026-12-06T07:32:44.109297+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
-  🇨🇳 China          916
+  🇯🇵 Japão          970
+  🇨🇳 China          915
   🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  799
 
 ## O que já está no feed (não repita)
 
+  - [japan] Samyang Foods’ Buldak Curry in Japan, Mac and Cheese in the U.S. ... Country-Tailored Export Strategy Pays Off
   - [japan] Bank of Japan to raise interest rates to around 1.5% this month
   - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [japan] [Original] Bank of Japan to raise interest rate to 1.5% this month, curbing prices three times a year for the 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Consumption tax cut, fear of accelerating inflation, former Bank of Japan governor raises interest rates (Kyod
   - [taiwan] Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
   - [china] Boosting defense budget a responsibility, not provocation against China: Lai
-  - [taiwan] Central bank intervention sends Taiwan's forex reserves down for 3rd straight month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T07:22:40+00:00",
+      "published_utc": "2026-12-06T07:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
