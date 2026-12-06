@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T21:02:42.012332+00:00
+Última coleta: 2026-12-06T21:12:43.999913+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          956
+  🇯🇵 Japão          958
   🇨🇳 China          918
-  🇹🇼 Taiwan         319
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  807
 
 ## O que já está no feed (não repita)
 
+  - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
+  - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
+  - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
+  - [japan] Fukuoka FG President Goto reveals the odds of success in the rapid expansion of "Vary" and a reversal of the d
+  - [china] EU imposes emergency import restrictions on hybrid cars...Up to 190,000 units made in China, Japan also subjec
   - [china] China's trend inflation turns negative, IMF research shows
   - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
   - [japan] Japan to let drone developers use defense training sites for testing
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Hegseth urges Japan to boost defense spending ahead of security review
   - [korea] Deposit interest rates 'float' due to base interest rate increase... Forecast of competition to attract bankin
   - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
-  - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
-  - [japan] U.S. inflation hit a three-year high in October and the market expects the Fed to restart interest rate hikes 
-  - [korea] Bank term deposit interest rates rise in tandem... products in the 4% range per annum appear one after another
-  - [japan] US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending
-  - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T21:02:42+00:00",
+      "published_utc": "2026-12-06T21:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
