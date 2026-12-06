@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-06T13:02:41.470812+00:00",
- "collected_at_utc": "2026-12-06T13:02:41.470812+00:00",
+ "generated_at_utc": "2026-12-06T13:08:15.194224+00:00",
+ "collected_at_utc": "2026-12-06T13:08:15.194224+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 319,
   "korea": 801
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 33.3,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-06T12:34:06+00:00"
+   "newest": "2026-12-06T13:00:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T11:48:33+00:00"
+   "newest": "2026-12-06T01:31:35+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-04T11:22:46+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-06T21:09:50+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-06T05:03:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T13:00:05+00:00"
+   "newest": "2026-12-06T13:05:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,7 +342,10 @@
    "newest": "2026-12-06T06:30:00+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "gn_tw_cna",
@@ -3717,7 +3720,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:49+00:00",
+   "published_utc": "2026-12-04T00:22:00+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -8240,24 +8243,6 @@
    "id": "ab13fb49c8b3674b"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
-   "published_utc": "2026-12-02T06:58:02+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "906466635386ceda"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -8818,6 +8803,24 @@
    "live_wire": false,
    "manual": false,
    "id": "21bebfc5cda1f314"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网财经",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
