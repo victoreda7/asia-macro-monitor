@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T22:36:39.866550+00:00
+Última coleta: 2026-12-06T22:42:41.599010+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          957
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 w
   - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
   - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
   - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea International Trade Association Forecasts Exports to Reach $1.4 Trillion in 2027
   - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
   - [japan] Hegseth urges Japan to boost defense spending ahead of security review
-  - [korea] Deposit interest rates 'float' due to base interest rate increase... Forecast of competition to attract bankin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T22:36:40+00:00",
+      "published_utc": "2026-12-06T22:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
