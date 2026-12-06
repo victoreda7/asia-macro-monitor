@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T06:03:38.277770+00:00
+Última coleta: 2026-12-06T06:12:42.759230+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          969
+  🇯🇵 Japão          967
   🇨🇳 China          919
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  795
+  🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
+  - [korea] Georgia's blue turn puts Korean manufacturers on watch
   - [korea] SK hynix upgrades Japan operations to advance custom AI memory
   - [korea] Trump’s 300% tariff threat piles pressure on Samsung, SK hynix
   - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] The financial industry sees a high chance of the central bank raising interest rates in December. Experts poin
   - [china] 'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's 
   - [china] Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concer
-  - [taiwan] Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Grou
-  - [japan] Declining birthrate and rising prices: Parents' associations of private schools across the country learn about
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T06:03:38+00:00",
+      "published_utc": "2026-12-06T06:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

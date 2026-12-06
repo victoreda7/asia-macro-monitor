@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T06:03:38.277770+00:00",
- "collected_at_utc": "2026-12-06T06:03:38.277770+00:00",
+ "generated_at_utc": "2026-12-06T06:12:42.759230+00:00",
+ "collected_at_utc": "2026-12-06T06:12:42.759230+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 969,
+  "japan": 967,
   "china": 919,
   "taiwan": 317,
-  "korea": 795
+  "korea": 797
  },
- "elapsed_s": 84.8,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T22:51:53+00:00"
+   "newest": "2026-12-06T06:10:39+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-06T05:44:42+00:00"
+   "newest": "2026-12-06T06:04:28+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T06:00:19+00:00"
+   "newest": "2026-12-06T06:03:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MWEIwa2U3bTVFMkN3emtETGVSNFRkVjN3c00tZDlQbndFbWl6dFJ2RjJvNUd0YkVVNElyTVpBYUUyUEpSTm1ZTnJ2QlBvdFJmZV9RYW1ENm1KbTU4YWdTWllxMnQ0M0ljVWdzOFpCeGtEOGhuWjhF?oc=5",
+   "published_utc": "2026-12-06T06:10:39+00:00",
+   "title_original": "SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "71d4698bfc20dd2a"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Georgia's blue turn puts Korean manufacturers on watch",
+   "url": "https://www.koreaherald.com/article/10960440",
+   "published_utc": "2026-12-06T06:04:28+00:00",
+   "title_original": "Georgia's blue turn puts Korean manufacturers on watch",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8deab5d6eb7d51d2"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -1423,8 +1458,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -1438,7 +1473,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51846,41 +51881,6 @@
    "live_wire": true,
    "manual": false,
    "id": "07d63b6b920c9c79"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan advisers urge focus on sustaining growth after inflation hits BOJ goal",
-   "url": "https://www.investing.com/news/economy-news/japan-advisors-urge-focus-on-sustaining-growth-after-inflation-hits-boj-goal-5018099",
-   "published_utc": "2026-11-11T11:42:42+00:00",
-   "title_original": "Japan advisers urge focus on sustaining growth after inflation hits BOJ goal",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a480187c0081b9a0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Slumps as Fed Rate-Hike Bets Boost Dollar — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261111003342:0-yen-slumps-as-fed-rate-hike-bets-boost-dollar-update/",
-   "published_utc": "2026-11-11T11:37:00+00:00",
-   "title_original": "Yen Slumps as Fed Rate-Hike Bets Boost Dollar — Update",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ce7f5b8a745ca809"
   },
   {
    "source_id": "manual_ia",
