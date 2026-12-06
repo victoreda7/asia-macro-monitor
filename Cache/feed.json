@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-06T15:42:49.123781+00:00",
- "collected_at_utc": "2026-12-06T15:42:49.123781+00:00",
+ "generated_at_utc": "2026-12-06T15:52:48.238437+00:00",
+ "collected_at_utc": "2026-12-06T15:52:48.238437+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 961,
+  "japan": 960,
   "china": 918,
   "taiwan": 319,
-  "korea": 802
+  "korea": 803
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-06T15:18:19+00:00"
+   "newest": "2026-12-06T15:49:06+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-06T15:18:19+00:00"
+   "newest": "2026-12-06T15:23:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T09:05:18+00:00"
+   "newest": "2026-12-06T10:19:40+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -1938,8 +1938,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -1953,7 +1953,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -3594,10 +3594,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中新经纬",
+   "source_name": "大河财立方",
    "title_en": "The central bank launched a 223 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TcmZnaHU2YkIxbGxTdVhQOEkybHh0NVBrZjBiV2t1d3hFamx3NllOX0N5VjFUM200T0RXU0VZcHo4bGh6RWRiNWREYWZJVkJ1VENab3d4ZU1ZNFNNS1dPRHNSOFo?oc=5",
-   "published_utc": "2026-12-04T01:24:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWDlyNTNsenJxQzBJOGczZkpQQ3I4Y2prV0NGSUtvV2JMSExNN0MzeUNNOFJ0Q2pId0hEM1RnRlBpZS1VN05vdmJldFJqQnY0QlRz?oc=5",
+   "published_utc": "2026-12-04T01:21:00+00:00",
    "title_original": "央行开展2230亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -3608,7 +3608,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "081854608a9a78f9"
+   "id": "d8aeadbfd8ac80f0"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -11510,6 +11510,23 @@
    "id": "efe87b7d41bce41a"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "브릿지경제",
+   "title_en": "The base interest rate has risen, but the car installment interest rate remains the same... Capital industry maintains promotions despite procurement burden",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mMFNHRnVOYnJET2RJcHdQSGIwdGFoXzF2Y0JSbmE1bmdzTFM0UEVKUmVSdWRNTWdoUFduZWR6QkNJVnE3X05vVWctZmV2WFFlSEI0b3hMNA?oc=5",
+   "published_utc": "2026-12-01T05:04:00+00:00",
+   "title_original": "기준금리 올랐지만 車 할부금리는 그대로…캐피탈업계, 조달 부담에도 프로모션 유지",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d9fc557478da7cc9"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
@@ -18849,7 +18866,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
    "published_utc": "2026-11-27T08:00:00+00:00",
@@ -51858,24 +51875,6 @@
    "live_wire": false,
    "manual": false,
    "id": "85c5a7920c1fc44d"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan wholesale inflation accelerates, keeps alive rate hike view",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcS10SkFkNjF0eGRPdkJTYU9aVVR4YzB4ZzNQZ0dfbzVOZ0g3Y2xwQkN2NHF4SmdGdjhIRE02el91WUdSYlFPV0lMcjNQbXdrZVFoWGdVb2RZb0Vwd19HN1V1dWN1MnBzaVJRRzNjU3Z5ZHQ2MTctbmhPZjRXcGVaZVVaZ0szd05xZEoxZEtHOWxkMXZOcm9CMHQtbUl0UEt5aFNNLVUzSDJvQkxibmdMS1VmWTZBUVJYWGVQNEhKR00?oc=5",
-   "published_utc": "2026-11-12T00:14:00+00:00",
-   "title_original": "Japan wholesale inflation accelerates, keeps alive rate hike view",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c98ef6969393b8e1"
   },
   {
    "source_id": "manual_ia",
