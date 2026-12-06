@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T23:12:43.163864+00:00
+Última coleta: 2026-12-06T23:22:53.184166+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          955
-  🇨🇳 China          919
+  🇯🇵 Japão          954
+  🇨🇳 China          920
   🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  809
 
 ## O que já está no feed (não repita)
 
   - [japan] The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 w
+  - [china] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says
   - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
   - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
   - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix upgrades Japan operations to advance custom AI memory
   - [korea] Trump’s 300% tariff threat piles pressure on Samsung, SK hynix
   - [korea] Korea International Trade Association Forecasts Exports to Reach $1.4 Trillion in 2027
-  - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T23:12:43+00:00",
+      "published_utc": "2026-12-06T23:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
