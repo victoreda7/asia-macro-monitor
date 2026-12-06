@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T16:42:41.632653+00:00
+Última coleta: 2026-12-06T16:52:42.518690+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          958
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
   - [japan] Japan to let drone developers use defense training sites for testing
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters
   - [taiwan] Ministry of Economic Affairs: Study on expanding supporting measures for export control of high-end chips and 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
   - [korea] Won-Yen Rate Hits 19-Year Low as 700-Won Range Looms Despite U.S.-Japan Coordination
   - [korea] Vietnam takes over 14% of South Korea’s chip exports
-  - [japan] Marvell Technology, a semiconductor company for data centers, raises its sales forecast for next fiscal year a
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T16:42:41+00:00",
+      "published_utc": "2026-12-06T16:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
