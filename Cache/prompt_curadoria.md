@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T09:32:41.844093+00:00
+Última coleta: 2026-12-06T09:42:42.268921+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          967
-  🇨🇳 China          916
+  🇨🇳 China          915
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  800
+  🇰🇷 Coreia do Sul  801
 
 ## O que já está no feed (não repita)
 
   - [japan] Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo
+  - [japan] FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen
   - [korea] South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
   - [korea] South Korea's Science-Focused AI Faces Early Crisis on Meager Budget
@@ -40,6 +41,7 @@ Total: 3000 manchetes
   - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
   - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
   - [japan] U.S. inflation hit a three-year high in October and the market expects the Fed to restart interest rate hikes 
+  - [korea] Bank term deposit interest rates rise in tandem... products in the 4% range per annum appear one after another
   - [japan] US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending
   - [china] Central Bank of China: Further expansion of domestic demand will vigorously boost consumption | Cross-Strait
   - [korea] Won-Yen Rate Hits 19-Year Low as 700-Won Range Looms Despite U.S.-Japan Coordination
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC reiterates US$265 billion investment in US
   - [korea] OECD: "South Korea's economy will overheat if its fiscal expansion continues next year...further tightening is
   - [korea] OECD: “South Korea's economy will overheat if it expands further next year...Additional tightening is inevitab
-  - [japan] Comments on the impact on prices if the Bank of Japan does not raise interest rates and concerns that upward p
-  - [japan] NVIDIA Semiconductor “Remote access regulations” in focus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T09:32:42+00:00",
+      "published_utc": "2026-12-06T09:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
