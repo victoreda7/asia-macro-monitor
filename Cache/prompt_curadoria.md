@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T23:42:49.986553+00:00
+Última coleta: 2026-12-06T23:52:49.774324+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          954
+  🇯🇵 Japão          956
   🇨🇳 China          920
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  809
+  🇰🇷 Coreia do Sul  807
 
 ## O que já está no feed (não repita)
 
+  - [japan] International Reserves/Foreign Currency Liquidity (as of the end of November 2026)
+  - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
+  - [japan] Bank of Japan's Transactions with the Government (Nov.)
+  - [japan] Market Operations by the Bank of Japan (Nov.)
   - [japan] The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 w
   - [china] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says
   - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea raises base interest rate 3 times… Borrower's interest increases by 490,000 won per year
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% this month, Kyodo reports
   - [japan] Bank of Japan communicates interest rate hike policy to government this month (Kyodo News)
-  - [korea] Georgia's blue turn puts Korean manufacturers on watch
-  - [korea] SK hynix upgrades Japan operations to advance custom AI memory
-  - [korea] Trump’s 300% tariff threat piles pressure on Samsung, SK hynix
-  - [korea] Korea International Trade Association Forecasts Exports to Reach $1.4 Trillion in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T23:42:50+00:00",
+      "published_utc": "2026-12-06T23:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

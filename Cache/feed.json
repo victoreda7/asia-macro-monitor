@@ -1,25 +1,25 @@
 {
- "generated_at_utc": "2026-12-06T23:42:49.986553+00:00",
- "collected_at_utc": "2026-12-06T23:42:49.986553+00:00",
+ "generated_at_utc": "2026-12-06T23:52:49.774324+00:00",
+ "collected_at_utc": "2026-12-06T23:52:49.774324+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 954,
+  "japan": 956,
   "china": 920,
   "taiwan": 317,
-  "korea": 809
+  "korea": 807
  },
- "elapsed_s": 35.3,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 43,
+   "count": 44,
    "error": "",
-   "newest": "2026-12-04T16:00:00+09:00"
+   "newest": "2026-12-07T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T03:04:07+00:00"
+   "newest": "2026-12-05T03:46:37+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-04T12:30:00+09:00"
+   "newest": "2026-12-07T08:50:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T23:32:05+00:00"
+   "newest": "2026-12-06T23:51:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T19:41:38+00:00"
+   "newest": "2026-12-06T16:38:34+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T21:36:50+00:00"
+   "newest": "2026-12-06T20:58:42+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,74 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "International Reserves/Foreign Currency Liquidity (as of the end of November 2026)",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html",
+   "published_utc": "2026-12-06T23:50:00+00:00",
+   "title_original": "International Reserves/Foreign Currency Liquidity (as of the end of November 2026)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f272affdda2a7258"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+   "published_utc": "2026-12-06T23:50:00+00:00",
+   "title_original": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ecc0af743ea26243"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Bank of Japan's Transactions with the Government (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+   "published_utc": "2026-12-06T23:50:00+00:00",
+   "title_original": "Bank of Japan's Transactions with the Government (Nov.)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cb5d5cef445f9fed"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Market Operations by the Bank of Japan (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+   "published_utc": "2026-12-06T23:50:00+00:00",
+   "title_original": "Market Operations by the Bank of Japan (Nov.)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3a96331d55ef0236"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -4062,7 +4130,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:00+00:00",
+   "published_utc": "2026-12-04T00:22:49+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -51804,76 +51872,6 @@
    "live_wire": false,
    "manual": false,
    "id": "24fb28d4a4004b4a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합인포맥스",
-   "title_en": "Already austerity?... Will the Bank of Korea's base interest rate path change based on FCI's decision?",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zcFRGSGZzTWRNNHZtYVlZeTI0VVlCUnJVcW1CZWhwWW96RlBEbk1nYmtwaWlaeEtjaWg1UHZZX05RTGFDd2xycUhBUXZCX0s4RVEySXp6QjdQQURVZUF5R2V3X0hOSXg0enVXZWZsVmw?oc=5",
-   "published_utc": "2026-11-12T02:25:40+00:00",
-   "title_original": "이미 긴축적이라고?…한은 FCI 판단에 기준금리 경로 달라질까",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5913d7dce403b065"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴닉",
-   "title_en": "US Federal Reserve's December interest rate hike forecast: Summary of the possibility of a 'big step' and the impact on the Korean economy 💸",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JUEJmVVJsa0V4d1NoSkpvYzVZYXJzeTVpdmJ1VU9JZmVzNTg2RzRxTlYxNG1kZGtMdlozSW9jUHNvTEhVLVVoRGNmTXd6RkE4cEdB?oc=5",
-   "published_utc": "2026-11-12T02:25:00+00:00",
-   "title_original": "미국 연준 12월 기준금리 인상 전망: '빅스텝' 가능성과 한국 경제 영향 정리 💸",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "05b55a4bc0a2a553"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dovish BOJ policymaker Asada pushes back against early rate hike",
-   "url": "https://www.investing.com/news/economy-news/dovish-boj-policymaker-asada-pushes-back-against-early-rate-hike-5020198",
-   "published_utc": "2026-11-12T02:24:41+00:00",
-   "title_original": "Dovish BOJ policymaker Asada pushes back against early rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d1aa5b3d6d8f33f1"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dovish BOJ policymaker Asada pushes back against early rate hike calls",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUm1LbmxiVXptVmZNY3hIbG9rSU5ja0lHejBkNEpxSGFQSGxtQ0hfd0VScXhuUG40LWhvQkE1TFhNekZnMEw0Rnhwal8zem1iZVp6UHpvT2ZuYm1LSmxPeDkyQWJGcHpRZkZyZTd3WHZ5YUFMLS1wYS14V091U2RvNm96b21XZnZ4STJLNW1TbEh6RlRIZGdkZm9CZ01SWHNFeFFCRkJXSGlHNy1QOHI5dTRxVHZzejBqRzNv?oc=5",
-   "published_utc": "2026-11-12T02:20:00+00:00",
-   "title_original": "Dovish BOJ policymaker Asada pushes back against early rate hike calls",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "56f30c33f46e2057"
   },
   {
    "source_id": "manual_ia",
