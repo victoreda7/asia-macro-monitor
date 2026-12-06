@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T07:02:52.018026+00:00
+Última coleta: 2026-12-06T07:13:05.049240+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          969
-  🇨🇳 China          917
+  🇨🇳 China          916
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  798
+  🇰🇷 Coreia do Sul  799
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan to raise interest rates to around 1.5% this month
+  - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [japan] [Original] Bank of Japan to raise interest rate to 1.5% this month, curbing prices three times a year for the 
+  - [japan] Bank of Japan Plans Third Rate Hike of Year, Raising Policy Rate to 1.5%
   - [korea] Bank of Korea raises three times... Borrower's interest is estimated to increase by 490,000 won per year
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% this month, Kyodo reports
   - [japan] Bank of Japan communicates interest rate hike policy to government this month (Kyodo News)
-  - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [korea] Georgia's blue turn puts Korean manufacturers on watch
   - [korea] SK hynix upgrades Japan operations to advance custom AI memory
   - [korea] Trump’s 300% tariff threat piles pressure on Samsung, SK hynix
+  - [korea] Korea International Trade Association Forecasts Exports to Reach $1.4 Trillion in 2027
   - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
   - [japan] Hegseth urges Japan to boost defense spending ahead of security review
   - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns
   - [china] Boosting defense budget a responsibility, not provocation against China: Lai
   - [taiwan] Central bank intervention sends Taiwan's forex reserves down for 3rd straight month
-  - [taiwan] Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker
-  - [japan] Consumption tax cut and accelerating inflation are also factors for interest rate hikes, former Bank of Japan 
-  - [japan] Now is the time to learn about the "history of the strong yen," a clear record by the negotiating parties of t
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T07:02:52+00:00",
+      "published_utc": "2026-12-06T07:13:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
