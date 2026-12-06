@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-06T04:52:41.920178+00:00
+Última coleta: 2026-12-06T05:02:44.862346+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
+  🇯🇵 Japão          969
   🇨🇳 China          920
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  793
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
   - [korea] Trump’s 300% tariff threat piles pressure on Samsung, SK hynix
+  - [taiwan] Huida strengthens export review, Compal ASUS denies suspension of shipments | Securities
   - [japan] Hegseth urges Japan to boost defense spending ahead of security review
   - [korea] South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom
   - [japan] NHK Sunday debate exchanges opinions between ruling and opposition parties over consumption tax reduction bill
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Grou
   - [japan] Declining birthrate and rising prices: Parents' associations of private schools across the country learn about
   - [taiwan] Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline
-  - [taiwan] TSMC clarifies U.S. investment remains at US$265 billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-06T04:52:42+00:00",
+      "published_utc": "2026-12-06T05:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
