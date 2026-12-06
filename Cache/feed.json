@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-06T18:12:42.227331+00:00",
- "collected_at_utc": "2026-12-06T18:12:42.227331+00:00",
+ "generated_at_utc": "2026-12-06T18:22:43.294630+00:00",
+ "collected_at_utc": "2026-12-06T18:22:43.294630+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 319,
   "korea": 807
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-06T17:45:52+00:00"
+   "newest": "2026-12-06T18:16:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-06T17:43:05+00:00"
+   "newest": "2026-12-06T18:14:26+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-06T18:05:28+00:00"
+   "newest": "2026-12-06T18:17:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T13:36:56+00:00"
+   "newest": "2026-12-06T16:38:34+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -4096,23 +4096,6 @@
    "id": "4eaf130949f3e438"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Gold and Silver Could Rally Further if Japan Intervenes to Support the Yen",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXpzd1dwYnR1YmdfVnB3MEFZYk1ZS0RvRnNURGVnZHg2bk05dU9Yc3VsYmFoOVNXQjNMNFk4N19hYm9fNTBCZWwwczJvaV84WDg2VUg3dW1YekhzS3JvSk1jMWRYSG1vSFcyVi00dW5XLXJ2TGNOamN5Q18zTGRKWVVIUm5VR21JLWZSRndVUkNYeFcwRVJ0RE41NDBDRFZjZVJQZVplUW5qWl9oczdGWVhYMlQwcVhHRzgw?oc=5",
-   "published_utc": "2026-12-03T19:03:06+00:00",
-   "title_original": "Gold and Silver Could Rally Further if Japan Intervenes to Support the Yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f983e4ef00e66328"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "广州日报",
    "title_en": "The central bank launches 800 billion yuan buyout reverse repurchase operation",
@@ -4129,6 +4112,23 @@
    "live_wire": false,
    "manual": false,
    "id": "75b731f132f4b1a9"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Gold and Silver Could Rally Further if Japan Intervenes to Support the Yen",
+   "url": "https://www.investing.com/analysis/gold-and-silver-could-rally-further-if-japan-intervenes-to-support-the-yen-200692867",
+   "published_utc": "2026-12-03T18:57:44+00:00",
+   "title_original": "Gold and Silver Could Rally Further if Japan Intervenes to Support the Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d90b9b19e7d60a4f"
   },
   {
    "source_id": "gn_jp_investing",
@@ -34131,6 +34131,23 @@
    "id": "300c19e04949524e"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics, SK hynix slide on Wall Street tech selloff",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tYmJPZnJia3FqSWowdkZ1dmpEMENudXhBSzJyTzRHdEhkYUxBcXJ1MFpLNVJjbjA0X3dVNWlhNGpNY1ZrQkVhZzdSX1ptX1h1dWNkSTMybw?oc=5",
+   "published_utc": "2026-11-20T08:00:00+00:00",
+   "title_original": "Samsung Electronics, SK hynix slide on Wall Street tech selloff",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5d981cbcf215bf4"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com UK",
    "title_en": "Why is the Japanese yen rising today? By Investing.com",
@@ -34839,23 +34856,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7cc5af94a293b73b"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix slide on Wall Street tech selloff",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tYmJPZnJia3FqSWowdkZ1dmpEMENudXhBSzJyTzRHdEhkYUxBcXJ1MFpLNVJjbjA0X3dVNWlhNGpNY1ZrQkVhZzdSX1ptX1h1dWNkSTMybw?oc=5",
-   "published_utc": "2026-11-20T01:46:41+00:00",
-   "title_original": "Samsung Electronics, SK hynix slide on Wall Street tech selloff",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5d981cbcf215bf4"
   },
   {
    "source_id": "gn_kr_mk",
