@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T04:52:42.935875+00:00",
- "collected_at_utc": "2026-12-07T04:52:42.935875+00:00",
+ "generated_at_utc": "2026-12-07T05:04:37.986407+00:00",
+ "collected_at_utc": "2026-12-07T05:04:37.986407+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 941,
-  "china": 925,
-  "taiwan": 314,
-  "korea": 820
+  "japan": 942,
+  "china": 924,
+  "taiwan": 315,
+  "korea": 819
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 144.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -19,7 +19,7 @@
    "ok": true,
    "count": 44,
    "error": "",
-   "newest": "2026-12-07T08:50:00+09:00"
+   "newest": "2026-12-07T14:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:03:58+00:00"
+   "newest": "2026-12-07T04:39:00+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 30,
+   "count": 31,
    "error": "",
-   "newest": "2026-12-07T10:44:03+08:00"
+   "newest": "2026-12-07T11:49:06+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T04:36:45+00:00"
+   "newest": "2026-12-07T04:54:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T14:21:47+00:00"
+   "newest": "2026-12-07T04:56:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T04:14:10+00:00"
+   "newest": "2026-12-07T04:21:53+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:41:44+00:00"
+   "newest": "2026-12-07T02:47:48+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T04:50:01+00:00"
+   "newest": "2026-12-07T05:00:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Consumption Activity Index",
+   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "published_utc": "2026-12-07T05:00:00+00:00",
+   "title_original": "Consumption Activity Index",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "59b2bbbcbbf50853"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXFERkFiXzFtRFNyUGFtODE2dmp3R2RoQTg4aU5FQjQtbjEyVWNtNTBnRzdhLVAtc0hSLUMwODBJWm1TZ0VHMUJFcHE2cnQ0aTR0RHMwMGRIVlF2c2lIYjdra05GbmZ1aGlYNHhObHcxOGZKanVaUFJEYzJOQk5odWtyckV5WDBZM2I3UnVCSnhOU0VTOWp5TzRmUlR4Zw?oc=5",
+   "published_utc": "2026-12-07T04:39:00+00:00",
+   "title_original": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "dd10a57d60486bd7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -51846,41 +51880,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a2775052b3efc5fe"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "Nvidia faces deepening scrutiny over China chip ties, CEO affair",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWZQSk5PbzdVdVhLaVFuakFlTy16TkhEdzcyaDJ6dmQyeDh1UFpBWFk3VjNrT24yZDgtNVU3cUZZODZyTFNxS3JScWdYWmxzcGFLOHNvVEJWSlBVckZHelJDcENpb0t1QkVyRkNON2hXX2hjcWRHN3piNFJxVWRDSEN3VHRWNVJZdHVRUHlhbFVUQ242emtCUXl5cmV4RVlnSWNjeEU1UklHZ3pBWGNCNUo5clRaWkVjRjNJUnVMbmlhUQ?oc=5",
-   "published_utc": "2026-11-12T08:12:06+00:00",
-   "title_original": "Nvidia faces deepening scrutiny over China chip ties, CEO affair",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5ffbd3cd068ab02a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시안",
-   "title_en": "Despite the US freeze, the Bank of Korea 'nods down' on interest rate hike in November... Surprising growth and high inflation pressures",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wZFZvb19kZEUxa3FMbDY4Y0FGNzhIV1ExQUM1ZDJqOVlmV1BIYTljT3dPTjQyQ3A5c3NzVGlkZ2oyVGx6Tkw1eXM1dktnR2tLZXd6Wm9hRmtldDR5ME1QR25MSV9UQUZUMFJNUw?oc=5",
-   "published_utc": "2026-11-12T08:00:00+00:00",
-   "title_original": "美동결에도 한은 11월 금리 인상론 '고개'…깜짝 성장·고물가가 압박",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c7d7fd36f553b1d"
   },
   {
    "source_id": "manual_ia",

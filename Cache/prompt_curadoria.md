@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T04:52:42.935875+00:00
+Última coleta: 2026-12-07T05:04:37.986407+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          925
-  🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  820
+  🇯🇵 Japão          942
+  🇨🇳 China          924
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption Activity Index
+  - [taiwan] Aveva targets semiconductor chemicals and decarbonization with simulation software
   - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
   - [korea] South Korea's FY2027 budget hits record high of 825 trillion won (approximately 101 trillion yen) due to semic
   - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] International Reserves/Foreign Currency Liquidity (as of the end of November 2026)
   - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
   - [japan] Bank of Japan's Transactions with the Government (Nov.)
-  - [japan] Market Operations by the Bank of Japan (Nov.)
-  - [china] Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T04:52:43+00:00",
+      "published_utc": "2026-12-07T05:04:38+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
