@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T08:13:02.045216+00:00",
- "collected_at_utc": "2026-12-07T08:13:02.045216+00:00",
+ "generated_at_utc": "2026-12-07T08:22:45.096572+00:00",
+ "collected_at_utc": "2026-12-07T08:22:45.096572+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 931,
-  "china": 925,
+  "china": 927,
   "taiwan": 313,
-  "korea": 831
+  "korea": 829
  },
- "elapsed_s": 48.6,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T04:48:00+00:00"
+   "newest": "2026-12-07T08:13:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T08:05:02+00:00"
+   "newest": "2026-12-07T08:17:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T06:54:36+00:00"
+   "newest": "2026-12-07T08:07:04+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T06:51:27+00:00"
+   "newest": "2026-12-07T08:20:20+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:06:08+00:00"
+   "newest": "2026-12-07T08:12:55+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T08:12:14+00:00"
+   "newest": "2026-12-07T08:21:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:25:51+00:00"
+   "newest": "2026-12-07T07:43:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,96 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:35:02+00:00"
+   "newest": "2026-12-07T08:05:56+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's November forex reserves fall more than expected",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C0E0:0-china-s-november-forex-reserves-fall-more-than-expected/",
+   "published_utc": "2026-12-07T08:21:23+00:00",
+   "title_original": "China's November forex reserves fall more than expected",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "603ac5b2edde6256"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%",
+   "url": "https://www.koreaherald.com/article/10961666",
+   "published_utc": "2026-12-07T08:20:20+00:00",
+   "title_original": "Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fcf7672bb728a2cc"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Market analysts react to China's Politburo statement",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0NR:0-market-analysts-react-to-china-s-politburo-statement/",
+   "published_utc": "2026-12-07T08:17:53+00:00",
+   "title_original": "Market analysts react to China's Politburo statement",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c4195d7009d5a26d"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "BOJ set to hike rates in December, cautious on further moves: Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/boj-set-to-hike-rates-in-december-cautious-on-further-moves-reuters-93CH-5070128",
+   "published_utc": "2026-12-07T08:17:11+00:00",
+   "title_original": "BOJ set to hike rates in December, cautious on further moves: Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "525caf7bfbf3a808"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "GAC to Sell Logistics Subsidiary as Losses Mount",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2cwUzFOXzNwSGRFRlVHaTh3a0lxZlVCMTVEdHZ0N0hMdkdRYUJzM2c2QWIyUlB4Q25nNklfRW1rV240YUZlOXhRLVMzZjRGTHNQTzJwU01hNlBzd203Wkl1VWZyRmZVVzEwNE50dUlVeENQTF9fSHpjanNEZi1VXzZDUHFUT0NWcUZmZ2hWNE5QaXJOUWZRSkVkc1RTVnpPb2hwS25R?oc=5",
+   "published_utc": "2026-12-07T08:13:00+00:00",
+   "title_original": "GAC to Sell Logistics Subsidiary as Losses Mount",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "63e8bf5a43824a0e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,6 +445,23 @@
    "live_wire": true,
    "manual": false,
    "id": "adc036d139af240e"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+   "url": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070",
+   "published_utc": "2026-12-07T08:07:04+00:00",
+   "title_original": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6fb3aac88ad55d3e"
   },
   {
    "source_id": "tradingview_live",
@@ -396,21 +498,21 @@
    "id": "e580fb323e8e092c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I03P:0-boj-set-to-raise-rates-in-december-cautious-of-back-to-back-hike-sources-say/",
-   "published_utc": "2026-12-07T07:50:00+00:00",
-   "title_original": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-   "region": "japan",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China vows to push industrial upgrading as exports carry its economy",
+   "url": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078",
+   "published_utc": "2026-12-07T08:00:22+00:00",
+   "title_original": "China vows to push industrial upgrading as exports carry its economy",
+   "region": "china",
    "topics": [
-    "monetary"
+    "trade"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "9356425ab028b363"
+   "id": "b29b9e0199549612"
   },
   {
    "source_id": "tradingview_live",
@@ -479,6 +581,24 @@
    "live_wire": true,
    "manual": false,
    "id": "2b43f0a3eab71cdd"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iaDZfVVZJUVpNUkR2SVJ4UDBjaVJOZmhHWnpndklmaXIwSnBIMGpEOW9PODNsN0JaSG43T2YtSXZaMDBlZi0xZjhsNmNUdDU2UmJfSTM2cHFKMmlXT1lLOENsSHRGRXkzOG5CRFZvZmJHWTkzaFJudkFfaF9uLUU?oc=5",
+   "published_utc": "2026-12-07T07:27:11+00:00",
+   "title_original": "金融政策の具体的な手法は日銀に委ねられるべき＝木原官房長官（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "114f49c799584730"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1619,23 +1739,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9e27ac39b3fac63e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Ataque cibernético paralisa fábricas da LG Energy Solution em todo o mundo; outras empresas da LG relatam invasões",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I01E:0/",
-   "published_utc": "2026-12-07T01:38:36+00:00",
-   "title_original": "Ataque cibernético paralisa fábricas da LG Energy Solution em todo o mundo; outras empresas da LG relatam invasões",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ba87aeed3e91ed03"
   },
   {
    "source_id": "nikkei_asia",
@@ -3749,8 +3852,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -3764,7 +3867,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -5545,7 +5648,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHVMb3U1SjVHWksxZkRhbHhSUk96NXQ0QnUwVjdqcnBCWHp4aExNS0paaXdmYmdaOERSaDJWbFR3dGZxODBOdXpUMG1HSGN4UWR2M19Gd2l6czhxVVhQNXhVVlpLVmV5emFVTDVoVzhYNTZxV2xnc2I0X29ReWJNVUFpVHI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nMUtFTzNhTUQ5RlZsMVhGZDdYMjBDRlF2cGZPZ01xWlp3TzRoMWtDMHpWM1dPQjBrZTRoVXR4Zk1iM3R6VEtFak1SaVFKVGhtb09US2R3dnVydw?oc=5",
    "published_utc": "2026-12-04T01:00:56+00:00",
    "title_original": "Finance ministry sets 39 tln-won budget for 2027, up 13.5 pct",
    "region": "korea",
@@ -5556,7 +5659,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5418d95205d0b022"
+   "id": "221285e086da8c86"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51783,110 +51886,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad9200ce8e29353b"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Jensen Huang, CEO of Nvidia, the core of the AI ​​industry, resigns...Korean semiconductor giant fears changes in memory demand | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964617?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-12T21:00:00+00:00",
-   "title_original": "〈スキャンダルの衝撃〉AI産業の核エヌビディアのジェンスン･フアンCEO辞任…韓国半導体大手が恐れるメモリー需要異変 | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a777a96b40ff4f29"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Dollar scales fresh 19-month peak, yen hits 160 for first time since September",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-holds-losses-as-dollar-hits-19mth-high-yen-nears-160-5020289",
-   "published_utc": "2026-11-12T20:53:38+00:00",
-   "title_original": "Dollar scales fresh 19-month peak, yen hits 160 for first time since September",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "75adc29a1822308f"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax reduction bill to be questioned at House of Councilors special committee; debate over effectiveness and support funding",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261113de75105",
-   "published_utc": "2026-11-12T19:55:00+00:00",
-   "title_original": "消費税減税法案 参院特別委で質疑へ 効果や支援金めぐり論戦",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "97bd0631acacd787"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "SK Hynix Stocks Slip 1.8% as NVIDIA Exposure Turns From Asset to Risk",
-   "url": "https://www.tradingview.com/news/gurufocus:87252634f094b:0-sk-hynix-stocks-slip-1-8-as-nvidia-exposure-turns-from-asset-to-risk/",
-   "published_utc": "2026-11-12T19:44:35+00:00",
-   "title_original": "SK Hynix Stocks Slip 1.8% as NVIDIA Exposure Turns From Asset to Risk",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8eaf901425a6d436"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Explainer-Tougher curbs on AI chip sales to China likely after Nvidia CEO resigns",
-   "url": "https://www.investing.com/news/stock-market-news/explainertougher-curbs-on-ai-chip-sales-to-china-likely-after-nvidia-ceo-resigns-5022981",
-   "published_utc": "2026-11-12T19:12:27+00:00",
-   "title_original": "Explainer-Tougher curbs on AI chip sales to China likely after Nvidia CEO resigns",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "233751f7604cd82e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36氪",
-   "title_en": "Central Bank: It will launch a 200 billion yuan buyout reverse repurchase operation on November 16 with a period of 6 months",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NU2l2RkN5WGgyVjNEYll3aVN0VXA2Si1BQUJGTnhGY1luVTBTblFaS1ZQT0hSY2xKbm9sSzMxRFUyS05VVVNkS3E3Z3RNMGZ6RFZWckdKNVA?oc=5",
-   "published_utc": "2026-11-12T17:03:00+00:00",
-   "title_original": "央行：11月16日将开展2000亿元买断式逆回购操作，期限为6个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "24582d6b8436bed4"
   },
   {
    "source_id": "manual_ia",

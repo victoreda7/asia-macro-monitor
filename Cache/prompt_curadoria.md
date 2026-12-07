@@ -7,24 +7,31 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T08:13:02.045216+00:00
+Última coleta: 2026-12-07T08:22:45.096572+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
-  🇨🇳 China          925
+  🇨🇳 China          927
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  831
+  🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [china] China's November forex reserves fall more than expected
+  - [korea] Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%
+  - [china] Market analysts react to China's Politburo statement
+  - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters
+  - [china] GAC to Sell Logistics Subsidiary as Losses Mount
   - [china] China's central bank adds to gold reserves for 25th consecutive month
+  - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
   - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
-  - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
+  - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
+  - [japan] The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (
   - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
   - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emph
   - [taiwan] Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
-  - [korea] Bitek System Wins $3 Million Export Tower at South Korea's Trade Day
-  - [japan] Finance Minister Katayama: Support money “Up to 280,000 yen per year will be considered for eligible household
-  - [japan] Deputy Governor Uchida attends Gunma Prefecture Financial and Economic Meeting on January 12th = Bank of Japan
-  - [korea] S. Korea's economy projected to grow 3.9 pct in 2027, but non-chip growth at 1.6 pct
-  - [japan] Japan’s Kansai Spot Electricity Prices Fall 43% as Warm Weather Persists
-  - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
-  - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T08:13:02+00:00",
+      "published_utc": "2026-12-07T08:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
