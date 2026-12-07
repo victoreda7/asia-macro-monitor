@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T02:33:00.569356+00:00
+Última coleta: 2026-12-07T02:42:54.806409+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          948
-  🇨🇳 China          920
-  🇹🇼 Taiwan         317
+  🇨🇳 China          921
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
+  - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
   - [taiwan] Taiwan shares slide as Nvidia shipment review deepens AI concerns
   - [korea] South Korean won outperforms Asian currencies
   - [korea] Cosmax chairman earns top industry medal, hits $300m in exports
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to let drone developers use defense training sites for testing
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters
   - [korea] SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters
-  - [taiwan] Ministry of Economic Affairs: Study on expanding supporting measures for export control of high-end chips and 
-  - [japan] BOJ set for 3rd rate hike this year, to 1.5%: sources
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T02:33:00+00:00",
+      "published_utc": "2026-12-07T02:42:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

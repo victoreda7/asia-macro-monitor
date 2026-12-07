@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T02:33:00.569356+00:00",
- "collected_at_utc": "2026-12-07T02:33:00.569356+00:00",
+ "generated_at_utc": "2026-12-07T02:42:54.806409+00:00",
+ "collected_at_utc": "2026-12-07T02:42:54.806409+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 948,
-  "china": 920,
-  "taiwan": 317,
+  "china": 921,
+  "taiwan": 316,
   "korea": 815
  },
- "elapsed_s": 40.0,
+ "elapsed_s": 42.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 26,
+   "count": 29,
    "error": "",
-   "newest": "2026-12-06T20:13:35+08:00"
+   "newest": "2026-12-07T10:14:58+08:00"
   },
   {
    "source_id": "investing_live",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:09:50+00:00"
+   "newest": "2026-12-07T02:28:44+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:09:50+00:00"
+   "newest": "2026-12-07T02:28:44+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:31:20+00:00"
+   "newest": "2026-12-07T01:03:28+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T02:01:27+00:00"
+   "newest": "2026-12-07T02:35:49+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-07T02:02:42+00:00"
+   "newest": "2026-12-07T02:38:54+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-07T09:00:00+09:00"
+   "newest": "2026-12-07T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:05:14+00:00"
+   "newest": "2026-12-07T02:00:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "Ex-Merkel adviser on how to avoid an EU-China trade war",
+   "url": "https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war",
+   "published_utc": "2026-12-07T02:35:49+00:00",
+   "title_original": "Ex-Merkel adviser on how to avoid an EU-China trade war",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ba1b3c9a76e88d0"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "<Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is \"population decline\"... Structural changes that \"consumption is supposed to increase\" | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/966660?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-07T02:30:00+00:00",
+   "title_original": "〈データの落とし穴〉消費が冴えない理由は｢人口減｣との日銀主張を鵜呑みにできない…｢消費が増えるはず｣の構造変化 | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9ea68277432d3bea"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -51834,40 +51869,6 @@
    "live_wire": true,
    "manual": false,
    "id": "650d2dbfdbf807aa"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Foxconn: Expect 4Q AI Server Rack Shipments to Post High Double-Digit Growth on Quarter >2317.TW",
-   "url": "https://www.tradingview.com/news/DJN_DN20261112001002_20261112001096:0-foxconn-expect-4q-ai-server-rack-shipments-to-post-high-double-digit-growth-on-quarter-2317-tw/",
-   "published_utc": "2026-11-12T06:25:00+00:00",
-   "title_original": "Foxconn: Expect 4Q AI Server Rack Shipments to Post High Double-Digit Growth on Quarter >2317.TW",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "51b5d72fb2fa80f4"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 5-Year JGBs on November 12, 2026 (For JGB Market Special Participants)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261112a.htm",
-   "published_utc": "2026-11-12T06:15:00+00:00",
-   "title_original": "Auction Result of 5-Year JGBs on November 12, 2026 (For JGB Market Special Participants)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a078131baa013f6d"
   },
   {
    "source_id": "manual_ia",
