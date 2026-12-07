@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T07:22:58.570797+00:00
+Última coleta: 2026-12-07T07:32:43.643258+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
-  🇨🇳 China          928
+  🇨🇳 China          927
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  827
+  🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
   - [china] Table: King Yuan Electronics Nov Rev NT$4.47B Vs NT$3.29B
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Aveva targets semiconductor chemicals and decarbonization with simulation software
   - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
   - [korea] South Korea's FY2027 budget hits record high of 825 trillion won (approximately 101 trillion yen) due to semic
-  - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T07:22:58+00:00",
+      "published_utc": "2026-12-07T07:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
