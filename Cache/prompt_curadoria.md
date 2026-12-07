@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T06:12:50.931211+00:00
+Última coleta: 2026-12-07T06:26:25.998130+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          937
   🇨🇳 China          923
-  🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  822
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  823
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea’s trade minister plans US visit to defend 15% tariff deal
+  - [japan] Japan, US will coordinate closely on currency moves, PM Takaichi says
   - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
   - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emph
   - [taiwan] Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
   - [china] On December 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.
   - [china] On December 7, the central bank launched a 340.5 billion yuan overnight reverse repurchase operation.
-  - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company Ne
-  - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T06:12:51+00:00",
+      "published_utc": "2026-12-07T06:26:26+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
