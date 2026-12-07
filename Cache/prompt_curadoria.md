@@ -7,18 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T06:26:25.998130+00:00
+Última coleta: 2026-12-07T06:32:48.513236+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          937
-  🇨🇳 China          923
-  🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  823
+  🇯🇵 Japão          935
+  🇨🇳 China          925
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  826
 
 ## O que já está no feed (não repita)
 
+  - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
+  - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
+  - [china] China Vows to Arrest Investment Decline, Boost Consumption in 2027
+  - [china] China to Prioritize Domestic Demand and Employment in 2027, Politburo Says
+  - [china] China Pledges More Proactive Fiscal Policy, Moderately Loose Monetary Stance for 2027
+  - [china] China to Maintain Policy Support and Boost Domestic Demand in 2027, Politburo Says
+  - [korea] A freeze was announced, but interest rates were raised... Kim Jin-il, member of the Bank of Korea's Monetary P
   - [korea] Korea’s trade minister plans US visit to defend 15% tariff deal
+  - [korea] DSRV’s Blockchain Technology Exports Top $1 Million; Wins ‘Export Tower’ Award
   - [japan] Japan, US will coordinate closely on currency moves, PM Takaichi says
+  - [korea] [Economy Focus] Bank of Korea Monetary Policy Committee member: “As uncertainty grows, the dot plot” for forec
+  - [korea] “An era of uncertainty that is difficult to predict… strong growth rate forecast, differing opinions even with
   - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
   - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emph
   - [taiwan] Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
@@ -47,16 +57,6 @@ Total: 3000 manchetes
   - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
   - [korea] Nomura Cuts Samsung, SK Hynix Targets to 590,000 Won and 3.8 Million Won
   - [taiwan] Taiwan shares slide as Nvidia shipment review deepens AI concerns
-  - [korea] South Korean won outperforms Asian currencies
-  - [korea] Cosmax chairman earns top industry medal, hits $300m in exports
-  - [japan] Battle of the defense budget: ``If it's 60 trillion yen over five years, will the Ministry of Finance win? If 
-  - [taiwan] Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments
-  - [korea] Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics
-  - [china] John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining 
-  - [korea] KT&G wins $900m export award on record overseas cigarette sales
-  - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
-  - [china] On December 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.
-  - [china] On December 7, the central bank launched a 340.5 billion yuan overnight reverse repurchase operation.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T06:26:26+00:00",
+      "published_utc": "2026-12-07T06:32:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
