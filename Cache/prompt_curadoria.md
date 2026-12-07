@@ -7,22 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T01:42:42.855203+00:00
+Última coleta: 2026-12-07T01:53:02.345253+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          953
-  🇨🇳 China          922
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  810
+  🇨🇳 China          920
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  811
 
 ## O que já está no feed (não repita)
 
+  - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
   - [china] CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON
+  - [china] Central Bank: On December 7, it launched a 340.5 billion yuan overnight reverse repurchase operation
   - [korea] Battery manufacturer LG Energy Solution suspends operations at its factories worldwide due to cyber attack
   - [japan] Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050
   - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
   - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
+  - [taiwan] Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones
+  - [taiwan] Compal and ASUS deny report that Nvidia halted their AI server shipments
   - [japan] International Reserves/Foreign Currency Liquidity (as of the end of November 2026)
   - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
   - [japan] Bank of Japan's Transactions with the Government (Nov.)
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
   - [japan] Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo
-  - [japan] FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen
-  - [korea] South Korea's K-Beauty Firms Win $700 Million and $7 Million Export Tower Awards
-  - [korea] South Korea's Science-Focused AI Faces Early Crisis on Meager Budget
-  - [japan] The plight of izakaya owners due to high prices and bankruptcy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T01:42:43+00:00",
+      "published_utc": "2026-12-07T01:53:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

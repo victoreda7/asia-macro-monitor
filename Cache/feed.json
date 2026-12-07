@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T01:42:42.855203+00:00",
- "collected_at_utc": "2026-12-07T01:42:42.855203+00:00",
+ "generated_at_utc": "2026-12-07T01:53:02.345253+00:00",
+ "collected_at_utc": "2026-12-07T01:53:02.345253+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 953,
-  "china": 922,
-  "taiwan": 315,
-  "korea": 810
+  "china": 920,
+  "taiwan": 316,
+  "korea": 811
  },
- "elapsed_s": 29.8,
+ "elapsed_s": 47.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:00:00+00:00"
+   "newest": "2026-12-06T18:53:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-05T03:46:37+00:00"
+   "newest": "2026-12-07T00:59:41+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T01:36:31+00:00"
+   "newest": "2026-12-07T01:43:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T07:14:53+00:00"
+   "newest": "2026-12-07T01:38:57+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T01:40:50+00:00"
+   "newest": "2026-12-07T01:52:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T08:20:32+00:00"
+   "newest": "2026-12-07T01:45:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-07T00:06:21+00:00"
+   "newest": "2026-12-07T01:46:23+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T06:30:00+00:00"
+   "newest": "2026-12-07T01:42:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스투데이",
+   "title_en": "In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% deposit era",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01WUhmYVQ2VGk5VUt1QjJkazdaT0NHTGxkOWlZX2hwUDE0UWV5SUxHWGdjcmtkMUFjWUd0aERzalpVVE1pUFB6a1hrX3gyU2lfRWR1bWgyWWZic3NNSlE?oc=5",
+   "published_utc": "2026-12-07T01:42:00+00:00",
+   "title_original": "기준금리 인상 여파에 은행 수신금리 '들썩'…예금 4% 시대 재진입",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8934655ee3ff6f2f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -360,6 +377,24 @@
    "live_wire": true,
    "manual": false,
    "id": "21e0b279b53bf4f2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "同花顺",
+   "title_en": "Central Bank: On December 7, it launched a 340.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vZl9XbG0zVG5KdWlKTC1QTTZrTDlNaXFNV1IyOHBIbGFlNmQtT0xaRWVVdlMtSERDMExxR0pqS1pVVFo4a2puZXctZEZJZDBUaWhrdTRPWVotY3Q0Nmc?oc=5",
+   "published_utc": "2026-12-07T01:38:57+00:00",
+   "title_original": "央行：12月7日开展了3405亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9e27ac39b3fac63e"
   },
   {
    "source_id": "tradingview_live",
@@ -445,6 +480,40 @@
    "live_wire": true,
    "manual": false,
    "id": "11f0482235162283"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkY2bVVFNTRtRTVfTF9UZktZN0FrRk5uQ0M4MWdyTXp2Y0JHd253VkhpTWxLNmNleXpMNEY4VGpORkdDZWdPQ08xUHhVTklrWjIwX3A4WksxZk5pcS02OHlyR2QxaGJXamtyaWlsaWdhOE1uYXVWWkVJbHpLN1JJYkRHc0Vua2NuckRJZUZXb2tfelo2MWd3NUhwSjJTOVU?oc=5",
+   "published_utc": "2026-12-07T00:59:41+00:00",
+   "title_original": "Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1c87067c1cf8b4e"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Compal and ASUS deny report that Nvidia halted their AI server shipments",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWQ5bkV4MG05NHg0RVczeXphNGZSaHlCRzRWbkFtYjUySGZjX0VjaVBESEhpb2tmLUliT1NLQUt6ckFpLVFmbWkzbDNQOE5jaWUyQkswM3BVQ0p3UE4ycEtIQThDNDF0WjVleEdTelY5UHJqNkVNMzlVM3JZLWk3ZVJTemxqbW8wc0NaVmZHcGRKVjBIakE?oc=5",
+   "published_utc": "2026-12-07T00:47:20+00:00",
+   "title_original": "Compal and ASUS deny report that Nvidia halted their AI server shipments",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "840083098be7baf9"
   },
   {
    "source_id": "mof_jp",
@@ -51800,74 +51869,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f7591c45acba13eb"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Loan Interest Rates Are Already Low, Central Bank Says",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYW1ueXJqQzBaUmFvSzY3cFh6MkdVOEN3WUxsQ2pzSHhySDJsTHljS01VQ0NxeXpSQ1RrVzBOM3VBaUZ0NlR4Q2U1c2xhRjBHTnlSam4xSlFubWN6ejEwNnRJNG9NU2x4Rnk5bmw0dUpoUnN1TEV2OTA5WGRpYm52UmVtNzd0eGpVQ3F0WGdjZmMzUlFWcDVMcGJwbHZqeS0zY1hwWEdXT1hsNG0xeXA1T1JR?oc=5",
-   "published_utc": "2026-11-12T03:53:00+00:00",
-   "title_original": "China’s Loan Interest Rates Are Already Low, Central Bank Says",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "88dcdb745ccc6b4b"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "U.S. finalizing rule to block China’s remote AI chip access- The Information",
-   "url": "https://www.investing.com/news/stock-market-news/us-finalizing-rule-to-block-chinas-remote-ai-chip-access-the-information-5020288",
-   "published_utc": "2026-11-12T03:52:15+00:00",
-   "title_original": "U.S. finalizing rule to block China’s remote AI chip access- The Information",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4c749bfc3d4257fb"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Senior US Democratic senators urge administration to preserve Nvidia export records amid China security concerns",
-   "url": "https://www.investing.com/news/stock-market-news/senior-us-democratic-senators-urge-administration-to-preserve-nvidia-export-records-amid-china-security-concerns-5020284",
-   "published_utc": "2026-11-12T03:48:21+00:00",
-   "title_original": "Senior US Democratic senators urge administration to preserve Nvidia export records amid China security concerns",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9782b238803968c3"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "AUO and Innolux target 2028 commercial breakthrough in semiconductor packaging",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHRRUDdybkhtSTZsQWJZcElOTkFrMUxmV19sTVVKdjZPM0FVZ1FBczJwTVNfN3dWTlRxcmNzM0pHY1hKZGtYa2dVZjdiOEtoZ0NiU0tQMnp3ZzdZTU05SWh3NmxsNjJxQ0k1VE9sRFBtUnV1ZjRIdEtXamRCcHZUb3JuR2lEbWFDbEgtbW90anRVNE5Q?oc=5",
-   "published_utc": "2026-11-12T03:46:37+00:00",
-   "title_original": "AUO and Innolux target 2028 commercial breakthrough in semiconductor packaging",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e505ce80b09f4ccd"
   },
   {
    "source_id": "manual_ia",
