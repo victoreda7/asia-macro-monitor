@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T11:03:09.897374+00:00",
- "collected_at_utc": "2026-12-07T11:03:09.897374+00:00",
+ "generated_at_utc": "2026-12-07T11:12:57.702245+00:00",
+ "collected_at_utc": "2026-12-07T11:12:57.702245+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 927,
-  "china": 927,
-  "taiwan": 315,
-  "korea": 831
+  "japan": 928,
+  "china": 926,
+  "taiwan": 316,
+  "korea": 830
  },
- "elapsed_s": 55.8,
+ "elapsed_s": 44.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:48:00+00:00"
+   "newest": "2026-12-07T08:13:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T09:53:00+00:00"
+   "newest": "2026-12-07T10:50:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T10:48:56+00:00"
+   "newest": "2026-12-07T11:07:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T10:30:39+00:00"
+   "newest": "2026-12-07T11:00:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T10:30:01+00:00"
+   "newest": "2026-12-07T10:46:20+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T11:01:29+00:00"
+   "newest": "2026-12-07T11:11:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T10:00:33+00:00"
+   "newest": "2026-12-07T11:03:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[October retail prices] A sandwich eaten out costs 898 yen in the wards of Tokyo, 113 yen higher than a year ago. Nagano City is the most expensive at 1114 yen (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZMU5sRTB4Y3AzTUFhY2V4R1dCZG5ZaGVUalJKeHlSdVFMMWVsYVdBbnVLVzU0ckpmZnpodFczMDNiRHJNQkRhSTV2b0pVdGJNVDZtS0FFNFZvSjE4Qlp6WlBnaXNZb1BGNktsQWIzaWxjNklrQWtuTnJJRWJRSFk?oc=5",
+   "published_utc": "2026-12-07T11:03:00+00:00",
+   "title_original": "【10月の小売物価】外食のサンドイッチ1皿、東京都区部は898円で1年前より113円高く。最も高い長野市は1114円（LIMO）",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b4163d85e35f1439"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54WS1MRWstTG9Vd0JPcVd0QzBrM1VyUWREZExibmxHMzAzMGd3cG9CeVpSUGJ3dWZMU29GaWt2cEQzTU0xVS1wR3U5bXRnR09YbXR3MXBtWQ?oc=5",
+   "published_utc": "2026-12-07T10:50:00+00:00",
+   "title_original": "TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1b3e1289ac1c45cf"
+  },
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
@@ -1528,6 +1564,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6677842858eb6b6a"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Deputy Governor Uchida to speak in Maebashi in January, first time to attend local meeting since July 2025 (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS2h4NktVV3h5YjFVdFREak5MN29wTGROdWRqdUYyQ0ZZaWthZVRuMDRpb3VvWGNyb3Q4NTFVTTJmNk8xMVMydnhtZFM5YlJZTVJrclpkM0YxRF82bGh0UVhDSFBJWG52OXZGbWZwQ0Z6Q0hsTXRLNVRLanpncDQ?oc=5",
+   "published_utc": "2026-12-07T05:32:04+00:00",
+   "title_original": "内田日銀副総裁、1月に前橋で発言機会 地方懇談出席は25年7月以来（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "38ed300c2d32bc46"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6277,6 +6330,24 @@
    "id": "bc6d8cbcf95120d3"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
+   "published_utc": "2026-12-03T20:48:45+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d48044ef05bc7481"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
    "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
@@ -7192,24 +7263,6 @@
    "live_wire": false,
    "manual": false,
    "id": "689996f145aaa9c7"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
-   "published_utc": "2026-12-03T10:16:50+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "29f33c80399af1e5"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51841,58 +51894,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3a89b2ff18cc1e7e"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Singapore, Malaysia probe illegal Nvidia product exports | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRUXp0ZUxSZ1ZFd2pSRk50S05DUWJVTE15WURaUHlvcEV4SlFTTF9NVVVWUlZSWWVNLXVuOUMwX0c4ZlEydTBUTWhjdk1SQVBTMW5RdFd0LVRQNkVDb3N6Zk1tZw?oc=5",
-   "published_utc": "2026-11-13T01:49:24+00:00",
-   "title_original": "Singapore, Malaysia probe illegal Nvidia product exports | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9ed591b4883e2aeb"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Elec, SK hynix rally as Jensen Huang exit eases uncertainty",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2b1lQMlFCREM4WFMzRmVnMnpvUVZxRGV5aFY2T3ZDUWZ1eHdaQkNoYThaeUk1b1RIQWgxR2tCT3doVGNVUmtzNllsNWYyWGltQjRzTkt2OA?oc=5",
-   "published_utc": "2026-11-13T01:40:25+00:00",
-   "title_original": "Samsung Elec, SK hynix rally as Jensen Huang exit eases uncertainty",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2abef354cca810cc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "www.36kr.com",
-   "title_en": "The central bank launched a 300 billion yuan 7-day reverse repurchase operation today - 36 Krypton",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wTkJ4VFpKT0hZNTc1U09nYmFrRnJQcWJsNGZFNVNuZHdVZFNZSVBBVEU4X2JrTkJtVlFfXzF5OWRIT2xfTnJaU3FPSGE0WU5UbmdkaFpwdWViVEFIeHc?oc=5",
-   "published_utc": "2026-11-13T01:40:10+00:00",
-   "title_original": "央行今日开展3000亿元7天期逆回购操作-36氪",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2fe00cd6f1d49918"
   },
   {
    "source_id": "manual_ia",

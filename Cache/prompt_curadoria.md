@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T11:03:09.897374+00:00
+Última coleta: 2026-12-07T11:12:57.702245+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          927
-  🇨🇳 China          927
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  831
+  🇯🇵 Japão          928
+  🇨🇳 China          926
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [japan] [October retail prices] A sandwich eaten out costs 898 yen in the wards of Tokyo, 113 yen higher than a year a
+  - [taiwan] TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism
   - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [korea] Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares
   - [china] China property shares soar after Politburo pledges support
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
-  - [japan] The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (
-  - [korea] Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T11:03:10+00:00",
+      "published_utc": "2026-12-07T11:12:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
