@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T09:52:55.287413+00:00",
- "collected_at_utc": "2026-12-07T09:52:55.287413+00:00",
+ "generated_at_utc": "2026-12-07T10:04:54.678105+00:00",
+ "collected_at_utc": "2026-12-07T10:04:54.678105+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 927,
+  "japan": 926,
   "china": 929,
   "taiwan": 315,
-  "korea": 829
+  "korea": 830
  },
- "elapsed_s": 42.0,
+ "elapsed_s": 160.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:40:45+00:00"
+   "newest": "2026-12-07T08:49:07+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T09:41:00+00:00"
+   "newest": "2026-12-07T09:47:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T09:47:01+00:00"
+   "newest": "2026-12-07T09:57:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T18:15:59+09:00"
+   "newest": "2026-12-07T18:55:34+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T09:51:00+00:00"
+   "newest": "2026-12-07T10:04:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:35:25+00:00"
+   "newest": "2026-12-07T08:36:26+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China property shares soar after Politburo pledges support",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0IJ:0/",
+   "published_utc": "2026-12-07T10:03:28+00:00",
+   "title_original": "Ações do setor imobiliário da China soem após Politburo prometer apoio",
+   "region": "china",
+   "topics": [
+    "property",
+    "signaling"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "023a8283a397db24"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,6 +378,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a95fbe8b2b648fc2"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Taoyuan Metro to upgrade mobile payments; expects rollout by March",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YWG9CdkVJSnBrMFZEaFJzLW5OWDZXWV9ob1BnODBiOS13NGdKYUFZS0hnbG5TV0JQRnA4VU9FekZINkljU1pEamcwZ3pmcF92b0FhVWtB?oc=5",
+   "published_utc": "2026-12-07T09:47:00+00:00",
+   "title_original": "Taoyuan Metro to upgrade mobile payments; expects rollout by March",
+   "region": "taiwan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ded91d8a0e212764"
   },
   {
    "source_id": "tradingview_live",
@@ -484,8 +519,8 @@
    "id": "d0d9e6525d720ab1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -499,7 +534,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -518,6 +553,23 @@
    "live_wire": false,
    "manual": false,
    "id": "039115e1573b92cc"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
+   "published_utc": "2026-12-07T08:49:07+00:00",
+   "title_original": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef0b324bb24d6997"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -571,6 +623,23 @@
    "live_wire": false,
    "manual": false,
    "id": "822dde1f720001a4"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzRThBTTNLLVp3NzhxbkFjOXh1dl9NV0x3MlZObTlwVk15eUt3QXhjNy1ta0Y0b2Y5clpSRU9mWWNrMlZnejlfdnVHMDRVOXBwOFNj?oc=5",
+   "published_utc": "2026-12-07T08:35:26+00:00",
+   "title_original": "South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a996cb975db0a290"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1793,23 +1862,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ec760c8aa56a9389"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
-   "url": "https://www.tradingview.com/news/seekingalpha:e436caa33094b:0-taiwan-shares-slide-as-nvidia-shipment-review-deepens-ai-concerns/",
-   "published_utc": "2026-12-07T02:25:49+00:00",
-   "title_original": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a22354841a2e666a"
   },
   {
    "source_id": "korea_herald_biz",
@@ -4120,8 +4172,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -4135,7 +4187,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51844,59 +51896,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a989a0547a3830e7"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中新经纬",
-   "title_en": "The central bank launched a 364 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14UEJFZTYtdm1wSThoSkRfSDVqUnJscDdtaXhzSXFyYjRBOHFXV2ljeUU3ZVNFdW1WR0RXdXlJcThadnFQb1JyVk9RclpfTWN6T0E5V3lSQjA4TWVoc2RYSm92SWc?oc=5",
-   "published_utc": "2026-11-13T01:23:00+00:00",
-   "title_original": "央行开展3640亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e2e23ace7478dc3d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "汇通网",
-   "title_en": "The Central Bank of China: Today it launched a 364 billion yuan overnight reverse repurchase operation, with a bidding volume of 364 billion yuan, a winning bid of 364 billion yuan, and an operating interest rate of 1.25%_Foreign Exchange Dynamic Report",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BR3lpbDdvLXBWZzB5c1c2LVJfMzJwVFZwTU54WDg4RkhXb1ROdU4ybEtSSjF3Ynp4MnBqeC1pUHU5Z1dkcmR2eUpCVWoxOWplMXN3RWQyTVdtcHkza0xBRWFzUjNqY1U?oc=5",
-   "published_utc": "2026-11-13T01:22:01+00:00",
-   "title_original": "中国央行：今日开展3640亿元隔夜逆回购操作，投标量3640亿元，中标量3640亿元，操作利率为1.25%_外汇动态报道",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6bd51d26e631074"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan's Councilor Asada gives speech in Nagasaki: Future rate hike pace \"needs to be kept in mind\" (Nagasaki Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xT25UUURNMFpBWnhVY2pBZjgxa0xfLWZHcnFhYzhxZHZWZmJyMnpER1I0UW5rOG53Q3B5U2hQRy1zWEZIc29PcjZNS24yUElheEJBWTFaY09wVnhnU2FmcGlXUzNZYldMYWlmY045RENBY2JneVZCRk0xVWkzMmM?oc=5",
-   "published_utc": "2026-11-13T01:20:21+00:00",
-   "title_original": "日銀の浅田審議委員が長崎で講演 今後の利上げペース「留意必要」（長崎新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c9fbca2188680a6a"
   },
   {
    "source_id": "manual_ia",

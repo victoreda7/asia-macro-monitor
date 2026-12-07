@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T09:52:55.287413+00:00
+Última coleta: 2026-12-07T10:04:54.678105+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          927
+  🇯🇵 Japão          926
   🇨🇳 China          929
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  829
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [china] China property shares soar after Politburo pledges support
   - [japan] Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says
+  - [taiwan] Taoyuan Metro to upgrade mobile payments; expects rollout by March
   - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Response to Inquiry Disclosure Request(Undetermi.)
   - [china] Table: Yuan Jen Enterprises Nov Rev NT$652.9M Vs NT$619.2M
   - [taiwan] Taiex posts 4th steepest daily fall amid U.S. chip export concerns
@@ -27,9 +29,11 @@ Total: 3000 manchetes
   - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
   - [japan] Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal
   - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
+  - [china] EU to Launch Tariff, Export Curb Plan to Break China Dependence
   - [china] China will accelerate the transformation of its economic structure and move toward aggressive fiscal policy ne
   - [china] China’s PBOC Adds Gold to Reserves in November as Prices Slump
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
+  - [korea] South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors
   - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
-  - [china] Table: King Yuan Electronics Nov Rev NT$4.47B Vs NT$3.29B
-  - [china] The Political Bureau of the Communist Party of China discussed the 2027 economy and emphasized expanding domes
-  - [china] China’s exports seen extending solid momentum in November: Reuters poll
-  - [china] Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T09:52:55+00:00",
+      "published_utc": "2026-12-07T10:04:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
