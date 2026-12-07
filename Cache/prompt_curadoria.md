@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T13:23:13.292838+00:00
+Última coleta: 2026-12-07T13:33:49.660071+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology
   - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
   - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
   - [japan] 685A Share Price & One Yen Corporate Bond ETF Live Chart
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
   - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
-  - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T13:23:13+00:00",
+      "published_utc": "2026-12-07T13:33:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
