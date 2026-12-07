@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T07:12:43.648954+00:00
+Última coleta: 2026-12-07T07:22:58.570797+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          934
-  🇨🇳 China          927
-  🇹🇼 Taiwan         312
+  🇯🇵 Japão          932
+  🇨🇳 China          928
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
   - [china] Table: King Yuan Electronics Nov Rev NT$4.47B Vs NT$3.29B
+  - [china] The Political Bureau of the Communist Party of China discussed the 2027 economy and emphasized expanding domes
   - [china] China’s exports seen extending solid momentum in November: Reuters poll
   - [china] Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data
   - [korea] Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
   - [korea] South Korea's FY2027 budget hits record high of 825 trillion won (approximately 101 trillion yen) due to semic
   - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
-  - [japan] How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we 
-  - [korea] Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T07:12:43+00:00",
+      "published_utc": "2026-12-07T07:22:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

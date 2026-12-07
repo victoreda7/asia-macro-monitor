@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T07:12:43.648954+00:00",
- "collected_at_utc": "2026-12-07T07:12:43.648954+00:00",
+ "generated_at_utc": "2026-12-07T07:22:58.570797+00:00",
+ "collected_at_utc": "2026-12-07T07:22:58.570797+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 934,
-  "china": 927,
-  "taiwan": 312,
+  "japan": 932,
+  "china": 928,
+  "taiwan": 313,
   "korea": 827
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 46.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T04:48:00+00:00"
+   "newest": "2026-12-07T07:12:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:25:47+00:00"
+   "newest": "2026-12-07T06:40:38+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T05:45:58+00:00"
+   "newest": "2026-12-07T06:58:48+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T05:45:58+00:00"
+   "newest": "2026-12-07T06:38:55+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T07:02:00+00:00"
+   "newest": "2026-12-07T07:22:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:35:00+00:00"
+   "newest": "2026-12-07T06:58:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:31:10+00:00"
+   "newest": "2026-12-07T06:20:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Valor Economico",
+   "title_en": "TSMC accelerates US expansion in US$265 billion complex with Trump support",
+   "url": "https://www.tradingview.com/news/moodys:a44901e2eebc9:0/",
+   "published_utc": "2026-12-07T07:16:41+00:00",
+   "title_original": "TSMC acelera expansão nos EUA em complexo de US$ 265 bilhões com apoio de Trump",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "eeb1a772aca2544e"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -379,6 +396,24 @@
    "live_wire": true,
    "manual": false,
    "id": "936b7e51054e2435"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The Political Bureau of the Communist Party of China discussed the 2027 economy and emphasized expanding domestic demand and giving priority to employment | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQT0ZRSnZjaVUzQ1Ryc2hpaHZBVEthZVAyZXlMamN6dnl2X09OOHdPMUF1akxnaUhBUnJrQVRpV2pZalpFbVNMWWFVb0pGNmpoSXV2T1pKZmpnQmdEUVE?oc=5",
+   "published_utc": "2026-12-07T06:58:00+00:00",
+   "title_original": "中共政治局會議談2027經濟強調擴大內需、就業優先| 兩岸",
+   "region": "china",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "907f3d1de8d5d68e"
   },
   {
    "source_id": "investing_econ",
@@ -556,7 +591,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "한국일보",
    "title_en": "A freeze was announced, but interest rates were raised... Kim Jin-il, member of the Bank of Korea's Monetary Policy Committee: \"Dot plots are a double-edged sword\"",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ReE16ZG5nbjhaMDJoeWRMSTBURWU1cnRrR1IwY2FyUU9IZnNqbnY2Zzk3Ylg4aHBla0RRS0ZldDRqYUJjUV9xVUo5d2doLVhiLWlJNzVRWGQ4MkpKQ1B0SlVTNlZmVERaaXdoRlNB0gFzQVVfeXFMTlM5UVJlOE9nQ1RCVkV5bWRMLUc2Y0d1Z296Z3lDY25fZ0IyMXBkWWFldWZOZFI1UE1xa0p2MWwzUEc2TGJCWkR5ZFlzTllMQ1JyaGIyTTg1T3VSeXdjdE1ESWVHM2otSzVIUnF3WXRULTd6QQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOVFSZThPZ0NUQlZFeW1kTC1HNmNHdWdvemd5Q2NuX2dCMjFwZFlhZXVmTmRSNVBNcWtKdjFsM1BHNkxiQlpEeWRZc05ZTENScmhiMk04NU91Unl3Y3RNREllRzNqLUs1SFJxd1l0VC03ekHSAXNBVV95cUxOUzlRUmU4T2dDVEJWRXltZEwtRzZjR3Vnb3pneUNjbl9nQjIxcGRZYWV1Zk5kUjVQTXFrSnYxbDNQRzZMYkJaRHlkWXNOWUxDUnJoYjJNODVPdVJ5d2N0TURJZUczai1LNUhScXdZdFQtN3pB?oc=5",
    "published_utc": "2026-12-07T06:20:00+00:00",
    "title_original": "동결 예고했지만 금리 인상…김진일 한은 금통위원 \"점도표는 양날의 검\"",
    "region": "korea",
@@ -568,7 +603,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "83043d3d20208bec"
+   "id": "bf134e4fb28c15b2"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51852,40 +51887,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e140460d2d4e5aee"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Dollar scales 2025 peak on hawkish Fed bets; yen nears 160-level By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnoyeFVLZ2NoRWpRS05rVUQ3a0VfUUNnRWk4eXZtUWJCbmZiZ1Q5QllneGFWc3o1YzBQdkdaSEVBWVcxZkpZS1FjNE5ZYVNseWhKSjVmNEUwWmNKRTYtd2NRSDU2TGxBVzdteFQ5V29JZ3NoalcxOHJEREZnYV9DaGd2VC1Pc3JSdlNSSWtBVHVJeXp5RlNBVDdWa1FiMnE3LTBqdmdvX2MyamN6QUE?oc=5",
-   "published_utc": "2026-11-12T15:16:57+00:00",
-   "title_original": "Dollar scales 2025 peak on hawkish Fed bets; yen nears 160-level By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d4ebb3f089aaa807"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com Nigeria",
-   "title_en": "Dollar scales 2025 peak on hawkish Fed bets; yen nears 160-level",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckhvak5xNkpkRGZKM1VKQW5iRVI4UnluS29zcmxkcXVFeDBDa01wdzhBbzJwMGVzNlpoRDY3OEhWNUJSUnRDNjZaakNfX0YzcURIeHpvSWZwYVBhY1JNQ09HWlNZU2paaXJlaENrNkZvTVZXd01LMDNUUXdwRFZSTWhtUGJGdHhlN18wS2R4OEcwU28wNVNNYmhkZ3FURmhEVWx2alk1eldfdUdJNXc?oc=5",
-   "published_utc": "2026-11-12T15:16:52+00:00",
-   "title_original": "Dollar scales 2025 peak on hawkish Fed bets; yen nears 160-level",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f300f6835f6e9dd"
   },
   {
    "source_id": "manual_ia",
