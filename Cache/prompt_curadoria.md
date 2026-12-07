@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T07:52:43.292030+00:00
+Última coleta: 2026-12-07T08:02:41.190660+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          933
+  🇯🇵 Japão          932
   🇨🇳 China          925
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  829
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
@@ -49,6 +49,7 @@ Total: 3000 manchetes
   - [korea] Bitek System Wins $3 Million Export Tower at South Korea's Trade Day
   - [japan] Finance Minister Katayama: Support money “Up to 280,000 yen per year will be considered for eligible household
   - [japan] Deputy Governor Uchida attends Gunma Prefecture Financial and Economic Meeting on January 12th = Bank of Japan
+  - [korea] S. Korea's economy projected to grow 3.9 pct in 2027, but non-chip growth at 1.6 pct
   - [japan] Japan’s Kansai Spot Electricity Prices Fall 43% as Warm Weather Persists
   - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
   - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Search results for "Bank of Japan raises additional interest rates on mortgages"
   - [korea] 2027 Sports Fund Project Budget Hits Record 1.7899 Trillion Won
   - [japan] Consumption Activity Index
-  - [china] Weekly Recap: Board changes and CNY 2 billion notes trading
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T07:52:43+00:00",
+      "published_utc": "2026-12-07T08:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
