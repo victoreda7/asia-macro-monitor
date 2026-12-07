@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T14:42:42.865426+00:00
+Última coleta: 2026-12-07T14:52:46.440208+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
-  🇨🇳 China          929
+  🇯🇵 Japão          924
+  🇨🇳 China          931
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  831
 
@@ -19,8 +19,10 @@ Total: 3000 manchetes
 
   - [china] The Chinese Communist Party's fiscal policy for 2027 is "more proactive and effective fiscal policy," with the
   - [china] Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology
+  - [china] Bloomberg: EU plans to introduce tariffs and export controls to reduce dependence on China | International
   - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
   - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
+  - [china] Yuan bonds edge ahead of euro market to become second largest in world
   - [china] Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says
   - [japan] 685A Share Price & One Yen Corporate Bond ETF Live Chart
   - [japan] Yakiniku, etc. “Shift to domestic production” due to weak yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [Topics on Yahoo! Comments] "Relationship between Bank of Japan interest rate hikes and active fiscal policy" 
   - [china] Market analysts react to China's Politburo statement
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters
-  - [china] GAC to Sell Logistics Subsidiary as Losses Mount
-  - [china] China's central bank adds to gold reserves for 25th consecutive month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T14:42:43+00:00",
+      "published_utc": "2026-12-07T14:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
