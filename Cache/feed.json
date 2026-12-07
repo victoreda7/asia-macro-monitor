@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T06:42:42.663283+00:00",
- "collected_at_utc": "2026-12-07T06:42:42.663283+00:00",
+ "generated_at_utc": "2026-12-07T06:52:51.975551+00:00",
+ "collected_at_utc": "2026-12-07T06:52:51.975551+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 935,
+  "japan": 934,
   "china": 925,
   "taiwan": 314,
-  "korea": 826
+  "korea": 827
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 39.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T06:37:46+00:00"
+   "newest": "2026-12-07T06:42:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T06:18:27+00:00"
+   "newest": "2026-12-07T06:42:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T05:42:51+00:00"
+   "newest": "2026-12-07T06:37:46+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T06:35:20+00:00"
+   "newest": "2026-12-07T06:51:27+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T05:22:19+00:00"
+   "newest": "2026-12-07T05:45:58+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T05:11:13+00:00"
+   "newest": "2026-12-07T05:45:58+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T06:41:59+00:00"
+   "newest": "2026-12-07T06:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:26:00+00:00"
+   "newest": "2026-12-07T06:35:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -346,10 +346,44 @@
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data",
+   "url": "https://www.tradingview.com/news/seekingalpha:98b967ce3094b:0-asian-stocks-mostly-lower-as-ai-jitters-linger-eyes-on-china-trade-and-inflation-data/",
+   "published_utc": "2026-12-07T06:45:19+00:00",
+   "title_original": "Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7fafdfacedd2036f"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "Reuters",
+   "title_en": "Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46J057:0-samsung-electronics-nothing-decided-on-acquisition-of-u-s-data-centre-cooling-system/",
+   "published_utc": "2026-12-07T06:43:07+00:00",
+   "title_original": "Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d210ec0e3cbe12cc"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I06P:0-japan-us-will-coordinate-closely-on-recent-yen-falls-pm-takaichi-says/",
-   "published_utc": "2026-12-07T06:36:48+00:00",
+   "url": "https://www.investing.com/news/economy-news/japan-us-will-coordinate-closely-on-recent-yen-falls-pm-takaichi-says-5070007",
+   "published_utc": "2026-12-07T06:42:23+00:00",
    "title_original": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says",
    "region": "japan",
    "topics": [
@@ -357,9 +391,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "0fc51529aebb76ba"
+   "id": "ba72927dffd80d5e"
   },
   {
    "source_id": "tradingview_live",
@@ -3489,8 +3523,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -3504,7 +3538,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -13547,6 +13581,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "매일일보",
+   "title_en": "Lee, on raising the base interest rate... “We are seeking measures to minimize the impact of high interest rates.”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BTFZaWlZPdHQ5TjYtX1hTaktXWmEtblRiSVd5b1diRGJJd25QaUU5NjlKSTBoYkpyWWhnbmtuWi1vMXgxWFBob0JfUWxrN29yZEhuNnFZNlZuNWRxNlpOd01wdGE?oc=5",
+   "published_utc": "2026-12-01T01:57:08+00:00",
+   "title_original": "李, 기준금리 인상에…\"고금리 파장 최소화할 대책 강구\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5fe1cdb203b6dd62"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "주간시사매거진",
    "title_en": "Lee Jae-myung, “The negative impact on domestic demand must be minimized” in response to the Bank of Korea’s base interest rate hike.",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSWRFODZqOTdmaXMxOFRwbWlBRU9uWGZGN2ozdFFLVW1UTUdhR2M5OE56b0VUNDlKRU5hUWJLVUhPV0dxbmlGa0VSMnRzV3cyNk1CdV95WFRsdlJLai14UDJUU2RyWnVzX0YtTWh3?oc=5",
@@ -14185,23 +14236,6 @@
    "live_wire": true,
    "manual": false,
    "id": "497da4fad9107771"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "머니투데이",
-   "title_en": "Woori Bank increases major deposit and savings interest rates by up to 0.25%p",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xWGt4Q2FheTJpUlZYbGVpTVdhVEVSNHYybGpNamNGa0RwN29CZDljTGVXbHotQ2tiWVh1dFNIOHpXeEhhV2F4dUtabkItdjNtWktnNkVycGpTYnFRYXBHeHJua2U5NlJjOU130gFwQVVfeXFMTklEelZ2NkZ5c01yVHhheUlTR3FJZ0NycGhuMlkteXVHX2cyNmMzYml4NDNoRXpkUnNPTXJWNTFTU3YxaC1nZnprc21aczRXUmZhbnNSVGl6VFBERDV3NzNkaGdqTWotSzVtdWMyVmpBZQ?oc=5",
-   "published_utc": "2026-12-01T00:07:58+00:00",
-   "title_original": "우리은행, 주요 예·적금 금리 최대 0.25%p 인상",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "03f4dddc2d77ef43"
   },
   {
    "source_id": "investing_econ",
@@ -51850,42 +51884,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4d86ec54ed628897"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Udon chain announces price cuts in anticipation of food consumption tax cut",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261112de75068",
-   "published_utc": "2026-11-12T13:49:00+00:00",
-   "title_original": "食料品の消費税減税見据え うどんチェーンが値下げ発表",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "710070dab2290a11"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Carney to Raise Chinese Auto Manufacturing in Talks With Xi",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPck4zUDR4Z3dGR1pDUkF5U0JrLTBYbGZuY3YxNHNwRm5CamZaS3BvY0N3US0yNWZ5UUtDbmk5NmUwbnMza1IxRGlJVXQ3dUx5NnNvR0p3emFManA5N3BYcHI3dnlOcVdYWnRHZVU5VTRLdXBoNmJGTENXXzVNdTNDN1ZfbkVVRTREdXNWQWtPbHI5cy0ta1QyX09PRHJnRjU5MlFoZ2ZVR0loM19ZTTB0NFpkUVlFQQ?oc=5",
-   "published_utc": "2026-11-12T13:22:27+00:00",
-   "title_original": "Carney to Raise Chinese Auto Manufacturing in Talks With Xi",
-   "region": "china",
-   "topics": [
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "62cd17217fdc0b57"
   },
   {
    "source_id": "manual_ia",

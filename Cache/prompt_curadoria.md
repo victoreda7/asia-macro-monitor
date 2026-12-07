@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T06:42:42.663283+00:00
+Última coleta: 2026-12-07T06:52:51.975551+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          935
+  🇯🇵 Japão          934
   🇨🇳 China          925
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  826
+  🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [china] Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data
+  - [korea] Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System
   - [japan] Japan, US will coordinate closely on recent yen falls, PM Takaichi says
   - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
   - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
   - [taiwan] Taiwan stocks crash 5% as Nvidia reviews chip shipments
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
-  - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
-  - [korea] Nomura Cuts Samsung, SK Hynix Targets to 590,000 Won and 3.8 Million Won
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T06:42:42+00:00",
+      "published_utc": "2026-12-07T06:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
