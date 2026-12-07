@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T07:32:43.643258+00:00
+Última coleta: 2026-12-07T07:42:44.355267+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
-  🇨🇳 China          927
+  🇨🇳 China          926
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  828
+  🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
+  - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
@@ -27,6 +29,7 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System
   - [japan] Japan, US will coordinate closely on recent yen falls, PM Takaichi says
   - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
+  - [china] Breaking | Politburo vows to secure jobs, stabilise the economy amid domestic, global uncertainty
   - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
   - [china] China Vows to Arrest Investment Decline, Boost Consumption in 2027
   - [china] China to Prioritize Domestic Demand and Employment in 2027, Politburo Says
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Consumption Activity Index
   - [china] Weekly Recap: Board changes and CNY 2 billion notes trading
   - [taiwan] Jen-Hsun Huang’s key turning point? U.S. Attorney General: No evidence of criminal involvement | Chip smugglin
-  - [taiwan] Aveva targets semiconductor chemicals and decarbonization with simulation software
-  - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
-  - [korea] South Korea's FY2027 budget hits record high of 825 trillion won (approximately 101 trillion yen) due to semic
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T07:32:43+00:00",
+      "published_utc": "2026-12-07T07:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
