@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T08:52:46.721593+00:00",
- "collected_at_utc": "2026-12-07T08:52:46.721593+00:00",
+ "generated_at_utc": "2026-12-07T09:03:51.672373+00:00",
+ "collected_at_utc": "2026-12-07T09:03:51.672373+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 931,
-  "china": 928,
-  "taiwan": 313,
-  "korea": 828
+  "japan": 929,
+  "china": 927,
+  "taiwan": 314,
+  "korea": 830
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 96.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:48:00+00:00"
+   "newest": "2026-12-07T08:13:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:09:10+00:00"
+   "newest": "2026-12-07T08:31:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T08:39:30+00:00"
+   "newest": "2026-12-07T08:52:26+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T17:36:03+09:00"
+   "newest": "2026-12-07T17:58:10+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T17:45:57+09:00"
+   "newest": "2026-12-07T17:55:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T08:41:55+00:00"
+   "newest": "2026-12-07T09:02:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:55:17+00:00"
+   "newest": "2026-12-07T08:19:55+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:35:00+00:00"
+   "newest": "2026-12-07T08:54:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:37:02+00:00"
+   "newest": "2026-12-07T08:02:20+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,59 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CoinMarketCal",
+   "title_en": "Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026",
+   "url": "https://www.tradingview.com/news/coinmarketcal:d65777628094b:0-starknet-upbit-opens-strk-krw-spot-trading-by-07-dec-2026/",
+   "published_utc": "2026-12-07T09:00:18+00:00",
+   "title_original": "Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d0d9e6525d720ab1"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
+   "published_utc": "2026-12-07T08:55:58+00:00",
+   "title_original": "消費税減税法案 9日の質疑で合意 参院 自民・立民 国対委員長",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8687651e325c0864"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth rate next year is expected to challenge 7%",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtX2NfV2J5Q1RvRUhnb2lMci00SUpUcFVaRTYtZ3dQX2x3Y1I1RE5ZOUtqbDJOdnROVi11c09xOGltSVdVSm9mQ3lwQ2p5UlRhNDM1ZnNSdXNJMGU1SHc?oc=5",
+   "published_utc": "2026-12-07T08:54:00+00:00",
+   "title_original": "國泰世華銀：台灣年底具升息條件 明年經濟成長率有望挑戰7%",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "039115e1573b92cc"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -429,6 +482,25 @@
    "live_wire": false,
    "manual": false,
    "id": "fcf7672bb728a2cc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Topics on Yahoo! Comments] \"Relationship between Bank of Japan interest rate hikes and active fiscal policy\" and \"Impact of interest rate hikes on fiscal management\" - Attention is focused on the adjustment of monetary policy and fiscal policy",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlcnd3YmlSOFZjMzlPS1l6Z2hEZlNuMVctVzBwNmE4cHhRSHlMd0diVmd5LUlMSXVYQ3JZNWZrcXlOOTBNMm9rQXU3X0Q0cTF6NUprbTZUakFuTURYYVFkejVibTIxejE4TlozZHZWckI0ZmlTTzRrV1lUdVBrX28?oc=5",
+   "published_utc": "2026-12-07T08:19:55+00:00",
+   "title_original": "【ヤフコメで話題】「日銀利上げと積極財政の関係」「利上げが財政運営に与える影響」 - 金融政策と財政政策の調整に注目集まる",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9312cd9b649ceca6"
   },
   {
    "source_id": "tradingview_live",
@@ -669,6 +741,25 @@
    "live_wire": false,
    "manual": false,
    "id": "69a134cba97e764c"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "세계일보",
+   "title_en": "Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime mortgages… We prefer high interest rates.”",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JVjBVSnhON3I1TjV0OFRtYzdxRTM1V2FUczR5UHNkN0NzNXhDU29SMVNwN1NlNi1IQ1ZMZmYxV2lvemJqWVQ0NkEzeGJwVXZYSjEzd2t6TDjSAVRBVV95cUxOQWp2cmMtUFpEYkVHTWRlSlJTSkdwY1BjU0dxc09PalJhTVZHMHN1aElGaDF0XzhQZGxJVm15SEZYUG9fVjVJSERpeXM5NkJRMkNBWWU?oc=5",
+   "published_utc": "2026-12-07T07:20:42+00:00",
+   "title_original": "김진일 한은 금통위원 “서브프라임 모기지 실수 반복 안 돼…고금리 선호”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "742106c8dc119f37"
   },
   {
    "source_id": "tradingview_live",
@@ -1755,23 +1846,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8934655ee3ff6f2f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON",
-   "url": "https://www.tradingview.com/news/dpa_afx:994aa905c8e0d:0-china-pboc-conducts-cny340-5-bln-via-o-n-reverse-repo-mon/",
-   "published_utc": "2026-12-07T01:40:39+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "21e0b279b53bf4f2"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3666,7 +3740,7 @@
    "id": "6aea10e8cfb88d61"
   },
   {
-   "source_id": "gn_kr_reuters",
+   "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "SK Hynix drops plans for $45 billion chip factory in New York",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
@@ -3680,7 +3754,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "6589e5fdad98a277"
+   "id": "c9db215b4b117158"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3921,8 +3995,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -3936,7 +4010,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -5975,6 +6049,24 @@
    "id": "bc6d8cbcf95120d3"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
+   "published_utc": "2026-12-03T20:48:45+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d48044ef05bc7481"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
    "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
@@ -6890,24 +6982,6 @@
    "live_wire": false,
    "manual": false,
    "id": "689996f145aaa9c7"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
-   "published_utc": "2026-12-03T10:16:50+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "29f33c80399af1e5"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51819,74 +51893,6 @@
    "live_wire": false,
    "manual": false,
    "id": "110a2543e6262e9e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "The Yen Is Becoming Too Hard for Some Investors to Trade",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0R4Y3M3MFFkZHVHS1E0ZTRqT2psWDJoTHpQQnlzeGY0WUVnM1BSLVk3SGRpNjNTZUtlVEdaM1JISll6NElFTmIzN3B5SU93M2Uyb3A2MVU5eUtiTTZ6dnlaQjYyXzMxNWpPMEk2U2J0UzE5bFY0Q1dGNVJLTDJXMWZOQ0NvQnM3eG11dXZTMHdORDl2VkFWeEp3LUdFNVFDVkxpbHRRVHRuX1k?oc=5",
-   "published_utc": "2026-11-12T22:24:57+00:00",
-   "title_original": "The Yen Is Becoming Too Hard for Some Investors to Trade",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "510979f1934f8914"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 366.43, Implies 32% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:b3665054f9b2a:0-nissan-motor-co-ltd-stock-12-month-price-target-cut-to-jpy-366-43-implies-32-upside/",
-   "published_utc": "2026-11-12T22:20:00+00:00",
-   "title_original": "Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 366.43, Implies 32% Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ba5323ac7a89f519"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "US Treasury bought yen in July; Fed made no solo FX interventions in Q3",
-   "url": "https://www.investing.com/news/economy-news/us-treasury-bought-yen-in-july-fed-made-no-solo-fx-interventions-in-q3-5023447",
-   "published_utc": "2026-11-12T22:12:23+00:00",
-   "title_original": "US Treasury bought yen in July; Fed made no solo FX interventions in Q3",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "07eaf6528d66b44b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Deputy Governor Himino attends a special committee meeting of the House of Councilors at 1:26 p.m. (Source)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fX2lqY25aZDNqTnBEUm04Vm4wM21NeFdzXy1UUVlDQ2hTT19TT1poOEpacWEtNXRTWDNuS2tpdEZiSXdIVTBlNkgzazdUaVRLUVUtY0hJRGtmeXBOZjJxcU9MY3hVank4aTEzWng0NzE5ckpHRmh2MUtnUnpqcFU?oc=5",
-   "published_utc": "2026-11-12T22:09:44+00:00",
-   "title_original": "氷見野日銀副総裁、午後1時26分から参院特別委に出席＝関係筋（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "97ad3be1de21d8c4"
   },
   {
    "source_id": "manual_ia",

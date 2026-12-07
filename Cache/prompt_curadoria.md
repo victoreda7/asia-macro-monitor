@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T08:52:46.721593+00:00
+Última coleta: 2026-12-07T09:03:51.672373+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          931
-  🇨🇳 China          928
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  828
+  🇯🇵 Japão          929
+  🇨🇳 China          927
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
+  - [japan] Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal
+  - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
   - [korea] Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%
+  - [japan] [Topics on Yahoo! Comments] "Relationship between Bank of Japan interest rate hikes and active fiscal policy" 
   - [china] Market analysts react to China's Politburo statement
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters
   - [china] GAC to Sell Logistics Subsidiary as Losses Mount
@@ -36,6 +40,7 @@ Total: 3000 manchetes
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
   - [japan] The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (
   - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
+  - [korea] Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
   - [china] Table: King Yuan Electronics Nov Rev NT$4.47B Vs NT$3.29B
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China to Prioritize Domestic Demand and Employment in 2027, Politburo Says
   - [china] China Pledges More Proactive Fiscal Policy, Moderately Loose Monetary Stance for 2027
   - [china] China to Maintain Policy Support and Boost Domestic Demand in 2027, Politburo Says
-  - [korea] A freeze was announced, but interest rates were raised... Kim Jin-il, member of the Bank of Korea's Monetary P
-  - [korea] Korea’s trade minister plans US visit to defend 15% tariff deal
-  - [korea] DSRV’s Blockchain Technology Exports Top $1 Million; Wins ‘Export Tower’ Award
-  - [japan] Japan, US will coordinate closely on currency moves, PM Takaichi says
-  - [korea] [Economy Focus] Bank of Korea Monetary Policy Committee member: “As uncertainty grows, the dot plot” for forec
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T08:52:46+00:00",
+      "published_utc": "2026-12-07T09:03:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
