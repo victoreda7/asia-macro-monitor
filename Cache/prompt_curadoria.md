@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T08:02:41.190660+00:00
+Última coleta: 2026-12-07T08:13:02.045216+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          932
+  🇯🇵 Japão          931
   🇨🇳 China          925
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  830
+  🇰🇷 Coreia do Sul  831
 
 ## O que já está no feed (não repita)
 
+  - [china] China's central bank adds to gold reserves for 25th consecutive month
+  - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
+  - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
   - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
+  - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Kansai Spot Electricity Prices Fall 43% as Warm Weather Persists
   - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
   - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
-  - [korea] “There will be no year for interest rate cuts?”···Next year’s calculations have become more complicated for bo
-  - [japan] Search results for "Bank of Japan raises additional interest rates on mortgages"
-  - [korea] 2027 Sports Fund Project Budget Hits Record 1.7899 Trillion Won
-  - [japan] Consumption Activity Index
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T08:02:41+00:00",
+      "published_utc": "2026-12-07T08:13:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
