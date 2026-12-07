@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T07:03:32.624866+00:00
+Última coleta: 2026-12-07T07:12:43.648954+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          934
-  🇨🇳 China          925
-  🇹🇼 Taiwan         314
+  🇨🇳 China          927
+  🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
   - [china] Table: King Yuan Electronics Nov Rev NT$4.47B Vs NT$3.29B
+  - [china] China’s exports seen extending solid momentum in November: Reuters poll
   - [china] Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data
   - [korea] Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System
   - [japan] Japan, US will coordinate closely on recent yen falls, PM Takaichi says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
   - [japan] How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we 
   - [korea] Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…
-  - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
-  - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T07:03:32+00:00",
+      "published_utc": "2026-12-07T07:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
