@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T00:34:05.713630+00:00
+Última coleta: 2026-12-07T00:42:41.642277+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          956
-  🇨🇳 China          920
-  🇹🇼 Taiwan         316
+  🇨🇳 China          921
+  🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  808
 
 ## O que já está no feed (não repita)
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
   - [japan] Bank of Japan's Transactions with the Government (Nov.)
   - [japan] Market Operations by the Bank of Japan (Nov.)
+  - [china] Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk
   - [japan] The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 w
   - [china] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says
   - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Plans Third Rate Hike of Year, Raising Policy Rate to 1.5%
   - [korea] Bank of Korea raises three times... Borrower's interest is estimated to increase by 490,000 won per year
   - [korea] Bank of Korea raises base interest rate 3 times… Borrower's interest increases by 490,000 won per year
-  - [japan] BOJ has told Japan government it plans to raise rate to 1.5% this month, Kyodo reports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T00:34:05+00:00",
+      "published_utc": "2026-12-07T00:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
