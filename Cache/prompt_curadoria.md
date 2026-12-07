@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T13:33:49.660071+00:00
+Última coleta: 2026-12-07T13:42:42.828323+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
@@ -21,7 +21,6 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
   - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
   - [japan] 685A Share Price & One Yen Corporate Bond ETF Live Chart
-  - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
   - [japan] Yakiniku, etc. “Shift to domestic production” due to weak yen
   - [japan] [October retail prices] A sandwich eaten out costs 898 yen in the wards of Tokyo, 113 yen higher than a year a
   - [taiwan] TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism
@@ -38,6 +37,7 @@ Total: 3000 manchetes
   - [korea] Pension insurance published interest rate lower than base interest rate
   - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
   - [japan] Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal
+  - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
   - [china] EU to Launch Tariff, Export Curb Plan to Break China Dependence
   - [china] China will accelerate the transformation of its economic structure and move toward aggressive fiscal policy ne
   - [china] China’s PBOC Adds Gold to Reserves in November as Prices Slump
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T13:33:49+00:00",
+      "published_utc": "2026-12-07T13:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
