@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T02:22:41.284326+00:00",
- "collected_at_utc": "2026-12-07T02:22:41.284326+00:00",
+ "generated_at_utc": "2026-12-07T02:33:00.569356+00:00",
+ "collected_at_utc": "2026-12-07T02:33:00.569356+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 949,
+  "japan": 948,
   "china": 920,
-  "taiwan": 316,
+  "taiwan": 317,
   "korea": 815
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 40.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T02:12:25+00:00"
+   "newest": "2026-12-07T02:12:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T02:18:06+00:00"
+   "newest": "2026-12-07T02:26:32+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:38:57+00:00"
+   "newest": "2026-12-07T01:46:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T02:20:00+00:00"
+   "newest": "2026-12-07T02:31:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T00:33:23+00:00"
+   "newest": "2026-12-07T02:15:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
+   "url": "https://www.tradingview.com/news/seekingalpha:e436caa33094b:0-taiwan-shares-slide-as-nvidia-shipment-review-deepens-ai-concerns/",
+   "published_utc": "2026-12-07T02:25:49+00:00",
+   "title_original": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a22354841a2e666a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -428,6 +445,24 @@
    "live_wire": true,
    "manual": false,
    "id": "1aa40dc07a5258b1"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company News",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEOHdsNWc5LWRoZzBING93M01zank2YkVtYU9FOEQ2Ujk0WUdPbTlHYVF1VlhSRG9pLU5XV0FnczFBRjFPUzl0emRHUGdSdGFmSzQ2Z1hwdjFpQk1JYk02SXlUSWk?oc=5",
+   "published_utc": "2026-12-07T01:46:00+00:00",
+   "title_original": "央行12月7日开展3405亿元人民币隔夜逆回购操作_公司新闻",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dcbcf96e2e9521a5"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51833,40 +51868,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a078131baa013f6d"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China chip stocks rally as U.S. weighs curbs on remote AI access",
-   "url": "https://www.investing.com/news/stock-market-news/china-chip-stocks-rally-as-us-weighs-curbs-on-remote-ai-access-5020425",
-   "published_utc": "2026-11-12T06:08:31+00:00",
-   "title_original": "China chip stocks rally as U.S. weighs curbs on remote AI access",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "00cab108d1c595c6"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Beer sales increase by 20% in October thanks to tax cut",
-   "url": "https://news.yahoo.co.jp/pickup/6602303?source=rss",
-   "published_utc": "2026-11-12T05:47:59+00:00",
-   "title_original": "ビール10月販売2割増 減税追い風",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5b59866f2e623dab"
   },
   {
    "source_id": "manual_ia",
