@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T05:22:43.108303+00:00
+Última coleta: 2026-12-07T05:32:42.946068+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          941
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
   - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
   - [japan] Consumption Activity Index
+  - [china] Weekly Recap: Board changes and CNY 2 billion notes trading
   - [taiwan] Jen-Hsun Huang’s key turning point? U.S. Attorney General: No evidence of criminal involvement | Chip smugglin
   - [taiwan] Aveva targets semiconductor chemicals and decarbonization with simulation software
   - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
   - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
   - [taiwan] Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones
-  - [taiwan] Compal and ASUS deny report that Nvidia halted their AI server shipments
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T05:22:43+00:00",
+      "published_utc": "2026-12-07T05:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
