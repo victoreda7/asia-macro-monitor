@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T02:12:49.569293+00:00",
- "collected_at_utc": "2026-12-07T02:12:49.569293+00:00",
+ "generated_at_utc": "2026-12-07T02:22:41.284326+00:00",
+ "collected_at_utc": "2026-12-07T02:22:41.284326+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 950,
-  "china": 921,
+  "japan": 949,
+  "china": 920,
   "taiwan": 316,
-  "korea": 813
+  "korea": 815
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:00:00+00:00"
+   "newest": "2026-12-07T01:31:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-07T02:00:38+00:00"
+   "newest": "2026-12-07T02:12:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T01:59:14+00:00"
+   "newest": "2026-12-07T02:18:06+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:31:20+00:00"
+   "newest": "2026-12-07T02:09:50+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:03:43+00:00"
+   "newest": "2026-12-07T02:09:50+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T02:11:00+00:00"
+   "newest": "2026-12-07T02:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:00:06+00:00"
+   "newest": "2026-12-07T02:05:14+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korean won outperforms Asian currencies",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I01Y:0-south-korean-won-outperforms-asian-currencies/",
+   "published_utc": "2026-12-07T02:18:21+00:00",
+   "title_original": "South Korean won outperforms Asian currencies",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "448aaec00e74d4e5"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Cosmax chairman earns top industry medal, hits $300m in exports",
+   "url": "https://www.koreaherald.com/article/10961130",
+   "published_utc": "2026-12-07T02:18:06+00:00",
+   "title_original": "Cosmax chairman earns top industry medal, hits $300m in exports",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01e5a4742747a942"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -497,6 +531,24 @@
    "live_wire": true,
    "manual": false,
    "id": "d92aefc23cd93a27"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+   "published_utc": "2026-12-07T01:31:00+00:00",
+   "title_original": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "99f29e11735552ce"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51815,59 +51867,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5b59866f2e623dab"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Has China’s latest easing cycle run its course? PBOC report hints at a pause",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTdTY2dkSWtKcGpaZkl1ZW05eUNNSjk2UmZEMlNNSzRGTFBXZV9pbkhCTDF6OFgzTUlwdjByUThBcUIxcFhCMG1pMi1mb0NoYUloZWlkVDdvNHdCdVdSdVFWWnhtUmM1clpQVG1YSkNacVUteDZCSUZCX1JJMktMRlpGQ0J2Y0J3UXlGMUNLWEtfd3JBYWI2cEhCaWhCdlpfeVRySHRaUWxMemcwdUpBZ05hd0tibU9qem9Ta0RaSzUzeEJoZWlnQdIByAFBVV95cUxOWExxcWRLMGdIYlNBWUFHMnZUMURkVmo4cHlRdzVqTWw4MHgtUi0zVS1IdjV3SzNvMXl4c2xYQnd3VlV1b1RHMjdkX1RhY0hPdDhMNV94bXc1NDJLVDIzRGV0WnVhMlVlSlFRUS1PcVM5bDZWM1VaMGRoZi0xTFhDdElCanRiUHRPTmZOaFM1N2lIbU9uUjhGWm9SUk9RcFRHcUE5emt0eXRNZFlNR1lJNFdGNk1ldkdjMnBjWlQtX2ZnaURTSlRHSA?oc=5",
-   "published_utc": "2026-11-12T05:04:45+00:00",
-   "title_original": "Has China’s latest easing cycle run its course? PBOC report hints at a pause",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd3f6644a105d5d1"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社好生活",
-   "title_en": "Ministry of Economic Affairs assists industrial upgrading, AI demand drives exports | Financial Management",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3cnZJVUtnU3pwNjRoS3BHLWV4dm83TEhmWDNOTk1RVkdzeklNVjFFNzRoX3RSemdxOENneERON04tNnVGWk03MzRwWEhnTWtWOHhTc2sxamt1QVlBWjRjVWYyNkc?oc=5",
-   "published_utc": "2026-11-12T05:00:00+00:00",
-   "title_original": "經濟部助攻產業升級AI需求帶動出口| 金融理財",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "14f98fa0d5d9deb9"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Macroscope: Corporate prices accelerate in October, Bank of Japan assesses future direction of AI investment, also focusing on impact on economy (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMHNZeEQ4S0pMYUgzeEJyby1Rc2l5MEREaEhLREdIT1YzeU9FX3FYRkRLNlJSU0l1ZkI4N0FkQWZKOUlvNW9zYmh3ZVNzNk83Nk1ENzcwMlVGMkpFWHVRM1dDZ2RnaV9Sakt0b0NzdVdQTndxTFkwczdQT0NuejQ?oc=5",
-   "published_utc": "2026-11-12T04:52:57+00:00",
-   "title_original": "マクロスコープ：企業物価10月加速、日銀はＡＩ投資先行き見極め 景気への波及も焦点（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f984ee632c3e241b"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T02:12:49.569293+00:00
+Última coleta: 2026-12-07T02:22:41.284326+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          950
-  🇨🇳 China          921
+  🇯🇵 Japão          949
+  🇨🇳 China          920
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  813
+  🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean won outperforms Asian currencies
+  - [korea] Cosmax chairman earns top industry medal, hits $300m in exports
   - [korea] Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics
   - [korea] KT&G wins $900m export award on record overseas cigarette sales
   - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
@@ -26,6 +28,7 @@ Total: 3000 manchetes
   - [korea] Battery manufacturer LG Energy Solution suspends operations at its factories worldwide due to cyber attack
   - [japan] Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050
+  - [taiwan] Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today
   - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
   - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ set for 3rd rate hike this year, to 1.5%: sources
   - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
   - [japan] Pentagon told Japan defense spending plan insufficient in Nov.: sources
-  - [korea] K-beauty M&A stays hot even years into export boom
-  - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
-  - [china] China Regulator Presses Shareholders at 37 Listed Firms to Return 19.6 Billion Yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T02:12:49+00:00",
+      "published_utc": "2026-12-07T02:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
