@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T10:23:42.933677+00:00",
- "collected_at_utc": "2026-12-07T10:23:42.933677+00:00",
+ "generated_at_utc": "2026-12-07T10:32:55.015805+00:00",
+ "collected_at_utc": "2026-12-07T10:32:55.015805+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 927,
-  "china": 928,
+  "china": 927,
   "taiwan": 315,
-  "korea": 830
+  "korea": 831
  },
- "elapsed_s": 85.2,
+ "elapsed_s": 42.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:13:00+00:00"
+   "newest": "2026-12-07T08:48:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T10:06:25+00:00"
+   "newest": "2026-12-07T10:26:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T10:01:02+00:00"
+   "newest": "2026-12-07T10:18:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-04T09:00:00+09:00"
+   "newest": "2026-12-07T16:30:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T09:24:20+00:00"
+   "newest": "2026-12-07T10:06:22+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:12:55+00:00"
+   "newest": "2026-12-07T10:06:22+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:48:40+00:00"
+   "newest": "2026-12-07T10:00:33+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares",
+   "url": "https://www.investing.com/news/stock-market-news/bernstein-cuts-price-targets-on-samsung-sk-hynix-and-cxmt-shares-93CH-5070303",
+   "published_utc": "2026-12-07T10:21:18+00:00",
+   "title_original": "Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "119823488192bc2d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -519,8 +536,8 @@
    "id": "d0d9e6525d720ab1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -534,7 +551,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -556,7 +573,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
    "published_utc": "2026-12-07T08:49:07+00:00",
@@ -591,7 +608,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China’s PBOC Adds Gold to Reserves in November as Prices Slump",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYm1sU3lYcXBrOXNIRUZoeHh2TTZpY2dIekZWVmxHcHJtT0Y0VkFxR0tFVkJDckQxbklqbWFidVZPYm9pTmVtTk5NY1RkMDBxOW96S3Z6dldKR1VHTlhsZFVBY0NiME9Mcmp2RjZpRVNDRVhBX0RXcE13akt1eEt6Ty1lVldzSzdESE9yRFRoSi1Zc2laelBqd1pqUGdsWkNlbEdIck5fWm9DZXpvNFdFeFRhRQ?oc=5",
    "published_utc": "2026-12-07T08:40:45+00:00",
@@ -2233,7 +2250,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWGxFSjlBU2NhVkxzZHVrN2pONmZ0a0tWajF6UEVESzRKNlVXRnNQc0pRc3B6YU90NW5XNFJWcXVjUFhILVQxZDBoY1pfZGtZRnVJem1nU2lhVFMxdjBZS2VrcjJvUWRfcFZDempFX2lKcGJTV2o1dXljalhGdk5jcFpMeVJZOENGWk9fQU9KRGlqeml3cXB1RE4tbGt0d1FobmxQQ0x0bGlaUUtLeWNjMEhsczk?oc=5",
    "published_utc": "2026-12-06T23:00:00+00:00",
@@ -4206,8 +4223,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -4221,7 +4238,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51876,24 +51893,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2fe00cd6f1d49918"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36氪",
-   "title_en": "The central bank launched a 300 billion yuan 7-day reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wTkJ4VFpKT0hZNTc1U09nYmFrRnJQcWJsNGZFNVNuZHdVZFNZSVBBVEU4X2JrTkJtVlFfXzF5OWRIT2xfTnJaU3FPSGE0WU5UbmdkaFpwdWViVEFIeHc?oc=5",
-   "published_utc": "2026-11-13T01:40:10+00:00",
-   "title_original": "央行今日开展3000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1849d4c26f11d2b"
   },
   {
    "source_id": "manual_ia",

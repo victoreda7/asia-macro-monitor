@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T10:23:42.933677+00:00
+Última coleta: 2026-12-07T10:32:55.015805+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
-  🇨🇳 China          928
+  🇨🇳 China          927
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  830
+  🇰🇷 Coreia do Sul  831
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares
   - [china] China property shares soar after Politburo pledges support
   - [japan] Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says
   - [taiwan] Taoyuan Metro to upgrade mobile payments; expects rollout by March
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
   - [japan] The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (
   - [korea] Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime
-  - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T10:23:43+00:00",
+      "published_utc": "2026-12-07T10:32:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
