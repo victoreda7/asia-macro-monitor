@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T06:02:56.986300+00:00
+Última coleta: 2026-12-07T06:12:50.931211+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          939
+  🇯🇵 Japão          937
   🇨🇳 China          923
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  820
+  🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
+  - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emph
   - [taiwan] Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
   - [korea] Bitek System Wins $3 Million Export Tower at South Korea's Trade Day
+  - [japan] Finance Minister Katayama: Support money “Up to 280,000 yen per year will be considered for eligible household
   - [japan] Deputy Governor Uchida attends Gunma Prefecture Financial and Economic Meeting on January 12th = Bank of Japan
+  - [japan] Japan’s Kansai Spot Electricity Prices Fall 43% as Warm Weather Persists
   - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
   - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
   - [korea] “There will be no year for interest rate cuts?”···Next year’s calculations have become more complicated for bo
+  - [japan] Search results for "Bank of Japan raises additional interest rates on mortgages"
   - [korea] 2027 Sports Fund Project Budget Hits Record 1.7899 Trillion Won
   - [japan] Consumption Activity Index
   - [china] Weekly Recap: Board changes and CNY 2 billion notes trading
@@ -35,7 +40,6 @@ Total: 3000 manchetes
   - [korea] Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…
   - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
   - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
-  - [japan] Finance Minister Katayama: Support money “Up to ¥280,000 will be considered for eligible households when fully
   - [taiwan] Taiwan stocks crash 5% as Nvidia reviews chip shipments
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
   - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] On December 7, the central bank launched a 340.5 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company Ne
   - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
-  - [china] CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON
-  - [china] Central Bank: On December 7, it launched a 340.5 billion yuan overnight reverse repurchase operation
-  - [korea] Ataque cibernético paralisa fábricas da LG Energy Solution em todo o mundo; outras empresas da LG relatam inva
-  - [japan] Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T06:02:57+00:00",
+      "published_utc": "2026-12-07T06:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
