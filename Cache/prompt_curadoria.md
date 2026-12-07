@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T21:33:31.180923+00:00
+Última coleta: 2026-12-07T21:42:43.721955+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          927
-  🇨🇳 China          932
+  🇯🇵 Japão          928
+  🇨🇳 China          931
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [japan] Financial Services Agency to ease conditions for non-bank funds to enter the money lending industry
   - [taiwan] <Two days left> ``Major flaws'' found in late Nvidia report, ``re-examination'' of Taiwan... Japan is also bei
   - [japan] Will the bursting of the AI ​​investment bubble hit Japan in 2027? A forecast for the future of semiconductor 
   - [china] The reality of Nvidia's efforts to combat ``China smuggling'' of semiconductors... AI equipment worth 130 bill
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] EU to Launch Tariff, Export Curb Plan to Break China Dependence
   - [china] China will accelerate the transformation of its economic structure and move toward aggressive fiscal policy ne
   - [china] China’s PBOC Adds Gold to Reserves in November as Prices Slump
-  - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T21:33:31+00:00",
+      "published_utc": "2026-12-07T21:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
