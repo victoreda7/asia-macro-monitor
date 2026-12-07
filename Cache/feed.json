@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T00:52:41.734605+00:00",
- "collected_at_utc": "2026-12-07T00:52:41.734605+00:00",
+ "generated_at_utc": "2026-12-07T01:03:21.561085+00:00",
+ "collected_at_utc": "2026-12-07T01:03:21.561085+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 956,
+  "japan": 955,
   "china": 921,
-  "taiwan": 315,
+  "taiwan": 316,
   "korea": 808
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 68.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T00:35:09+00:00"
+   "newest": "2026-12-07T00:45:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T09:30:00+09:00"
+   "newest": "2026-12-07T10:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:03:43+00:00"
+   "newest": "2026-12-07T00:09:20+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T00:50:34+00:00"
+   "newest": "2026-12-07T01:02:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -600,6 +600,24 @@
    "live_wire": true,
    "manual": false,
    "id": "26c68bbabb0872db"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Taiwan mulling tighter export controls for chips",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ldjl0dkpLTTRmRDh0dXFnczdVSGdIRjJJWnZvM0xtZnRRUWU1VG5BVmhMeEhrazFqTl90aG84c1FydGFBTkN4eXlZVllZTDBqMEZCOVZtSzA4SERVZ2FqLTViOWptbzl4VmI4Tkh2bk5xcnphQVdJUQ?oc=5",
+   "published_utc": "2026-12-06T16:00:00+00:00",
+   "title_original": "Taiwan mulling tighter export controls for chips",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5b87345c19071cc"
   },
   {
    "source_id": "nikkei_asia",
@@ -2316,8 +2334,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -2331,7 +2349,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -12803,6 +12821,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7f31b18b85b1c2b2"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "팍스경제TV",
+   "title_en": "[Weekend News FULL] The Bank of Korea raised both the base interest rate and the growth rate... 10 cases including \"Continued austerity despite strong growth\"",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LZUtFSVZaSjcta3plZ05abnJ0emhVcnRNX0tZWjFTcVF6Z1VfRno1c1FoMU5rbHNfRklDVWZfNmhxeGdRYjRxUncteWZ3dHdjakxzWXdXZWZBSGlkM0NpOUEtVHlDYnR3?oc=5",
+   "published_utc": "2026-12-01T00:32:50+00:00",
+   "title_original": "[주말뉴스 FULL] 한은, 기준금리·성장률 모두 높였다... \"강한 성장세에 긴축 지속\" 外 10건",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b5fcaea317fb103f"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51835,42 +51871,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1cb6a45453e78dec"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Interest rate hike: ``need to pay close attention to pace''; concerns about negative impact on economy; Bank of Japan member Asada (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GRDROWUlvT1dhb1lYdml4T2tVTnVOaFdvSlk5WXdXQ2padzMzN01hLTZGcGRlcU04Z29NUmdILVp6S2xnT2tmeFphcXViM0ZZNEUzc1c2bXk0WUw3YndKcE8tTHQ0MDdENWRRRTRXRkNxWVAya2haaGViTDl5TmM?oc=5",
-   "published_utc": "2026-11-12T03:05:35+00:00",
-   "title_original": "利上げ、「ペースに十分留意必要」 景気への悪影響懸念 浅田日銀委員（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "166ac5132b58919b"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Chip upcycle, easing oil-related pressures to boost consumption in 2027: KDI",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENFE3TTdlRFRsbTNwTHhnUjFzZHhBUjlPTXpHdVk5ZTMwWkgzam0wMFBiYjJ3Nmk4clFzWlBsT01hU3Z1YnBMY2tfSFBPNDNpTDJFOFFYOU8yQQ?oc=5",
-   "published_utc": "2026-11-12T03:00:17+00:00",
-   "title_original": "Chip upcycle, easing oil-related pressures to boost consumption in 2027: KDI",
-   "region": "korea",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0ef4a5086b7db477"
   },
   {
    "source_id": "manual_ia",

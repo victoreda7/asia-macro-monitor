@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T00:52:41.734605+00:00
+Última coleta: 2026-12-07T01:03:21.561085+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          956
+  🇯🇵 Japão          955
   🇨🇳 China          921
-  🇹🇼 Taiwan         315
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  808
 
 ## O que já está no feed (não repita)
@@ -32,6 +32,7 @@ Total: 3000 manchetes
   - [korea] South Korean Worker’s 10 Million Won Raise Lost to Mortgage and Taxes
   - [china] China's trend inflation turns negative, IMF research shows
   - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
+  - [taiwan] Taiwan mulling tighter export controls for chips
   - [japan] Japan to let drone developers use defense training sites for testing
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters
   - [korea] SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [Original] Bank of Japan to raise interest rate to 1.5% this month, curbing prices three times a year for the 
   - [japan] Bank of Japan Plans Third Rate Hike of Year, Raising Policy Rate to 1.5%
   - [korea] Bank of Korea raises three times... Borrower's interest is estimated to increase by 490,000 won per year
-  - [korea] Bank of Korea raises base interest rate 3 times… Borrower's interest increases by 490,000 won per year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T00:52:41+00:00",
+      "published_utc": "2026-12-07T01:03:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
