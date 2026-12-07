@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T05:42:43.167677+00:00
+Última coleta: 2026-12-07T05:52:50.491427+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
+  🇯🇵 Japão          942
   🇨🇳 China          923
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  819
+  🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [japan] 内田副総裁、1月12日に群馬県金融経済懇談会に出席＝日銀（ロイター）
   - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
   - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
   - [korea] “There will be no year for interest rate cuts?”···Next year’s calculations have become more complicated for bo
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today
   - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
-  - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T05:42:43+00:00",
+      "published_utc": "2026-12-07T05:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
