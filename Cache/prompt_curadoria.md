@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T20:52:44.049282+00:00
+Última coleta: 2026-12-07T21:02:43.860626+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          928
+  🇯🇵 Japão          927
   🇨🇳 China          933
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  828
+  🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [japan] Will the bursting of the AI ​​investment bubble hit Japan in 2027? A forecast for the future of semiconductor 
+  - [china] The reality of Nvidia's efforts to combat ``China smuggling'' of semiconductors... AI equipment worth 130 bill
   - [china] Hong Kong developers make contrarian bet on mainland China property market
   - [japan] Consumption tax reduction bill: National Komeito's support fails, and independents are encouraged
   - [china] Nvidia made secret deal with China to bypass US export controls
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China’s PBOC Adds Gold to Reserves in November as Prices Slump
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
   - [korea] South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors
-  - [korea] Samsung and SK hynix Dollar Inflows Lift South Korean Banks’ Foreign-Exchange Profits
-  - [china] China property stocks rally as Politburo pledges to stabilise market
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T20:52:44+00:00",
+      "published_utc": "2026-12-07T21:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
