@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T07:42:44.355267+00:00
+Última coleta: 2026-12-07T07:52:43.292030+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          932
-  🇨🇳 China          926
+  🇯🇵 Japão          933
+  🇨🇳 China          925
   🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
+  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
   - [china] Table: King Yuan Electronics Nov Rev NT$4.47B Vs NT$3.29B
@@ -39,7 +41,6 @@ Total: 3000 manchetes
   - [korea] Korea’s trade minister plans US visit to defend 15% tariff deal
   - [korea] DSRV’s Blockchain Technology Exports Top $1 Million; Wins ‘Export Tower’ Award
   - [japan] Japan, US will coordinate closely on currency moves, PM Takaichi says
-  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [korea] [Economy Focus] Bank of Korea Monetary Policy Committee member: “As uncertainty grows, the dot plot” for forec
   - [korea] “An era of uncertainty that is difficult to predict… strong growth rate forecast, differing opinions even with
   - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] 2027 Sports Fund Project Budget Hits Record 1.7899 Trillion Won
   - [japan] Consumption Activity Index
   - [china] Weekly Recap: Board changes and CNY 2 billion notes trading
-  - [taiwan] Jen-Hsun Huang’s key turning point? U.S. Attorney General: No evidence of criminal involvement | Chip smugglin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T07:42:44+00:00",
+      "published_utc": "2026-12-07T07:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
