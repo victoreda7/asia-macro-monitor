@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T19:12:47.717841+00:00",
- "collected_at_utc": "2026-12-07T19:12:47.717841+00:00",
+ "generated_at_utc": "2026-12-07T19:34:51.212067+00:00",
+ "collected_at_utc": "2026-12-07T19:34:51.212067+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 925,
-  "china": 932,
-  "taiwan": 313,
+  "japan": 926,
+  "china": 933,
+  "taiwan": 311,
   "korea": 830
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-07T19:06:11+00:00"
+   "newest": "2026-12-07T19:25:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T18:55:30+00:00"
+   "newest": "2026-12-07T19:25:13+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T11:22:46+00:00"
+   "newest": "2026-12-03T18:23:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T18:16:56+00:00"
+   "newest": "2026-12-07T19:28:15+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T19:02:33+00:00"
+   "newest": "2026-12-07T19:33:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-07T17:00:00+09:00"
+   "newest": "2026-12-08T04:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:41:44+00:00"
+   "newest": "2026-12-07T11:52:58+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "Nvidia made secret deal with China to bypass US export controls",
+   "url": "https://www.tradingview.com/news/invezz:392563fb3bc81:0/",
+   "published_utc": "2026-12-07T18:16:13+00:00",
+   "title_original": "Nvidia fez acordo secreto com a China para contornar controles de exportação dos EUA",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "4229adfaf4d6791a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Invezz",
@@ -1281,7 +1298,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -1292,7 +1309,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d6e57690524f1113"
+   "id": "c2e4832cf87e9803"
   },
   {
    "source_id": "tradingview_live",
@@ -1941,23 +1958,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9102f376f352b772"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I05R:0/",
-   "published_utc": "2026-12-07T05:17:24+00:00",
-   "title_original": "Ações de Taiwan puxam a Ásia para baixo com comércio de IA se desfazendo; peso atinge mínima histórica",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "644ba07f2860dbc8"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3734,6 +3734,23 @@
    "id": "23dcd369abb4297e"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "One ETF Yen Corporate Bond (685A)",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uUlBlSjZ5Qm9JalZhVUx0LTg4SmQzeDFRMmRORVoxWWp4MENwdE0tcndvd3Q3UWNoelhGa2J3aXRwMllhUDF4ODlR?oc=5",
+   "published_utc": "2026-12-05T16:03:54+00:00",
+   "title_original": "One ETF Yen Corporate Bond (685A)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "418e51c08b052c8f"
+  },
+  {
    "source_id": "gn_tw_taipeitimes",
    "source_name": "Taipei Times",
    "title_en": "Nvidia flags Taiwan chip shipments in compliance review",
@@ -5115,23 +5132,6 @@
    "id": "1528f828380df7e5"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan approves fiscal 2027 budget policy",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdXp1WWR6TDdrTUpDS2R3X0M3S2M1Y1ZPd3E0d0xWS2R2al83U2lnWWpvcXItMVZNWTIxcmoxUXpaLTFkdmNkcHJ2VjhPVmJaY3pIR2J0WEVmUDU1cktuZHl5Zw?oc=5",
-   "published_utc": "2026-12-04T11:22:46+00:00",
-   "title_original": "Japan approves fiscal 2027 budget policy",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6b80da440efa2f39"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "TradingView",
    "title_en": "[Breaking News] Bank of Korea Monetary Policy Committee freezes base interest rate for 8 consecutive times… Maintain 2.50% per annum",
@@ -6327,6 +6327,24 @@
    "id": "d8aeadbfd8ac80f0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "红网",
+   "title_en": "Central Bank: Launch 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0YS1LbTdPWnFQQWxiTGhWTmhVbG9OcVo1dk5wcmpyeWdESzRnX09aMXdROXBacmVDQnpyMU9BZmYyUVFoVGUxX0k2TXR6bGJBNEFkTHNVWjNCZlhvNmU2UXZ2OG9JZw?oc=5",
+   "published_utc": "2026-12-04T01:11:07+00:00",
+   "title_original": "央行：开展8000亿元买断式逆回购操作 期限为3个月",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d9e4ef162ccad356"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "Weekly Must-Read: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
@@ -6758,6 +6776,23 @@
    "live_wire": false,
    "manual": false,
    "id": "697f07c3aeb72a22"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan approves fiscal 2027 budget policy",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdXp1WWR6TDdrTUpDS2R3X0M3S2M1Y1ZPd3E0d0xWS2R2al83U2lnWWpvcXItMVZNWTIxcmoxUXpaLTFkdmNkcHJ2VjhPVmJaY3pIR2J0WEVmUDU1cktuZHl5Zw?oc=5",
+   "published_utc": "2026-12-03T18:23:00+00:00",
+   "title_original": "Japan approves fiscal 2027 budget policy",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6b80da440efa2f39"
   },
   {
    "source_id": "investing_econ",
@@ -51858,40 +51893,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6bb3507fcee29d15"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Chinese shares lead Asia chip rally amid Jensen Huang turmoil",
-   "url": "https://asia.nikkei.com/business/markets/equities/chinese-shares-lead-asia-chip-rally-amid-jensen-huang-turmoil",
-   "published_utc": "2026-11-13T04:02:42.819013+00:00",
-   "title_original": "Chinese shares lead Asia chip rally amid Jensen Huang turmoil",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "77046893de308ba8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Exclusive: Made in Britain, enabled by Taiwan — the hidden dependencies behind critical chips",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWpLVUljM2lWbXpBWF9VaEJjZEU2QVB3YVR4UW93cnd5LTJGeXl4RURhOHhmc29WN2lZYW9pUEh5VVhWN2dPaXVTclV1MXBYTE5BazBoOS1abXIyOVJSUkZYcFVfczRBR1AzU2x2ODF3U0sxTHl1LVk0cVB4Y3lYVVQ4MkVBSGhXdlZXZkV6c3E4OHZwZURvSzc2Zw?oc=5",
-   "published_utc": "2026-11-13T03:57:05+00:00",
-   "title_original": "Exclusive: Made in Britain, enabled by Taiwan — the hidden dependencies behind critical chips",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e457707cc153eea9"
   },
   {
    "source_id": "manual_ia",
