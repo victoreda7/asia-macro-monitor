@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T09:13:09.801971+00:00
+Última coleta: 2026-12-07T09:23:05.253336+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          928
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
   - [china] China will accelerate the transformation of its economic structure and move toward aggressive fiscal policy ne
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
+  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
@@ -43,7 +44,6 @@ Total: 3000 manchetes
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
   - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
   - [japan] The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (
-  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [korea] Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
   - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T09:13:09+00:00",
+      "published_utc": "2026-12-07T09:23:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
