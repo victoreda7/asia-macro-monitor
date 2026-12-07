@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T03:02:40.952746+00:00
+Última coleta: 2026-12-07T03:12:43.944987+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          947
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Finance Minister Katayama: Consumption tax reduction bill "Supports the maximum 280,000 検 when introducing gol
   - [taiwan] Taiwan stocks crash 5% as Nvidia reviews chip shipments
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
   - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan shares slide as Nvidia shipment review deepens AI concerns
   - [korea] South Korean won outperforms Asian currencies
   - [korea] Cosmax chairman earns top industry medal, hits $300m in exports
+  - [japan] Battle of the defense budget: ``If it's 60 trillion yen over five years, will the Ministry of Finance win? If 
   - [korea] Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics
   - [china] John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining 
   - [korea] KT&G wins $900m export award on record overseas cigarette sales
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] EU imposes emergency import restrictions on hybrid cars...Up to 190,000 units made in China, Japan also subjec
   - [korea] South Korean Worker’s 10 Million Won Raise Lost to Mortgage and Taxes
   - [china] China's trend inflation turns negative, IMF research shows
-  - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
-  - [taiwan] Taiwan mulling tighter export controls for chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T03:02:41+00:00",
+      "published_utc": "2026-12-07T03:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
