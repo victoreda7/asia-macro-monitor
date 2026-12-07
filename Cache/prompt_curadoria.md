@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T10:42:43.525186+00:00
+Última coleta: 2026-12-07T10:52:44.234332+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [korea] Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares
   - [china] China property shares soar after Politburo pledges support
   - [japan] Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says
@@ -35,7 +36,6 @@ Total: 3000 manchetes
   - [china] China’s PBOC Adds Gold to Reserves in November as Prices Slump
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
   - [korea] South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors
-  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T10:42:43+00:00",
+      "published_utc": "2026-12-07T10:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
