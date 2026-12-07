@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T12:12:54.779566+00:00
+Última coleta: 2026-12-07T12:22:42.867466+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
-  🇨🇳 China          927
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  831
+  🇯🇵 Japão          927
+  🇨🇳 China          928
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
+  - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
+  - [japan] 685A Share Price & One Yen Corporate Bond ETF Live Chart
   - [japan] Yakiniku, etc. “Shift to domestic production” due to weak yen
   - [japan] [October retail prices] A sandwich eaten out costs 898 yen in the wards of Tokyo, 113 yen higher than a year a
   - [taiwan] TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
   - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
   - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
-  - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook dot plot is a double-edged swo
-  - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
-  - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T12:12:55+00:00",
+      "published_utc": "2026-12-07T12:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
