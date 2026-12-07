@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T08:22:45.096572+00:00
+Última coleta: 2026-12-07T08:32:42.687023+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          931
+  🇯🇵 Japão          932
   🇨🇳 China          927
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  829
+  🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
   - [china] China's November forex reserves fall more than expected
+  - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
   - [korea] Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%
   - [china] Market analysts react to China's Politburo statement
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] “An era of uncertainty that is difficult to predict… strong growth rate forecast, differing opinions even with
   - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
   - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emph
-  - [taiwan] Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T08:22:45+00:00",
+      "published_utc": "2026-12-07T08:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
