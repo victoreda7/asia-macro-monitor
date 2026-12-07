@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T09:03:51.672373+00:00
+Última coleta: 2026-12-07T09:13:09.801971+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          929
+  🇯🇵 Japão          928
   🇨🇳 China          927
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  830
+  🇰🇷 Coreia do Sul  831
 
 ## O que já está no feed (não repita)
 
+  - [china] China property stocks jump as Politburo pledges support for housing, capital markets
+  - [korea] Pension insurance published interest rate lower than base interest rate
   - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
   - [japan] Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal
   - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
+  - [china] China will accelerate the transformation of its economic structure and move toward aggressive fiscal policy ne
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
@@ -34,6 +37,7 @@ Total: 3000 manchetes
   - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
   - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
+  - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook dot plot is a double-edged swo
   - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Breaking | Politburo vows to secure jobs, stabilise the economy amid domestic, global uncertainty
   - [china] China’s Politburo vows to secure jobs, stabilise economy ahead of party congress
   - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
-  - [china] China Vows to Arrest Investment Decline, Boost Consumption in 2027
-  - [china] China to Prioritize Domestic Demand and Employment in 2027, Politburo Says
-  - [china] China Pledges More Proactive Fiscal Policy, Moderately Loose Monetary Stance for 2027
-  - [china] China to Maintain Policy Support and Boost Domestic Demand in 2027, Politburo Says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T09:03:51+00:00",
+      "published_utc": "2026-12-07T09:13:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

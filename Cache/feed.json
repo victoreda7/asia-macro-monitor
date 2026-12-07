@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T09:03:51.672373+00:00",
- "collected_at_utc": "2026-12-07T09:03:51.672373+00:00",
+ "generated_at_utc": "2026-12-07T09:13:09.801971+00:00",
+ "collected_at_utc": "2026-12-07T09:13:09.801971+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 929,
+  "japan": 928,
   "china": 927,
   "taiwan": 314,
-  "korea": 830
+  "korea": 831
  },
- "elapsed_s": 96.2,
+ "elapsed_s": 53.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:13:00+00:00"
+   "newest": "2026-12-07T08:48:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T05:16:56+00:00"
+   "newest": "2026-12-07T05:01:38+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T08:48:22+00:00"
+   "newest": "2026-12-07T09:10:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T08:30:51+00:00"
+   "newest": "2026-12-07T08:57:02+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:41:47+00:00"
+   "newest": "2026-12-07T08:21:27+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T17:58:10+09:00"
+   "newest": "2026-12-07T17:58:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T09:02:11+00:00"
+   "newest": "2026-12-07T09:11:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:19:55+00:00"
+   "newest": "2026-12-07T08:48:40+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:30:00+00:00"
+   "newest": "2026-12-07T09:04:23+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China property stocks jump as Politburo pledges support for housing, capital markets",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I07L:0-china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets/",
+   "published_utc": "2026-12-07T09:05:17+00:00",
+   "title_original": "China property stocks jump as Politburo pledges support for housing, capital markets",
+   "region": "china",
+   "topics": [
+    "property",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ca9428ef88af0ad1"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국경제",
+   "title_en": "Pension insurance published interest rate lower than base interest rate",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdTJWRTBrdmFBUm4wdVZqMWlvejFPY1NrbWJCV0JQQlRhVkJWWmNIYldvVHJrcE5ORldkRHh1WmtHUUttamxqRUc1Z19OZV9MSmxmbVZ3QVpEZw?oc=5",
+   "published_utc": "2026-12-07T09:04:23+00:00",
+   "title_original": "기준금리보다 낮은 연금보험 공시이율",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4834d7e72a3fad0c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CoinMarketCal",
@@ -362,8 +397,8 @@
    "id": "d0d9e6525d720ab1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -377,7 +412,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -396,6 +431,24 @@
    "live_wire": false,
    "manual": false,
    "id": "039115e1573b92cc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "China will accelerate the transformation of its economic structure and move toward aggressive fiscal policy next year, Communist Party Politburo announces (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kLU9QdExaT2FYWTMtQ3VUdXFGZDZldVBSUEo2N2RNaW1kOEhLMkR2eHE0MkpEemU3TTBIRW5yOTQ3RmhrV2xrbGZjY0VubGxDMWhDdTRqcTZmZi1NQ0g1c3g3X1JqSExIVVljdTR1VXJSbVhabWdDTVhfN2JqdzQ?oc=5",
+   "published_utc": "2026-12-07T08:48:40+00:00",
+   "title_original": "中国、来年は経済構造の転換加速と積極財政へ 共産党政治局が表明（ロイター）",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ca77c2693ef80c69"
   },
   {
    "source_id": "nhk_politics",
@@ -637,6 +690,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0c2334accd336a0a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "디지털데일리",
+   "title_en": "Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook dot plot is a double-edged sword”… Raising the need for improvement",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLcHhjYnBfV2FqSUdLelV0NVlQSWlHZDI4TWV1d1dTWnVQelJ3Yzd2bm9ldGFsajkxZDlzcFEzdjA1UldvcFhETGo0MENOaS0zb2xHRnFRbmNZRlNNb1pydnJxRF8?oc=5",
+   "published_utc": "2026-12-07T07:49:22+00:00",
+   "title_original": "김진일 금통위원 “금리전망 점도표 양날의 검”…개선 필요성 제기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f886b74e449506b3"
   },
   {
    "source_id": "tradingview_live",
@@ -1758,23 +1829,6 @@
    "live_wire": false,
    "manual": false,
    "id": "876ab45c12ea838c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1WQ:0-kornic-automation-co-wins-11-billion-won-order-on-semiconductor-clean-shipping-automation-system/",
-   "published_utc": "2026-12-07T01:58:46+00:00",
-   "title_original": "Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1aa40dc07a5258b1"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3740,7 +3794,7 @@
    "id": "6aea10e8cfb88d61"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "SK Hynix drops plans for $45 billion chip factory in New York",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
@@ -3754,7 +3808,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c9db215b4b117158"
+   "id": "6589e5fdad98a277"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3995,8 +4049,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -4010,7 +4064,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -7918,6 +7972,23 @@
    "id": "5cdbfd2302c77c97"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVc2MjdlUzZUR0t2OGRkRVNwMENROXNKbm9MMUNtdU43cWZ2VlJ5NXVSeXJ6d2Rybm56R3NNWERpQXk5S3ZBR2FaQXU1TUNpUjJuSHZiMHhQaGc2TUt0STJBUmJFSm1zMkFpTXBUajVqUEVKdWNWc0pWeE9BdzJEcm14TnV0NTgxUnV4d0VDNGMxZHctN1p4ZklaaDdNdTdoeGs3elVqQkNQUDZ2SndlRm1kYw?oc=5",
+   "published_utc": "2026-12-03T06:04:31+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3718b35a6a3904a7"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
@@ -7967,23 +8038,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmtSMDlqVENqS3dzbnhYSktlUFhQbkVhaV96OEx4ejlIZ3NJRk1YSDJwYnNiZVU3eW5scVhQbkVIRXhERmFqR0o2VE5uQnNHVndhV05RWFBGZUVVSlc5a2NSUTMyREJUQm92RHNOSG1Mc000N2NfSFB6dlZGQ2UyQmVDOFJ5ejRPbXFkdlJDbzhnOGladTAwcjF2NjZSTW9qbDdKU2dRaWRPNy00bHVCSFV3WQ?oc=5",
-   "published_utc": "2026-12-03T05:48:00+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4bcc712bf0e13fb1"
   },
   {
    "source_id": "investing_live",
@@ -51840,59 +51894,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5c579135b2fd4110"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yuan May Double Global Payment Share as Usage Climbs, HSBC Says",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkx6bTMtVXhDcE04X0pfdEZXNXdLT1VuLWpiNE5PcXh6OFppYkdyNzFhUXgybW5Nck4xdUpqUi1mVmJJX09USWJ1NVo5TFF5d0ZLSzczYnRDMk11OXg5ZlhFSnUzSkVGUkpiVXozN3FqdXdiOFFFVWFYY3dYWXFJckt6ZDdpN0hvN1VDMXF3ekIzZHQzTl9KVjUyTzlzOV8td0twTGJTYjFZY3BoTElsWFhmNA?oc=5",
-   "published_utc": "2026-11-13T00:26:00+00:00",
-   "title_original": "Yuan May Double Global Payment Share as Usage Climbs, HSBC Says",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7a5eec5953fd82b4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Q3 GDP Seen Slightly Up as Capex Offsets First Private Consumption Drop in 10 Quarters",
-   "url": "https://www.tradingview.com/news/macenews:7e64bd7f3094b:0-japan-q3-gdp-seen-slightly-up-as-capex-offsets-first-private-consumption-drop-in-10-quarters/",
-   "published_utc": "2026-11-12T23:00:00+00:00",
-   "title_original": "Japan Q3 GDP Seen Slightly Up as Capex Offsets First Private Consumption Drop in 10 Quarters",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bb097af06170027e"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Jensen Huang’s exit may signal tighter US controls on AI chip exports to China",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmRYUm1uWTZkMGFzTTdrQk9RSUViWDgwaUYtdGhBS2h2V0lBdXdQNEhHaU9mZmx3Y0ZlaW50RTVfSXJOQjBtRWRWSW1hUTBTUkFEMGdVMVFlMUNYV1RoT2ZUaGxqbFdleHRxc1g2T2hybHk5ZDIzM0NrMWV4VER5SHIwd3RQell1MWN5c1Z2UURPTF9na3ZrSkMxT3NxWTgtaDE3X2dISERPUkNNOFk5Qlc0aGFqLWtCQ05LZWFHbnRTYmdTNzM3WlhDRGM4NknSAc8BQVVfeXFMTU9jc1RGV1FKTVJqdmdZQmpQSlhZcm5FVUMxZTNSY1ZTZzlySXhzaVd1WFkzaVYyRXd0LU5LNTM2MVFCVVVfSDQ5R0FwQ2ZEbDNsc0g3N3dCNjBhR2hzdXdocXhFdEZKSkNZaXJNcXpBNDA0MTcxTzRETldvejR3cnpsYkZ5VjJCcjVENzk3TWJpQTVpZ25NVXg1eGJGcUd5VjM3SDZRZkltdk9JbjJzYkdKYlUwNVBDeHlvUGFRaUpwZ3VPOURvWkwwRWs0WTg0?oc=5",
-   "published_utc": "2026-11-12T22:35:06+00:00",
-   "title_original": "Jensen Huang’s exit may signal tighter US controls on AI chip exports to China",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "110a2543e6262e9e"
   },
   {
    "source_id": "manual_ia",
