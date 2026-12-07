@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T00:03:52.242407+00:00
+Última coleta: 2026-12-07T00:12:42.575305+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          955
+  🇯🇵 Japão          956
   🇨🇳 China          920
-  🇹🇼 Taiwan         317
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  808
 
 ## O que já está no feed (não repita)
@@ -37,6 +37,7 @@ Total: 3000 manchetes
   - [taiwan] Ministry of Economic Affairs: Study on expanding supporting measures for export control of high-end chips and 
   - [japan] BOJ set for 3rd rate hike this year, to 1.5%: sources
   - [korea] SK Hynix scraps $45 bn US NAND plant amid Washington’s export curbs: Reuters
+  - [japan] Pentagon told Japan defense spending plan insufficient in Nov.: sources
   - [korea] K-beauty M&A stays hot even years into export boom
   - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
   - [china] China Regulator Presses Shareholders at 37 Listed Firms to Return 19.6 Billion Yuan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea raises three times... Borrower's interest is estimated to increase by 490,000 won per year
   - [korea] Bank of Korea raises base interest rate 3 times… Borrower's interest increases by 490,000 won per year
   - [japan] BOJ has told Japan government it plans to raise rate to 1.5% this month, Kyodo reports
-  - [japan] Bank of Japan communicates interest rate hike policy to government this month (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T00:03:52+00:00",
+      "published_utc": "2026-12-07T00:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
