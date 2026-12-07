@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T12:42:45.601422+00:00
+Última coleta: 2026-12-07T12:52:44.179187+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
-  🇨🇳 China          927
+  🇨🇳 China          928
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  831
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
   - [korea] South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors
   - [korea] Samsung and SK hynix Dollar Inflows Lift South Korean Banks’ Foreign-Exchange Profits
+  - [china] China property stocks rally as Politburo pledges to stabilise market
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
@@ -55,7 +56,6 @@ Total: 3000 manchetes
   - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
   - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
-  - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
   - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T12:42:45+00:00",
+      "published_utc": "2026-12-07T12:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
