@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T06:32:48.513236+00:00
+Última coleta: 2026-12-07T06:42:42.663283+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          935
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan, US will coordinate closely on recent yen falls, PM Takaichi says
   - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
   - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
   - [china] China Vows to Arrest Investment Decline, Boost Consumption in 2027
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
   - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
   - [korea] Nomura Cuts Samsung, SK Hynix Targets to 590,000 Won and 3.8 Million Won
-  - [taiwan] Taiwan shares slide as Nvidia shipment review deepens AI concerns
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T06:32:48+00:00",
+      "published_utc": "2026-12-07T06:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
