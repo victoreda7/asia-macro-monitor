@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T09:23:05.253336+00:00
+Última coleta: 2026-12-07T09:32:53.189382+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          928
+  🇯🇵 Japão          929
   🇨🇳 China          927
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  831
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen market: Small price movements “Government/Bank of Japan intervention warning, buying and selling mix”
   - [china] China property stocks jump as Politburo pledges support for housing, capital markets
   - [korea] Pension insurance published interest rate lower than base interest rate
   - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
   - [china] Breaking | Politburo vows to secure jobs, stabilise the economy amid domestic, global uncertainty
   - [china] China’s Politburo vows to secure jobs, stabilise economy ahead of party congress
-  - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T09:23:05+00:00",
+      "published_utc": "2026-12-07T09:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
