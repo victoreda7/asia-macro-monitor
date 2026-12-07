@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T10:12:52.514953+00:00
+Última coleta: 2026-12-07T10:23:42.933677+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
-  🇨🇳 China          929
+  🇯🇵 Japão          927
+  🇨🇳 China          928
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  830
 
@@ -48,6 +48,7 @@ Total: 3000 manchetes
   - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
   - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
+  - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
   - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook dot plot is a double-edged swo
   - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The specific methods of monetary policy should be left to the Bank of Japan - Chief Cabinet Secretary Kihara (
   - [korea] Kim Jin-il, member of the Bank of Korea’s Monetary Policy Committee, “We cannot repeat the mistake of subprime
   - [taiwan] TSMC accelerates US expansion in US$265 billion complex with Trump support
-  - [china] China’s Politburo vows more proactive fiscal, monetary policies for 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T10:12:52+00:00",
+      "published_utc": "2026-12-07T10:23:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
