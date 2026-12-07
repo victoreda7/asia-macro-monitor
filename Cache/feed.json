@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T08:32:42.687023+00:00",
- "collected_at_utc": "2026-12-07T08:32:42.687023+00:00",
+ "generated_at_utc": "2026-12-07T08:42:50.659341+00:00",
+ "collected_at_utc": "2026-12-07T08:42:50.659341+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 932,
-  "china": 927,
+  "japan": 931,
+  "china": 928,
   "taiwan": 313,
   "korea": 828
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T08:26:09+00:00"
+   "newest": "2026-12-07T08:34:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T08:07:04+00:00"
+   "newest": "2026-12-07T08:30:51+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:21:27+00:00"
+   "newest": "2026-12-07T06:41:47+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T08:20:20+00:00"
+   "newest": "2026-12-07T08:39:30+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T17:24:20+09:00"
+   "newest": "2026-12-07T17:36:03+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T08:31:48+00:00"
+   "newest": "2026-12-07T08:41:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:45:15+00:00"
+   "newest": "2026-12-07T07:50:38+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:43:01+00:00"
+   "newest": "2026-12-07T07:55:17+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:37:02+00:00"
+   "newest": "2026-12-07T07:55:41+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax reduction bill within session",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87772",
+   "published_utc": "2026-12-07T08:36:03+00:00",
+   "title_original": "自民・維新幹部 消費税減税法案など会期内成立に全力 方針確認",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "822dde1f720001a4"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China vows to push industrial upgrading as exports carry its economy",
+   "url": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078",
+   "published_utc": "2026-12-07T08:30:51+00:00",
+   "title_original": "China vows to push industrial upgrading as exports carry its economy",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b29b9e0199549612"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -515,21 +550,21 @@
    "id": "e580fb323e8e092c"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "China vows to push industrial upgrading as exports carry its economy",
-   "url": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078",
-   "published_utc": "2026-12-07T08:00:22+00:00",
-   "title_original": "China vows to push industrial upgrading as exports carry its economy",
-   "region": "china",
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - source (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LaXFKUjd3b0Rza0VrYUVIRDQxQVpGaXFfMllWM2hBNEF1STJubWpPQzQ1MUV0Y2kyMUE5VTN6c2R4RDA2YVR1dXhVZmFVME9YeC1TdDh3QU5jbE03d0JrZmdFVC1tY3k0M2tIcTcxNXNpRFExclcxNVdycFdieTg?oc=5",
+   "published_utc": "2026-12-07T07:55:17+00:00",
+   "title_original": "日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋（ロイター）",
+   "region": "japan",
    "topics": [
-    "trade"
+    "monetary"
    ],
-   "lang_original": "en",
-   "translated": false,
+   "lang_original": "ja",
+   "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b29b9e0199549612"
+   "id": "0c2334accd336a0a"
   },
   {
    "source_id": "tradingview_live",
@@ -807,6 +842,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ddebddd3d44cde22"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China’s Politburo vows to secure jobs, stabilise economy ahead of party congress",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0VkaHVZNVp5SGw5bnZnamVrNTlUeFVYa0lqbDZ1M1A0bnQzT19BSzZWb3gwdXhrMTN3cFlNeWpLal9qYUljVy1zUUZMU0EwV1hLZjhLNVlLRjF0a215dWZ5N2NzX1cwLW41d21uUG1Sa24zV1NqSW9ScjBkMEtfNGFZOHRaSWtYOERJREFucUtDVk9IV1lHZ3hJZWFsc2ppSlRaUFFGN0I0SGp0OUVMMEEwM0xTU25mVDFDblZlOWh2REJaT01ueGFsTjBUbkphU2fSAdIBQVVfeXFMTlh3eDA0TXBsbUNlaU1YZVExTmctNGlJbmh6enFwcFRFUmE5d3ZMbUJwVnItMUE4dW9lR3pmeE5WUWhxV1h3WDRFclZ6LTRMenVzbEdHbDZocTlyRlhpTjlhVjdnejhBa2JqWGswS3ZtU1hoRE5xN1ota3FLRUtMdUlEUjN5M0QtVWt5Ym5HaS16VE40ekxQelB5TFRUY3ZFQlNQcnlBcnJFX0dDTjFzY0NkZGtid2s1Z2tqNTluUzdlVTNyODJKVk5Xck9ub1V3VktB?oc=5",
+   "published_utc": "2026-12-07T06:28:27+00:00",
+   "title_original": "China’s Politburo vows to secure jobs, stabilise economy ahead of party congress",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6a103df203eccd5a"
   },
   {
    "source_id": "tradingview_live",
@@ -5923,24 +5975,6 @@
    "id": "bc6d8cbcf95120d3"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wbGhwNUNUOTlSUUJWTTZHTnlUdldXMVpQWDV3MkdMSVlpVXFNc25NS3B1OXAtUEZMMGE0WmlaeFZjRXBEZ2FUei1pQ0tvQ2ZJeUlGYzN1dmlJRlBoak9DUVJlUQ?oc=5",
-   "published_utc": "2026-12-03T20:48:45+00:00",
-   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d48044ef05bc7481"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
    "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
@@ -6856,6 +6890,24 @@
    "live_wire": false,
    "manual": false,
    "id": "689996f145aaa9c7"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 800 billion yuan buyout reverse repurchase operation on December 4",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZLVN4V3ZRNXU1YXBjeHJ1ekIxNmRtRlFzVzNBd1N4ZUxRVnhtcUVWWXZkZ1FKOXJETUpkSDM2ZHFXZ2pVdHhHOEZZbHMtb05pam1XSWh1RTlNdXh1RlhXNXhIdmU?oc=5",
+   "published_utc": "2026-12-03T10:16:50+00:00",
+   "title_original": "央行：12月4日将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "29f33c80399af1e5"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51835,57 +51887,6 @@
    "live_wire": false,
    "manual": false,
    "id": "97ad3be1de21d8c4"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: U.S. government bought 79.4 billion yen in forex intervention in July: Fed",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5COURlazFfeFgxQ0xsTVZxYXIxVFJpRHpLQlFuVXM5LXkyMW5KMS1GS3JHU1RrOEtCSVBVRlhEVDlDQjl0ZThkdFJqZS0zakR0cndjb1NNTnhZZw?oc=5",
-   "published_utc": "2026-11-12T21:57:00+00:00",
-   "title_original": "BREAKING NEWS: U.S. government bought 79.4 billion yen in forex intervention in July: Fed",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2c013282d261c1c3"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Yen Falls to Key 160 Level Per Dollar, Raising Intervention Risk",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTk1NVHMydHhSME14cFAtRFBncHNCOWc5MEw4ODZkLUtkSEpSeVNpNkhCZXRhTHNvTUowdlEyQ3ZlQmZuenozTjNtM3VNRTB6N2JSMVhoT2lJS3ljTldVZDROa0ZWZ01ZaU52SjloUFlwV18tRi1idk45ZGtNajdPZ2toajZYVHNORHRyMWRxSHdab045VjdLVDNRUXhYUjIxX1lIUzNWOFVDSHYxT1p0NnhEclc?oc=5",
-   "published_utc": "2026-11-12T21:32:57+00:00",
-   "title_original": "Yen Falls to Key 160 Level Per Dollar, Raising Intervention Risk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2087ebcde0ef71e6"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "House wine remains the same even though Doria prices have increased... Why Saizeriya, which has been reconfirmed with the first price increase in about 6 years, can actually be called a \"liquor store\" | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964168?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-12T21:30:00+00:00",
-   "title_original": "ドリアは値上げしてもハウスワインは据え置き…約6年ぶりの値上げで再確認したサイゼリヤが実は｢酒の店｣と言える理由 | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "60fa7e576b94e318"
   },
   {
    "source_id": "manual_ia",

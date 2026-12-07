@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T08:32:42.687023+00:00
+Última coleta: 2026-12-07T08:42:50.659341+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          932
-  🇨🇳 China          927
+  🇯🇵 Japão          931
+  🇨🇳 China          928
   🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
+  - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
   - [korea] Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%
@@ -27,7 +29,7 @@ Total: 3000 manchetes
   - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
   - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
   - [japan] JBCC Holdings Inc - To Buy Back Up To 1.0% Own Shares Worth 1 Billion Yen
-  - [china] China vows to push industrial upgrading as exports carry its economy
+  - [japan] Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - s
   - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
   - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
@@ -44,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Japan, US will coordinate closely on recent yen falls, PM Takaichi says
   - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
   - [china] Breaking | Politburo vows to secure jobs, stabilise the economy amid domestic, global uncertainty
+  - [china] China’s Politburo vows to secure jobs, stabilise economy ahead of party congress
   - [china] China Signals Continued Monetary Easing and Fiscal Support for 2027
   - [china] China Vows to Arrest Investment Decline, Boost Consumption in 2027
   - [china] China to Prioritize Domestic Demand and Employment in 2027, Politburo Says
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] DSRV’s Blockchain Technology Exports Top $1 Million; Wins ‘Export Tower’ Award
   - [japan] Japan, US will coordinate closely on currency moves, PM Takaichi says
   - [korea] [Economy Focus] Bank of Korea Monetary Policy Committee member: “As uncertainty grows, the dot plot” for forec
-  - [korea] “An era of uncertainty that is difficult to predict… strong growth rate forecast, differing opinions even with
-  - [korea] Korea’s chip boom lifts growth outlook, but households feel little lift: KERI
-  - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook is a double-edged sword”… Emph
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T08:32:42+00:00",
+      "published_utc": "2026-12-07T08:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
