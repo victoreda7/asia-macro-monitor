@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T16:12:44.535326+00:00
+Última coleta: 2026-12-07T16:22:42.874842+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          924
+  🇯🇵 Japão          925
   🇨🇳 China          931
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  831
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
   - [china] Zylox-Tonbridge Medical Technology Co. Says Quanwei Yuan Resigns As CFO
   - [china] The Chinese Communist Party's fiscal policy for 2027 is "more proactive and effective fiscal policy," with the
+  - [japan] Japan PM says 2-earner, 2-child family may get up to 280,000 yen annually
   - [china] Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology
   - [china] Bloomberg: EU plans to introduce tariffs and export controls to reduce dependence on China | International
   - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
   - [korea] Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%
   - [japan] [Topics on Yahoo! Comments] "Relationship between Bank of Japan interest rate hikes and active fiscal policy" 
-  - [china] Market analysts react to China's Politburo statement
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T16:12:44+00:00",
+      "published_utc": "2026-12-07T16:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
