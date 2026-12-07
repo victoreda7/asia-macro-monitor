@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T01:23:03.603929+00:00",
- "collected_at_utc": "2026-12-07T01:23:03.603929+00:00",
+ "generated_at_utc": "2026-12-07T01:35:02.672106+00:00",
+ "collected_at_utc": "2026-12-07T01:35:02.672106+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 955,
-  "china": 922,
+  "china": 921,
   "taiwan": 315,
-  "korea": 808
+  "korea": 809
  },
- "elapsed_s": 51.6,
+ "elapsed_s": 169.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:00:00+00:00"
+   "newest": "2026-12-07T00:55:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:00:00+00:00"
+   "newest": "2026-12-06T18:53:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T01:12:39+00:00"
+   "newest": "2026-12-07T01:18:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T00:06:19+00:00"
+   "newest": "2026-12-07T01:18:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T00:26:11+00:00"
+   "newest": "2026-12-07T01:25:24+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:48:17+00:00"
+   "newest": "2026-12-06T23:03:43+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T01:21:01+00:00"
+   "newest": "2026-12-07T01:33:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
+   "url": "https://asia.nikkei.com/business/retail/japan-s-don-quijote-owner-pushes-low-priced-food-as-inflation-hits-shoppers",
+   "published_utc": "2026-12-07T01:35:00.845992+00:00",
+   "title_original": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fd92bff225664ebd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050",
+   "url": "https://www.tradingview.com/news/dpa_afx:fb588edb42d0b:0-china-sets-yuan-central-parity-at-6-7073-mon-vs-6-7050/",
+   "published_utc": "2026-12-07T01:33:14+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d92aefc23cd93a27"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -2932,6 +2966,24 @@
    "id": "6b80da440efa2f39"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "TradingView",
+   "title_en": "[Breaking News] Bank of Korea Monetary Policy Committee freezes base interest rate for 8 consecutive times… Maintain 2.50% per annum",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oNGs4WENMTGt1MUpqWFVlMEo4RzNIVjBtZDJCc3cwaGp0eHlzam9NQzFZNThqWl9Ma2pmbVBSSmVOaFVxQW1Wa3BZZ0NFV1FvSnFJN2g1UVdDZFRDVk5WTEZ3b1R1Vk9u?oc=5",
+   "published_utc": "2026-12-04T11:11:28+00:00",
+   "title_original": "[속보] 한은 금통위, 기준금리 8연속 동결…연 2.50% 유지",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1707933caa76e252"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Trump will begin work on TSMC expansion in Arizona, center of US chipmaking push",
@@ -4216,7 +4268,7 @@
    "source_name": "21财经",
    "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation today; Pan Gongsheng: Further improve the financing support system for artificial intelligence enterprises丨Pre-market information",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUdMN1QxQmp0eWw4ZUIzaTJOYW91Z1E4d294ek81VlFKcTdIMXc4N1NoV2xjdkU1dTdPWWhPckNEZFlNeEJtcFFmX3BMMlBiRXg1WGV3Y21xd2JaZDhuSVRtY0tVbFVTWFU1X0NxcW55akQzVkZuOGFtVlhxRXNfbUhwTGEzcmQ4cE12dHFYaw?oc=5",
-   "published_utc": "2026-12-04T00:22:00+00:00",
+   "published_utc": "2026-12-04T00:22:49+00:00",
    "title_original": "央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系丨盘前情报",
    "region": "china",
    "topics": [
@@ -51817,60 +51869,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e1417f18411ddbaa"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Corporate prices rose 7.1% in October; growth accelerated due to high crude oil prices and AI demand; Bank of Japan (Asahi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VT09GenlyaVRGRzJtU0JWT1lWZ0tuOEN1M1VGa0dfWXFMTEJ1cjZFRWg5NUt5Vm54NHFMY3hUR0lKZDRNeDJFRmRweFJuUlFWQVhJUFVLREJlYmswbDNxMmtGRkJLVlI4ajU1clg1N19ZRzdnb2RvUFFBVl9jUXM?oc=5",
-   "published_utc": "2026-11-12T03:26:07+00:00",
-   "title_original": "10月の企業物価7.1%上昇 原油高・AI需要で伸び加速 日銀（朝日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3200f225173a1e5d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 384 billion yuan overnight reverse repurchase operation on November 12, with a net investment of 197 billion yuan_Company News_Finance",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54ZWd2djd4aXhtMXNVTEY4ME96SUlhblBmRXE5R255QzZ1Y0ljU05vbktfd3FTWFMyYUVIVkl4WVVoNFNtV0JzZE83b09NMnNJS3pEWkhKUkR4Mmt2U21kdQ?oc=5",
-   "published_utc": "2026-11-12T03:26:00+00:00",
-   "title_original": "央行11月12日开展3840亿元隔夜逆回购操作净投放1970亿元_公司新闻_财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "347214c81f24caf1"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "福州新闻网",
-   "title_en": "The central bank launched a 384 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DamhGZVF2UkJ3Z3NYbEg5ZjBOdmlNZFlvRjFnZG9tRHFyd0ZOdlNhZEg2WUZvbXlfQUpzbkR1V0NYOWJrRnY2ekhYM2tpMmV3eVpHVElyZVItb1NlNHdhYlBIVzI?oc=5",
-   "published_utc": "2026-11-12T03:24:32+00:00",
-   "title_original": "央行开展3840亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f2fe941d7b95df18"
   },
   {
    "source_id": "manual_ia",
