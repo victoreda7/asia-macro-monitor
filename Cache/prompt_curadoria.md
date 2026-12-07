@@ -7,22 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T01:53:02.345253+00:00
+Última coleta: 2026-12-07T02:02:47.036056+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          953
-  🇨🇳 China          920
+  🇯🇵 Japão          950
+  🇨🇳 China          921
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  811
+  🇰🇷 Coreia do Sul  813
 
 ## O que já está no feed (não repita)
 
+  - [korea] Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics
+  - [korea] KT&G wins $900m export award on record overseas cigarette sales
+  - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
   - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
   - [china] CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON
   - [china] Central Bank: On December 7, it launched a 340.5 billion yuan overnight reverse repurchase operation
   - [korea] Battery manufacturer LG Energy Solution suspends operations at its factories worldwide due to cyber attack
   - [japan] Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050
+  - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today
   - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
   - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
   - [taiwan] Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] K-beauty M&A stays hot even years into export boom
   - [china] Lithium Price Analysis as GFEX Futures Rally Towards a Critical 93,620 Yuan Test
   - [china] China Regulator Presses Shareholders at 37 Listed Firms to Return 19.6 Billion Yuan
-  - [china] China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds
-  - [taiwan] TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar
-  - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports
-  - [japan] Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T01:53:02+00:00",
+      "published_utc": "2026-12-07T02:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
