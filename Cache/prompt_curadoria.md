@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T05:12:44.323203+00:00
+Última coleta: 2026-12-07T05:22:43.108303+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
+  🇯🇵 Japão          941
   🇨🇳 China          923
-  🇹🇼 Taiwan         316
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan Stocks Drag Asia Down as AI Trade Unravels; weight reaches historic low
+  - [korea] Samsung, SK hynix to pay more for memory substrates as AI demand grows
   - [japan] Consumption Activity Index
   - [taiwan] Jen-Hsun Huang’s key turning point? U.S. Attorney General: No evidence of criminal involvement | Chip smugglin
   - [taiwan] Aveva targets semiconductor chemicals and decarbonization with simulation software
@@ -27,7 +29,7 @@ Total: 3000 manchetes
   - [korea] Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…
   - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
   - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
-  - [japan] Finance Minister Katayama: Consumption tax reduction bill "Supports the maximum 280,000 検 when introducing gol
+  - [japan] Finance Minister Katayama: Support money “Up to ¥280,000 will be considered for eligible households when fully
   - [taiwan] Taiwan stocks crash 5% as Nvidia reviews chip shipments
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
   - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
   - [taiwan] Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones
   - [taiwan] Compal and ASUS deny report that Nvidia halted their AI server shipments
-  - [japan] International Reserves/Foreign Currency Liquidity (as of the end of November 2026)
-  - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T05:12:44+00:00",
+      "published_utc": "2026-12-07T05:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
