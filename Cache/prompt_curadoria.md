@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T18:32:42.988853+00:00
+Última coleta: 2026-12-07T18:42:42.384651+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia made secret China deal to circumvent US export controls: report
   - [china] Zylox-Tonbridge Medical Technology Co. Says Quanwei Yuan Resigns As CFO
   - [china] The Chinese Communist Party's fiscal policy for 2027 is "more proactive and effective fiscal policy," with the
   - [japan] Japan PM says 2-earner, 2-child family may get up to 280,000 yen annually
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
-  - [korea] Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T18:32:43+00:00",
+      "published_utc": "2026-12-07T18:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
