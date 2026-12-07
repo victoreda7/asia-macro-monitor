@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T19:52:43.785165+00:00
+Última coleta: 2026-12-07T20:03:09.061494+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
+  🇯🇵 Japão          927
   🇨🇳 China          933
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  830
+  🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill: National Komeito's support fails, and independents are encouraged
   - [china] Nvidia made secret deal with China to bypass US export controls
   - [china] Nvidia made secret China deal to circumvent US export controls: report
   - [china] Zylox-Tonbridge Medical Technology Co. Says Quanwei Yuan Resigns As CFO
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung and SK hynix Dollar Inflows Lift South Korean Banks’ Foreign-Exchange Profits
   - [china] China property stocks rally as Politburo pledges to stabilise market
   - [china] China vows to push industrial upgrading as exports carry its economy
-  - [china] China's November forex reserves fall more than expected
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T19:52:44+00:00",
+      "published_utc": "2026-12-07T20:03:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
