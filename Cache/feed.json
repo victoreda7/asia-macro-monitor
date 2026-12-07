@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T04:02:42.821794+00:00",
- "collected_at_utc": "2026-12-07T04:02:42.821794+00:00",
+ "generated_at_utc": "2026-12-07T04:12:52.037263+00:00",
+ "collected_at_utc": "2026-12-07T04:12:52.037263+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 945,
-  "china": 923,
-  "taiwan": 316,
-  "korea": 816
+  "japan": 944,
+  "china": 924,
+  "taiwan": 315,
+  "korea": 817
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T03:46:06+00:00"
+   "newest": "2026-12-07T04:00:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-05T13:18:22+00:00"
+   "newest": "2026-12-07T03:51:44+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T12:06:52+09:00"
+   "newest": "2026-12-07T13:02:26+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T02:41:44+00:00"
+   "newest": "2026-12-07T03:17:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T03:51:00+00:00"
+   "newest": "2026-12-07T04:11:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:45:15+00:00"
+   "newest": "2026-12-06T22:44:39+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T03:51:17+00:00"
+   "newest": "2026-12-07T04:04:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:42:00+00:00"
+   "newest": "2026-12-07T03:25:39+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0A4:0-shandong-hi-speed-s-unit-to-win-bid-for-expressway-section-for-3-25-bln-yuan/",
+   "published_utc": "2026-12-07T03:54:46+00:00",
+   "title_original": "Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2f744fd936be82c6"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -380,6 +397,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d6dee8318eb2137e"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합인포맥스",
+   "title_en": "Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…consumption is limited” |",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zTGw3cDFFaFRFd2VmMlR6aEtfZW1oS3BqM0JJLVAzbkhLYXE5dUZWZG95TGRMWmhmNlVXLWNWMjhvRmp3TFJIN01xTEp1NWt3N3BGNHVGamhZelpoZ1JvR1VCX3MxeVVxeWNYMTFTYVdHUlBD?oc=5",
+   "published_utc": "2026-12-07T03:25:39+00:00",
+   "title_original": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5334475ad312a77"
   },
   {
    "source_id": "tradingview_live",
@@ -420,7 +455,7 @@
    "source_name": "NHK 政治",
    "title_en": "Finance Minister Katayama: Consumption tax reduction bill \"Supports the maximum 280,000 検 when introducing gold coins\"",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87509",
-   "published_utc": "2026-12-07T03:06:52+00:00",
+   "published_utc": "2026-12-07T03:06:00+00:00",
    "title_original": "片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”",
    "region": "japan",
    "topics": [
@@ -51843,42 +51878,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a296495f338dc1bf"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Bank of Japan member Asada: “We need to be mindful of the economic downside risks brought about by interest rate hikes”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261112de74822",
-   "published_utc": "2026-11-12T07:27:00+00:00",
-   "title_original": "日銀浅田委員“利上げがもたらす経済下振れリスクに留意必要”",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2427c756cd769ab7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Foxconn Chairman: Component Supply Constraints, Geopolitics, Inflation and Monetary Policy in Focus",
-   "url": "https://www.tradingview.com/news/DJN_DN20261112002642_20261112002724:0-foxconn-chairman-component-supply-constraints-geopolitics-inflation-and-monetary-policy-in-focus/",
-   "published_utc": "2026-11-12T07:25:00+00:00",
-   "title_original": "Foxconn Chairman: Component Supply Constraints, Geopolitics, Inflation and Monetary Policy in Focus",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f483edd362db30f3"
   },
   {
    "source_id": "manual_ia",

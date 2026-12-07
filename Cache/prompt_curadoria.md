@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T04:02:42.821794+00:00
+Última coleta: 2026-12-07T04:12:52.037263+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          945
-  🇨🇳 China          923
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  816
+  🇯🇵 Japão          944
+  🇨🇳 China          924
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  817
 
 ## O que já está no feed (não repita)
 
+  - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
   - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
   - [japan] How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we 
+  - [korea] Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…
   - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
   - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
   - [japan] Finance Minister Katayama: Consumption tax reduction bill "Supports the maximum 280,000 検 when introducing gol
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk
   - [japan] The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 w
   - [china] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says
-  - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
-  - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T04:02:43+00:00",
+      "published_utc": "2026-12-07T04:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
