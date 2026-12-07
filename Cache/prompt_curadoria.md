@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T03:12:43.944987+00:00
+Última coleta: 2026-12-07T03:22:41.316823+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          947
-  🇨🇳 China          921
+  🇨🇳 China          922
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  816
+  🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
+  - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
   - [japan] Finance Minister Katayama: Consumption tax reduction bill "Supports the maximum 280,000 検 when introducing gol
   - [taiwan] Taiwan stocks crash 5% as Nvidia reviews chip shipments
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
@@ -26,10 +28,12 @@ Total: 3000 manchetes
   - [korea] South Korean won outperforms Asian currencies
   - [korea] Cosmax chairman earns top industry medal, hits $300m in exports
   - [japan] Battle of the defense budget: ``If it's 60 trillion yen over five years, will the Ministry of Finance win? If 
+  - [taiwan] Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments
   - [korea] Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics
   - [china] John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining 
   - [korea] KT&G wins $900m export award on record overseas cigarette sales
   - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
+  - [china] On December 7, the central bank launched a 340.5 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company Ne
   - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
   - [china] CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON
@@ -37,7 +41,6 @@ Total: 3000 manchetes
   - [korea] Battery manufacturer LG Energy Solution suspends operations at its factories worldwide due to cyber attack
   - [japan] Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050
-  - [taiwan] Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today
   - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
   - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
   - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
   - [japan] Fukuoka FG President Goto reveals the odds of success in the rapid expansion of "Vary" and a reversal of the d
-  - [china] EU imposes emergency import restrictions on hybrid cars...Up to 190,000 units made in China, Japan also subjec
-  - [korea] South Korean Worker’s 10 Million Won Raise Lost to Mortgage and Taxes
-  - [china] China's trend inflation turns negative, IMF research shows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T03:12:44+00:00",
+      "published_utc": "2026-12-07T03:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
