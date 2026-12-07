@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T23:33:06.985902+00:00
+Última coleta: 2026-12-07T23:42:46.402485+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          928
-  🇨🇳 China          932
+  🇯🇵 Japão          929
+  🇨🇳 China          931
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES
+  - [japan] JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVE
   - [korea] Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant
   - [japan] Financial Services Agency to ease conditions for non-bank funds to enter the money lending industry
   - [taiwan] <Two days left> ``Major flaws'' found in late Nvidia report, ``re-examination'' of Taiwan... Japan is also bei
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Pension insurance published interest rate lower than base interest rate
   - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
   - [japan] Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal
-  - [taiwan] Cathay Pacific: Taiwan has the conditions to raise interest rates by the end of the year and economic growth r
-  - [china] EU to Launch Tariff, Export Curb Plan to Break China Dependence
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T23:33:07+00:00",
+      "published_utc": "2026-12-07T23:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
