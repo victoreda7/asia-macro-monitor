@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T01:12:42.441137+00:00
+Última coleta: 2026-12-07T01:23:03.603929+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          955
-  🇨🇳 China          921
-  🇹🇼 Taiwan         316
+  🇨🇳 China          922
+  🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  808
 
 ## O que já está no feed (não repita)
 
+  - [japan] Euro Seen as Better Way to Bet on Yen's Recovery — Market Talk
+  - [china] China Banking Corp Announces Demise Of Gilbert U. Dee, Chairman Emeritus
   - [japan] International Reserves/Foreign Currency Liquidity (as of the end of November 2026)
   - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
   - [japan] Bank of Japan's Transactions with the Government (Nov.)
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan to raise interest rates to around 1.5% this month
   - [china] China’s data centres are turning into money spinners as AI is exported overseas
   - [japan] [Original] Bank of Japan to raise interest rate to 1.5% this month, curbing prices three times a year for the 
-  - [japan] Bank of Japan Plans Third Rate Hike of Year, Raising Policy Rate to 1.5%
-  - [korea] Bank of Korea raises three times... Borrower's interest is estimated to increase by 490,000 won per year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T01:12:42+00:00",
+      "published_utc": "2026-12-07T01:23:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
