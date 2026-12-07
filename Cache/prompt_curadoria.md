@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T03:52:43.791767+00:00
+Última coleta: 2026-12-07T04:02:42.821794+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          947
-  🇨🇳 China          922
+  🇯🇵 Japão          945
+  🇨🇳 China          923
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  815
+  🇰🇷 Coreia do Sul  816
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
   - [japan] How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we 
   - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
   - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says
   - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
   - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
-  - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T03:52:44+00:00",
+      "published_utc": "2026-12-07T04:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

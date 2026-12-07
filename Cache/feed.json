@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T03:52:43.791767+00:00",
- "collected_at_utc": "2026-12-07T03:52:43.791767+00:00",
+ "generated_at_utc": "2026-12-07T04:02:42.821794+00:00",
+ "collected_at_utc": "2026-12-07T04:02:42.821794+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 947,
-  "china": 922,
+  "japan": 945,
+  "china": 923,
   "taiwan": 316,
-  "korea": 815
+  "korea": 816
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T03:11:15+00:00"
+   "newest": "2026-12-07T03:11:16+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-04T12:34:00+00:00"
+   "newest": "2026-12-07T03:49:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:49:12+00:00"
+   "newest": "2026-12-07T01:46:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T22:44:39+00:00"
+   "newest": "2026-12-07T01:45:15+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T03:38:14+00:00"
+   "newest": "2026-12-07T03:51:17+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T03:20:31+00:00"
+   "newest": "2026-12-07T03:51:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,26 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semiconductor boom...13.3% increase, highest growth rate ever (KOREA WAVE)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zVnk4Qlk1Xzg5TjM3NXQxS2NjZVdudWtMUzlTaHJ2YVVIc0xyY3pOUHdXdjhVYzhockdUMDBtVUU0OGRLRmd4cWE2QWdFaGJQaktYZ0VmQnRQOEdvVURucG1Ubkdud19mY0NzUnAyRW5yRVlsMUlfN2dGQmFmdkU?oc=5",
+   "published_utc": "2026-12-07T03:51:17+00:00",
+   "title_original": "韓国2027年度予算、半導体好況で過去最大の825兆ウォン（約101兆円）…13.3％増、伸び率も過去最大（KOREA WAVE）",
+   "region": "korea",
+   "topics": [
+    "fiscal",
+    "fx",
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ac2e1481d8fcdbe1"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -2875,8 +2895,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -2890,7 +2910,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -5586,6 +5606,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "US curbs may push US$20b of China AI spending to local chipmakers",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNazM3R09VMlJIU1JaVzdoY25OTDg4WkFWUmMwLTdnT0VILVB4YTEyb0E4S2FCeC1seWUxUFNxM2dtWWFQS3FsSXBHLWZ5WkdIQmRGNkxoYklYZEFqV1RNaThraXpQbjU0T3JuZWE1WWlIT2ZGMWRDcmFqY2xDbUxxMHpUdjRnV0k2UFBjelNtempFLW9nMzlScEZQUF9YOFZnNnd0WkxwckJ2enhzaGMzVnFQYmk2SG1JVldfTE1GeHE0VmNuODhuN2NMSkjSAcwBQVVfeXFMT0xQYTdPOVh4eEp6SjBlUkVUdTFRTVJoemNHVW9aYmRZc0tsM0w5LU1vQTlzc2wyNURQY3U5WGZHS21pRWZJblNCTV9yeDJaRGRpel9ua2ZMc3NwVW40bE5sbDVYYXdxdVZ3UG5WSXhDMUtpckZzTERsWlN4U0wwa1BKUmZETXJpNFZ3Tm1kNGQ2OG1Ua0Q1S1dFeGYzY1ZOaG1CajI1UFJyWWVBY0ZvZW12SzFLckg2UlNVbGp3SXlvamRjNjdrNHp6a2FI?oc=5",
+   "published_utc": "2026-12-03T12:00:21+00:00",
+   "title_original": "US curbs may push US$20b of China AI spending to local chipmakers",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7cffa63128626363"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51842,40 +51879,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f483edd362db30f3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Cosel Co Ltd - To Buy Back Up To 3.89% Of Own Shares Worth 1.9 Billion Yen Before Market Open On Friday",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46T01V:0-cosel-co-ltd-to-buy-back-up-to-3-89-of-own-shares-worth-1-9-billion-yen-before-market-open-on-friday/",
-   "published_utc": "2026-11-12T07:23:00+00:00",
-   "title_original": "Cosel Co Ltd - To Buy Back Up To 3.89% Of Own Shares Worth 1.9 Billion Yen Before Market Open On Friday",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "79125844f4299ef4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar rises to 19-month high as Fed hike bets grow, yen wobbles",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46T05A:0-dollar-rises-to-19-month-high-as-fed-hike-bets-grow-yen-wobbles/",
-   "published_utc": "2026-11-12T07:21:31+00:00",
-   "title_original": "Dollar rises to 19-month high as Fed hike bets grow, yen wobbles",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "76a1d732d5ba62fc"
   },
   {
    "source_id": "manual_ia",
