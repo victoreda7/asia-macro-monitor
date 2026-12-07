@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T11:12:57.702245+00:00
+Última coleta: 2026-12-07T11:22:57.054100+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          928
+  🇯🇵 Japão          927
   🇨🇳 China          926
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  830
+  🇰🇷 Coreia do Sul  831
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yakiniku, etc. “Shift to domestic production” due to weak yen
   - [japan] [October retail prices] A sandwich eaten out costs 898 yen in the wards of Tokyo, 113 yen higher than a year a
   - [taiwan] TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism
   - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
@@ -38,6 +39,7 @@ Total: 3000 manchetes
   - [china] China’s PBOC Adds Gold to Reserves in November as Prices Slump
   - [japan] Liberal Democratic Party and Restoration Executives confirm policy to do their best to pass consumption tax re
   - [korea] South Korea's Economy to Grow 3.9% Next Year, but 1.6% Without Semiconductors
+  - [korea] Samsung and SK hynix Dollar Inflows Lift South Korean Banks’ Foreign-Exchange Profits
   - [china] China vows to push industrial upgrading as exports carry its economy
   - [china] China's November forex reserves fall more than expected
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters By Investing.com
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Kim Jin-il, member of the Monetary Policy Committee: “The interest rate outlook dot plot is a double-edged swo
   - [china] HKMA introduces offshore yuan 7-day liquidity tender facility
   - [japan] Stock values ​​fall; selling continues mainly in semiconductor-related stocks
-  - [korea] Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%
-  - [korea] Tes Co Wins 18.4 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Sk Hynix
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T11:12:57+00:00",
+      "published_utc": "2026-12-07T11:22:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

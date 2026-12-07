@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T11:12:57.702245+00:00",
- "collected_at_utc": "2026-12-07T11:12:57.702245+00:00",
+ "generated_at_utc": "2026-12-07T11:22:57.054100+00:00",
+ "collected_at_utc": "2026-12-07T11:22:57.054100+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 928,
+  "japan": 927,
   "china": 926,
   "taiwan": 316,
-  "korea": 830
+  "korea": 831
  },
- "elapsed_s": 44.1,
+ "elapsed_s": 44.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:13:00+00:00"
+   "newest": "2026-12-07T11:10:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-07T11:07:03+00:00"
+   "newest": "2026-12-07T11:18:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T10:45:01+00:00"
+   "newest": "2026-12-07T11:15:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-07T19:15:00+09:00"
+   "newest": "2026-12-07T20:13:40+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-07T11:11:53+00:00"
+   "newest": "2026-12-07T11:22:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-07T09:26:44+00:00"
+   "newest": "2026-12-07T11:12:22+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:41:44+00:00"
+   "newest": "2026-12-07T09:02:02+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Yakiniku, etc. “Shift to domestic production” due to weak yen",
+   "url": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
+   "published_utc": "2026-12-07T11:12:22+00:00",
+   "title_original": "焼き肉など 円安で「国産シフト」",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5c0c33b92f4c5c72"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -590,8 +607,8 @@
    "id": "d0d9e6525d720ab1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -605,7 +622,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -711,6 +728,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a996cb975db0a290"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung and SK hynix Dollar Inflows Lift South Korean Banks’ Foreign-Exchange Profits",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iclpNd3dBUGZ3LWRwRW80ZmNWd3NMNTFxamhLTElmSzZyM1NLX0N3RURtSFJyQmVUckVaa0pkZzFPNDZibzc4Z2RhSVVBTDIyTEE?oc=5",
+   "published_utc": "2026-12-07T08:34:16+00:00",
+   "title_original": "Samsung and SK hynix Dollar Inflows Lift South Korean Banks’ Foreign-Exchange Profits",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c2cd1c1b88871399"
   },
   {
    "source_id": "investing_econ",
@@ -4276,8 +4310,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -4291,7 +4325,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51860,40 +51894,6 @@
    "live_wire": false,
    "manual": false,
    "id": "813e4e023824b7e4"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar near 19-month high on Fed hike bets, yen tests 160",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXI2eWRwY1h1QWkxeldEbWhGUmdSYzRrQjZveW9TTm5LekpTdEthSzRRZHI1NlhoQjAwXzdjdVFSU0ItZjA3NFFxTUUxQlNWUzBoRHdtVkhtZ09hVUt2SmNyaFVvRkhOa0VERndHN1EweWdGajFEa050UDNqN1dCTllZamxKS0J1R0FHWXJOU0lweWJDMnV2clZBRVI4YVU4MTFBeg?oc=5",
-   "published_utc": "2026-11-13T01:58:00+00:00",
-   "title_original": "Dollar near 19-month high on Fed hike bets, yen tests 160",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "08f24a97e9e0af2b"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar set for best week in two months, yen tests 160",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXI2eWRwY1h1QWkxeldEbWhGUmdSYzRrQjZveW9TTm5LekpTdEthSzRRZHI1NlhoQjAwXzdjdVFSU0ItZjA3NFFxTUUxQlNWUzBoRHdtVkhtZ09hVUt2SmNyaFVvRkhOa0VERndHN1EweWdGajFEa050UDNqN1dCTllZamxKS0J1R0FHWXJOU0lweWJDMnV2clZBRVI4YVU4MTFBeg?oc=5",
-   "published_utc": "2026-11-13T01:58:00+00:00",
-   "title_original": "Dollar set for best week in two months, yen tests 160",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a89b2ff18cc1e7e"
   },
   {
    "source_id": "manual_ia",
