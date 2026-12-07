@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T03:42:40.674742+00:00
+Última coleta: 2026-12-07T03:52:43.791767+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          947
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we 
   - [china] Yuan slips ahead of Fed decision, China's policy-setting meeting
   - [japan] Stock prices fell slightly, selling mainly semiconductor-related stocks
   - [japan] Finance Minister Katayama: Consumption tax reduction bill "Supports the maximum 280,000 検 when introducing gol
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] If the AI ​​bubble bursts, it will be the biggest collapse in history... The scale will exceed the railway and
   - [china] China's economy in 2027 as envisioned in Shanghai: Are robots and AI supporting export-based growth and produc
   - [japan] Draft beer costs 300 yen, yakitori costs 110 yen...Why the Bangladeshi-born owner of the "Cheap Izakaya" in Ju
-  - [japan] Fukuoka FG President Goto reveals the odds of success in the rapid expansion of "Vary" and a reversal of the d
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T03:42:40+00:00",
+      "published_utc": "2026-12-07T03:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
