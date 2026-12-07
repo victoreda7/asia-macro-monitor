@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T04:42:42.036985+00:00
+Última coleta: 2026-12-07T04:52:42.935875+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
-  🇨🇳 China          924
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  819
+  🇯🇵 Japão          941
+  🇨🇳 China          925
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  820
 
 ## O que já está no feed (não repita)
 
   - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
+  - [korea] South Korea's FY2027 budget hits record high of 825 trillion won (approximately 101 trillion yen) due to semic
   - [korea] South Korea's FY2027 budget reaches record high of 825 trillion won (approx. 101 trillion yen) due to semicond
   - [japan] How to read the report that the Bank of Japan “communicated” an interest rate hike to the government ~ Are we 
   - [korea] Korea Economic Research Institute, “The Bank of Korea is likely to raise interest rates one or two more times…
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [china] John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining 
   - [korea] KT&G wins $900m export award on record overseas cigarette sales
   - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
+  - [china] On December 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.
   - [china] On December 7, the central bank launched a 340.5 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company Ne
   - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan's Transactions with the Government (Nov.)
   - [japan] Market Operations by the Bank of Japan (Nov.)
   - [china] Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk
-  - [japan] The ``biggest risk'' of the ``high market growth strategy'' that supports the ``AI market second act''; 2027 w
-  - [china] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T04:42:42+00:00",
+      "published_utc": "2026-12-07T04:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
