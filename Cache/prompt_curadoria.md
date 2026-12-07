@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T05:04:37.986407+00:00
+Última coleta: 2026-12-07T05:12:44.323203+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          942
-  🇨🇳 China          924
-  🇹🇼 Taiwan         315
+  🇨🇳 China          923
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
   - [japan] Consumption Activity Index
+  - [taiwan] Jen-Hsun Huang’s key turning point? U.S. Attorney General: No evidence of criminal involvement | Chip smugglin
   - [taiwan] Aveva targets semiconductor chemicals and decarbonization with simulation software
   - [china] Shandong Hi Speed's Unit To Win Bid For Expressway Section For 3.25 Bln Yuan
   - [korea] South Korea's FY2027 budget hits record high of 825 trillion won (approximately 101 trillion yen) due to semic
@@ -46,7 +47,7 @@ Total: 3000 manchetes
   - [korea] In the aftermath of the base interest rate hike, bank deposit interest rates 'float'... Re-entering the 4% dep
   - [china] CHINA PBOC CONDUCTS CNY340.5 BLN VIA O/N REVERSE REPO MON
   - [china] Central Bank: On December 7, it launched a 340.5 billion yuan overnight reverse repurchase operation
-  - [korea] Battery manufacturer LG Energy Solution suspends operations at its factories worldwide due to cyber attack
+  - [korea] Ataque cibernético paralisa fábricas da LG Energy Solution em todo o mundo; outras empresas da LG relatam inva
   - [japan] Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7073 MON VS 6.7050
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Compal and ASUS deny report that Nvidia halted their AI server shipments
   - [japan] International Reserves/Foreign Currency Liquidity (as of the end of November 2026)
   - [japan] Monetary Base and the Bank of Japan's Transactions (Nov.)
-  - [japan] Bank of Japan's Transactions with the Government (Nov.)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T05:04:38+00:00",
+      "published_utc": "2026-12-07T05:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
