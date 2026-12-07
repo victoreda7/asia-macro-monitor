@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T09:32:53.189382+00:00
+Última coleta: 2026-12-07T09:43:14.203648+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          929
+  🇯🇵 Japão          928
   🇨🇳 China          927
-  🇹🇼 Taiwan         314
+  🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Response to Inquiry Disclosure Request(Undetermi.)
+  - [china] Table: Yuan Jen Enterprises Nov Rev NT$652.9M Vs NT$619.2M
+  - [taiwan] Taiex posts 4th steepest daily fall amid U.S. chip export concerns
   - [japan] Yen market: Small price movements “Government/Bank of Japan intervention warning, buying and selling mix”
   - [china] China property stocks jump as Politburo pledges support for housing, capital markets
   - [korea] Pension insurance published interest rate lower than base interest rate
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data
   - [korea] Samsung Electronics Nothing Decided On Acquisition Of U.S. Data Centre Cooling System
   - [japan] Japan, US will coordinate closely on recent yen falls, PM Takaichi says
-  - [china] China to Strengthen Stock Market Stabilization Mechanism, Politburo Says
-  - [china] Breaking | Politburo vows to secure jobs, stabilise the economy amid domestic, global uncertainty
-  - [china] China’s Politburo vows to secure jobs, stabilise economy ahead of party congress
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T09:32:53+00:00",
+      "published_utc": "2026-12-07T09:43:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
