@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T02:53:00.251356+00:00
+Última coleta: 2026-12-07T03:02:40.952746+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          948
+  🇯🇵 Japão          947
   🇨🇳 China          921
-  🇹🇼 Taiwan         315
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  816
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan stocks crash 5% as Nvidia reviews chip shipments
   - [china] Ex-Merkel adviser on how to avoid an EU-China trade war
   - [japan] <Data Pitfalls> We cannot accept the Bank of Japan's assertion that the reason for sluggish consumption is "po
+  - [korea] Nomura Cuts Samsung, SK Hynix Targets to 590,000 Won and 3.8 Million Won
   - [taiwan] Taiwan shares slide as Nvidia shipment review deepens AI concerns
   - [korea] South Korean won outperforms Asian currencies
   - [korea] Cosmax chairman earns top industry medal, hits $300m in exports
   - [korea] Sti Co Wins 96.5 Billion Won Order To Supply Semiconductor Manufacturing Equipment To Samsung Electronics
+  - [china] John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining 
   - [korea] KT&G wins $900m export award on record overseas cigarette sales
   - [korea] Kornic Automation Co Wins 11 Billion Won Order On Semiconductor Clean Shipping Automation System
   - [china] The central bank launched a 340.5 billion yuan overnight reverse repurchase operation on December 7_Company Ne
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's trend inflation turns negative, IMF research shows
   - [japan] Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil
   - [taiwan] Taiwan mulling tighter export controls for chips
-  - [japan] Japan to let drone developers use defense training sites for testing
-  - [japan] BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports By Reuters
-  - [korea] SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T02:53:00+00:00",
+      "published_utc": "2026-12-07T03:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
