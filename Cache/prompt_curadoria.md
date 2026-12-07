@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T14:33:50.147737+00:00
+Última coleta: 2026-12-07T14:42:42.865426+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          927
-  🇨🇳 China          927
-  🇹🇼 Taiwan         315
+  🇯🇵 Japão          926
+  🇨🇳 China          929
+  🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  831
 
 ## O que já está no feed (não repita)
 
+  - [china] The Chinese Communist Party's fiscal policy for 2027 is "more proactive and effective fiscal policy," with the
   - [china] Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology
   - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
   - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
@@ -30,6 +31,7 @@ Total: 3000 manchetes
   - [china] China property shares soar after Politburo pledges support
   - [japan] Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says
   - [taiwan] Taoyuan Metro to upgrade mobile payments; expects rollout by March
+  - [china] China pledges to modernise factories as US trade truce nears expiry
   - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Response to Inquiry Disclosure Request(Undetermi.)
   - [china] Table: Yuan Jen Enterprises Nov Rev NT$652.9M Vs NT$619.2M
   - [taiwan] Taiex posts 4th steepest daily fall amid U.S. chip export concerns
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ set to hike rates in December, cautious on further moves: Reuters
   - [china] GAC to Sell Logistics Subsidiary as Losses Mount
   - [china] China's central bank adds to gold reserves for 25th consecutive month
-  - [japan] BOJ set to raise rates in December, cautious of back-to-back hike, sources say
-  - [korea] Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T14:33:50+00:00",
+      "published_utc": "2026-12-07T14:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
