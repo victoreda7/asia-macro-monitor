@@ -7,16 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T23:42:46.402485+00:00
+Última coleta: 2026-12-07T23:52:50.007801+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          929
-  🇨🇳 China          931
-  🇹🇼 Taiwan         312
+  🇯🇵 Japão          935
+  🇨🇳 China          924
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Jul-Sep Revised Capex +1.8%; Prelim +1.6%
+  - [japan] JAPAN Q3 REVISED REAL GDP: -0.2% Q/Q VS. PRELIM -0.0%; MEDIAN ECONOMIST FORECAST -0.1%
+  - [japan] Japan Jul-Sep Revised Consumption -0.2%; Prelim -0.3%
+  - [japan] Japan Jul-Sep Revised Nominal GDP +0.3%; Prelim +0.4%
+  - [japan] International Transactions in Securities (Monthly ; based on reports from designated major investors)
+  - [japan] Trade Statistics (First 20 Days of November 2026 [Provisional])
+  - [japan] Japan Jul-Sep Revised Annualized GDP -0.8%; Prelim -0.1%
+  - [japan] Japan Jul-Sep Revised Real GDP -0.2% Q/Q; Prelim 0.0%
+  - [taiwan] Taiwan Inflation Likely Still Above Target, WSJ Poll Shows — Market Talk
+  - [korea] “Nearly 5 Trillion Won in Buys, and Already a Change of Heart?” Foreign Investors Sold 1.5 Trillion Won of Sam
   - [japan] JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES
   - [japan] JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVE
   - [korea] Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant
@@ -47,16 +57,6 @@ Total: 3000 manchetes
   - [china] China property shares soar after Politburo pledges support
   - [china] In Depth: Jinke Rescue Falters as Chinese Property Developer Faces Delisting
   - [japan] Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says
-  - [taiwan] Taoyuan Metro to upgrade mobile payments; expects rollout by March
-  - [china] China pledges to modernise factories as US trade truce nears expiry
-  - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Response to Inquiry Disclosure Request(Undetermi.)
-  - [china] Table: Yuan Jen Enterprises Nov Rev NT$652.9M Vs NT$619.2M
-  - [taiwan] Taiex posts 4th steepest daily fall amid U.S. chip export concerns
-  - [japan] Yen market: Small price movements “Government/Bank of Japan intervention warning, buying and selling mix”
-  - [china] China property stocks jump as Politburo pledges support for housing, capital markets
-  - [korea] Pension insurance published interest rate lower than base interest rate
-  - [korea] Starknet: Upbit Opens STRK/KRW Spot Trading - By 07 Dec 2026
-  - [japan] Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T23:42:46+00:00",
+      "published_utc": "2026-12-07T23:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
