@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T12:42:42.746385+00:00
+Última coleta: 2026-12-08T12:52:52.871247+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          934
-  🇨🇳 China          929
+  🇯🇵 Japão          933
+  🇨🇳 China          930
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  827
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [china] China's iron ore imports see third consecutive annual drop in November
   - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
   - [china] China's soybean imports fall in November to the lowest level for the month in eight years
+  - [china] China's imports from Russia gain pace in November, exports slow
   - [china] China's rare earth export volume from January to November decreased by 8.5% year-on-year, but the amount incre
   - [china] Copper claws back ground on China supply squeeze, rising imports
   - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's Export Growth Expected to Slow Next Year — Market Talk
   - [china] China announces plans to cut dairy imports by 2030, boost exports
   - [taiwan] Taiwan Inflation Slightly Accelerated in November
-  - [china] Exclusive-China approves first US gallium shipment since 2023, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T12:42:42+00:00",
+      "published_utc": "2026-12-08T12:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
