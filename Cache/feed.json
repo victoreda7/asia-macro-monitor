@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T02:53:31.921657+00:00",
- "collected_at_utc": "2026-12-08T02:53:31.921657+00:00",
+ "generated_at_utc": "2026-12-08T03:03:13.090064+00:00",
+ "collected_at_utc": "2026-12-08T03:03:13.090064+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 950,
-  "china": 924,
-  "taiwan": 307,
+  "china": 925,
+  "taiwan": 306,
   "korea": 819
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 58.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T02:42:38+00:00"
+   "newest": "2026-12-08T02:57:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T11:56:00+00:00"
+   "newest": "2026-12-08T00:13:21+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T14:31:30+00:00"
+   "newest": "2026-12-08T02:40:38+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T02:50:52+00:00"
+   "newest": "2026-12-08T03:00:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:39:00+00:00"
+   "newest": "2026-12-08T02:43:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-08T11:30:00+09:00"
+   "newest": "2026-12-08T12:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:28:43+00:00"
+   "newest": "2026-12-08T02:25:11+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-07T09:04:23+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China nears record trade surplus as exports power through headwinds",
+   "url": "https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds",
+   "published_utc": "2026-12-08T03:03:12.066634+00:00",
+   "title_original": "China nears record trade surplus as exports power through headwinds",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8f28ef05eb069996"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Export Growth Eases for Second Straight Month",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611:0-china-export-growth-eases-for-second-straight-month/",
+   "published_utc": "2026-12-08T02:55:00+00:00",
+   "title_original": "China Export Growth Eases for Second Straight Month",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7d0b4b4b8449f35e"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -51872,41 +51906,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d382b59f09c551d1"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "664 billion yuan! The central bank’s first matching operation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSzlxUGhzMG5Ib0NxZWlJdmt6X0dKelpxbmtiSlZ2bnJuYjl1Z1lqYVNUbEdzYmlxek5xa3pmWU12aUxFSGVoY3h3enlDcFlHNHhMT0o4ZXNVWGdicDhRSUJSWGJmMjN2bHNidVFfRVlCVkJZSWVqalNPYUZZS2wtRFNDdHFDR016dmpUQg?oc=5",
-   "published_utc": "2026-11-13T09:51:23+00:00",
-   "title_original": "6640亿元！央行首次搭配操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "73049311e5a63f3a"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan chip suppliers see limited impact from Nvidia leadership change",
-   "url": "https://focustaiwan.tw/business/202611130015",
-   "published_utc": "2026-11-13T09:44:47+00:00",
-   "title_original": "Taiwan chip suppliers see limited impact from Nvidia leadership change",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4aa207c1c3c8c57e"
   },
   {
    "source_id": "manual_ia",
