@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T10:02:42.589655+00:00
+Última coleta: 2026-12-08T10:12:59.143366+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          933
-  🇨🇳 China          931
+  🇯🇵 Japão          934
+  🇨🇳 China          930
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  825
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
+  - [japan] Will business confidence improve due to increased demand for AI? Bank of Japan Tankan forecast for large manuf
   - [taiwan] TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk
   - [china] China's December gasoline exports likely to rebound, diesel steady, sources say
   - [korea] Will interest rates rise or fall next year? You can tell by looking at the ‘K-dot chart’!
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?
   - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
-  - [china] Iron ore drops to late-November low as China stimulus hopes fade
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T10:02:42+00:00",
+      "published_utc": "2026-12-08T10:12:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
