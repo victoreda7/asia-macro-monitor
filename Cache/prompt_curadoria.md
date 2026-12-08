@@ -7,20 +7,31 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-07T23:52:50.007801+00:00
+Última coleta: 2026-12-08T00:02:57.739799+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          935
-  🇨🇳 China          924
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  828
+  🇯🇵 Japão          945
+  🇨🇳 China          918
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN Q2 REVISED REAL GDP: +0.6% Q/Q VS. +0.4% IN PREVIOUS REPORT, +2.2% ANNUALIZED VS. +1.7%
+  - [japan] JAPAN Q3 REVISED GDP: NET EXPORT CONTRIBUTION -0.7 PCT POINT VS. PRELIM -0.6 POINT; MEDIAN FORECAST -0.6 POINT
+  - [japan] JAPAN Q3 REVISED GDP: PRIVATE RESIDENTIAL INVESTMENT CONTRIBUTION -0.1 POINT VS. PRELIM -0.0 POINT
+  - [japan] JAPAN Q3 REVISED GDP: PRIVATE INVENTORIES CONTRIBUTION -0.1 PCT POINT VS. PRELIM +0.0 POINT; MEDIAN FORECAST +
+  - [japan] JAPAN Q3 REVISED GDP: PRIVATE CONSUMPTION CONTRIBUTION -0.1 PCT POINT VS. PRELIM -0.1 POINT
+  - [japan] JAPAN Q3 REVISED GDP: CAPEX CONTRIBUTION +0.3 PCT POINT VS. PRELIM +0.3 POINT
+  - [japan] JAPAN Q3 GDP REVISED DOWN AS HOUSING INVESTMENT, NET EXPORTS TURN OUT TO BE SLIGHTLY WEAKER THAN INITIALLY EST
+  - [japan] JAPAN Q3 REVISED GDP: DOMESTIC DEMAND CONTRIBUTION +0.5 PCT POINT VS. PRELIM +0.6 POINT; MEDIAN FORECAST +0.6 
+  - [japan] JAPAN Q3 REVISED REAL GDP: +1.2% Y/Y VS. PRELIM +1.1%; MEDIAN FORECAST +1.1%
   - [japan] Japan Jul-Sep Revised Capex +1.8%; Prelim +1.6%
   - [japan] JAPAN Q3 REVISED REAL GDP: -0.2% Q/Q VS. PRELIM -0.0%; MEDIAN ECONOMIST FORECAST -0.1%
+  - [japan] JAPAN Q3 REVISED REAL GDP: -0.8% ANNUALIZED VS. PRELIM -0.1%; MEDIAN FORECAST -0.1%
   - [japan] Japan Jul-Sep Revised Consumption -0.2%; Prelim -0.3%
   - [japan] Japan Jul-Sep Revised Nominal GDP +0.3%; Prelim +0.4%
+  - [japan] Japan revises Q3 GDP down to annualised 0.8% contraction
   - [japan] International Transactions in Securities (Monthly ; based on reports from designated major investors)
   - [japan] Trade Statistics (First 20 Days of November 2026 [Provisional])
   - [japan] Japan Jul-Sep Revised Annualized GDP -0.8%; Prelim -0.1%
@@ -46,17 +57,6 @@ Total: 3000 manchetes
   - [china] Bloomberg: EU plans to introduce tariffs and export controls to reduce dependence on China | International
   - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
   - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
-  - [china] Yuan bonds edge ahead of euro market to become second largest in world
-  - [china] Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says
-  - [japan] 685A Share Price & One Yen Corporate Bond ETF Live Chart
-  - [japan] Yakiniku, etc. “Shift to domestic production” due to weak yen
-  - [japan] [October retail prices] A sandwich eaten out costs 898 yen in the wards of Tokyo, 113 yen higher than a year a
-  - [taiwan] TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism
-  - [china] China Affirms Monetary, Fiscal Policy Stances at Key Meeting
-  - [korea] Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares
-  - [china] China property shares soar after Politburo pledges support
-  - [china] In Depth: Jinke Rescue Falters as Chinese Property Developer Faces Delisting
-  - [japan] Japan's FY LNG handling volume rises 3% on higher imports, external trade, JOGMEC says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-07T23:52:50+00:00",
+      "published_utc": "2026-12-08T00:02:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
