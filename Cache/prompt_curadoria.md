@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T23:05:10.032114+00:00
+Última coleta: 2026-12-08T23:12:44.715080+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
-  🇨🇳 China          928
+  🇨🇳 China          927
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  830
+  🇰🇷 Coreia do Sul  831
 
 ## O que já está no feed (não repita)
 
   - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion
   - [korea] South Korea Q3 GDP +1.1% q/q, beats earlier estimates
+  - [korea] Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
+  - [korea] (URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
   - [china] Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cros
   - [china] Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espio
-  - [taiwan] CPI inflation stays above 2% alert threshold for 7th straight month
-  - [korea] Shin Hyeon-song "We will maintain monetary policy strictly until we are confident that the inflation rate will
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T23:05:10+00:00",
+      "published_utc": "2026-12-08T23:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
