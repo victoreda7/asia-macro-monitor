@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T08:52:42.498355+00:00",
- "collected_at_utc": "2026-12-08T08:52:42.498355+00:00",
+ "generated_at_utc": "2026-12-08T09:03:19.461436+00:00",
+ "collected_at_utc": "2026-12-08T09:03:19.461436+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 937,
-  "china": 931,
-  "taiwan": 310,
-  "korea": 822
+  "japan": 936,
+  "china": 930,
+  "taiwan": 311,
+  "korea": 823
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 65.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:26:00+00:00"
+   "newest": "2026-12-08T04:51:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T08:44:38+00:00"
+   "newest": "2026-12-08T09:00:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T08:30:23+00:00"
+   "newest": "2026-12-08T08:36:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:26:34+00:00"
+   "newest": "2026-12-08T08:51:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:00:30+00:00"
+   "newest": "2026-12-08T05:21:10+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T16:51:02+09:00"
+   "newest": "2026-12-08T17:55:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T08:51:27+00:00"
+   "newest": "2026-12-08T09:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:59:13+00:00"
+   "newest": "2026-12-08T08:00:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-08T05:14:38+00:00"
+   "newest": "2026-12-08T08:59:33+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,11 +339,80 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:43:26+00:00"
+   "newest": "2026-12-08T08:52:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208001396:0-tsmc-unlikely-to-see-capex-setback-in-next-two-years-market-talk/",
+   "published_utc": "2026-12-08T08:56:00+00:00",
+   "title_original": "TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "758064d1c29f10ce"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's December gasoline exports likely to rebound, diesel steady, sources say",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0MD:0-china-s-december-gasoline-exports-likely-to-rebound-diesel-steady-sources-say/",
+   "published_utc": "2026-12-08T08:55:46+00:00",
+   "title_original": "China's December gasoline exports likely to rebound, diesel steady, sources say",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7a3dd282fabfd5f7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "조선일보",
+   "title_en": "Will interest rates rise or fall next year? You can tell by looking at the ‘K-dot chart’!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDhJSnRlcjhaN1J1ZmhpYk9BQ0NVdVpVelRyanFkSHJpdjVrZGxjaWc0MDR1UzBZdzBuTlM2emhRbk4tSy0zOW9HTGZocnFaNDR1bVE0UzlyaXFLWFNSQXRBSmRsSmxEeWlpQVVGOXk1clZINnpEVzRkMXl3RFR0dDVFNzVwcFlNTHJJUU82SGdmNlIx?oc=5",
+   "published_utc": "2026-12-08T08:52:00+00:00",
+   "title_original": "내년 금리 오를까 내릴까? ‘K점도표’ 보면 알 수 있어요!",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "880976155031a247"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+   "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
+   "published_utc": "2026-12-08T08:36:19+00:00",
+   "title_original": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a26caa3b152e3a8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -805,24 +874,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1db7940ca1abcb4c"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
-   "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
-   "published_utc": "2026-12-08T06:48:19+00:00",
-   "title_original": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1a26caa3b152e3a8"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1357,40 +1408,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ebe4f6ce25b73d1b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Nov coal imports fall 9% as buyers hold out for lower prices",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05J:0-china-nov-coal-imports-fall-9-as-buyers-hold-out-for-lower-prices/",
-   "published_utc": "2026-12-08T03:55:38+00:00",
-   "title_original": "China Nov coal imports fall 9% as buyers hold out for lower prices",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "27180359d59b7b4e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's soybean imports in November fall to an eight-year low for the month",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05Q:0-china-s-soybean-imports-in-november-fall-to-an-eight-year-low-for-the-month/",
-   "published_utc": "2026-12-08T03:48:36+00:00",
-   "title_original": "China's soybean imports in November fall to an eight-year low for the month",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "33f7177193991b65"
   },
   {
    "source_id": "mof_jp",
@@ -3071,8 +3088,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3086,7 +3103,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6555,8 +6572,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6570,7 +6587,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51880,24 +51897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c26142853d22a665"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Defense budget, 60 trillion yen target, 5-year total, finance, defense offensive and defense Prime Minister Takaichi reluctant to raise taxes (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOb3E1Mzlkc3UwZGVxaU9BZDdkZEFyRmhwbVhIUGtfQ2swcjlNUUNlX2Frdlh4MDRoUXJYZmFTcGNBVzc3THphb2Z5X2JFNloyMTdVVkdneXpuME11azN2UWdOUDBsUUlQTWdnQmNyeFN6MzNqbm4wRlJEZmRrd1E?oc=5",
-   "published_utc": "2026-11-13T22:10:41+00:00",
-   "title_original": "防衛予算、60兆円軸 5年総額、財務・防衛攻防へ 高市首相、増税に消極的（時事通信）",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "960039d06350a99d"
   },
   {
    "source_id": "manual_ia",

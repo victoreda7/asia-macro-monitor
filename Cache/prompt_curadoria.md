@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T08:52:42.498355+00:00
+Última coleta: 2026-12-08T09:03:19.461436+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          937
-  🇨🇳 China          931
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  822
+  🇯🇵 Japão          936
+  🇨🇳 China          930
+  🇹🇼 Taiwan         311
+  🇰🇷 Coreia do Sul  823
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk
+  - [china] China's December gasoline exports likely to rebound, diesel steady, sources say
+  - [korea] Will interest rates rise or fall next year? You can tell by looking at the ‘K-dot chart’!
+  - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says
   - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
   - [china] China stocks snap five-day losing run on Politburo stability pledge, trade data
   - [china] China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool
@@ -44,7 +48,6 @@ Total: 3000 manchetes
   - [china] China Copper Imports Jumped in November as Arbitrage Window Open
   - [china] China's Export Strength Likely to Persist Into 2027 — Market Talk
   - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
-  - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says
   - [korea] Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?
   - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Korean won strengthens against dollar, yen on rising chip exports
   - [china] China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027
   - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
-  - [china] China Exports & Imports Log Strong Growth
-  - [korea] Korea’s auto output, exports set to fall in 2027
-  - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T08:52:42+00:00",
+      "published_utc": "2026-12-08T09:03:19+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
