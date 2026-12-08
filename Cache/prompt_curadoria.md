@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T02:52:41.044280+00:00
+Última coleta: 2026-12-08T02:53:31.921657+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          948
-  🇨🇳 China          926
+  🇯🇵 Japão          950
+  🇨🇳 China          924
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
+  - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
   - [china] China Nov Exports +23.4% on Year in Yuan Terms
   - [china] China Nov Imports +34.3% on Year in Yuan Terms
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%
   - [japan] JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%
   - [japan] JAPAN Q2 REVISED REAL GDP: +0.6% Q/Q VS. +0.4% IN PREVIOUS REPORT, +2.2% ANNUALIZED VS. +1.7%
-  - [japan] JAPAN Q3 REVISED GDP: NET EXPORT CONTRIBUTION -0.7 PCT POINT VS. PRELIM -0.6 POINT; MEDIAN FORECAST -0.6 POINT
-  - [japan] JAPAN Q3 REVISED GDP: PRIVATE RESIDENTIAL INVESTMENT CONTRIBUTION -0.1 POINT VS. PRELIM -0.0 POINT
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T02:52:41+00:00",
+      "published_utc": "2026-12-08T02:53:32+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
