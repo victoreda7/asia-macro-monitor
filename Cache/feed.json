@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-08T05:42:41.877908+00:00",
- "collected_at_utc": "2026-12-08T05:42:41.877908+00:00",
+ "generated_at_utc": "2026-12-08T05:52:44.130874+00:00",
+ "collected_at_utc": "2026-12-08T05:52:44.130874+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 818
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:30:32+00:00"
+   "newest": "2026-12-08T05:19:05+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T05:41:54+00:00"
+   "newest": "2026-12-08T05:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:23:30+00:00"
+   "newest": "2026-12-07T01:45:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:30:00+00:00"
+   "newest": "2026-12-07T13:26:22+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "China Exports & Imports Log Strong Growth",
+   "url": "https://www.tradingview.com/news/dpa_afx:a700ffff9b2b0:0-china-exports-imports-log-strong-growth/",
+   "published_utc": "2026-12-08T05:47:20+00:00",
+   "title_original": "China Exports & Imports Log Strong Growth",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "86647a2e084dd332"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -1223,23 +1240,21 @@
    "id": "acd6b4d837e0e198"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008538:0-jgb-yields-fall-on-chip-stocks-selloff-weak-japan-gdp-data-market-talk/",
-   "published_utc": "2026-12-08T01:52:00+00:00",
-   "title_original": "JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk",
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWZLY2lNYjZXdXZrUHlLcmNRbnFUb3hLd1J6aks1cTEtZFlTMHpsVVNOa3dpTjViRE9NRmRnY1BQemhJcTlVQmQ1Skx5S1BlV1o4R0ZPSTNkcmZHdFl1R1B0ZVB3NkhwMzNSZUs1dzEyajE1THAtcEwyVHgzTkI1QWlqdGFoNjNaWlNWeWNLeW5jMVF0RnRrdzkwTGxzcGdUcnRVR2lxX1hIUVAzOWFnVw?oc=5",
+   "published_utc": "2026-12-08T02:16:00+00:00",
+   "title_original": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
    "region": "japan",
    "topics": [
-    "fiscal",
-    "activity",
-    "industrial"
+    "fiscal"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "cfd341bb7ad205aa"
+   "id": "72afa57565029575"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51887,24 +51902,6 @@
    "live_wire": true,
    "manual": false,
    "id": "988eb9f22defe5a2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "The People's Bank of China will scale back its operations and carry out a 200 billion yuan six-month buyout reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LMjFWMzkzVHh6MHlzaGNMczRZUWVDRDRJMW9vRnU2SnhWUGdtSE1Ea2NRZDhkT2VKcFcxRm5HVEJYNGhURjNhZ1NmNnhodnR5RGlmcU0teGNMLUpaZXJTczAxX1RqM1ky?oc=5",
-   "published_utc": "2026-11-13T13:09:06+00:00",
-   "title_original": "中国央行将缩量开展2000亿元6个月期买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "36d23e312ca48e1a"
   },
   {
    "source_id": "manual_ia",

@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T05:42:41.877908+00:00
+Última coleta: 2026-12-08T05:52:44.130874+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          940
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Exports & Imports Log Strong Growth
   - [korea] Korea’s auto output, exports set to fall in 2027
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan logs current account surplus of 1.90 trillion yen in Oct.
   - [china] China Export Growth Eases for Second Straight Month
   - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
-  - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T05:42:42+00:00",
+      "published_utc": "2026-12-08T05:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
