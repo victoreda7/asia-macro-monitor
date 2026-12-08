@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T00:22:40.517179+00:00
+Última coleta: 2026-12-08T00:34:47.443514+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          948
+  🇯🇵 Japão          950
   🇨🇳 China          917
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  824
+  🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
+  - [japan] CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARC
+  - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
+  - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
   - [japan] Japan GDP Contracts 0.2% In Q3
   - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
-  - [japan] Japan's Q3 GDP contracts more than initially estimated on weak exports
   - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
   - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh
   - [japan] MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] <Two days left> ``Major flaws'' found in late Nvidia report, ``re-examination'' of Taiwan... Japan is also bei
   - [japan] Will the bursting of the AI ​​investment bubble hit Japan in 2027? A forecast for the future of semiconductor 
   - [china] The reality of Nvidia's efforts to combat ``China smuggling'' of semiconductors... AI equipment worth 130 bill
-  - [china] Hong Kong developers make contrarian bet on mainland China property market
-  - [japan] Consumption tax reduction bill: National Komeito's support fails, and independents are encouraged
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T00:22:40+00:00",
+      "published_utc": "2026-12-08T00:34:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
