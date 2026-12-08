@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T18:12:42.707283+00:00
+Última coleta: 2026-12-08T18:22:42.910525+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
@@ -17,10 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
   - [china] US accuses three people of smuggling Nvidia chips to China
   - [china] US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China
-  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [korea] Samsung, Panasonic expand AI server supply chains in Southeast Asia
   - [china] US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/T
   - [china] DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T18:12:42+00:00",
+      "published_utc": "2026-12-08T18:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

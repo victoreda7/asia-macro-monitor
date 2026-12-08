@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-08T18:12:42.707283+00:00",
- "collected_at_utc": "2026-12-08T18:12:42.707283+00:00",
+ "generated_at_utc": "2026-12-08T18:22:42.910525+00:00",
+ "collected_at_utc": "2026-12-08T18:22:42.910525+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 829
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T16:25:42+00:00"
+   "newest": "2026-12-08T14:43:24+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-08T18:10:37+00:00"
+   "newest": "2026-12-08T18:13:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T17:48:24+00:00"
+   "newest": "2026-12-08T18:13:17+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T14:26:35+00:00"
+   "newest": "2026-12-08T18:16:33+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 26,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T16:47:15+00:00"
+   "newest": "2026-12-08T18:01:09+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T17:22:07+00:00"
+   "newest": "2026-12-08T18:16:22+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T18:02:15+00:00"
+   "newest": "2026-12-08T18:20:21+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:41:51+00:00"
+   "newest": "2026-12-08T08:48:09+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208006002:0-u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-wsj/",
+   "published_utc": "2026-12-08T18:17:00+00:00",
+   "title_original": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3b0c8d37d201271e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -394,23 +411,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d3deb1e671a72c24"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208006002:0-u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-wsj/",
-   "published_utc": "2026-12-08T17:22:00+00:00",
-   "title_original": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3b0c8d37d201271e"
   },
   {
    "source_id": "nikkei_asia",
@@ -1120,7 +1120,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFVkTFRwT240T3UyNXlsdjhsU1ZkS2dpdkk2Y0lNRkJfMUN5UGZOb3hHQ1BFTF9WNjA3b0o0ZmEycFVNME41ZWcwR3ZiMFowTG1Eekl6NVc2TkxPZ2EwMkZsVk1pOGR0UXIwdFlDenZXRmxiUVZRUHNZelVyTVd0MEg5Ykx1M25KNVVvSTNXZE1YYS03R3J3VWdfMjNMSEtHb3JtamNNVUdBbTFtcUE?oc=5",
    "published_utc": "2026-12-08T09:51:16+00:00",
@@ -1571,7 +1571,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
    "published_utc": "2026-12-08T07:12:00+00:00",
@@ -1949,7 +1949,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
    "published_utc": "2026-12-08T03:24:00+00:00",
@@ -18996,23 +18996,6 @@
    "id": "e32659349cfd5ee8"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Wa3BGSHFkX1BfaDkwLVBIVndhbVU3TTNGdlBxUGhuUE5ORVI1aVI3YzBQdGFGRmd1VDM1ekw3QjRaNTV6MTZVRnNBa3BHMFZCTFZZc0dQbUJoRkJCZUh4cXpqVQ?oc=5",
-   "published_utc": "2026-11-30T10:51:00+00:00",
-   "title_original": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d19361c8c22e47c"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "\"The economy is recovering moderately.\" Bank of Japan Governor shares his views on the Tokai region's economy. Future risk is \"the future of AI-related demand\" (CBC TV)",
@@ -19616,6 +19599,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0990f20fb416f4af"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Wa3BGSHFkX1BfaDkwLVBIVndhbVU3TTNGdlBxUGhuUE5ORVI1aVI3YzBQdGFGRmd1VDM1ekw3QjRaNTV6MTZVRnNBa3BHMFZCTFZZc0dQbUJoRkJCZUh4cXpqVQ?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d19361c8c22e47c"
   },
   {
    "source_id": "gn_jp_yahoo",
