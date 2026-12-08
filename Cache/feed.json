@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T04:42:43.273295+00:00",
- "collected_at_utc": "2026-12-08T04:42:43.273295+00:00",
+ "generated_at_utc": "2026-12-08T04:52:42.963497+00:00",
+ "collected_at_utc": "2026-12-08T04:52:42.963497+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 943,
-  "china": 933,
-  "taiwan": 306,
-  "korea": 818
+  "japan": 942,
+  "china": 934,
+  "taiwan": 307,
+  "korea": 817
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:33:19+00:00"
+   "newest": "2026-12-08T03:14:05+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 36,
+   "count": 37,
    "error": "",
-   "newest": "2026-12-08T10:16:13+08:00"
+   "newest": "2026-12-08T12:37:19+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T04:31:41+00:00"
+   "newest": "2026-12-08T04:46:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T04:22:52+00:00"
+   "newest": "2026-12-08T04:41:34+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:01:00+00:00"
+   "newest": "2026-12-08T03:59:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T12:57:00+09:00"
+   "newest": "2026-12-08T13:51:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T12:41:34+09:00"
+   "newest": "2026-12-08T13:51:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:46:24+00:00"
+   "newest": "2026-12-08T04:10:53+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T04:15:59+00:00"
+   "newest": "2026-12-08T03:10:46+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T04:41:42+00:00"
+   "newest": "2026-12-08T04:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:12:29+00:00"
+   "newest": "2026-12-08T04:39:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Taiwan's November Exports Likely Rose 56% on Year, WSJ Poll Shows — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008906:0-taiwan-s-november-exports-likely-rose-56-on-year-wsj-poll-shows-market-talk/",
+   "published_utc": "2026-12-08T04:49:00+00:00",
+   "title_original": "Taiwan's November Exports Likely Rose 56% on Year, WSJ Poll Shows — Market Talk",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "02d9850a3baa7987"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -396,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "589bf279b0553ed5"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "China's exports are strong, trade surplus hits record 1.16 trillion US dollars from January to November | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9weHRteXFIR0lsRFR5OFFJLUVpN1JKZVQxeTdMZFRtTTRNREU1UkxURUI4S1ZkdHZwLWVFcTFzdDhJcFlnVDVYVEdyQkxrMjYxX0VqalVhTVp4RUp1b1E?oc=5",
+   "published_utc": "2026-12-08T04:31:00+00:00",
+   "title_original": "中國出口強勁1至11月貿易順差1.16兆美元創紀錄| 兩岸",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89210f9a705e13d3"
   },
   {
    "source_id": "tradingview_live",
@@ -588,23 +622,6 @@
    "id": "ba15bb17d03edd73"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:33:19+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk",
@@ -654,6 +671,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2fbe9c22a940cca3"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:14:05+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
   },
   {
    "source_id": "tradingview_live",
@@ -1192,23 +1226,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7d58c4442227760f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Speculative Bets Seen Capping Yen's Gains — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008478:0-speculative-bets-seen-capping-yen-s-gains-market-talk/",
-   "published_utc": "2026-12-08T01:12:00+00:00",
-   "title_original": "Speculative Bets Seen Capping Yen's Gains — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "89d42b9746621e97"
   },
   {
    "source_id": "investing_live",
@@ -2842,7 +2859,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -2853,7 +2870,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c2e4832cf87e9803"
+   "id": "d6e57690524f1113"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51888,23 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e9be649166da56cd"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "DeepX bets $100M on new AI chip using Samsung technology",
-   "url": "https://www.koreaherald.com/article/10936776",
-   "published_utc": "2026-11-13T12:00:46+00:00",
-   "title_original": "DeepX bets $100M on new AI chip using Samsung technology",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2ba6922501211444"
   },
   {
    "source_id": "manual_ia",

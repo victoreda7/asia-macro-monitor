@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T04:42:43.273295+00:00
+Última coleta: 2026-12-08T04:52:42.963497+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          943
-  🇨🇳 China          933
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  818
+  🇯🇵 Japão          942
+  🇨🇳 China          934
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  817
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan's November Exports Likely Rose 56% on Year, WSJ Poll Shows — Market Talk
   - [japan] Japan’s GDP misses estimates as falling exports deepen economic weakness
   - [china] China's Consumer Inflation Likely Eased in November — Market Talk
   - [japan] BOJ Rate Hike Next Week Virtually Certain Despite GDP Downgrade — Market Talk
+  - [china] China's exports are strong, trade surplus hits record 1.16 trillion US dollars from January to November | Cros
   - [japan] Firm Capex, Exports Likely to Support Japan Economy — Market Talk
   - [japan] Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk
   - [china] China's Export Machine Roared On in November — WSJ
@@ -31,10 +33,10 @@ Total: 3000 manchetes
   - [china] China's November iron ore imports post an annual decline for a third month
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
-  - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
   - [china] China Rebuilds Oil Stocks as Imports Top Pre-War Levels
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
+  - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
   - [japan] Stock prices fall, sell orders for semiconductors
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Nov Trade Surplus $117.5B; Expected Surplus $122.6B
   - [china] China Nov Exports +30.2% on Year; Expected +31.0%
   - [china] China Nov Imports +41.8% on Year; Expected +40.9%
-  - [japan] Stronger Yen Seen Favoring Japan's Domestic Earners — Market Talk
-  - [japan] JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T04:42:43+00:00",
+      "published_utc": "2026-12-08T04:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
