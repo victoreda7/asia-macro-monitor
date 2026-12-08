@@ -7,23 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T23:32:42.006839+00:00
+Última coleta: 2026-12-08T23:42:45.374633+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
-  🇨🇳 China          925
+  🇨🇳 China          921
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  833
+  🇰🇷 Coreia do Sul  837
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
+  - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
   - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
   - [korea] Samsung Electronics to Acquire Modexus Solutions for KRW19.019T
+  - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões, em sua maior aquisição
+  - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion
   - [korea] South Korea Q3 GDP +1.1% q/q, beats earlier estimates
   - [korea] Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [korea] (URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK
+  - [china] Jen Says AI Could Push China's Trade Surplus Near $3 Trillion
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
   - [china] China Trade Surplus Near Record High
   - [taiwan] US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -
-  - [china] US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$2
-  - [japan] Japan’s HTL To Back Tata’s Chip Fab As India Pushes Local Equipment Production
-  - [china] Maase Inc. Enters into a Three-Year Supply Framework Agreement with an Electric Two-Wheeler Manufacturer, Expe
-  - [china] COMMENTARY: China's crude oil imports roar in November, but may whimper by January
-  - [china] China's crude oil imports roar in November, but may whimper by January: Russell
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T23:32:42+00:00",
+      "published_utc": "2026-12-08T23:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
