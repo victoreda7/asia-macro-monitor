@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T10:53:09.032812+00:00
+Última coleta: 2026-12-08T11:03:43.844798+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          935
-  🇨🇳 China          929
+  🇯🇵 Japão          934
+  🇨🇳 China          930
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  826
 
 ## O que já está no feed (não repita)
 
+  - [china] China's soybean imports fall in November to the lowest level for the month in eight years
+  - [china] Copper claws back ground on China supply squeeze, rising imports
+  - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
   - [japan] Citi sees USD/JPY intervention likely below 164 level
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [china] Philips shares fall as UBS flags China, inflation risks to earnings
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain
   - [taiwan] Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
-  - [korea] S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market
-  - [china] China's crude oil imports roar in November, but may whimper by January: Russell
-  - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T10:53:09+00:00",
+      "published_utc": "2026-12-08T11:03:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
