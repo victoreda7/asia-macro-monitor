@@ -1,25 +1,25 @@
 {
- "generated_at_utc": "2026-12-08T23:42:45.374633+00:00",
- "collected_at_utc": "2026-12-08T23:42:45.374633+00:00",
+ "generated_at_utc": "2026-12-08T23:52:43.230991+00:00",
+ "collected_at_utc": "2026-12-08T23:52:43.230991+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 931,
-  "china": 921,
+  "japan": 932,
+  "china": 919,
   "taiwan": 311,
-  "korea": 837
+  "korea": 838
  },
- "elapsed_s": 30.8,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 42,
+   "count": 43,
    "error": "",
-   "newest": "2026-12-08T10:00:00+09:00"
+   "newest": "2026-12-09T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-08T23:34:52+00:00"
+   "newest": "2026-12-08T23:42:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T23:42:12+00:00"
+   "newest": "2026-12-08T23:51:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T17:03:27+00:00"
+   "newest": "2026-12-08T20:05:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T23:20:29+00:00"
+   "newest": "2026-12-08T23:46:42+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:41:51+00:00"
+   "newest": "2026-12-08T11:49:04+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J0GS:0-south-korean-won-remains-undervalued-despite-rally-to-a-two-year-high-s-p-economist-says/",
+   "published_utc": "2026-12-08T23:50:00+00:00",
+   "title_original": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8426cd87a6e00b4c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009327:0-nikkei-may-fall-amid-caution-ahead-of-fed-rate-decision-market-talk/",
+   "published_utc": "2026-12-08T23:46:00+00:00",
+   "title_original": "Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f582b47cc09a113c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Binance News",
@@ -1097,23 +1131,6 @@
    "id": "dc0f5b4422cb2681"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's crude oil imports roar in November, but may whimper by January: Russell",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J07O:0-china-s-crude-oil-imports-roar-in-november-but-may-whimper-by-january-russell/",
-   "published_utc": "2026-12-08T13:00:00+00:00",
-   "title_original": "China's crude oil imports roar in November, but may whimper by January: Russell",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4df4521769dff4ab"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cross-Strait",
@@ -1129,23 +1146,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2753add11885ed35"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0ER:0/",
-   "published_utc": "2026-12-08T12:41:42+00:00",
-   "title_original": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8bf71c8bf226c6a7"
   },
   {
    "source_id": "focus_taiwan",
@@ -1202,8 +1202,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -1217,7 +1217,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -3813,8 +3813,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3828,7 +3828,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -7349,8 +7349,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -7364,7 +7364,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -31331,6 +31331,23 @@
    "id": "350419b2852113c9"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UcUF1NDVFZWRjZmJOcTBQaTg5X01JVEVaenA0QzhGTG9Lc0tBa0pkOHFWVFNVNk0zSkNhdURJc21PTG5MSUJLamNZX01PdzBsRkg3azN4VQ?oc=5",
+   "published_utc": "2026-11-25T08:00:00+00:00",
+   "title_original": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5b0645ea51a03c55"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Dismisses US Tariff Prospect as ‘Political Maneuvering’",
@@ -32071,23 +32088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ba8efc830b81e1df"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UcUF1NDVFZWRjZmJOcTBQaTg5X01JVEVaenA0QzhGTG9Lc0tBa0pkOHFWVFNVNk0zSkNhdURJc21PTG5MSUJLamNZX01PdzBsRkg3azN4VQ?oc=5",
-   "published_utc": "2026-11-25T01:58:09+00:00",
-   "title_original": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5b0645ea51a03c55"
   },
   {
    "source_id": "gn_cn_pboc",

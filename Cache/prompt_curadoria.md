@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T23:42:45.374633+00:00
+Última coleta: 2026-12-08T23:52:43.230991+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          931
-  🇨🇳 China          921
+  🇯🇵 Japão          932
+  🇨🇳 China          919
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  837
+  🇰🇷 Coreia do Sul  838
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
+  - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
   - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
   - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
   - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
   - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
   - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
-  - [china] China Trade Surplus Near Record High
-  - [taiwan] US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T23:42:45+00:00",
+      "published_utc": "2026-12-08T23:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
