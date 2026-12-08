@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T02:12:41.982646+00:00
+Última coleta: 2026-12-08T02:22:42.016318+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          951
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stronger Yen Seen Favoring Japan's Domestic Earners — Market Talk
   - [japan] JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk
   - [japan] Japan’s revised data show deeper contraction on weaker exports
   - [china] CHINA PBOC CONDUCTS CNY185.5 BLN VIA O/N REVERSE REPO TUES
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BREAKING NEWS: Japan logs current account surplus of 1.90 trillion yen in Oct.
   - [japan] JAPAN Q3 REVISED REAL GDP: +1.2% Y/Y VS. PRELIM +1.1%; MEDIAN FORECAST +1.1%
   - [japan] Japan Jul-Sep Revised Capex +1.8%; Prelim +1.6%
-  - [japan] JAPAN Q3 REVISED REAL GDP: -0.2% Q/Q VS. PRELIM -0.0%; MEDIAN ECONOMIST FORECAST -0.1%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T02:12:42+00:00",
+      "published_utc": "2026-12-08T02:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
