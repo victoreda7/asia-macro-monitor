@@ -1,23 +1,23 @@
 {
- "generated_at_utc": "2026-12-08T06:53:38.390759+00:00",
- "collected_at_utc": "2026-12-08T06:53:38.390759+00:00",
+ "generated_at_utc": "2026-12-08T07:03:55.995528+00:00",
+ "collected_at_utc": "2026-12-08T07:03:55.995528+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 942,
-  "china": 934,
+  "japan": 941,
+  "china": 935,
   "taiwan": 306,
   "korea": 818
  },
- "elapsed_s": 83.2,
+ "elapsed_s": 103.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 43,
+   "count": 42,
    "error": "",
    "newest": "2026-12-08T10:00:00+09:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T06:40:59+00:00"
+   "newest": "2026-12-08T06:54:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T06:24:23+00:00"
+   "newest": "2026-12-08T06:48:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T04:59:25+00:00"
+   "newest": "2026-12-08T06:40:59+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T06:40:08+00:00"
+   "newest": "2026-12-08T07:00:00+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:16:21+00:00"
+   "newest": "2026-12-08T06:21:48+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T11:29:12+00:00"
+   "newest": "2026-12-08T06:51:22+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:45:00+00:00"
+   "newest": "2026-12-08T04:48:16+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T06:52:13+00:00"
+   "newest": "2026-12-08T07:02:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:59:13+00:00"
+   "newest": "2026-12-08T04:59:04+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+   "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
+   "published_utc": "2026-12-08T06:48:19+00:00",
+   "title_original": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a26caa3b152e3a8"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "LG Energy Solution restarts most plants as cyber threat rattles manufacturers",
@@ -360,24 +378,6 @@
    "live_wire": false,
    "manual": false,
    "id": "19201a0a1caccf7e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J0EX:0-japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-boj-s-shirai-says/",
-   "published_utc": "2026-12-08T06:32:05+00:00",
-   "title_original": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b77a01acd721b2fc"
   },
   {
    "source_id": "investing_live",
@@ -1622,6 +1622,23 @@
    "id": "347c103d5802d2d0"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Conclusions from Nvidia lawyer's testimony on chip sales in China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J013:0/",
+   "published_utc": "2026-12-08T00:48:09+00:00",
+   "title_original": "Conclusões do depoimento do advogado da Nvidia sobre as vendas de chips na China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "3cea449c41155858"
+  },
+  {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "China pledges to modernise factories as US trade truce nears expiry",
@@ -2835,8 +2852,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2850,7 +2867,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6301,8 +6318,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6316,7 +6333,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51888,23 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "772e347e38d57b9c"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar set for best week in two months, yen weakens toward 160",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXI2eWRwY1h1QWkxeldEbWhGUmdSYzRrQjZveW9TTm5LekpTdEthSzRRZHI1NlhoQjAwXzdjdVFSU0ItZjA3NFFxTUUxQlNWUzBoRHdtVkhtZ09hVUt2SmNyaFVvRkhOa0VERndHN1EweWdGajFEa050UDNqN1dCTllZamxKS0J1R0FHWXJOU0lweWJDMnV2clZBRVI4YVU4MTFBeg?oc=5",
-   "published_utc": "2026-11-13T17:17:29+00:00",
-   "title_original": "Dollar set for best week in two months, yen weakens toward 160",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a8e86c59a0cab2c2"
   },
   {
    "source_id": "manual_ia",
