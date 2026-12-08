@@ -7,19 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T10:32:45.016814+00:00
+Última coleta: 2026-12-08T10:42:42.963780+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          933
-  🇨🇳 China          931
-  🇹🇼 Taiwan         311
+  🇯🇵 Japão          935
+  🇨🇳 China          930
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
+  - [japan] Citi sees USD/JPY intervention likely below 164 level
+  - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [china] Philips shares fall as UBS flags China, inflation risks to earnings
+  - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
   - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
   - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
+  - [japan] Japan’s Revised Data Show Deeper Contraction on Weaker Exports
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
-  - [china] China Copper Imports Jumped in November as Arbitrage Window Open
-  - [china] China’s Copper Imports Surge as Traders Rush to Ease Squeeze
-  - [china] China's Export Strength Likely to Persist Into 2027 — Market Talk
-  - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T10:32:45+00:00",
+      "published_utc": "2026-12-08T10:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
