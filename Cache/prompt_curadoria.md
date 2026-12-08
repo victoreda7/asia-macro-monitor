@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T15:12:45.681088+00:00
+Última coleta: 2026-12-08T15:22:53.960458+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] China's oil imports in November return to pre-war levels
   - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
   - [china] China Trade Surplus Near Record High
@@ -24,7 +25,6 @@ Total: 3000 manchetes
   - [china] US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$2
   - [japan] Japan’s HTL To Back Tata’s Chip Fab As India Pushes Local Equipment Production
   - [china] Maase Inc. Enters into a Three-Year Supply Framework Agreement with an Electric Two-Wheeler Manufacturer, Expe
-  - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] COMMENTARY: China's crude oil imports roar in November, but may whimper by January
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
   - [china] Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cros
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T15:12:45+00:00",
+      "published_utc": "2026-12-08T15:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
