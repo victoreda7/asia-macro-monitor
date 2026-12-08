@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T22:42:43.144394+00:00
+Última coleta: 2026-12-08T22:52:58.438455+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
   - [japan] Funding sources for defense costs: A plan to look ahead without increasing taxes for the time being, governmen
@@ -25,7 +26,6 @@ Total: 3000 manchetes
   - [japan] <The end of the Reiwa rice turmoil> The reason why a major rice wholesaler turned from its highest profits to 
   - [china] China’s Inflation Likely Eased in November, Caixin Survey Shows
   - [china] The US Department of Justice indicts the CEO and owner of a Chinese company on suspicion of violating export c
-  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 14,980.95, Implies 80% Upside
   - [japan] Advantest Corp. Stock 12‑Month Price Target Cut to JPY 45,681.82, Implies 64% Upside
   - [china] Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T22:42:43+00:00",
+      "published_utc": "2026-12-08T22:52:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
