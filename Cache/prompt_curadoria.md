@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T00:12:43.016528+00:00
+Última coleta: 2026-12-08T00:22:40.517179+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          946
-  🇨🇳 China          918
+  🇯🇵 Japão          948
+  🇨🇳 China          917
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  825
+  🇰🇷 Coreia do Sul  824
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan GDP Contracts 0.2% In Q3
+  - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
+  - [japan] Japan's Q3 GDP contracts more than initially estimated on weak exports
   - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
+  - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh
   - [japan] MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%
   - [japan] JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%
   - [japan] JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%
@@ -29,6 +33,7 @@ Total: 3000 manchetes
   - [japan] JAPAN Q3 REVISED GDP: CAPEX CONTRIBUTION +0.3 PCT POINT VS. PRELIM +0.3 POINT
   - [japan] JAPAN Q3 GDP REVISED DOWN AS HOUSING INVESTMENT, NET EXPORTS TURN OUT TO BE SLIGHTLY WEAKER THAN INITIALLY EST
   - [japan] JAPAN Q3 REVISED GDP: DOMESTIC DEMAND CONTRIBUTION +0.5 PCT POINT VS. PRELIM +0.6 POINT; MEDIAN FORECAST +0.6 
+  - [japan] BREAKING NEWS: Japan logs current account surplus of 1.90 trillion yen in Oct.
   - [japan] JAPAN Q3 REVISED REAL GDP: +1.2% Y/Y VS. PRELIM +1.1%; MEDIAN FORECAST +1.1%
   - [japan] Japan Jul-Sep Revised Capex +1.8%; Prelim +1.6%
   - [japan] JAPAN Q3 REVISED REAL GDP: -0.2% Q/Q VS. PRELIM -0.0%; MEDIAN ECONOMIST FORECAST -0.1%
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] The reality of Nvidia's efforts to combat ``China smuggling'' of semiconductors... AI equipment worth 130 bill
   - [china] Hong Kong developers make contrarian bet on mainland China property market
   - [japan] Consumption tax reduction bill: National Komeito's support fails, and independents are encouraged
-  - [china] Nvidia made secret deal with China to bypass US export controls
-  - [china] Nvidia made secret China deal to circumvent US export controls: report
-  - [china] Zylox-Tonbridge Medical Technology Co. Says Quanwei Yuan Resigns As CFO
-  - [china] The Chinese Communist Party's fiscal policy for 2027 is "more proactive and effective fiscal policy," with the
-  - [japan] Japan PM says 2-earner, 2-child family may get up to 280,000 yen annually
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T00:12:43+00:00",
+      "published_utc": "2026-12-08T00:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
