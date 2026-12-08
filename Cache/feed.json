@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T00:02:57.739799+00:00",
- "collected_at_utc": "2026-12-08T00:02:57.739799+00:00",
+ "generated_at_utc": "2026-12-08T00:12:43.016528+00:00",
+ "collected_at_utc": "2026-12-08T00:12:43.016528+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 945,
+  "japan": 946,
   "china": 918,
-  "taiwan": 312,
+  "taiwan": 311,
   "korea": 825
  },
- "elapsed_s": 44.0,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T07:58:10+00:00"
+   "newest": "2026-12-07T23:06:00+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T00:00:02+00:00"
+   "newest": "2026-12-08T00:00:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T18:30:21+00:00"
+   "newest": "2026-12-08T00:00:08+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-07T08:52:26+00:00"
+   "newest": "2026-12-08T00:10:58+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:49:12+00:00"
+   "newest": "2026-12-07T05:48:22+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T00:02:00+00:00"
+   "newest": "2026-12-08T00:08:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,75 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korea posts current account surplus of $50b in Oct. amid chip supercycle",
+   "url": "https://www.koreaherald.com/article/10961994",
+   "published_utc": "2026-12-08T00:10:58+00:00",
+   "title_original": "S. Korea posts current account surplus of $50b in Oct. amid chip supercycle",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "36955cb8e48c68a9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%",
+   "url": "https://www.tradingview.com/news/dpa_afx:f36cefbdcd634:0-mni-japan-q3-gdp-rev-0-2-q-q-prelim-0-0-median-0-0/",
+   "published_utc": "2026-12-08T00:06:44+00:00",
+   "title_original": "MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "28a82c287650a994"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%",
+   "url": "https://www.tradingview.com/news/dpa_afx:91cf215cc67ad:0-japan-q3-annualized-gdp-rev-0-8-prelim-0-1-median-0-1/",
+   "published_utc": "2026-12-08T00:06:43+00:00",
+   "title_original": "JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "deb9ab1fed6de277"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%",
+   "url": "https://www.tradingview.com/news/dpa_afx:8455ff8e61bad:0-japan-q3-private-consumption-0-2-vs-0-3-median-0-3/",
+   "published_utc": "2026-12-08T00:06:43+00:00",
+   "title_original": "JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "92a032c9ce9bc849"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -738,6 +807,23 @@
    "live_wire": true,
    "manual": false,
    "id": "028bc70605aef7c8"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and edge computing",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFJEaUJxWkYyb2FiWE9Fd3RpdkJhaWxDaVBfcFhqUkVwUTBzaEVhTVpSNEE4WW5HYllVTUREZTVTVm0zZG96QkpSOUZNX2pwZ1lhSjd5LV84WjQzM3hoMTRLQmdtUER4MHVHcFpHRlZ4amg2QnNvbExzR0M1eDBLSTRFSWNHZVBzX3VaV2JUcDJaZjVlMGVpazJrUHFYRE9fZ3FZU0NWZXBrNy1uSExubE5ER2tqbWsxYVNISUxUeWdKQjM4?oc=5",
+   "published_utc": "2026-12-07T23:06:00+00:00",
+   "title_original": "Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and edge computing",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6387c0ad0ce3a9fa"
   },
   {
    "source_id": "tradingview_live",
@@ -1697,7 +1783,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -1708,7 +1794,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d6e57690524f1113"
+   "id": "c2e4832cf87e9803"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51809,91 +51895,6 @@
    "live_wire": true,
    "manual": false,
    "id": "463ab1b23a55fcec"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock prices rise Buy orders for some AI/semiconductor related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261113de75250",
-   "published_utc": "2026-11-13T06:58:59+00:00",
-   "title_original": "株価 値上がり AI・半導体関連銘柄の一部に買い注文",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a93b3563492a4913"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "It was found that the top 1% of stock investment returns intensively bought Samsung Electronics and",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42WnczY0h1RTlVRGhZX0J0S1dwaUpPQlpuSGJYM0Y2QzJjdWNic3ZiZTRNTDBfVkc1cTg4SlFQUVhFMU9EZTFXN3JpNUlnT0k?oc=5",
-   "published_utc": "2026-11-13T06:36:48+00:00",
-   "title_original": "It was found that the top 1% of stock investment returns intensively bought Samsung Electronics and",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "92f9d2137174c0a8"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Nvidia AI future strong, Huang exit unlikely to affect TSMC: U.S. expert",
-   "url": "https://focustaiwan.tw/business/202611130010",
-   "published_utc": "2026-11-13T06:34:32+00:00",
-   "title_original": "Nvidia AI future strong, Huang exit unlikely to affect TSMC: U.S. expert",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "41abbd4a53f517d2"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Limited US role in Japan intervention undermines deterrent as yen touches 160",
-   "url": "https://www.investing.com/news/economy-news/japans-finance-minister-vows-action-as-yen-breaches-160-threshold-5023917",
-   "published_utc": "2026-11-13T06:12:22+00:00",
-   "title_original": "Limited US role in Japan intervention undermines deterrent as yen touches 160",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c4a8bacee9c500be"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Premium apples in north Japan fetch 100,000 yen in season's 1st auction",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUDl6Q3p4VUllNi1pTkkwUXZiZXlqRWFaeDBfanNmcTVOVjYyNzdmYmtObmNPRE5xVnYzdEhvTmhSanhyblNwcE5zZWUzMWxRdnFjNS1SVlZJdw?oc=5",
-   "published_utc": "2026-11-13T06:12:00+00:00",
-   "title_original": "BREAKING NEWS: Premium apples in north Japan fetch 100,000 yen in season's 1st auction",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b3092647a9f330cc"
   },
   {
    "source_id": "manual_ia",

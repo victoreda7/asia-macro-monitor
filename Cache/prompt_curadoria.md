@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T00:02:57.739799+00:00
+Última coleta: 2026-12-08T00:12:43.016528+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          945
+  🇯🇵 Japão          946
   🇨🇳 China          918
-  🇹🇼 Taiwan         312
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
+  - [japan] MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%
+  - [japan] JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%
+  - [japan] JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%
   - [japan] JAPAN Q2 REVISED REAL GDP: +0.6% Q/Q VS. +0.4% IN PREVIOUS REPORT, +2.2% ANNUALIZED VS. +1.7%
   - [japan] JAPAN Q3 REVISED GDP: NET EXPORT CONTRIBUTION -0.7 PCT POINT VS. PRELIM -0.6 POINT; MEDIAN FORECAST -0.6 POINT
   - [japan] JAPAN Q3 REVISED GDP: PRIVATE RESIDENTIAL INVESTMENT CONTRIBUTION -0.1 POINT VS. PRELIM -0.0 POINT
@@ -40,6 +44,7 @@ Total: 3000 manchetes
   - [korea] “Nearly 5 Trillion Won in Buys, and Already a Change of Heart?” Foreign Investors Sold 1.5 Trillion Won of Sam
   - [japan] JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES
   - [japan] JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVE
+  - [japan] Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and
   - [korea] Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant
   - [japan] Financial Services Agency to ease conditions for non-bank funds to enter the money lending industry
   - [taiwan] <Two days left> ``Major flaws'' found in late Nvidia report, ``re-examination'' of Taiwan... Japan is also bei
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Zylox-Tonbridge Medical Technology Co. Says Quanwei Yuan Resigns As CFO
   - [china] The Chinese Communist Party's fiscal policy for 2027 is "more proactive and effective fiscal policy," with the
   - [japan] Japan PM says 2-earner, 2-child family may get up to 280,000 yen annually
-  - [china] UK Trade Secretary Reynolds Hints at China Trade Talks Next Year
-  - [china] Yuan Cheng Cable's Consortium To Acquire 43.3% Stake In Zhongfu Carbon Fiber Core Cable Technology
-  - [china] Bloomberg: EU plans to introduce tariffs and export controls to reduce dependence on China | International
-  - [japan] Liberal Democratic Party Policy Research Council Chairman Kobayashi meets with Komei Secretary-General Nishida
-  - [china] Jet engine maker CFM says China Southern has chosen LEAP engines for more than 60 Airbus aircraft
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T00:02:57+00:00",
+      "published_utc": "2026-12-08T00:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
