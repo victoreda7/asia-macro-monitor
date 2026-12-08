@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T07:42:42.076798+00:00
+Última coleta: 2026-12-08T07:52:41.721120+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          941
-  🇨🇳 China          933
+  🇨🇳 China          931
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  819
+  🇰🇷 Coreia do Sul  821
 
 ## O que já está no feed (não repita)
 
+  - [korea] Sk Hynix No Plan To Sell Stake In Chongqing Unit In China
   - [china] China approves first US gallium shipment since 2023, sources say
+  - [korea] SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s
   - [korea] Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain
   - [taiwan] Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's Consumer Inflation Likely Eased in November — Market Talk
   - [japan] BOJ Rate Hike Next Week Virtually Certain Despite GDP Downgrade — Market Talk
   - [china] China's exports are strong, trade surplus hits record 1.16 trillion US dollars from January to November | Cros
-  - [japan] Firm Capex, Exports Likely to Support Japan Economy — Market Talk
-  - [japan] Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T07:42:42+00:00",
+      "published_utc": "2026-12-08T07:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
