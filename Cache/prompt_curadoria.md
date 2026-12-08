@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T08:32:53.463217+00:00
+Última coleta: 2026-12-08T08:42:59.831476+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          939
+  🇯🇵 Japão          937
   🇨🇳 China          932
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  820
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  821
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
   - [china] China stocks snap five-day losing run on Politburo stability pledge, trade data
   - [china] China approves first U.S.-bound gallium shipment since 2023, Reuters reports
-  - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
   - [china] China's Politburo Signals Steady Policy in 2027 — Market Talk
   - [taiwan] CPI increased by 2.53% year-on-year in November, exceeding the inflation warning line for the seventh consecut
   - [china] China's Export Growth Expected to Slow Next Year — Market Talk
@@ -56,7 +56,7 @@ Total: 3000 manchetes
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
   - [china] Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro
   - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
-  - [japan] Japan's Q3 GDP contraction widens on weak exports, inventories
+  - [china] EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T08:32:53+00:00",
+      "published_utc": "2026-12-08T08:43:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T08:32:53.463217+00:00",
- "collected_at_utc": "2026-12-08T08:32:53.463217+00:00",
+ "generated_at_utc": "2026-12-08T08:42:59.831476+00:00",
+ "collected_at_utc": "2026-12-08T08:42:59.831476+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 939,
+  "japan": 937,
   "china": 932,
-  "taiwan": 309,
-  "korea": 820
+  "taiwan": 310,
+  "korea": 821
  },
- "elapsed_s": 29.5,
+ "elapsed_s": 43.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T08:25:42+00:00"
+   "newest": "2026-12-08T08:33:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T08:06:39+00:00"
+   "newest": "2026-12-08T08:30:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:51:19+00:00"
+   "newest": "2026-12-08T08:14:38+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:51:22+00:00"
+   "newest": "2026-12-08T08:14:38+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T08:32:05+00:00"
+   "newest": "2026-12-08T08:41:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:18:37+00:00"
+   "newest": "2026-12-08T08:22:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:48:36+00:00"
+   "newest": "2026-12-08T08:25:31+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-07T08:30:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208001235:0-china-s-politburo-sticks-to-policy-playbook-while-quietly-sharpening-focus-on-tech/",
+   "published_utc": "2026-12-08T08:32:00+00:00",
+   "title_original": "China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d2b8361dd028031"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -378,23 +395,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5a1a512403d54185"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208001158:0-china-s-politburo-sticks-to-policy-playbook-while-quietly-sharpening-focus-on-tech/",
-   "published_utc": "2026-12-08T08:17:00+00:00",
-   "title_original": "China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "58ce4e77dedcc199"
   },
   {
    "source_id": "tradingview_live",
@@ -1011,24 +1011,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6d4b6f1c1e1508e5"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
-   "published_utc": "2026-12-08T05:05:36+00:00",
-   "title_original": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd3d6c87e6d7c09d"
   },
   {
    "source_id": "gn_asia_ft",
@@ -2363,6 +2345,23 @@
   {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
+   "title_en": "Taiwan's AI supply chain looks to cash in on emissions cuts",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN1hpb3lIUGdsdDMyT1VqVnJRVHZhRGFhaW5yZm9ySEdKRlZJa1UtSlJKdDRWWkZRLS04elgtQklweVpXZ0h1alI2VGRRQzNnczVxTGowYXNuNTJ5QWFwaWxQNHcwaWo1aUsxODVtcUhPTlNnb3RZVWNlOHdTbUVMQ1V2SWMwOGN3U2RiTXlKdWg4alBfNkJLRHhPSnFLTFpxUFBXRlROLTNFQQ?oc=5",
+   "published_utc": "2026-12-07T23:06:23+00:00",
+   "title_original": "Taiwan's AI supply chain looks to cash in on emissions cuts",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "21a4d1a2e7205108"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
    "title_en": "Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and edge computing",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFJEaUJxWkYyb2FiWE9Fd3RpdkJhaWxDaVBfcFhqUkVwUTBzaEVhTVpSNEE4WW5HYllVTUREZTVTVm0zZG96QkpSOUZNX2pwZ1lhSjd5LV84WjQzM3hoMTRLQmdtUER4MHVHcFpHRlZ4amg2QnNvbExzR0M1eDBLSTRFSWNHZVBzX3VaV2JUcDJaZjVlMGVpazJrUHFYRE9fZ3FZU0NWZXBrNy1uSExubE5ER2tqbWsxYVNISUxUeWdKQjM4?oc=5",
    "published_utc": "2026-12-07T23:06:00+00:00",
@@ -3473,6 +3472,24 @@
    "live_wire": false,
    "manual": false,
    "id": "907f3d1de8d5d68e"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국경제TV",
+   "title_en": "Kim Jin-il, Monetary Policy Committee member, “Monetary policy must avoid major mistakes.”",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sZWZHY0JGbjktMzJTdFEzSEpLRjdGYXVYWkJMLXZHRV92anRlTXpVUTRwaE9TbHM1dWoxTlpKRmtoNUFzN0VWRkhaaTVvWVgzbl93ZlhWZGNZekxuMU8wVHk1X3RxYlFrN0ZENG90WjMyOXhVbXBN?oc=5",
+   "published_utc": "2026-12-07T06:56:00+00:00",
+   "title_original": "김진일 금통위원 ＂통화정책, 크게 틀리는 것 피해야＂",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5093cb3e2d68be1"
   },
   {
    "source_id": "investing_econ",
@@ -51880,23 +51897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "71081751645c7221"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "\"Anthropic's malicious IPO\" + \"NVIDIA CEO Jensen Huang scandal\"...The collapse of the AI/semiconductor bubble seems to finally reach a decisive moment | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964642?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-13T21:30:00+00:00",
-   "title_original": "｢アンソロピックの悪質IPO｣＋｢エヌビディアのジェンスン･ファンCEOスキャンダル｣……ついにAI･半導体バブル崩壊は決定的瞬間を迎えそうだ | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5388e56ce925022"
   },
   {
    "source_id": "manual_ia",
