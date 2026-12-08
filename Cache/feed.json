@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T10:12:59.143366+00:00",
- "collected_at_utc": "2026-12-08T10:12:59.143366+00:00",
+ "generated_at_utc": "2026-12-08T10:22:43.444517+00:00",
+ "collected_at_utc": "2026-12-08T10:22:43.444517+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 934,
-  "china": 930,
+  "japan": 933,
+  "china": 931,
   "taiwan": 311,
   "korea": 825
  },
- "elapsed_s": 45.5,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T09:55:07+00:00"
+   "newest": "2026-12-08T10:17:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:55:44+00:00"
+   "newest": "2026-12-08T03:10:46+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T10:11:34+00:00"
+   "newest": "2026-12-08T10:21:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,8 +345,26 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China stocks halt 5 days of losses after Politburo promise of stability and trade data",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0K9:0/",
+   "published_utc": "2026-12-08T10:20:53+00:00",
+   "title_original": "Ações da China interrompem 5 dias de perdas após promessa de estabilidade do Politburo e dados comerciais",
+   "region": "china",
+   "topics": [
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "ce7d574bc56b246f"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T09:50:44+00:00",
@@ -360,7 +378,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1427,24 +1445,6 @@
    "live_wire": false,
    "manual": false,
    "id": "89210f9a705e13d3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Firm Capex, Exports Likely to Support Japan Economy — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008825:0-firm-capex-exports-likely-to-support-japan-economy-market-talk/",
-   "published_utc": "2026-12-08T04:22:00+00:00",
-   "title_original": "Firm Capex, Exports Likely to Support Japan Economy — Market Talk",
-   "region": "japan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f501afc64537649a"
   },
   {
    "source_id": "investing_fx",
@@ -3177,8 +3177,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3192,7 +3192,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6679,8 +6679,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6694,7 +6694,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",

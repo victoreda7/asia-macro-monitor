@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T10:12:59.143366+00:00
+Última coleta: 2026-12-08T10:22:43.444517+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          934
-  🇨🇳 China          930
+  🇯🇵 Japão          933
+  🇨🇳 China          931
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
+  - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
   - [korea] Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?
   - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
-  - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T10:12:59+00:00",
+      "published_utc": "2026-12-08T10:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
