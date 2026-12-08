@@ -7,16 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T02:32:41.799539+00:00
+Última coleta: 2026-12-08T02:42:42.140036+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          951
-  🇨🇳 China          921
+  🇯🇵 Japão          948
+  🇨🇳 China          926
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  821
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
+  - [china] China Nov Exports +23.4% on Year in Yuan Terms
+  - [china] China Nov Imports +34.3% on Year in Yuan Terms
+  - [china] China Nov Trade Surplus CNY791B
+  - [china] China Nov Trade Surplus $117.5B; Expected Surplus $122.6B
+  - [china] China Nov Exports +30.2% on Year; Expected +31.0%
+  - [china] China Nov Imports +41.8% on Year; Expected +40.9%
   - [japan] Stronger Yen Seen Favoring Japan's Domestic Earners — Market Talk
   - [japan] JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk
   - [japan] Japan’s revised data show deeper contraction on weaker exports
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN Q3 REVISED GDP: NET EXPORT CONTRIBUTION -0.7 PCT POINT VS. PRELIM -0.6 POINT; MEDIAN FORECAST -0.6 POINT
   - [japan] JAPAN Q3 REVISED GDP: PRIVATE RESIDENTIAL INVESTMENT CONTRIBUTION -0.1 POINT VS. PRELIM -0.0 POINT
   - [japan] JAPAN Q3 REVISED GDP: PRIVATE INVENTORIES CONTRIBUTION -0.1 PCT POINT VS. PRELIM +0.0 POINT; MEDIAN FORECAST +
-  - [japan] JAPAN Q3 REVISED GDP: PRIVATE CONSUMPTION CONTRIBUTION -0.1 PCT POINT VS. PRELIM -0.1 POINT
-  - [japan] JAPAN Q3 REVISED GDP: CAPEX CONTRIBUTION +0.3 PCT POINT VS. PRELIM +0.3 POINT
-  - [japan] JAPAN Q3 GDP REVISED DOWN AS HOUSING INVESTMENT, NET EXPORTS TURN OUT TO BE SLIGHTLY WEAKER THAN INITIALLY EST
-  - [japan] JAPAN Q3 REVISED GDP: DOMESTIC DEMAND CONTRIBUTION +0.5 PCT POINT VS. PRELIM +0.6 POINT; MEDIAN FORECAST +0.6 
-  - [japan] BREAKING NEWS: Japan logs current account surplus of 1.90 trillion yen in Oct.
-  - [japan] JAPAN Q3 REVISED REAL GDP: +1.2% Y/Y VS. PRELIM +1.1%; MEDIAN FORECAST +1.1%
-  - [japan] Japan Jul-Sep Revised Capex +1.8%; Prelim +1.6%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T02:32:42+00:00",
+      "published_utc": "2026-12-08T02:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

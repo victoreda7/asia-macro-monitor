@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T02:32:41.799539+00:00",
- "collected_at_utc": "2026-12-08T02:32:41.799539+00:00",
+ "generated_at_utc": "2026-12-08T02:42:42.140036+00:00",
+ "collected_at_utc": "2026-12-08T02:42:42.140036+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 951,
-  "china": 921,
+  "japan": 948,
+  "china": 926,
   "taiwan": 307,
-  "korea": 821
+  "korea": 819
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:00:00+00:00"
+   "newest": "2026-12-08T00:41:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T22:01:05+00:00"
+   "newest": "2026-12-08T02:09:35+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:10:00+00:00"
+   "newest": "2026-12-08T02:34:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 26,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:39:42+00:00"
+   "newest": "2026-12-08T01:25:09+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T02:22:04+00:00"
+   "newest": "2026-12-08T02:41:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,132 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T09:04:23+00:00"
+   "newest": "2026-12-07T13:26:22+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Iron ore slides as China stimulus hopes vanish, supply pressure persists",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J02F:0-iron-ore-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/",
+   "published_utc": "2026-12-08T02:37:55+00:00",
+   "title_original": "Iron ore slides as China stimulus hopes vanish, supply pressure persists",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e043b04f80630279"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Exports +23.4% on Year in Yuan Terms",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611_20261207008614:0-china-nov-exports-23-4-on-year-in-yuan-terms/",
+   "published_utc": "2026-12-08T02:33:00+00:00",
+   "title_original": "China Nov Exports +23.4% on Year in Yuan Terms",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d81079a01b25b665"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Imports +34.3% on Year in Yuan Terms",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611_20261207008615:0-china-nov-imports-34-3-on-year-in-yuan-terms/",
+   "published_utc": "2026-12-08T02:33:00+00:00",
+   "title_original": "China Nov Imports +34.3% on Year in Yuan Terms",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d33c46cfe6c19eae"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Trade Surplus CNY791B",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611_20261207008616:0-china-nov-trade-surplus-cny791b/",
+   "published_utc": "2026-12-08T02:33:00+00:00",
+   "title_original": "China Nov Trade Surplus CNY791B",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1830c47433a00dbc"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Trade Surplus $117.5B; Expected Surplus $122.6B",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611_20261207008613:0-china-nov-trade-surplus-117-5b-expected-surplus-122-6b/",
+   "published_utc": "2026-12-08T02:32:00+00:00",
+   "title_original": "China Nov Trade Surplus $117.5B; Expected Surplus $122.6B",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7456ed55e1787b59"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Exports +30.2% on Year; Expected +31.0%",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611_20261207008611:0-china-nov-exports-30-2-on-year-expected-31-0/",
+   "published_utc": "2026-12-08T02:32:00+00:00",
+   "title_original": "China Nov Exports +30.2% on Year; Expected +31.0%",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ce1594d0288054a5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Imports +41.8% on Year; Expected +40.9%",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008611_20261207008612:0-china-nov-imports-41-8-on-year-expected-40-9/",
+   "published_utc": "2026-12-08T02:32:00+00:00",
+   "title_original": "China Nov Imports +41.8% on Year; Expected +40.9%",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2c53de540d1a69b6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1542,6 +1663,24 @@
    "id": "10adee14fad91ed1"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "OBC 뉴스",
+   "title_en": "Observatory｜Korea Economic Research Institute: “The Bank of Korea will raise rates one or two more times”… Interest rates strike back amid the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IZzMzLU8wZUZBcGxWSWVwclFhOFZOM3QwZklHMEN4Yi1YQ3Q0cHRXZm9MaXk4ZzJGUTBabU9fUm5NNVg5M2EyWExKdmtWQVYzSXFDa2pIRVlOT1k5ZzNoZDhIXzlWU1hza3c?oc=5",
+   "published_utc": "2026-12-07T13:26:22+00:00",
+   "title_original": "전망대｜한경연 “한은 한두 차례 더 인상”...반도체 호황에 금리의 역습",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d4e81cdd8d3e1603"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Bloomberg: EU plans to introduce tariffs and export controls to reduce dependence on China | International",
@@ -2221,7 +2360,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -2232,7 +2371,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d6e57690524f1113"
+   "id": "c2e4832cf87e9803"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51767,143 +51906,6 @@
    "live_wire": false,
    "manual": false,
    "id": "801cd983ba888292"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Banned Nvidia chips traced to Alice Huang-linked data center in Shanghai - report",
-   "url": "https://www.tradingview.com/news/seekingalpha:705516fde094b:0-banned-nvidia-chips-traced-to-alice-huang-linked-data-center-in-shanghai-report/",
-   "published_utc": "2026-11-13T08:57:57+00:00",
-   "title_original": "Banned Nvidia chips traced to Alice Huang-linked data center in Shanghai - report",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "914f683f668f50d1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Haisum Engineering's Unit Signs 1.4 Billion Yuan EPC Contract For UK Waste-To-Energy Project",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46U0W0:0-china-haisum-engineering-s-unit-signs-1-4-billion-yuan-epc-contract-for-uk-waste-to-energy-project/",
-   "published_utc": "2026-11-13T08:53:25+00:00",
-   "title_original": "China Haisum Engineering's Unit Signs 1.4 Billion Yuan EPC Contract For UK Waste-To-Energy Project",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cf976c74e4445e88"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Appier Group, Inc. Raises FY26 Operating Income Guidance to JPY 5.9B",
-   "url": "https://www.tradingview.com/news/tradingview:c805617b13cf8:0-appier-group-inc-raises-fy26-operating-income-guidance-to-jpy-5-9b/",
-   "published_utc": "2026-11-13T08:49:00+00:00",
-   "title_original": "Appier Group, Inc. Raises FY26 Operating Income Guidance to JPY 5.9B",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "38124d14568764c0"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "As Google completes security measures to export precision maps abroad, such as covering military and..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80R2xzOWFPVFNSME9PRVg5TnUwRHpMM011dDlLSjY0VjZRWTFjX25qRG5aNGszTTdxanQwdWRLOVFVeTRKRms2eHRVRXlrUWV6d2c?oc=5",
-   "published_utc": "2026-11-13T08:46:51+00:00",
-   "title_original": "As Google completes security measures to export precision maps abroad, such as covering military and..",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d3393df2f45a1971"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The government is pushing to convert unused credit card points into local currency from May next yea..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5SVdDUk5xbEwySEtKblBFUjJKeXFjS29Nc2ZFWUFCV240c2dvbFBnaW1sU2FoMzJKVEZTc1YyZ3doTVpKQ3hTemM0ODhTVmxPU2c?oc=5",
-   "published_utc": "2026-11-13T08:46:50+00:00",
-   "title_original": "The government is pushing to convert unused credit card points into local currency from May next yea..",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "18b7e1eb91670860"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Google to compete with Korean mapping firms after Seoul clears high-resolution map exports",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqM3hQdk5SWThzdUlLOUFidFhsbnFra0ZOSjdsZGFjTW1EUFRlLXR1R0laT0NEUHI1YWFxa3UtbkhlbjdDdnhpY09zMzJTU0NHWGNWMzRubFZwejh6ZGZLcWY2RGJqMkJHR21BWjNWNHRaQUZ5bkw2SzlR?oc=5",
-   "published_utc": "2026-11-13T08:41:00+00:00",
-   "title_original": "Google to compete with Korean mapping firms after Seoul clears high-resolution map exports",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e6ac97cda53e91d6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Post Bank Lifts Annual Earnings Outlook On Increased Policy Interest Rates",
-   "url": "https://www.tradingview.com/news/dpa_afx:b107db57f18fe:0-japan-post-bank-lifts-annual-earnings-outlook-on-increased-policy-interest-rates/",
-   "published_utc": "2026-11-13T08:34:39+00:00",
-   "title_original": "Japan Post Bank Lifts Annual Earnings Outlook On Increased Policy Interest Rates",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f88807a14cec2dec"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan core inflation seen above BOJ target for second month in October: Reuters poll",
-   "url": "https://www.investing.com/news/economy-news/japan-core-inflation-seen-above-boj-target-for-second-month-in-october-reuters-poll-5024414",
-   "published_utc": "2026-11-13T08:24:39+00:00",
-   "title_original": "Japan core inflation seen above BOJ target for second month in October: Reuters poll",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "43ae4fec5afab913"
   },
   {
    "source_id": "manual_ia",
