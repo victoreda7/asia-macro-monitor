@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T11:32:47.868294+00:00
+Última coleta: 2026-12-08T11:42:41.415718+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          933
@@ -17,7 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Metallurgical Corporation Of China Says It Plans To Invest 400 Million Yuan In New Fund
+  - [china] Asymchem Laboratories (Tianjin) Plans To Invest 3.5 Billion Yuan In Projects
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
+  - [china] China Merchants Shekou Industrial Zone November Contract Sales At 13.8 Billion Yuan
   - [china] China's iron ore imports see third consecutive annual drop in November
   - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
   - [china] China's soybean imports fall in November to the lowest level for the month in eight years
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk
   - [japan] Economic Watcher Survey declines for 2 consecutive months; economic outlook revised downwards
   - [japan] Japan's new defense spending not to be determined by GDP ratio: gov't
-  - [china] Chinese smugglers said to reroute Nvidia chips through Europe
-  - [china] Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East
-  - [korea] Sk Hynix No Plan To Sell Stake In Chongqing Unit In China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T11:32:48+00:00",
+      "published_utc": "2026-12-08T11:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
