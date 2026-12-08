@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T03:32:43.497688+00:00",
- "collected_at_utc": "2026-12-08T03:32:43.497688+00:00",
+ "generated_at_utc": "2026-12-08T03:42:41.458281+00:00",
+ "collected_at_utc": "2026-12-08T03:42:41.458281+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 947,
-  "china": 926,
+  "china": 927,
   "taiwan": 307,
-  "korea": 820
+  "korea": 819
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:29:00+00:00"
+   "newest": "2026-12-08T02:52:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T11:56:00+00:00"
+   "newest": "2026-12-08T00:13:21+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T14:31:30+00:00"
+   "newest": "2026-12-08T03:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T10:30:00+09:00"
+   "newest": "2026-12-08T12:35:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T03:30:56+00:00"
+   "newest": "2026-12-08T03:40:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:28:43+00:00"
+   "newest": "2026-12-08T03:19:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China November iron ore imports post annual declines for a third month",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05U:0-china-november-iron-ore-imports-post-annual-declines-for-a-third-month/",
+   "published_utc": "2026-12-08T03:36:32+00:00",
+   "title_original": "China November iron ore imports post annual declines for a third month",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0fcce4ac913155f0"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 30-Year JGBs on December 8, 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261208.htm",
+   "published_utc": "2026-12-08T03:35:00+00:00",
+   "title_original": "Auction Result of 30-Year JGBs on December 8, 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ba15bb17d03edd73"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -464,6 +498,24 @@
    "id": "8f28ef05eb069996"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan logs current account surplus of 1.90 trillion yen in Oct.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00cW1RZUNyaXNuM2dFWGJ3SmNIMm4wbkFfQWhzekJMYjNhbENzYkdKTGtuTlBjTW5fYUx2VGdGQnlLUzRmQXY0aGtWNXVRb2hUZWN0TVFHTGZoZw?oc=5",
+   "published_utc": "2026-12-08T03:01:00+00:00",
+   "title_original": "Japan logs current account surplus of 1.90 trillion yen in Oct.",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff0978b17ff83d8d"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China Export Growth Eases for Second Straight Month",
@@ -497,6 +549,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ebe4f6ce25b73d1b"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
+   "published_utc": "2026-12-08T02:52:00+00:00",
+   "title_original": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2464f48696e9eb12"
   },
   {
    "source_id": "tradingview_live",
@@ -567,6 +636,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e043b04f80630279"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Trade Surplus Swells Closer to Record Despite Import Surge",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV25leklid3hSUVF2aXhNMmhzY292M3VQbE84MXhvZ0pWVnEwdndxUDVSS3VRNW5kaDZ6R0RTM3Q1MGJzZ2F5eVVBeUwyMU41SU8wU19HVjRSLXBuU3F1VEhvTmVUazZIaW1GbFdCR2xyakVRZnJuM1dySXVwM1JVUVVPaWpXdDdSZ1pid1dCRUhiTHBSR1k3RFRoLXVhNGNZcjRHWm5jOW4zY3VHa0N4NnVIMFN4QQ?oc=5",
+   "published_utc": "2026-12-08T02:36:00+00:00",
+   "title_original": "China Trade Surplus Swells Closer to Record Despite Import Surge",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6d4b6f1c1e1508e5"
   },
   {
    "source_id": "tradingview_live",
@@ -7354,24 +7440,6 @@
    "id": "ba8d46d3a4cc6db0"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国青年网",
-   "title_en": "On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CZWtXc205OGFUMThnbF9aV0hQMk9kRnh4eHdaUmV0dlhETElIc1NyNmFHMUFZRHc0a3BmM0ZWY1IzQmtsN3dRT2thdWhxeHhMTFhNNEZxNkR0RlBPRjZBaXplUTlwT0U?oc=5",
-   "published_utc": "2026-12-04T01:45:00+00:00",
-   "title_original": "12月4日央行开展2230亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5fa62209ac945713"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
@@ -7404,6 +7472,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7a2b3ad6064133d4"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 4, the central bank launched a 223 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqamVUUmZZd3NxTTNGQ2hGZmxCbzhNOEdrYnhYVGpoejNGSldObFlCX1hlcUQtOFlldTZ5bmlVVkVoSzFXb1JlUWl0bzdzaF9Sa04xdFJZS0dnS1VCVEEzLWI0Sl83dm9K?oc=5",
+   "published_utc": "2026-12-04T01:39:39+00:00",
+   "title_original": "12月4日央行开展2230亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "af40221a5191c4a2"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51817,93 +51903,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5d226e3b6a8cd529"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国基金报",
-   "title_en": "Scaled-down sequel! The central bank will launch a 200 billion yuan buyout reverse repurchase operation next week",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93dnJCSy1QQVd3clF1Q09IYTRITENYazBnXzN5NkUyXzFKVzhQVlVnbDFJUUYwZHRMZFRNcnJ0bWFmdHZlU2ZNNzhtZERRTHlFeHVvcXZrT1BKdmNCTU1pWHNOWXh3eWJXbDdEQl9teWFTeXI5NXFsM1l3?oc=5",
-   "published_utc": "2026-11-13T11:08:00+00:00",
-   "title_original": "缩量续作！央行将于下周开展2000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9a18f7a9f5e6f29"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "ThePaper.cn",
-   "title_en": "Central Bank: Launch 200 billion yuan buyout reverse repurchase operation on November 16",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTWx3ZXA1NXB0b0VOdHlORU44Yk1MSlFHS0VLdWNxMFZYX0ZlelFrS1lTOTFSa1c0UWdlUFMzNnlBOGY0VHMzRm15QzlHMm9zNzNtTWtmYWZ1ejFfZGFIVg?oc=5",
-   "published_utc": "2026-11-13T11:04:49+00:00",
-   "title_original": "央行：11月16日开展2000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "21929de31608faac"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "3 mega banks G's interim results show record high profits, boosted by Bank of Japan interest rate hike, full-year forecast revised upwards (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xLVhKci1tY3h2LW93U2dyTGRSSEpmR01CRXpHc1Qya1RyYkJ2eFZUeGZlaE5KcExYOURjTm92Wm44aVczWG1JNEtfZDVZaG1MV1NVeGZNVkNxUGR4aE82MHlNRmxsamFkM25EM3pIYXJuVUF4R3NEZ0EwamthbTQ?oc=5",
-   "published_utc": "2026-11-13T11:04:34+00:00",
-   "title_original": "3メガバンクG中間決算で過去最高益 日銀利上げ追い風に 通期予想も上方修正（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b634450075c639c7"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Dollar bulls stampede to best week Since Sept; Yen teeters near 160 By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdmhBdlNsUUJtYjZUOTNBUmt0WlpQLWlTRmQ4LXZLRFZIWlhqLVkta0JORi13aTcxSkdybl9HWm5FanZPbDd1UVVLeUxtN1lwLWJ4LXlLdWhhYXkyOS1FWUNIU2tjX0dqSmJLUGgzWlBnbUY2U0ZfMno4SGFnMHNWemtEVFJIRmRGLTBPbUpoODBkd0d3a0JpUWtHdmNBaVczbWpQVENUUVJ5WG1YUHZ4UGxVTFA5XzhUNk5hNW10X29mS1R3cEE?oc=5",
-   "published_utc": "2026-11-13T11:03:35+00:00",
-   "title_original": "Dollar bulls stampede to best week Since Sept; Yen teeters near 160 By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "91489237af0ac384"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "GRAVITY Co., Ltd. (GRVY) Q3 Net Profit Rose 7.7% YoY to KRW 21.4B",
-   "url": "https://www.tradingview.com/news/tradingview:f642ab15fe35f:0-gravity-co-ltd-grvy-q3-net-profit-rose-7-7-yoy-to-krw-21-4b/",
-   "published_utc": "2026-11-13T11:00:00+00:00",
-   "title_original": "GRAVITY Co., Ltd. (GRVY) Q3 Net Profit Rose 7.7% YoY to KRW 21.4B",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "36baac8c329716c1"
   },
   {
    "source_id": "manual_ia",

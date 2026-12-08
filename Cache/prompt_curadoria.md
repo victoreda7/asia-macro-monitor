@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T03:32:43.497688+00:00
+Última coleta: 2026-12-08T03:42:41.458281+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          947
-  🇨🇳 China          926
+  🇨🇳 China          927
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  820
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [china] China November iron ore imports post annual declines for a third month
+  - [japan] Auction Result of 30-Year JGBs on December 8, 2026
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
   - [china] China November rare earth exports jump 17% from prior month
@@ -24,12 +26,15 @@ Total: 3000 manchetes
   - [japan] Stock prices fall, sell orders for semiconductors
   - [china] China trade surplus widens as imports beat forecasts, exports growth cools
   - [china] China nears record trade surplus as exports power through headwinds
+  - [japan] Japan logs current account surplus of 1.90 trillion yen in Oct.
   - [china] China Export Growth Eases for Second Straight Month
   - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
+  - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
   - [china] China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
+  - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
   - [china] China Nov Exports +23.4% on Year in Yuan Terms
   - [china] China Nov Imports +34.3% on Year in Yuan Terms
   - [china] China Nov Trade Surplus CNY791B
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Warning against Scams Using the Bank of Japan's Name
   - [japan] Japan’s Economic Contraction Confirmed on Weak Net Exports
   - [china] Conclusions from Nvidia lawyer's testimony on chip sales in China
-  - [china] Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says
-  - [korea] (LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle
-  - [japan] CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARC
-  - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
-  - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T03:32:43+00:00",
+      "published_utc": "2026-12-08T03:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
