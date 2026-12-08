@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T21:04:30.848605+00:00
+Última coleta: 2026-12-08T21:12:50.793570+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          928
-  🇨🇳 China          933
+  🇯🇵 Japão          929
+  🇨🇳 China          932
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
   - [china] Nvidia Faces Fresh Scrutiny As U.S. Charges Three In Alleged China Chip Diversion Scheme
+  - [japan] <The end of the Reiwa rice turmoil> The reason why a major rice wholesaler turned from its highest profits to 
   - [china] China’s Inflation Likely Eased in November, Caixin Survey Shows
   - [china] The US Department of Justice indicts the CEO and owner of a Chinese company on suspicion of violating export c
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
   - [china] China Merchants Shekou Industrial Zone November Contract Sales At 13.8 Billion Yuan
   - [china] China's iron ore imports see third consecutive annual drop in November
-  - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T21:04:31+00:00",
+      "published_utc": "2026-12-08T21:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
