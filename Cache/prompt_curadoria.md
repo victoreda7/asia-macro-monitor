@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T06:22:41.118666+00:00
+Última coleta: 2026-12-08T06:33:39.734948+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          934
+  🇯🇵 Japão          942
+  🇨🇳 China          933
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says
+  - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
+  - [china] Iron ore drops to late-November low as China stimulus hopes fade
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026 (For JGB Market Special Participants)
   - [korea] Korean won strengthens against dollar, yen on rising chip exports
   - [china] China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
   - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
-  - [china] China Rebuilds Oil Stocks as Imports Top Pre-War Levels
-  - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
-  - [china] China's trade surplus hits record $1.16 trillion as exports stay strong
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T06:22:41+00:00",
+      "published_utc": "2026-12-08T06:33:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
