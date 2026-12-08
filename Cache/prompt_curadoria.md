@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T05:03:04.627978+00:00
+Última coleta: 2026-12-08T05:12:41.088954+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
-  🇨🇳 China          933
+  🇯🇵 Japão          941
+  🇨🇳 China          934
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  817
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
   - [japan] Japan's Jul.-Sep. GDP growth revised down to minus 0.8%
   - [china] China’s trade surplus hits $1.16T as November exports rise 30.2%
   - [china] China stocks climb on Politburo stability pledge, record trade surplus
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Developing | China’s exports jump, imports surge as trade surplus nears record
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
-  - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T05:03:04+00:00",
+      "published_utc": "2026-12-08T05:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
