@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T09:33:04.313764+00:00
+Última coleta: 2026-12-08T09:42:42.850610+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          936
-  🇨🇳 China          930
+  🇯🇵 Japão          935
+  🇨🇳 China          929
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  823
+  🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
@@ -46,6 +46,7 @@ Total: 3000 manchetes
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] China Copper Imports Jumped in November as Arbitrage Window Open
+  - [china] China’s Copper Imports Surge as Traders Rush to Ease Squeeze
   - [china] China's Export Strength Likely to Persist Into 2027 — Market Talk
   - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
   - [korea] Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Revised Data Show Deeper Contraction on Weaker Exports
   - [korea] Korean won strengthens against dollar, yen on rising chip exports
   - [china] China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027
-  - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T09:33:04+00:00",
+      "published_utc": "2026-12-08T09:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
