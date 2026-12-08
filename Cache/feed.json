@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-08T19:52:43.647720+00:00",
- "collected_at_utc": "2026-12-08T19:52:43.647720+00:00",
+ "generated_at_utc": "2026-12-08T20:02:47.935689+00:00",
+ "collected_at_utc": "2026-12-08T20:02:47.935689+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,16 @@
   "taiwan": 312,
   "korea": 828
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 34.0,
  "sources": [
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -51,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T12:30:02+00:00"
+   "newest": "2026-12-08T10:05:45+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-08T19:50:45+00:00"
+   "newest": "2026-12-08T19:51:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T19:30:25+00:00"
+   "newest": "2026-12-08T19:42:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T14:04:08+00:00"
+   "newest": "2026-12-08T19:50:45+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -179,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T22:12:05+09:00"
+   "newest": "2026-12-09T04:59:05+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T19:12:22+00:00"
+   "newest": "2026-12-08T19:45:58+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +275,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T19:51:13+00:00"
+   "newest": "2026-12-08T20:00:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,15 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T17:03:27+00:00"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-08T15:21:30+00:00"
+   "newest": "2026-12-08T14:03:28+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -339,11 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:48:44+00:00"
+   "newest": "2026-12-08T11:47:22+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_cn_xinhua": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208006002:0-u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-wsj/",
+   "published_utc": "2026-12-08T19:57:00+00:00",
+   "title_original": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3b0c8d37d201271e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -377,23 +396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "afa19c66224dbee3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208006002:0-u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-wsj/",
-   "published_utc": "2026-12-08T18:32:00+00:00",
-   "title_original": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3b0c8d37d201271e"
   },
   {
    "source_id": "tradingview_live",
@@ -1779,7 +1781,7 @@
    "source_name": "Financial Times",
    "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "published_utc": "2026-12-08T05:00:37+00:00",
    "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "region": "china",
    "topics": [
@@ -1796,7 +1798,7 @@
    "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "published_utc": "2026-12-08T05:00:29+00:00",
    "title_original": "Chinese smugglers reroute AI chips through Europe",
    "region": "china",
    "topics": [
@@ -2463,24 +2465,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0fd20c7667a043c2"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "TradingView",
-   "title_en": "Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KSEdib1NWekNaQnp1WEpsZ3lEZVEzdDB4Z0VUUl8wa3NMSkMtSlF4TEtRd0tibHJXbFYxU1FWYUdQNDB3Qi12NlNMODdQWHN5UlJNZWFWa3JkNTFJajh5cnNVNktENlV2?oc=5",
-   "published_utc": "2026-12-08T00:16:10+00:00",
-   "title_original": "중동발 '물가 쇼크'에…한국은행 금통위 '인상 소수의견' 등장",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ae92db6b714eb3e4"
   },
   {
    "source_id": "gn_jp_investing",
@@ -8592,6 +8576,24 @@
    "id": "bd1c438dfad62485"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "TradingView",
+   "title_en": "Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KSEdib1NWekNaQnp1WEpsZ3lEZVEzdDB4Z0VUUl8wa3NMSkMtSlF4TEtRd0tibHJXbFYxU1FWYUdQNDB3Qi12NlNMODdQWHN5UlJNZWFWa3JkNTFJajh5cnNVNktENlV2?oc=5",
+   "published_utc": "2026-12-04T04:44:35+00:00",
+   "title_original": "중동발 '물가 쇼크'에…한국은행 금통위 '인상 소수의견' 등장",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae92db6b714eb3e4"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "AI storage boom lifts NAND sales to record, locks up 2028 supply",
@@ -8766,8 +8768,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
-   "published_utc": "2026-12-04T02:24:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
+   "published_utc": "2026-12-04T02:23:57+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -8777,7 +8779,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8b5370c00a2c187f"
+   "id": "7a8419ee94643194"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -13921,7 +13923,7 @@
    "source_name": "Financial Times",
    "title_en": "China hits back at US ‘risk’ warning as trade truce deadline looms",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDMzNXlvdGczX3ZkZ0NmNTBzSWtQdXM0ekNLX0dXUDFNRkRZRElHbjVQQm1udU8yTVNVNDdzNEtFbTJDS3ZvUmRlTE9oWXZocmlSS3VNYTVHVUoyeGk1eUJycVQzWkhjakQ0NjM0RGUzdVZmQ1J1eGFIOHJucnplMUxOeHk?oc=5",
-   "published_utc": "2026-12-02T05:58:42+00:00",
+   "published_utc": "2026-12-02T05:57:52+00:00",
    "title_original": "China hits back at US ‘risk’ warning as trade truce deadline looms",
    "region": "china",
    "topics": [

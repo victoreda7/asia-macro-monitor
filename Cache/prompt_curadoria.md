@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T19:52:43.647720+00:00
+Última coleta: 2026-12-08T20:02:47.935689+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          929
@@ -17,9 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 14,980.95, Implies 80% Upside
   - [japan] Advantest Corp. Stock 12‑Month Price Target Cut to JPY 45,681.82, Implies 64% Upside
-  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [china] Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales
   - [china] Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme
   - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T19:52:43+00:00",
+      "published_utc": "2026-12-08T20:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
