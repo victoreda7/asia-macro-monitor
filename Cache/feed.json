@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T12:22:43.728070+00:00",
- "collected_at_utc": "2026-12-08T12:22:43.728070+00:00",
+ "generated_at_utc": "2026-12-08T12:33:48.926935+00:00",
+ "collected_at_utc": "2026-12-08T12:33:48.926935+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 933,
-  "china": 931,
-  "taiwan": 309,
+  "china": 930,
+  "taiwan": 310,
   "korea": 827
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 95.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:34:00+00:00"
+   "newest": "2026-12-08T12:20:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T12:16:15+00:00"
+   "newest": "2026-12-08T12:22:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:13:52+00:00"
+   "newest": "2026-12-08T10:47:40+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T12:22:14+00:00"
+   "newest": "2026-12-08T12:33:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T04:59:04+00:00"
+   "newest": "2026-12-08T08:00:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T10:56:00+00:00"
+   "newest": "2026-12-08T12:12:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "CPI inflation stays above 2% alert threshold for 7th straight month",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CYmVQcUVjcUIzYy14X19sVTFfUFRibTNHNkVJUVNxc2g3NFFTRVdCVVhlMHE2dGxjbF9MZ1NYS3prcklUS3k5Z0lPdDdIMmdLSXJaNU53Zw?oc=5",
+   "published_utc": "2026-12-08T12:20:00+00:00",
+   "title_original": "CPI inflation stays above 2% alert threshold for 7th straight month",
+   "region": "taiwan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b7c8b54e9c88afaa"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Beincrypto",
@@ -1499,23 +1516,6 @@
   {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
-   "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
-   "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "49d4976362158a80"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
    "published_utc": "2026-12-08T05:01:05+00:00",
@@ -1529,6 +1529,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8530f624bf232c94"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
+   "published_utc": "2026-12-08T05:00:37+00:00",
+   "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "49d4976362158a80"
   },
   {
    "source_id": "gn_asia_ft",
@@ -1668,11 +1685,28 @@
    "id": "ba15bb17d03edd73"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:33:20+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
-   "published_utc": "2026-12-08T03:24:00+00:00",
+   "published_utc": "2026-12-08T03:24:25+00:00",
    "title_original": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
    "region": "china",
    "topics": [
@@ -1734,23 +1768,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:14:05+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
   },
   {
    "source_id": "nhk_economy",
@@ -7881,7 +7898,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "프라임경제",
    "title_en": "Bank of Korea Governor Shin Hyun-song \"Overseas extreme weather also has an impact on monetary policy conditions.\"",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUi1mQUV4Nmd3cGhoRERLZEZHRGU5bjNaOThYa1lCUUQ1WDhDUENKQnJ2YkFpRVpLcmhCaTNIcW1kNl9xUFp4VzhSd2hUVWdqcFBJa0k3M014c05NaFcwbVE4dU04TVBpcVNsRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYlZHZlZqaDJrYXhtYkRodjhRcEVGOEYyMWx4dFJfc2pEbnVscWZFV2pWRnpFd0J2VlhCWW5xUW1Vc0VqU3M4TlBZdUVZNlJ6dlFDWFducnNDY2ZTRE9zVl9rejEyUUhENGJtUThvV2haQQ?oc=5",
    "published_utc": "2026-12-04T07:06:59+00:00",
    "title_original": "신현송 한은 총재 \"해외 극한기상도 통화정책 여건에 영향\"",
    "region": "korea",
@@ -7893,7 +7910,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a1c6721ea504a575"
+   "id": "73f70a3d0e85d5c4"
   },
   {
    "source_id": "nhk_economy",
@@ -51877,23 +51894,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a35d887430cb3169"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China, US discuss tariffs, farm trade ahead of Xi-Trump meeting",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXM1eUw2ajFCSktRVnp3Sm5fY0ZteUJnclFnemswOWZRSV8tOUVsczh5c3pZSW5OeEdid0RBVXhVQkhWc0EtOUNjTHk0eURRY1Axa2xXblF1cVhPSmVEQVZXT3Q2ZjI5aXVURGVqSV9wc1NzOGg5bWxhWlZWTEt2dGUzUUtoeVFFeFlmMUVzMk1tZmZaM2daWDliXzQzZXdZTmFWMHdXeVQ0Wnl0b3hObQ?oc=5",
-   "published_utc": "2026-11-14T08:38:39+00:00",
-   "title_original": "China, US discuss tariffs, farm trade ahead of Xi-Trump meeting",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "46651d1b05d2d6ac"
   },
   {
    "source_id": "manual_ia",
