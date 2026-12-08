@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T03:52:42.605365+00:00",
- "collected_at_utc": "2026-12-08T03:52:42.605365+00:00",
+ "generated_at_utc": "2026-12-08T04:02:42.628954+00:00",
+ "collected_at_utc": "2026-12-08T04:02:42.628954+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 946,
-  "china": 929,
+  "japan": 945,
+  "china": 930,
   "taiwan": 307,
   "korea": 818
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:24:00+00:00"
+   "newest": "2026-12-08T02:52:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:22:30+00:00"
+   "newest": "2026-12-08T03:33:20+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T03:48:35+00:00"
+   "newest": "2026-12-08T04:01:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:01:00+00:00"
+   "newest": "2026-12-07T14:31:30+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T12:49:57+09:00"
+   "newest": "2026-12-08T12:57:33+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T22:07:55+00:00"
+   "newest": "2026-12-08T00:29:03+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T06:17:09+00:00"
+   "newest": "2026-12-07T11:29:12+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T03:50:56+00:00"
+   "newest": "2026-12-08T04:01:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-08T12:00:00+09:00"
+   "newest": "2026-12-08T13:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:19:06+00:00"
+   "newest": "2026-12-08T03:43:23+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-07T09:04:23+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on consumption tax reduction bill",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
+   "published_utc": "2026-12-08T03:57:33+00:00",
+   "title_original": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ebe4f6ce25b73d1b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China Nov coal imports fall 9% as buyers hold out for lower prices",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05J:0-china-nov-coal-imports-fall-9-as-buyers-hold-out-for-lower-prices/",
+   "published_utc": "2026-12-08T03:55:38+00:00",
+   "title_original": "China Nov coal imports fall 9% as buyers hold out for lower prices",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "27180359d59b7b4e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -414,6 +449,23 @@
    "id": "ba15bb17d03edd73"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:33:20+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk",
@@ -429,40 +481,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6f8b99e75abb530f"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
-   "published_utc": "2026-12-08T03:24:00+00:00",
-   "title_original": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2464f48696e9eb12"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:22:30+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
   },
   {
    "source_id": "tradingview_live",
@@ -602,22 +620,21 @@
    "id": "7d0b4b4b8449f35e"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on consumption tax reduction bill",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
    "published_utc": "2026-12-08T02:52:00+00:00",
-   "title_original": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
-   "region": "japan",
+   "title_original": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
+   "region": "china",
    "topics": [
-    "fiscal",
-    "activity"
+    "trade"
    ],
-   "lang_original": "ja",
-   "translated": true,
+   "lang_original": "en",
+   "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ebe4f6ce25b73d1b"
+   "id": "2464f48696e9eb12"
   },
   {
    "source_id": "tradingview_live",
@@ -1332,23 +1349,6 @@
    "live_wire": true,
    "manual": false,
    "id": "deb9ab1fed6de277"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%",
-   "url": "https://www.tradingview.com/news/dpa_afx:8455ff8e61bad:0-japan-q3-private-consumption-0-2-vs-0-3-median-0-3/",
-   "published_utc": "2026-12-08T00:06:43+00:00",
-   "title_original": "JAPAN Q3 PRIVATE CONSUMPTION -0.2% VS. -0.3%; MEDIAN -0.3%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "92a032c9ce9bc849"
   },
   {
    "source_id": "tradingview_live",
@@ -2423,8 +2423,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2438,7 +2438,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5872,8 +5872,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5887,7 +5887,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -12399,24 +12399,6 @@
    "id": "ab13fb49c8b3674b"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
-   "published_utc": "2026-12-02T06:58:02+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "906466635386ceda"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -12994,6 +12976,24 @@
    "live_wire": false,
    "manual": false,
    "id": "21bebfc5cda1f314"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网财经",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
+   "published_utc": "2026-12-02T03:14:04+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",

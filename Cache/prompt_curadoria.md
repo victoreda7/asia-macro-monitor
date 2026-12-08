@@ -7,23 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T03:52:42.605365+00:00
+Última coleta: 2026-12-08T04:02:42.628954+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          946
-  🇨🇳 China          929
+  🇯🇵 Japão          945
+  🇨🇳 China          930
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
+  - [china] China Nov coal imports fall 9% as buyers hold out for lower prices
   - [china] China's soybean imports in November fall to an eight-year low for the month
   - [china] China's yuan eases ahead of Fed decision, shrugs off record trade surplus
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
-  - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
-  - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
   - [china] China’s exports jump by a third despite pushback from EU and US
+  - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
@@ -32,7 +33,7 @@ Total: 3000 manchetes
   - [china] China nears record trade surplus as exports power through headwinds
   - [japan] Japan logs current account surplus of 1.90 trillion yen in Oct.
   - [china] China Export Growth Eases for Second Straight Month
-  - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
+  - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
   - [china] China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] October current balance surplus of 1,903.4 billion yen The amount of surplus decreased compared to the same mo
   - [japan] In Japan, it's "less than half the price" Americans were surprised by the price difference What drinks cost "o
   - [japan] Speculative Bets Seen Capping Yen's Gains — Market Talk
-  - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T03:52:42+00:00",
+      "published_utc": "2026-12-08T04:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
