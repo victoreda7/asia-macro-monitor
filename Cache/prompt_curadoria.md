@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T06:42:40.457737+00:00
+Última coleta: 2026-12-08T06:53:38.390759+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          935
+  🇯🇵 Japão          942
+  🇨🇳 China          934
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  818
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
   - [china] Iron ore drops to late-November low as China stimulus hopes fade
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026 (For JGB Market Special Participants)
+  - [japan] Japan’s Revised Data Show Deeper Contraction on Weaker Exports
   - [korea] Korean won strengthens against dollar, yen on rising chip exports
   - [china] China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027
   - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Copper Imports Jumped in November as Arbitrage Window Open
   - [china] China's November iron ore imports post an annual decline for a third month
   - [china] China November iron ore imports post annual declines for a third month
-  - [japan] Auction Result of 30-Year JGBs on December 8, 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T06:42:40+00:00",
+      "published_utc": "2026-12-08T06:53:38+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

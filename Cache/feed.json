@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T06:42:40.457737+00:00",
- "collected_at_utc": "2026-12-08T06:42:40.457737+00:00",
+ "generated_at_utc": "2026-12-08T06:53:38.390759+00:00",
+ "collected_at_utc": "2026-12-08T06:53:38.390759+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 941,
-  "china": 935,
+  "japan": 942,
+  "china": 934,
   "taiwan": 306,
   "korea": 818
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 83.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T05:37:00+00:00"
+   "newest": "2026-12-08T06:06:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:29:49+00:00"
+   "newest": "2026-12-08T06:33:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T06:41:27+00:00"
+   "newest": "2026-12-08T06:52:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T05:03:00+00:00"
+   "newest": "2026-12-08T06:43:05+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:19:06+00:00"
+   "newest": "2026-12-08T06:39:17+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -429,6 +429,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f991bb91062fc278"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFVkTFRwT240T3UyNXlsdjhsU1ZkS2dpdkk2Y0lNRkJfMUN5UGZOb3hHQ1BFTF9WNjA3b0o0ZmEycFVNME41ZWcwR3ZiMFowTG1Eekl6NVc2TkxPZ2EwMkZsVk1pOGR0UXIwdFlDenZXRmxiUVZRUHNZelVyTVd0MEg5Ykx1M25KNVVvSTNXZE1YYS03R3J3VWdfMjNMSEtHb3JtamNNVUdBbTFtcUE?oc=5",
+   "published_utc": "2026-12-08T06:06:00+00:00",
+   "title_original": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8dd462073967c7a0"
   },
   {
    "source_id": "nikkei_asia",
@@ -1035,23 +1052,6 @@
    "id": "ba15bb17d03edd73"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:33:20+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk",
@@ -1118,6 +1118,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:14:05+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
   },
   {
    "source_id": "tradingview_live",
@@ -3185,7 +3202,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -3196,7 +3213,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d6e57690524f1113"
+   "id": "c2e4832cf87e9803"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51888,24 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a8e86c59a0cab2c2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社电报",
-   "title_en": "The central bank will carry out a 200 billion yuan buyout reverse repurchase operation to stabilize market expectations.",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nZktGbmRVd3Y5bXhWaVY1ZGlncDJzMjhPcU1lWkpNa1QxNnVMdEhSZmRWdU04VFlHM2x6RjREQUJGV2tyMmc?oc=5",
-   "published_utc": "2026-11-13T16:53:40+00:00",
-   "title_original": "央行将开展2000亿元买断式逆回购操作 缩量续作稳定市场预期",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6dee01c96df2ada5"
   },
   {
    "source_id": "manual_ia",
