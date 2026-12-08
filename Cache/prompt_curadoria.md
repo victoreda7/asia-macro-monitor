@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T01:22:55.186309+00:00
+Última coleta: 2026-12-08T01:32:42.378627+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          951
-  🇨🇳 China          917
+  🇯🇵 Japão          950
+  🇨🇳 China          918
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation
   - [japan] October current balance surplus of 1,903.4 billion yen The amount of surplus decreased compared to the same mo
   - [japan] Speculative Bets Seen Capping Yen's Gains — Market Talk
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
@@ -30,7 +31,6 @@ Total: 3000 manchetes
   - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
   - [japan] Japan GDP Contracts 0.2% In Q3
   - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
-  - [japan] Japan's Q3 GDP contraction widens on weak exports, inventories
   - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com
   - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
   - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T01:22:55+00:00",
+      "published_utc": "2026-12-08T01:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
