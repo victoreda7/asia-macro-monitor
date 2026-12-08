@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T00:34:47.443514+00:00
+Última coleta: 2026-12-08T00:42:42.391143+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          950
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] (LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle
   - [japan] CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARC
   - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
   - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Financial Services Agency to ease conditions for non-bank funds to enter the money lending industry
   - [taiwan] <Two days left> ``Major flaws'' found in late Nvidia report, ``re-examination'' of Taiwan... Japan is also bei
   - [japan] Will the bursting of the AI ​​investment bubble hit Japan in 2027? A forecast for the future of semiconductor 
-  - [china] The reality of Nvidia's efforts to combat ``China smuggling'' of semiconductors... AI equipment worth 130 bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T00:34:47+00:00",
+      "published_utc": "2026-12-08T00:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
