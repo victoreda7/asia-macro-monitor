@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T16:52:42.278846+00:00
+Última coleta: 2026-12-08T17:03:40.559852+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          928
-  🇨🇳 China          934
+  🇨🇳 China          932
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  826
+  🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung, Panasonic expand AI server supply chains in Southeast Asia
   - [china] US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/T
   - [china] DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP
   - [china] DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
   - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
   - [korea] Bank of Korea head defends raising rates in face of AI boom
-  - [korea] Bank of Korea chief defends rising rates in face of AI boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T16:52:42+00:00",
+      "published_utc": "2026-12-08T17:03:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
