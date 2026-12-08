@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T17:52:42.875389+00:00
+Última coleta: 2026-12-08T18:04:28.165413+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
   - [china] US accuses three people of smuggling Nvidia chips to China
   - [china] US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Copper claws back ground on China supply squeeze, rising imports
   - [japan] Citi sees USD/JPY intervention likely below 164 level
   - [china] Philips shares fall as UBS flags China, inflation risks to earnings
-  - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T17:52:43+00:00",
+      "published_utc": "2026-12-08T18:04:28+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
