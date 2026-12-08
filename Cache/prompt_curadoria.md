@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T01:12:42.688600+00:00
+Última coleta: 2026-12-08T01:22:55.186309+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          951
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] October current balance surplus of 1,903.4 billion yen The amount of surplus decreased compared to the same mo
+  - [japan] Speculative Bets Seen Capping Yen's Gains — Market Talk
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [japan] There are ways to protect jobs in an era where AI eliminates human jobs. An economist who has studied working 
   - [japan] Warning against Scams Using the Bank of Japan's Name
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Trade Statistics (First 20 Days of November 2026 [Provisional])
   - [japan] Japan Jul-Sep Revised Annualized GDP -0.8%; Prelim -0.1%
   - [japan] Japan Jul-Sep Revised Real GDP -0.2% Q/Q; Prelim 0.0%
-  - [taiwan] Taiwan Inflation Likely Still Above Target, WSJ Poll Shows — Market Talk
-  - [korea] “Nearly 5 Trillion Won in Buys, and Already a Change of Heart?” Foreign Investors Sold 1.5 Trillion Won of Sam
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T01:12:42+00:00",
+      "published_utc": "2026-12-08T01:22:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
