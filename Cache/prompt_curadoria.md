@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T21:52:43.249332+00:00
+Última coleta: 2026-12-08T22:02:45.470043+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
-  🇨🇳 China          930
+  🇨🇳 China          931
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  828
+  🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
@@ -41,6 +41,7 @@ Total: 3000 manchetes
   - [china] China's oil imports in November return to pre-war levels
   - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
   - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
+  - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
   - [china] China Trade Surplus Near Record High
   - [taiwan] US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -
   - [china] US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$2
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Governor of the Bank of Korea: “Despite the semiconductor boom, a K-shaped economy is evident...maintenance of
   - [china] Metallurgical Corporation Of China Says It Plans To Invest 400 Million Yuan In New Fund
   - [china] Asymchem Laboratories (Tianjin) Plans To Invest 3.5 Billion Yuan In Projects
-  - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T21:52:43+00:00",
+      "published_utc": "2026-12-08T22:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
