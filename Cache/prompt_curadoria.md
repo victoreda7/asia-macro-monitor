@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T20:32:50.397385+00:00
+Última coleta: 2026-12-08T20:43:01.867971+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          928
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] The US Department of Justice indicts the CEO and owner of a Chinese company on suspicion of violating export c
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 14,980.95, Implies 80% Upside
   - [japan] Advantest Corp. Stock 12‑Month Price Target Cut to JPY 45,681.82, Implies 64% Upside
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
   - [china] China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool
   - [china] China's soybean imports fall in November to the lowest level for the month in eight years
-  - [china] China's imports from Russia gain pace in November, exports slow
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T20:32:50+00:00",
+      "published_utc": "2026-12-08T20:43:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
