@@ -7,19 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T03:42:41.458281+00:00
+Última coleta: 2026-12-08T03:52:42.605365+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          947
-  🇨🇳 China          927
+  🇯🇵 Japão          946
+  🇨🇳 China          929
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  819
+  🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [china] China's soybean imports in November fall to an eight-year low for the month
+  - [china] China's yuan eases ahead of Fed decision, shrugs off record trade surplus
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
+  - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
+  - [china] China’s exports jump by a third despite pushback from EU and US
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
@@ -29,7 +33,6 @@ Total: 3000 manchetes
   - [japan] Japan logs current account surplus of 1.90 trillion yen in Oct.
   - [china] China Export Growth Eases for Second Straight Month
   - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
-  - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
   - [china] China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
@@ -48,15 +51,12 @@ Total: 3000 manchetes
   - [china] On December 8, the central bank launched a 185.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7062 TUES VS 6.7073
   - [japan] “Why the Bank of Japan communicated its interest rate hike policy to the government” Today’s Bonds by Ushi-san
+  - [japan] Japan's Q3 real GDP shrinks 0.8 pct in downward revision
   - [china] Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation
   - [japan] October current balance surplus of 1,903.4 billion yen The amount of surplus decreased compared to the same mo
   - [japan] In Japan, it's "less than half the price" Americans were surprised by the price difference What drinks cost "o
   - [japan] Speculative Bets Seen Capping Yen's Gains — Market Talk
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
-  - [japan] There are ways to protect jobs in an era where AI eliminates human jobs. An economist who has studied working 
-  - [japan] Warning against Scams Using the Bank of Japan's Name
-  - [japan] Japan’s Economic Contraction Confirmed on Weak Net Exports
-  - [china] Conclusions from Nvidia lawyer's testimony on chip sales in China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T03:42:41+00:00",
+      "published_utc": "2026-12-08T03:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
