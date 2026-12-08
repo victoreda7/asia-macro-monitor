@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-12-08T20:02:47.935689+00:00",
- "collected_at_utc": "2026-12-08T20:02:47.935689+00:00",
+ "generated_at_utc": "2026-12-08T20:12:42.623952+00:00",
+ "collected_at_utc": "2026-12-08T20:12:42.623952+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 929,
-  "china": 931,
+  "japan": 928,
+  "china": 932,
   "taiwan": 312,
   "korea": 828
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 28.9,
  "sources": [
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -59,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T10:05:45+00:00"
+   "newest": "2026-12-08T10:24:24+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-08T19:51:52+00:00"
+   "newest": "2026-12-08T20:06:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:22:26+00:00"
+   "newest": "2026-12-08T14:46:12+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -275,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T20:00:52+00:00"
+   "newest": "2026-12-08T20:10:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +275,15 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T14:03:28+00:00"
+   "newest": "2026-12-08T17:03:27+00:00"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-08T15:21:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-09T04:30:00+09:00"
+   "newest": "2026-12-09T05:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,12 +339,10 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:47:22+00:00"
+   "newest": "2026-12-08T11:48:44+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_cn_xinhua": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -1573,6 +1571,23 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
+   "title_en": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
+   "published_utc": "2026-12-08T07:12:30+00:00",
+   "title_original": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "afcba7ecf3bf95cb"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Copper Imports Jumped in November as Arbitrage Window Open",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
    "published_utc": "2026-12-08T07:12:00+00:00",
@@ -1586,23 +1601,6 @@
    "live_wire": false,
    "manual": false,
    "id": "303380687776e6a1"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
-   "published_utc": "2026-12-08T07:12:00+00:00",
-   "title_original": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "afcba7ecf3bf95cb"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1779,6 +1777,23 @@
   {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
+   "title_en": "Chinese smugglers reroute AI chips through Europe",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
+   "published_utc": "2026-12-08T05:01:05+00:00",
+   "title_original": "Chinese smugglers reroute AI chips through Europe",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8530f624bf232c94"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
    "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
    "published_utc": "2026-12-08T05:00:37+00:00",
@@ -1792,23 +1807,6 @@
    "live_wire": false,
    "manual": false,
    "id": "49d4976362158a80"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Chinese smugglers reroute AI chips through Europe",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
-   "published_utc": "2026-12-08T05:00:29+00:00",
-   "title_original": "Chinese smugglers reroute AI chips through Europe",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8530f624bf232c94"
   },
   {
    "source_id": "gn_asia_ft",
@@ -8768,8 +8766,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
-   "published_utc": "2026-12-04T02:23:57+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
+   "published_utc": "2026-12-04T02:24:27+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -8779,7 +8777,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a8419ee94643194"
+   "id": "8b5370c00a2c187f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -15457,6 +15455,23 @@
    "live_wire": false,
    "manual": false,
    "id": "afd6fa52c67af93b"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "US warns on risks as China retaliates against its tariffs",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxdmpXaEJ1MmdiY3czSnYteUk5aWNFUGVIWGxodl81MkJuZHJHcUtlQjFIZWNPdmVNUGlobTFZS3RwdU9GckhHVUV6WlFCRnRGcm96VDY4RjNaQlZERnRnQTA1My1oc3pyX0V5c3lHNGw1NU1pS3c?oc=5",
+   "published_utc": "2026-12-01T16:00:00+00:00",
+   "title_original": "US warns on risks as China retaliates against its tariffs",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a7f06e59530cdf85"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51878,23 +51893,6 @@
    "live_wire": false,
    "manual": false,
    "id": "beae86cad19afdcf"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "bne Intellinews",
-   "title_en": "Japan faces currency hell as yen plunges and bond yields explode",
-   "url": "https://www.tradingview.com/news/moodys:9b5198745bfb3:0-japan-faces-currency-hell-as-yen-plunges-and-bond-yields-explode/",
-   "published_utc": "2026-11-15T02:39:10+00:00",
-   "title_original": "Japan faces currency hell as yen plunges and bond yields explode",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "653f81f5a6729cd8"
   },
   {
    "source_id": "manual_ia",
