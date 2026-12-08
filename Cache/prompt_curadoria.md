@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T07:13:03.619229+00:00
+Última coleta: 2026-12-08T07:23:00.430454+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          935
+  🇯🇵 Japão          942
+  🇨🇳 China          934
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [china] China's crude oil imports roar in November, but may whimper by January: Russell
+  - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
+  - [china] China Copper Imports Jumped in November as Arbitrage Window Open
+  - [china] China's Export Strength Likely to Persist Into 2027 — Market Talk
+  - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
   - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says
   - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
@@ -29,7 +34,6 @@ Total: 3000 manchetes
   - [china] China Exports & Imports Log Strong Growth
   - [korea] Korea’s auto output, exports set to fall in 2027
   - [china] Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal
-  - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
   - [china] Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro
   - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
   - [china] China Nov coal imports fall 9% as buyers hold out for lower prices
   - [china] China's soybean imports in November fall to an eight-year low for the month
-  - [china] China's yuan eases ahead of Fed decision, shrugs off record trade surplus
-  - [china] China Copper Imports Jumped in November as Arbitrage Window Open
-  - [china] China's November iron ore imports post an annual decline for a third month
-  - [china] China November iron ore imports post annual declines for a third month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T07:13:03+00:00",
+      "published_utc": "2026-12-08T07:23:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
