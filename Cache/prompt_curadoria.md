@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T04:02:42.628954+00:00
+Última coleta: 2026-12-08T04:12:42.132772+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          945
+  🇯🇵 Japão          944
   🇨🇳 China          930
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  818
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [korea] Asian currencies mixed as dollar firms; RBA holds, won rally reverses
   - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
   - [china] China Nov coal imports fall 9% as buyers hold out for lower prices
   - [china] China's soybean imports in November fall to an eight-year low for the month
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation
   - [japan] October current balance surplus of 1,903.4 billion yen The amount of surplus decreased compared to the same mo
   - [japan] In Japan, it's "less than half the price" Americans were surprised by the price difference What drinks cost "o
-  - [japan] Speculative Bets Seen Capping Yen's Gains — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T04:02:42+00:00",
+      "published_utc": "2026-12-08T04:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

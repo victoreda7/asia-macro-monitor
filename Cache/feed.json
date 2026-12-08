@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T04:02:42.628954+00:00",
- "collected_at_utc": "2026-12-08T04:02:42.628954+00:00",
+ "generated_at_utc": "2026-12-08T04:12:42.132772+00:00",
+ "collected_at_utc": "2026-12-08T04:12:42.132772+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 945,
+  "japan": 944,
   "china": 930,
   "taiwan": 307,
-  "korea": 818
+  "korea": 819
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:52:00+00:00"
+   "newest": "2026-12-08T03:03:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T04:01:02+00:00"
+   "newest": "2026-12-08T04:05:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T11:56:00+00:00"
+   "newest": "2026-12-08T03:22:30+00:00"
   },
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T12:57:33+09:00"
+   "newest": "2026-12-08T12:57:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T04:01:15+00:00"
+   "newest": "2026-12-08T04:12:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,17 +339,34 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T09:04:23+00:00"
+   "newest": "2026-12-07T13:26:22+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asian currencies mixed as dollar firms; RBA holds, won rally reverses",
+   "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
+   "published_utc": "2026-12-08T04:05:20+00:00",
+   "title_original": "Asian currencies mixed as dollar firms; RBA holds, won rally reverses",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "145b435a9769ff84"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on consumption tax reduction bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
-   "published_utc": "2026-12-08T03:57:33+00:00",
+   "published_utc": "2026-12-08T03:57:00+00:00",
    "title_original": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
    "region": "japan",
    "topics": [
@@ -2423,8 +2440,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2438,7 +2455,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5872,8 +5889,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5887,7 +5904,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -12399,6 +12416,24 @@
    "id": "ab13fb49c8b3674b"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
+   "published_utc": "2026-12-02T06:58:02+00:00",
+   "title_original": "央行开展7060亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "906466635386ceda"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
@@ -12976,24 +13011,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21bebfc5cda1f314"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdDhjZGZ6cUdUZXlwa1hLTzVkOXV0c2hOeEI0d2dxTElfc0YwbmV2c2JMQUJ2RFlRT00tR1RYTjVJZ0JzalIxdUdfaTRkYlF1?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7dec6db1ac029d4a"
   },
   {
    "source_id": "nhk_economy",
@@ -51887,23 +51904,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a452801acb20ceac"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Interim financial results of 3 megabanks show record high profits again due to Bank of Japan's interest rate hike (Asahi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOUUY4NE1RREZJc2oxdkM1R3dvTWt6TEdBYkd1Nm1NV0FqV3BlRnVuUlFxWE9OeWRETEIyVU5SMWtUNHNTUUVqVlAzalEzNFlmdDNUMTZNYVBLUXluSDVleElrV3BoUU1fNXdIZHBpaXBFVVJ1ODhIRzdMSHExd3M?oc=5",
-   "published_utc": "2026-11-13T11:30:47+00:00",
-   "title_original": "3メガバンク中間決算、今回も過去最高益 日銀の利上げで絶好調（朝日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd9bbeaae083a692"
   },
   {
    "source_id": "manual_ia",
