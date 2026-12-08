@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T03:12:50.206717+00:00
+Última coleta: 2026-12-08T03:22:48.096997+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          949
-  🇨🇳 China          926
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  819
+  🇯🇵 Japão          950
+  🇨🇳 China          925
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
   - [japan] Stock prices fall, sell orders for semiconductors
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
   - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
   - [japan] Japan GDP Contracts 0.2% In Q3
-  - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T03:12:50+00:00",
+      "published_utc": "2026-12-08T03:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
