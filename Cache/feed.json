@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T17:42:50.978293+00:00",
- "collected_at_utc": "2026-12-08T17:42:50.978293+00:00",
+ "generated_at_utc": "2026-12-08T17:52:42.875389+00:00",
+ "collected_at_utc": "2026-12-08T17:52:42.875389+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 927,
-  "china": 932,
-  "taiwan": 312,
+  "china": 933,
+  "taiwan": 311,
   "korea": 829
  },
- "elapsed_s": 37.7,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-08T17:34:02+00:00"
+   "newest": "2026-12-08T17:48:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T17:42:05+00:00"
+   "newest": "2026-12-08T17:51:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:09:23+00:00"
+   "newest": "2026-12-08T03:00:20+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AFP",
+   "title_en": "US accuses three people of smuggling Nvidia chips to China",
+   "url": "https://www.tradingview.com/news/afp:a0c6696069608:0/",
+   "published_utc": "2026-12-08T17:45:16+00:00",
+   "title_original": "EUA acusa três pessoas de contrabando de chips da Nvidia para a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "d2e14d79f620227c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China",
+   "url": "https://www.tradingview.com/news/stocktwits:e0c696b42094b:0-us-department-of-justice-reportedly-alleges-megaspeed-did-smuggle-nvidia-chips-to-china/",
+   "published_utc": "2026-12-08T17:38:49+00:00",
+   "title_original": "US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d3deb1e671a72c24"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -792,8 +826,8 @@
    "id": "72d4c21737e85db5"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -807,7 +841,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "tradingview_live",
@@ -1361,40 +1395,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ea46c75537547ece"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China announces plans to cut dairy imports by 2030, boost exports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J046:0-china-announces-plans-to-cut-dairy-imports-by-2030-boost-exports/",
-   "published_utc": "2026-12-08T08:10:15+00:00",
-   "title_original": "China announces plans to cut dairy imports by 2030, boost exports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "00cffea73cb4dd5e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Taiwan Inflation Slightly Accelerated in November",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208001044:0-taiwan-inflation-slightly-accelerated-in-november/",
-   "published_utc": "2026-12-08T08:09:00+00:00",
-   "title_original": "Taiwan Inflation Slightly Accelerated in November",
-   "region": "taiwan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5e6c76e7eba16dfc"
   },
   {
    "source_id": "investing_econ",
@@ -2360,23 +2360,6 @@
    "live_wire": false,
    "manual": false,
    "id": "347c103d5802d2d0"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China pledges to modernise factories as US trade truce nears expiry",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
-   "published_utc": "2026-12-08T00:47:09+00:00",
-   "title_original": "China pledges to modernise factories as US trade truce nears expiry",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "93afb940e159f5e0"
   },
   {
    "source_id": "gn_kr_mk",
@@ -3626,8 +3609,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3641,7 +3624,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4200,6 +4183,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6a103df203eccd5a"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China pledges to modernise factories as US trade truce nears expiry",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
+   "published_utc": "2026-12-07T06:27:00+00:00",
+   "title_original": "China pledges to modernise factories as US trade truce nears expiry",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "93afb940e159f5e0"
   },
   {
    "source_id": "gn_kr_bok",
@@ -7162,8 +7162,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -7177,7 +7177,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",

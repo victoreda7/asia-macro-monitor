@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T17:42:50.978293+00:00
+Última coleta: 2026-12-08T17:52:42.875389+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          927
-  🇨🇳 China          932
-  🇹🇼 Taiwan         312
+  🇨🇳 China          933
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  829
 
 ## O que já está no feed (não repita)
 
+  - [china] US accuses three people of smuggling Nvidia chips to China
+  - [china] US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
   - [korea] Samsung, Panasonic expand AI server supply chains in Southeast Asia
   - [china] US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/T
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Citi sees USD/JPY intervention likely below 164 level
   - [china] Philips shares fall as UBS flags China, inflation risks to earnings
   - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
-  - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
-  - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T17:42:51+00:00",
+      "published_utc": "2026-12-08T17:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
