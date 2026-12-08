@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-08T04:12:42.132772+00:00",
- "collected_at_utc": "2026-12-08T04:12:42.132772+00:00",
+ "generated_at_utc": "2026-12-08T04:22:41.569361+00:00",
+ "collected_at_utc": "2026-12-08T04:22:41.569361+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 944,
-  "china": 930,
+  "japan": 943,
+  "china": 931,
   "taiwan": 307,
   "korea": 819
  },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T04:05:20+00:00"
+   "newest": "2026-12-08T04:12:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T03:48:35+00:00"
+   "newest": "2026-12-08T04:12:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-07T21:53:54+00:00"
+   "newest": "2026-12-08T04:05:20+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T02:01:31+00:00"
+   "newest": "2026-12-08T04:17:49+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T14:31:30+00:00"
+   "newest": "2026-12-08T02:58:06+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T23:15:50+00:00"
+   "newest": "2026-12-07T11:15:10+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T04:12:17+00:00"
+   "newest": "2026-12-08T04:21:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,8 +345,42 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008820:0-modest-real-wage-growth-to-cushion-japan-consumption-market-talk/",
+   "published_utc": "2026-12-08T04:16:00+00:00",
+   "title_original": "Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5cdce15c7608d2c3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Export Machine Roared On in November — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008814:0-china-s-export-machine-roared-on-in-november-wsj/",
+   "published_utc": "2026-12-08T04:13:00+00:00",
+   "title_original": "China's Export Machine Roared On in November — WSJ",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b7e48253375b5cc6"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Asian currencies mixed as dollar firms; RBA holds, won rally reverses",
    "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
    "published_utc": "2026-12-08T04:05:20+00:00",
@@ -357,9 +391,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "145b435a9769ff84"
+   "id": "56a141924c6b5c09"
   },
   {
    "source_id": "nhk_politics",
@@ -1332,40 +1366,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d921afdeac2fa8f3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%",
-   "url": "https://www.tradingview.com/news/dpa_afx:f36cefbdcd634:0-mni-japan-q3-gdp-rev-0-2-q-q-prelim-0-0-median-0-0/",
-   "published_utc": "2026-12-08T00:06:44+00:00",
-   "title_original": "MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "28a82c287650a994"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%",
-   "url": "https://www.tradingview.com/news/dpa_afx:91cf215cc67ad:0-japan-q3-annualized-gdp-rev-0-8-prelim-0-1-median-0-1/",
-   "published_utc": "2026-12-08T00:06:43+00:00",
-   "title_original": "JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "deb9ab1fed6de277"
   },
   {
    "source_id": "tradingview_live",
@@ -2440,8 +2440,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2455,7 +2455,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5889,8 +5889,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5904,7 +5904,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
