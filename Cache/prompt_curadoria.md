@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T14:42:43.129637+00:00
+Última coleta: 2026-12-08T14:52:44.243698+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          931
-  🇨🇳 China          930
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  828
+  🇯🇵 Japão          930
+  🇨🇳 China          931
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [china] China's oil imports in November return to pre-war levels
+  - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
   - [china] China Trade Surplus Near Record High
   - [taiwan] US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -
   - [china] US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$2
@@ -37,6 +39,7 @@ Total: 3000 manchetes
   - [china] China Merchants Shekou Industrial Zone November Contract Sales At 13.8 Billion Yuan
   - [china] China's iron ore imports see third consecutive annual drop in November
   - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
+  - [china] China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool
   - [china] China's soybean imports fall in November to the lowest level for the month in eight years
   - [china] China's imports from Russia gain pace in November, exports slow
   - [china] China's rare earth export volume from January to November decreased by 8.5% year-on-year, but the amount incre
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
-  - [japan] Will business confidence improve due to increased demand for AI? Bank of Japan Tankan forecast for large manuf
-  - [taiwan] TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk
-  - [china] China's December gasoline exports likely to rebound, diesel steady, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T14:42:43+00:00",
+      "published_utc": "2026-12-08T14:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
