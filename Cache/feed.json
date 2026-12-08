@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T16:12:44.041976+00:00",
- "collected_at_utc": "2026-12-08T16:12:44.041976+00:00",
+ "generated_at_utc": "2026-12-08T16:22:55.166170+00:00",
+ "collected_at_utc": "2026-12-08T16:22:55.166170+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 930,
-  "china": 932,
+  "japan": 928,
+  "china": 934,
   "taiwan": 312,
   "korea": 826
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 40.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T14:43:24+00:00"
+   "newest": "2026-12-08T12:54:31+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T16:12:02+00:00"
+   "newest": "2026-12-08T16:20:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T15:18:11+00:00"
+   "newest": "2026-12-08T15:25:52+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T16:12:00+00:00"
+   "newest": "2026-12-08T16:22:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:00:20+00:00"
+   "newest": "2026-12-08T08:09:23+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -347,6 +347,23 @@
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
+   "title_en": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
+   "url": "https://www.investing.com/news/stock-market-news/doj-accuses-megaspeed-associate-of-diverting-nvidia-ai-chips-to-china--ap-5074256",
+   "published_utc": "2026-12-08T16:20:27+00:00",
+   "title_original": "DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "37a8a1060ed4a666"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP",
    "url": "https://www.investing.com/news/pro/doj-indicts-chinese-exec-over-nvidia-chip-smuggling-to-china--ap-432SI-5074242",
    "published_utc": "2026-12-08T16:12:02+00:00",
@@ -377,6 +394,23 @@
    "live_wire": true,
    "manual": false,
    "id": "adf05b0efbfcd54d"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "published_utc": "2026-12-08T15:25:52+00:00",
+   "title_original": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "68b198378dea2ffb"
   },
   {
    "source_id": "tradingview_live",
@@ -845,10 +879,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "Citi sees USD/JPY intervention likely below 164 level By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjlnc0w1b1dZcTVBN2JHZklwbk9kUHNZdW5SdExmZmw3dUQtS1pxRXhlV0lIeVhDc09PX3ItSjRKSVU4UDlRb3I1M3N3T291dUZ1cWR6NDdVZWVZdWxlZXVGX1pQY1dwMzF5djB6a2ZLU2JmUmd2WmtsbHBGSkxjaDZ2cWh3Vm5uendWUktrUlhmZ2ZEUm12MXBFckdGZWR1bnlxRnhHUkRuRno2UTNaOGh4Zw?oc=5",
-   "published_utc": "2026-12-08T10:47:40+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRi00SnZ4a09GdDVLamFqZDg3YWZ2TXNmWjFlcnhDa0V1Q1hWWmFKOVFMVVFyQ21PWUQtalY0dldKRVZud2hjNVN5YVVlZEpHcGZTdGx6RjBZVERBUlhIX2RoaXJ6TzVzSjZYMFlaa1F2b3JEUVFLalQxeWpzTWRTU2NXeUVxR0E1WXNYb3BKR0ZhVXU3Zy1nUzRkNUppNlNEQXRxY3lhX1A2YlJOQXRBM3pkRQ?oc=5",
+   "published_utc": "2026-12-08T10:40:00+00:00",
    "title_original": "Citi sees USD/JPY intervention likely below 164 level By Investing.com",
    "region": "japan",
    "topics": [
@@ -858,7 +892,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "e0d4f4d3de43f1d1"
+   "id": "125604ac2cc9f946"
   },
   {
    "source_id": "investing_fx",
@@ -1710,6 +1744,23 @@
   {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
+   "title_en": "Chinese smugglers reroute AI chips through Europe",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
+   "published_utc": "2026-12-08T05:01:05+00:00",
+   "title_original": "Chinese smugglers reroute AI chips through Europe",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8530f624bf232c94"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
    "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
    "published_utc": "2026-12-08T05:00:37+00:00",
@@ -1723,23 +1774,6 @@
    "live_wire": false,
    "manual": false,
    "id": "49d4976362158a80"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Chinese smugglers reroute AI chips through Europe",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
-   "published_utc": "2026-12-08T05:00:29+00:00",
-   "title_original": "Chinese smugglers reroute AI chips through Europe",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8530f624bf232c94"
   },
   {
    "source_id": "gn_asia_ft",
@@ -8647,8 +8681,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
-   "published_utc": "2026-12-04T02:23:57+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
+   "published_utc": "2026-12-04T02:24:27+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -8658,7 +8692,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a8419ee94643194"
+   "id": "8b5370c00a2c187f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51859,41 +51893,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2a943c5dcc2cdf13"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Redevelopment is in the red now in Abeno, Osaka",
-   "url": "https://news.yahoo.co.jp/pickup/6602629?source=rss",
-   "published_utc": "2026-11-15T00:24:50+00:00",
-   "title_original": "再開発が大赤字 大阪・阿倍野の今",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0acb60b687b9916"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Good Morning World》U.S. wholesale inflation in October hit a four-year high, and the market is betting on the Federal Reserve to raise interest rates in December | Life",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UMkhmRWl1ZHFRcF8zSWMtb1VNYzNlYmxhZW9FZkdZUzJralJQbFZnV2hNaGhkS2tQM0tUTXVRT2UwNlBucTMzSnFmZ1RodGZBQnZUQnZOZUV2NS1jZlhN?oc=5",
-   "published_utc": "2026-11-14T23:26:00+00:00",
-   "title_original": "早安世界》美10月躉售通膨創4年來新高市場押注聯準會12月升息| 生活",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0a59c0ef788e9f69"
   },
   {
    "source_id": "manual_ia",
