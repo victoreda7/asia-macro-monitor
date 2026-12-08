@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T21:12:50.793570+00:00
+Última coleta: 2026-12-08T21:22:44.952384+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          929
-  🇨🇳 China          932
+  🇯🇵 Japão          931
+  🇨🇳 China          930
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [japan] Funding sources for defense costs: A plan to look ahead without increasing taxes for the time being, governmen
+  - [japan] Ruling party seeks vote on consumption tax reduction bill on the 11th, intensifying battle over end of session
   - [china] Nvidia Faces Fresh Scrutiny As U.S. Charges Three In Alleged China Chip Diversion Scheme
   - [japan] <The end of the Reiwa rice turmoil> The reason why a major rice wholesaler turned from its highest profits to 
   - [china] China’s Inflation Likely Eased in November, Caixin Survey Shows
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Metallurgical Corporation Of China Says It Plans To Invest 400 Million Yuan In New Fund
   - [china] Asymchem Laboratories (Tianjin) Plans To Invest 3.5 Billion Yuan In Projects
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
-  - [china] China Merchants Shekou Industrial Zone November Contract Sales At 13.8 Billion Yuan
-  - [china] China's iron ore imports see third consecutive annual drop in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T21:12:50+00:00",
+      "published_utc": "2026-12-08T21:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
