@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T11:12:44.730856+00:00
+Última coleta: 2026-12-08T11:23:46.655778+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          933
-  🇨🇳 China          930
-  🇹🇼 Taiwan         310
+  🇨🇳 China          931
+  🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
+  - [china] China's iron ore imports see third consecutive annual drop in November
   - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
   - [china] China's soybean imports fall in November to the lowest level for the month in eight years
   - [china] China's rare earth export volume from January to November decreased by 8.5% year-on-year, but the amount incre
@@ -30,7 +32,6 @@ Total: 3000 manchetes
   - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
   - [korea] Bank of Korea chief defends rising rates in face of AI boom
   - [japan] Japan’s Revised Data Show Deeper Contraction on Weaker Exports
-  - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese smugglers said to reroute Nvidia chips through Europe
   - [china] Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East
   - [korea] Sk Hynix No Plan To Sell Stake In Chongqing Unit In China
-  - [korea] SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T11:12:44+00:00",
+      "published_utc": "2026-12-08T11:23:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
