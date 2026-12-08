@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T00:42:42.391143+00:00
+Última coleta: 2026-12-08T00:52:49.713735+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          950
-  🇨🇳 China          917
+  🇯🇵 Japão          949
+  🇨🇳 China          918
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
+  - [china] Conclusions from Nvidia lawyer's testimony on chip sales in China
+  - [china] Takeaways from Nvidia lawyer's testimony on China chip sales
   - [korea] (LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle
   - [japan] CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARC
   - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and
   - [korea] Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant
   - [japan] Financial Services Agency to ease conditions for non-bank funds to enter the money lending industry
-  - [taiwan] <Two days left> ``Major flaws'' found in late Nvidia report, ``re-examination'' of Taiwan... Japan is also bei
-  - [japan] Will the bursting of the AI ​​investment bubble hit Japan in 2027? A forecast for the future of semiconductor 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T00:42:42+00:00",
+      "published_utc": "2026-12-08T00:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
