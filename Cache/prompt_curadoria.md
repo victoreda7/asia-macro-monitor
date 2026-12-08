@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T07:32:45.337383+00:00
+Última coleta: 2026-12-08T07:42:42.076798+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
-  🇨🇳 China          934
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  818
+  🇯🇵 Japão          941
+  🇨🇳 China          933
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [china] China approves first US gallium shipment since 2023, sources say
+  - [korea] Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain
+  - [taiwan] Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI
+  - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
   - [korea] S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China's exports are strong, trade surplus hits record 1.16 trillion US dollars from January to November | Cros
   - [japan] Firm Capex, Exports Likely to Support Japan Economy — Market Talk
   - [japan] Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk
-  - [china] China's Export Machine Roared On in November — WSJ
-  - [korea] Asian currencies mixed as dollar firms; RBA holds, won rally reverses
-  - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
-  - [china] China Nov coal imports fall 9% as buyers hold out for lower prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T07:32:45+00:00",
+      "published_utc": "2026-12-08T07:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
