@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T03:22:48.096997+00:00",
- "collected_at_utc": "2026-12-08T03:22:48.096997+00:00",
+ "generated_at_utc": "2026-12-08T03:32:43.497688+00:00",
+ "collected_at_utc": "2026-12-08T03:32:43.497688+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 950,
-  "china": 925,
+  "japan": 947,
+  "china": 926,
   "taiwan": 307,
-  "korea": 818
+  "korea": 820
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T02:54:20+00:00"
+   "newest": "2026-12-08T03:18:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:26:33+00:00"
+   "newest": "2026-12-08T02:57:05+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:43:34+00:00"
+   "newest": "2026-12-08T02:56:10+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T03:21:07+00:00"
+   "newest": "2026-12-08T03:30:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:09:31+00:00"
+   "newest": "2026-12-08T03:12:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-07T09:04:23+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008693:0-china-s-fixed-asset-investment-likely-narrowed-slightly-in-november-market-talk/",
+   "published_utc": "2026-12-08T03:26:00+00:00",
+   "title_original": "China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6f8b99e75abb530f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1698,6 +1715,23 @@
    "id": "74e22b07364f9e51"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Even Perennially Optimistic Nomura Cuts Samsung Electronics Target to 590,000 Won",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13TUdsQnoweWhHcHFNMklIOWtOVkdCN3pCUG5yZm8yVlQ5WkR5TDJCckRPR29oTklHaGxJTDV5RUhhV1FxOWtaSnRxYm5Sb1U?oc=5",
+   "published_utc": "2026-12-07T20:52:04+00:00",
+   "title_original": "Even Perennially Optimistic Nomura Cuts Samsung Electronics Target to 590,000 Won",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e3797512c24b6e77"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Hong Kong developers make contrarian bet on mainland China property market",
@@ -2217,8 +2251,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2232,7 +2266,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2847,6 +2881,24 @@
    "live_wire": false,
    "manual": false,
    "id": "714a16688458c5ba"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "이뉴스투데이",
+   "title_en": "[On-site] Monetary Policy Committee member Kim Jin-il: “The interest rate outlook is a double-edged sword.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxMlRpM0VWbUszNG1kLUlmOHhKWVpxYTJKdDNKMTh6dXc2WkJTbFpHQ1dyRmJhMGVOTWt1a2VKc1BaNTJySjhwRHRxb3BTallWSTl1aEhfdVdIaV9TRm55R1R2dlZMeW8ya04xTUZEakY3cWlF0gF0QVVfeXFMUHEyVGkzRVZtSzM0bWQtSWY4eEpZWnFhMkp0M0oxOHp1dzZaQlNsWkdDV3JGYmEwZU5Na3VrZUpzUFo1MnJKOHBEdHFvcFNqWVZJOXVoSF91V0hpX1NGbnlHVHZ2Vkx5bzJrTjFNRkRqRjdxaUU?oc=5",
+   "published_utc": "2026-12-07T06:04:24+00:00",
+   "title_original": "[현장] 김진일 금통위원 “금리 전망은 양날의 검”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "22775d6d2d045bf8"
   },
   {
    "source_id": "gn_kr_bok",
@@ -5648,8 +5700,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5663,7 +5715,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51852,57 +51904,6 @@
    "live_wire": true,
    "manual": false,
    "id": "36baac8c329716c1"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Three mega bank groups achieve record high profits in interim results, boosted by Bank of Japan's interest rate hike, full-year forecast revised upwards (TV Asahi Network (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pWEI0T3MzTDhreXVyY1N2dTc0dmkwdmtxNmQ4SlhLcXRaNkdWbnp3WmdxaGxnMTFnRjZVQUFIdjFIbHZtbWRWaDNnbU1mc0MxOThFNE5Vbms1czZ3T0ctR0pXa2hMQ2huNVlkUS1wWGYwUDNWSGZ6YmVncnFBdTg?oc=5",
-   "published_utc": "2026-11-13T10:51:16+00:00",
-   "title_original": "3メガバンクグループ 中間決算で過去最高益 日銀の利上げなどが追い風に 通期予想も上方修正（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "34b06ea98fdd2857"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Adjustment by postponing government bond NISA for individuals",
-   "url": "https://news.yahoo.co.jp/pickup/6602452?source=rss",
-   "published_utc": "2026-11-13T10:47:40+00:00",
-   "title_original": "個人向け国債NISA化 見送りで調整",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0ea77b1de269f75"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Rakuten's 3rd quarter financial results record high sales but end up in the red due to strong finance and travel",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261113de75644",
-   "published_utc": "2026-11-13T10:43:40+00:00",
-   "title_original": "楽天の第3四半期決算 金融・旅行好調で売上最高も最終赤字に",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "64c351e16b81c9a9"
   },
   {
    "source_id": "manual_ia",
