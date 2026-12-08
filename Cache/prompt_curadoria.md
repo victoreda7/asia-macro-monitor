@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T00:52:49.713735+00:00
+Última coleta: 2026-12-08T01:04:04.896193+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          949
+  🇯🇵 Japão          950
   🇨🇳 China          918
-  🇹🇼 Taiwan         311
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
+  - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
+  - [japan] There are ways to protect jobs in an era where AI eliminates human jobs. An economist who has studied working 
+  - [japan] Warning against Scams Using the Bank of Japan's Name
   - [china] Conclusions from Nvidia lawyer's testimony on chip sales in China
-  - [china] Takeaways from Nvidia lawyer's testimony on China chip sales
   - [korea] (LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle
   - [japan] CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARC
   - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
   - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
   - [japan] Japan GDP Contracts 0.2% In Q3
   - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
+  - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com
   - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
   - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh
   - [japan] MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] “Nearly 5 Trillion Won in Buys, and Already a Change of Heart?” Foreign Investors Sold 1.5 Trillion Won of Sam
   - [japan] JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES
   - [japan] JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVE
-  - [japan] Japan pivots semiconductor strategy toward full-scale AI ecosystem, integrating physical AI, data centers, and
-  - [korea] Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant
-  - [japan] Financial Services Agency to ease conditions for non-bank funds to enter the money lending industry
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T00:52:49+00:00",
+      "published_utc": "2026-12-08T01:04:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

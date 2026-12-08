@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T00:52:49.713735+00:00",
- "collected_at_utc": "2026-12-08T00:52:49.713735+00:00",
+ "generated_at_utc": "2026-12-08T01:04:04.896193+00:00",
+ "collected_at_utc": "2026-12-08T01:04:04.896193+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 949,
+  "japan": 950,
   "china": 918,
-  "taiwan": 311,
+  "taiwan": 310,
   "korea": 822
  },
- "elapsed_s": 29.8,
+ "elapsed_s": 112.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -19,7 +19,7 @@
    "ok": true,
    "count": 44,
    "error": "",
-   "newest": "2026-12-08T08:50:00+09:00"
+   "newest": "2026-12-08T10:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T00:44:25+00:00"
+   "newest": "2026-12-08T01:00:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T11:56:00+00:00"
+   "newest": "2026-12-08T00:13:21+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T00:00:08+00:00"
+   "newest": "2026-12-07T18:30:21+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T23:53:00+00:00"
+   "newest": "2026-12-08T00:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T05:48:22+00:00"
+   "newest": "2026-12-07T01:49:12+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T00:52:00+00:00"
+   "newest": "2026-12-08T01:01:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T20:21:56+00:00"
+   "newest": "2026-12-08T00:47:47+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-08T09:00:00+09:00"
+   "newest": "2026-12-08T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -345,6 +345,57 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
+   "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales-5072248",
+   "published_utc": "2026-12-08T01:00:39+00:00",
+   "title_original": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "adf05b0efbfcd54d"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "There are ways to protect jobs in an era where AI eliminates human jobs. An economist who has studied working hours teaches the benefits of a ``3-day work week'' | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/966744?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-08T01:00:00+00:00",
+   "title_original": "AIが人間の仕事をなくす時代に雇用を守る策はある。労働時間を研究してきた経済学者が教える｢週休3日制｣のメリット | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c9a694cb018496c5"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Warning against Scams Using the Bank of Japan's Name",
+   "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+   "published_utc": "2026-12-08T01:00:00+00:00",
+   "title_original": "Warning against Scams Using the Bank of Japan's Name",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5b530d13999f4990"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Conclusions from Nvidia lawyer's testimony on chip sales in China",
@@ -360,23 +411,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3cea449c41155858"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Takeaways from Nvidia lawyer's testimony on China chip sales",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I1SQ:0-takeaways-from-nvidia-lawyer-s-testimony-on-china-chip-sales/",
-   "published_utc": "2026-12-08T00:47:33+00:00",
-   "title_original": "Takeaways from Nvidia lawyer's testimony on China chip sales",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6054fc244a2340a7"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -483,6 +517,24 @@
    "live_wire": true,
    "manual": false,
    "id": "841c02205bd711ed"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2c2eEtncEVnQVpQdFVmOWVLMHdBcE9qbWtQV1hxVmdXTXBtVTZrVW5RUGVTZDc1M1BiMTBwb1dmSEY4Ty1FOWNaNFZ0cWZXUEo4ZVM5eGlpYS1KSUxyYUxsV3BkZzV4M0g3M2Q5ZS1ieUpwMFZIT2FLNWMzMkgyaFNoRHRwcFdwQy1sWFp4elZQMVJHVDIzRUNMZzlTd2gyX3ItU2ZyZkplNDZBemV5bV9oRm1ndw?oc=5",
+   "published_utc": "2026-12-08T00:13:21+00:00",
+   "title_original": "Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c716bcbaaee0079c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1609,8 +1661,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -1624,7 +1676,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1959,7 +2011,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -1970,7 +2022,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c2e4832cf87e9803"
+   "id": "d6e57690524f1113"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5040,8 +5092,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5055,7 +5107,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -18952,7 +19004,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, interprets the China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42azdpNVRWSkxzRkxSV1N6eE1UVE9LemZPWURsa2c4NGp5RU14WkVBQmhsem93QmtsM0dGajNnNEM2TTM3YXFvWk9WVEg5a1JPeGJpQUdsRExpWmpnVVpqRmhITEJUbXZfR1UyalVBY0VVM1U?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00Wk9YOVBKUlVrYzdvRnJvZGczRkQ5TG1zTDd4clJDVGpibTdQRUloWElXMVJidzNGR0ZiN0Zobnd1YnNiaGdNN0hDX1RISUVfOFdwbDhVb1RwdkNzUl9vU1lWR0FCY1lsbUJiTDdBNlUtdUZk?oc=5",
    "published_utc": "2026-11-30T01:30:00+00:00",
    "title_original": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
    "region": "china",
@@ -18963,7 +19015,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "565009a5bee7f163"
+   "id": "bc975a13d6684802"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51848,57 +51900,6 @@
    "live_wire": false,
    "manual": false,
    "id": "23fd112536bded6c"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Premium apples in north Japan fetch 100,000 yen in season's 1st auction",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pTDdkSmdQaFRqM0JQTUJPeXR5SUl5NmFNNlFTR19ISVMtbUpVNkdzbzBKcWMwdUFqcFVycloyYnJudi12b3BwR29ONkItXzRHb1hDdVprdS1zZw?oc=5",
-   "published_utc": "2026-11-13T08:00:00+00:00",
-   "title_original": "Premium apples in north Japan fetch 100,000 yen in season's 1st auction",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a35c85ea507b365"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Cheng Mei targets semiconductor revenue in 2027, growth in 2028",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkxkdG5OSzFnZmRncGk2LV85WWJhQWN4Y0JpOXJSRzNwWU5lc3FpRFFYOG9nRzl3by1BMExrbTFDWlAtX2FHSENnUEVqaXI3a0VqUDZYdmM5UElKSVFSbmVDblJGbG5IYnkzTHhqUzJCakFQZlY5TGZBZ3JseUxQSU5OaVJNNmZaWkZOeW9B?oc=5",
-   "published_utc": "2026-11-13T08:00:00+00:00",
-   "title_original": "Cheng Mei targets semiconductor revenue in 2027, growth in 2028",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8415f1bbc2d20bec"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Analyst sees 4 straight quarters of GDP growth",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GVmViZkZfOFlyZ2hnUWRfMGpoejVDZDREeFpkTFVXX2NmTkV0V0JKYTd1Z0FBS29Fb2Jqejg2ZndpWW9ERUdKemVBTTlZMDBZX1pQc1AxYWZ1TU9TczNFaExEaW1qMzVCZjZjV25R?oc=5",
-   "published_utc": "2026-11-13T08:00:00+00:00",
-   "title_original": "Analyst sees 4 straight quarters of GDP growth",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "786895e4f3d27f71"
   },
   {
    "source_id": "manual_ia",
