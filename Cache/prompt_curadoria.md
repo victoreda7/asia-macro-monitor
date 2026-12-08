@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T01:04:04.896193+00:00
+Última coleta: 2026-12-08T01:12:42.688600+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          950
-  🇨🇳 China          918
+  🇯🇵 Japão          951
+  🇨🇳 China          917
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  822
 
@@ -21,12 +21,14 @@ Total: 3000 manchetes
   - [japan] There are ways to protect jobs in an era where AI eliminates human jobs. An economist who has studied working 
   - [japan] Warning against Scams Using the Bank of Japan's Name
   - [china] Conclusions from Nvidia lawyer's testimony on chip sales in China
+  - [china] Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says
   - [korea] (LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle
   - [japan] CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARC
   - [japan] Japan’s Q3 GDP contracts more than initially estimated on weak exports
   - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
   - [japan] Japan GDP Contracts 0.2% In Q3
   - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
+  - [japan] Japan's Q3 GDP contraction widens on weak exports, inventories
   - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com
   - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
   - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Jul-Sep Revised Real GDP -0.2% Q/Q; Prelim 0.0%
   - [taiwan] Taiwan Inflation Likely Still Above Target, WSJ Poll Shows — Market Talk
   - [korea] “Nearly 5 Trillion Won in Buys, and Already a Change of Heart?” Foreign Investors Sold 1.5 Trillion Won of Sam
-  - [japan] JAPAN OCT HOUSEHOLD SPENDING Y/Y FALL LED BY ELECTRICITY BILLS, PERSONAL COMPUTERS, GAME MACHINES
-  - [japan] JAPAN OCT REAL CORE HOUSEHOLD SPENDING (EX-HOUSING, VEHICLES, GIFT MONEY) -1.5% Y/Y VS. -7.5% IN SEPT WHEN OVE
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T01:04:05+00:00",
+      "published_utc": "2026-12-08T01:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
