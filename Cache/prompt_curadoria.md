@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T05:32:42.851754+00:00
+Última coleta: 2026-12-08T05:42:41.877908+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
+  🇯🇵 Japão          940
   🇨🇳 China          934
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  817
+  🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea’s auto output, exports set to fall in 2027
+  - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
+  - [china] Chinese smugglers reroute AI chips through Europe
   - [japan] Japan's Jul.-Sep. GDP growth revised down to minus 0.8%
   - [china] China’s trade surplus hits $1.16T as November exports rise 30.2%
   - [china] China stocks climb on Politburo stability pledge, record trade surplus
@@ -43,6 +46,7 @@ Total: 3000 manchetes
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
   - [china] China Rebuilds Oil Stocks as Imports Top Pre-War Levels
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
+  - [china] China's trade surplus hits record $1.16 trillion as exports stay strong
   - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China Export Growth Eases for Second Straight Month
   - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
-  - [china] China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion
-  - [china] Developing | China’s exports jump, imports surge as trade surplus nears record
-  - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
-  - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T05:32:43+00:00",
+      "published_utc": "2026-12-08T05:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
