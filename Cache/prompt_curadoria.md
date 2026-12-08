@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T11:03:43.844798+00:00
+Última coleta: 2026-12-08T11:12:44.730856+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          934
+  🇯🇵 Japão          933
   🇨🇳 China          930
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  826
+  🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [china] Iron ore falls as expectations of new stimulus in China weaken and supply pressure
   - [china] China's soybean imports fall in November to the lowest level for the month in eight years
+  - [china] China's rare earth export volume from January to November decreased by 8.5% year-on-year, but the amount incre
   - [china] Copper claws back ground on China supply squeeze, rising imports
   - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
   - [japan] Citi sees USD/JPY intervention likely below 164 level
@@ -26,6 +28,7 @@ Total: 3000 manchetes
   - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
   - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
   - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
+  - [korea] Bank of Korea chief defends rising rates in face of AI boom
   - [japan] Japan’s Revised Data Show Deeper Contraction on Weaker Exports
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East
   - [korea] Sk Hynix No Plan To Sell Stake In Chongqing Unit In China
   - [korea] SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s
-  - [korea] Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain
-  - [taiwan] Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI
-  - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T11:03:44+00:00",
+      "published_utc": "2026-12-08T11:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
