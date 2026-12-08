@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T06:12:42.667115+00:00
+Última coleta: 2026-12-08T06:22:41.118666+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          940
+  🇯🇵 Japão          941
   🇨🇳 China          934
-  🇹🇼 Taiwan         307
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [japan] Auction Result of 30-Year JGBs on December 8, 2026 (For JGB Market Special Participants)
   - [korea] Korean won strengthens against dollar, yen on rising chip exports
   - [china] China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027
   - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
   - [china] Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro
+  - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
   - [japan] Japan's Q3 GDP contraction widens on weak exports, inventories
   - [china] EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
   - [china] Chinese smugglers reroute AI chips through Europe
@@ -50,13 +52,11 @@ Total: 3000 manchetes
   - [china] China's November iron ore imports post an annual decline for a third month
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
+  - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
   - [china] China Rebuilds Oil Stocks as Imports Top Pre-War Levels
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
   - [china] China's trade surplus hits record $1.16 trillion as exports stay strong
-  - [china] China’s exports jump by a third despite pushback from EU and US
-  - [china] China November rare earth exports jump 17% from prior month
-  - [china] China's November crude oil imports surge back to prewar levels
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T06:12:42+00:00",
+      "published_utc": "2026-12-08T06:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
