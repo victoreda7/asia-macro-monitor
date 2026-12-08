@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T05:52:44.130874+00:00
+Última coleta: 2026-12-08T06:04:31.174230+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          940
-  🇨🇳 China          934
+  🇯🇵 Japão          941
+  🇨🇳 China          932
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  818
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korean won strengthens against dollar, yen on rising chip exports
+  - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
   - [china] China Exports & Imports Log Strong Growth
   - [korea] Korea’s auto output, exports set to fall in 2027
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
+  - [japan] Japan's Q3 GDP contraction widens on weak exports, inventories
+  - [china] EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
   - [china] Chinese smugglers reroute AI chips through Europe
   - [japan] Japan's Jul.-Sep. GDP growth revised down to minus 0.8%
   - [china] China’s trade surplus hits $1.16T as November exports rise 30.2%
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China's November crude oil imports surge back to prewar levels
   - [japan] Stock prices fall, sell orders for semiconductors
   - [china] China trade surplus widens as imports beat forecasts, exports growth cools
-  - [china] China nears record trade surplus as exports power through headwinds
-  - [japan] Japan logs current account surplus of 1.90 trillion yen in Oct.
-  - [china] China Export Growth Eases for Second Straight Month
-  - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T05:52:44+00:00",
+      "published_utc": "2026-12-08T06:04:31+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

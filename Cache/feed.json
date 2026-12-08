@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T05:52:44.130874+00:00",
- "collected_at_utc": "2026-12-08T05:52:44.130874+00:00",
+ "generated_at_utc": "2026-12-08T06:04:31.174230+00:00",
+ "collected_at_utc": "2026-12-08T06:04:31.174230+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 940,
-  "china": 934,
+  "japan": 941,
+  "china": 932,
   "taiwan": 308,
-  "korea": 818
+  "korea": 819
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 138.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T05:31:58+00:00"
+   "newest": "2026-12-08T06:00:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T05:25:03+00:00"
+   "newest": "2026-12-08T05:42:47+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T05:38:47+00:00"
+   "newest": "2026-12-08T05:57:04+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 27,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T13:58:26+09:00"
+   "newest": "2026-12-08T14:59:57+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T05:51:00+00:00"
+   "newest": "2026-12-08T06:03:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T01:45:15+00:00"
+   "newest": "2026-12-08T01:23:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:43:23+00:00"
+   "newest": "2026-12-08T03:19:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-07T08:30:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Korean won strengthens against dollar, yen on rising chip exports",
+   "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+   "published_utc": "2026-12-08T06:04:30.196159+00:00",
+   "title_original": "Korean won strengthens against dollar, yen on rising chip exports",
+   "region": "korea",
+   "topics": [
+    "fx",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01b596a6c4ad801b"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot",
+   "url": "https://www.koreaherald.com/article/10962746",
+   "published_utc": "2026-12-08T05:56:11+00:00",
+   "title_original": "Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c64b2f5bceb51bca"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -413,11 +449,46 @@
    "id": "745f1b28ad1bdab8"
   },
   {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Japan's Q3 GDP contraction widens on weak exports, inventories",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
+   "published_utc": "2026-12-08T05:05:36+00:00",
+   "title_original": "Japan's Q3 GDP contraction widens on weak exports, inventories",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bd3d6c87e6d7c09d"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
+   "published_utc": "2026-12-08T05:01:05+00:00",
+   "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "49d4976362158a80"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "published_utc": "2026-12-08T05:00:29+00:00",
    "title_original": "Chinese smugglers reroute AI chips through Europe",
    "region": "china",
    "topics": [
@@ -1446,6 +1517,23 @@
    "live_wire": false,
    "manual": false,
    "id": "93afb940e159f5e0"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korean Won Hits 2-Year, 3-Month High: Barclays Sees 1,230 per Dollar by Next Year-End",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42QkJmc0JySnMwMUVIX0FlRXR3RElQRmhWbTVXMTFpZ1VIYUhOdk5pQ0ZMaS10c1pJMEppdV9sV2JiaC1CcmJJRUZsaGlubG4yRGc?oc=5",
+   "published_utc": "2026-12-08T00:44:14+00:00",
+   "title_original": "South Korean Won Hits 2-Year, 3-Month High: Barclays Sees 1,230 per Dollar by Next Year-End",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d4ccbfc00ecc2a6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2627,8 +2715,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2642,7 +2730,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2994,7 +3082,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -3005,7 +3093,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c2e4832cf87e9803"
+   "id": "d6e57690524f1113"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6093,8 +6181,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6108,7 +6196,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -10051,6 +10139,23 @@
    "id": "5cdbfd2302c77c97"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVc2MjdlUzZUR0t2OGRkRVNwMENROXNKbm9MMUNtdU43cWZ2VlJ5NXVSeXJ6d2Rybm56R3NNWERpQXk5S3ZBR2FaQXU1TUNpUjJuSHZiMHhQaGc2TUt0STJBUmJFSm1zMkFpTXBUajVqUEVKdWNWc0pWeE9BdzJEcm14TnV0NTgxUnV4d0VDNGMxZHctN1p4ZklaaDdNdTdoeGs3elVqQkNQUDZ2SndlRm1kYw?oc=5",
+   "published_utc": "2026-12-03T06:04:31+00:00",
+   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3718b35a6a3904a7"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
@@ -10100,23 +10205,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "Japan services PMI slips to six-month low in November By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmtSMDlqVENqS3dzbnhYSktlUFhQbkVhaV96OEx4ejlIZ3NJRk1YSDJwYnNiZVU3eW5scVhQbkVIRXhERmFqR0o2VE5uQnNHVndhV05RWFBGZUVVSlc5a2NSUTMyREJUQm92RHNOSG1Mc000N2NfSFB6dlZGQ2UyQmVDOFJ5ejRPbXFkdlJDbzhnOGladTAwcjF2NjZSTW9qbDdKU2dRaWRPNy00bHVCSFV3WQ?oc=5",
-   "published_utc": "2026-12-03T05:48:00+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4bcc712bf0e13fb1"
   },
   {
    "source_id": "investing_live",
@@ -15219,9 +15307,9 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "매일경제 마켓",
+   "source_name": "매일경제",
    "title_en": "[Exclusive] If the interest rate is raised by 0.25%P, the house price increase rate decreases by 0.27%P",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aOUI3ZUtPU25zZVZXdUFMRUJ3RElla2Z5d1RhaFF2enY1SWhiS09PQXhiZDY4Z3g0cVRmdFdoZUFvZ0VsaFFzSWpOYzNJTGxhcWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTVpfRkVhTnRUWjNvX24xaXhSVEZkenEtSHNTRHk3VkdMMlU3N25yQUlreC01d2V4N3hGUWFMRTlzOE51Ri1GR09OalAtYXRJNFFoUw?oc=5",
    "published_utc": "2026-12-01T08:29:26+00:00",
    "title_original": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
    "region": "korea",
@@ -15233,7 +15321,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9369a1e4a3d6a8b4"
+   "id": "7997f0eda33e9df6"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51817,91 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "df4a20946f86f875"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "1st LD-Writethru: China's yuan loans grow 11.42 trln yuan in first 10 months",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoeXhBYXN5eFp4SUswNmxFdlNGSHlyOEw0NnkwS0ZOX1V6bDBZMTFDa2s0ZzRhZ3RuYlRXWkYxY2JaQVJkcDhteWZVZ1Vxc3RuRENVSTlndVdQOFR5SmhwbkRPNWlUUkJSdE9HTUFtNFJvNHc3OVVOT2ttb2g?oc=5",
-   "published_utc": "2026-11-13T15:56:15+00:00",
-   "title_original": "1st LD-Writethru: China's yuan loans grow 11.42 trln yuan in first 10 months",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6f194d1a3319cbc"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China's yuan loans grow 11.42 trln yuan in first 10 months",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoeXhBYXN5eFp4SUswNmxFdlNGSHlyOEw0NnkwS0ZOX1V6bDBZMTFDa2s0ZzRhZ3RuYlRXWkYxY2JaQVJkcDhteWZVZ1Vxc3RuRENVSTlndVdQOFR5SmhwbkRPNWlUUkJSdE9HTUFtNFJvNHc3OVVOT2ttb2g?oc=5",
-   "published_utc": "2026-11-13T15:56:15+00:00",
-   "title_original": "China's yuan loans grow 11.42 trln yuan in first 10 months",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e697761a7b3b74c5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Modine Manufacturing jumps 30% on reports of acquisition talks with Samsung",
-   "url": "https://www.tradingview.com/news/seekingalpha:e7a7478d3094b:0-modine-manufacturing-jumps-30-on-reports-of-acquisition-talks-with-samsung/",
-   "published_utc": "2026-11-13T14:58:16+00:00",
-   "title_original": "Modine Manufacturing jumps 30% on reports of acquisition talks with Samsung",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aa9ee5c2eb55aa02"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China’s access to some Nvidia chips in doubt as curbs gain traction in US Congress",
-   "url": "https://www.investing.com/news/stock-market-news/speaker-johnson-says-congress-developing-consensus-on-limiting-chip-exports-to-china-5022288",
-   "published_utc": "2026-11-13T14:25:00+00:00",
-   "title_original": "China’s access to some Nvidia chips in doubt as curbs gain traction in US Congress",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4f4ea49efd48085b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Polen Global Growth adds Seagate, AMD And SK Hynix, trims Nvidia and Broadcom among Q3 moves",
-   "url": "https://www.tradingview.com/news/seekingalpha:b5edb0882094b:0-polen-global-growth-adds-seagate-amd-and-sk-hynix-trims-nvidia-and-broadcom-among-q3-moves/",
-   "published_utc": "2026-11-13T14:24:28+00:00",
-   "title_original": "Polen Global Growth adds Seagate, AMD And SK Hynix, trims Nvidia and Broadcom among Q3 moves",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "988eb9f22defe5a2"
   },
   {
    "source_id": "manual_ia",
