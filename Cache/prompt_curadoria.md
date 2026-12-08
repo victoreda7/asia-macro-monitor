@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T15:32:48.812110+00:00
+Última coleta: 2026-12-08T15:42:43.321372+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] China's oil imports in November return to pre-war levels
   - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
@@ -46,7 +47,6 @@ Total: 3000 manchetes
   - [china] Copper claws back ground on China supply squeeze, rising imports
   - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
   - [japan] Citi sees USD/JPY intervention likely below 164 level
-  - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [china] Philips shares fall as UBS flags China, inflation risks to earnings
   - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
   - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T15:32:49+00:00",
+      "published_utc": "2026-12-08T15:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
