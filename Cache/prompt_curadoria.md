@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T17:03:40.559852+00:00
+Última coleta: 2026-12-08T17:13:10.539226+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          928
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] China's oil imports in November return to pre-war levels
   - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
+  - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
   - [china] China Trade Surplus Near Record High
   - [taiwan] US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -
   - [china] US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$2
@@ -50,7 +51,6 @@ Total: 3000 manchetes
   - [china] China's imports from Russia gain pace in November, exports slow
   - [china] China's rare earth export volume from January to November decreased by 8.5% year-on-year, but the amount incre
   - [china] Copper claws back ground on China supply squeeze, rising imports
-  - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
   - [japan] Citi sees USD/JPY intervention likely below 164 level
   - [china] Philips shares fall as UBS flags China, inflation risks to earnings
   - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T17:03:40+00:00",
+      "published_utc": "2026-12-08T17:13:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
