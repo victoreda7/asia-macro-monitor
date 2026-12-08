@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T16:03:02.753541+00:00",
- "collected_at_utc": "2026-12-08T16:03:02.753541+00:00",
+ "generated_at_utc": "2026-12-08T16:12:44.041976+00:00",
+ "collected_at_utc": "2026-12-08T16:12:44.041976+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 931,
-  "china": 931,
+  "japan": 930,
+  "china": 932,
   "taiwan": 312,
   "korea": 826
  },
- "elapsed_s": 47.4,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T12:54:31+00:00"
+   "newest": "2026-12-08T14:43:24+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T15:54:36+00:00"
+   "newest": "2026-12-08T16:12:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T16:02:17+00:00"
+   "newest": "2026-12-08T16:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:00:51+00:00"
+   "newest": "2026-12-08T11:01:58+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP",
+   "url": "https://www.investing.com/news/pro/doj-indicts-chinese-exec-over-nvidia-chip-smuggling-to-china--ap-432SI-5074242",
+   "published_utc": "2026-12-08T16:12:02+00:00",
+   "title_original": "DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9f13ecc06bf757bd"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1862,23 +1879,6 @@
    "id": "ba15bb17d03edd73"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:33:20+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
@@ -1945,6 +1945,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:14:05+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
   },
   {
    "source_id": "nhk_economy",
@@ -51877,23 +51894,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0a59c0ef788e9f69"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "De-stimulation & exposure? A successful advance on the opposite path to \"Love Jotou\"...Why Netflix \"Ai no Sato\" stands out from other \"Koi Ria\" | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964852?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-14T22:15:00+00:00",
-   "title_original": "脱･刺激＆露悪？『ラヴ上等』と真逆路線で快進撃…Netflix『あいの里』が､他の\"恋リア\"とは一線を画す理由 | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d3ad57888f8191ff"
   },
   {
    "source_id": "manual_ia",
