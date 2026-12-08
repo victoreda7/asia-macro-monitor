@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T10:22:43.444517+00:00
+Última coleta: 2026-12-08T10:32:45.016814+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          933
@@ -17,7 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Philips shares fall as UBS flags China, inflation risks to earnings
   - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
+  - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Copper Imports Surge as Traders Rush to Ease Squeeze
   - [china] China's Export Strength Likely to Persist Into 2027 — Market Talk
   - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
-  - [korea] Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?
-  - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T10:22:43+00:00",
+      "published_utc": "2026-12-08T10:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
