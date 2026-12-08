@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T22:32:49.196894+00:00
+Última coleta: 2026-12-08T22:42:43.144394+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
+  - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
   - [japan] Funding sources for defense costs: A plan to look ahead without increasing taxes for the time being, governmen
   - [japan] Ruling party seeks vote on consumption tax reduction bill on the 11th, intensifying battle over end of session
   - [china] Nvidia Faces Fresh Scrutiny As U.S. Charges Three In Alleged China Chip Diversion Scheme
@@ -37,7 +38,6 @@ Total: 3000 manchetes
   - [china] DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP
   - [china] DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
-  - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
   - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] China's oil imports in November return to pre-war levels
   - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T22:32:49+00:00",
+      "published_utc": "2026-12-08T22:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
