@@ -1,23 +1,23 @@
 {
- "generated_at_utc": "2026-12-08T01:52:43.590750+00:00",
- "collected_at_utc": "2026-12-08T01:52:43.590750+00:00",
+ "generated_at_utc": "2026-12-08T02:04:31.165119+00:00",
+ "collected_at_utc": "2026-12-08T02:04:31.165119+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 950,
+  "japan": 951,
   "china": 921,
-  "taiwan": 308,
+  "taiwan": 307,
   "korea": 821
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 138.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 44,
+   "count": 43,
    "error": "",
    "newest": "2026-12-08T10:00:00+09:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T01:41:19+00:00"
+   "newest": "2026-12-08T01:59:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T01:51:18+00:00"
+   "newest": "2026-12-08T01:56:30+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T00:01:00+00:00"
+   "newest": "2026-12-07T14:31:30+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T10:20:56+09:00"
+   "newest": "2026-12-08T10:54:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T00:48:10+00:00"
+   "newest": "2026-12-08T01:43:34+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-06T16:00:00+00:00"
+   "newest": "2026-12-07T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T01:50:48+00:00"
+   "newest": "2026-12-08T02:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:33:07+00:00"
+   "newest": "2026-12-08T01:47:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-08T10:00:00+09:00"
+   "newest": "2026-12-08T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,25 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008538:0-jgb-yields-fall-on-chip-stocks-selloff-weak-japan-gdp-data-market-talk/",
+   "published_utc": "2026-12-08T01:52:00+00:00",
+   "title_original": "JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cfd341bb7ad205aa"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
@@ -1245,6 +1264,23 @@
    "id": "6387c0ad0ce3a9fa"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTE1V2NfOTNsOUZfM2lhcGZ3SmFnb2VNcjVUSHJhRXR1MVlRd0FWWDQ0czl4a1FRajREWXpnUTVpNmJyLUwyNktabm9mQ2FGMkxibENkcmo0aHA0N2p2T0kwcnBiQ29vWkdZTGZKUHJlanNER1JsYWpSVXNMS3JDaTAtaURVXzhHY1hfRF9acHFtX2YydUU3d2pnYWhvQm4tN21rN1NVeTB1UFhZMFVtYkswZng3QQ?oc=5",
+   "published_utc": "2026-12-07T22:51:21+00:00",
+   "title_original": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "43ab1d587d9be759"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
    "title_en": "Weekly Recap: SK hynix target cuts and Solidigm drops New York NAND plant",
@@ -1818,8 +1854,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -1833,7 +1869,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5249,8 +5285,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5264,7 +5300,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -9583,6 +9619,23 @@
    "live_wire": false,
    "manual": false,
    "id": "272aa85b58791387"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Terafab's growing pains open a new competitive front for Intel against TSMC",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmpIdGgtY0FaeEtDMExHTUZfNjZ0MmwxYmlGbjIxSm40aU9xVG9Kdjh6NmpNWkw0eXQ2bjh5SWlrODBJd0syYXZuek9CdER4UXdGM1pRbkVjMjkxclhrXzZjVDgtek84c2RGc0hZRDhuVE1KQ3pNTTZCeXdOQU5GeFdZYXFZUTU5U2hYc0lRZW5GYVJZUXc?oc=5",
+   "published_utc": "2026-12-03T03:12:49+00:00",
+   "title_original": "Terafab's growing pains open a new competitive front for Intel against TSMC",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d6b7bcd3e2aaa35a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -23226,6 +23279,23 @@
    "live_wire": false,
    "manual": false,
    "id": "84282a9e24f7eab2"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
+   "published_utc": "2026-11-27T02:18:44+00:00",
+   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b592cedd34eaba7f"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51834,74 +51904,6 @@
    "live_wire": true,
    "manual": false,
    "id": "062cd1f510615480"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Mars Semiconductor posts slight revenue growth, expects eBMC orders in 2H27",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1F0NjdWNC1BRm1KS2IyUUhhR0dzZkxRYjEwcU1GTDRVVms0RUpadldLUktvY0psQmJHZDJqLWJLem56ckFES0NNNEgtZWQyN01uZmFsTWFScTBfSVY2RHA1LUlqcmdHalByV3VRbzRYNGtvN0ZMNnVyQ2d0ZkVLeENNbUdocGJyYURIeU12MXBEdnlwR3lrMA?oc=5",
-   "published_utc": "2026-11-13T08:15:00+00:00",
-   "title_original": "Mars Semiconductor posts slight revenue growth, expects eBMC orders in 2H27",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "faa4cf17b80111c8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Industrial Production Growth Likely Slowed in October — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261113002115:0-china-s-industrial-production-growth-likely-slowed-in-october-market-talk/",
-   "published_utc": "2026-11-13T08:02:00+00:00",
-   "title_original": "China's Industrial Production Growth Likely Slowed in October — Market Talk",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b899626b56162f05"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The central bank will pay more than 220 billion to the treasury next year. The sharp increase in the proportion of Taiwanese stocks held by foreign investors may affect the number of payments | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfNnFCQWswX2FQNUQ3NnFUcTJGUWJRaXR0WDZlWlBJdHYzdWhXWjZ3VmcyYTBwSDNQZzMxc2dldDQ2cVptOUhHVU5IYVhXME1YZFY4Q01mRlQzMl9EUnc?oc=5",
-   "published_utc": "2026-11-13T08:01:00+00:00",
-   "title_original": "央行明年繳庫逾2200億外資持有台股占比大增恐影響上繳數| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "187476127bde5bb0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Fund Inflows Into Japan Likely to Support Yen in Long Term — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261113002079:0-fund-inflows-into-japan-likely-to-support-yen-in-long-term-market-talk/",
-   "published_utc": "2026-11-13T08:00:00+00:00",
-   "title_original": "Fund Inflows Into Japan Likely to Support Yen in Long Term — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4c2078d4781d628d"
   },
   {
    "source_id": "manual_ia",
