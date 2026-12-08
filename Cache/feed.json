@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T08:42:59.831476+00:00",
- "collected_at_utc": "2026-12-08T08:42:59.831476+00:00",
+ "generated_at_utc": "2026-12-08T08:52:42.498355+00:00",
+ "collected_at_utc": "2026-12-08T08:52:42.498355+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 937,
-  "china": 932,
+  "china": 931,
   "taiwan": 310,
-  "korea": 821
+  "korea": 822
  },
- "elapsed_s": 43.6,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:03:00+00:00"
+   "newest": "2026-12-08T08:25:19+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T04:51:00+00:00"
+   "newest": "2026-12-08T08:26:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T08:33:53+00:00"
+   "newest": "2026-12-08T08:44:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:06:45+00:00"
+   "newest": "2026-12-08T08:37:30+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:37:21+00:00"
+   "newest": "2026-12-08T07:55:44+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:15:45+00:00"
+   "newest": "2026-12-08T05:37:01+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T08:41:46+00:00"
+   "newest": "2026-12-08T08:51:27+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T04:59:04+00:00"
+   "newest": "2026-12-08T01:59:13+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T08:30:00+00:00"
+   "newest": "2026-12-08T06:43:26+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -380,6 +380,23 @@
    "id": "85c2632d7b30f32b"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNndISlhSNDJsSEJETnFGQjczOENKeUZMblB3dnNZYlp5ZkkyaHJtendDbHhCVXhURkUtQk1hei1FTlktYlJ0dFh4MEcxZWZfSE1FZTI3dDBMSXVMdGlDbThCcWluQVdERzhFVERmVkRsV21fN3NEb0I0LUNYSFV2WjJqb2RGbFJFS05PRkVlTk9ySDRaTDJYNllKZWVZeXlwSFg1U3NDN0VtQWtzeEszNUlsM2xxZDNrb29r?oc=5",
+   "published_utc": "2026-12-08T08:26:00+00:00",
+   "title_original": "China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "421aecc0eda6c297"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "China approves first U.S.-bound gallium shipment since 2023, Reuters reports",
@@ -395,6 +412,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5a1a512403d54185"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUndxZ2FkcW1DMVp2eGtfREZ6ZDFxaWFwcWVFUmVSYjNVRnkyeHZodmxkX0xLVE56YVdQU0NMb25xX0poSTByWnU1NkZrWWlzeTlmV0htZUN6dTZrVlc4Mk1va2tGdWl5d1ViNmxZNHZrV1AzanZUcEN0cGZBMW14RkNrQndHZGxSZlppVXNVX3hiUTlDbnk4d3JpQXFtaEsyX1kzblJ0MXVqajF0UEdNMkFJX2w?oc=5",
+   "published_utc": "2026-12-08T08:25:19+00:00",
+   "title_original": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7a2081563f4d138c"
   },
   {
    "source_id": "tradingview_live",
@@ -532,6 +566,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5347f30b3a55a31d"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan's new defense spending not to be determined by GDP ratio: gov't",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jNkhzRnZZVDdkTnhINWptRnIzcHZoUndDNUx5U3R2S2dtX240SUdidXJNRWp6bk5rTnV3Um9ud2FYdW1FY3VVV3BjaFltQlVuQ3ZJcUw2LXJhZw?oc=5",
+   "published_utc": "2026-12-08T07:57:00+00:00",
+   "title_original": "Japan's new defense spending not to be determined by GDP ratio: gov't",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "155203c6294ead12"
   },
   {
    "source_id": "tradingview_live",
@@ -773,6 +825,23 @@
    "id": "1a26caa3b152e3a8"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "아주경제",
+   "title_en": "Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PMjFiSzVVRVVLaXFWMlNjLTVnc2VPWXMydWRvbXhiX09WaVE3QlE5SEJKdkEyajljVHZTUmZ0dWlGNlVzUjBSUFByRHVXYml5M3JOeHZLRTJvUdIBWEFVX3lxTE9xc0c3djB4d05neHdWUzV4aHB2Z1hFUTZBekxDVHpyRlhaeXlvcGpTTjVrSnEzT3BJYnM2V3M4eWR6UmwxcDVxc0ZKdlZYSXVnYzFzZnNjNWQ?oc=5",
+   "published_utc": "2026-12-08T06:43:26+00:00",
+   "title_original": "美 금리 인상 초읽기…한은 독자적 긴축 이어가나",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9166f1093fefc87d"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "LG Energy Solution restarts most plants as cyber threat rattles manufacturers",
@@ -945,23 +1014,6 @@
    "id": "5615aa8a695bf850"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUndxZ2FkcW1DMVp2eGtfREZ6ZDFxaWFwcWVFUmVSYjNVRnkyeHZodmxkX0xLVE56YVdQU0NMb25xX0poSTByWnU1NkZrWWlzeTlmV0htZUN6dTZrVlc4Mk1va2tGdWl5d1ViNmxZNHZrV1AzanZUcEN0cGZBMW14RkNrQndHZGxSZlppVXNVX3hiUTlDbnk4d3JpQXFtaEsyX1kzblJ0MXVqajF0UEdNMkFJX2w?oc=5",
-   "published_utc": "2026-12-08T05:37:00+00:00",
-   "title_original": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7a2081563f4d138c"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed block",
@@ -1017,7 +1069,7 @@
    "source_name": "Financial Times",
    "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "published_utc": "2026-12-08T05:00:37+00:00",
    "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "region": "china",
    "topics": [
@@ -3019,8 +3071,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3034,7 +3086,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6503,8 +6555,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6518,7 +6570,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51846,57 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "960039d06350a99d"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump to hold summit with Xi, Putin in Shenzhen on Thursday, NY Post reports",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHhKNS1YbHpLcldfQTByOFM5TzNFOC16QmlWZHRva3lhTkxSVldFaWVkZ2ZWdDFzODFGZk02MU56X0hkWWtDZzJUa3JOSkd4YUFVVEVNZmN0ZXZWN1QtR01SV1N4UW84SzJxTFJEcnFSdndlYnhHWlFDVGtibWVRTkF0aU1WejNKOVdHVVRGWkt3WlBGbDRFVXptYTBoVjhFUDlKV0lpU0JDSEJ5RWdneHZYMA?oc=5",
-   "published_utc": "2026-11-13T21:38:59+00:00",
-   "title_original": "Trump to hold summit with Xi, Putin in Shenzhen on Thursday, NY Post reports",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ffa018f209d3417d"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "US Treasury bought nearly $500mn in yen during joint July forex intervention",
-   "url": "https://asia.nikkei.com/business/markets/currencies/us-treasury-bought-nearly-500mn-in-yen-during-joint-july-forex-intervention",
-   "published_utc": "2026-11-13T21:32:43.164413+00:00",
-   "title_original": "US Treasury bought nearly $500mn in yen during joint July forex intervention",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "62edaf1b321bdbc2"
-  },
-  {
-   "source_id": "scmp_business",
-   "source_name": "SCMP Business",
-   "title_en": "EU’s fixation on Chinese subsidies masks its own structural stagnation",
-   "url": "https://www.scmp.com/opinion/world-opinion/article/3373980/eus-fixation-chinese-subsidies-masks-its-own-structural-stagnation",
-   "published_utc": "2026-11-13T21:30:09+00:00",
-   "title_original": "EU’s fixation on Chinese subsidies masks its own structural stagnation",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "71081751645c7221"
   },
   {
    "source_id": "manual_ia",

@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T08:42:59.831476+00:00
+Última coleta: 2026-12-08T08:52:42.498355+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          937
-  🇨🇳 China          932
+  🇨🇳 China          931
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  821
+  🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
   - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
   - [china] China stocks snap five-day losing run on Politburo stability pledge, trade data
+  - [china] China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool
   - [china] China approves first U.S.-bound gallium shipment since 2023, Reuters reports
+  - [china] Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal
   - [china] China's Politburo Signals Steady Policy in 2027 — Market Talk
   - [taiwan] CPI increased by 2.53% year-on-year in November, exceeding the inflation warning line for the seventh consecut
   - [china] China's Export Growth Expected to Slow Next Year — Market Talk
@@ -28,6 +30,7 @@ Total: 3000 manchetes
   - [china] Exclusive-China approves first US gallium shipment since 2023, sources say
   - [china] China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk
   - [japan] Economic Watcher Survey declines for 2 consecutive months; economic outlook revised downwards
+  - [japan] Japan's new defense spending not to be determined by GDP ratio: gov't
   - [china] Chinese smugglers said to reroute Nvidia chips through Europe
   - [china] Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East
   - [korea] Sk Hynix No Plan To Sell Stake In Chongqing Unit In China
@@ -42,6 +45,7 @@ Total: 3000 manchetes
   - [china] China's Export Strength Likely to Persist Into 2027 — Market Talk
   - [japan] Business Brain Showa-Ota Inc. - To Buy Back Up To 11.11% Of Own Shares Worth 7.4 Billion Yen
   - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says
+  - [korea] Countdown to US interest rate hike... Will the Bank of Korea continue its own austerity measures?
   - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
   - [china] Iron ore drops to late-November low as China stimulus hopes fade
@@ -52,11 +56,7 @@ Total: 3000 manchetes
   - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
   - [china] China Exports & Imports Log Strong Growth
   - [korea] Korea’s auto output, exports set to fall in 2027
-  - [china] Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
-  - [china] Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro
-  - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
-  - [china] EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T08:43:00+00:00",
+      "published_utc": "2026-12-08T08:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
