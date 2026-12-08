@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T04:33:24.868096+00:00
+Última coleta: 2026-12-08T04:42:43.273295+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          943
-  🇨🇳 China          932
-  🇹🇼 Taiwan         307
+  🇨🇳 China          933
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s GDP misses estimates as falling exports deepen economic weakness
+  - [china] China's Consumer Inflation Likely Eased in November — Market Talk
+  - [japan] BOJ Rate Hike Next Week Virtually Certain Despite GDP Downgrade — Market Talk
   - [japan] Firm Capex, Exports Likely to Support Japan Economy — Market Talk
   - [japan] Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk
   - [china] China's Export Machine Roared On in November — WSJ
@@ -25,6 +28,7 @@ Total: 3000 manchetes
   - [china] China Nov coal imports fall 9% as buyers hold out for lower prices
   - [china] China's soybean imports in November fall to an eight-year low for the month
   - [china] China's yuan eases ahead of Fed decision, shrugs off record trade surplus
+  - [china] China's November iron ore imports post an annual decline for a third month
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
   - [china] China’s exports jump by a third despite pushback from EU and US
@@ -41,6 +45,7 @@ Total: 3000 manchetes
   - [china] China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
   - [china] China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion
+  - [china] Developing | China’s exports jump, imports surge as trade surplus nears record
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
   - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China Nov Imports +41.8% on Year; Expected +40.9%
   - [japan] Stronger Yen Seen Favoring Japan's Domestic Earners — Market Talk
   - [japan] JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data — Market Talk
-  - [japan] Japan’s revised data show deeper contraction on weaker exports
-  - [china] CHINA PBOC CONDUCTS CNY185.5 BLN VIA O/N REVERSE REPO TUES
-  - [china] On December 8, the central bank launched a 185.5 billion yuan overnight reverse repurchase operation.
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7062 TUES VS 6.7073
-  - [japan] “Why the Bank of Japan communicated its interest rate hike policy to the government” Today’s Bonds by Ushi-san
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T04:33:25+00:00",
+      "published_utc": "2026-12-08T04:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

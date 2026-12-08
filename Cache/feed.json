@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T04:33:24.868096+00:00",
- "collected_at_utc": "2026-12-08T04:33:24.868096+00:00",
+ "generated_at_utc": "2026-12-08T04:42:43.273295+00:00",
+ "collected_at_utc": "2026-12-08T04:42:43.273295+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 943,
-  "china": 932,
-  "taiwan": 307,
+  "china": 933,
+  "taiwan": 306,
   "korea": 818
  },
- "elapsed_s": 72.7,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T04:12:22+00:00"
+   "newest": "2026-12-08T04:30:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 27,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:07:44+00:00"
+   "newest": "2026-12-08T01:46:24+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T00:29:03+00:00"
+   "newest": "2026-12-08T04:15:59+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T00:47:12+00:00"
+   "newest": "2026-12-08T02:45:00+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T04:30:00+00:00"
+   "newest": "2026-12-08T04:41:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,64 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T09:04:23+00:00"
+   "newest": "2026-12-07T08:30:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan’s GDP misses estimates as falling exports deepen economic weakness",
+   "url": "https://www.tradingview.com/news/seekingalpha:e5a71f08e094b:0-japan-s-gdp-misses-estimates-as-falling-exports-deepen-economic-weakness/",
+   "published_utc": "2026-12-08T04:41:19+00:00",
+   "title_original": "Japan’s GDP misses estimates as falling exports deepen economic weakness",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2441acb2fe80e795"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Consumer Inflation Likely Eased in November — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008889:0-china-s-consumer-inflation-likely-eased-in-november-market-talk/",
+   "published_utc": "2026-12-08T04:40:00+00:00",
+   "title_original": "China's Consumer Inflation Likely Eased in November — Market Talk",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fc5729058769a437"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Rate Hike Next Week Virtually Certain Despite GDP Downgrade — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008885:0-boj-rate-hike-next-week-virtually-certain-despite-gdp-downgrade-market-talk/",
+   "published_utc": "2026-12-08T04:38:00+00:00",
+   "title_original": "BOJ Rate Hike Next Week Virtually Certain Despite GDP Downgrade — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "589bf279b0553ed5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -482,6 +535,23 @@
    "live_wire": true,
    "manual": false,
    "id": "824d7e20b4f27cab"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's November iron ore imports post an annual decline for a third month",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05U:0-china-s-november-iron-ore-imports-post-an-annual-decline-for-a-third-month/",
+   "published_utc": "2026-12-08T03:36:32+00:00",
+   "title_original": "China's November iron ore imports post an annual decline for a third month",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6bad55c2415736e2"
   },
   {
    "source_id": "tradingview_live",
@@ -756,6 +826,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a2f7970c9c4f80d6"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Developing | China’s exports jump, imports surge as trade surplus nears record",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVPNFIwU29NaHYwRllpdXVKUi1VU0ljMnJKTzg4VHlKWmJ5LW5PaDNjcXhidDJON1l6bmtPSmpSMUhfY0FxVThDVHZONDQxVkVEVm82MGlhWktjbXgwaXdtTlByM1lheWx5VU1lRmU4Z1RpWHpSU2xvRVk4LWF4a0Z5RkVQcG5EWHV5Mml6d2R0NkZmaENqajdhb0JGSXFyeHRlcG9zbjUwRHJVTkFoMk5pa3lIRjlQZmZacGs3bk5peG5IRWI1ZzJwenRhQ2t00gHQAUFVX3lxTE83Z0c3cUFzSktzUDJNQXZpTkxpQy14T1BWTVdZX2w0NVYwUXJMQ2hrTmVORzFtSjFPemtqWjFMaTFMdVNTRXA5WDQ1ak5OR25zSFRhOFNYTmhjU1FKQVFOcy1FOTc4Y1N0MDI5TFdESEEzanA1SWRxS19zdVA1eTFVN1ZhVUJYM0pSRGcyVjJ1XzFoZEVhRjZvajBVbHdhN2JFR1M1RkFNZHB1Z1BtUy1helVRc3l3RVJObDhFVnlvMVhrTS13Z1Jmak0yUThfeXk?oc=5",
+   "published_utc": "2026-12-08T02:45:00+00:00",
+   "title_original": "Developing | China’s exports jump, imports surge as trade surplus nears record",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3ab9d02b877b0352"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1192,23 +1279,6 @@
    "id": "347c103d5802d2d0"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Conclusions from Nvidia lawyer's testimony on chip sales in China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J013:0/",
-   "published_utc": "2026-12-08T00:48:09+00:00",
-   "title_original": "Conclusões do depoimento do advogado da Nvidia sobre as vendas de chips na China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "3cea449c41155858"
-  },
-  {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "China pledges to modernise factories as US trade truce nears expiry",
@@ -1261,25 +1331,6 @@
    "id": "b041d0002fa0a235"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARCH 2027) TO HIT +0.9% OFFICIAL FORECAST",
-   "url": "https://www.tradingview.com/news/macenews:ec5c4ae74094b:0-cabinet-office-japan-gdp-must-grow-real-0-04-q-q-or-annualized-0-2-in-each-quarter-of-fiscal-2026-to-march-2027-to-hit-0-9-official-forecast/",
-   "published_utc": "2026-12-08T00:27:00+00:00",
-   "title_original": "CABINET OFFICE: JAPAN GDP MUST GROW REAL 0.04% Q/Q, OR ANNUALIZED 0.2% IN EACH QUARTER OF FISCAL 2026 (TO MARCH 2027) TO HIT +0.9% OFFICIAL FORECAST",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b6283d99ac35c40a"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan’s Q3 GDP contracts more than initially estimated on weak exports",
@@ -1296,40 +1347,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7e95669cccd38284"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J00L:0-titan-wind-energy-s-unit-signs-470-mln-yuan-offshore-wind-farm-supply-contract/",
-   "published_utc": "2026-12-08T00:19:47+00:00",
-   "title_original": "Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0a79674bd89fdcc5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan GDP Contracts 0.2% In Q3",
-   "url": "https://www.tradingview.com/news/dpa_afx:a64f0ca30b884:0-japan-gdp-contracts-0-2-in-q3/",
-   "published_utc": "2026-12-08T00:18:01+00:00",
-   "title_original": "Japan GDP Contracts 0.2% In Q3",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8542d312bf23b3ba"
   },
   {
    "source_id": "gn_jp_investing",
@@ -2736,6 +2753,23 @@
    "id": "6fb3aac88ad55d3e"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "글로벌경제신문",
+   "title_en": "From term deposits to parking accounts… Bank deposit interest rate increase process",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcDNxRlpPOWphYXhrSVdhUENINHNaVzcwRFdBZEtJUExKRDhMWFJlcUFES09zVVJ5U3RsRExMTWJBTUlJOTVkSUgwSC12Wk9SOTBlaC1uX2l0alRxVk9FNXJxMkRSQXV2YU9EatIBcEFVX3lxTFBiSl9kZGpHcTdLWENMQmJ1Zk5HX0hKVFhRRFdkaXJvMFY2VE94OEdnbi1vZlVEdWl1NVp1d0Y1eURlTEZ2NHI5TDRnQ3ZQa2JGZk9CZTZvajJBYVZUbUsyTXEzNXdNeHh2dTh2T0lBYlE?oc=5",
+   "published_utc": "2026-12-07T08:06:56+00:00",
+   "title_original": "정기예금부터 파킹통장까지…은행권 수신금리 인상 행렬",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "79ef8888ecc1c384"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan likely to raise interest rate to 1.5% at December meeting, government also willing to accept - sources (Reuters)",
@@ -2808,7 +2842,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -2819,7 +2853,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d6e57690524f1113"
+   "id": "c2e4832cf87e9803"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51871,40 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ba6922501211444"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC Faces Major Security Scare as Hackers Demand Bitcoin",
-   "url": "https://www.tradingview.com/news/gurufocus:253b20471094b:0-tsmc-faces-major-security-scare-as-hackers-demand-bitcoin/",
-   "published_utc": "2026-11-13T11:59:50+00:00",
-   "title_original": "TSMC Faces Major Security Scare as Hackers Demand Bitcoin",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b9731e2e48b1261f"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Bitcoin slides below $70,000 as inflation concerns hurt crypto",
-   "url": "https://www.koreaherald.com/article/10936770",
-   "published_utc": "2026-11-13T11:40:55+00:00",
-   "title_original": "Bitcoin slides below $70,000 as inflation concerns hurt crypto",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "62332a24b2193545"
   },
   {
    "source_id": "manual_ia",
