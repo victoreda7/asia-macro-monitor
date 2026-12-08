@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T09:52:43.023325+00:00
+Última coleta: 2026-12-08T10:02:42.589655+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          934
-  🇨🇳 China          930
+  🇯🇵 Japão          933
+  🇨🇳 China          931
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
+  - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
   - [china] China's copper imports jump in November
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
   - [taiwan] TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
   - [china] Iron ore drops to late-November low as China stimulus hopes fade
-  - [japan] Auction Result of 30-Year JGBs on December 8, 2026 (For JGB Market Special Participants)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T09:52:43+00:00",
+      "published_utc": "2026-12-08T10:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
