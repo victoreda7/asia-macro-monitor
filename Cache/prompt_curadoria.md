@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T03:03:13.090064+00:00
+Última coleta: 2026-12-08T03:12:50.206717+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          950
-  🇨🇳 China          925
+  🇯🇵 Japão          949
+  🇨🇳 China          926
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [china] China November rare earth exports jump 17% from prior month
+  - [china] China's November crude oil imports surge back to prewar levels
+  - [japan] Stock prices fall, sell orders for semiconductors
+  - [china] China trade surplus widens as imports beat forecasts, exports growth cools
   - [china] China nears record trade surplus as exports power through headwinds
   - [china] China Export Growth Eases for Second Straight Month
   - [japan] Liberal Democratic Party Acting Secretary-General Hagiuda approaches opposition parties and independents on co
   - [china] CHINA JAN-NOV IMPORTS +24.6% Y/Y IN YUAN TERM: CUSTOMS
+  - [china] China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
   - [china] China Nov Exports +23.4% on Year in Yuan Terms
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Titan Wind Energy's Unit Signs 470 Mln Yuan Offshore Wind Farm Supply Contract
   - [japan] Japan GDP Contracts 0.2% In Q3
   - [japan] Japan's Economy Contracted More Than Initial Estimate in Third Quarter
-  - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh By Investing.com
-  - [korea] S. Korea posts current account surplus of $50b in Oct. amid chip supercycle
-  - [japan] Japan Q3 GDP revised lower as weak spending, exports weigh
-  - [japan] MNI JAPAN Q3 GDP REV -0.2% Q/Q; PRELIM 0.0%; MEDIAN 0.0%
-  - [japan] JAPAN Q3 ANNUALIZED GDP REV -0.8%; PRELIM -0.1%; MEDIAN +0.1%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T03:03:13+00:00",
+      "published_utc": "2026-12-08T03:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
