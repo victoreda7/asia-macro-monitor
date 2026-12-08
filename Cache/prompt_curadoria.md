@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T12:12:41.658265+00:00
+Última coleta: 2026-12-08T12:22:43.728070+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          933
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Goldman warns of reaction to tariffs as China's exports to the US rise 40%
   - [china] Metallurgical Corporation Of China Says It Plans To Invest 400 Million Yuan In New Fund
   - [china] Asymchem Laboratories (Tianjin) Plans To Invest 3.5 Billion Yuan In Projects
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Exclusive-China approves first US gallium shipment since 2023, sources say
   - [china] China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk
   - [japan] Economic Watcher Survey declines for 2 consecutive months; economic outlook revised downwards
-  - [japan] Japan's new defense spending not to be determined by GDP ratio: gov't
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T12:12:41+00:00",
+      "published_utc": "2026-12-08T12:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
