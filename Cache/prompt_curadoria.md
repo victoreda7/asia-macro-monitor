@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T23:12:44.715080+00:00
+Última coleta: 2026-12-08T23:22:42.675835+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
-  🇨🇳 China          927
+  🇨🇳 China          925
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  831
+  🇰🇷 Coreia do Sul  833
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
+  - [korea] Samsung Electronics to Acquire Modexus Solutions for KRW19.019T
   - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion
   - [korea] South Korea Q3 GDP +1.1% q/q, beats earlier estimates
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Maase Inc. Enters into a Three-Year Supply Framework Agreement with an Electric Two-Wheeler Manufacturer, Expe
   - [china] COMMENTARY: China's crude oil imports roar in November, but may whimper by January
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
-  - [china] Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cros
-  - [china] Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espio
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T23:12:44+00:00",
+      "published_utc": "2026-12-08T23:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
