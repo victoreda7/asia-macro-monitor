@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T06:33:39.734948+00:00
+Última coleta: 2026-12-08T06:42:40.457737+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
-  🇨🇳 China          933
+  🇯🇵 Japão          941
+  🇨🇳 China          935
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  819
+  🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [korea] LG Energy Solution restarts most plants as cyber threat rattles manufacturers
   - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says
   - [china] Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
   - [china] Iron ore drops to late-November low as China stimulus hopes fade
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
   - [china] China Exports & Imports Log Strong Growth
   - [korea] Korea’s auto output, exports set to fall in 2027
+  - [china] Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
   - [china] Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's November iron ore imports post an annual decline for a third month
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
-  - [china] China’s exports jump by a third despite pushback from EU and US
-  - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T06:33:40+00:00",
+      "published_utc": "2026-12-08T06:42:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
