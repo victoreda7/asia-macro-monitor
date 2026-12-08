@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T01:32:42.378627+00:00
+Última coleta: 2026-12-08T01:42:44.159660+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          950
-  🇨🇳 China          918
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  822
+  🇯🇵 Japão          949
+  🇨🇳 China          921
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  821
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY185.5 BLN VIA O/N REVERSE REPO TUES
+  - [china] On December 8, the central bank launched a 185.5 billion yuan overnight reverse repurchase operation.
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7062 TUES VS 6.7073
   - [china] Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation
   - [japan] October current balance surplus of 1,903.4 billion yen The amount of surplus decreased compared to the same mo
+  - [japan] In Japan, it's "less than half the price" Americans were surprised by the price difference What drinks cost "o
   - [japan] Speculative Bets Seen Capping Yen's Gains — Market Talk
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [japan] There are ways to protect jobs in an era where AI eliminates human jobs. An economist who has studied working 
   - [japan] Warning against Scams Using the Bank of Japan's Name
+  - [japan] Japan’s Economic Contraction Confirmed on Weak Net Exports
   - [china] Conclusions from Nvidia lawyer's testimony on chip sales in China
   - [china] Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says
   - [korea] (LEAD) S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN Q3 REVISED REAL GDP: -0.8% ANNUALIZED VS. PRELIM -0.1%; MEDIAN FORECAST -0.1%
   - [japan] Japan Jul-Sep Revised Consumption -0.2%; Prelim -0.3%
   - [japan] Japan Jul-Sep Revised Nominal GDP +0.3%; Prelim +0.4%
-  - [japan] Japan revises Q3 GDP down to annualised 0.8% contraction
-  - [japan] International Transactions in Securities (Monthly ; based on reports from designated major investors)
-  - [japan] Trade Statistics (First 20 Days of November 2026 [Provisional])
-  - [japan] Japan Jul-Sep Revised Annualized GDP -0.8%; Prelim -0.1%
-  - [japan] Japan Jul-Sep Revised Real GDP -0.2% Q/Q; Prelim 0.0%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T01:32:42+00:00",
+      "published_utc": "2026-12-08T01:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
