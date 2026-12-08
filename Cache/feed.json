@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-08T20:12:42.623952+00:00",
- "collected_at_utc": "2026-12-08T20:12:42.623952+00:00",
+ "generated_at_utc": "2026-12-08T20:22:51.009162+00:00",
+ "collected_at_utc": "2026-12-08T20:22:51.009162+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,16 @@
   "taiwan": 312,
   "korea": 828
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 36.2,
  "sources": [
+  {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -20,14 +28,6 @@
    "count": 42,
    "error": "",
    "newest": "2026-12-08T10:00:00+09:00"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-08T16:25:42+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-08T20:06:57+00:00"
+   "newest": "2026-12-08T20:15:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T19:42:19+00:00"
+   "newest": "2026-12-08T20:06:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T14:46:12+00:00"
+   "newest": "2026-12-08T11:22:26+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:39:14+00:00"
+   "newest": "2026-12-08T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T20:10:00+00:00"
+   "newest": "2026-12-08T20:20:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T17:03:27+00:00"
+   "newest": "2026-12-08T14:03:28+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T10:39:26+00:00"
+   "newest": "2026-12-08T20:11:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -342,7 +342,9 @@
    "newest": "2026-12-08T11:48:44+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_asia_bloomberg": 1
+ },
  "items": [
   {
    "source_id": "tradingview_live",
@@ -911,8 +913,8 @@
    "id": "72d4c21737e85db5"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -926,7 +928,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "tradingview_live",
@@ -3642,8 +3644,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3657,7 +3659,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -7195,8 +7197,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -7210,7 +7212,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -8766,8 +8768,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
-   "published_utc": "2026-12-04T02:24:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
+   "published_utc": "2026-12-04T02:23:57+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -8777,7 +8779,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8b5370c00a2c187f"
+   "id": "7a8419ee94643194"
   },
   {
    "source_id": "gn_kr_yonhap",
