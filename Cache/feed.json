@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T09:42:42.850610+00:00",
- "collected_at_utc": "2026-12-08T09:42:42.850610+00:00",
+ "generated_at_utc": "2026-12-08T09:52:43.023325+00:00",
+ "collected_at_utc": "2026-12-08T09:52:43.023325+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 935,
-  "china": 929,
+  "japan": 934,
+  "china": 930,
   "taiwan": 311,
   "korea": 825
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 45,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-08T15:50:39+08:00"
+   "newest": "2026-12-08T17:16:53+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T09:36:55+00:00"
+   "newest": "2026-12-08T09:46:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T18:16:20+09:00"
+   "newest": "2026-12-08T18:50:44+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T18:31:05+09:00"
+   "newest": "2026-12-08T18:50:44+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T09:41:58+00:00"
+   "newest": "2026-12-08T09:51:39+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T04:59:04+00:00"
+   "newest": "2026-12-08T08:00:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:09:23+00:00"
+   "newest": "2026-12-08T03:00:20+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
+   "published_utc": "2026-12-08T09:50:44+00:00",
+   "title_original": "成長戦略の計画案 国内生産半導体の売上高 2030年15兆円に",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2c7377c185e57ab5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's copper imports jump in November",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0IN:0-china-s-copper-imports-jump-in-november/",
+   "published_utc": "2026-12-08T09:47:15+00:00",
+   "title_original": "China's copper imports jump in November",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d8d2cbd04b46bcb4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208001613:0-china-unlikely-to-roll-out-large-scale-stimulus-in-near-term-market-talk/",
+   "published_utc": "2026-12-08T09:46:00+00:00",
+   "title_original": "China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "350da3fb199492ae"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1135,6 +1187,23 @@
   {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
+   "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
+   "published_utc": "2026-12-08T05:01:05+00:00",
+   "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "49d4976362158a80"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
    "published_utc": "2026-12-08T05:01:05+00:00",
@@ -1148,23 +1217,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8530f624bf232c94"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
-   "published_utc": "2026-12-08T05:00:37+00:00",
-   "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "49d4976362158a80"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1356,40 +1408,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f501afc64537649a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008820:0-modest-real-wage-growth-to-cushion-japan-consumption-market-talk/",
-   "published_utc": "2026-12-08T04:16:00+00:00",
-   "title_original": "Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5cdce15c7608d2c3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Export Machine Roared On in November — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008814:0-china-s-export-machine-roared-on-in-november-wsj/",
-   "published_utc": "2026-12-08T04:13:00+00:00",
-   "title_original": "China's Export Machine Roared On in November — WSJ",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b7e48253375b5cc6"
   },
   {
    "source_id": "investing_fx",
@@ -3843,9 +3861,9 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "유스연합",
+   "source_name": "CCBS뉴스",
    "title_en": "Mortgage interest rates rose even during the base rate freeze… When will my loan change?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nOGtqeXNlTUpLT0x5OU0yVWZwRXI5bEVEX0NWTU4zZXVzNGpnSnd4NGtHV0FhbExvR0wtVWtkU2FlNm5iSGF1LUItWWNDREN3MU9j?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ucGllLXBsT1dJMDdrQXFkY1lkQTZPSXFvRVNJci1BMi1tamtfb0l3UU1VdThGWWdQeDF5WFFEMUpRZ3N6MTVhRWREZlNmRTg?oc=5",
    "published_utc": "2026-12-07T05:52:18+00:00",
    "title_original": "기준금리 동결기에도 오른 주담대 금리…내 대출은 언제 바뀔까",
    "region": "korea",
@@ -3857,7 +3875,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "edffce1e9def27aa"
+   "id": "584e1ea6cc27da4f"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51879,23 +51897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dcfbe1645b0aaf8f"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "“Gindako” turns the corner: Why does it fall into the red?",
-   "url": "https://news.yahoo.co.jp/pickup/6602520?source=rss",
-   "published_utc": "2026-11-14T01:28:24+00:00",
-   "title_original": "「銀だこ」曲がり角 赤字転落なぜ",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fb31446fc6efebe6"
   },
   {
    "source_id": "manual_ia",
