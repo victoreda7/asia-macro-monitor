@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T06:04:31.174230+00:00
+Última coleta: 2026-12-08T06:12:42.667115+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          932
-  🇹🇼 Taiwan         308
+  🇯🇵 Japão          940
+  🇨🇳 China          934
+  🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
   - [korea] Korean won strengthens against dollar, yen on rising chip exports
+  - [china] China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027
   - [korea] Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot
   - [china] China Exports & Imports Log Strong Growth
   - [korea] Korea’s auto output, exports set to fall in 2027
   - [china] China’s trade surplus hits record $1.16 trillion as AI demand powers exports
   - [china] Nvidia lawyer links earliest China chip diversion concern to Supermicro, disputes Jensen Huang on Megaspeed bl
+  - [china] Nvidia's top lawyer says earliest China chip diversion concern he recalls likely involved Supermicro
   - [japan] Japan's Q3 GDP contraction widens on weak exports, inventories
   - [china] EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
   - [china] Chinese smugglers reroute AI chips through Europe
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
-  - [japan] Stock prices fall, sell orders for semiconductors
-  - [china] China trade surplus widens as imports beat forecasts, exports growth cools
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T06:04:31+00:00",
+      "published_utc": "2026-12-08T06:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
