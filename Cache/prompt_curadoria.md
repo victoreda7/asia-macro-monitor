@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T04:22:41.569361+00:00
+Última coleta: 2026-12-08T04:33:24.868096+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          943
-  🇨🇳 China          931
+  🇨🇳 China          932
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  819
+  🇰🇷 Coreia do Sul  818
 
 ## O que já está no feed (não repita)
 
+  - [japan] Firm Capex, Exports Likely to Support Japan Economy — Market Talk
   - [japan] Modest Real-Wage Growth to Cushion Japan Consumption — Market Talk
   - [china] China's Export Machine Roared On in November — WSJ
   - [korea] Asian currencies mixed as dollar firms; RBA holds, won rally reverses
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
   - [china] China’s exports jump by a third despite pushback from EU and US
   - [china] China's Fixed Asset Investment Likely Narrowed Slightly in November — Market Talk
+  - [china] China Rebuilds Oil Stocks as Imports Top Pre-War Levels
   - [japan] Japan Economy Shrank More Than Initially Thought in Third Quarter — Update
   - [china] China November rare earth exports jump 17% from prior month
   - [china] China's November crude oil imports surge back to prewar levels
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] On December 8, the central bank launched a 185.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7062 TUES VS 6.7073
   - [japan] “Why the Bank of Japan communicated its interest rate hike policy to the government” Today’s Bonds by Ushi-san
-  - [japan] Japan's Q3 real GDP shrinks 0.8 pct in downward revision
-  - [china] Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T04:22:41+00:00",
+      "published_utc": "2026-12-08T04:33:25+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

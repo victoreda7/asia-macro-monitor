@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T04:22:41.569361+00:00",
- "collected_at_utc": "2026-12-08T04:22:41.569361+00:00",
+ "generated_at_utc": "2026-12-08T04:33:24.868096+00:00",
+ "collected_at_utc": "2026-12-08T04:33:24.868096+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 943,
-  "china": 931,
+  "china": 932,
   "taiwan": 307,
-  "korea": 819
+  "korea": 818
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 72.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:03:00+00:00"
+   "newest": "2026-12-08T03:24:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:33:20+00:00"
+   "newest": "2026-12-08T03:33:19+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T04:12:22+00:00"
+   "newest": "2026-12-08T04:31:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:22:30+00:00"
+   "newest": "2026-12-08T03:29:49+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T04:17:49+00:00"
+   "newest": "2026-12-08T04:22:52+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T02:58:06+00:00"
+   "newest": "2026-12-08T03:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 27,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T22:39:54+00:00"
+   "newest": "2026-12-08T01:07:44+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T04:21:22+00:00"
+   "newest": "2026-12-08T04:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T23:00:24+00:00"
+   "newest": "2026-12-08T01:59:13+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T03:12:16+00:00"
+   "newest": "2026-12-08T03:59:05+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-07T09:04:23+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Firm Capex, Exports Likely to Support Japan Economy — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261207008825:0-firm-capex-exports-likely-to-support-japan-economy-market-talk/",
+   "published_utc": "2026-12-08T04:22:00+00:00",
+   "title_original": "Firm Capex, Exports Likely to Support Japan Economy — Market Talk",
+   "region": "japan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f501afc64537649a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -504,7 +522,7 @@
    "source_name": "Financial Times",
    "title_en": "China’s exports jump by a third despite pushback from EU and US",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:33:20+00:00",
+   "published_utc": "2026-12-08T03:33:19+00:00",
    "title_original": "China’s exports jump by a third despite pushback from EU and US",
    "region": "china",
    "topics": [
@@ -532,6 +550,23 @@
    "live_wire": true,
    "manual": false,
    "id": "6f8b99e75abb530f"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
+   "published_utc": "2026-12-08T03:24:00+00:00",
+   "title_original": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bfbe93d4571715cd"
   },
   {
    "source_id": "tradingview_live",
@@ -1295,23 +1330,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8542d312bf23b3ba"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan's Economy Contracted More Than Initial Estimate in Third Quarter",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008213:0-japan-s-economy-contracted-more-than-initial-estimate-in-third-quarter/",
-   "published_utc": "2026-12-08T00:17:00+00:00",
-   "title_original": "Japan's Economy Contracted More Than Initial Estimate in Third Quarter",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "841c02205bd711ed"
   },
   {
    "source_id": "gn_jp_investing",
@@ -2440,8 +2458,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2455,7 +2473,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2790,7 +2808,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "데일리e뉴스",
    "title_en": "Due to the increase in the base interest rate, deposit interest rates also ‘rise’… Deposits pouring in at 4%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYi1OYzdUSmxPVTFNRW5aSUR1dkJPYURBZE83b2kzcU1VM2x5ZUlqUHcxZXdKQXBpS09wUzNrRzdlVl9KWXpXUjJnU0VWZ1FXRlh6RHBoRVEyWUpwLTZVSnRmTUhmRUY5VkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRU2U2XzUwRWNoaHRrZUJ1N1h2SU02ODItYlJ1X0RPMmxYQWo4aFQ3aEphTlpsUHZLZG5yTkJHalp6M2ZXUVpJWmU3dEZpSlVnZFN6aVlNWnNlT2hqejR3dTZKbkRyNkctVEJNX3dhTQ?oc=5",
    "published_utc": "2026-12-07T07:35:02+00:00",
    "title_original": "기준금리 인상에 예금금리도 ‘껑충’…4%대 예금 쏟아진다",
    "region": "korea",
@@ -2801,7 +2819,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c2e4832cf87e9803"
+   "id": "d6e57690524f1113"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5889,8 +5907,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -5904,7 +5922,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51887,23 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62332a24b2193545"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "“46,000 Records, 280 Million Won”... Online Asking Price for TSMC Employees’ Personal Data",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1abDhXX2hkaVMzRzVyR2tLY2JMUlZlSjdoRlRXaG5abEhxZVZXMFpScy1vUmZPX0h0YUpXZGw3cTBRWl85eUdJTTNqcW5EYk1OQXVz?oc=5",
-   "published_utc": "2026-11-13T11:35:42+00:00",
-   "title_original": "“46,000 Records, 280 Million Won”... Online Asking Price for TSMC Employees’ Personal Data",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a452801acb20ceac"
   },
   {
    "source_id": "manual_ia",
