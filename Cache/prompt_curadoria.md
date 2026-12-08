@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T13:02:49.516397+00:00
+Última coleta: 2026-12-08T13:12:43.997484+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          933
-  🇨🇳 China          930
+  🇯🇵 Japão          931
+  🇨🇳 China          929
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  827
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
+  - [china] Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cros
   - [china] Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espio
   - [taiwan] CPI inflation stays above 2% alert threshold for 7th straight month
+  - [korea] Shin Hyeon-song "We will maintain monetary policy strictly until we are confident that the inflation rate will
   - [china] Goldman warns of reaction to tariffs as China's exports to the US rise 40%
+  - [korea] Governor of the Bank of Korea: “Despite the semiconductor boom, a K-shaped economy is evident...maintenance of
   - [china] Metallurgical Corporation Of China Says It Plans To Invest 400 Million Yuan In New Fund
   - [china] Asymchem Laboratories (Tianjin) Plans To Invest 3.5 Billion Yuan In Projects
   - [japan] Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030
@@ -38,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Japan plans to tighten restrictions on technology exports and add batteries and semiconductor equipment relate
   - [china] China stocks halt 5 days of losses after Politburo promise of stability and trade data
   - [china] Reuters: China approves first batch of gallium exports to the United States since 2023 | Cross-Strait
+  - [korea] Bank of Korea head defends raising rates in face of AI boom
   - [korea] Bank of Korea chief defends rising rates in face of AI boom
   - [japan] Japan’s Revised Data Show Deeper Contraction on Weaker Exports
   - [china] China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool
   - [china] China approves first U.S.-bound gallium shipment since 2023, Reuters reports
   - [china] Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal
-  - [china] China's Politburo Signals Steady Policy in 2027 — Market Talk
-  - [taiwan] CPI increased by 2.53% year-on-year in November, exceeding the inflation warning line for the seventh consecut
-  - [china] China's Export Growth Expected to Slow Next Year — Market Talk
-  - [china] China announces plans to cut dairy imports by 2030, boost exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T13:02:49+00:00",
+      "published_utc": "2026-12-08T13:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
