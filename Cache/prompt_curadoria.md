@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T12:33:48.926935+00:00
+Última coleta: 2026-12-08T12:42:42.746385+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          933
-  🇨🇳 China          930
+  🇯🇵 Japão          934
+  🇨🇳 China          929
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  827
 
 ## O que já está no feed (não repita)
 
+  - [china] Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espio
   - [taiwan] CPI inflation stays above 2% alert threshold for 7th straight month
   - [china] Goldman warns of reaction to tariffs as China's exports to the US rise 40%
   - [china] Metallurgical Corporation Of China Says It Plans To Invest 400 Million Yuan In New Fund
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China announces plans to cut dairy imports by 2030, boost exports
   - [taiwan] Taiwan Inflation Slightly Accelerated in November
   - [china] Exclusive-China approves first US gallium shipment since 2023, sources say
-  - [china] China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T12:33:49+00:00",
+      "published_utc": "2026-12-08T12:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T12:33:48.926935+00:00",
- "collected_at_utc": "2026-12-08T12:33:48.926935+00:00",
+ "generated_at_utc": "2026-12-08T12:42:42.746385+00:00",
+ "collected_at_utc": "2026-12-08T12:42:42.746385+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 933,
-  "china": 930,
+  "japan": 934,
+  "china": 929,
   "taiwan": 310,
   "korea": 827
  },
- "elapsed_s": 95.8,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T12:20:00+00:00"
+   "newest": "2026-12-08T12:33:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T12:22:08+00:00"
+   "newest": "2026-12-08T12:33:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T10:47:40+00:00"
+   "newest": "2026-12-08T08:13:52+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T12:33:11+00:00"
+   "newest": "2026-12-08T12:41:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0ER:0/",
+   "published_utc": "2026-12-08T12:41:42+00:00",
+   "title_original": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8bf71c8bf226c6a7"
+  },
   {
    "source_id": "gn_tw_focus",
    "source_name": "Focus Taiwan",
@@ -1463,23 +1480,6 @@
    "id": "c64b2f5bceb51bca"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "China Exports & Imports Log Strong Growth",
-   "url": "https://www.tradingview.com/news/dpa_afx:a700ffff9b2b0:0-china-exports-imports-log-strong-growth/",
-   "published_utc": "2026-12-08T05:47:20+00:00",
-   "title_original": "China Exports & Imports Log Strong Growth",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "86647a2e084dd332"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Korea’s auto output, exports set to fall in 2027",
@@ -1706,7 +1706,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG1IWFJCRGktUWExa3FMVVBFN0JheXBWSng1ajBwcEpTZ2ZnNHhFTi1nTmllTTZDWXNHbjR0ck96TzMwamprNUZtaDc0ZXdodlpsZ29sTU8tdlFFU01SQ0xMWktGMkhCamdBcGhiQU5PSU10ZWNiSms3Y2I1Q2lwR0NPNk1qRy0yaFFmRmdvWVU3dW1lWU41bTF6aGU5NGo5SThEYk9URkRSVzh6bTVXZm5KTQ?oc=5",
-   "published_utc": "2026-12-08T03:24:25+00:00",
+   "published_utc": "2026-12-08T03:24:00+00:00",
    "title_original": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
    "region": "china",
    "topics": [
@@ -7898,7 +7898,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "프라임경제",
    "title_en": "Bank of Korea Governor Shin Hyun-song \"Overseas extreme weather also has an impact on monetary policy conditions.\"",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYlZHZlZqaDJrYXhtYkRodjhRcEVGOEYyMWx4dFJfc2pEbnVscWZFV2pWRnpFd0J2VlhCWW5xUW1Vc0VqU3M4TlBZdUVZNlJ6dlFDWFducnNDY2ZTRE9zVl9rejEyUUhENGJtUThvV2haQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUi1mQUV4Nmd3cGhoRERLZEZHRGU5bjNaOThYa1lCUUQ1WDhDUENKQnJ2YkFpRVpLcmhCaTNIcW1kNl9xUFp4VzhSd2hUVWdqcFBJa0k3M014c05NaFcwbVE4dU04TVBpcVNsRQ?oc=5",
    "published_utc": "2026-12-04T07:06:59+00:00",
    "title_original": "신현송 한은 총재 \"해외 극한기상도 통화정책 여건에 영향\"",
    "region": "korea",
@@ -7910,7 +7910,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "73f70a3d0e85d5c4"
+   "id": "a1c6721ea504a575"
   },
   {
    "source_id": "nhk_economy",
@@ -34895,23 +34895,6 @@
   },
   {
    "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N4740NB:0/",
-   "published_utc": "2026-11-23T15:46:51+00:00",
-   "title_original": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "46ead9d58d9bb2cc"
-  },
-  {
-   "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "SoftBank's Masayoshi explored $1T buyout of SK Hynix - The Information",
    "url": "https://www.tradingview.com/news/seekingalpha:f1f6182ea094b:0-softbank-s-masayoshi-explored-1t-buyout-of-sk-hynix-the-information/",
@@ -51894,6 +51877,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a35d887430cb3169"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan warns arms suppliers of deep order cuts as budget squeeze hits military buildup: sources",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yVHlZemZuX2NPV1lOUFBDUGVIMkZDd2FWcWVwMkVYMVJzckx6Y3JUMU1kTmVMbkFMTzVrZTRBUHlWcS0yREo5OUtpN2JoUUZMcWYzanZFUjFOZw?oc=5",
+   "published_utc": "2026-11-13T08:00:00+00:00",
+   "title_original": "Japan warns arms suppliers of deep order cuts as budget squeeze hits military buildup: sources",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2967c72e55a4eac7"
   },
   {
    "source_id": "manual_ia",
