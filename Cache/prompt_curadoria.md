@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T13:23:03.050063+00:00
+Última coleta: 2026-12-08T13:33:11.790679+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s HTL To Back Tata’s Chip Fab As India Pushes Local Equipment Production
+  - [china] Maase Inc. Enters into a Three-Year Supply Framework Agreement with an Electric Two-Wheeler Manufacturer, Expe
   - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] China's crude oil imports roar in November, but may whimper by January: Russell
   - [china] Exports fail to offset the decline in domestic demand. China's auto market may be the worst in 12 years | Cros
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says
   - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
   - [china] China stocks snap five-day losing run on Politburo stability pledge, trade data
-  - [china] China’s Exports Extend 30%-Plus Growth Streak as AI Shipments Cool
-  - [china] China approves first U.S.-bound gallium shipment since 2023, Reuters reports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T13:23:03+00:00",
+      "published_utc": "2026-12-08T13:33:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
