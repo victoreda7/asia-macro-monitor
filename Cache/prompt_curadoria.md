@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T13:42:43.408142+00:00
+Última coleta: 2026-12-08T13:52:50.254476+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          931
-  🇨🇳 China          929
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  830
+  🇨🇳 China          930
+  🇹🇼 Taiwan         311
+  🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [china] China Trade Surplus Near Record High
+  - [taiwan] US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -
+  - [china] US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$2
   - [japan] Japan’s HTL To Back Tata’s Chip Fab As India Pushes Local Equipment Production
   - [china] Maase Inc. Enters into a Three-Year Supply Framework Agreement with an Electric Two-Wheeler Manufacturer, Expe
   - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Will business confidence improve due to increased demand for AI? Bank of Japan Tankan forecast for large manuf
   - [taiwan] TSMC Unlikely to See Capex Setback in Next Two Years — Market Talk
   - [china] China's December gasoline exports likely to rebound, diesel steady, sources say
-  - [korea] Will interest rates rise or fall next year? You can tell by looking at the ‘K-dot chart’!
-  - [japan] Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says
-  - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T13:42:43+00:00",
+      "published_utc": "2026-12-08T13:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

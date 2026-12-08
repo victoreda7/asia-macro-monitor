@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T13:42:43.408142+00:00",
- "collected_at_utc": "2026-12-08T13:42:43.408142+00:00",
+ "generated_at_utc": "2026-12-08T13:52:50.254476+00:00",
+ "collected_at_utc": "2026-12-08T13:52:50.254476+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 931,
-  "china": 929,
-  "taiwan": 310,
-  "korea": 830
+  "china": 930,
+  "taiwan": 311,
+  "korea": 828
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T13:33:30+00:00"
+   "newest": "2026-12-08T13:48:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T22:40:43+09:00"
+   "newest": "2026-12-08T22:44:17+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:07:44+00:00"
+   "newest": "2026-12-08T13:25:50+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T13:42:03+00:00"
+   "newest": "2026-12-08T13:51:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:09:23+00:00"
+   "newest": "2026-12-08T03:00:20+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,59 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "China Trade Surplus Near Record High",
+   "url": "https://www.tradingview.com/news/dpa_afx:9aa6a5efc2aa1:0-china-trade-surplus-near-record-high/",
+   "published_utc": "2026-12-08T13:48:22+00:00",
+   "title_original": "China Trade Surplus Near Record High",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "75b6ae7cfa3f61f2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -$10.8 BLN",
+   "url": "https://www.tradingview.com/news/macenews:c4ceb67c3094b:0-us-oct-int-l-trade-deficit-oct-goods-deficit-alone-with-vietnam-33-7-bln-with-taiwan-25-3-bln-with-eu-10-8-bln/",
+   "published_utc": "2026-12-08T13:47:00+00:00",
+   "title_original": "US OCT INT'L TRADE DEFICIT: OCT GOODS DEFICIT ALONE WITH VIETNAM -$33.7 BLN; WITH TAIWAN -$25.3 BLN; WITH EU -$10.8 BLN",
+   "region": "taiwan",
+   "topics": [
+    "fiscal",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4716efe30fef2ddb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$29.6 BLN; WITH CANADA -$8.7 BLN",
+   "url": "https://www.tradingview.com/news/macenews:3c3ffb7ac094b:0-us-oct-int-l-trade-deficit-third-quarter-deficit-with-china-41-bln-with-mexico-81-1-bln-with-skorea-29-6-bln-with-canada-8-7-bln/",
+   "published_utc": "2026-12-08T13:44:00+00:00",
+   "title_original": "US OCT INT'L TRADE DEFICIT: THIRD QUARTER DEFICIT WITH CHINA -$41 BLN; WITH MEXICO -$81.1 BLN; WITH SKOREA -$29.6 BLN; WITH CANADA -$8.7 BLN",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8294ce380739b4a0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Businessworld",
@@ -569,8 +622,8 @@
    "id": "72d4c21737e85db5"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -584,7 +637,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "tradingview_live",
@@ -1294,40 +1347,6 @@
    "id": "ff727718a7e945be"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Sk Hynix No Plan To Sell Stake In Chongqing Unit In China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J10A:0-sk-hynix-no-plan-to-sell-stake-in-chongqing-unit-in-china/",
-   "published_utc": "2026-12-08T07:44:19+00:00",
-   "title_original": "Sk Hynix No Plan To Sell Stake In Chongqing Unit In China",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "752d6ac924775bdb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
-   "url": "https://www.tradingview.com/news/stocktwits:75ae519aa094b:0-skhy-and-samsung-look-cheap-to-this-analyst-sk-hynix-reportedly-eyes-ai-memory-that-could-do-some-of-a-gpu-s-math/",
-   "published_utc": "2026-12-08T07:41:39+00:00",
-   "title_original": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5626c98a933e1efd"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain",
@@ -1377,23 +1396,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ef0f282861c3f956"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Iron ore slides as China stimulus hopes vanish, supply pressure persists",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0DD:0-iron-ore-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/",
-   "published_utc": "2026-12-08T07:25:31+00:00",
-   "title_original": "Iron ore slides as China stimulus hopes vanish, supply pressure persists",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ff280296c4b4cb16"
   },
   {
    "source_id": "investing_econ",
@@ -1790,23 +1792,6 @@
    "id": "ba15bb17d03edd73"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:33:20+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
@@ -1873,6 +1858,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:14:05+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
   },
   {
    "source_id": "nhk_economy",
@@ -3451,8 +3453,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3466,7 +3468,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6970,8 +6972,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6985,7 +6987,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -8003,7 +8005,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "프라임경제",
    "title_en": "Bank of Korea Governor Shin Hyun-song \"Overseas extreme weather also has an impact on monetary policy conditions.\"",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUi1mQUV4Nmd3cGhoRERLZEZHRGU5bjNaOThYa1lCUUQ1WDhDUENKQnJ2YkFpRVpLcmhCaTNIcW1kNl9xUFp4VzhSd2hUVWdqcFBJa0k3M014c05NaFcwbVE4dU04TVBpcVNsRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYlZHZlZqaDJrYXhtYkRodjhRcEVGOEYyMWx4dFJfc2pEbnVscWZFV2pWRnpFd0J2VlhCWW5xUW1Vc0VqU3M4TlBZdUVZNlJ6dlFDWFducnNDY2ZTRE9zVl9rejEyUUhENGJtUThvV2haQQ?oc=5",
    "published_utc": "2026-12-04T07:06:59+00:00",
    "title_original": "신현송 한은 총재 \"해외 극한기상도 통화정책 여건에 영향\"",
    "region": "korea",
@@ -8015,7 +8017,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a1c6721ea504a575"
+   "id": "73f70a3d0e85d5c4"
   },
   {
    "source_id": "nhk_economy",
