@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T07:52:41.721120+00:00",
- "collected_at_utc": "2026-12-08T07:52:41.721120+00:00",
+ "generated_at_utc": "2026-12-08T08:04:40.334229+00:00",
+ "collected_at_utc": "2026-12-08T08:04:40.334229+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 941,
+  "japan": 942,
   "china": 931,
   "taiwan": 307,
-  "korea": 821
+  "korea": 820
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 147.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T05:01:05+00:00"
+   "newest": "2026-12-08T06:31:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:00:00+00:00"
+   "newest": "2026-12-08T07:39:34+00:00"
   },
   {
    "source_id": "ked_global",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-08T16:15:04+09:00"
+   "newest": "2026-12-08T17:00:53+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T07:51:13+00:00"
+   "newest": "2026-12-08T08:03:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:22:27+00:00"
+   "newest": "2026-12-08T07:48:36+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,80 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-07T13:26:22+00:00"
+   "newest": "2026-12-08T00:16:10+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208001067:0-china-s-ai-capex-to-support-growth-momentum-in-next-few-years-market-talk/",
+   "published_utc": "2026-12-08T08:03:00+00:00",
+   "title_original": "China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "99cf63a7d181f017"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Economic Watcher Survey declines for 2 consecutive months; economic outlook revised downwards",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88411",
+   "published_utc": "2026-12-08T08:00:53+00:00",
+   "title_original": "景気ウォッチャー調査 2か月連続で低下 景気判断を下方修正",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5347f30b3a55a31d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Chinese smugglers said to reroute Nvidia chips through Europe",
+   "url": "https://www.tradingview.com/news/seekingalpha:663e68b88094b:0-chinese-smugglers-said-to-reroute-nvidia-chips-through-europe/",
+   "published_utc": "2026-12-08T07:55:05+00:00",
+   "title_original": "Chinese smugglers said to reroute Nvidia chips through Europe",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "30d5ee96ccfec4f5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "BusinessWire",
+   "title_en": "Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East",
+   "url": "https://www.tradingview.com/news/business_wire:08bfc86eaae53:0-omdia-global-public-display-shipments-rise-6-8-qoq-in-3q26-led-by-china-and-middle-east/",
+   "published_utc": "2026-12-08T07:55:00+00:00",
+   "title_original": "Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ff727718a7e945be"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1324,40 +1393,6 @@
    "id": "a60a7346957ac258"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China November rare earth exports jump 17% from prior month",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J06O:0-china-november-rare-earth-exports-jump-17-from-prior-month/",
-   "published_utc": "2026-12-08T03:11:13+00:00",
-   "title_original": "China November rare earth exports jump 17% from prior month",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2a95bcf8458b92b4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's November crude oil imports surge back to prewar levels",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J063:0-china-s-november-crude-oil-imports-surge-back-to-prewar-levels/",
-   "published_utc": "2026-12-08T03:06:23+00:00",
-   "title_original": "China's November crude oil imports surge back to prewar levels",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dcf685872de5d1bc"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Stock prices fall, sell orders for semiconductors",
@@ -1425,23 +1460,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ff0978b17ff83d8d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Export Growth Eases for Second Straight Month",
-   "url": "https://www.tradingview.com/news/DJN_DN20261207008611:0-china-export-growth-eases-for-second-straight-month/",
-   "published_utc": "2026-12-08T02:55:00+00:00",
-   "title_original": "China Export Growth Eases for Second Straight Month",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7d0b4b4b8449f35e"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1806,6 +1824,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7e95669cccd38284"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "TradingView",
+   "title_en": "Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KSEdib1NWekNaQnp1WEpsZ3lEZVEzdDB4Z0VUUl8wa3NMSkMtSlF4TEtRd0tibHJXbFYxU1FWYUdQNDB3Qi12NlNMODdQWHN5UlJNZWFWa3JkNTFJajh5cnNVNktENlV2?oc=5",
+   "published_utc": "2026-12-08T00:16:10+00:00",
+   "title_original": "중동발 '물가 쇼크'에…한국은행 금통위 '인상 소수의견' 등장",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae92db6b714eb3e4"
   },
   {
    "source_id": "gn_jp_investing",
@@ -2934,8 +2970,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -2949,7 +2985,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6400,8 +6436,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -6415,7 +6451,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -7777,24 +7813,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bd1c438dfad62485"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "TradingView",
-   "title_en": "Due to the ‘price shock’ originating from the Middle East… 한국은행 금통위 '인상 소수의견' 등장",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KSEdib1NWekNaQnp1WEpsZ3lEZVEzdDB4Z0VUUl8wa3NMSkMtSlF4TEtRd0tibHJXbFYxU1FWYUdQNDB3Qi12NlNMODdQWHN5UlJNZWFWa3JkNTFJajh5cnNVNktENlV2?oc=5",
-   "published_utc": "2026-12-04T04:44:35+00:00",
-   "title_original": "중동발 '물가 쇼크'에…한국은행 금통위 '인상 소수의견' 등장",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ae92db6b714eb3e4"
   },
   {
    "source_id": "korea_herald_biz",
@@ -9648,6 +9666,24 @@
    "live_wire": false,
    "manual": false,
    "id": "34362781e456701e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NT0phcENrOUtkZE53N21oblhHQzFybm01Zi1DSWlEMERxc2hHdkR4MmNUcEU2MHowS3hTVUJLQWhXZWtXaFZYam1XV0ZHU2hlLWRvUjhR?oc=5",
+   "published_utc": "2026-12-03T09:08:11+00:00",
+   "title_original": "央行：将开展8000亿元买断式逆回购操作，期限为3个月",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "00c1fbc7de7110f0"
   },
   {
    "source_id": "kantei_jnews",
@@ -11838,24 +11874,6 @@
    "live_wire": false,
    "manual": false,
    "id": "296fdb545ac6c172"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36氪",
-   "title_en": "Central Bank: Will carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45SGMySzRrVlA3ZmdLU25JZEZNaHpITU04ZTNuVnZMYzRTb0IyZmlHdVlsRHdGd1BfYWpabnJ0UUVueHhhYmhEV095WlZsRzZwY05seENnM1Q?oc=5",
-   "published_utc": "2026-12-02T17:03:00+00:00",
-   "title_original": "央行：将开展8000亿元买断式逆回购操作，期限为3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "10859bb07a0b2d5c"
   },
   {
    "source_id": "tradingview_live",
@@ -51880,25 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6a7efc9acea8a0df"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "미디어펜",
-   "title_en": "Treasury bond and exchange rate expected to fall despite interest rate hike by the Bank of Korea",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrREo4aDVGYUdYYm92TFN4ckp6V2lCMHZKcE9td2FnZ1JPNk9abXFFSHVNVFZhYkc2Tm1fNWtCNGN2RnFGQU83NVZpWGJoaHFaclRuVtIBWEFVX3lxTFA3YURIdk5rOTZjTmtKSXFFbXlxRmNDSmRhYXBqR3BmSmdpcE1QVzliUXlCbU14bGRJVnJBaFloOEsxaWRDVmhta0xnekhBbGZ1VHVCNmt6Ung?oc=5",
-   "published_utc": "2026-11-13T21:00:00+00:00",
-   "title_original": "한은 금리 인상에도 국고채·환율 하락 전망",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "abf1117d200d3837"
   },
   {
    "source_id": "manual_ia",
