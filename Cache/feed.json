@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T08:23:03.906203+00:00",
- "collected_at_utc": "2026-12-08T08:23:03.906203+00:00",
+ "generated_at_utc": "2026-12-08T08:32:53.463217+00:00",
+ "collected_at_utc": "2026-12-08T08:32:53.463217+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 941,
-  "china": 931,
-  "taiwan": 308,
+  "japan": 939,
+  "china": 932,
+  "taiwan": 309,
   "korea": 820
  },
- "elapsed_s": 49.5,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 39,
+   "count": 45,
    "error": "",
-   "newest": "2026-12-08T13:23:24+08:00"
+   "newest": "2026-12-08T15:50:39+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-08T08:12:48+00:00"
+   "newest": "2026-12-08T08:25:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T07:37:21+00:00"
+   "newest": "2026-12-08T08:26:34+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T08:02:02+00:00"
+   "newest": "2026-12-08T08:27:14+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 23,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-08T02:09:42+00:00"
+   "newest": "2026-12-08T08:30:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T08:22:04+00:00"
+   "newest": "2026-12-08T08:32:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:59:13+00:00"
+   "newest": "2026-12-08T04:59:04+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:43:05+00:00"
+   "newest": "2026-12-08T08:22:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T05:26:00+00:00"
+   "newest": "2026-12-08T08:18:37+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China stocks snap five-day losing run on Politburo stability pledge, trade data",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J06I:0-china-stocks-snap-five-day-losing-run-on-politburo-stability-pledge-trade-data/",
+   "published_utc": "2026-12-08T08:30:08+00:00",
+   "title_original": "China stocks snap five-day losing run on Politburo stability pledge, trade data",
+   "region": "china",
+   "topics": [
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "85c2632d7b30f32b"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China approves first U.S.-bound gallium shipment since 2023, Reuters reports",
+   "url": "https://www.investing.com/news/world-news/china-approves-first-usbound-gallium-shipment-since-2023-reuters-reports-5072782",
+   "published_utc": "2026-12-08T08:25:42+00:00",
+   "title_original": "China approves first U.S.-bound gallium shipment since 2023, Reuters reports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5a1a512403d54185"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -377,6 +412,23 @@
    "live_wire": true,
    "manual": false,
    "id": "42555b7b784af4e6"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "CPI increased by 2.53% year-on-year in November, exceeding the inflation warning line for the seventh consecutive month | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSml4TkhBRHVrcEdOMjRhanB4TU04YUdxbnFsbi15MzVrZ09DSTFZX1lGMFMyaWczdmtjeHg0RFNqY0phbWEyN1NQTHBrQ1lmY2I3Zy1DaDRjZnlXNHc?oc=5",
+   "published_utc": "2026-12-08T08:17:00+00:00",
+   "title_original": "11月CPI年增2.53% 連7月超過通膨警戒線 | 產經",
+   "region": "taiwan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3b0849e762c21809"
   },
   {
    "source_id": "tradingview_live",
@@ -567,11 +619,11 @@
    "id": "d9df4bc34ced1a27"
   },
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDTnFEcXJRdnptbDZ1MWNHMFp3cEZ3ZXFvTGlDS0Q0ZUJGYTIwY2FiOG44Vnh6N3VBNktvYUhKSlhKaXN4SEtqYXlVWGN4MktXZnZYU0g1WQ?oc=5",
-   "published_utc": "2026-12-08T07:34:00+00:00",
+   "url": "https://focustaiwan.tw/business/202612080012",
+   "published_utc": "2026-12-08T07:34:37+00:00",
    "title_original": "Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI",
    "region": "taiwan",
    "topics": [
@@ -581,7 +633,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "44f5d0dcc1111f8b"
+   "id": "d03d63930cb2e3b0"
   },
   {
    "source_id": "tradingview_live",
@@ -1000,7 +1052,7 @@
    "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "published_utc": "2026-12-08T05:00:29+00:00",
    "title_original": "Chinese smugglers reroute AI chips through Europe",
    "region": "china",
    "topics": [
@@ -1305,24 +1357,6 @@
    "live_wire": true,
    "manual": false,
    "id": "33f7177193991b65"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan eases ahead of Fed decision, shrugs off record trade surplus",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J02S:0-china-s-yuan-eases-ahead-of-fed-decision-shrugs-off-record-trade-surplus/",
-   "published_utc": "2026-12-08T03:45:26+00:00",
-   "title_original": "China's yuan eases ahead of Fed decision, shrugs off record trade surplus",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "824d7e20b4f27cab"
   },
   {
    "source_id": "mof_jp",
@@ -51863,41 +51897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5388e56ce925022"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Commerce Secretary Lutnick's responsibility for export of Nvidia's advanced semiconductors emerges",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261114de75753",
-   "published_utc": "2026-11-13T21:20:07+00:00",
-   "title_original": "エヌビディア先端半導体輸出 ラトニック商務長官の責任論浮上",
-   "region": "japan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9803c1bcc87dcfa1"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Questioning the pros and cons of the Takaichi administration's huge fiscal spending...A former general contractor top reveals behind-the-scenes details of the \"national policy business\"! (Bunshun Online)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2VmNhUGVaWVkzQ2duM3ZTalpfZTJLZ3J2bWJNX2ZUOTVlaHhJeF9RMEhYMTF6c2ZSc2pPVi15cVhsQ2JYWGVoSHNlM3hTUlRIOHZVaWxlbkNMaEh0aTRBRm9BMGVSaDhCcWZydjIwWWt3WVJQZXBBNlluX2h0RHM?oc=5",
-   "published_utc": "2026-11-13T21:12:17+00:00",
-   "title_original": "高市政権の巨額財政出動の是非を問う…元ゼネコントップが「国策ビジネス」の舞台裏を明かした！（文春オンライン）",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "620bf31675d5ea2d"
   },
   {
    "source_id": "manual_ia",
