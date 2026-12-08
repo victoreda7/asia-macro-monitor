@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T04:52:42.963497+00:00
+Última coleta: 2026-12-08T05:03:04.627978+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          942
-  🇨🇳 China          934
-  🇹🇼 Taiwan         307
+  🇨🇳 China          933
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  817
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Jul.-Sep. GDP growth revised down to minus 0.8%
+  - [china] China’s trade surplus hits $1.16T as November exports rise 30.2%
+  - [china] China stocks climb on Politburo stability pledge, record trade surplus
+  - [japan] High price bankruptcies exceed 1,000 in a year for the first time
+  - [taiwan] Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor
   - [taiwan] Taiwan's November Exports Likely Rose 56% on Year, WSJ Poll Shows — Market Talk
   - [japan] Japan’s GDP misses estimates as falling exports deepen economic weakness
   - [china] China's Consumer Inflation Likely Eased in November — Market Talk
@@ -30,6 +35,7 @@ Total: 3000 manchetes
   - [china] China Nov coal imports fall 9% as buyers hold out for lower prices
   - [china] China's soybean imports in November fall to an eight-year low for the month
   - [china] China's yuan eases ahead of Fed decision, shrugs off record trade surplus
+  - [china] China Copper Imports Jumped in November as Arbitrage Window Open
   - [china] China's November iron ore imports post an annual decline for a third month
   - [china] China November iron ore imports post annual declines for a third month
   - [japan] Auction Result of 30-Year JGBs on December 8, 2026
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's third-quarter GDP is revised downward to shrink by 0.2%, dragged down by weak exports | Sankei
   - [china] Iron ore slides as China stimulus hopes vanish, supply pressure persists
   - [china] China Trade Surplus Swells Closer to Record Despite Import Surge
-  - [china] China Nov Exports +23.4% on Year in Yuan Terms
-  - [china] China Nov Imports +34.3% on Year in Yuan Terms
-  - [china] China Nov Trade Surplus CNY791B
-  - [china] China Nov Trade Surplus $117.5B; Expected Surplus $122.6B
-  - [china] China Nov Exports +30.2% on Year; Expected +31.0%
-  - [china] China Nov Imports +41.8% on Year; Expected +40.9%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T04:52:43+00:00",
+      "published_utc": "2026-12-08T05:03:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
