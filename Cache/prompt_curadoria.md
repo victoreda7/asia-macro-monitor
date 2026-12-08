@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T08:12:42.055950+00:00
+Última coleta: 2026-12-08T08:23:03.906203+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
+  🇯🇵 Japão          941
   🇨🇳 China          931
-  🇹🇼 Taiwan         307
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  820
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech
+  - [china] China's Politburo Signals Steady Policy in 2027 — Market Talk
+  - [china] China's Export Growth Expected to Slow Next Year — Market Talk
+  - [china] China announces plans to cut dairy imports by 2030, boost exports
+  - [taiwan] Taiwan Inflation Slightly Accelerated in November
+  - [china] Exclusive-China approves first US gallium shipment since 2023, sources say
   - [china] China's AI Capex to Support Growth Momentum in Next Few Years — Market Talk
   - [japan] Economic Watcher Survey declines for 2 consecutive months; economic outlook revised downwards
   - [china] Chinese smugglers said to reroute Nvidia chips through Europe
   - [china] Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East
   - [korea] Sk Hynix No Plan To Sell Stake In Chongqing Unit In China
-  - [china] China approves first US gallium shipment since 2023, sources say
   - [korea] SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s
   - [korea] Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain
   - [taiwan] Taiwan manufacturing output value forecast to grow 13% in 2027: ITRI
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
   - [china] Chinese smugglers reroute AI chips through Europe
   - [japan] Japan's Jul.-Sep. GDP growth revised down to minus 0.8%
-  - [china] China’s trade surplus hits $1.16T as November exports rise 30.2%
-  - [china] China stocks climb on Politburo stability pledge, record trade surplus
-  - [japan] High price bankruptcies exceed 1,000 in a year for the first time
-  - [taiwan] Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor
-  - [taiwan] Taiwan's November Exports Likely Rose 56% on Year, WSJ Poll Shows — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T08:12:42+00:00",
+      "published_utc": "2026-12-08T08:23:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
