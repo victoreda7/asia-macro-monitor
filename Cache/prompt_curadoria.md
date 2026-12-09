@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T17:32:44.473905+00:00
+Última coleta: 2026-12-09T17:42:42.738116+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          916
+  🇯🇵 Japão          915
   🇨🇳 China          921
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  852
+  🇰🇷 Coreia do Sul  853
 
 ## O que já está no feed (não repita)
 
+  - [korea] RBC Capital maintains SK hynix at Outperform, keeps price target at $200
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] ASML Says US Chip Curbs Could Backfire by Helping China
   - [china] RERE: FY 2026 revenue outlook nears CNY 27 billion as international growth and returns advance
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
   - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
   - [china] China’s Producer Inflation Cools for First Time in Four Months
-  - [china] US House set to consider defense bill with new China chip restrictions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T17:32:44+00:00",
+      "published_utc": "2026-12-09T17:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

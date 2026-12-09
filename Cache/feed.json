@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T17:32:44.473905+00:00",
- "collected_at_utc": "2026-12-09T17:32:44.473905+00:00",
+ "generated_at_utc": "2026-12-09T17:42:42.738116+00:00",
+ "collected_at_utc": "2026-12-09T17:42:42.738116+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 916,
+  "japan": 915,
   "china": 921,
   "taiwan": 311,
-  "korea": 852
+  "korea": 853
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T10:24:00+00:00"
+   "newest": "2026-12-09T10:39:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T17:28:50+00:00"
+   "newest": "2026-12-09T17:35:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T17:06:41+00:00"
+   "newest": "2026-12-09T17:25:00+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T12:29:57+00:00"
+   "newest": "2026-12-09T15:20:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 21,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T17:32:02+00:00"
+   "newest": "2026-12-09T17:41:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "RBC Capital maintains SK hynix at Outperform, keeps price target at $200",
+   "url": "https://www.tradingview.com/news/tradingview:857374775b57e:0-rbc-capital-maintains-sk-hynix-at-outperform-keeps-price-target-at-200/",
+   "published_utc": "2026-12-09T17:34:33+00:00",
+   "title_original": "RBC Capital maintains SK hynix at Outperform, keeps price target at $200",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "67552e15f3917040"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1196,23 +1213,6 @@
    "live_wire": true,
    "manual": false,
    "id": "297e299708975e0d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Machine Tool Orders Rise 46.2% In November",
-   "url": "https://www.tradingview.com/news/dpa_afx:fab76450fda65:0-japan-machine-tool-orders-rise-46-2-in-november/",
-   "published_utc": "2026-12-09T06:56:39+00:00",
-   "title_original": "Japan Machine Tool Orders Rise 46.2% In November",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "54b5392cd8b4d9e4"
   },
   {
    "source_id": "investing_econ",
@@ -12426,24 +12426,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
-   "published_utc": "2026-12-03T12:26:27+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f49557a33748bad2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -12494,6 +12476,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "南美侨报网",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
+   "published_utc": "2026-12-03T12:02:30+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -33694,6 +33694,23 @@
    "id": "77018fe1ea49a2f4"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "OPINION: Japan's economy signals exit from deflation, rates may reach 2.5%",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oUERuLUJEc29sSjFWOS0tcEZxbzJLWG9iU2x2RzYwZGVaZWprNF9BSDBkR2hNRk45a2JPV3ItRFdoeVM4WVY0YW1fQ0F6eUZzWDJaMzllU0lLdw?oc=5",
+   "published_utc": "2026-11-25T08:00:00+00:00",
+   "title_original": "OPINION: Japan's economy signals exit from deflation, rates may reach 2.5%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ad6bb6448f9dfac8"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
@@ -33795,23 +33812,6 @@
    "live_wire": false,
    "manual": false,
    "id": "169e6a1a859c1110"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "OPINION: Japan's economy signals exit from deflation, rates may reach 2.5%",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oUERuLUJEc29sSjFWOS0tcEZxbzJLWG9iU2x2RzYwZGVaZWprNF9BSDBkR2hNRk45a2JPV3ItRFdoeVM4WVY0YW1fQ0F6eUZzWDJaMzllU0lLdw?oc=5",
-   "published_utc": "2026-11-25T07:25:00+00:00",
-   "title_original": "OPINION: Japan's economy signals exit from deflation, rates may reach 2.5%",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad6bb6448f9dfac8"
   },
   {
    "source_id": "gn_cn_pboc",
