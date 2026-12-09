@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T08:42:41.446513+00:00
+Última coleta: 2026-12-09T08:54:49.115000+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
   - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
@@ -52,7 +53,6 @@ Total: 3000 manchetes
   - [korea] Hanwha Systems, Italy's Leonardo to team up to export laser weapons
   - [japan] Five opposition parties in the House of Councilors: Consumption tax reduction bill: “Debate has not deepened, 
   - [china] China Demand Weakness Could Drag Down NAND Prices Temporarily — Market Talk
-  - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [china] China battles economic pessimism as deflationary pressure persists
   - [korea] Samsung, SK hynix to showcase latest AI memory chips at CES 2027
   - [china] China CPI inflation cools as expected in Nov, PPI growth slows
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T08:42:41+00:00",
+      "published_utc": "2026-12-09T08:54:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
