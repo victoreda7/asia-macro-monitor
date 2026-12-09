@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T13:52:54.335778+00:00
+Última coleta: 2026-12-09T14:04:51.636791+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
+  🇯🇵 Japão          920
   🇨🇳 China          920
-  🇹🇼 Taiwan         311
+  🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  848
 
 ## O que já está no feed (não repita)
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
   - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
+  - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
   - [japan] Yen Weakens as Fed Decision Looms, Raising Intervention Risk
   - [japan] Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry
   - [china] China and Hong Kong stocks fall as optimism about measures and inflation declines
@@ -51,7 +52,6 @@ Total: 3000 manchetes
   - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
   - [korea] Samsung Electronics to Buy Modexus Solutions — Update
-  - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
   - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
   - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T13:52:54+00:00",
+      "published_utc": "2026-12-09T14:04:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
