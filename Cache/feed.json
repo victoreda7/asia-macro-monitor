@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-09T08:12:42.404854+00:00",
- "collected_at_utc": "2026-12-09T08:12:42.404854+00:00",
+ "generated_at_utc": "2026-12-09T08:22:40.793967+00:00",
+ "collected_at_utc": "2026-12-09T08:22:40.793967+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,8 +8,8 @@
  "by_region": {
   "japan": 917,
   "china": 923,
-  "taiwan": 309,
-  "korea": 851
+  "taiwan": 310,
+  "korea": 850
  },
  "elapsed_s": 28.5,
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:11:00+00:00"
+   "newest": "2026-12-09T07:27:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T20:58:00+00:00"
+   "newest": "2026-12-09T08:08:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T08:05:24+00:00"
+   "newest": "2026-12-09T08:13:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T07:30:45+00:00"
+   "newest": "2026-12-09T08:06:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:58:12+00:00"
+   "newest": "2026-12-09T08:12:06+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-08T19:00:00+09:00"
+   "newest": "2026-12-09T16:31:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:06:45+00:00"
+   "newest": "2026-12-09T06:45:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T06:39:43+00:00"
+   "newest": "2026-12-09T07:31:33+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T08:12:00+00:00"
+   "newest": "2026-12-09T08:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,57 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Taiwan's Export Growth Slows But AI Demand Still Seems Intact",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209001625:0-taiwan-s-export-growth-slows-but-ai-demand-still-seems-intact/",
+   "published_utc": "2026-12-09T08:20:00+00:00",
+   "title_original": "Taiwan's Export Growth Slows But AI Demand Still Seems Intact",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2cdad26236f9f342"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Samsung Electronics to Buy Modexus Solutions — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209001592:0-samsung-electronics-to-buy-modexus-solutions-update/",
+   "published_utc": "2026-12-09T08:14:00+00:00",
+   "title_original": "Samsung Electronics to Buy Modexus Solutions — Update",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2d4797bf5dc51ada"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mYUEtdnNrbUVMaGdKdktZY2ktVU9zV1oxUUd2Vnh1Zm9xNEdrd1VkOWx5QTRjSmE1d1pyRDVvQU90Um5Yc1kydnRGblc1NzBxWXBjdHVwWHhUVFVLVjNadldrV2FLZzktajZTMmVjQzRiaTh2eDQ1M0gxTQ?oc=5",
+   "published_utc": "2026-12-09T08:12:06+00:00",
+   "title_original": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c145e976c598762c"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
@@ -362,21 +413,21 @@
    "id": "c80afab28815a0d9"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Samsung Electronics to Buy Modexus Solutions — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209001419:0-samsung-electronics-to-buy-modexus-solutions-update/",
-   "published_utc": "2026-12-09T07:59:00+00:00",
-   "title_original": "Samsung Electronics to Buy Modexus Solutions — Update",
-   "region": "korea",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say",
+   "url": "https://www.investing.com/news/economy-news/yuan-seen-extending-gains-into-2027-though-appreciation-pace-to-slow-analysts-say-5075521",
+   "published_utc": "2026-12-09T08:00:16+00:00",
+   "title_original": "Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say",
+   "region": "china",
    "topics": [
-    "industrial"
+    "fx"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "146b557d83392dd9"
+   "id": "e66b2275b9081eae"
   },
   {
    "source_id": "tradingview_live",
@@ -394,23 +445,6 @@
    "live_wire": true,
    "manual": false,
    "id": "02628160dc4ec027"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say",
-   "url": "https://www.investing.com/news/economy-news/yuan-seen-extending-gains-into-2027-though-appreciation-pace-to-slow-analysts-say-5075521",
-   "published_utc": "2026-12-09T07:30:45+00:00",
-   "title_original": "Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e66b2275b9081eae"
   },
   {
    "source_id": "nhk_economy",
@@ -790,23 +824,6 @@
    "live_wire": false,
    "manual": false,
    "id": "68b198378dea2ffb"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mYUEtdnNrbUVMaGdKdktZY2ktVU9zV1oxUUd2Vnh1Zm9xNEdrd1VkOWx5QTRjSmE1d1pyRDVvQU90Um5Yc1kydnRGblc1NzBxWXBjdHVwWHhUVFVLVjNadldrV2FLZzktajZTMmVjQzRiaTh2eDQ1M0gxTQ?oc=5",
-   "published_utc": "2026-12-09T05:45:03+00:00",
-   "title_original": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c145e976c598762c"
   },
   {
    "source_id": "tradingview_live",
@@ -1545,24 +1562,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c6d584d55d3ed21"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K00A:0-south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/",
-   "published_utc": "2026-12-09T01:32:23+00:00",
-   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "region": "korea",
-   "topics": [
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4387eed47f069014"
   },
   {
    "source_id": "gn_cn_pboc",

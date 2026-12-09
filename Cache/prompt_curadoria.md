@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T08:12:42.404854+00:00
+Última coleta: 2026-12-09T08:22:40.793967+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
   🇨🇳 China          923
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  851
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  850
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
+  - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
   - [korea] Samsung Electronics to Buy Modexus Solutions — Update
-  - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
+  - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
+  - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
   - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
+  - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [korea] South Korea shares decline ahead of FOMC; won weakens
   - [japan] EQT consortium raises offer for Kakaku.com to JPY 3,750 per share
@@ -43,7 +45,6 @@ Total: 3000 manchetes
   - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
   - [china] China's consumer price index rose 0.6% in November, falling 1% for the fifth consecutive month (Yomiuri Shimbu
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
-  - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [china] China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%
   - [japan] Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 3:00 p.m. 
   - [korea] Hanwha Systems, Italy's Leonardo to team up to export laser weapons
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Consumer Price Index rose 0.6% in November, positive for 14 consecutive months Fuel prices continue to r
   - [korea] President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2
   - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
-  - [china] India lifts curbs on Chinese tankers for Gulf oil imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T08:12:42+00:00",
+      "published_utc": "2026-12-09T08:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
