@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T10:32:42.626161+00:00
+Última coleta: 2026-12-09T10:42:50.950906+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          920
+  🇯🇵 Japão          917
+  🇨🇳 China          921
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  852
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Japanese Yen Falls Ahead of Fed Decision — Market Talk
   - [china] Beijing Capital Development Plans Bond Issuance
   - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
+  - [china] China/Hong Kong stock market closes = decline due to decline in policy expectations, weak price statistics als
   - [taiwan] Taiwan November exports surge again but miss market forecast
   - [japan] Yen price declines due to expectations that interest rate hikes will accelerate in the US
   - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
   - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
   - [korea] SB Seonbo Wins $70 Million Export Tower as Exports More Than Triple in Two Years
-  - [china] Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T10:32:42+00:00",
+      "published_utc": "2026-12-09T10:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
