@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T07:22:54.444167+00:00
+Última coleta: 2026-12-09T07:32:44.359806+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          925
+  🇯🇵 Japão          916
+  🇨🇳 China          924
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  850
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ's Ueda vows to keep raising rates, focus on inflation risks
+  - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [korea] South Korea shares decline ahead of FOMC; won weakens
   - [japan] EQT consortium raises offer for Kakaku.com to JPY 3,750 per share
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
   - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
   - [china] China's November prices rise by 0.6%, growth rate shrinking as energy prices remain high and domestic demand c
-  - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
-  - [japan] Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T07:22:54+00:00",
+      "published_utc": "2026-12-09T07:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
