@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-09T09:22:44.884045+00:00",
- "collected_at_utc": "2026-12-09T09:22:44.884045+00:00",
+ "generated_at_utc": "2026-12-09T09:33:03.943236+00:00",
+ "collected_at_utc": "2026-12-09T09:33:03.943236+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 915,
   "china": 922,
-  "taiwan": 311,
-  "korea": 852
+  "taiwan": 312,
+  "korea": 851
  },
- "elapsed_s": 31.0,
+ "elapsed_s": 49.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:00:05+00:00"
+   "newest": "2026-12-09T08:29:30+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T09:18:03+00:00"
+   "newest": "2026-12-09T09:29:06+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T04:34:35+00:00"
+   "newest": "2026-12-09T09:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T09:21:57+00:00"
+   "newest": "2026-12-09T09:31:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:18:54+00:00"
+   "newest": "2026-12-09T09:02:24+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:08:05+00:00"
+   "newest": "2026-12-09T07:41:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:21:59+00:00"
+   "newest": "2026-12-09T08:26:56+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Beijing Capital Development Plans Bond Issuance",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0N6:0-beijing-capital-development-plans-bond-issuance/",
+   "published_utc": "2026-12-09T09:26:13+00:00",
+   "title_original": "Beijing Capital Development Plans Bond Issuance",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a2ee61370128aedd"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "파이낸셜뉴스",
@@ -517,7 +534,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
    "published_utc": "2026-12-09T08:28:39+00:00",
@@ -599,6 +616,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c145e976c598762c"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
+   "published_utc": "2026-12-09T08:07:02+00:00",
+   "title_original": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b96d90f67d7179ed"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1408,6 +1442,23 @@
    "id": "0b8774cca28d4f0a"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan advances radiation-resistant chips as AI computing heads into space",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFMzcUx5S2dVcElUNjhjUXZIVlo4ODBKUjFXY0tvTjMwUFZzQ0tUcl9YUnZNWFVFVE5JVDRLQjllQ21NNnZJeVpLNU5OU194VkZ0Tzc1VmsteHNZenJ0S1pXdzZfeVVVUzVNajhaS08wWlRVODN6UG1VMnd2T2xGUEx2YnVQcm5UYmJ2Xy1BME9oMU9Bc3c?oc=5",
+   "published_utc": "2026-12-09T02:45:00+00:00",
+   "title_original": "Taiwan advances radiation-resistant chips as AI computing heads into space",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3f4635a14d69802f"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo News)",
@@ -1578,23 +1629,6 @@
    "live_wire": true,
    "manual": false,
    "id": "cd05de6e1ffdc676"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA NOV CPI -0.2% M/M VS +0.0% M/M OCT",
-   "url": "https://www.tradingview.com/news/dpa_afx:f7436c35cc673:0-china-nov-cpi-0-2-m-m-vs-0-0-m-m-oct/",
-   "published_utc": "2026-12-09T01:49:09+00:00",
-   "title_original": "CHINA NOV CPI -0.2% M/M VS +0.0% M/M OCT",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e5fd5ff24635a828"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1932,7 +1966,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Korea Trade Chief Pushes Back on US Claims of Chip Overcapacity",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDdOdUNqVXJXajFJaUFkQzBmbk5UMm5MV1BGQUZOUDdlanlPeGl2QzFUallLSndPS0VuM044dVVKczBTcm5PeFFfQmp2V3JEOVNaeEJjdzBxdFlkSk02bUYwemJweURBSm9uV00xNEx4d0YzVUp0ZWxpSmw3M2Z5eGxQN2dqMHNzNHVJZ3dYVldpalU2VnhRdGp5dTh2YUFRTkFyUGtFeEFMYjN4RFQ3bUxPc2k?oc=5",
    "published_utc": "2026-12-09T00:00:00+00:00",
@@ -51864,40 +51898,6 @@
    "live_wire": true,
    "manual": false,
    "id": "05d82fb9f9d5ad64"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samlip, which emerged from the deficit in the first quarter of this year, has continued to improve i..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fYmlFSS1GVVBQdndkcDZJeFhUZnpGYTlMelIxWmRMbmNXcXRCRDFnVWhvOEs0TXlrYTBub1I5LXJMc3gxaTYxRkdacVRzQmxVMFE?oc=5",
-   "published_utc": "2026-11-16T05:25:59+00:00",
-   "title_original": "Samlip, which emerged from the deficit in the first quarter of this year, has continued to improve i..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5c6c994ee2fbc657"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan member Takada (Reuters): Set policy interest rates to neutral levels in advance and raise interest rates \"without being influenced by market views\"",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QTy10am1wV3lCS2FEeTVJeHlJWWJ3S2FKanFqQXdjdEc2cERMeU9VeWttVjhLYjVDMFlTaGplWHNfVm1STzJFNGRrUExwT2V3cnNfbWo0NUp2MFlQZTVKZEwzUGljY2xWX1BTMUdRUlhKa0lnU0duUV9TUFo1bjg?oc=5",
-   "published_utc": "2026-11-16T05:15:11+00:00",
-   "title_original": "政策金利を前もって中立水準へ、利上げは「市場の見方にとらわれず」＝高田日銀委員（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "329f8c5411405e45"
   },
   {
    "source_id": "manual_ia",

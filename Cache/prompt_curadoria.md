@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T09:22:44.884045+00:00
+Última coleta: 2026-12-09T09:33:03.943236+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          915
   🇨🇳 China          922
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  852
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [china] Beijing Capital Development Plans Bond Issuance
   - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
   - [taiwan] Taiwan November exports surge again but miss market forecast
   - [japan] Yen price declines due to expectations that interest rate hikes will accelerate in the US
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
   - [korea] Samsung Electronics to Buy Modexus Solutions — Update
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
+  - [japan] Yen Weakens as Fed Decision Looms, Raising Intervention Risk
   - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
   - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
   - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The mechanism behind China's acquisition of Nvidia's semiconductors SoftBank Group also makes huge investments
   - [korea] Samsung looks beyond chips with record $14.5b Modexus deal
   - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
-  - [china] China's consumer price index rose 0.6% in November, falling 1% for the fifth consecutive month (Yomiuri Shimbu
-  - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T09:22:45+00:00",
+      "published_utc": "2026-12-09T09:33:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
