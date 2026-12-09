@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-09T13:12:55.842863+00:00",
- "collected_at_utc": "2026-12-09T13:12:55.842863+00:00",
+ "generated_at_utc": "2026-12-09T13:22:44.079111+00:00",
+ "collected_at_utc": "2026-12-09T13:22:44.079111+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
+  "japan": 920,
   "china": 921,
   "taiwan": 311,
-  "korea": 849
+  "korea": 848
  },
- "elapsed_s": 35.7,
+ "elapsed_s": 29.7,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T13:12:06+00:00"
+   "newest": "2026-12-09T13:17:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T12:54:21+00:00"
+   "newest": "2026-12-09T13:12:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T09:53:52+00:00"
+   "newest": "2026-12-09T11:24:34+00:00"
   },
   {
    "source_id": "ked_global",
@@ -177,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-09T09:46:27+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-09T20:38:17+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-09T19:17:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:25:40+00:00"
+   "newest": "2026-12-09T01:36:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T13:11:27+00:00"
+   "newest": "2026-12-09T13:21:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:07:20+00:00"
+   "newest": "2026-12-09T11:07:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T07:41:07+00:00"
+   "newest": "2026-12-09T05:08:05+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -342,10 +342,7 @@
    "newest": "2026-12-09T09:18:17+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -1117,6 +1114,25 @@
    "live_wire": false,
    "manual": false,
    "id": "dd13c53073f193c4"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Various upside risks to prices, interest rate hikes affect stability at 2% level - Bank of Japan Governor Ueda (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKQ2Q1RHotQnlmcEZaWC1VUmhabXJCM2xlcnFmTVRYSjNUc0hlUS1GWXloYTlwUUVqTlpiZk5vbU1vbVluUUFSdXJjTG5paHFJLTA4NVBER2NreWx2UllLeUEzdHJ6VmlsdWRnR0Y3SEpvd2ZPd2pyUktXaDFocTg?oc=5",
+   "published_utc": "2026-12-09T06:27:27+00:00",
+   "title_original": "物価に様々な上振れリスク、利上げが2％水準での安定に作用＝植田日銀総裁（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c3a457d7e746e89"
   },
   {
    "source_id": "tradingview_live",
@@ -3101,8 +3117,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -3116,7 +3132,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5797,8 +5813,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5812,7 +5828,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51883,23 +51899,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c9a5c7d8f46b97f"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung, SK hynix-linked ELS raises fear of further market volatility",
-   "url": "https://www.koreaherald.com/article/10938789",
-   "published_utc": "2026-11-16T06:34:39+00:00",
-   "title_original": "Samsung, SK hynix-linked ELS raises fear of further market volatility",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6381329ffa6c22e1"
   },
   {
    "source_id": "manual_ia",
