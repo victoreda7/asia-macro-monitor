@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T01:42:51.102862+00:00",
- "collected_at_utc": "2026-12-09T01:42:51.102862+00:00",
+ "generated_at_utc": "2026-12-09T01:52:44.750777+00:00",
+ "collected_at_utc": "2026-12-09T01:52:44.750777+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 928,
+  "japan": 927,
   "china": 914,
   "taiwan": 309,
-  "korea": 849
+  "korea": 850
  },
- "elapsed_s": 30.0,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T01:39:05+00:00"
+   "newest": "2026-12-09T01:44:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T19:03:43+00:00"
+   "newest": "2026-12-08T20:33:48+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T00:11:42+00:00"
+   "newest": "2026-12-09T01:46:14+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T23:27:00+00:00"
+   "newest": "2026-12-09T01:34:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T23:54:35+00:00"
+   "newest": "2026-12-09T01:37:08+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnRQcnk3Qy1jVGZTUHZPV3ZSbnJOdHNyRU1rMWhVdjdBLVpILUJEcEJoM0hhTXVLamN0WlNFZk93ZXhMaFdjSFItUFdqWGR1d3RINXRyVTZaLTNEclBUWkQweFRRNXJiWjBENzRuWlFxVGh2WjdNVHBuaVFWQ3M3Si1PNjU?oc=5",
+   "published_utc": "2026-12-09T01:46:14+00:00",
+   "title_original": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d1c55b939bb75dba"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -417,16 +435,17 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
-   "title_en": "12月9日央行开展2425亿元隔夜逆回购操作",
+   "title_en": "On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42M0kxLUFOWWF1QTYyOE1kSl96aXFOZnFIUERBZ1ZBS1E2OE5sN2pHVm1ObnFrYVZwRzZSdlpuUG45M0dWU2tkeXo5YVIzdjFKcFYxdlpTSkJ0Rkl4eEY0ZkQxT21GUGww?oc=5",
    "published_utc": "2026-12-09T01:31:48+00:00",
    "title_original": "12月9日央行开展2425亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
-    "monetary"
+    "monetary",
+    "fx"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "3a1c9a4df044d4ad"
@@ -1739,8 +1758,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -1754,7 +1773,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4367,8 +4386,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -4382,7 +4401,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4660,6 +4679,25 @@
    "live_wire": false,
    "manual": false,
    "id": "79ef8888ecc1c384"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Questions from representatives of the Tokyo Metropolitan Assembly: Debate over supplementary budget bill totaling 13.7 billion yen; new efforts to prevent sexual crimes in schools (TOKYO MX)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12eXdSczdHV21iY01uMXFMOUZyeFVTZ25oWXBsa0oxNHkxZ0N2QmlyUE43Snp1UVlZd1NZTUg4Y20zOVYxYmlUcFZsLUtkRVh3LXR5YVpSX00tU0xpVG5jUkJRR1BIYXlUZEZhTGNaMWdZZmR1bnlfQThQUEw5M28?oc=5",
+   "published_utc": "2026-12-07T08:00:00+00:00",
+   "title_original": "都議会代表質問 総額137億円の補正予算案巡り論戦 学校の性犯罪防止へ新たな取り組みも（TOKYO MX）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "df9bb998feb86436"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7920,8 +7958,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -7935,7 +7973,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51861,41 +51899,6 @@
    "live_wire": false,
    "manual": false,
    "id": "36e9204b15b16461"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Reasons why supermarkets don't welcome food tax cuts...Difficult management decisions faced as ``consumption fluctuates four times in two years'' | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964367?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-15T21:00:00+00:00",
-   "title_original": "スーパーが食料品減税を歓迎しない理由…｢2年間で4度揺れる消費｣で直面する難しい経営判断 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "43dbd3494af85ea7"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Responding to re-growth through AI robots and earphones that embody the new \"Casio-ness\" | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964214?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-15T20:45:00+00:00",
-   "title_original": "〈撤退･赤字事業の技術を結集〉新しい\"カシオらしさ\"を体現するAIロボットやイヤホンでつかんだ再成長への手応え | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aadde56ab0bbb6c7"
   },
   {
    "source_id": "manual_ia",
