@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T21:02:43.410252+00:00
+Última coleta: 2026-12-09T21:12:45.841032+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
-  🇨🇳 China          921
+  🇨🇳 China          920
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  851
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
+  - [korea] The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%
+  - [japan] Earnings are at record highs, and major securities companies with strong financial results are being asked wha
+  - [japan] Aozora Bank is back from a huge deficit...President Omi reveals a growth strategy and unique profit model diff
   - [japan] Yen hits 4-month low against dollar after Fed rate hike
   - [china] Tariffs, high raw material prices, Chinese competitors...Mazda President Katsuhiro Mogo talks about management
   - [japan] Fed chair expresses ``strong confidence'' in Bank of Japan governor's decision (Reuters)
@@ -39,6 +43,7 @@ Total: 3000 manchetes
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] ASML Says US Chip Curbs Could Backfire by Helping China
   - [taiwan] The Bank of Canada raises interest rates twice in a row, with interest rates rising to 2.75%
+  - [china] Chinese Executive Diverted AI Chips for Megaspeed, US Says
   - [china] RERE: FY 2026 revenue outlook nears CNY 27 billion as international growth and returns advance
   - [china] Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China — WSJ
   - [china] 'Draconian' U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks — WSJ
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Falls Against Majors
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
   - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
-  - [taiwan] Ministry of Finance: Imports and exports are expected to jump three levels throughout the year. Next year’s ex
-  - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
-  - [japan] Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry
-  - [china] China and Hong Kong stocks fall as optimism about measures and inflation declines
-  - [china] Producer inflation in China decreases in November with falling oil prices and weak demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T21:02:43+00:00",
+      "published_utc": "2026-12-09T21:12:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
