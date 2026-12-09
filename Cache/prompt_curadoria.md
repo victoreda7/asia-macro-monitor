@@ -7,17 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T07:32:44.359806+00:00
+Última coleta: 2026-12-09T07:42:43.415094+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          916
-  🇨🇳 China          924
+  🇯🇵 Japão          915
+  🇨🇳 China          925
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  850
 
 ## O que já está no feed (não repita)
 
-  - [japan] BOJ's Ueda vows to keep raising rates, focus on inflation risks
+  - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
   - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [korea] South Korea shares decline ahead of FOMC; won weakens
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [korea] Samsung looks beyond chips with record $14.5b Modexus deal
   - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
   - [china] China's consumer price index rose 0.6% in November, falling 1% for the fifth consecutive month (Yomiuri Shimbu
+  - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [china] China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%
   - [japan] Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 3:00 p.m. 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] India lifts curbs on Chinese tankers for Gulf oil imports
   - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
   - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
-  - [china] China's November prices rise by 0.6%, growth rate shrinking as energy prices remain high and domestic demand c
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T07:32:44+00:00",
+      "published_utc": "2026-12-09T07:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
