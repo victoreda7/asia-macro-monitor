@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T10:12:48.904692+00:00",
- "collected_at_utc": "2026-12-09T10:12:48.904692+00:00",
+ "generated_at_utc": "2026-12-09T10:22:42.079819+00:00",
+ "collected_at_utc": "2026-12-09T10:22:42.079819+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
-  "china": 920,
+  "japan": 919,
+  "china": 919,
   "taiwan": 311,
   "korea": 851
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T10:11:18+00:00"
+   "newest": "2026-12-09T10:19:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T09:55:00+00:00"
+   "newest": "2026-12-09T10:10:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T18:08:38+09:00"
+   "newest": "2026-12-09T19:17:33+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T04:02:05+00:00"
+   "newest": "2026-12-09T05:12:35+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T10:02:06+00:00"
+   "newest": "2026-12-09T10:21:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:07:20+00:00"
+   "newest": "2026-12-09T05:06:58+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T09:16:59+00:00"
+   "newest": "2026-12-09T10:08:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:35:20+00:00"
+   "newest": "2026-12-09T10:03:46+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,57 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209002268:0-yomiuri-japan-s-defense-ministry-seeks-9-5-billion-yen-to-support-industry/",
+   "published_utc": "2026-12-09T10:14:00+00:00",
+   "title_original": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b5cef95727ef0837"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China and Hong Kong stocks fall as optimism about measures and inflation declines",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K0MB:0/",
+   "published_utc": "2026-12-09T10:11:24+00:00",
+   "title_original": "Ações da China e de Hong Kong caem com redução do otimismo sobre medidas e inflação",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "5dffd80851a087a9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Producer inflation in China decreases in November with falling oil prices and weak demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K0M3:0/",
+   "published_utc": "2026-12-09T10:04:27+00:00",
+   "title_original": "Inflação ao produtor na China diminui em novembro com queda do petróleo e demanda fraca",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "b7f8ba2226ebf5cd"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -1185,6 +1236,24 @@
    "id": "466663e64ea6e39c"
   },
   {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3FoZ2FMRXdhRDZxZmJaaExuRGpwTllqTXJYRk8xQV91c1ZwelZnMWUtZU44VG9zTE15UVRRTE1NZGlqUU9iTW5nbE9iRmU3dVhhbWlmajFnMjFSYlR3ZVhScENCcGphWEVwaXJCaHlUUXdtQ1FNQVlzaHdkMlRjeTFQUVc5Y09ZTno0c0Y5NzBqa2I1RktYaXhSVU8xcHJJaG5nMmhhXzBYZWtLNzVyQ1AxNF9fNjltOGF4NGZmOGxXVzdn0gHEAUFVX3lxTE9EbGREMS1OMjFJdHBDWnNjbFdvclBWOG9DVkM2S1gwUUJsQWkwc1FmUFdEaEZCdS1sY1BNYVg1a1k1bHY2ckNQZ00xZkJVLW1FNkxLQTV1OC13LXNIMkVCWkhoOVlSbWNJZldiYVlTcVVudzlWblRwaGQ0ZFZzOWl6S2ZWUnJ5Tk5pQmtlajE2MnE3SkJTT0ttT0ZacjYtN3NseDBhN2t6YVB5N0ZocWpaeElITE1GV3VyT29JdWRCbWFGTTA?oc=5",
+   "published_utc": "2026-12-09T05:12:35+00:00",
+   "title_original": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c0457db801e5423d"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "Hanwha Systems, Italy's Leonardo to team up to export laser weapons",
@@ -1527,23 +1596,6 @@
    "id": "ff718f647ff0ef83"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Export Growth Could Slow to 7.0% Next Year — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208009819:0-china-s-export-growth-could-slow-to-7-0-next-year-market-talk/",
-   "published_utc": "2026-12-09T02:52:00+00:00",
-   "title_original": "China's Export Growth Could Slow to 7.0% Next Year — Market Talk",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0b8774cca28d4f0a"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Taiwan advances radiation-resistant chips as AI computing heads into space",
@@ -1579,23 +1631,6 @@
    "id": "78f8b4e3b4afb9e5"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K04L:0-china-s-producer-price-inflation-eases-in-november-amid-lower-oil-prices-soft-demand/",
-   "published_utc": "2026-12-09T02:33:38+00:00",
-   "title_original": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eb599657df469754"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread",
@@ -1629,23 +1664,6 @@
    "live_wire": false,
    "manual": false,
    "id": "819e0f782f8a05d1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yuan volatility bets hit multi-month highs ahead of Fed decision",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46J00N:0-yuan-volatility-bets-hit-multi-month-highs-ahead-of-fed-decision/",
-   "published_utc": "2026-12-09T02:02:33+00:00",
-   "title_original": "Yuan volatility bets hit multi-month highs ahead of Fed decision",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0a072f6a1bb1fb48"
   },
   {
    "source_id": "investing_econ",
@@ -2976,8 +2994,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2991,7 +3009,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5638,8 +5656,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5653,7 +5671,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51879,23 +51897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6deec3bc6d23b608"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Economy Weakens More Than Forecast Despite Stimulus Push",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjFiTE1FdTd4TV93WnROMERVZXMtQzdSZDRTOTh3cVhocV9Sb1NSRVVGelJYamtpWkwyLWc5WTc2MGRWVUJWckNkVVJTOVBUZTNuN3Jxdl92R1E3dWRySnk3RTAyZ3BlVVI2bGZKbjJKb0U4WkNSS1VJU3dQZ1B2eUJXaUF3TVZaWk4zS0N5RlVVSWRlcXZ4UkZQYl9nQkxrRkFxNF93dm94c0NLWEdCa1d3X2Z2UQ?oc=5",
-   "published_utc": "2026-11-16T05:49:00+00:00",
-   "title_original": "China’s Economy Weakens More Than Forecast Despite Stimulus Push",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "51415c23662bc09b"
   },
   {
    "source_id": "manual_ia",
