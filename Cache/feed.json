@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T03:22:43.402834+00:00",
- "collected_at_utc": "2026-12-09T03:22:43.402834+00:00",
+ "generated_at_utc": "2026-12-09T03:34:10.844089+00:00",
+ "collected_at_utc": "2026-12-09T03:34:10.844089+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
-  "china": 925,
+  "japan": 917,
+  "china": 928,
   "taiwan": 309,
-  "korea": 848
+  "korea": 846
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 118.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:49:33+00:00"
+   "newest": "2026-12-09T01:50:35+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T03:14:37+00:00"
+   "newest": "2026-12-09T03:22:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T02:37:53+00:00"
+   "newest": "2026-12-09T03:25:48+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T10:20:00+09:00"
+   "newest": "2026-12-09T12:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 25,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T11:28:20+09:00"
+   "newest": "2026-12-09T11:28:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T20:33:48+00:00"
+   "newest": "2026-12-09T02:30:19+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T02:13:32+00:00"
+   "newest": "2026-12-09T02:30:19+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:30:08+00:00"
+   "newest": "2026-12-09T02:05:56+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T03:06:31+00:00"
+   "newest": "2026-12-09T03:32:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T03:17:00+00:00"
+   "newest": "2026-12-09T03:29:31+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan slips as traders stay cautious ahead of Fed decision",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K07A:0-china-s-yuan-slips-as-traders-stay-cautious-ahead-of-fed-decision/",
+   "published_utc": "2026-12-09T03:28:48+00:00",
+   "title_original": "China's yuan slips as traders stay cautious ahead of Fed decision",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c6000053d056509e"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)",
@@ -366,7 +383,7 @@
    "source_name": "NHK 経済",
    "title_en": "Adjustments to defense industry investment “support using FILP”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88831",
-   "published_utc": "2026-12-09T03:10:35+00:00",
+   "published_utc": "2026-12-09T03:10:00+00:00",
    "title_original": "防衛産業の投資“財政投融資を活用して支援”で調整",
    "region": "japan",
    "topics": [
@@ -481,6 +498,23 @@
    "live_wire": false,
    "manual": false,
    "id": "71e659b13eab94ea"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China sees slower growth in factory-gate prices and consumer inflation",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeVBCYkR1MHl5aXM0bjZMbFVrRWx4ZFVNQnZSVlQ1NEZxOWpNTFpDV1B0eUZBMjZkMExTNFdvdUJNR0ZUa0lhYWhSdGhUMEVKeDltQUN2MjgzbXRodUNHWXFqNEFzWDViT2RYUlhnejF5dGg0WGtaODZ1YWJBVzM4cjd5V0VrMDJlZFd4YkY3bTlyOTB1aV94NnN0MTExZVdFc1B4Y2NTbUdpYjBmeVRPMVctaWxqSnJFX1lWTHpyZ0N6UDNObzhWZUFEaC1YSVFIczlwM2VaTllMVkZU0gHcAUFVX3lxTE1QbEM3LUdZbUU2YWZWeEVtU05PelRmeHlLZEhQUGlGTVc3ekF3QUgyb1NEcG5IZE5YbUdBVGZIcUgyOGdIR29JWDlaX2xjUHo5Tk1CYVlnWmJMUHlqZWxwdnhjRXVRbUFiZzVEcnJlNUkwbmloTkt4cG5kVERSb1dFVkVCOEV0dVo2M0dPTDV1Uk95eHRvSllqUmIzUlM3cWdjTjByVmVvbHlQTzdPV19lMWhBU1JSMWQxYjBFYTRpU2xkZ3J2MkpmRUJDbDF4R3o4SGU3V1ZzWkdsZjU?oc=5",
+   "published_utc": "2026-12-09T02:05:56+00:00",
+   "title_original": "China sees slower growth in factory-gate prices and consumer inflation",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "819e0f782f8a05d1"
   },
   {
    "source_id": "tradingview_live",
@@ -842,6 +876,23 @@
    "live_wire": true,
    "manual": false,
    "id": "97c05237cc572d39"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Consumer prices in November 2026 increased by 0.6% year-on-year",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvRmMxaWJhR3FVNFF2SDhacElaVFFoYmFhZ2Y4NU5ENGVPd0xmSFZ4cW9CbFNuN2Q2SWJfUmFObTIyNjNmZ2JFWkd3TjA4VGM2VUVQSmdVZHNMcUJ6dWZ5WF9nRnpVOTFfLUZZYUhHSXJKV2M?oc=5",
+   "published_utc": "2026-12-09T01:30:00+00:00",
+   "title_original": "2026年11月份居民消费价格同比上涨0.6%",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5686d7f90a0e94f1"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2862,6 +2913,23 @@
    "id": "20fe8beba6cda08c"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8%",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HcWdaRk5YaEFFRjU2ajNnZlE1bHMtdjN6RWloN2E5aWdmNk5JWlRaVWNSVHFlcWRSQ2kyTmdxdldWOWRDNVRTUTg2Nm9yUnM3TjlrdFZueW5XSnNOdjRwNm1XWQ?oc=5",
+   "published_utc": "2026-12-08T04:55:04+00:00",
+   "title_original": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8%",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "39cc1d4cfd3cd852"
+  },
+  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "High price bankruptcies exceed 1,000 in a year for the first time",
@@ -2964,23 +3032,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ebe4f6ce25b73d1b"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8%",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HcWdaRk5YaEFFRjU2ajNnZlE1bHMtdjN6RWloN2E5aWdmNk5JWlRaVWNSVHFlcWRSQ2kyTmdxdldWOWRDNVRTUTg2Nm9yUnM3TjlrdFZueW5XSnNOdjRwNm1XWQ?oc=5",
-   "published_utc": "2026-12-08T03:45:52+00:00",
-   "title_original": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "39cc1d4cfd3cd852"
   },
   {
    "source_id": "mof_jp",
@@ -9838,8 +9889,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
-   "published_utc": "2026-12-04T02:24:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
+   "published_utc": "2026-12-04T02:23:57+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -9849,7 +9900,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8b5370c00a2c187f"
+   "id": "7a8419ee94643194"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51850,57 +51901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "34cce04f8d242a35"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan's economy unexpectedly shrinks as inflation squeezes households",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXFYOEg3cHpDTUFrTU9IRlQyWDlvRGVMVVN3VmxOelY3WnhCREJNdElKcEY5ZWpBSmhoalMzWDdaM0Y5Z0VXbkxVemg3YmdhSUg5UmYybnhFOHhWbVhXdjdoT1BUUGNQUFVtX2o1SkJRSnBJNEdLX081amJyUll6WHFpUk5SaWlkd2JGN0VnRFZKYi1WT1B0NzFUOUVKdkFfcTQ5RmdFeHdvcWI5c2pRaXF6MFBydw?oc=5",
-   "published_utc": "2026-11-16T00:13:00+00:00",
-   "title_original": "Japan's economy unexpectedly shrinks as inflation squeezes households",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8718bfd0c9225c9e"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix to spend $1 billion over five years to support chip suppliers",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDRWSThFSldhVWEwa1J0VHdPLXZnaVJidjk5aDNDY2JiRnlLTTJXbjVaLUN1VnVlM3hOZVZhdnZTNklWYlhINF9UVWFldjEwYk1LckhLQkU4SndRcjZkWnpORUNkV1B5dXBUN2Fua3NJVUtKYnV2WnNtUm5tR1Z0SkRuUnliQWpwSndON2JNcEJoT2QzMkQyaWVicUVlTFdHa1FaZ0Z3ZU9kZ2l1S1BxVHZ5VjlSbFRjZ0E?oc=5",
-   "published_utc": "2026-11-16T00:10:00+00:00",
-   "title_original": "SK Hynix to spend $1 billion over five years to support chip suppliers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b258aa37b3db0d22"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea makes world-class memory chips. Can SK hynix-backed Trinity Fab help local suppliers catch up?",
-   "url": "https://www.koreaherald.com/article/10938000",
-   "published_utc": "2026-11-16T00:02:48+00:00",
-   "title_original": "Korea makes world-class memory chips. Can SK hynix-backed Trinity Fab help local suppliers catch up?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1383ee212adee912"
   },
   {
    "source_id": "manual_ia",

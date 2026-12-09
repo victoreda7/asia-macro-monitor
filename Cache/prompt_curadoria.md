@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T03:22:43.402834+00:00
+Última coleta: 2026-12-09T03:34:10.844089+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          925
+  🇯🇵 Japão          917
+  🇨🇳 China          928
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  848
+  🇰🇷 Coreia do Sul  846
 
 ## O que já está no feed (não repita)
 
+  - [china] China's yuan slips as traders stay cautious ahead of Fed decision
   - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
   - [japan] Adjustments to defense industry investment “support using FILP”
   - [china] China November consumer price index falls 1% for 5th consecutive month
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
   - [china] China's producer price inflation eases in November amid lower oil prices, soft demand
   - [korea] South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread
+  - [china] China sees slower growth in factory-gate prices and consumer inflation
   - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [china] China Inflation Slips 0.2% On Month In November
@@ -46,6 +48,7 @@ Total: 3000 manchetes
   - [china] China Jan-Nov CPI +0.9% on Year
   - [china] China Nov CPI -0.2% on Month
   - [china] China Nov CPI +0.6% on Year; Market Expected +0.6%
+  - [china] Consumer prices in November 2026 increased by 0.6% year-on-year
   - [china] The central bank launched a 242.5 billion yuan overnight reverse repurchase operation, with a net investment o
   - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
   - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Why the Bank of Japan communicated its interest rate hike policy to the government (Hiroyuki Kubota) - Expert
   - [korea] South Korea's Pemtron eyes Taiwan base to tap HBM, ABF substrate inspection demand
   - [korea] Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision
-  - [korea] Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister
-  - [japan] Japan manufacturers’ confidence eases from five-year high in December: Reuters poll
-  - [korea] South Korea calls Trump's chip policy 'contradictory'
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T03:22:43+00:00",
+      "published_utc": "2026-12-09T03:34:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
