@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T19:52:44.354669+00:00
+Última coleta: 2026-12-09T20:02:42.574776+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          915
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Warsh: lot of confidence in judgment of BoJ’s Ueda
   - [japan] Japan drone supply chain takes root in nation's automaking hub
   - [china] Chinese robot developers stumble despite fancy dance moves
   - [japan] Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
   - [china] China/Hong Kong stock market closes = decline due to decline in policy expectations, weak price statistics als
   - [taiwan] Taiwan November exports surge again but miss market forecast
-  - [japan] Yen price declines due to expectations that interest rate hikes will accelerate in the US
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T19:52:44+00:00",
+      "published_utc": "2026-12-09T20:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
