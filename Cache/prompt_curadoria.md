@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T10:03:03.250617+00:00
+Última coleta: 2026-12-09T10:12:48.904692+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
-  🇨🇳 China          919
-  🇹🇼 Taiwan         312
+  🇨🇳 China          920
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [japan] Finance Minister Katayama: “Maximum amount to be paid to approximately 14 million people” when pre-introductio
   - [japan] Domestic Demand For Japanese Bonds Could Rise, Lifting Yen — Market Talk
   - [china] Sanhe Tongfei Refrigeration Plans To Invest About 650 Million Yuan In Project
   - [japan] Japan govt. mulls defense funding without tax hike for now
@@ -28,7 +29,6 @@ Total: 3000 manchetes
   - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
   - [china] China Inflation Edges Down; Factory Gate Inflation Eases On Commodity Prices
   - [china] China producer price index registers drop after four months
-  - [japan] Finance Minister Katayama: “Maximum amount to be paid to approximately 14 million people” when pre-introductio
   - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
   - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T10:03:03+00:00",
+      "published_utc": "2026-12-09T10:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
