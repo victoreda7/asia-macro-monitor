@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T12:33:06.999626+00:00
+Última coleta: 2026-12-09T12:42:42.006688+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          919
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Falls Amid Global Central Bank Rate Tightening Risks
   - [japan] Yen Falls Against Majors
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
@@ -51,12 +52,11 @@ Total: 3000 manchetes
   - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [korea] South Korea shares decline ahead of FOMC; won weakens
+  - [china] China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record
   - [japan] EQT consortium raises offer for Kakaku.com to JPY 3,750 per share
   - [japan] Kakaku.com, Inc. Offer Raised to JPY 3,750 Per Share
   - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Decision on Acquisition of Shares of Another Corp.
   - [japan] Japan Machine Tool Orders Rise 46.2% In November
-  - [japan] BOJ’s Ueda vows to keep raising rates to hit 2% inflation target
-  - [japan] Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T12:33:07+00:00",
+      "published_utc": "2026-12-09T12:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
