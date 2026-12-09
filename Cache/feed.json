@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T06:03:27.105171+00:00",
- "collected_at_utc": "2026-12-09T06:03:27.105171+00:00",
+ "generated_at_utc": "2026-12-09T06:13:06.493357+00:00",
+ "collected_at_utc": "2026-12-09T06:13:06.493357+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 909,
-  "china": 932,
+  "japan": 908,
+  "china": 933,
   "taiwan": 310,
   "korea": 849
  },
- "elapsed_s": 74.8,
+ "elapsed_s": 47.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T05:54:18+00:00"
+   "newest": "2026-12-09T06:00:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T05:58:37+00:00"
+   "newest": "2026-12-09T06:05:45+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:39:19+00:00"
+   "newest": "2026-12-08T06:06:45+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 25,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T14:34:52+09:00"
+   "newest": "2026-12-09T15:10:37+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T15:21:30+00:00"
+   "newest": "2026-12-09T06:01:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T04:04:43+00:00"
+   "newest": "2026-12-09T03:52:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-09T14:45:00+09:00"
+   "newest": "2026-12-09T15:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "The mechanism behind China's acquisition of Nvidia's semiconductors SoftBank Group also makes huge investments in data centers in Southeast Asia | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967064?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-09T06:00:00+00:00",
+   "title_original": "中国がエヌビディアの半導体を手に入れたカラクリ ソフトバンクグループも東南アジアのデータセンターに巨額投資 | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e21f616c538a279b"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -2546,8 +2563,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2561,7 +2578,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5208,8 +5225,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5223,7 +5240,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8763,8 +8780,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -8778,7 +8795,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51880,23 +51897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0df00d1b30cd6d31"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "How will interest rates on deposits and borrowings change if the Bank of Japan raises interest rates? Time lag until policy interest rates reach households (Money Master)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KRVJ6c0xqUzNnY3FaTkpWQzBWNmxmTVJsN080bGVkcmQ4U1ZIYV94WkF6NUJNVGFsRThLSGRULThYeEpSMHJtaVgxNUNoY2x2WmlxWjZTMGxzS0VIdURWbkVmSkhmY3ZVX1BSV3ZlODdYLTI2VDVUX3JkV1c1WVE?oc=5",
-   "published_utc": "2026-11-16T03:00:02+00:00",
-   "title_original": "日銀の利上げで預金と借入の金利はどう動く。政策金利が家計に届くまでの時間差（マネーの達人）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b6e09f1ab6c1fa72"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T06:03:27.105171+00:00
+Última coleta: 2026-12-09T06:13:06.493357+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          909
-  🇨🇳 China          932
+  🇯🇵 Japão          908
+  🇨🇳 China          933
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [china] The mechanism behind China's acquisition of Nvidia's semiconductors SoftBank Group also makes huge investments
   - [korea] Samsung looks beyond chips with record $14.5b Modexus deal
   - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
   - [china] China's consumer price index rose 0.6% in November, falling 1% for the fifth consecutive month (Yomiuri Shimbu
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [china] China Inflation Slips 0.2% On Month In November
   - [china] China's consumer prices rose 0.6% in November (Kyodo News)
-  - [china] CHINA NOV NON-FOOD PRICES +1.6% Y/Y VS +1.5% Y/Y OCT
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T06:03:27+00:00",
+      "published_utc": "2026-12-09T06:13:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
