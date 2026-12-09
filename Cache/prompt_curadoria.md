@@ -7,21 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T01:52:44.750777+00:00
+Última coleta: 2026-12-09T02:03:24.462870+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          927
-  🇨🇳 China          914
+  🇯🇵 Japão          926
+  🇨🇳 China          916
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  850
+  🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
+  - [china] China Inflation Slips 0.2% On Month In November
+  - [china] China CPI inflation cools as expected in Nov, PPI growth slows
+  - [china] CHINA NOV NON-FOOD PRICES +1.6% Y/Y VS +1.5% Y/Y OCT
+  - [china] CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT
+  - [china] CHINA NOV CPI -0.2% M/M VS +0.0% M/M OCT
+  - [china] CHINA NOV PPI -0.3% M/M VS +0.7% M/M OCT
+  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
+  - [china] China’s producer price inflation eases in November
   - [korea] (2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
-  - [china] China's producer price inflation eases in November
   - [china] CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS
-  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [china] On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
   - [china] China Nov Non-Food Prices +1.6% on Year
@@ -43,7 +50,6 @@ Total: 3000 manchetes
   - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
   - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
-  - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [korea] Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
   - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
   - [korea] Samsung Electronics to Acquire Modexus Solutions for KRW19.019T
-  - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões, em sua maior aquisição
-  - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões
-  - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion
-  - [korea] South Korea Q3 GDP +1.1% q/q, beats earlier estimates
-  - [korea] Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
-  - [korea] (URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T01:52:44+00:00",
+      "published_utc": "2026-12-09T02:03:24+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
