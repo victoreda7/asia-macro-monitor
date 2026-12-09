@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T08:22:40.793967+00:00
+Última coleta: 2026-12-09T08:32:42.390091+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
-  🇨🇳 China          923
+  🇨🇳 China          922
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  850
+  🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
+  - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
   - [korea] Samsung Electronics to Buy Modexus Solutions — Update
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung, SK hynix to showcase latest AI memory chips at CES 2027
   - [china] China CPI inflation cools as expected in Nov, PPI growth slows
   - [china] China Consumer Price Index rose 0.6% in November, positive for 14 consecutive months Fuel prices continue to r
-  - [korea] President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2
-  - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T08:22:40+00:00",
+      "published_utc": "2026-12-09T08:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

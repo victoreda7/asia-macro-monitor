@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-09T08:22:40.793967+00:00",
- "collected_at_utc": "2026-12-09T08:22:40.793967+00:00",
+ "generated_at_utc": "2026-12-09T08:32:42.390091+00:00",
+ "collected_at_utc": "2026-12-09T08:32:42.390091+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 917,
-  "china": 923,
+  "china": 922,
   "taiwan": 310,
-  "korea": 850
+  "korea": 851
  },
  "elapsed_s": 28.5,
  "sources": [
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T02:25:00+00:00"
+   "newest": "2026-12-09T08:21:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T08:13:13+00:00"
+   "newest": "2026-12-09T08:30:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T07:08:25+00:00"
+   "newest": "2026-12-09T08:30:20+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T16:17:07+09:00"
+   "newest": "2026-12-09T17:30:11+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T06:31:08+00:00"
+   "newest": "2026-12-09T07:11:25+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T08:20:00+00:00"
+   "newest": "2026-12-09T08:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T02:04:35+00:00"
+   "newest": "2026-12-09T05:06:58+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T06:37:54+00:00"
+   "newest": "2026-12-09T07:42:33+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0HS:0-boj-seen-raising-rates-to-2-by-september-ex-central-bank-executive-says/",
+   "published_utc": "2026-12-09T08:29:12+00:00",
+   "title_original": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "302cc98b010a5e16"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "US House set to consider defense bill with new China chip restrictions",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+   "published_utc": "2026-12-09T08:24:21+00:00",
+   "title_original": "US House set to consider defense bill with new China chip restrictions",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7e534a82a51a6c93"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1152,23 +1186,6 @@
    "id": "18988fe7aa10cd5d"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "US House set to consider defense bill with new China chip restrictions",
-   "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
-   "published_utc": "2026-12-09T03:36:18+00:00",
-   "title_original": "US House set to consider defense bill with new China chip restrictions",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7e534a82a51a6c93"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's yuan slips as traders stay cautious ahead of Fed decision",
@@ -1495,6 +1512,24 @@
    "id": "d1c55b939bb75dba"
   },
   {
+   "source_id": "gn_tw_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
+   "published_utc": "2026-12-09T01:43:45+00:00",
+   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "region": "korea",
+   "topics": [
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5de288b3f14db86"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "JGB Yields Fall as Chip Stocks Drop — Market Talk",
@@ -1528,23 +1563,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d9f97299aea01185"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS",
-   "url": "https://www.tradingview.com/news/dpa_afx:868d75872d68b:0-china-pboc-conducts-cny242-5-bln-via-o-n-reverse-repo-weds/",
-   "published_utc": "2026-12-09T01:38:32+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "217ab0d7996f01ae"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3013,7 +3031,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFVkTFRwT240T3UyNXlsdjhsU1ZkS2dpdkk2Y0lNRkJfMUN5UGZOb3hHQ1BFTF9WNjA3b0o0ZmEycFVNME41ZWcwR3ZiMFowTG1Eekl6NVc2TkxPZ2EwMkZsVk1pOGR0UXIwdFlDenZXRmxiUVZRUHNZelVyTVd0MEg5Ykx1M25KNVVvSTNXZE1YYS03R3J3VWdfMjNMSEtHb3JtamNNVUdBbTFtcUE?oc=5",
    "published_utc": "2026-12-08T09:51:16+00:00",
@@ -51880,24 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1ecc715d7f959328"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Asia FX muted as dollar holds near 19-mth high; yen steady after weak GDP By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQS05NSjdhblRLTVpKakNXTG8tU05kcV96QlpyRWpWaW9CaUJUb2ZBRTFELW13TFBhUmk1SUprNzFMZEtpXy1mVFFJT0IwMjVFaWI3N1RSV1l2X2E4bkFjY1RLTGdkbWNyVXRTdWNvSTVLdlFwV3hPekxhVFZWbnpnS3dWeXpzQ3RDdnhyaXN2U0lMTTVHX2wwVDF5TjhjUmlzMUh0NHZPRkdZSlNQMGlFLXl5REk0Zm8xT3RkUU1LSHgyNlRESWN2T2xfRk82YllJWUxBOVVuc25BcTVKSlNCM2lLaWNPbjVxOHVDeUh4TDd5TWpEM2pCZWxxaWItMjUwaEw2dWpicGNkZjdMRTVOX3pzWnR3bnFhSnlJ?oc=5",
-   "published_utc": "2026-11-16T04:57:29+00:00",
-   "title_original": "Asia FX muted as dollar holds near 19-mth high; yen steady after weak GDP By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9e32ce8105438aad"
   },
   {
    "source_id": "manual_ia",
