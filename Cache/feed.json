@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T03:34:10.844089+00:00",
- "collected_at_utc": "2026-12-09T03:34:10.844089+00:00",
+ "generated_at_utc": "2026-12-09T03:42:43.677808+00:00",
+ "collected_at_utc": "2026-12-09T03:42:43.677808+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 917,
-  "china": 928,
+  "japan": 915,
+  "china": 930,
   "taiwan": 309,
   "korea": 846
  },
- "elapsed_s": 118.0,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T03:22:57+00:00"
+   "newest": "2026-12-09T03:36:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T03:12:23+00:00"
+   "newest": "2026-12-09T03:22:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T22:32:05+00:00"
+   "newest": "2026-12-09T03:18:12+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T11:28:00+09:00"
+   "newest": "2026-12-09T12:38:22+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T03:32:51+00:00"
+   "newest": "2026-12-09T03:42:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-09T12:00:00+09:00"
+   "newest": "2026-12-09T12:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "US House set to consider defense bill with new China chip restrictions",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+   "published_utc": "2026-12-09T03:30:22+00:00",
+   "title_original": "US House set to consider defense bill with new China chip restrictions",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7e534a82a51a6c93"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -583,6 +600,23 @@
    "live_wire": true,
    "manual": false,
    "id": "0531812b7e86c862"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "China's consumer prices rose 0.6% in November (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVbF9DNmwxbXlNTVNHMVVRTi1aeHhnZ3hiLVkyZkpzUl9WUHRrNklwTXZHV2FQNWNHNjN5S05PUERGRUpPUGtYa2hkU181MHA1WXJudUZJN25hTlotZ2lfYUttTXhWTW5nQ0xsd2ZNeDluYUoyczNsdTE0T01jMkE?oc=5",
+   "published_utc": "2026-12-09T01:49:21+00:00",
+   "title_original": "中国11月消費者物価は0.6％上昇（共同通信）",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9816fcdc2faaf931"
   },
   {
    "source_id": "tradingview_live",
@@ -2605,23 +2639,6 @@
    "id": "d03d63930cb2e3b0"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "published_utc": "2026-12-08T07:25:20+00:00",
-   "title_original": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "10c8ba3d092c33c2"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
@@ -3254,6 +3271,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4e51d702e14eac5f"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "published_utc": "2026-12-08T02:44:00+00:00",
+   "title_original": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "10c8ba3d092c33c2"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51867,40 +51901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8b0591ca99da7e63"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Goldman, Morgan Stanley Split on Yen Outlook on Diverging Forces",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEpuRmtMVWlXcnVQbmY5dUo4MVhUaWFSaDVPY0xEZlNnUVBqTXI4OHVyRHdPakdFWHJPUDROVF9MVGFxMXduLWdOWkVxTHVuNXpyQm9TSnlqMW13X0JNYUN2RzRpSFZBUDhTZUk4dGp1eGhaRFc2ZzlRYWlsTFhoS2ZXdWhLN3pLbWtRZ1JrM2NXMXZ3bHJ4WWowNXhHRGc4OG9GZzRjS1NCb2tSZVpVejFjTTg?oc=5",
-   "published_utc": "2026-11-16T00:18:00+00:00",
-   "title_original": "Goldman, Morgan Stanley Split on Yen Outlook on Diverging Forces",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c91d135c9f400e73"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's Q3 GDP dropped an annualized 0.1%",
-   "url": "https://asia.nikkei.com/economy/japan-s-q3-gdp-dropped-an-annualized-0.1",
-   "published_utc": "2026-11-16T00:13:57.080696+00:00",
-   "title_original": "Japan's Q3 GDP dropped an annualized 0.1%",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34cce04f8d242a35"
   },
   {
    "source_id": "manual_ia",

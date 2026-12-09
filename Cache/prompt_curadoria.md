@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T03:34:10.844089+00:00
+Última coleta: 2026-12-09T03:42:43.677808+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          928
+  🇯🇵 Japão          915
+  🇨🇳 China          930
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  846
 
 ## O que já está no feed (não repita)
 
+  - [china] US House set to consider defense bill with new China chip restrictions
   - [china] China's yuan slips as traders stay cautious ahead of Fed decision
   - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
   - [japan] Adjustments to defense industry investment “support using FILP”
@@ -31,6 +32,7 @@ Total: 3000 manchetes
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [china] China Inflation Slips 0.2% On Month In November
   - [china] China CPI inflation cools as expected in Nov, PPI growth slows
+  - [china] China's consumer prices rose 0.6% in November (Kyodo News)
   - [china] CHINA NOV NON-FOOD PRICES +1.6% Y/Y VS +1.5% Y/Y OCT
   - [china] CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT
   - [china] CHINA NOV CPI -0.2% M/M VS +0.0% M/M OCT
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
   - [taiwan] LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan
   - [japan] Why the Bank of Japan communicated its interest rate hike policy to the government (Hiroyuki Kubota) - Expert
-  - [korea] South Korea's Pemtron eyes Taiwan base to tap HBM, ABF substrate inspection demand
-  - [korea] Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T03:34:11+00:00",
+      "published_utc": "2026-12-09T03:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
