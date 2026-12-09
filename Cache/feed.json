@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T04:42:44.461687+00:00",
- "collected_at_utc": "2026-12-09T04:42:44.461687+00:00",
+ "generated_at_utc": "2026-12-09T04:52:44.795037+00:00",
+ "collected_at_utc": "2026-12-09T04:52:44.795037+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 910,
-  "china": 934,
+  "china": 935,
   "taiwan": 310,
-  "korea": 846
+  "korea": 845
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:50:35+00:00"
+   "newest": "2026-12-09T01:49:33+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T04:36:25+00:00"
+   "newest": "2026-12-09T04:51:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T03:58:49+00:00"
+   "newest": "2026-12-09T04:30:24+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T04:41:44+00:00"
+   "newest": "2026-12-09T04:51:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T03:53:59+00:00"
+   "newest": "2026-12-09T04:37:14+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,57 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China battles economic pessimism as deflationary pressure persists",
+   "url": "https://asia.nikkei.com/economy/china-battles-economic-pessimism-as-deflationary-pressure-persists",
+   "published_utc": "2026-12-09T04:52:43.154481+00:00",
+   "title_original": "China battles economic pessimism as deflationary pressure persists",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b910fb0affd1c3b7"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China CPI inflation cools as expected in Nov, PPI growth slows",
+   "url": "https://www.investing.com/news/economic-indicators/china-cpi-inflation-cools-as-expected-in-nov-ppi-growth-slows-5075201",
+   "published_utc": "2026-12-09T04:40:05+00:00",
+   "title_original": "China CPI inflation cools as expected in Nov, PPI growth slows",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0531812b7e86c862"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "China Consumer Price Index rose 0.6% in November, positive for 14 consecutive months Fuel prices continue to rise (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iSDdkSEJXZEdiLTVRS2Y1cldEUVZKWTVjTHpWLVRlZmlEbnVMWnBsdktPOW1iZ3lJTXFYSmRnbXc3azNhc3VtcGtxNVFWRjNmajRIUDl4Q1N5UEs2X1dwRFFObjU5NlNXSUpSLUZwOENaWGhiZ0dybF9uZWVKQVE?oc=5",
+   "published_utc": "2026-12-09T04:37:14+00:00",
+   "title_original": "中国 11月消費者物価指数0.6％上昇 14か月連続プラス 燃料価格の上昇続く（TBS NEWS DIG Powered by JNN）",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aaee09c70f5d7fc3"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "자본시장뉴스",
@@ -428,6 +479,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0882603015c2c2d6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "China's November prices rise by 0.6%, growth rate shrinking as energy prices remain high and domestic demand continues to be affected (Sankei Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2MnZaUDBabFRMNWlJT2h3aWI0OEtRZXJKOEo2QlpIbU9URnJ3NGdPWjcxcXAtWE1jLW9rZlh5QVM3aVhyd0FFaEhuUTRmdHhPX2lYeHJ4MVctQXJQS19zVnFWbnBEalZheXBxTzA1dndxaUZEeEp3bEZXUU5ZMUU?oc=5",
+   "published_utc": "2026-12-09T04:10:13+00:00",
+   "title_original": "中国、11月物価は0.6％上昇 伸び率縮小 エネ価格高止まりも内需低迷の影響続く（産経新聞）",
+   "region": "china",
+   "topics": [
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1c8222b3392551b"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -719,23 +788,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9f7f2bd01eab53fe"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China CPI inflation cools as expected in Nov, PPI growth slows",
-   "url": "https://www.investing.com/news/economic-indicators/china-cpi-inflation-cools-as-expected-in-nov-ppi-growth-slows-5075201",
-   "published_utc": "2026-12-09T01:49:30+00:00",
-   "title_original": "China CPI inflation cools as expected in Nov, PPI growth slows",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0531812b7e86c862"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2271,8 +2323,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2286,7 +2338,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4933,8 +4985,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -4948,7 +5000,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8488,8 +8540,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -8503,7 +8555,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51847,58 +51899,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aa1e44afc6b5533d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "nbn 시사경제",
-   "title_en": "Bank of Korea freezes base interest rate for 6 consecutive times... Formalization of the ‘long-term freeze’ policy",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkeTZKQnZWalRHaDk5eE02d2RZWnV3TE9xWnM5QzdXR3JSTkVScjJqa0JpRDBoaUEtRHRVR1pMdC1tcm93WW9DdlZfaUwwQUF0alk3ZHNMdTRUTDVxR0lpNmltY2RocmNrcEE?oc=5",
-   "published_utc": "2026-11-16T01:40:34+00:00",
-   "title_original": "한은, 기준금리 6연속 동결…'장기 동결' 기조 공식화",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3292a6b43cdccfa3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On November 16, the central bank conducted an overnight reverse repurchase operation of RMB 460 billion.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4dzU1QW96QmtaSWNSVDVabEhpeEt4Q1lWN2ZxUldkenFsejc2TXZ4UW8zRl8yc2w4RmdoVmNtVUlnYkRkbXNGOUpoSGZqUENoT2k4aURRVmROTUdISnVCZExWM19UNkhP?oc=5",
-   "published_utc": "2026-11-16T01:35:35+00:00",
-   "title_original": "11月16日央行开展4600亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "10a4842ef2d21274"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中新经纬",
-   "title_en": "The central bank launches 460 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBudzFZeWNmdTFmM0xCS2FkdnRSSC1XSGxsQ2J4c2VCa1dQdVJHSTJCQUFOX0NqdVJSZm84ZTVwaVhhUFgyT1NidDJtd2ZYcVJ6bFpyVE1QTl9mNmQ2YXZMaHZzNTM?oc=5",
-   "published_utc": "2026-11-16T01:23:00+00:00",
-   "title_original": "央行开展4600亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "40462e66d39edec7"
   },
   {
    "source_id": "manual_ia",

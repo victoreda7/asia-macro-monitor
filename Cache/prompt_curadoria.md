@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T04:42:44.461687+00:00
+Última coleta: 2026-12-09T04:52:44.795037+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          910
-  🇨🇳 China          934
+  🇨🇳 China          935
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  846
+  🇰🇷 Coreia do Sul  845
 
 ## O que já está no feed (não repita)
 
+  - [china] China battles economic pessimism as deflationary pressure persists
+  - [china] China CPI inflation cools as expected in Nov, PPI growth slows
+  - [china] China Consumer Price Index rose 0.6% in November, positive for 14 consecutive months Fuel prices continue to r
   - [korea] President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2
   - [china] China’s producer price inflation eases in November amid lower oil prices, soft demand
   - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
   - [china] India lifts curbs on Chinese tankers for Gulf oil imports
   - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
+  - [china] China's November prices rise by 0.6%, growth rate shrinking as energy prices remain high and domestic demand c
   - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
   - [japan] Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans
   - [taiwan] Trump's aides sent a letter to the Federal Reserve Board of Governors asking for an interest rate cut, a rare 
@@ -39,7 +43,6 @@ Total: 3000 manchetes
   - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [china] China Inflation Slips 0.2% On Month In November
-  - [china] China CPI inflation cools as expected in Nov, PPI growth slows
   - [china] China's consumer prices rose 0.6% in November (Kyodo News)
   - [china] CHINA NOV NON-FOOD PRICES +1.6% Y/Y VS +1.5% Y/Y OCT
   - [china] CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
   - [china] China Nov Non-Food Prices +1.6% on Year
   - [china] China Nov Food Prices -3.7% On Year
-  - [china] China Jan-Nov CPI +0.9% on Year
-  - [china] China Nov CPI -0.2% on Month
-  - [china] China Nov CPI +0.6% on Year; Market Expected +0.6%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T04:42:44+00:00",
+      "published_utc": "2026-12-09T04:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
