@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T17:12:43.453077+00:00
+Última coleta: 2026-12-09T17:22:43.378492+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          916
-  🇨🇳 China          922
+  🇨🇳 China          921
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  851
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] ASML Says US Chip Curbs Could Backfire by Helping China
   - [china] RERE: FY 2026 revenue outlook nears CNY 27 billion as international growth and returns advance
   - [china] Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China — WSJ
@@ -25,7 +26,6 @@ Total: 3000 manchetes
   - [china] EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow
   - [korea] Battery manufacturer LG Energy Solution resumes operations at all factories after cyber attack
   - [japan] Yen Falls Amid Global Central Bank Rate Tightening Risks
-  - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ
   - [japan] Support payments based on income will be adjusted so that the fiscal burden is 2 for the national government a
   - [japan] Japan govt. mulls defense funding without tax hike for now
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T17:12:43+00:00",
+      "published_utc": "2026-12-09T17:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
