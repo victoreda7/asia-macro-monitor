@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T04:32:51.893255+00:00
+Última coleta: 2026-12-09T04:42:44.461687+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          911
+  🇯🇵 Japão          910
   🇨🇳 China          934
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  845
+  🇰🇷 Coreia do Sul  846
 
 ## O que já está no feed (não repita)
 
+  - [korea] President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2
+  - [china] China’s producer price inflation eases in November amid lower oil prices, soft demand
   - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
   - [china] India lifts curbs on Chinese tankers for Gulf oil imports
   - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
@@ -25,13 +27,13 @@ Total: 3000 manchetes
   - [taiwan] Trump's aides sent a letter to the Federal Reserve Board of Governors asking for an interest rate cut, a rare 
   - [china] US House set to consider defense bill with new China chip restrictions
   - [china] China's yuan slips as traders stay cautious ahead of Fed decision
+  - [china] China’s Producer Inflation Cools for First Time in Four Months
   - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
   - [japan] Adjustments to defense industry investment “support using FILP”
   - [china] China November consumer price index falls 1% for 5th consecutive month
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [china] China's Export Growth Could Slow to 7.0% Next Year — Market Talk
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
-  - [china] China's producer price inflation eases in November amid lower oil prices, soft demand
   - [korea] South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread
   - [china] China sees slower growth in factory-gate prices and consumer inflation
   - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
@@ -47,7 +49,6 @@ Total: 3000 manchetes
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [china] China's producer price inflation eases in November
   - [china] CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS
-  - [china] China’s Producer Inflation Cools for First Time in Four Months
   - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [china] On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Jan-Nov CPI +0.9% on Year
   - [china] China Nov CPI -0.2% on Month
   - [china] China Nov CPI +0.6% on Year; Market Expected +0.6%
-  - [china] Consumer prices in November 2026 increased by 0.6% year-on-year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T04:32:52+00:00",
+      "published_utc": "2026-12-09T04:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

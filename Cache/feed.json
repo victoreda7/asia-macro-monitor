@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T04:32:51.893255+00:00",
- "collected_at_utc": "2026-12-09T04:32:51.893255+00:00",
+ "generated_at_utc": "2026-12-09T04:42:44.461687+00:00",
+ "collected_at_utc": "2026-12-09T04:42:44.461687+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 911,
+  "japan": 910,
   "china": 934,
   "taiwan": 310,
-  "korea": 845
+  "korea": 846
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:34:00+00:00"
+   "newest": "2026-12-09T03:28:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T04:24:46+00:00"
+   "newest": "2026-12-09T04:36:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T04:12:41+00:00"
+   "newest": "2026-12-09T04:30:41+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T12:38:22+09:00"
+   "newest": "2026-12-09T12:38:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:21:22+00:00"
+   "newest": "2026-12-08T01:39:42+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:55:01+00:00"
+   "newest": "2026-12-09T03:08:36+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T03:46:14+00:00"
+   "newest": "2026-12-09T04:34:35+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T04:30:31+00:00"
+   "newest": "2026-12-09T04:41:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T23:48:32+00:00"
+   "newest": "2026-12-09T04:32:45+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "자본시장뉴스",
+   "title_en": "President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2%",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRFU3QmFjZDNmLURDbUFfdzBJaVhsVV9YQ29Zc3B5MXpzTGJ1NGVWRlgyQi1EVFNaYXhfanFhNTJrSENoRnJGZlVZcTRBenphTTFTb1pSUC12RlFmZWJCUHpWR3d0QUU?oc=5",
+   "published_utc": "2026-12-09T04:32:45+00:00",
+   "title_original": "신현송 총재 \"K자형 경제\"…물가 2% 확신까지 긴축 유지",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a6bb1d55d61d210c"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China’s producer price inflation eases in November amid lower oil prices, soft demand",
+   "url": "https://www.investing.com/news/economic-indicators/chinas-producer-price-inflation-eases-in-november-5075197",
+   "published_utc": "2026-12-09T04:30:24+00:00",
+   "title_original": "China’s producer price inflation eases in November amid lower oil prices, soft demand",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "17a3e5a0b14eb51d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -481,6 +515,23 @@
    "id": "c6000053d056509e"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
+   "published_utc": "2026-12-09T03:28:00+00:00",
+   "title_original": "China’s Producer Inflation Cools for First Time in Four Months",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9d0cc59e74b84e5c"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)",
@@ -582,23 +633,6 @@
    "live_wire": false,
    "manual": false,
    "id": "78f8b4e3b4afb9e5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K04L:0-china-s-producer-price-inflation-eases-in-november-amid-lower-oil-prices-soft-demand/",
-   "published_utc": "2026-12-09T02:33:38+00:00",
-   "title_original": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eb599657df469754"
   },
   {
    "source_id": "gn_kr_mk",
@@ -857,23 +891,6 @@
    "live_wire": true,
    "manual": false,
    "id": "217ab0d7996f01ae"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-   "published_utc": "2026-12-09T01:34:00+00:00",
-   "title_original": "China’s Producer Inflation Cools for First Time in Four Months",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9d0cc59e74b84e5c"
   },
   {
    "source_id": "tradingview_live",
@@ -51882,24 +51899,6 @@
    "live_wire": false,
    "manual": false,
    "id": "40462e66d39edec7"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Yen steady against euro and dollar after soft Japanese GDP data By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUVTMlhzdFF2ajBaOXQxZjAyM2xCQ2hsWVItUHIyVFFzUHBtQ3Q2VXBmM2Z0NmZpLTZTNmdxNXpWLWtEWU1JaWt5N2RUU01NRVpqLUl5OGJJZXZ4akV5ZUM0Vm5JU1dPQ1M4WUZ4WElmM2t1MjBnbkZiMTRMT0V3X1FRd2RwU0Zxd0lLLVBnZUVWbG5ZQWVwZGlQc21YdllDam1fOFA5U19SUHBKWlNDdGpTYw?oc=5",
-   "published_utc": "2026-11-16T01:20:58+00:00",
-   "title_original": "Yen steady against euro and dollar after soft Japanese GDP data By Reuters",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5328ffd3f426e484"
   },
   {
    "source_id": "manual_ia",
