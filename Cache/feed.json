@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T09:03:35.318269+00:00",
- "collected_at_utc": "2026-12-09T09:03:35.318269+00:00",
+ "generated_at_utc": "2026-12-09T09:13:00.234127+00:00",
+ "collected_at_utc": "2026-12-09T09:13:00.234127+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 917,
+  "japan": 916,
   "china": 922,
-  "taiwan": 310,
+  "taiwan": 311,
   "korea": 851
  },
- "elapsed_s": 82.5,
+ "elapsed_s": 46.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T07:27:00+00:00"
+   "newest": "2026-12-09T08:28:39+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 55,
+   "count": 59,
    "error": "",
-   "newest": "2026-12-09T13:44:51+08:00"
+   "newest": "2026-12-09T16:41:01+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T08:56:36+00:00"
+   "newest": "2026-12-09T09:03:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T17:30:00+09:00"
+   "newest": "2026-12-09T18:08:38+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T09:02:33+00:00"
+   "newest": "2026-12-09T09:11:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T07:41:07+00:00"
+   "newest": "2026-12-09T05:08:05+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:02:36+00:00"
+   "newest": "2026-12-09T08:19:39+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Taiwan November exports surge again but miss market forecast",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K09I:0-taiwan-november-exports-surge-again-but-miss-market-forecast/",
+   "published_utc": "2026-12-09T09:10:22+00:00",
+   "title_original": "Taiwan November exports surge again but miss market forecast",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7f2cabf19208774e"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Yen price declines due to expectations that interest rate hikes will accelerate in the US",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89190",
+   "published_utc": "2026-12-09T09:08:38+00:00",
+   "title_original": "円相場 値下がり 米で利上げペース早まるとの観測から",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1444febb91fdb86d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strategic Investors",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0MH:0-gotion-high-tech-says-unit-plans-to-raise-up-to-6-3-billion-yuan-via-capital-increase-introduction-of-strategic-investors/",
+   "published_utc": "2026-12-09T09:07:38+00:00",
+   "title_original": "Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strategic Investors",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2eb352ab37ef090c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -360,6 +412,23 @@
    "live_wire": true,
    "manual": false,
    "id": "1de29ae7fa52b30d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AFP",
+   "title_en": "China producer price index registers drop after four months",
+   "url": "https://www.tradingview.com/news/afp:f7c96ca9e5364:0/",
+   "published_utc": "2026-12-09T09:02:29+00:00",
+   "title_original": "Índice de preços ao produtor na China registra queda após quatro meses",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "c364fc4b57c3c04d"
   },
   {
    "source_id": "nhk_politics",
@@ -411,6 +480,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c39dca05ed4e61fd"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
+   "published_utc": "2026-12-09T08:28:39+00:00",
+   "title_original": "China’s Producer Inflation Cools for First Time in Four Months",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9d0cc59e74b84e5c"
   },
   {
    "source_id": "investing_live",
@@ -1237,23 +1323,6 @@
    "id": "c6000053d056509e"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-   "published_utc": "2026-12-09T03:28:00+00:00",
-   "title_original": "China’s Producer Inflation Cools for First Time in Four Months",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9d0cc59e74b84e5c"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)",
@@ -1511,23 +1580,6 @@
    "id": "e5fd5ff24635a828"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA NOV PPI -0.3% M/M VS +0.7% M/M OCT",
-   "url": "https://www.tradingview.com/news/dpa_afx:2cc3b3d9f6236:0-china-nov-ppi-0-3-m-m-vs-0-7-m-m-oct/",
-   "published_utc": "2026-12-09T01:49:09+00:00",
-   "title_original": "CHINA NOV PPI -0.3% M/M VS +0.7% M/M OCT",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a9f003dd5857ed2c"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -1564,46 +1616,11 @@
    "id": "d5de288b3f14db86"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "JGB Yields Fall as Chip Stocks Drop — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208009668:0-jgb-yields-fall-as-chip-stocks-drop-market-talk/",
-   "published_utc": "2026-12-09T01:41:00+00:00",
-   "title_original": "JGB Yields Fall as Chip Stocks Drop — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "13f27c5561efa33e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's producer price inflation eases in November",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TZ5CF:0-china-s-producer-price-inflation-eases-in-november/",
-   "published_utc": "2026-12-09T01:40:15+00:00",
-   "title_original": "China's producer price inflation eases in November",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d9f97299aea01185"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUFDV0NTcnJMQVRSUm1IQmtoOFo4M19MUjBlV2Fxdi1uakF3X0h4Zk9GMUNtX25Hdks1WHVLWnMzYVhUdVk0X1pKVzBWRExwM0IwZVc5M1UyNVRfbVlNSDVaMWpYbk5LQ3hRcW1yZWRqYVFDc1lXRzV6YWhOSWdxZnBVeVFLTWVLTmZqMWdfUm51d0dLZHpyRlB5SzllcjNWYzREaS00cTEtSEVxa2liUVJfUGg?oc=5",
-   "published_utc": "2026-12-09T01:35:27+00:00",
+   "published_utc": "2026-12-09T01:35:00+00:00",
    "title_original": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
    "region": "korea",
    "topics": [
@@ -51881,23 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a36188fe9cdfde65"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "BOJ hawk Takata calls for quick pace of rate hikes By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjZFMWNsRGxDTEJuSGE1WjliVG5RcmpMNWNqWjVXRWI4Z25hNXdLQUR2UDNrcmpJcmIxVHo3WlJjblRFT3NyVDVnV0FDUGxVTlEtLWtSZG5RWDVUQUxqRUJrNVlhYWgyQlhJWUR3UlQzbE5XMGdHdVdISVhpSGZIRzZiWHZJU29Pak9yVGgyZklCTXBFSEZ4ejVOdE9KZUQ2NHFZ?oc=5",
-   "published_utc": "2026-11-16T05:12:00+00:00",
-   "title_original": "BOJ hawk Takata calls for quick pace of rate hikes By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c10a883f09310e71"
   },
   {
    "source_id": "manual_ia",

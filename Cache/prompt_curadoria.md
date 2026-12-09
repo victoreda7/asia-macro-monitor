@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T09:03:35.318269+00:00
+Última coleta: 2026-12-09T09:13:00.234127+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
+  🇯🇵 Japão          916
   🇨🇳 China          922
-  🇹🇼 Taiwan         310
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan November exports surge again but miss market forecast
+  - [japan] Yen price declines due to expectations that interest rate hikes will accelerate in the US
+  - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
   - [china] China Inflation Edges Down; Factory Gate Inflation Eases On Commodity Prices
+  - [china] China producer price index registers drop after four months
   - [japan] Finance Minister Katayama: “Maximum amount to be paid to approximately 14 million people” when pre-introductio
   - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
+  - [china] China’s Producer Inflation Cools for First Time in Four Months
   - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
   - [korea] Samsung Electronics to Buy Modexus Solutions — Update
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
   - [china] China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%
   - [japan] Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 3:00 p.m. 
-  - [korea] Hanwha Systems, Italy's Leonardo to team up to export laser weapons
-  - [japan] Five opposition parties in the House of Councilors: Consumption tax reduction bill: “Debate has not deepened, 
-  - [china] China Demand Weakness Could Drag Down NAND Prices Temporarily — Market Talk
-  - [china] China battles economic pessimism as deflationary pressure persists
-  - [korea] Samsung, SK hynix to showcase latest AI memory chips at CES 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T09:03:35+00:00",
+      "published_utc": "2026-12-09T09:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
