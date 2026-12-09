@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T20:33:00.582792+00:00",
- "collected_at_utc": "2026-12-09T20:33:00.582792+00:00",
+ "generated_at_utc": "2026-12-09T20:42:46.791308+00:00",
+ "collected_at_utc": "2026-12-09T20:42:46.791308+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 917,
-  "china": 920,
+  "china": 921,
   "taiwan": 311,
-  "korea": 852
+  "korea": 851
  },
- "elapsed_s": 46.0,
+ "elapsed_s": 30.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-09T20:19:14+00:00"
+   "newest": "2026-12-09T20:30:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T05:09:38+09:00"
+   "newest": "2026-12-10T05:09:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T20:22:17+00:00"
+   "newest": "2026-12-09T20:41:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T05:15:00+09:00"
+   "newest": "2026-12-10T05:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -363,6 +363,23 @@
    "id": "864b691407fca54b"
   },
   {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Tariffs, high raw material prices, Chinese competitors...Mazda President Katsuhiro Mogo talks about management that \"structurally lowers costs\" The true meaning of domestic production of over 700,000 units | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/966838?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-09T20:30:00+00:00",
+   "title_original": "関税､原料高､中国勢…逆風下のマツダ･毛籠勝弘社長が語る｢原価を構造的に下げる｣経営 国内生産70万台以上の真意 | ビジネス | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "81acc3d5b015ec0f"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Fed chair expresses ``strong confidence'' in Bank of Japan governor's decision (Reuters)",
@@ -381,24 +398,6 @@
    "id": "523e2d4d62e53850"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Food service industry affected by consumption tax cut, support measures solidified, coupon issuance support also available",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89325",
-   "published_utc": "2026-12-09T20:09:38+00:00",
-   "title_original": "消費税減税で影響の外食産業 支援策固まる クーポン発行支援も",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1905f8aedd2ea7df"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Fed's Warsh expresses confidence in Japan central bank chief",
@@ -414,6 +413,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0065db7efd3e504b"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Food service industry affected by consumption tax cut, support measures solidified, coupon issuance support also available",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89325",
+   "published_utc": "2026-12-09T20:09:00+00:00",
+   "title_original": "消費税減税で影響の外食産業 支援策固まる クーポン発行支援も",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1905f8aedd2ea7df"
   },
   {
    "source_id": "nhk_politics",
@@ -3393,8 +3410,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -3408,7 +3425,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6175,8 +6192,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -6190,7 +6207,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51881,23 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe68bafc6445a7f6"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Bithumb, a virtual asset exchange, turned into a deficit in both operating profit and net profit in",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3R0lsQXBuS2ZpcHc0UHd2WEswQW5RNkg2TVk0YzN1QmdWM0hWVUs2c0l4dURBWnd2bUc2ZWp4VjlFNVRSc2s5dm1pcXFnUQ?oc=5",
-   "published_utc": "2026-11-16T08:56:29+00:00",
-   "title_original": "Bithumb, a virtual asset exchange, turned into a deficit in both operating profit and net profit in",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3ed9904fb380ab70"
   },
   {
    "source_id": "manual_ia",
