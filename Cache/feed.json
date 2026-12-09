@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T04:52:44.795037+00:00",
- "collected_at_utc": "2026-12-09T04:52:44.795037+00:00",
+ "generated_at_utc": "2026-12-09T05:02:43.498182+00:00",
+ "collected_at_utc": "2026-12-09T05:02:43.498182+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 910,
-  "china": 935,
+  "japan": 909,
+  "china": 936,
   "taiwan": 310,
   "korea": 845
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 31.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:54:28+00:00"
+   "newest": "2026-12-09T01:10:26+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T02:45:46+00:00"
+   "newest": "2026-12-09T04:58:26+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T04:05:21+00:00"
+   "newest": "2026-12-09T04:52:18+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T06:06:45+00:00"
+   "newest": "2026-12-08T08:39:19+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 21,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T12:38:00+09:00"
+   "newest": "2026-12-09T13:56:29+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:39:42+00:00"
+   "newest": "2026-12-09T01:21:22+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T04:51:48+00:00"
+   "newest": "2026-12-09T05:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T03:29:31+00:00"
+   "newest": "2026-12-09T04:57:50+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T04:32:45+00:00"
+   "newest": "2026-12-08T23:48:32+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Five opposition parties in the House of Councilors: Consumption tax reduction bill: “Debate has not deepened, further deliberation”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88934",
+   "published_utc": "2026-12-09T04:56:29+00:00",
+   "title_original": "参議院 野党5党 消費税減税法案“議論深まらず さらに審議を”",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d281738a8a7aab3e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Demand Weakness Could Drag Down NAND Prices Temporarily — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009999:0-china-demand-weakness-could-drag-down-nand-prices-temporarily-market-talk/",
+   "published_utc": "2026-12-09T04:56:00+00:00",
+   "title_original": "China Demand Weakness Could Drag Down NAND Prices Temporarily — Market Talk",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4be79185568e4e9c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China, Hong Kong stocks fall as policy cheer fades, inflation data drops",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K05A:0-china-hong-kong-stocks-fall-as-policy-cheer-fades-inflation-data-drops/",
+   "published_utc": "2026-12-09T04:55:35+00:00",
+   "title_original": "China, Hong Kong stocks fall as policy cheer fades, inflation data drops",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "311c49599ed3f28d"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -360,6 +412,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b910fb0affd1c3b7"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027",
+   "url": "https://www.koreaherald.com/article/10964017",
+   "published_utc": "2026-12-09T04:52:18+00:00",
+   "title_original": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bfbbc885a609cec9"
   },
   {
    "source_id": "investing_live",
@@ -2323,8 +2392,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2338,7 +2407,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4985,8 +5054,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5000,7 +5069,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8540,8 +8609,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -8555,7 +8624,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51829,76 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "435377ab94be23b2"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s economic activity falters in October amid sluggish retail sales",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTkhZZTBsWVZHRHBCd0JZWWgyUW9Fbjgxam5VbFBNcmVzdHJmcW9TVTVQRjRhczFmMmtpU3J6SENwWmdPYUc2bE5mOU9UU1Z5WXpGT3h0ZGZtTl92OExla1pINWJMcGVjZV9TaDBCc2RQN0tvd1Z6QkVCNEx4dnF1OVJxNTNWOVRXRUNhZVNxSUlfN2xYc1pWUGxNMW1LWThTbHpSTWp5aGhOQXFiR0ptZzNBbElXbjEyOUhQaTc3cWptZ05jQ2Vndk5xUHLSAcwBQVVfeXFMTzMxVi1uTHNmcDFTdmtGQ1NuOGpHZjZiNUJvQWlhd09nWEdYX0IxWWx6a3dHeElKMEFZMzVqdGNZVFJzWFk2S3ZOUnVQNk5wUFNIc2RYOUJhMXlQdjBPTUJjc2hVU19vNXRhNGtHMG51czRmVlJGT2ZmbmtPblhPUGZQVndWM181dVVHYnlUeTdJQnFEc2V0blpCdTNRRjlQYVNxVFB3WkFJLURjM1Bab0Z5VTNjQ1R5VVBoTGQ0RkJvRWM4cHMxOXdNQS1R?oc=5",
-   "published_utc": "2026-11-16T02:00:07+00:00",
-   "title_original": "China’s economic activity falters in October amid sluggish retail sales",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e9f82db8724bcde0"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Japan's GDP growth rate in the third quarter was 0%. High inflation suppressed consumption and led to economic stagnation | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iOHl1czRaMUZKVzZkeTEyR3dxTlpyTjRHaTJ5V0xQVjNmNFczMXJydi1rajQwUUVoMl90elFjS040QlpMVU8zOVV2QVNxX1RJOUIwWG1SakJVZjRLU1Nz?oc=5",
-   "published_utc": "2026-11-16T01:54:00+00:00",
-   "title_original": "日本第3季GDP成長率0% 高通膨壓抑消費致經濟停滯| 國際",
-   "region": "japan",
-   "topics": [
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e12e7967db9128cd"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Japan's economy stagnated in the third quarter as the war with Iran pushed up inflation and suppressed consumption | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iOHl1czRaMUZKVzZkeTEyR3dxTlpyTjRHaTJ5V0xQVjNmNFczMXJydi1rajQwUUVoMl90elFjS040QlpMVU8zOVV2QVNxX1RJOUIwWG1SakJVZjRLU1Nz?oc=5",
-   "published_utc": "2026-11-16T01:54:00+00:00",
-   "title_original": "日本第3季經濟停滯伊朗戰爭推升通膨壓抑消費| 國際",
-   "region": "japan",
-   "topics": [
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9fc1f2e9b577cb8d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "nbn 시사경제",
-   "title_en": "[Video] Bank of Korea freezes base interest rate for 6 consecutive times… Formalization of the ‘long-term freeze’ policy",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkeTZKQnZWalRHaDk5eE02d2RZWnV3TE9xWnM5QzdXR3JSTkVScjJqa0JpRDBoaUEtRHRVR1pMdC1tcm93WW9DdlZfaUwwQUF0alk3ZHNMdTRUTDVxR0lpNmltY2RocmNrcEE?oc=5",
-   "published_utc": "2026-11-16T01:40:34+00:00",
-   "title_original": "[영상] 한은, 기준금리 6연속 동결…'장기 동결' 기조 공식화",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa1e44afc6b5533d"
   },
   {
    "source_id": "manual_ia",
