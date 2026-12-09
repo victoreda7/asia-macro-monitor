@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T20:23:01.184517+00:00",
- "collected_at_utc": "2026-12-09T20:23:01.184517+00:00",
+ "generated_at_utc": "2026-12-09T20:33:00.582792+00:00",
+ "collected_at_utc": "2026-12-09T20:33:00.582792+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 916,
-  "china": 921,
+  "japan": 917,
+  "china": 920,
   "taiwan": 311,
   "korea": 852
  },
- "elapsed_s": 46.2,
+ "elapsed_s": 46.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T19:13:35+00:00"
+   "newest": "2026-12-09T20:00:27+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T19:13:37+00:00"
+   "newest": "2026-12-09T19:26:22+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T12:29:57+00:00"
+   "newest": "2026-12-09T12:00:05+00:00"
   },
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T05:03:45+09:00"
+   "newest": "2026-12-10T05:03:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T19:48:11+00:00"
+   "newest": "2026-12-09T20:28:25+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T14:07:55+00:00"
+   "newest": "2026-12-09T17:12:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T12:17:12+00:00"
+   "newest": "2026-12-09T20:19:08+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:23:25+00:00"
+   "newest": "2026-12-09T20:17:50+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Yen hits 4-month low against dollar after Fed rate hike",
+   "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
+   "published_utc": "2026-12-09T20:32:58.944467+00:00",
+   "title_original": "Yen hits 4-month low against dollar after Fed rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "864b691407fca54b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Fed chair expresses ``strong confidence'' in Bank of Japan governor's decision (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SR3VzT2s0b3ZwTlBjSWJSeXRvd0Q2N01qUnNVekE1ekFOWVhKRzlvSHhzb25LNXpfcmJjZG5qZWpiTEZCalVCbU9saVV0c0JuVWFhc1BCMWdKMFQtQVQ4R3RRWDNmanhQUFVlMUotVGZtaEo0U2t6S1kwd3hGSk0?oc=5",
+   "published_utc": "2026-12-09T20:19:08+00:00",
+   "title_original": "ＦＲＢ議長、日銀総裁の判断に「強い信頼」表明（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "523e2d4d62e53850"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -384,7 +420,7 @@
    "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party says it will be voted on tomorrow, but opposition parties will not comply and final adjustments will be made",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de89322",
-   "published_utc": "2026-12-09T20:03:45+00:00",
+   "published_utc": "2026-12-09T20:03:00+00:00",
    "title_original": "消費税減税法案 与党“あす採決を” 野党応じず大詰めの調整へ",
    "region": "japan",
    "topics": [
@@ -2398,7 +2434,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan Rewrites Its Playbook for Defending the Yen From Bears",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBTenFlWXk2ZmtRV3NRRVVHT2FIQVp6VzdGVy1udUQ5YUJEQndHUmd1RVBfUTFRVExBelRTYVRpUVFJblpEMVBNNEg5RjVhblB2b0RLSW1DOS1IcHI4eFVJY2o4ZHFpV1J4M2UxTkhWOF9fdDJtcWk5T2pLT1hoUGFDLTZnVTA3Z1NFZkVmdTZjcGRmUlB0RHVyaFAwdWRLeEtQUUVaRi0yMVZUUlRVUw?oc=5",
    "published_utc": "2026-12-09T00:00:00+00:00",
@@ -51862,41 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3ed9904fb380ab70"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "HKEX Launches Bond Index to Spur Offshore Yuan Bond ETFs",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclZkNjlUNmpldWUtSFZPenNocjlPY3FJSEZpU1V4Ql92Vm9EZmdXd1laMm9neFlNMzI0enBUT3VmTm9HUjFIbWJfUlpJck1JVTNneHV6SVZCd1lFQ24xaVNITldnT1NFVXQtelI3eEN5SV82YzNyME91UE00TDR4dzRkMmVxQkVkSVYzZmdDV19RdUtiQ0ZPTDhZcUg1QTJPSHJON01zVVUxZmlId3ZHUQ?oc=5",
-   "published_utc": "2026-11-16T08:43:00+00:00",
-   "title_original": "HKEX Launches Bond Index to Spur Offshore Yuan Bond ETFs",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a5ae735c0c2ee72e"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Takada, a Bank of Japan council member, emphasizes the risk of price rises as a new phase accelerates the pace of interest rate hikes (Asahi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03OU05WUs0RkNQTmJHdDAtbDB0MGI1NFVZRDlGbUhNLXJYdzYxeTdxREdQUFQzOE9DTVpjbkp3YnIzWThMR3ZOaUlKbXlmZnNJZWxUOHdzd0otdHU0c3o3RDZrX25MZnN5T0tkdHBJcWxGQWtYWHk5WnhJTnZFaUE?oc=5",
-   "published_utc": "2026-11-16T08:29:49+00:00",
-   "title_original": "高田・日銀審議委員「利上げペース速める新局面」物価上昇リスク強調（朝日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "39a2ffcf19176eb2"
   },
   {
    "source_id": "manual_ia",
