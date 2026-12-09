@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T02:03:24.462870+00:00
+Última coleta: 2026-12-09T02:12:45.641664+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          926
-  🇨🇳 China          916
+  🇨🇳 China          917
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  849
+  🇰🇷 Coreia do Sul  848
 
 ## O que já está no feed (não repita)
 
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
   - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
   - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
+  - [taiwan] LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan
   - [japan] Why the Bank of Japan communicated its interest rate hike policy to the government (Hiroyuki Kubota) - Expert
   - [korea] South Korea's Pemtron eyes Taiwan base to tap HBM, ABF substrate inspection demand
   - [korea] Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
   - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
   - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
-  - [korea] Samsung Electronics to Acquire Modexus Solutions for KRW19.019T
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T02:03:24+00:00",
+      "published_utc": "2026-12-09T02:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
