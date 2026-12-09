@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T19:42:45.794297+00:00
+Última coleta: 2026-12-09T19:52:44.354669+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          914
-  🇨🇳 China          924
+  🇯🇵 Japão          915
+  🇨🇳 China          923
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan drone supply chain takes root in nation's automaking hub
   - [china] Chinese robot developers stumble despite fancy dance moves
   - [japan] Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names
   - [korea] BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China/Hong Kong stock market closes = decline due to decline in policy expectations, weak price statistics als
   - [taiwan] Taiwan November exports surge again but miss market forecast
   - [japan] Yen price declines due to expectations that interest rate hikes will accelerate in the US
-  - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T19:42:46+00:00",
+      "published_utc": "2026-12-09T19:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
