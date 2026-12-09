@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T09:13:00.234127+00:00
+Última coleta: 2026-12-09T09:22:44.884045+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          916
+  🇯🇵 Japão          915
   🇨🇳 China          922
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  851
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
   - [taiwan] Taiwan November exports surge again but miss market forecast
   - [japan] Yen price declines due to expectations that interest rate hikes will accelerate in the US
   - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [japan] Finance Minister Katayama: “Maximum amount to be paid to approximately 14 million people” when pre-introductio
   - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
+  - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
   - [china] China’s Producer Inflation Cools for First Time in Four Months
   - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
   - [china] China's consumer price index rose 0.6% in November, falling 1% for the fifth consecutive month (Yomiuri Shimbu
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
-  - [china] China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%
-  - [japan] Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 3:00 p.m. 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T09:13:00+00:00",
+      "published_utc": "2026-12-09T09:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
