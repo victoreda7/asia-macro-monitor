@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T01:33:11.713211+00:00
+Última coleta: 2026-12-09T01:42:51.102862+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          930
-  🇨🇳 China          912
+  🇯🇵 Japão          928
+  🇨🇳 China          914
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
+  - [china] China's producer price inflation eases in November
+  - [china] CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS
+  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
+  - [china] 12月9日央行开展2425亿元隔夜逆回购操作
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
   - [china] China Nov Non-Food Prices +1.6% on Year
   - [china] China Nov Food Prices -3.7% On Year
@@ -35,7 +40,6 @@ Total: 3000 manchetes
   - [korea] (LEAD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [japan] [October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highes
   - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
-  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
   - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [korea] (URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK
   - [china] Jen Says AI Could Push China's Trade Surplus Near $3 Trillion
-  - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
-  - [china] Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus
-  - [china] Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus
-  - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T01:33:11+00:00",
+      "published_utc": "2026-12-09T01:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
