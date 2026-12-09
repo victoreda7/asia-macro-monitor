@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T04:12:44.427246+00:00
+Última coleta: 2026-12-09T04:22:44.619085+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          914
-  🇨🇳 China          932
-  🇹🇼 Taiwan         309
+  🇯🇵 Japão          912
+  🇨🇳 China          933
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  845
 
 ## O que já está no feed (não repita)
 
+  - [china] India lifts curbs on Chinese tankers for Gulf oil imports
+  - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
   - [japan] Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans
+  - [taiwan] Trump's aides sent a letter to the Federal Reserve Board of Governors asking for an interest rate cut, a rare 
   - [china] US House set to consider defense bill with new China chip restrictions
   - [china] China's yuan slips as traders stay cautious ahead of Fed decision
   - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Consumer prices in November 2026 increased by 0.6% year-on-year
   - [china] The central bank launched a 242.5 billion yuan overnight reverse repurchase operation, with a net investment o
   - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
-  - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
-  - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
-  - [taiwan] LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T04:12:44+00:00",
+      "published_utc": "2026-12-09T04:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

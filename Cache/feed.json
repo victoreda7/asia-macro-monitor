@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T04:12:44.427246+00:00",
- "collected_at_utc": "2026-12-09T04:12:44.427246+00:00",
+ "generated_at_utc": "2026-12-09T04:22:44.619085+00:00",
+ "collected_at_utc": "2026-12-09T04:22:44.619085+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 914,
-  "china": 932,
-  "taiwan": 309,
+  "japan": 912,
+  "china": 933,
+  "taiwan": 310,
   "korea": 845
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 30.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T03:48:24+00:00"
+   "newest": "2026-12-09T04:15:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T03:22:57+00:00"
+   "newest": "2026-12-09T04:12:41+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T19:03:43+00:00"
+   "newest": "2026-12-09T01:55:01+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T04:09:36+00:00"
+   "newest": "2026-12-09T04:21:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T02:04:35+00:00"
+   "newest": "2026-12-08T20:05:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Business Line",
+   "title_en": "India lifts curbs on Chinese tankers for Gulf oil imports",
+   "url": "https://www.tradingview.com/news/moodys:71fa18996c01c:0-india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports/",
+   "published_utc": "2026-12-09T04:15:48+00:00",
+   "title_original": "India lifts curbs on Chinese tankers for Gulf oil imports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7488ce022555577e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009919:0-japan-govt-has-fiscal-room-to-boost-spending-for-defense-growth-market-talk/",
+   "published_utc": "2026-12-09T04:14:00+00:00",
+   "title_original": "Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0882603015c2c2d6"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans",
@@ -360,6 +394,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7d48bf59ec92cd66"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Trump's aides sent a letter to the Federal Reserve Board of Governors asking for an interest rate cut, a rare direct pressure on the central bank | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bWU0ZmlUUk9jb2dwSWx6dkY4MGstTkRHMTE2WXJ2aHc0LXlTZ01NOF9nTkZHT3VRV18yUDNDdTBJaFdaTEN5R0ZUTF8yUjJhY2lONUViUXhHM0xZbHBr?oc=5",
+   "published_utc": "2026-12-09T03:52:00+00:00",
+   "title_original": "川普幕僚致函聯準會理事要求降息罕見直接施壓央行| 國際",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "18988fe7aa10cd5d"
   },
   {
    "source_id": "investing_live",
@@ -9957,8 +10008,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wdVRSc1pReVlwOFY1bTZodUQ0b3ZrV3J5Nks0ckFjVVQyY3BnWW9JZ0ZJR24yRXFBb2pPNVRBV0NONFZNMDZkbklfR1VvZWpBZE83X0NPaGs5QQ?oc=5",
-   "published_utc": "2026-12-04T02:24:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
+   "published_utc": "2026-12-04T02:23:57+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -9968,7 +10019,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "91f59c64a24b3c10"
+   "id": "7a8419ee94643194"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51850,57 +51901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "36cd28bb1c6ccd11"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Urgent proposal to the government to reflect the reality of Tokyo in nursing care/disability compensation due to rising prices (Fukushi Shimbun WEB)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDBnb2pCY3NCbkdMN3M0OERNdnJ0UUNJRnIzMW9hS2ZjNDVmN21HNjF5REIwTGRZeFE0LW5VSjlKZmhFWHR5QVRFbWkwTklUQlRxV3V0OGs4TjFIN2xZSWlwNWxfRmFFa3E0RVl0OEEycmU4NFBSVWVIVk90RjNfWGw5clF6S0p3b3FuMVp3?oc=5",
-   "published_utc": "2026-11-16T01:03:35+00:00",
-   "title_original": "東京の実態、介護・障害報酬に反映を 物価上昇で国に緊急提言（福祉新聞WEB）",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4ad64b9ea5fe9ef3"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Japan’s Economy Shrinks as Bad Weather Weighs on Consumption",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWtwRUpRYW9mMEdjWjN5NUthWEZJcWVyMlJHcm4yZDR2Yjl2WXNSclJ4aTRnN1JwU0JQUE5SX2p6ZGZ2NWFBNXV1Q3lPM0xpS2JrczRtamxFQmtyWHg0MWRqM0EtRGFGQnZDX3oyVU9jZFBpMWl4UkdJbzZ3LUpCZ0xzMGcxY3htcVdhYlk4SUlXYVY1SnFhaWViYXExS0NmeVhiWk9Rd21ZbnBPN0FSSTNBUQ?oc=5",
-   "published_utc": "2026-11-16T00:55:00+00:00",
-   "title_original": "Japan’s Economy Shrinks as Bad Weather Weighs on Consumption",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f0651f93edb84c1f"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's Q3 GDP drops an annualized 0.1%, below market expectations",
-   "url": "https://asia.nikkei.com/economy/japan-s-q3-gdp-drops-an-annualized-0.1-below-market-expectations",
-   "published_utc": "2026-11-16T00:52:48.440162+00:00",
-   "title_original": "Japan's Q3 GDP drops an annualized 0.1%, below market expectations",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "985c7f082eb457a2"
   },
   {
    "source_id": "manual_ia",
