@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T22:42:43.640086+00:00
+Última coleta: 2026-12-09T22:52:46.134821+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
+  🇯🇵 Japão          919
   🇨🇳 China          916
-  🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  854
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  855
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Producer Price Data Due On Thursday
   - [korea] Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips
+  - [korea] Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?
   - [taiwan] Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Co
   - [korea] US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Kor
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] ASML Says US Chip Curbs Could Backfire by Helping China
   - [taiwan] The Bank of Canada raises interest rates twice in a row, with interest rates rising to 2.75%
-  - [china] Chinese Executive Diverted AI Chips for Megaspeed, US Says
-  - [china] RERE: FY 2026 revenue outlook nears CNY 27 billion as international growth and returns advance
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T22:42:43+00:00",
+      "published_utc": "2026-12-09T22:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

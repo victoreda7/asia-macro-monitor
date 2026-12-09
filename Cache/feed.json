@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T22:42:43.640086+00:00",
- "collected_at_utc": "2026-12-09T22:42:43.640086+00:00",
+ "generated_at_utc": "2026-12-09T22:52:46.134821+00:00",
+ "collected_at_utc": "2026-12-09T22:52:46.134821+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
+  "japan": 919,
   "china": 916,
-  "taiwan": 312,
-  "korea": 854
+  "taiwan": 310,
+  "korea": 855
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 30.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-09T22:36:39+00:00"
+   "newest": "2026-12-09T22:36:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T15:20:00+00:00"
+   "newest": "2026-12-09T08:33:46+00:00"
   },
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T22:41:33+00:00"
+   "newest": "2026-12-09T22:51:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T07:30:00+09:00"
+   "newest": "2026-12-10T07:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:23:50+00:00"
+   "newest": "2026-12-09T22:36:14+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Producer Price Data Due On Thursday",
+   "url": "https://www.tradingview.com/news/dpa_afx:7d35de6554ed4:0-japan-producer-price-data-due-on-thursday/",
+   "published_utc": "2026-12-09T22:45:33+00:00",
+   "title_original": "Japan Producer Price Data Due On Thursday",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f2e0bbe734e8e3bb"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -360,6 +377,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4257e5929fc17f5c"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴시스",
+   "title_en": "Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81SFlLTEFDMXFJWWN1U19MRTZhN1pLd2habF9Ta2pTRmd2bFBTTUdCZlNOUmdnVHJTYVZHdUpGUEpzUWVHbjNQSUVfN0xEQXN3Q0lQUFdnakhldE5VU2sxNtIBeEFVX3lxTFBCMC0wd1FvUWdDeHphYkRyYVRUNnA4N3FYODJzYWIzd1ExNjZ6UDRFOUJPb1dSblhKVElNZGFDUmI0b3MyX09QcUVrOUtBV1VtTmtMWE90S1gycjdTOFdnQlZjYXJBMGdWTFRyejNwaWVTbkhaYW5pVg?oc=5",
+   "published_utc": "2026-12-09T22:36:14+00:00",
+   "title_original": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0889f27f71e1ff5f"
   },
   {
    "source_id": "tradingview_live",
@@ -1427,23 +1461,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4a6f40d99234629d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Taiwan November exports surge again but miss market forecast",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K09I:0-taiwan-november-exports-surge-again-but-miss-market-forecast/",
-   "published_utc": "2026-12-09T09:10:22+00:00",
-   "title_original": "Taiwan November exports surge again but miss market forecast",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7f2cabf19208774e"
   },
   {
    "source_id": "nhk_economy",
@@ -51883,23 +51900,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a19591529657b95b"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Unborn fetuses to count toward social housing priority: Interior ministry",
-   "url": "https://focustaiwan.tw/society/202611160016",
-   "published_utc": "2026-11-16T10:29:50+00:00",
-   "title_original": "Unborn fetuses to count toward social housing priority: Interior ministry",
-   "region": "taiwan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dd0002d4af6cd5b4"
   },
   {
    "source_id": "manual_ia",
