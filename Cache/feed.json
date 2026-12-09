@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T02:42:51.670288+00:00",
- "collected_at_utc": "2026-12-09T02:42:51.670288+00:00",
+ "generated_at_utc": "2026-12-09T02:52:42.344261+00:00",
+ "collected_at_utc": "2026-12-09T02:52:42.344261+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 923,
-  "china": 919,
+  "japan": 921,
+  "china": 921,
   "taiwan": 309,
   "korea": 849
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-09T02:30:18+00:00"
+   "newest": "2026-12-09T02:50:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T18:16:33+00:00"
+   "newest": "2026-12-09T02:45:46+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T07:08:10+09:00"
+   "newest": "2026-12-09T11:42:30+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:25:09+00:00"
+   "newest": "2026-12-09T01:21:22+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T14:46:12+00:00"
+   "newest": "2026-12-08T20:54:29+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T02:30:06+00:00"
+   "newest": "2026-12-09T02:50:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:34:00+00:00"
+   "newest": "2026-12-09T02:40:23+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-09T11:30:00+09:00"
+   "newest": "2026-12-09T11:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -361,6 +361,23 @@
    "live_wire": false,
    "manual": false,
    "id": "78f8b4e3b4afb9e5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K04L:0-china-s-producer-price-inflation-eases-in-november-amid-lower-oil-prices-soft-demand/",
+   "published_utc": "2026-12-09T02:33:38+00:00",
+   "title_original": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eb599657df469754"
   },
   {
    "source_id": "gn_kr_mk",
@@ -723,6 +740,24 @@
    "live_wire": true,
    "manual": false,
    "id": "97c05237cc572d39"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank launched a 242.5 billion yuan overnight reverse repurchase operation, with a net investment of 57 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3VkJHTHVNS0hLZk44V2M3alhKb3M0b25kVEV5dkVWRHNJUlFrODNmSHlGbWd1c0c1N3QxM1hiQWswY0pWWHViQ0YtRnAxWGNJd2Zn?oc=5",
+   "published_utc": "2026-12-09T01:21:22+00:00",
+   "title_original": "央行开展2425亿元隔夜逆回购操作，净投放570亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "40f9c40811899665"
   },
   {
    "source_id": "tradingview_live",
@@ -1930,8 +1965,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -1945,7 +1980,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4575,8 +4610,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -4590,7 +4625,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8130,8 +8165,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -8145,7 +8180,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -9701,8 +9736,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
-   "published_utc": "2026-12-04T02:23:57+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
+   "published_utc": "2026-12-04T02:24:27+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -9712,7 +9747,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a8419ee94643194"
+   "id": "8b5370c00a2c187f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51868,40 +51903,6 @@
    "live_wire": true,
    "manual": false,
    "id": "36b81a545d7c8f75"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Japan's real GDP down 0.02% on quarter in July-Sept.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZjhnc1RQM1R4VC1rRGoyT2JBR0h5c1hkLThIZ0dqYlRfandXR0VfY2xFczNJc3FlOExSb3pmcDJDV2F4TzF3cTAwWkNwNUJ0ZE90VXViMXEwZw?oc=5",
-   "published_utc": "2026-11-15T23:56:00+00:00",
-   "title_original": "BREAKING NEWS: Japan's real GDP down 0.02% on quarter in July-Sept.",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b64f0cc64df4c1a2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 REAL GDP POSTS 1ST FALL IN 4 QUARTERS AS PRIVATE CONSUMPTION DECLINES FOR FIRST TIME IN 10 QUARTERS",
-   "url": "https://www.tradingview.com/news/macenews:4218b13c2094b:0-japan-q3-real-gdp-posts-1st-fall-in-4-quarters-as-private-consumption-declines-for-first-time-in-10-quarters/",
-   "published_utc": "2026-11-15T23:53:00+00:00",
-   "title_original": "JAPAN Q3 REAL GDP POSTS 1ST FALL IN 4 QUARTERS AS PRIVATE CONSUMPTION DECLINES FOR FIRST TIME IN 10 QUARTERS",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e23df9bd8cdca68f"
   },
   {
    "source_id": "manual_ia",

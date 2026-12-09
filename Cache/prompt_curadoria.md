@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T02:42:51.670288+00:00
+Última coleta: 2026-12-09T02:52:42.344261+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
-  🇨🇳 China          919
+  🇯🇵 Japão          921
+  🇨🇳 China          921
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
+  - [china] China's producer price inflation eases in November amid lower oil prices, soft demand
   - [korea] South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread
   - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [china] China Jan-Nov CPI +0.9% on Year
   - [china] China Nov CPI -0.2% on Month
   - [china] China Nov CPI +0.6% on Year; Market Expected +0.6%
+  - [china] The central bank launched a 242.5 billion yuan overnight reverse repurchase operation, with a net investment o
   - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
   - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
   - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
   - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
   - [korea] Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%
-  - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
-  - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T02:42:51+00:00",
+      "published_utc": "2026-12-09T02:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
