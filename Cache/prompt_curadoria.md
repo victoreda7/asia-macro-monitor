@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T11:03:41.323358+00:00
+Última coleta: 2026-12-09T11:12:43.050671+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          921
+  🇯🇵 Japão          918
+  🇨🇳 China          920
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
   - [japan] Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry
   - [china] China and Hong Kong stocks fall as optimism about measures and inflation declines
   - [china] Producer inflation in China decreases in November with falling oil prices and weak demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target
   - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
   - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
-  - [korea] SB Seonbo Wins $70 Million Export Tower as Exports More Than Triple in Two Years
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T11:03:41+00:00",
+      "published_utc": "2026-12-09T11:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

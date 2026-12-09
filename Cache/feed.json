@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T11:03:41.323358+00:00",
- "collected_at_utc": "2026-12-09T11:03:41.323358+00:00",
+ "generated_at_utc": "2026-12-09T11:12:43.050671+00:00",
+ "collected_at_utc": "2026-12-09T11:12:43.050671+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 917,
-  "china": 921,
+  "japan": 918,
+  "china": 920,
   "taiwan": 310,
   "korea": 852
  },
- "elapsed_s": 87.4,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 22,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T19:34:08+09:00"
+   "newest": "2026-12-09T20:10:09+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T11:02:23+00:00"
+   "newest": "2026-12-09T11:12:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:06:58+00:00"
+   "newest": "2026-12-09T08:07:20+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T06:14:15+00:00"
+   "newest": "2026-12-09T06:49:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T09:57:04+00:00"
+   "newest": "2026-12-09T10:57:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T10:24:21+00:00"
+   "newest": "2026-12-09T11:05:57+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T05:08:05+00:00"
+   "newest": "2026-12-09T07:41:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209002556:0-yomiuri-team-from-japan-s-ruling-party-to-urge-roadmap-for-tokenizing-jgbs/",
+   "published_utc": "2026-12-09T11:03:00+00:00",
+   "title_original": "Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d5b3e6590d2ecdd6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1218,6 +1235,23 @@
    "id": "9fdb4981f24dfc33"
   },
   {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "published_utc": "2026-12-09T05:46:03+00:00",
+   "title_original": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "68b198378dea2ffb"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%",
@@ -1560,23 +1594,6 @@
    "live_wire": false,
    "manual": false,
    "id": "18988fe7aa10cd5d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan slips as traders stay cautious ahead of Fed decision",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K07A:0-china-s-yuan-slips-as-traders-stay-cautious-ahead-of-fed-decision/",
-   "published_utc": "2026-12-09T03:28:48+00:00",
-   "title_original": "China's yuan slips as traders stay cautious ahead of Fed decision",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c6000053d056509e"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3598,23 +3615,6 @@
    "live_wire": false,
    "manual": false,
    "id": "afcba7ecf3bf95cb"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-   "published_utc": "2026-12-08T07:07:00+00:00",
-   "title_original": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "68b198378dea2ffb"
   },
   {
    "source_id": "gn_kr_bok",
