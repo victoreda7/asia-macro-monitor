@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T18:12:41.685943+00:00
+Última coleta: 2026-12-09T18:22:45.189993+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          923
+  🇯🇵 Japão          914
+  🇨🇳 China          924
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [china] US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANC
   - [japan] US keeps defense spending pressure on Japan, eyeing China's rise
   - [china] US STATE DEPT'S RUBIO Q&A: TO KNOW A LOT MORE SOON ABOUT NVIDIA CHIP LEAKAGE TO CHINA; INVESTIGATIONS UNDER WA
   - [china] US STATE DEPT'S RUBIO Q&A: NEED TO ENFORCE EXPORT CONTROL LAWS SO CHINA CAN'T 'UNFAIRLY' PULL AHEAD IN ARTIFIC
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China producer price index registers drop after four months
   - [japan] Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens By Investing.com
   - [korea] Samsung Electronics Targets AI Infrastructure Lead With 19 Trillion-Won Modexus Deal
-  - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T18:12:41+00:00",
+      "published_utc": "2026-12-09T18:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
