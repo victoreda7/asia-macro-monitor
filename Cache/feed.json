@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T02:12:45.641664+00:00",
- "collected_at_utc": "2026-12-09T02:12:45.641664+00:00",
+ "generated_at_utc": "2026-12-09T02:22:42.349750+00:00",
+ "collected_at_utc": "2026-12-09T02:22:42.349750+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 926,
-  "china": 917,
+  "japan": 925,
+  "china": 918,
   "taiwan": 309,
   "korea": 848
  },
- "elapsed_s": 31.9,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:53:00+00:00"
+   "newest": "2026-12-08T12:20:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-09T01:50:38+00:00"
+   "newest": "2026-12-09T02:06:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T01:54:23+00:00"
+   "newest": "2026-12-09T01:57:16+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T02:11:24+00:00"
+   "newest": "2026-12-09T02:16:37+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:39:19+00:00"
+   "newest": "2026-12-08T06:06:45+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 22,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T13:35:17+00:00"
+   "newest": "2026-12-08T13:35:38+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T02:01:33+00:00"
+   "newest": "2026-12-09T02:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T23:04:36+00:00"
+   "newest": "2026-12-08T20:05:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:30:37+00:00"
+   "newest": "2026-12-09T01:49:08+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:37:08+00:00"
+   "newest": "2026-12-08T23:54:35+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Yuan volatility bets hit multi-month highs ahead of Fed decision",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46J00N:0-yuan-volatility-bets-hit-multi-month-highs-ahead-of-fed-decision/",
+   "published_utc": "2026-12-09T02:02:33+00:00",
+   "title_original": "Yuan volatility bets hit multi-month highs ahead of Fed decision",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0a072f6a1bb1fb48"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -464,41 +481,6 @@
    "id": "a9f003dd5857ed2c"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "url": "https://www.investing.com/news/stock-market-news/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms-5075074",
-   "published_utc": "2026-12-09T01:49:08+00:00",
-   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "region": "korea",
-   "topics": [
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "646b211b536d8b8a"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China’s producer price inflation eases in November",
-   "url": "https://www.investing.com/news/economic-indicators/chinas-producer-price-inflation-eases-in-november-5075197",
-   "published_utc": "2026-12-09T01:48:38+00:00",
-   "title_original": "China’s producer price inflation eases in November",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4b9458823cfdb409"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -536,6 +518,23 @@
   },
   {
    "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's producer price inflation eases in November",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TZ5CF:0-china-s-producer-price-inflation-eases-in-november/",
+   "published_utc": "2026-12-09T01:40:15+00:00",
+   "title_original": "China's producer price inflation eases in November",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d9f97299aea01185"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS",
    "url": "https://www.tradingview.com/news/dpa_afx:868d75872d68b:0-china-pboc-conducts-cny242-5-bln-via-o-n-reverse-repo-weds/",
@@ -550,6 +549,24 @@
    "live_wire": true,
    "manual": false,
    "id": "217ab0d7996f01ae"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K00A:0-south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/",
+   "published_utc": "2026-12-09T01:32:23+00:00",
+   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "region": "korea",
+   "topics": [
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4387eed47f069014"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -9648,8 +9665,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
-   "published_utc": "2026-12-04T02:23:57+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
+   "published_utc": "2026-12-04T02:24:27+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -9659,7 +9676,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a8419ee94643194"
+   "id": "8b5370c00a2c187f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51883,23 +51900,6 @@
    "live_wire": true,
    "manual": false,
    "id": "496a7141fdf6263a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN Q3 REAL GDP -0.1% ANNUALIZED; MEDIAN FORECAST +0.3% (RANGE -0.3% TO +1.5%)",
-   "url": "https://www.tradingview.com/news/macenews:6d641840b094b:0-japan-q3-real-gdp-0-1-annualized-median-forecast-0-3-range-0-3-to-1-5/",
-   "published_utc": "2026-11-15T23:52:00+00:00",
-   "title_original": "JAPAN Q3 REAL GDP -0.1% ANNUALIZED; MEDIAN FORECAST +0.3% (RANGE -0.3% TO +1.5%)",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "086152f0c1c4c83e"
   },
   {
    "source_id": "manual_ia",

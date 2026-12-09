@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T02:12:45.641664+00:00
+Última coleta: 2026-12-09T02:22:42.349750+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
-  🇨🇳 China          917
+  🇯🇵 Japão          925
+  🇨🇳 China          918
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  848
 
 ## O que já está no feed (não repita)
 
+  - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [china] China Inflation Slips 0.2% On Month In November
   - [china] China CPI inflation cools as expected in Nov, PPI growth slows
@@ -24,11 +25,11 @@ Total: 3000 manchetes
   - [china] CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT
   - [china] CHINA NOV CPI -0.2% M/M VS +0.0% M/M OCT
   - [china] CHINA NOV PPI -0.3% M/M VS +0.7% M/M OCT
-  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
-  - [china] China’s producer price inflation eases in November
   - [korea] (2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
+  - [china] China's producer price inflation eases in November
   - [china] CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS
+  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [china] On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
   - [china] China Nov Non-Food Prices +1.6% on Year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
   - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
   - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
-  - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T02:12:45+00:00",
+      "published_utc": "2026-12-09T02:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
