@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T02:32:52.380213+00:00
+Última coleta: 2026-12-09T02:42:51.670288+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
-  🇨🇳 China          918
+  🇯🇵 Japão          923
+  🇨🇳 China          919
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  848
+  🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
+  - [korea] South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread
   - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [china] China Inflation Slips 0.2% On Month In November
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
-  - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
-  - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T02:32:52+00:00",
+      "published_utc": "2026-12-09T02:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
