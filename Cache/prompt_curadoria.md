@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T17:42:42.738116+00:00
+Última coleta: 2026-12-09T17:52:43.198312+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          921
+  🇯🇵 Japão          914
+  🇨🇳 China          923
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  853
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [china] US STATE DEPT'S RUBIO Q&A: TO KNOW A LOT MORE SOON ABOUT NVIDIA CHIP LEAKAGE TO CHINA; INVESTIGATIONS UNDER WA
+  - [china] US STATE DEPT'S RUBIO Q&A: NEED TO ENFORCE EXPORT CONTROL LAWS SO CHINA CAN'T 'UNFAIRLY' PULL AHEAD IN ARTIFIC
+  - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [korea] RBC Capital maintains SK hynix at Outperform, keeps price target at $200
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] ASML Says US Chip Curbs Could Backfire by Helping China
@@ -31,7 +34,6 @@ Total: 3000 manchetes
   - [japan] Support payments based on income will be adjusted so that the fiscal burden is 2 for the national government a
   - [japan] Japan govt. mulls defense funding without tax hike for now
   - [japan] Yen Falls Against Majors
-  - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
   - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
   - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Electronics Targets AI Infrastructure Lead With 19 Trillion-Won Modexus Deal
   - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
-  - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
-  - [china] China’s Producer Inflation Cools for First Time in Four Months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T17:42:42+00:00",
+      "published_utc": "2026-12-09T17:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
