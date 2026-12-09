@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T19:22:41.685573+00:00",
- "collected_at_utc": "2026-12-09T19:22:41.685573+00:00",
+ "generated_at_utc": "2026-12-09T19:33:44.591055+00:00",
+ "collected_at_utc": "2026-12-09T19:33:44.591055+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 914,
-  "china": 923,
+  "china": 924,
   "taiwan": 310,
-  "korea": 853
+  "korea": 852
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 91.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-09T19:13:37+00:00"
+   "newest": "2026-12-09T19:26:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T15:20:00+00:00"
+   "newest": "2026-12-09T12:29:57+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T16:52:28+00:00"
+   "newest": "2026-12-09T18:02:35+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T17:42:46+00:00"
+   "newest": "2026-12-09T19:26:48+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T19:21:37+00:00"
+   "newest": "2026-12-09T19:32:25+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T17:12:01+00:00"
+   "newest": "2026-12-09T14:07:55+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:02:31+00:00"
+   "newest": "2026-12-09T19:23:25+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T10:08:00+00:00"
+   "newest": "2026-12-09T19:08:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Chinese robot developers stumble despite fancy dance moves",
+   "url": "https://asia.nikkei.com/business/technology/chinese-robot-developers-stumble-despite-fancy-dance-moves",
+   "published_utc": "2026-12-09T19:33:44.021010+00:00",
+   "title_original": "Chinese robot developers stumble despite fancy dance moves",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "86de55ec6f61a01b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+   "url": "https://www.tradingview.com/news/gurufocus:747cc801c094b:0-tokyo-electron-stocks-slide-8-03-as-nvidia-filing-doubts-hit-asian-chip-equipment-names/",
+   "published_utc": "2026-12-09T19:22:28+00:00",
+   "title_original": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "528d5864fcfbe58c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1162,23 +1196,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2cdad26236f9f342"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Samsung Electronics to Buy Modexus Solutions — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209001592:0-samsung-electronics-to-buy-modexus-solutions-update/",
-   "published_utc": "2026-12-09T08:14:00+00:00",
-   "title_original": "Samsung Electronics to Buy Modexus Solutions — Update",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2d4797bf5dc51ada"
   },
   {
    "source_id": "investing_econ",
@@ -14554,7 +14571,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富网",
    "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHNIX0tXLVZ1THZVaW10VGxTUUtJVk42UmN1RmtYUjZtSkp1NEF2RW1BYlJHMzJBclRxaF9rbkNsRHN2ZngxNk1IV3ZsaHJyaWNVVk1jQV84TVl4VlZoWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
    "published_utc": "2026-12-03T00:32:35+00:00",
    "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
    "region": "china",
@@ -14566,7 +14583,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3e6f13712909b2e3"
+   "id": "cbebc3d12db480a8"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51879,24 +51896,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7bb7a4ae79ca9ea6"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan Q3 GDP unexpectedly shrinks as slowing exports, weak spending weigh By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnI5bWdXbF9qNEI1emRKaXJ6MXozdFE5THZKbUJyNVg5QmRHekN2SnZXZXRrbG55NVlNSmpfQ0NTWF92Y0N3cTY2Unc3cC12RW83d1o0c0hHbTJLaFM0T08wR1h3RTNxSUNMeDM5VzJ2enhRMEtwblRCdzlyVjhBUVJQeDdoNVFaWHpONTg1OVQ3ekN2QUxMRDlOUDdzaTRvTHJfZENVbF9hc2Y0aHoxbUQ2dUFqcEZzeVh3eDk0MFJKblppdlE1MnFR?oc=5",
-   "published_utc": "2026-11-16T08:00:00+00:00",
-   "title_original": "Japan Q3 GDP unexpectedly shrinks as slowing exports, weak spending weigh By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cdca3f09fe1b64f2"
   },
   {
    "source_id": "manual_ia",
