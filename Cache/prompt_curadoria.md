@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T03:52:42.199851+00:00
+Última coleta: 2026-12-09T04:02:55.140557+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          915
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans
   - [china] US House set to consider defense bill with new China chip restrictions
   - [china] China's yuan slips as traders stay cautious ahead of Fed decision
   - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
   - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
   - [taiwan] LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan
-  - [japan] Why the Bank of Japan communicated its interest rate hike policy to the government (Hiroyuki Kubota) - Expert
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T03:52:42+00:00",
+      "published_utc": "2026-12-09T04:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
