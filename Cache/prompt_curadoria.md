@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T13:32:45.556621+00:00
+Última coleta: 2026-12-09T13:42:45.317984+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
-  🇨🇳 China          921
+  🇨🇳 China          920
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  847
+  🇰🇷 Coreia do Sul  848
 
 ## O que já está no feed (não repita)
 
-  - [japan] Support payments based on income will be adjusted so that the fiscal burden is 2 for the national government a
+  - [korea] Battery maker LG Energy Solution resumes operations at all factories after cyberattack
   - [japan] Yen Falls Amid Global Central Bank Rate Tightening Risks
+  - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
+  - [china] EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ
+  - [japan] Support payments based on income will be adjusted so that the fiscal burden is 2 for the national government a
   - [japan] Yen Falls Against Majors
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [korea] South Korea shares decline ahead of FOMC; won weakens
   - [china] China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record
-  - [japan] EQT consortium raises offer for Kakaku.com to JPY 3,750 per share
-  - [japan] Kakaku.com, Inc. Offer Raised to JPY 3,750 Per Share
-  - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Decision on Acquisition of Shares of Another Corp.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T13:32:45+00:00",
+      "published_utc": "2026-12-09T13:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
