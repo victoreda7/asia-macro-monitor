@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T23:12:42.272193+00:00
+Última coleta: 2026-12-09T23:22:43.741571+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
@@ -29,6 +29,7 @@ Total: 3000 manchetes
   - [china] Nvidia Files Delayed Quarterly Report Amid Growing Governance Concerns, Chip Scrutiny in China
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is expected to con
+  - [japan] Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates
   - [china] Nvidia files delayed quarterly report amid growing governance concerns and scrutiny over chips in China
   - [japan] US dollar jumps against yen after Fed delivers hawkish rate hike
   - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] US STATE DEPT'S RUBIO Q&A: NEED TO ENFORCE EXPORT CONTROL LAWS SO CHINA CAN'T 'UNFAIRLY' PULL AHEAD IN ARTIFIC
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [korea] RBC Capital maintains SK hynix at Outperform, keeps price target at $200
-  - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T23:12:42+00:00",
+      "published_utc": "2026-12-09T23:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
