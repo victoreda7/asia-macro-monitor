@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T15:12:55.367691+00:00
+Última coleta: 2026-12-09T15:22:42.110779+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
+  🇯🇵 Japão          919
   🇨🇳 China          920
-  🇹🇼 Taiwan         313
+  🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
@@ -49,6 +49,7 @@ Total: 3000 manchetes
   - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
   - [china] China Inflation Edges Down; Factory Gate Inflation Eases On Commodity Prices
   - [china] China producer price index registers drop after four months
+  - [japan] Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens By Investing.com
   - [korea] Samsung Electronics Targets AI Infrastructure Lead With 19 Trillion-Won Modexus Deal
   - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Producer Inflation Cools for First Time in Four Months
   - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
-  - [korea] Samsung Electronics to Buy Modexus Solutions — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T15:12:55+00:00",
+      "published_utc": "2026-12-09T15:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
