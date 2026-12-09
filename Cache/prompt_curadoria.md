@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T02:52:42.344261+00:00
+Última coleta: 2026-12-09T03:03:04.238420+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          921
+  🇯🇵 Japão          920
+  🇨🇳 China          922
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock prices fall, sell orders mainly related to semiconductors
+  - [china] China's Export Growth Could Slow to 7.0% Next Year — Market Talk
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
   - [china] China's producer price inflation eases in November amid lower oil prices, soft demand
   - [korea] South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highes
   - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
-  - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
-  - [korea] Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T02:52:42+00:00",
+      "published_utc": "2026-12-09T03:03:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
