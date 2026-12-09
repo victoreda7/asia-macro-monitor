@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T22:52:46.134821+00:00",
- "collected_at_utc": "2026-12-09T22:52:46.134821+00:00",
+ "generated_at_utc": "2026-12-09T23:02:44.246170+00:00",
+ "collected_at_utc": "2026-12-09T23:02:44.246170+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
+  "japan": 917,
   "china": 916,
   "taiwan": 310,
-  "korea": 855
+  "korea": 857
  },
- "elapsed_s": 30.5,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-09T22:36:57+00:00"
+   "newest": "2026-12-09T22:55:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T21:49:07+00:00"
+   "newest": "2026-12-09T19:28:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T20:12:16+00:00"
+   "newest": "2026-12-09T17:12:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:36:14+00:00"
+   "newest": "2026-12-09T22:48:36+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
+   "published_utc": "2026-12-09T22:55:16+00:00",
+   "title_original": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f3d504e417acfdd2"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스로드",
+   "title_en": "The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening until prices converge to 2%”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rTzhFUWYtcXNWN3RzSXVDZUFrcnBwb3FiTF9wOXlaWGhfUDZxc3ppWXliRURjbFpwZjFxRTg1eHpyeGFHZHV6TDAyNk1HTDYtVlhBSmNLMnJRemphdktPcEZJQTFvcXE0ZFY2bdIBb0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfcw?oc=5",
+   "published_utc": "2026-12-09T22:48:36+00:00",
+   "title_original": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "652766a39bece38a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -360,6 +395,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f2e0bbe734e8e3bb"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "OBC 뉴스",
+   "title_en": "The U.S. base interest rate enters the 4% range and will be raised twice more next year... The Bank of Korea's dilemma deepens",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zZW5JYzZtSGJwYjA5c1YyVDV4X3ZRZDF0MEpIZVdEckpwSjdOTmpyemNOZi1FSnE1aUJmcDVILXdGM3JneDgtN3U4VGhtNWN0VTVod1FTS1pETjlyV25XTVp2aVZNWlhmdFE?oc=5",
+   "published_utc": "2026-12-09T22:42:19+00:00",
+   "title_original": "美 기준금리 4%대 진입, 내년 두 차례 더 올린다…한은 딜레마 심화",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dcd48ae0f6d00554"
   },
   {
    "source_id": "investing_live",
@@ -445,23 +497,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a043d5ab72314781"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-   "published_utc": "2026-12-09T22:06:24+00:00",
-   "title_original": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f3d504e417acfdd2"
   },
   {
    "source_id": "tradingview_live",
@@ -51866,40 +51901,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0f749e563af95d43"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ chief Ueda tells government panel wage growth ’quite strong’",
-   "url": "https://www.investing.com/news/economy-news/boj-chief-ueda-tells-government-panel-wage-growth-quite-strong-5028640",
-   "published_utc": "2026-11-16T10:36:21+00:00",
-   "title_original": "BOJ chief Ueda tells government panel wage growth ’quite strong’",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "da8fbf5f75f2564b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Nickname decision for the advance utilization period of the former Bank of Japan Kanazawa branch site (HAB Hokuriku Asahi Broadcasting)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00bmRSMGYwS053TFpYVDVtcWx0T3kwWkxkZXBJWDVhSE5WX1pNdlZNMDFhWERicFQtUUhDeXkzOGlNTklKMGZwUHViWUptS1k2aDkwaS1yVUhBMFZEYkFWN1d3WmVIZHNPTDJoVkpFc240TGZtOVJ3bHFyTUlxNUU?oc=5",
-   "published_utc": "2026-11-16T10:32:11+00:00",
-   "title_original": "日銀金沢支店跡地の先行利活用期間の愛称決定（HAB北陸朝日放送）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a19591529657b95b"
   },
   {
    "source_id": "manual_ia",

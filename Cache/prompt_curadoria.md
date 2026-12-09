@@ -7,23 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T22:52:46.134821+00:00
+Última coleta: 2026-12-09T23:02:44.246170+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
+  🇯🇵 Japão          917
   🇨🇳 China          916
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  855
+  🇰🇷 Coreia do Sul  857
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
+  - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
   - [japan] Japan Producer Price Data Due On Thursday
+  - [korea] The U.S. base interest rate enters the 4% range and will be raised twice more next year... The Bank of Korea's
   - [korea] Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips
   - [korea] Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?
   - [taiwan] Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Co
   - [korea] US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Kor
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
-  - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
   - [china] Nvidia Files Delayed Quarterly Report Amid Growing Governance Concerns, Chip Scrutiny in China
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is expected to con
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [korea] RBC Capital maintains SK hynix at Outperform, keeps price target at $200
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
-  - [china] ASML Says US Chip Curbs Could Backfire by Helping China
-  - [taiwan] The Bank of Canada raises interest rates twice in a row, with interest rates rising to 2.75%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T22:52:46+00:00",
+      "published_utc": "2026-12-09T23:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
