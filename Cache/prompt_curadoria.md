@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T19:03:12.655405+00:00
+Última coleta: 2026-12-09T19:12:44.210205+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          914
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANC
   - [china] Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations
   - [japan] US keeps defense spending pressure on Japan, eyeing China's rise
+  - [japan] Yen Weakens as Fed Decision Looms, Raising Intervention Risk
   - [china] US STATE DEPT'S RUBIO Q&A: TO KNOW A LOT MORE SOON ABOUT NVIDIA CHIP LEAKAGE TO CHINA; INVESTIGATIONS UNDER WA
   - [china] US STATE DEPT'S RUBIO Q&A: NEED TO ENFORCE EXPORT CONTROL LAWS SO CHINA CAN'T 'UNFAIRLY' PULL AHEAD IN ARTIFIC
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
@@ -41,7 +42,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
   - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
   - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
-  - [japan] Yen Weakens as Fed Decision Looms, Raising Intervention Risk
   - [japan] Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry
   - [china] China and Hong Kong stocks fall as optimism about measures and inflation declines
   - [china] Producer inflation in China decreases in November with falling oil prices and weak demand
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T19:03:12+00:00",
+      "published_utc": "2026-12-09T19:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
