@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T00:55:38.280960+00:00
+Última coleta: 2026-12-09T01:03:44.657994+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
@@ -21,12 +21,12 @@ Total: 3000 manchetes
   - [korea] South Korea's Pemtron eyes Taiwan base to tap HBM, ABF substrate inspection demand
   - [korea] Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision
   - [korea] Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister
-  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [japan] Japan manufacturers’ confidence eases from five-year high in December: Reuters poll
   - [korea] South Korea calls Trump's chip policy 'contradictory'
   - [korea] (LEAD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [japan] [October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highes
   - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
+  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
   - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T00:55:38+00:00",
+      "published_utc": "2026-12-09T01:03:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
