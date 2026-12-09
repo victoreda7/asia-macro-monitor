@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T06:32:44.300336+00:00
+Última coleta: 2026-12-09T06:43:18.790056+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          909
+  🇯🇵 Japão          912
   🇨🇳 China          930
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  851
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
+  - [japan] BOJ's Ueda vows to keep raising rates to hit 2% inflation target
+  - [china] Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%
+  - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
   - [korea] Strong exports and investment drove South Korea's third-quarter economy to grow by 1.1% better than expected |
   - [japan] Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens
   - [korea] NH Nonghyup Bank increases term deposit interest rate by 0.1%p... Deposit interest rate hike competition heats
   - [korea] S. Korea's Q3 real GDP growth revised up to 1.1 pct quarter-on-quarter
-  - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
   - [japan] JGB yields fall on safe-haven bets, markets price in possible increase in defence spending
   - [taiwan] Can you understand English but can’t speak it? Atlas looks at IELTS and TOEFL preparation strategies from the 
   - [china] The mechanism behind China's acquisition of Nvidia's semiconductors SoftBank Group also makes huge investments
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
   - [japan] Adjustments to defense industry investment “support using FILP”
   - [china] China November consumer price index falls 1% for 5th consecutive month
-  - [japan] Stock prices fall, sell orders mainly related to semiconductors
-  - [china] China's Export Growth Could Slow to 7.0% Next Year — Market Talk
-  - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T06:32:44+00:00",
+      "published_utc": "2026-12-09T06:43:18+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
