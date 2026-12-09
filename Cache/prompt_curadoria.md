@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T09:33:03.943236+00:00
+Última coleta: 2026-12-09T09:42:44.406622+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          922
+  🇯🇵 Japão          916
+  🇨🇳 China          921
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese Yen Falls Ahead of Fed Decision — Market Talk
   - [china] Beijing Capital Development Plans Bond Issuance
   - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
   - [taiwan] Taiwan November exports surge again but miss market forecast
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Can you understand English but can’t speak it? Atlas looks at IELTS and TOEFL preparation strategies from the 
   - [china] The mechanism behind China's acquisition of Nvidia's semiconductors SoftBank Group also makes huge investments
   - [korea] Samsung looks beyond chips with record $14.5b Modexus deal
-  - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T09:33:04+00:00",
+      "published_utc": "2026-12-09T09:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

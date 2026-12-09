@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T09:33:03.943236+00:00",
- "collected_at_utc": "2026-12-09T09:33:03.943236+00:00",
+ "generated_at_utc": "2026-12-09T09:42:44.406622+00:00",
+ "collected_at_utc": "2026-12-09T09:42:44.406622+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 915,
-  "china": 922,
+  "japan": 916,
+  "china": 921,
   "taiwan": 312,
   "korea": 851
  },
- "elapsed_s": 49.7,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 166,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-09T09:29:06+00:00"
+   "newest": "2026-12-09T09:33:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T09:01:55+00:00"
+   "newest": "2026-12-09T09:24:31+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T06:16:46+00:00"
+   "newest": "2026-12-09T09:17:21+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -121,7 +121,7 @@
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-09T16:31:00+09:00"
   },
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:01:16+00:00"
+   "newest": "2026-12-09T08:14:04+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T17:58:40+09:00"
+   "newest": "2026-12-09T18:36:53+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:36:03+00:00"
+   "newest": "2026-12-09T09:35:07+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T07:31:33+00:00"
+   "newest": "2026-12-09T09:35:07+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T09:31:00+00:00"
+   "newest": "2026-12-09T09:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T08:53:51+00:00"
+   "newest": "2026-12-09T09:39:04+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T07:41:07+00:00"
+   "newest": "2026-12-09T05:08:05+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japanese Yen Falls Ahead of Fed Decision — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209002084:0-japanese-yen-falls-ahead-of-fed-decision-market-talk/",
+   "published_utc": "2026-12-09T09:39:00+00:00",
+   "title_original": "Japanese Yen Falls Ahead of Fed Decision — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6f799d504405b103"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -619,7 +636,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
    "published_utc": "2026-12-09T08:07:02+00:00",
@@ -1614,23 +1631,6 @@
    "id": "33549b14dd5cb49f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT",
-   "url": "https://www.tradingview.com/news/dpa_afx:7a0668007e707:0-china-nov-food-prices-3-7-y-y-vs-2-9-y-y-oct/",
-   "published_utc": "2026-12-09T01:49:09+00:00",
-   "title_original": "CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cd05de6e1ffdc676"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -1668,7 +1668,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUFDV0NTcnJMQVRSUm1IQmtoOFo4M19MUjBlV2Fxdi1uakF3X0h4Zk9GMUNtX25Hdks1WHVLWnMzYVhUdVk0X1pKVzBWRExwM0IwZVc5M1UyNVRfbVlNSDVaMWpYbk5LQ3hRcW1yZWRqYVFDc1lXRzV6YWhOSWdxZnBVeVFLTWVLTmZqMWdfUm51d0dLZHpyRlB5SzllcjNWYzREaS00cTEtSEVxa2liUVJfUGg?oc=5",
    "published_utc": "2026-12-09T01:35:00+00:00",
@@ -1983,7 +1983,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Japan Rewrites Its Playbook for Defending the Yen From Bears",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBTenFlWXk2ZmtRV3NRRVVHT2FIQVp6VzdGVy1udUQ5YUJEQndHUmd1RVBfUTFRVExBelRTYVRpUVFJblpEMVBNNEg5RjVhblB2b0RLSW1DOS1IcHI4eFVJY2o4ZHFpV1J4M2UxTkhWOF9fdDJtcWk5T2pLT1hoUGFDLTZnVTA3Z1NFZkVmdTZjcGRmUlB0RHVyaFAwdWRLeEtQUUVaRi0yMVZUUlRVUw?oc=5",
    "published_utc": "2026-12-09T00:00:00+00:00",
@@ -2291,7 +2291,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQeXRzRlNmWHhqcjhqWWl1MEx5X3NBS0xYTFZJUEFIdFVwb2FuZVFfbGRlaUpMUVlUN3BmWGpld09BbGJRekFQYTdmSHJMU0lLVHphc3V6eDVNbEdxaHZvaDNaeEVacHdmX1JwVW51eWJPSXVuTTdlTXZva2p5RzhKaUFRRkFaRmRpaU9paFpRUkdoRHY2UkhHSjA?oc=5",
    "published_utc": "2026-12-08T22:40:14+00:00",
@@ -2925,8 +2925,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2940,7 +2940,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5587,8 +5587,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5602,7 +5602,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5624,7 +5624,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
    "published_utc": "2026-12-07T08:49:07+00:00",
