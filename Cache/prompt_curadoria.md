@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T07:52:48.961728+00:00
+Última coleta: 2026-12-09T08:03:11.082574+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          925
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  850
+  🇯🇵 Japão          917
+  🇨🇳 China          923
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
+  - [korea] Samsung Electronics to Buy Modexus Solutions — Update
   - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
   - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2
   - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
   - [china] India lifts curbs on Chinese tankers for Gulf oil imports
-  - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
-  - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T07:52:49+00:00",
+      "published_utc": "2026-12-09T08:03:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
