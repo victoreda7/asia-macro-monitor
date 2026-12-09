@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T00:22:43.581781+00:00
+Última coleta: 2026-12-09T00:32:52.749421+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
-  🇨🇳 China          912
+  🇨🇳 China          911
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  845
+  🇰🇷 Coreia do Sul  846
 
 ## O que já está no feed (não repita)
 
+  - [korea] Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister
   - [korea] South Korea calls Trump's chip policy 'contradictory'
   - [korea] (LEAD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
   - [korea] South Korean trade minister says US chip investment decisions should be left to firms
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [korea] (URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK
   - [china] Jen Says AI Could Push China's Trade Surplus Near $3 Trillion
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
+  - [china] Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
   - [japan] Funding sources for defense costs: A plan to look ahead without increasing taxes for the time being, governmen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US accuses three people of smuggling Nvidia chips to China
   - [china] US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China
   - [korea] Samsung, Panasonic expand AI server supply chains in Southeast Asia
-  - [china] US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/T
-  - [china] DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T00:22:43+00:00",
+      "published_utc": "2026-12-09T00:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
