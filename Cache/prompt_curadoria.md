@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T15:04:50.130736+00:00
+Última coleta: 2026-12-09T15:12:55.367691+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
-  🇨🇳 China          921
+  🇨🇳 China          920
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  848
+  🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China — WSJ
   - [china] 'Draconian' U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks — WSJ
   - [korea] The outlook for the US Federal Reserve's interest rate hike in December is favorable... The impact of the dome
+  - [china] EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow
   - [korea] Battery manufacturer LG Energy Solution resumes operations at all factories after cyber attack
   - [japan] Yen Falls Amid Global Central Bank Rate Tightening Risks
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] US House set to consider defense bill with new China chip restrictions
   - [taiwan] Taiwan's Export Growth Slows But AI Demand Still Seems Intact
   - [korea] Samsung Electronics to Buy Modexus Solutions — Update
-  - [china] Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T15:04:50+00:00",
+      "published_utc": "2026-12-09T15:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
