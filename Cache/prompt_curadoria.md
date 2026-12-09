@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T03:03:04.238420+00:00
+Última coleta: 2026-12-09T03:13:04.287887+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          922
+  🇯🇵 Japão          918
+  🇨🇳 China          924
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [japan] Adjustments to defense industry investment “support using FILP”
+  - [china] China November consumer price index falls 1% for 5th consecutive month
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [china] China's Export Growth Could Slow to 7.0% Next Year — Market Talk
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
@@ -34,6 +36,7 @@ Total: 3000 manchetes
   - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [china] China's producer price inflation eases in November
   - [china] CHINA PBOC CONDUCTS CNY242.5 BLN VIA O/N REVERSE REPO WEDS
+  - [china] China’s Producer Inflation Cools for First Time in Four Months
   - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [china] On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan manufacturers’ confidence eases from five-year high in December: Reuters poll
   - [korea] South Korea calls Trump's chip policy 'contradictory'
   - [korea] (LEAD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
-  - [japan] [October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highes
-  - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
-  - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T03:03:04+00:00",
+      "published_utc": "2026-12-09T03:13:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
