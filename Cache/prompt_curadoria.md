@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T01:12:41.811888+00:00
+Última coleta: 2026-12-09T01:22:43.172761+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
-  🇨🇳 China          910
+  🇨🇳 China          909
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  847
+  🇰🇷 Coreia do Sul  848
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
+  - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
+  - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
   - [japan] Why the Bank of Japan communicated its interest rate hike policy to the government (Hiroyuki Kubota) - Expert
   - [korea] South Korea's Pemtron eyes Taiwan base to tap HBM, ABF substrate inspection demand
   - [korea] Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision
@@ -44,6 +47,7 @@ Total: 3000 manchetes
   - [korea] (URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK
   - [china] Jen Says AI Could Push China's Trade Surplus Near $3 Trillion
   - [china] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips — WSJ
+  - [china] Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus
   - [china] Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
   - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] <The end of the Reiwa rice turmoil> The reason why a major rice wholesaler turned from its highest profits to 
   - [china] China’s Inflation Likely Eased in November, Caixin Survey Shows
   - [china] The US Department of Justice indicts the CEO and owner of a Chinese company on suspicion of violating export c
-  - [japan] Tokyo Electron Ltd. Stock 12‑Month Price Target Cut to JPY 14,980.95, Implies 80% Upside
-  - [japan] Advantest Corp. Stock 12‑Month Price Target Cut to JPY 45,681.82, Implies 64% Upside
-  - [china] Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales
-  - [china] Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T01:12:42+00:00",
+      "published_utc": "2026-12-09T01:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
