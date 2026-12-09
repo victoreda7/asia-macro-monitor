@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T06:53:10.806947+00:00",
- "collected_at_utc": "2026-12-09T06:53:10.806947+00:00",
+ "generated_at_utc": "2026-12-09T07:04:30.011155+00:00",
+ "collected_at_utc": "2026-12-09T07:04:30.011155+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 912,
-  "china": 929,
+  "japan": 913,
+  "china": 928,
   "taiwan": 310,
   "korea": 849
  },
- "elapsed_s": 49.1,
+ "elapsed_s": 135.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 166,
    "error": "",
-   "newest": "2026-12-09T06:31:01+00:00"
+   "newest": "2026-12-09T06:54:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T06:24:23+00:00"
+   "newest": "2026-12-09T06:42:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T04:38:22+00:00"
+   "newest": "2026-12-09T04:06:29+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T06:52:00+00:00"
+   "newest": "2026-12-09T07:03:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -346,6 +346,95 @@
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "London Stock Exchange",
+   "title_en": "REG - Samsung Electronics Samsung Elec - SMSD - Decision on Acquisition of Shares of Another Corp.",
+   "url": "https://www.tradingview.com/news/reuters.com,2026-12-09:newsml_RSI5340Ga:0-reg-samsung-electronics-samsung-elec-smsd-decision-on-acquisition-of-shares-of-another-corp/",
+   "published_utc": "2026-12-09T07:00:02+00:00",
+   "title_original": "REG - Samsung Electronics Samsung Elec - SMSD - Decision on Acquisition of Shares of Another Corp.",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "297e299708975e0d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Machine Tool Orders Rise 46.2% In November",
+   "url": "https://www.tradingview.com/news/dpa_afx:fab76450fda65:0-japan-machine-tool-orders-rise-46-2-in-november/",
+   "published_utc": "2026-12-09T06:56:39+00:00",
+   "title_original": "Japan Machine Tool Orders Rise 46.2% In November",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "54b5392cd8b4d9e4"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ’s Ueda vows to keep raising rates to hit 2% inflation target",
+   "url": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
+   "published_utc": "2026-12-09T06:42:33+00:00",
+   "title_original": "BOJ’s Ueda vows to keep raising rates to hit 2% inflation target",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "231603b8d17fe7c0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target",
+   "url": "https://www.tradingview.com/news/binance_news:fefaf7b42094b:0-bank-of-japan-governor-kazuo-ueda-says-rate-hikes-will-continue-to-achieve-2-inflation-target/",
+   "published_utc": "2026-12-09T06:40:34+00:00",
+   "title_original": "Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "46542b649cf4a886"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
+   "url": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440",
+   "published_utc": "2026-12-09T06:37:10+00:00",
+   "title_original": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "efac9862fa60b99e"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows",
    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46U020:0-kamgras-to-raise-tender-offer-price-for-kakaku-com-to-3-750-yen-per-share-from-3-701-yen-filing-shows/",
@@ -360,25 +449,6 @@
    "live_wire": true,
    "manual": false,
    "id": "872a7fa909d5aace"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ's Ueda vows to keep raising rates to hit 2% inflation target",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46U029:0-boj-s-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target/",
-   "published_utc": "2026-12-09T06:25:43+00:00",
-   "title_original": "BOJ's Ueda vows to keep raising rates to hit 2% inflation target",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f56ffcba798f8e15"
   },
   {
    "source_id": "tradingview_live",
@@ -397,23 +467,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1ee55595c12f5ef5"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
-   "url": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440",
-   "published_utc": "2026-12-09T06:19:38+00:00",
-   "title_original": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "efac9862fa60b99e"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1479,23 +1532,6 @@
    "id": "7742d68bfe87b81e"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Nov CPI +0.6% on Year; Market Expected +0.6%",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009648:0-china-nov-cpi-0-6-on-year-market-expected-0-6/",
-   "published_utc": "2026-12-09T01:30:00+00:00",
-   "title_original": "China Nov CPI +0.6% on Year; Market Expected +0.6%",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "97c05237cc572d39"
-  },
-  {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Consumer prices in November 2026 increased by 0.6% year-on-year",
@@ -1529,23 +1565,6 @@
    "live_wire": false,
    "manual": false,
    "id": "40f9c40811899665"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan MOF To Auction Y1.7T Of TD-Bills Dec 16",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208009609:0-japan-mof-to-auction-y1-7t-of-td-bills-dec-16/",
-   "published_utc": "2026-12-09T01:20:00+00:00",
-   "title_original": "Japan MOF To Auction Y1.7T Of TD-Bills Dec 16",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8f261fedaf171221"
   },
   {
    "source_id": "korea_herald_biz",
@@ -2736,8 +2755,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2751,7 +2770,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5398,8 +5417,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5413,7 +5432,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8970,8 +8989,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -8985,7 +9004,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1c797e560ac72df4"
+   "id": "eb1a303e48b70dd4"
   },
   {
    "source_id": "investing_live",
@@ -51880,23 +51899,6 @@
    "live_wire": false,
    "manual": false,
    "id": "83f91d1fa520b005"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "SK Hynix in 24/7 race to complete colossal chip plant",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-in-24-7-race-to-complete-colossal-chip-plant",
-   "published_utc": "2026-11-16T04:32:43.425782+00:00",
-   "title_original": "SK Hynix in 24/7 race to complete colossal chip plant",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7b50b38f21cf0407"
   },
   {
    "source_id": "manual_ia",

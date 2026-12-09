@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T06:53:10.806947+00:00
+Última coleta: 2026-12-09T07:04:30.011155+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          912
-  🇨🇳 China          929
+  🇯🇵 Japão          913
+  🇨🇳 China          928
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
-  - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
-  - [japan] BOJ's Ueda vows to keep raising rates to hit 2% inflation target
-  - [china] Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%
+  - [korea] REG - Samsung Electronics Samsung Elec - SMSD - Decision on Acquisition of Shares of Another Corp.
+  - [japan] Japan Machine Tool Orders Rise 46.2% In November
+  - [japan] BOJ’s Ueda vows to keep raising rates to hit 2% inflation target
+  - [japan] Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target
   - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
+  - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
+  - [china] Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%
   - [korea] Strong exports and investment drove South Korea's third-quarter economy to grow by 1.1% better than expected |
   - [japan] Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens
   - [korea] NH Nonghyup Bank increases term deposit interest rate by 0.1%p... Deposit interest rate hike competition heats
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US House set to consider defense bill with new China chip restrictions
   - [china] China's yuan slips as traders stay cautious ahead of Fed decision
   - [china] China’s Producer Inflation Cools for First Time in Four Months
-  - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
-  - [japan] Adjustments to defense industry investment “support using FILP”
-  - [china] China November consumer price index falls 1% for 5th consecutive month
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T06:53:11+00:00",
+      "published_utc": "2026-12-09T07:04:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
