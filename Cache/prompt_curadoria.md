@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T21:33:38.571319+00:00
+Última coleta: 2026-12-09T21:42:44.924364+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          920
+  🇯🇵 Japão          916
+  🇨🇳 China          921
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] US dollar jumps against yen after Fed delivers hawkish rate hike
   - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
   - [korea] The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%
   - [japan] Earnings are at record highs, and major securities companies with strong financial results are being asked wha
@@ -31,6 +32,8 @@ Total: 3000 manchetes
   - [japan] Japan drone supply chain takes root in nation's automaking hub
   - [china] Chinese robot developers stumble despite fancy dance moves
   - [japan] Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names
+  - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
+  - [china] Rubio Calls for Review of AI Chip Diversion to China
   - [korea] BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News
   - [china] US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANC
   - [china] Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ
   - [japan] Support payments based on income will be adjusted so that the fiscal burden is 2 for the national government a
   - [japan] Japan govt. mulls defense funding without tax hike for now
-  - [japan] Yen Falls Against Majors
-  - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
-  - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T21:33:38+00:00",
+      "published_utc": "2026-12-09T21:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

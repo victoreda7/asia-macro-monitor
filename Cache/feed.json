@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T21:33:38.571319+00:00",
- "collected_at_utc": "2026-12-09T21:33:38.571319+00:00",
+ "generated_at_utc": "2026-12-09T21:42:44.924364+00:00",
+ "collected_at_utc": "2026-12-09T21:42:44.924364+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 917,
-  "china": 920,
+  "japan": 916,
+  "china": 921,
   "taiwan": 311,
   "korea": 852
  },
- "elapsed_s": 84.1,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 22,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T06:09:00+09:00"
+   "newest": "2026-12-10T06:35:13+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T20:28:25+00:00"
+   "newest": "2026-12-09T21:38:48+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T21:32:32+00:00"
+   "newest": "2026-12-09T21:41:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T06:15:00+09:00"
+   "newest": "2026-12-10T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K18P:0-us-dollar-jumps-against-yen-after-fed-delivers-hawkish-rate-hike/",
+   "published_utc": "2026-12-09T21:40:41+00:00",
+   "title_original": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a5c9f085db73fe81"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -589,6 +607,41 @@
    "live_wire": true,
    "manual": false,
    "id": "528d5864fcfbe58c"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
+   "published_utc": "2026-12-09T18:58:00+00:00",
+   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6de3b3db98925ca9"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
+   "published_utc": "2026-12-09T18:47:14+00:00",
+   "title_original": "Rubio Calls for Review of AI Chip Diversion to China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31387de080418091"
   },
   {
    "source_id": "tradingview_live",
@@ -1358,23 +1411,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2f2869842488dc53"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China, Hong Kong stocks fall as policy cheer fades, inflation data drops",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K09V:0-china-hong-kong-stocks-fall-as-policy-cheer-fades-inflation-data-drops/",
-   "published_utc": "2026-12-09T08:39:57+00:00",
-   "title_original": "China, Hong Kong stocks fall as policy cheer fades, inflation data drops",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "34ab51a8ac8e09ea"
   },
   {
    "source_id": "investing_econ",
@@ -6896,7 +6932,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "한국일보",
    "title_en": "A freeze was announced, but interest rates were raised... Kim Jin-il, member of the Bank of Korea's Monetary Policy Committee: \"Dot plots are a double-edged sword\"",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOVFSZThPZ0NUQlZFeW1kTC1HNmNHdWdvemd5Q2NuX2dCMjFwZFlhZXVmTmRSNVBNcWtKdjFsM1BHNkxiQlpEeWRZc05ZTENScmhiMk04NU91Unl3Y3RNREllRzNqLUs1SFJxd1l0VC03ekHSAXNBVV95cUxOUzlRUmU4T2dDVEJWRXltZEwtRzZjR3Vnb3pneUNjbl9nQjIxcGRZYWV1Zk5kUjVQTXFrSnYxbDNQRzZMYkJaRHlkWXNOWUxDUnJoYjJNODVPdVJ5d2N0TURJZUczai1LNUhScXdZdFQtN3pB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ReE16ZG5nbjhaMDJoeWRMSTBURWU1cnRrR1IwY2FyUU9IZnNqbnY2Zzk3Ylg4aHBla0RRS0ZldDRqYUJjUV9xVUo5d2doLVhiLWlJNzVRWGQ4MkpKQ1B0SlVTNlZmVERaaXdoRlNB0gFzQVVfeXFMTlM5UVJlOE9nQ1RCVkV5bWRMLUc2Y0d1Z296Z3lDY25fZ0IyMXBkWWFldWZOZFI1UE1xa0p2MWwzUEc2TGJCWkR5ZFlzTllMQ1JyaGIyTTg1T3VSeXdjdE1ESWVHM2otSzVIUnF3WXRULTd6QQ?oc=5",
    "published_utc": "2026-12-07T06:20:00+00:00",
    "title_original": "동결 예고했지만 금리 인상…김진일 한은 금통위원 \"점도표는 양날의 검\"",
    "region": "korea",
@@ -6908,7 +6944,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bf134e4fb28c15b2"
+   "id": "83043d3d20208bec"
   },
   {
    "source_id": "korea_herald_biz",
@@ -12724,6 +12760,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
+   "published_utc": "2026-12-03T12:26:27+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f49557a33748bad2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -12774,24 +12828,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "南美侨报网",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
-   "published_utc": "2026-12-03T12:02:30+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -14818,7 +14854,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富网",
    "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHNIX0tXLVZ1THZVaW10VGxTUUtJVk42UmN1RmtYUjZtSkp1NEF2RW1BYlJHMzJBclRxaF9rbkNsRHN2ZngxNk1IV3ZsaHJyaWNVVk1jQV84TVl4VlZoWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
    "published_utc": "2026-12-03T00:32:35+00:00",
    "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
    "region": "china",
@@ -14830,7 +14866,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3e6f13712909b2e3"
+   "id": "cbebc3d12db480a8"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51865,41 +51901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9a614ee0862e490b"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Japan’s economy unexpectedly shrinks as inflation squeezes households By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0NZRW1WeWkxRTZWeWtwenhyM1k5WWxCVWk0bzNqQjBReVdFeHF5eENHMEVoOFJWMkx6YnVWTWRSNUdPVnA1ZGdTVVlUQUJOVm1EZnNRaG5GS1NGTHJFN1NEMTNzUWJ3bVRlU05MNWJ3V0pWRXpFVVpFQTliTFM2eTFzdzNzUVB1RmFkQlR0cE1HTDU1QVB1NG9jNE1BSzlPOThaUVpFdlMtTmppYmFtNlppdmpHQnR6bl9ZcXoyTDZHbEVNVXc?oc=5",
-   "published_utc": "2026-11-16T09:46:09+00:00",
-   "title_original": "Japan’s economy unexpectedly shrinks as inflation squeezes households By Reuters",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "91db7e90660e1269"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Likely to Benefit From BOJ Interest-Rate Rises — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261116001707:0-yen-likely-to-benefit-from-boj-interest-rate-rises-market-talk/",
-   "published_utc": "2026-11-16T09:43:00+00:00",
-   "title_original": "Yen Likely to Benefit From BOJ Interest-Rate Rises — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "94bb352934fbeb90"
   },
   {
    "source_id": "manual_ia",
