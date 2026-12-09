@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T23:32:42.875787+00:00
+Última coleta: 2026-12-09T23:42:45.564602+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
   - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
   - [japan] Japan Producer Price Data Due On Thursday
@@ -46,7 +47,6 @@ Total: 3000 manchetes
   - [japan] Japan drone supply chain takes root in nation's automaking hub
   - [china] Chinese robot developers stumble despite fancy dance moves
   - [japan] Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names
-  - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Rubio Calls for Review of AI Chip Diversion to China
   - [korea] BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News
   - [china] US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANC
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T23:32:43+00:00",
+      "published_utc": "2026-12-09T23:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
