@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T10:22:42.079819+00:00
+Última coleta: 2026-12-09T10:32:42.626161+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
-  🇨🇳 China          919
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  851
+  🇯🇵 Japão          918
+  🇨🇳 China          920
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
@@ -32,6 +32,7 @@ Total: 3000 manchetes
   - [china] Gotion High Tech Says Unit Plans To Raise Up To 6.3 Billion Yuan Via Capital Increase, Introduction Of Strateg
   - [china] China Inflation Edges Down; Factory Gate Inflation Eases On Commodity Prices
   - [china] China producer price index registers drop after four months
+  - [korea] Samsung Electronics Targets AI Infrastructure Lead With 19 Trillion-Won Modexus Deal
   - [china] China, Hong Kong stocks fall as policy cheer fades, inflation data drops
   - [japan] BOJ seen raising rates to 2% by September, ex-central bank executive says
   - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
   - [korea] SB Seonbo Wins $70 Million Export Tower as Exports More Than Triple in Two Years
   - [china] Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%
-  - [korea] Strong exports and investment drove South Korea's third-quarter economy to grow by 1.1% better than expected |
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T10:22:42+00:00",
+      "published_utc": "2026-12-09T10:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
