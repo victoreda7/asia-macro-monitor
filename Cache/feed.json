@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T07:04:30.011155+00:00",
- "collected_at_utc": "2026-12-09T07:04:30.011155+00:00",
+ "generated_at_utc": "2026-12-09T07:12:59.146482+00:00",
+ "collected_at_utc": "2026-12-09T07:12:59.146482+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 913,
-  "china": 928,
+  "japan": 915,
+  "china": 926,
   "taiwan": 310,
   "korea": 849
  },
- "elapsed_s": 135.1,
+ "elapsed_s": 46.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T06:54:20+00:00"
+   "newest": "2026-12-09T07:02:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T15:00:05+00:00"
+   "newest": "2026-12-09T04:25:41+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T06:27:23+00:00"
+   "newest": "2026-12-09T07:08:25+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 23,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:43:45+00:00"
+   "newest": "2026-12-09T03:12:24+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T07:03:00+00:00"
+   "newest": "2026-12-09T07:11:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T05:36:25+00:00"
+   "newest": "2026-12-09T07:06:24+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "PR Newswire",
+   "title_en": "EQT consortium raises offer for Kakaku.com to JPY 3,750 per share",
+   "url": "https://www.tradingview.com/news/prnewswire:b3cc953e5ee2f:0-eqt-consortium-raises-offer-for-kakaku-com-to-jpy-3-750-per-share/",
+   "published_utc": "2026-12-09T07:08:00+00:00",
+   "title_original": "EQT consortium raises offer for Kakaku.com to JPY 3,750 per share",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "45fea5506177677d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Kakaku.com, Inc. Offer Raised to JPY 3,750 Per Share",
+   "url": "https://www.tradingview.com/news/tradingview:b88cc979af3a2:0-kakaku-com-inc-offer-raised-to-jpy-3-750-per-share/",
+   "published_utc": "2026-12-09T07:08:00+00:00",
+   "title_original": "Kakaku.com, Inc. Offer Raised to JPY 3,750 Per Share",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "85f784f6722ca6d9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "London Stock Exchange",
@@ -1496,40 +1530,6 @@
    "live_wire": true,
    "manual": false,
    "id": "aa96be0d4cb62e03"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Jan-Nov CPI +0.9% on Year",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009657:0-china-jan-nov-cpi-0-9-on-year/",
-   "published_utc": "2026-12-09T01:31:00+00:00",
-   "title_original": "China Jan-Nov CPI +0.9% on Year",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7e6486a2d11e73a9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Nov CPI -0.2% on Month",
-   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009654:0-china-nov-cpi-0-2-on-month/",
-   "published_utc": "2026-12-09T01:31:00+00:00",
-   "title_original": "China Nov CPI -0.2% on Month",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7742d68bfe87b81e"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -2755,8 +2755,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -2770,7 +2770,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5417,8 +5417,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5432,7 +5432,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8989,8 +8989,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -9004,7 +9004,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
