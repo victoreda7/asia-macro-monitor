@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T09:52:42.667712+00:00
+Última coleta: 2026-12-09T10:03:03.250617+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          920
+  🇯🇵 Japão          918
+  🇨🇳 China          919
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [japan] Domestic Demand For Japanese Bonds Could Rise, Lifting Yen — Market Talk
+  - [china] Sanhe Tongfei Refrigeration Plans To Invest About 650 Million Yuan In Project
   - [japan] Japan govt. mulls defense funding without tax hike for now
   - [japan] Japanese Yen Falls Ahead of Fed Decision — Market Talk
   - [china] Beijing Capital Development Plans Bond Issuance
@@ -49,14 +51,12 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target
   - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
   - [japan] Kamgras To Raise Tender Offer Price For Kakaku.Com To 3,750 Yen Per Share From 3,701 Yen, Filing Shows
+  - [korea] SB Seonbo Wins $70 Million Export Tower as Exports More Than Triple in Two Years
   - [china] Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%
   - [korea] Strong exports and investment drove South Korea's third-quarter economy to grow by 1.1% better than expected |
   - [japan] Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens
   - [korea] NH Nonghyup Bank increases term deposit interest rate by 0.1%p... Deposit interest rate hike competition heats
   - [korea] S. Korea's Q3 real GDP growth revised up to 1.1 pct quarter-on-quarter
-  - [japan] JGB yields fall on safe-haven bets, markets price in possible increase in defence spending
-  - [taiwan] Can you understand English but can’t speak it? Atlas looks at IELTS and TOEFL preparation strategies from the 
-  - [china] The mechanism behind China's acquisition of Nvidia's semiconductors SoftBank Group also makes huge investments
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T09:52:42+00:00",
+      "published_utc": "2026-12-09T10:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
