@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T11:52:41.950891+00:00
+Última coleta: 2026-12-09T12:04:23.844358+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          919
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Falls Against Majors
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
   - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Machine Tool Orders Rise 46.2% In November
   - [japan] BOJ’s Ueda vows to keep raising rates to hit 2% inflation target
   - [japan] Bank of Japan Governor Kazuo Ueda Says Rate Hikes Will Continue to Achieve 2% Inflation Target
-  - [japan] Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T11:52:42+00:00",
+      "published_utc": "2026-12-09T12:04:24+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
