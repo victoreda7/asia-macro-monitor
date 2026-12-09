@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T20:02:42.574776+00:00
+Última coleta: 2026-12-09T20:13:27.644483+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          923
+  🇯🇵 Japão          916
+  🇨🇳 China          922
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food service industry affected by consumption tax cut, support measures solidified, coupon issuance support al
+  - [japan] Fed's Warsh expresses confidence in Japan central bank chief
+  - [japan] Consumption tax reduction bill: Ruling party says it will be voted on tomorrow, but opposition parties will no
   - [japan] Warsh: lot of confidence in judgment of BoJ’s Ueda
   - [japan] Japan drone supply chain takes root in nation's automaking hub
   - [china] Chinese robot developers stumble despite fancy dance moves
@@ -45,6 +48,7 @@ Total: 3000 manchetes
   - [japan] Yen Falls Against Majors
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
   - [japan] Yomiuri: Team from Japan's Ruling Party to Urge Roadmap for Tokenizing JGBs
+  - [taiwan] Ministry of Finance: Imports and exports are expected to jump three levels throughout the year. Next year’s ex
   - [japan] Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN
   - [japan] Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry
   - [china] China and Hong Kong stocks fall as optimism about measures and inflation declines
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Domestic Demand For Japanese Bonds Could Rise, Lifting Yen — Market Talk
   - [china] Sanhe Tongfei Refrigeration Plans To Invest About 650 Million Yuan In Project
   - [japan] Japanese Yen Falls Ahead of Fed Decision — Market Talk
-  - [china] Beijing Capital Development Plans Bond Issuance
-  - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
-  - [china] China/Hong Kong stock market closes = decline due to decline in policy expectations, weak price statistics als
-  - [taiwan] Taiwan November exports surge again but miss market forecast
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T20:02:42+00:00",
+      "published_utc": "2026-12-09T20:13:27+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
