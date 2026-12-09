@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T14:32:46.862446+00:00",
- "collected_at_utc": "2026-12-09T14:32:46.862446+00:00",
+ "generated_at_utc": "2026-12-09T14:42:42.538039+00:00",
+ "collected_at_utc": "2026-12-09T14:42:42.538039+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 921,
-  "china": 919,
-  "taiwan": 312,
+  "japan": 919,
+  "china": 920,
+  "taiwan": 313,
   "korea": 848
  },
- "elapsed_s": 30.9,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T14:15:15+00:00"
+   "newest": "2026-12-09T14:37:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T13:49:42+00:00"
+   "newest": "2026-12-09T14:18:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 24,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:35:16+00:00"
+   "newest": "2026-12-09T14:20:06+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T14:32:11+00:00"
+   "newest": "2026-12-09T14:42:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "'Draconian' U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209004850:0-draconian-u-s-rules-aimed-at-choking-chinese-ai-hit-chip-equipment-stocks-wsj/",
+   "published_utc": "2026-12-09T14:41:00+00:00",
+   "title_original": "'Draconian' U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "08c533d71a198780"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "한양경제",
@@ -1322,23 +1339,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d737040694135011"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "JGB yields fall on safe-haven bets, markets price in possible increase in defence spending",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0DE:0-jgb-yields-fall-on-safe-haven-bets-markets-price-in-possible-increase-in-defence-spending/",
-   "published_utc": "2026-12-09T06:09:47+00:00",
-   "title_original": "JGB yields fall on safe-haven bets, markets price in possible increase in defence spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4dcd3d844e8d03d2"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3169,8 +3169,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -3184,7 +3184,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -3966,23 +3966,6 @@
   {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
-   "title_en": "South Korea holds opportunities beyond the chipmakers",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaV9fR0h3VzJPZkR3bW9rSHpyaE9EMERHdXR6VVYxdVhtMXRFU2RHYlE3RDB5b3htSUtxUlFnVGVMcUItMmZadmpnZWVIQkUyQ0tCUVZsaHJPYk5NMzRWMUhIYnRBM3FkYW1FODRIZGV0RDN0dENwODh2ZUJsYXljNDdReUc?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
-   "title_original": "South Korea holds opportunities beyond the chipmakers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20fe8beba6cda08c"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
    "published_utc": "2026-12-08T05:01:05+00:00",
@@ -3996,6 +3979,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8530f624bf232c94"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "South Korea holds opportunities beyond the chipmakers",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaV9fR0h3VzJPZkR3bW9rSHpyaE9EMERHdXR6VVYxdVhtMXRFU2RHYlE3RDB5b3htSUtxUlFnVGVMcUItMmZadmpnZWVIQkUyQ0tCUVZsaHJPYk5NMzRWMUhIYnRBM3FkYW1FODRIZGV0RDN0dENwODh2ZUJsYXljNDdReUc?oc=5",
+   "published_utc": "2026-12-08T05:00:28+00:00",
+   "title_original": "South Korea holds opportunities beyond the chipmakers",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20fe8beba6cda08c"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -5899,8 +5899,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -5914,7 +5914,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6263,6 +6263,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f886b74e449506b3"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "SK Hynix to pause 24GB mobile DRAM production in 2027",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTh3SkJSQ05aNnhOSG05Y253M3RUVS15U283Um04UHpRS3lKUldwT0I2bEVDQ2dEOTAwLXhQWlk3RWVhVU5yYy1aeXl2WWFoeVZCXzFLUTZWd0QzLXRBaVM1MTBPbFR2RFkwbkpYVWFDR3NsSk5vbnRXbmtMWkJ3eURETGNMTFBmUmVIdE1yZ1EyV0Zxdlk1eGxjbmoydw?oc=5",
+   "published_utc": "2026-12-07T07:44:36+00:00",
+   "title_original": "SK Hynix to pause 24GB mobile DRAM production in 2027",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b78f6713abce1080"
   },
   {
    "source_id": "nhk_economy",
@@ -7165,6 +7182,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6ac303b17efd163d"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkdQeHJueEVyQ1RQSWlQSllPOTJHQzB5T1ZMUVQwVEdkYy1xSENMN21Yb0ZjMW1neVEzcC1oOEVkS1g5NVpYc0ttZzlSc2o3aGJ0bmFuSGNGSDVBLXdXemxFQ0N1UXMtd2lwTFlpcVM3cXJvVV9GY3V3UGRYWDROdjJtRlZtUQ?oc=5",
+   "published_utc": "2026-12-07T01:50:55+00:00",
+   "title_original": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "be9f88858f5e85e0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12238,24 +12272,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
-   "published_utc": "2026-12-03T12:26:27+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f49557a33748bad2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -12306,6 +12322,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "南美侨报网",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
+   "published_utc": "2026-12-03T12:02:30+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51864,41 +51898,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f26b6b74c05fe0b6"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Kospi sees worst day in over a week as Nvidia woes, Anthropic IPO drain hit chipmakers",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HbDlDem5udGxJTkVwc2RrTHV3X3Z6eVRZQWFwaUM0ajNlRnpUUnFUbV8tckd3aEJkNk01N09ORUxfSkIyWlJCcmVVV3lDY2t1VjJkRlFKeHpseTdXakRsYzBGNzFPb0dTT0loVWctbENHTHhOWFc4QU5n?oc=5",
-   "published_utc": "2026-11-16T07:51:00+00:00",
-   "title_original": "Kospi sees worst day in over a week as Nvidia woes, Anthropic IPO drain hit chipmakers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "299babab31fdaf87"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock price: Closing price below 60,000 yen; sell orders spread mainly among semiconductor-related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261116de76445",
-   "published_utc": "2026-11-16T07:38:44+00:00",
-   "title_original": "株価 終値も6万円割れ 半導体関連の銘柄中心に売り注文広がる",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f1fa86a67c279be"
   },
   {
    "source_id": "manual_ia",
