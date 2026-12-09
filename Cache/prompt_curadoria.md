@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T14:04:51.636791+00:00
+Última coleta: 2026-12-09T14:12:44.202588+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
@@ -17,11 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] The outlook for the US Federal Reserve's interest rate hike in December is favorable... The impact of the dome
   - [korea] Battery maker LG Energy Solution resumes operations at all factories after cyberattack
   - [japan] Yen Falls Amid Global Central Bank Rate Tightening Risks
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ
   - [japan] Support payments based on income will be adjusted so that the fiscal burden is 2 for the national government a
+  - [japan] Japan govt. mulls defense funding without tax hike for now
   - [japan] Yen Falls Against Majors
   - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [taiwan] Taiwan exports extend record growth streak to 37 months, top US$800 billion
@@ -34,7 +36,6 @@ Total: 3000 manchetes
   - [japan] Finance Minister Katayama: “Maximum amount to be paid to approximately 14 million people” when pre-introductio
   - [japan] Domestic Demand For Japanese Bonds Could Rise, Lifting Yen — Market Talk
   - [china] Sanhe Tongfei Refrigeration Plans To Invest About 650 Million Yuan In Project
-  - [japan] Japan govt. mulls defense funding without tax hike for now
   - [japan] Japanese Yen Falls Ahead of Fed Decision — Market Talk
   - [china] Beijing Capital Development Plans Bond Issuance
   - [korea] Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the y
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] U.S. Chip-Equipment Curbs on China Likely Broader Than Expected — Market Talk
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [korea] South Korea shares decline ahead of FOMC; won weakens
-  - [china] China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T14:04:51+00:00",
+      "published_utc": "2026-12-09T14:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
