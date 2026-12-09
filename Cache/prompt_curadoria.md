@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T14:22:55.990032+00:00
+Última coleta: 2026-12-09T14:32:46.862446+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
@@ -18,7 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [korea] The outlook for the US Federal Reserve's interest rate hike in December is favorable... The impact of the dome
-  - [korea] Battery maker LG Energy Solution resumes operations at all factories after cyberattack
+  - [korea] Battery manufacturer LG Energy Solution resumes operations at all factories after cyber attack
   - [japan] Yen Falls Amid Global Central Bank Rate Tightening Risks
   - [china] Europe Readies 'Kill Switch' to Counter Chinese Imports — WSJ
   - [china] EU Proposes Emergency 'Kill Switch' Cutoff to Counter Chinese Imports — WSJ
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T14:22:56+00:00",
+      "published_utc": "2026-12-09T14:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
