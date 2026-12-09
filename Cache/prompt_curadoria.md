@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T05:42:41.679704+00:00
+Última coleta: 2026-12-09T05:52:46.505869+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          910
-  🇨🇳 China          934
+  🇨🇳 China          933
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  846
+  🇰🇷 Coreia do Sul  847
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979
+  - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
   - [china] China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%
   - [japan] Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 3:00 p.m. 
   - [korea] Hanwha Systems, Italy's Leonardo to team up to export laser weapons
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA NOV FOOD PRICES -3.7% Y/Y VS -2.9% Y/Y OCT
   - [china] CHINA NOV CPI -0.2% M/M VS +0.0% M/M OCT
   - [china] CHINA NOV PPI -0.3% M/M VS +0.7% M/M OCT
-  - [korea] (2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
-  - [japan] JGB Yields Fall as Chip Stocks Drop — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T05:42:41+00:00",
+      "published_utc": "2026-12-09T05:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
