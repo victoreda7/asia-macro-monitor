@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-08T23:52:43.230991+00:00",
- "collected_at_utc": "2026-12-08T23:52:43.230991+00:00",
+ "generated_at_utc": "2026-12-09T00:04:51.981122+00:00",
+ "collected_at_utc": "2026-12-09T00:04:51.981122+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 932,
-  "china": 919,
+  "china": 915,
   "taiwan": 311,
-  "korea": 838
+  "korea": 842
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 159.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-08T23:42:22+00:00"
+   "newest": "2026-12-09T00:00:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-08T22:36:19+00:00"
+   "newest": "2026-12-08T23:54:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-08T23:51:19+00:00"
+   "newest": "2026-12-09T00:03:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T20:05:10+00:00"
+   "newest": "2026-12-08T23:04:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T22:44:44+00:00"
+   "newest": "2026-12-08T23:19:08+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-08T23:22:01+00:00"
+   "newest": "2026-12-08T23:57:10+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:49:04+00:00"
+   "newest": "2026-12-08T23:54:35+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -345,11 +345,65 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "South Korea Q3 GDP revised higher as AI chip demand drives export strength",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-q3-gdp-revised-higher-as-ai-chip-demand-drives-export-strength-5075061",
+   "published_utc": "2026-12-09T00:00:17+00:00",
+   "title_original": "South Korea Q3 GDP revised higher as AI chip demand drives export strength",
+   "region": "korea",
+   "topics": [
+    "activity",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "881d356603cdac18"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
+   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0MQ:0-south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/",
+   "published_utc": "2026-12-09T00:00:00+00:00",
+   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "region": "korea",
+   "topics": [
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e5c609f25459c0c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks",
+   "url": "https://www.tradingview.com/news/tradingview:dbf1a9620d015:0-key-facts-samsung-modexus-14-5b-deal-stock-up-dram-hikes-hbm-talks/",
+   "published_utc": "2026-12-09T00:00:00+00:00",
+   "title_original": "Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c5b17e425dd960b5"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J0GS:0-south-korean-won-remains-undervalued-despite-rally-to-a-two-year-high-s-p-economist-says/",
-   "published_utc": "2026-12-08T23:50:00+00:00",
+   "url": "https://www.investing.com/news/economy-news/south-korean-won-remains-undervalued-despite-rally-to-a-twoyear-high-sp-economist-says-5075056",
+   "published_utc": "2026-12-08T23:54:20+00:00",
    "title_original": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
    "region": "korea",
    "topics": [
@@ -357,9 +411,26 @@
    ],
    "lang_original": "en",
    "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4976d0f033674c37"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+   "url": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
+   "published_utc": "2026-12-08T23:48:18+00:00",
+   "title_original": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "8426cd87a6e00b4c"
+   "id": "86d8418f12eacca5"
   },
   {
    "source_id": "tradingview_live",
@@ -462,23 +533,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c07d43831e7ab557"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J1PM:0-samsung-electronics-to-buy-modexus-solutions-for-14-5-billion-in-its-biggest-acquisition/",
-   "published_utc": "2026-12-08T23:15:50+00:00",
-   "title_original": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fa0a2d820baffd4c"
   },
   {
    "source_id": "tradingview_live",
@@ -1148,6 +1202,40 @@
    "id": "2753add11885ed35"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
+   "published_utc": "2026-12-08T12:45:00+00:00",
+   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33162be8edcc7d59"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0ER:0/",
+   "published_utc": "2026-12-08T12:41:42+00:00",
+   "title_original": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8bf71c8bf226c6a7"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "CPI inflation stays above 2% alert threshold for 7th straight month",
@@ -1184,6 +1272,23 @@
    "id": "e5fb81d0d9f46797"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Beincrypto",
+   "title_en": "Goldman warns of reaction to tariffs as China's exports to the US rise 40%",
+   "url": "https://www.tradingview.com/news/beincrypto:71fc615e0bc81:0/",
+   "published_utc": "2026-12-08T11:48:33+00:00",
+   "title_original": "Goldman alerta para reação a tarifas enquanto exportações da China para os EUA sobem 40%",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "63fede804d286b11"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "연합뉴스",
    "title_en": "Governor of the Bank of Korea: “Despite the semiconductor boom, a K-shaped economy is evident...maintenance of austerity measures”",
@@ -1202,8 +1307,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -1217,7 +1322,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -3813,8 +3918,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -3828,7 +3933,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -7349,8 +7454,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -7364,7 +7469,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -51788,111 +51893,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a527aa28d537168f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "Central Bank: The foreign exchange deposit reserve ratio of financial institutions will be increased to 6% starting today",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGQ3QlhIVVdwUFRjY1ZWZ0hsa3FKQWMyekpBaUhEcjNtMklSMThsMk50cC1DSm41U05fQVgybWpQb2YyclI3RVZTZ0YzOXQwZDVlYkVnVF8teVNvSU9WSmJTa3BVOUJ3QmpEMXgtRG9ObnQ0RXVMRVJmNDBZSmRvNmpOelVPd3ZV?oc=5",
-   "published_utc": "2026-11-15T07:44:10+00:00",
-   "title_original": "央行：金融机构外汇存款准备金率今起提高至6%",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c9b5129d7daf5f8b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新湖南",
-   "title_en": "The central bank’s major adjustments are implemented! RMB, new signal",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdk12eHdWa2VJRW05UV9lSFlsZ3llUTV1VnZacG5PaU1ja2F5SWtYVEtzSUE2dWJXX3ZNdnZ3a3Z5NVZxMTdSbWNERXJDMXBlN2lPUFVwNmdFamtxcFpV?oc=5",
-   "published_utc": "2026-11-15T07:14:17+00:00",
-   "title_original": "央行重大调整落地！人民币，新信号",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f1034ede2196ff6"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "After the Huang Renxun scandal, the United States may tighten chip exports. Chinese official media is worried about the impact on cutting-edge computing power | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfd1RVYWV3UW5qRDNjYV90NDRPNUxUX2ZzVnF6S0dzaXNTNW9Ya2pkeEdtYWxSamQ2OERnRVdQajFuMGFGcXowQnF1NmN6MDg3bEg5YkQySEVTM19JQWc?oc=5",
-   "published_utc": "2026-11-15T07:14:00+00:00",
-   "title_original": "黃仁勳風波後美恐緊縮晶片出口中國官媒憂衝擊尖端算力| 兩岸",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "441f44fa662e7b43"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Novelis to sell two China subsidiaries for $265 million",
-   "url": "https://www.investing.com/news/company-news/novelis-to-sell-two-china-subsidiaries-for-265-million-5027690",
-   "published_utc": "2026-11-15T07:09:52+00:00",
-   "title_original": "Novelis to sell two China subsidiaries for $265 million",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f7e7d999a55e883"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hindalco Says Novelis Enters Agreement To Sell China Aluminum Subsidiaries",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46V008:0-hindalco-says-novelis-enters-agreement-to-sell-china-aluminum-subsidiaries/",
-   "published_utc": "2026-11-15T05:43:13+00:00",
-   "title_original": "Hindalco Says Novelis Enters Agreement To Sell China Aluminum Subsidiaries",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "38219a004a31128f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "Novelis Agrees to Sell Two China Subsidiaries for About $265 Million",
-   "url": "https://www.tradingview.com/news/binance_news:4dc49e011094b:0-novelis-agrees-to-sell-two-china-subsidiaries-for-about-265-million/",
-   "published_utc": "2026-11-15T05:35:09+00:00",
-   "title_original": "Novelis Agrees to Sell Two China Subsidiaries for About $265 Million",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ce8a2c9de378581e"
   },
   {
    "source_id": "manual_ia",

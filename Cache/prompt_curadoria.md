@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-08T23:52:43.230991+00:00
+Última coleta: 2026-12-09T00:04:51.981122+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
-  🇨🇳 China          919
+  🇨🇳 China          915
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  838
+  🇰🇷 Coreia do Sul  842
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
+  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
+  - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
+  - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
   - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
   - [korea] Samsung Electronics to Acquire Cooling Systems Maker Modexus Solutions for $14.46 Billion
   - [korea] Samsung Electronics: Affiliate to Buy 100% Stake in U.S. Data Center Cooling Firm Modexus
   - [korea] Samsung Electronics to Acquire Modexus Solutions for KRW19.019T
   - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões, em sua maior aquisição
-  - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [korea] Samsung Electronics vai adquirir a Modexus Solutions por US$ 14,5 bilhões
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion
   - [korea] South Korea Q3 GDP +1.1% q/q, beats earlier estimates
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
   - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
   - [china] China's oil imports in November return to pre-war levels
-  - [china] EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions
-  - [japan] Citi sees USD/JPY intervention likely below 164 level By Investing.com
-  - [china] India allows refiners to use Chinese ships for Gulf oil, gas imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-08T23:52:43+00:00",
+      "published_utc": "2026-12-09T00:04:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
