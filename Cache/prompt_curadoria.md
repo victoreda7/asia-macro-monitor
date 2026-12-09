@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T05:12:49.009054+00:00
+Última coleta: 2026-12-09T05:22:47.329302+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          909
@@ -26,7 +26,6 @@ Total: 3000 manchetes
   - [china] China CPI inflation cools as expected in Nov, PPI growth slows
   - [china] China Consumer Price Index rose 0.6% in November, positive for 14 consecutive months Fuel prices continue to r
   - [korea] President Shin Hyun-song “K-shaped economy”… Maintain austerity measures until inflation is guaranteed to be 2
-  - [china] China’s producer price inflation eases in November amid lower oil prices, soft demand
   - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
   - [china] India lifts curbs on Chinese tankers for Gulf oil imports
   - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
@@ -43,6 +42,7 @@ Total: 3000 manchetes
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [china] China's Export Growth Could Slow to 7.0% Next Year — Market Talk
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
+  - [china] China's producer price inflation eases in November amid lower oil prices, soft demand
   - [korea] South Korea's 4.1% Growth Outlook Is No Illusion, IT Gains to Spread
   - [china] China sees slower growth in factory-gate prices and consumer inflation
   - [china] Yuan volatility bets hit multi-month highs ahead of Fed decision
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T05:12:49+00:00",
+      "published_utc": "2026-12-09T05:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
