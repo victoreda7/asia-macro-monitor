@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T04:22:44.619085+00:00
+Última coleta: 2026-12-09T04:32:51.893255+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          912
-  🇨🇳 China          933
+  🇯🇵 Japão          911
+  🇨🇳 China          934
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  845
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Inflationary Momentum Fades as Domestic Demand Stays Subdued — Update
   - [china] India lifts curbs on Chinese tankers for Gulf oil imports
   - [japan] Japan Govt Has Fiscal Room to Boost Spending for Defense, Growth — Market Talk
+  - [china] EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say
   - [japan] Sumitomo Mitsui Trust Bank to abolish ``5-year rule'' for housing loans
   - [taiwan] Trump's aides sent a letter to the Federal Reserve Board of Governors asking for an interest rate cut, a rare 
   - [china] US House set to consider defense bill with new China chip restrictions
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Nov CPI -0.2% on Month
   - [china] China Nov CPI +0.6% on Year; Market Expected +0.6%
   - [china] Consumer prices in November 2026 increased by 0.6% year-on-year
-  - [china] The central bank launched a 242.5 billion yuan overnight reverse repurchase operation, with a net investment o
-  - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T04:22:44+00:00",
+      "published_utc": "2026-12-09T04:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
