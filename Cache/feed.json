@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-09T01:22:43.172761+00:00",
- "collected_at_utc": "2026-12-09T01:22:43.172761+00:00",
+ "generated_at_utc": "2026-12-09T01:33:11.713211+00:00",
+ "collected_at_utc": "2026-12-09T01:33:11.713211+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 932,
-  "china": 909,
-  "taiwan": 311,
-  "korea": 848
+  "japan": 930,
+  "china": 912,
+  "taiwan": 309,
+  "korea": 849
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 58.6,
  "sources": [
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -43,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T00:34:20+00:00"
+   "newest": "2026-12-09T00:52:59+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-09T01:12:28+00:00"
+   "newest": "2026-12-09T01:24:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T08:39:19+00:00"
+   "newest": "2026-12-08T06:06:45+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +177,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 23,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -211,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T00:07:21+00:00"
+   "newest": "2026-12-09T01:06:21+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +243,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T19:47:10+00:00"
+   "newest": "2026-12-08T19:03:43+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,15 +283,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T01:21:22+00:00"
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-08T20:05:10+00:00"
+   "newest": "2026-12-09T01:32:24+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -310,14 +318,6 @@
    "newest": "2026-12-09T00:11:42+00:00"
   },
   {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-08T23:27:00+00:00"
-  },
-  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
@@ -339,11 +339,116 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T11:48:44+00:00"
+   "newest": "2026-12-08T23:48:32+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_tw_udn": 1,
+  "gn_tw_cna": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062",
+   "url": "https://www.tradingview.com/news/dpa_afx:b406bfd659f8e:0-china-sets-yuan-central-parity-at-6-7081-weds-vs-6-7062/",
+   "published_utc": "2026-12-09T01:31:31+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9ad7fa3faea84991"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Non-Food Prices +1.6% on Year",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009656:0-china-nov-non-food-prices-1-6-on-year/",
+   "published_utc": "2026-12-09T01:31:00+00:00",
+   "title_original": "China Nov Non-Food Prices +1.6% on Year",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "49abe691ac0c1625"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Food Prices -3.7% On Year",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009655:0-china-nov-food-prices-3-7-on-year/",
+   "published_utc": "2026-12-09T01:31:00+00:00",
+   "title_original": "China Nov Food Prices -3.7% On Year",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aa96be0d4cb62e03"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Jan-Nov CPI +0.9% on Year",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009657:0-china-jan-nov-cpi-0-9-on-year/",
+   "published_utc": "2026-12-09T01:31:00+00:00",
+   "title_original": "China Jan-Nov CPI +0.9% on Year",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7e6486a2d11e73a9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov CPI -0.2% on Month",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009654:0-china-nov-cpi-0-2-on-month/",
+   "published_utc": "2026-12-09T01:31:00+00:00",
+   "title_original": "China Nov CPI -0.2% on Month",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7742d68bfe87b81e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov CPI +0.6% on Year; Market Expected +0.6%",
+   "url": "https://www.tradingview.com/news/DJN_DN20261208009648_20261208009648:0-china-nov-cpi-0-6-on-year-market-expected-0-6/",
+   "published_utc": "2026-12-09T01:30:00+00:00",
+   "title_original": "China Nov CPI +0.6% on Year; Market Expected +0.6%",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "97c05237cc572d39"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -623,6 +728,24 @@
    "live_wire": false,
    "manual": false,
    "id": "4976d0f033674c37"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00cEU5WWtWTFV2aU5ZUlFXOTQ4SlpwMmYtNzljRXdWR3NGdm55TWdWMUZyMkc2OThfOW5UTVdPY0dCbnowRUFpLThNTUtLQ3hjMFE?oc=5",
+   "published_utc": "2026-12-08T23:48:32+00:00",
+   "title_original": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b64aa35d730d117a"
   },
   {
    "source_id": "investing_live",
@@ -2883,7 +3006,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Warning against Scams Using the Bank of Japan's Name",
-   "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+   "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
    "published_utc": "2026-12-08T01:00:00+00:00",
    "title_original": "Warning against Scams Using the Bank of Japan's Name",
    "region": "japan",
@@ -2894,7 +3017,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5b530d13999f4990"
+   "id": "1ef64f3dd7ea36ab"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5143,7 +5266,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Consumption Activity Index",
-   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
    "published_utc": "2026-12-07T05:00:00+00:00",
    "title_original": "Consumption Activity Index",
    "region": "japan",
@@ -5154,7 +5277,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "59b2bbbcbbf50853"
+   "id": "d3d9f294ad8ba496"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5675,7 +5798,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
    "region": "japan",
@@ -5686,13 +5809,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ecc0af743ea26243"
+   "id": "ffe5678bcf0bef09"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan's Transactions with the Government (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Bank of Japan's Transactions with the Government (Nov.)",
    "region": "japan",
@@ -5703,13 +5826,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "cb5d5cef445f9fed"
+   "id": "95ebbd4b4b90db14"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Market Operations by the Bank of Japan (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Market Operations by the Bank of Japan (Nov.)",
    "region": "japan",
@@ -5720,7 +5843,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3a96331d55ef0236"
+   "id": "15e8c4fb1cbb8884"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8800,7 +8923,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
    "published_utc": "2026-12-04T07:00:00+00:00",
    "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
    "region": "japan",
@@ -8811,7 +8934,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "bf3cbe24b3fa66ec"
+   "id": "891f3faf115bfb87"
   },
   {
    "source_id": "investing_econ",
@@ -9302,8 +9425,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
-   "published_utc": "2026-12-04T02:24:27+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
+   "published_utc": "2026-12-04T02:23:57+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -9313,7 +9436,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8b5370c00a2c187f"
+   "id": "7a8419ee94643194"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -12747,7 +12870,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
    "published_utc": "2026-12-02T23:50:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances (Projections for Dec.)",
    "region": "japan",
@@ -12758,7 +12881,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ef17abf01ded5d86"
+   "id": "2d6a36a576dae9fd"
   },
   {
    "source_id": "tradingview_live",
@@ -14195,7 +14318,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
    "published_utc": "2026-12-02T08:00:00+00:00",
    "title_original": "Collateral Accepted by the Bank of Japan (End of Nov.)",
    "region": "japan",
@@ -14206,13 +14329,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "0b30c8da39bdaaa3"
+   "id": "3b83ccc879766efb"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
    "published_utc": "2026-12-02T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -14223,7 +14346,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "214026b665cb7bfd"
+   "id": "33d710128507579c"
   },
   {
    "source_id": "mof_jp",
@@ -15398,7 +15521,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 30)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
    "published_utc": "2026-12-02T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 30)",
    "region": "japan",
@@ -15409,7 +15532,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "428f5ecfd7f55152"
+   "id": "ccd57842c7edaed4"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -15518,7 +15641,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
    "published_utc": "2026-12-01T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
    "region": "japan",
@@ -15529,7 +15652,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "6afed31cf727034a"
+   "id": "600f2ebefec78cb0"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -17239,7 +17362,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bond Market Survey (November 2026)",
-   "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+   "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
    "published_utc": "2026-12-01T07:00:00+00:00",
    "title_original": "Bond Market Survey (November 2026)",
    "region": "japan",
@@ -17250,7 +17373,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "34084cf2cb73b5e2"
+   "id": "c7e460937de937e8"
   },
   {
    "source_id": "tradingview_live",
@@ -17756,7 +17879,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
    "published_utc": "2026-12-01T04:00:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
    "region": "japan",
@@ -17768,7 +17891,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2bdb65a28ef032cb"
+   "id": "c53a171db52e861e"
   },
   {
    "source_id": "investing_live",
@@ -25628,7 +25751,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+   "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
    "published_utc": "2026-11-27T05:00:00+00:00",
    "title_original": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
    "region": "japan",
@@ -25640,7 +25763,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "411b2010d021c418"
+   "id": "5066ceb34605b10f"
   },
   {
    "source_id": "gn_kr_bok",
@@ -32096,7 +32219,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-11-25T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -32107,7 +32230,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "549870a4319d8a4a"
+   "id": "9774b75f82219d2f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -32670,7 +32793,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 20)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
    "published_utc": "2026-11-25T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 20)",
    "region": "japan",
@@ -32681,7 +32804,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "be444052708be6fb"
+   "id": "b60553de54255b1d"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -32845,7 +32968,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
    "region": "japan",
@@ -32856,13 +32979,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "b4f8915b3b052508"
+   "id": "7938c77a2dbbd364"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Oct.)",
    "region": "japan",
@@ -32873,7 +32996,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "64a6caaf258be850"
+   "id": "7a678b389c279217"
   },
   {
    "source_id": "gn_kr_bok",
@@ -43112,7 +43235,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Developments in Real Exports and Real Imports",
-   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
    "published_utc": "2026-11-19T07:00:00+00:00",
    "title_original": "Developments in Real Exports and Real Imports",
    "region": "japan",
@@ -43123,7 +43246,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "660ca9ffa7c57e97"
+   "id": "ef504da8e8250954"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -49817,7 +49940,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
-   "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+   "url": "https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
    "published_utc": "2026-11-16T08:00:00+00:00",
    "title_original": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
    "region": "japan",
@@ -49828,13 +49951,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "be0c8fcd9beaaa1d"
+   "id": "f94245510b4dba95"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-11-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Oct.)",
    "region": "japan",
@@ -49846,7 +49969,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7ddd02cc4a182e90"
+   "id": "833565277eabd29f"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51776,125 +51899,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1ddb9dc052240bc2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Nvidia defends employee in Taiwan AI chip smuggling case",
-   "url": "https://www.tradingview.com/news/seekingalpha:375ce7e88094b:0-nvidia-defends-employee-in-taiwan-ai-chip-smuggling-case/",
-   "published_utc": "2026-11-15T16:53:19+00:00",
-   "title_original": "Nvidia defends employee in Taiwan AI chip smuggling case",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8de7059b904739bd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "网易新闻客户端",
-   "title_en": "A-shares: Effective today, the central bank raises the foreign exchange deposit reserve ratio! Tomorrow may bring new changes",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGdiWXFlTW9KWEdGa2M2dlFacHoyVndvdEFzMFZDc2xIWWlRMG9SVG5pOWFEbWQtLXlsYkd4MnM5UkxUMzBZbHFQQzFQY1A0TWE3ZV9GaHJkb3Y2VXI2c25TQTh4d21HREVWUWtzMEt3aDZoMGFBUWdIbm9YS1ExYXB3?oc=5",
-   "published_utc": "2026-11-15T16:00:00+00:00",
-   "title_original": "A股：今日生效，央行上调外汇存款准备金率！明日或将迎来新转变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "67e98759264979b6"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Nvidia Sought Taipei’s Help Over Employee’s Chip Smuggling Case",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGtpVzRBYjlOTE9OUVd4eWdPWnp4UENBT29YZi1VUFNETjVuRWdmS1ByTlBQWFozVlZBdEtqU1NVaTNJQ2VEVDJCZTdpbXFXXzRvekNqT1lWazBHYUtGVk9DdVJtWDc1UERkRFN5NVFwOS1LdG9VNDUtMl9IXzV2NzIweDdneGoxRmhkdlVTdE1maDFBZ2Z6Z0paR3NoNXhKWEJHSjN6VDlYZmotZEZrVkFvR20?oc=5",
-   "published_utc": "2026-11-15T14:48:57+00:00",
-   "title_original": "Nvidia Sought Taipei’s Help Over Employee’s Chip Smuggling Case",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5db5613593577e3d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪新闻_手机新浪网",
-   "title_en": "Increased from 4% to 6%! The central bank’s major adjustment is happening today",
-   "url": "https://news.google.com/rss/articles/CBMioAxBVV95cUxOU2s4cUhlak1UOUZqakN5bnVwR1Z2NHlncmFBR0dGeXBwV3RyZE1Rc2xqQVBtMXpvSTdUOUF1Skp5dGxpaXZpcFVGaWlHZlZVRE5wbHUwX0l2Q3gyak5NcE1kWmpaV2lSSmdXeHc0dmhHZmxLa2xDWkxhQTVfZ1N1ZVd3dEpkeFFjUktOOUFTLXowUmlZZ1U1MFp2SHd3SC1Cb0w5dkppTjRXalRjVlk5WjhRSFVZUU1VNkRVZW0zbXhJWU1EaE50QTJaOWZhREpIdGhMN25nRXlvdkpuelg0ZldzY3NmX0k5dmtnNnVEWC10VlJ5TmxjQTIwWDdvSGxxWE8tTU1yTkpKQ0E3cW81T0YydUhSTThuaFM3c1cta2NSSHBaUV9wSF9TbHZMRDN5UlJoYWNxMVFqWUdGV0xRTWgwdE5UaUsxNkY5RXpvcEFnb1ZXQ1pVamJsbTQ0R3dJdEVlTTgtcXREVjdWRUhlOFVFdWxId011cV9LM2R1OTR6aU9mSFhrd1JXMVZDazRJcWFiSnE2U1hGWjg0TGhyWElhc2xWdFpEOHY2MERJczNQT0NvMm1keWtjbVB1VHY0R1FLbjFWRWhHUkFTT0V3MGt1aS1TVW5weDdER1JYdXJFXzlhY0JsMFdkb19ubFdfcmxneVNvNWhJUUxqLWJtTjE5Q1FWRFBDSVlTMW9GM1lCMjZTMl9iSEVQZERkT3doUzJubENGam52ZF81RVB4YmxrSnY0b2NLSzlGZURXRGhNLVkyQ1ZCaC1mSldfVEZ6YV9GRnhWUXhTNkhkXzNxb2JnVVFwN253QkppMjljOERUZG40OVdUSWNsSVB0UTlmUVk4a3Y0ckQ2MU5RN0RzRURwbXRpbURuOGJ6RmdYLWNIUExETzhXcUdFczRDTm56eFh5V0xQSVRYbzdjSmhXLUpUb1Q3dTZUR2ZsUGVxWk9SSG5DNVFSZzB3QmhMRDdKV1lIQURPWGpsTWg3RHQwOGE5MEFvUFM5Rk5xS0R0S3dpNUd1NFZKOFJfdGlPMUNuTEVpMm5jQk1qZVBHdlF4QW1QcUU5cTFKNk5fdWJ2ZE1sNlpoR1VmVlhxTi1KTW0xb2xoNUpKcERaNXJfWi1RMFdPcy10RkxBaUQ4RXpqc1dRbnR2bm5wVlJKNmt5dkNqcmFtc3RGXzVkUHlsUEpvS3pJWm1yUDJlTDg5MVlleHNxUC1Lb3FFNENwcGpEX3l1bGEyZVFNbzUxakZTdFo3M1BKMjYyekpuZHl4c1VDYnJJOVNuRk5lblNZMnNGRUpCQ3FwNTItMWs4cmt1RzIxR3lqN2h0TVhzWDdUZUI3YVpPdjJsaEVxdHNKODBYM2EzSTBuVmg5X2NkcEV0bWRqWGRYeldGeWMwTTJUbi16ZWFxeFNfNEdVWHR5cF9QR0RfeGdTRV9JZWN0ejRwcGVzc2tvaktueTBoWUxNZE85bzlZemtkeFFCQ2FQLUZ2TWV3VnJ3OE9UUW1PT0l0dGpxVW85czNtR05LS2IyNVRRcnVYbXhGVWYybVJnb05sMm00cEpOdzhwallRSXd4QjJzYmFNWHdWUmVyOGZ3S1lrQ2VNQVJTTjNxblBNMVBBdk5QSW1MSkktRVB6Q0V6bnZSTlRzSTA2Y2NadktYekNjbDlnZEh3UEU5cUd4X01iTTFKUUpaLWZxanBlaU5TbWNRZUdEZEpVOEt6TThNUDhuVVlvSDJHVU5wWWtQR3ZWQzZZLXJKWVRmNEZybFVsUzBLVnVmbWg3d3hWcHlIbU96WFJtODF4eDFpU0VpOHgwcWRRUWZlcmVDVkdjaERHa1hkQzJ4azNjX0t0X2J1WWloN0ZMcTY5WGREajRkbUh6bFl4QXdFOHhuLXBqbjZmNUM1Rm9VcFR6dDA0N0JWVUZvbHhzbmFZM0VETVF1dXo1SUhPclJwUko2YkhCWXhEM0xRaXFDTHZXRldoZjFTTXI0UE9zTjFiOG94ZmVjZ2RSajhyQ3NpRktIWTN4b3RvbmhoOVZBb1YtSFFTSWVhdDJ4dEptUUpMSGdUREdiTzMtZzEyWTBwU01mUW1IdWxJR2VlOQ?oc=5",
-   "published_utc": "2026-11-15T14:15:09+00:00",
-   "title_original": "从4%提高至6%！央行重大调整，就在今日",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f9fcc298b72ba7fa"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Nvidia Partner Megaspeed Breaks Silence on Alice Huang, Launches Probe Into China Chip Supply Links",
-   "url": "https://www.tradingview.com/news/benzinga:e6dbca0e8094b:0-nvidia-partner-megaspeed-breaks-silence-on-alice-huang-launches-probe-into-china-chip-supply-links/",
-   "published_utc": "2026-11-15T12:07:27+00:00",
-   "title_original": "Nvidia Partner Megaspeed Breaks Silence on Alice Huang, Launches Probe Into China Chip Supply Links",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "07b86b2f1b12ea18"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "[Breaking news] Ehime prefecture gubernatorial election exit poll results",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261115de76102",
-   "published_utc": "2026-11-15T12:05:00+00:00",
-   "title_original": "【速報】愛媛県知事選挙 出口調査の結果は",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2d5f9753cae9837b"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Matsuyama mayoral election vote counting and exit poll election information is here [Breaking news]",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261115de76096",
-   "published_utc": "2026-11-15T11:54:00+00:00",
-   "title_original": "松山市長選挙 開票や出口調査 当選情報はこちらで【速報】",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "83a1fc061c342916"
   },
   {
    "source_id": "manual_ia",

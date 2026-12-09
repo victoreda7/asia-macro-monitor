@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T01:22:43.172761+00:00
+Última coleta: 2026-12-09T01:33:11.713211+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          932
-  🇨🇳 China          909
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  848
+  🇯🇵 Japão          930
+  🇨🇳 China          912
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  849
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7062
+  - [china] China Nov Non-Food Prices +1.6% on Year
+  - [china] China Nov Food Prices -3.7% On Year
+  - [china] China Jan-Nov CPI +0.9% on Year
+  - [china] China Nov CPI -0.2% on Month
+  - [china] China Nov CPI +0.6% on Year; Market Expected +0.6%
   - [japan] Japan MOF To Auction Y1.7T Of TD-Bills Dec 16
   - [korea] Korea's Q3 growth revised up to 1.1% on chip exports
   - [korea] ADB raises 2026 growth forecast for S. Korea to 3.8%
@@ -33,6 +39,7 @@ Total: 3000 manchetes
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
   - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
+  - [korea] Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
   - [korea] South Korea's Real GDP Grew 1.1% Quarter on Quarter in Q3
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [china] Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus
   - [china] Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus
   - [china] DOJ indicts Chinese executive who helped divert Nvidia chips to China
-  - [china] Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources 
-  - [japan] Funding sources for defense costs: A plan to look ahead without increasing taxes for the time being, governmen
-  - [japan] Ruling party seeks vote on consumption tax reduction bill on the 11th, intensifying battle over end of session
-  - [china] Nvidia Faces Fresh Scrutiny As U.S. Charges Three In Alleged China Chip Diversion Scheme
-  - [japan] <The end of the Reiwa rice turmoil> The reason why a major rice wholesaler turned from its highest profits to 
-  - [china] China’s Inflation Likely Eased in November, Caixin Survey Shows
-  - [china] The US Department of Justice indicts the CEO and owner of a Chinese company on suspicion of violating export c
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T01:22:43+00:00",
+      "published_utc": "2026-12-09T01:33:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
