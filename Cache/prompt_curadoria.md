@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T00:32:52.749421+00:00
+Última coleta: 2026-12-09T00:42:44.070517+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          932
@@ -17,10 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision
   - [korea] Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister
+  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
+  - [japan] Japan manufacturers’ confidence eases from five-year high in December: Reuters poll
   - [korea] South Korea calls Trump's chip policy 'contradictory'
   - [korea] (LEAD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
-  - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [japan] [October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highes
   - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme
   - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
   - [china] US accuses three people of smuggling Nvidia chips to China
-  - [china] US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China
-  - [korea] Samsung, Panasonic expand AI server supply chains in Southeast Asia
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T00:32:52+00:00",
+      "published_utc": "2026-12-09T00:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

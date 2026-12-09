@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-09T00:32:52.749421+00:00",
- "collected_at_utc": "2026-12-09T00:32:52.749421+00:00",
+ "generated_at_utc": "2026-12-09T00:42:44.070517+00:00",
+ "collected_at_utc": "2026-12-09T00:42:44.070517+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 846
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 30.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-09T00:23:36+00:00"
+   "newest": "2026-12-09T00:35:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T00:00:21+00:00"
+   "newest": "2026-12-09T00:30:28+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T00:31:30+00:00"
+   "newest": "2026-12-09T00:34:17+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 21,
    "error": "",
    "newest": "2026-12-05T04:43:50+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T00:26:00+00:00"
+   "newest": "2026-12-09T00:37:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T20:05:10+00:00"
+   "newest": "2026-12-08T23:04:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-09T09:00:00+09:00"
+   "newest": "2026-12-09T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -347,6 +347,23 @@
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
+   "title_en": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision",
+   "url": "https://www.koreaherald.com/article/10963480",
+   "published_utc": "2026-12-09T00:34:17+00:00",
+   "title_original": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "237fe7b5612e1773"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
    "title_en": "Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister",
    "url": "https://www.koreaherald.com/article/10963468",
    "published_utc": "2026-12-09T00:31:30+00:00",
@@ -360,6 +377,41 @@
    "live_wire": false,
    "manual": false,
    "id": "686e75fee062458d"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "url": "https://www.investing.com/news/stock-market-news/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms-5075074",
+   "published_utc": "2026-12-09T00:30:54+00:00",
+   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "region": "korea",
+   "topics": [
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "646b211b536d8b8a"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan manufacturers’ confidence eases from five-year high in December: Reuters poll",
+   "url": "https://www.investing.com/news/economy-news/japan-manufacturers-confidence-eases-from-fiveyear-high-in-december-reuters-poll-5075093",
+   "published_utc": "2026-12-09T00:19:09+00:00",
+   "title_original": "Japan manufacturers’ confidence eases from five-year high in December: Reuters poll",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2feeb37a69e03903"
   },
   {
    "source_id": "nikkei_asia",
@@ -395,24 +447,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c2c569ba6a8a540"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "url": "https://www.investing.com/news/stock-market-news/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms-5075074",
-   "published_utc": "2026-12-09T00:06:23+00:00",
-   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "region": "korea",
-   "topics": [
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "646b211b536d8b8a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1412,8 +1446,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -1427,7 +1461,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4040,8 +4074,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -4055,7 +4089,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -7576,8 +7610,8 @@
    "id": "d5cc7e58ee7ebfcb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill: Ruling party ``passes through repeated deliberations'' Opposition party ``pursues responsibility for appointment''",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
    "published_utc": "2026-12-04T20:01:00+00:00",
@@ -7591,7 +7625,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb1a303e48b70dd4"
+   "id": "1c797e560ac72df4"
   },
   {
    "source_id": "investing_live",
@@ -9613,6 +9647,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5e45a72c0f70b7ac"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "The central bank will carry out an 800 billion yuan buyout reverse repurchase operation; spot gold rose more than 2% during the day | Financial Morning Participation",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpWVplOUstUy1rSGVfOHM2RFFQM0NwdTZ1S3Z1TnVMTjRRdmtOR1FkendHbnJsMmpObGNlQzlRdGpnTEVoVDh4SmsxSWU?oc=5",
+   "published_utc": "2026-12-03T23:00:13+00:00",
+   "title_original": "央行将开展8000亿元买断式逆回购操作；现货黄金日内涨超2% | 金融早参",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d97a7bb23a7a1888"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51842,57 +51894,6 @@
    "live_wire": false,
    "manual": false,
    "id": "17bb7051b50d6e0d"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Ehime Prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news]",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261115de76094",
-   "published_utc": "2026-11-15T10:00:10+00:00",
-   "title_original": "愛媛県知事選挙 開票や出口調査 当選情報はこちらで【速報】",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d06bb8c30976091"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "China’s auto export boom lifts Hyundai Glovis to record profit",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KUkdQYkZCSGRiV0UweE00VmJkekh5TU9fUFpORExtelFsZmxLZzNaUVJvWm5lSnNPNENHcWl4OGpGNzY0QTZiWVpnTUxPVlljWVg1UHExYVkzQVBsQXYwdlhSUVYyZmFIcTVR?oc=5",
-   "published_utc": "2026-11-15T09:53:00+00:00",
-   "title_original": "China’s auto export boom lifts Hyundai Glovis to record profit",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "36131fe5e9e5d439"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "더스쿠프",
-   "title_en": "Raise interest rates? how much? The Bank of Korea’s complicated calculation method for ‘household loans of 1,200 trillion won’ [Weekend Q&A]",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlWHI0WWZMNkdiQnAyd0xubzNpenA0UTRpRHpNMUVZdVhkTFpJSUFOODhoNHFZMmI0UTM4SC1JMHRSbzlnUldYd1Nya0tpRlhJOFoxR3NpazU5SkJkY2d3QkMxamxlZTh1R05XdGJR?oc=5",
-   "published_utc": "2026-11-15T08:25:08+00:00",
-   "title_original": "금리 올려? 얼마나? ‘가계대출 1200조’ 앞 복잡해진 한은 셈법 [주말 Q&A]",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "938a804a94076a2e"
   },
   {
    "source_id": "manual_ia",
