@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T06:23:03.404450+00:00
+Última coleta: 2026-12-09T06:32:44.300336+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          909
   🇨🇳 China          930
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  850
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [korea] Strong exports and investment drove South Korea's third-quarter economy to grow by 1.1% better than expected |
   - [japan] Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens
   - [korea] NH Nonghyup Bank increases term deposit interest rate by 0.1%p... Deposit interest rate hike competition heats
   - [korea] S. Korea's Q3 real GDP growth revised up to 1.1 pct quarter-on-quarter
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
   - [china] China's Export Growth Could Slow to 7.0% Next Year — Market Talk
   - [china] China's prices rose 0.6% in November, 14 consecutive months of positive growth, but growth rate slowed (Kyodo 
-  - [china] China's producer price inflation eases in November amid lower oil prices, soft demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T06:23:03+00:00",
+      "published_utc": "2026-12-09T06:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
