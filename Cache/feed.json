@@ -1,25 +1,25 @@
 {
- "generated_at_utc": "2026-12-09T23:42:45.564602+00:00",
- "collected_at_utc": "2026-12-09T23:42:45.564602+00:00",
+ "generated_at_utc": "2026-12-09T23:52:52.886526+00:00",
+ "collected_at_utc": "2026-12-09T23:52:52.886526+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 917,
-  "china": 916,
+  "japan": 918,
+  "china": 915,
   "taiwan": 310,
   "korea": 857
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 38.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 44,
+   "count": 45,
    "error": "",
-   "newest": "2026-12-09T13:00:00+09:00"
+   "newest": "2026-12-10T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-09T23:31:12+00:00"
+   "newest": "2026-12-09T23:48:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T12:30:00+09:00"
+   "newest": "2026-12-10T08:50:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T23:41:00+00:00"
+   "newest": "2026-12-09T23:51:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:29:00+00:00"
+   "newest": "2026-12-09T23:39:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T16:47:00+00:00"
+   "newest": "2026-12-09T23:09:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:48:36+00:00"
+   "newest": "2026-12-09T23:45:16+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010151:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
+   "published_utc": "2026-12-09T23:51:00+00:00",
+   "title_original": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "74c4d29cb8f1a387"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+   "published_utc": "2026-12-09T23:50:00+00:00",
+   "title_original": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4dd1bb53a4b0f5b"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Corporate Goods Price Index (Nov.)",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+   "published_utc": "2026-12-09T23:50:00+00:00",
+   "title_original": "Corporate Goods Price Index (Nov.)",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5ec7034e957d030d"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -1465,23 +1516,6 @@
    "id": "6f799d504405b103"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Beijing Capital Development Plans Bond Issuance",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0N6:0-beijing-capital-development-plans-bond-issuance/",
-   "published_utc": "2026-12-09T09:26:13+00:00",
-   "title_original": "Beijing Capital Development Plans Bond Issuance",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a2ee61370128aedd"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "파이낸셜뉴스",
    "title_en": "Citi predicts the Bank of Korea's base interest rate to be 3.50% next year... “Maintain until the end of the year”",
@@ -1740,23 +1774,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3c3a457d7e746e89"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan govt. mulls defense funding without tax hike for now",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
-   "published_utc": "2026-12-09T06:23:57+00:00",
-   "title_original": "Japan govt. mulls defense funding without tax hike for now",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e09ea124963fa204"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -2117,6 +2134,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27e6cba8ee2789fe"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan govt. mulls defense funding without tax hike for now",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
+   "published_utc": "2026-12-09T04:23:57+00:00",
+   "title_original": "Japan govt. mulls defense funding without tax hike for now",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e09ea124963fa204"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -15212,23 +15246,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f37e1d695a662d92"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
-   "published_utc": "2026-12-02T23:50:00+00:00",
-   "title_original": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4dd1bb53a4b0f5b"
   },
   {
    "source_id": "boj_whatsnew",
@@ -51883,24 +51900,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5fc0f3bf73594858"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Dollar at 19-month peaks as Japan GDP contraction pins yen in intervention zone",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-19mth-high-yen-steady-after-weak-gdp-5028358",
-   "published_utc": "2026-11-16T10:41:15+00:00",
-   "title_original": "Dollar at 19-month peaks as Japan GDP contraction pins yen in intervention zone",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "13904e8bc86f0e98"
   },
   {
    "source_id": "manual_ia",

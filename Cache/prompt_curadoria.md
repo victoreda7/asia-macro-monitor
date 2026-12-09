@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T23:42:45.564602+00:00
+Última coleta: 2026-12-09T23:52:52.886526+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          916
+  🇯🇵 Japão          918
+  🇨🇳 China          915
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  857
 
 ## O que já está no feed (não repita)
 
+  - [japan] Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk
+  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
+  - [japan] Corporate Goods Price Index (Nov.)
   - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
   - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] US keeps defense spending pressure on Japan, eyeing China's rise
   - [japan] Yen Weakens as Fed Decision Looms, Raising Intervention Risk
   - [china] US STATE DEPT'S RUBIO Q&A: TO KNOW A LOT MORE SOON ABOUT NVIDIA CHIP LEAKAGE TO CHINA; INVESTIGATIONS UNDER WA
-  - [china] US STATE DEPT'S RUBIO Q&A: NEED TO ENFORCE EXPORT CONTROL LAWS SO CHINA CAN'T 'UNFAIRLY' PULL AHEAD IN ARTIFIC
-  - [korea] Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries
-  - [korea] RBC Capital maintains SK hynix at Outperform, keeps price target at $200
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T23:42:45+00:00",
+      "published_utc": "2026-12-09T23:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
