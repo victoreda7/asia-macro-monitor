@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T03:13:04.287887+00:00
+Última coleta: 2026-12-09T03:22:43.402834+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
-  🇨🇳 China          924
+  🇨🇳 China          925
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  849
+  🇰🇷 Coreia do Sul  848
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)
   - [japan] Adjustments to defense industry investment “support using FILP”
   - [china] China November consumer price index falls 1% for 5th consecutive month
   - [japan] Stock prices fall, sell orders mainly related to semiconductors
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Govt. seeks to maintain balance in trade ties with US amid uncertainties: finance minister
   - [japan] Japan manufacturers’ confidence eases from five-year high in December: Reuters poll
   - [korea] South Korea calls Trump's chip policy 'contradictory'
-  - [korea] (LEAD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T03:13:04+00:00",
+      "published_utc": "2026-12-09T03:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

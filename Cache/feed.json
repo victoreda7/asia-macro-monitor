@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T03:13:04.287887+00:00",
- "collected_at_utc": "2026-12-09T03:13:04.287887+00:00",
+ "generated_at_utc": "2026-12-09T03:22:43.402834+00:00",
+ "collected_at_utc": "2026-12-09T03:22:43.402834+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 918,
-  "china": 924,
+  "china": 925,
   "taiwan": 309,
-  "korea": 849
+  "korea": 848
  },
- "elapsed_s": 50.5,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:50:35+00:00"
+   "newest": "2026-12-09T01:49:33+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 166,
    "error": "",
-   "newest": "2026-12-09T02:55:45+00:00"
+   "newest": "2026-12-09T03:14:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T02:48:40+00:00"
+   "newest": "2026-12-09T03:12:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-09T12:10:35+09:00"
+   "newest": "2026-12-09T12:15:54+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-08T01:25:09+00:00"
+   "newest": "2026-12-09T01:21:22+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T03:05:00+00:00"
+   "newest": "2026-12-09T03:16:13+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T03:06:28+00:00"
+   "newest": "2026-12-09T03:17:00+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T03:00:00+00:00"
+   "newest": "2026-12-09T03:14:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hZE9PdHlGVUZubmlRS1haVFRjNklxOE45cUV0UEF5c0g1T3VJSnAwOXlZN01zU0xFVmJDSEhKUmUtUkUxaGhqdk5KcHBrLS14ZlRNQW9mcXdNQ0xaT3hreFlodVROUkN3RlBFNXdmeF8xMk1lbEU2Ty1uYnliM1E?oc=5",
+   "published_utc": "2026-12-09T03:16:13+00:00",
+   "title_original": "11月の中国消費者物価、0．6％上昇 通年でプラス転換も（時事通信）",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a591e8de870014f9"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -366,7 +383,7 @@
    "source_name": "NHK 経済",
    "title_en": "China November consumer price index falls 1% for 5th consecutive month",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88834",
-   "published_utc": "2026-12-09T03:06:01+00:00",
+   "published_utc": "2026-12-09T03:06:00+00:00",
    "title_original": "中国 11月消費者物価指数 5か月連続で1%下回る",
    "region": "china",
    "topics": [
@@ -2983,6 +3000,23 @@
    "id": "ba15bb17d03edd73"
   },
   {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
+   "published_utc": "2026-12-08T03:33:20+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a60a7346957ac258"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
@@ -3049,23 +3083,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:14:05+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
   },
   {
    "source_id": "nhk_economy",
@@ -9821,8 +9838,8 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "US$1 tln export milestone",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUjNROFNWMWRyQW41djNBZE9UVUt6YnBVT1B5LXc0RVRLY3BSVU1hTm9WbmZKVzgyT0lkZWhJNnVMZ0U0SWdwQ3lpNXhzejVwejBycjYxRlRhZw?oc=5",
-   "published_utc": "2026-12-04T02:23:57+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SbDlqMkdDNVZHc2diNmkza3FtMkhmTktfMWNUWWhOODVTN3F5Tlo1NGdfVjJZNkhJZTMyNTdjek80RERrLWxGWWVPYWU5RktZczJ0OEpxVUhYd3MwVFp1NnoyblRmQXk2cW5EV1RLMjVId3prNUhr?oc=5",
+   "published_utc": "2026-12-04T02:24:27+00:00",
    "title_original": "US$1 tln export milestone",
    "region": "korea",
    "topics": [
@@ -9832,7 +9849,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a8419ee94643194"
+   "id": "8b5370c00a2c187f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51884,23 +51901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1383ee212adee912"
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "source_name": "The Korea Herald",
-   "title_en": "Korea makes world-class memory chips. Can its suppliers catch up?",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmcU9NTjgyUVdVNW1jS002WGJlYXB1X3UySzBseTlhRDRQbGs3c2ZpVmVXdGgzYUJIczFzODdIbUlJN0pTTlI5dVhMdVd5OUxzbHlwMm85SQ?oc=5",
-   "published_utc": "2026-11-16T00:02:48+00:00",
-   "title_original": "Korea makes world-class memory chips. Can its suppliers catch up?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "222231026a2faaa7"
   },
   {
    "source_id": "manual_ia",
