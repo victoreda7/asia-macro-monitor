@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T00:04:51.981122+00:00
+Última coleta: 2026-12-09T00:12:43.998356+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          932
-  🇨🇳 China          915
+  🇯🇵 Japão          933
+  🇨🇳 China          912
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  842
+  🇰🇷 Coreia do Sul  844
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea calls Trump's chip policy 'contradictory'
+  - [japan] [October Retail Prices] A plate of curry and rice eaten out in 81 cities is 1,218 yen in Kagoshima, the highes
   - [korea] South Korea Q3 GDP revised higher as AI chip demand drives export strength
   - [korea] South Korean trade minister says US chip investment decisions should be left to firms
   - [korea] Key facts: Samsung-Modexus $14.5B deal; stock up, DRAM hikes, HBM talks
+  - [japan] November money stock M2 +1.5% year-on-year = Bank of Japan (Reuters)
   - [korea] South Korean won remains undervalued despite rally to a two-year high, S&P economist says
   - [korea] Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition
   - [japan] Nikkei May Fall Amid Caution Ahead of Fed Rate Decision — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US DOJ UNSEALS INDICTMENTS OF THREE 'FUGITIVES,' ONE A USA CITIZEN, ACCUSED OF DIVERTING MEGASPEED SERVERS W/T
   - [china] DOJ accuses Megaspeed associate of diverting Nvidia AI chips to China - AP
   - [china] DOJ indicts Chinese exec over Nvidia chip smuggling to China - AP
-  - [china] Takeaways from Nvidia lawyer’s testimony on China chip sales
-  - [china] India allows refiners to use China, Hong Kong vessels to import oil, gas
-  - [china] China's oil imports in November return to pre-war levels
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T00:04:52+00:00",
+      "published_utc": "2026-12-09T00:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
