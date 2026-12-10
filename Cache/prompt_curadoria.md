@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T12:03:29.366282+00:00
+Última coleta: 2026-12-10T12:12:48.346636+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
   🇨🇳 China          900
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  873
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
+  - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
   - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
@@ -30,6 +31,7 @@ Total: 3000 manchetes
   - [china] China Plans to Improve Policies Supporting Housing Demand
   - [china] China Pledges to Stabilize Real Estate Market
   - [china] Chinese leaders pledge to maintain proper levels of fiscal deficit and spending in agenda-setting meeting
+  - [taiwan] GIGABYTE clarifies that it has not been notified by Huida that it is subject to export control review | Sankei
   - [taiwan] Huida Export Control Review Gigabyte: Not Notified as Target of Investigation | Sankei
   - [china] Chinese executive charged in US Nvidia chip case says company operating normally
   - [china] China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment
@@ -52,11 +54,9 @@ Total: 3000 manchetes
   - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
   - [japan] Prime Minister Takaichi held a press conference regarding the detention of Japanese nationals in Russia.
+  - [korea] They say the interest rate hike is coming to an end... The unstable premise of corporate bond market optimism
   - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters
-  - [taiwan] Cactus and chips is TSMC's Arizona special dish
-  - [korea] “Samsung Electronics and SK hynix Have 363 Trillion Won in Surplus Cash... Incentives Needed to Boost Dividend
-  - [korea] Korea-U.S. Rate Gap Widens to 1 Percentage Point Again ... BOK Weighs Further Tightening Amid Weak Consumption
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T12:03:29+00:00",
+      "published_utc": "2026-12-10T12:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
