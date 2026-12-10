@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T12:22:45.288179+00:00
+Última coleta: 2026-12-10T12:32:52.644540+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          899
+  🇯🇵 Japão          922
+  🇨🇳 China          900
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  875
+  🇰🇷 Coreia do Sul  873
 
 ## O que já está no feed (não repita)
 
+  - [china] China says domestic demand, employment are top 2027 priorities
+  - [japan] Yomiuri: Japan to Raise Security Spending to 3% of GDP by Fiscal 2031
   - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
   - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
-  - [japan] Prime Minister Takaichi held a press conference regarding the detention of Japanese nationals in Russia.
-  - [korea] They say the interest rate hike is coming to an end... The unstable premise of corporate bond market optimism
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T12:22:45+00:00",
+      "published_utc": "2026-12-10T12:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
