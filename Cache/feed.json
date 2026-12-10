@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T02:52:42.230058+00:00",
- "collected_at_utc": "2026-12-10T02:52:42.230058+00:00",
+ "generated_at_utc": "2026-12-10T03:03:00.172463+00:00",
+ "collected_at_utc": "2026-12-10T03:03:00.172463+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 915,
-  "china": 906,
+  "japan": 917,
+  "china": 907,
   "taiwan": 306,
-  "korea": 873
+  "korea": 870
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 46.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:44:00+00:00"
+   "newest": "2026-12-10T02:52:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T02:36:38+00:00"
+   "newest": "2026-12-10T02:46:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:47:49+00:00"
+   "newest": "2026-12-09T20:34:52+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T02:50:17+00:00"
+   "newest": "2026-12-10T03:02:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:02:02+00:00"
+   "newest": "2026-12-10T01:32:19+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-10T00:56:25+00:00"
+   "newest": "2026-12-10T02:55:31+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,59 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010609:0-chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-wsj/",
+   "published_utc": "2026-12-10T03:00:00+00:00",
+   "title_original": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8d6eb286300f9cc7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010603:0-boj-likely-to-avoid-raising-rates-to-counter-short-term-yen-swings-market-talk/",
+   "published_utc": "2026-12-10T02:59:00+00:00",
+   "title_original": "BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cfc8ffafb9d673be"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47L04X:0-dollar-firms-after-fed-s-hawkish-hike-weak-yen-spurs-trader-caution/",
+   "published_utc": "2026-12-10T02:57:58+00:00",
+   "title_original": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "59b035c1bb90ae7b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1315,23 +1368,6 @@
    "id": "1a03df490bf2794a"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
-   "published_utc": "2026-12-09T22:47:49+00:00",
-   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6579a3f21386d63"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "Japan Producer Price Data Due On Thursday",
@@ -1608,6 +1644,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ccb4015c655f7aa0"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
+   "published_utc": "2026-12-09T20:34:52+00:00",
+   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6579a3f21386d63"
   },
   {
    "source_id": "nikkei_asia",
@@ -3089,6 +3142,23 @@
    "id": "18988fe7aa10cd5d"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan govt. mulls defense funding without tax hike for now",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
+   "published_utc": "2026-12-09T03:23:57+00:00",
+   "title_original": "Japan govt. mulls defense funding without tax hike for now",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e09ea124963fa204"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)",
@@ -3366,23 +3436,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4b567ae2eb238fdd"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan govt. mulls defense funding without tax hike for now",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
-   "published_utc": "2026-12-09T01:23:57+00:00",
-   "title_original": "Japan govt. mulls defense funding without tax hike for now",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e09ea124963fa204"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51855,57 +51908,6 @@
    "live_wire": false,
    "manual": false,
    "id": "51a1eeebaf41b69a"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix extend losses amid U.S. tech rout",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2SmpNdmxxUnhGcUNiZzh6ZUx1LXl1TEVvdGIzbC1tZkRsSWxLcjQwVHBBT29jdHZRUExOUXRMVV9mMldqNDRkSGRpWkZ0ZlNFZ1hwUEwzVQ?oc=5",
-   "published_utc": "2026-11-17T02:25:34+00:00",
-   "title_original": "Samsung Electronics, SK hynix extend losses amid U.S. tech rout",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4a5ed2ebd562a879"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung, SK hynix spend W88tr on capex as cash holdings soar",
-   "url": "https://www.koreaherald.com/article/10939605",
-   "published_utc": "2026-11-17T02:16:42+00:00",
-   "title_original": "Samsung, SK hynix spend W88tr on capex as cash holdings soar",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "52ccc1f0d91dd954"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korea regains top spot in global OLED shipments in H1",
-   "url": "https://www.koreaherald.com/article/10939601",
-   "published_utc": "2026-11-17T02:16:21+00:00",
-   "title_original": "S. Korea regains top spot in global OLED shipments in H1",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bb340cef4d7ac9f1"
   },
   {
    "source_id": "manual_ia",

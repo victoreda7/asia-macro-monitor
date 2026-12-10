@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T02:52:42.230058+00:00
+Última coleta: 2026-12-10T03:03:00.172463+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          906
+  🇯🇵 Japão          917
+  🇨🇳 China          907
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  873
+  🇰🇷 Coreia do Sul  870
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
+  - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
+  - [japan] Dollar firms after Fed's hawkish hike; weak yen spurs trader caution
   - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
   - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
   - [china] US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung
   - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
-  - [korea] (LEAD) Seoul stocks open sharply higher after Fed's rate hike
-  - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
-  - [japan] JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T02:52:42+00:00",
+      "published_utc": "2026-12-10T03:03:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
