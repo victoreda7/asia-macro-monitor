@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T06:42:49.068973+00:00
+Última coleta: 2026-12-10T06:53:05.198353+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          922
-  🇨🇳 China          898
-  🇹🇼 Taiwan         303
+  🇯🇵 Japão          925
+  🇨🇳 China          897
+  🇹🇼 Taiwan         301
   🇰🇷 Coreia do Sul  877
 
 ## O que já está no feed (não repita)
 
+  - [korea] The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next 
   - [japan] Food consumption tax reduction bill: Liberal Democratic Party and Ritsumeikan agree to question Prime Minister
+  - [taiwan] NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers
   - [korea] [Planning] The base interest rate is expected to rise again next year... Should we control housing prices in S
   - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
+  - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
+  - [japan] Bank of Japan likely to raise interest rates to around 1.5%; December meeting will be held for the first time 
   - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
   - [japan] BOJ to raise its policy rate to 1.5% next week
@@ -38,6 +42,7 @@ Total: 3000 manchetes
   - [taiwan] The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervi
   - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
+  - [korea] The interest rate gap between Korea and the United States widens again to 1%p... The Bank of Korea is deeply t
   - [korea] South Korea Plans to Raise K-Food Exports to $21 Billion by 2030
   - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
   - [taiwan] TSMC will keep core operations in Taiwan: Founder Morris Chang
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Household loans rise to fresh record high despite tightened rules, higher rates
   - [korea] Why is SK Hynix stock rallying today?
   - [korea] Why is Samsung Electronics stock rising today?
-  - [japan] Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike
-  - [china] Chinese yuan firms despite US rate hike; future appreciation path seen choppy
-  - [taiwan] Rubio calls out Zelensky as "ungrateful" and urges implementation of AI chip export controls
-  - [japan] Auction Result of 5-Year JGBs on December 10, 2026
-  - [china] U.S. Chip-Equipment Export Curbs on China Could Take Time to Implement — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T06:42:49+00:00",
+      "published_utc": "2026-12-10T06:53:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

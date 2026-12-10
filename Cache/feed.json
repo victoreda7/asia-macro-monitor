@@ -1,24 +1,32 @@
 {
- "generated_at_utc": "2026-12-10T06:42:49.068973+00:00",
- "collected_at_utc": "2026-12-10T06:42:49.068973+00:00",
+ "generated_at_utc": "2026-12-10T06:53:05.198353+00:00",
+ "collected_at_utc": "2026-12-10T06:53:05.198353+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
-  "china": 898,
-  "taiwan": 303,
+  "japan": 925,
+  "china": 897,
+  "taiwan": 301,
   "korea": 877
  },
- "elapsed_s": 35.5,
+ "elapsed_s": 44.4,
  "sources": [
   {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
    "ok": true,
    "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -51,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:56:29+00:00"
+   "newest": "2026-12-10T06:40:00+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -59,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:32:44+00:00"
+   "newest": "2026-12-10T02:14:12+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -81,9 +89,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-10T06:35:33+00:00"
+   "newest": "2026-12-10T06:20:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:48:45+00:00"
+   "newest": "2026-12-10T04:18:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -169,7 +177,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 22,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -180,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-09T23:34:52+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-10T15:40:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-10T15:10:33+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:50:03+00:00"
+   "newest": "2026-12-10T04:14:28+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -275,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T06:42:00+00:00"
+   "newest": "2026-12-10T06:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:12:32+00:00"
+   "newest": "2026-12-10T02:14:13+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -318,6 +310,14 @@
    "newest": "2026-12-10T03:10:12+00:00"
   },
   {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-10T06:34:00+00:00"
+  },
+  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
@@ -339,13 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:38:39+00:00"
+   "newest": "2026-12-10T06:42:09+00:00"
   }
  ],
  "falhas_seguidas": {
-  "gn_tw_cna": 1
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "머니투데이",
+   "title_en": "The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next year?",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZWFNFOHA2RjNEYlpHMHhNbzR1UmdOMlR6WU1tM0JLUWphVGlqNzNHaEdwZFRrczVsbFhWRHlkV29zRWd5ZTVFTVlJT2tHWDJhckNlMlBKUFhvUjlrNUoxLWJTTERqbmJKU3Q40gFwQVVfeXFMTzdnM2FpbWJueVZ3eHV3b21Pc1pzSE5uU2JlSXFhRDAtM3ZnaGMxdGwxbFRfOTkzalpnRy1HejZ4aTNXUlA1V3NaMTB5TFNRSlgtZzZDUUl3Y3NzVlJUS0pDcThSQThEWExPTDgyN1BGcg?oc=5",
+   "published_utc": "2026-12-10T06:42:09+00:00",
+   "title_original": "美·韓 나란히 금리전망 상향…내년 韓 기준금리 3.75% 찍나",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "87f073a5178372d1"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -363,6 +381,23 @@
    "live_wire": false,
    "manual": false,
    "id": "26feef22e5463df0"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnlLQlVCdnJlNnM4ZkRTNG4tSkZhd0FHRGJLX0x3S0xpbHRHU3ZxbE9iM3Z3V2h5TUM3cmtDRTBnSGdiS3NiYkZqZVhPUHJReUg1ZHF5bFNrYjlGUFplVFpCX3JHazVUdHI5NEZPYVI2UHUyMk5INUdtcWJ5V3M4NGxJT0dPVUFxMlZ1SndKYXpBRW1ySjhIcw?oc=5",
+   "published_utc": "2026-12-10T06:40:00+00:00",
+   "title_original": "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "284e06f1e670d271"
   },
   {
    "source_id": "gn_kr_bok",
@@ -400,6 +435,24 @@
    "id": "9544c5a1f67d365b"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Machine Tool Association: Exports of complete machines and components increased monthly in November, market demand recovered | Industrial Economics",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WY2I1SnNaRkpJMExieldOVHBoTkFoRjI1Z3RpSTZhTnBFeGdPV0tuVVJ3YXFKLXRMVnFIZFZMOVR3Z0h1andNTFA5RHR5cjNRZndtczJZSG1ESzlKNVE?oc=5",
+   "published_utc": "2026-12-10T06:34:00+00:00",
+   "title_original": "工具機公會：11月整機及零組件出口月增市場需求回溫| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3b0583695a400f77"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B",
@@ -415,6 +468,23 @@
    "live_wire": true,
    "manual": false,
    "id": "13b73dcffa7dd459"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan likely to raise interest rates to around 1.5%; December meeting will be held for the first time in 37 years (Asahi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52bWdsTF8wRmJaWng3aVZsOUw5NU9mOXRRUTRLMUpfUXN1Q041Mkx4V0Z1RkNWeHUzRkFGOHpwTVAwTnlZTXBGT3NROVlneUpNOVkxQU5MTldQZzF5YVc4OGlRQTVnQmplQjZMenRfUDJOd3IwQmVIMzVTeUtkU0k?oc=5",
+   "published_utc": "2026-12-10T06:19:23+00:00",
+   "title_original": "日銀、1.5%程度に利上げの公算大 12月会合、37年ぶり年3回（朝日新聞）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "17b8eb4e95bde3c9"
   },
   {
    "source_id": "investing_econ",
@@ -712,6 +782,23 @@
    "id": "2af543b3c4558197"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "JTBC",
+   "title_en": "The interest rate gap between Korea and the United States widens again to 1%p... The Bank of Korea is deeply troubled by the announcement of additional U.S. interest rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ra1h3d3FPaGNDaV9KSjFGcVd0aVpMM3FkRWNsQjAwYS1kQ3JiYzdEYmo5dUhxWTZUZkdkU2piSjNqM1gwT2dZZ01fTXJBVUk3UVJNTw?oc=5",
+   "published_utc": "2026-12-10T05:16:00+00:00",
+   "title_original": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3043bb8f3954a093"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Binance News",
    "title_en": "South Korea Plans to Raise K-Food Exports to $21 Billion by 2030",
@@ -951,6 +1038,23 @@
    "live_wire": true,
    "manual": false,
    "id": "dc53d85238987217"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWE91WjBtZEZDaFY4LTJKN0hRcEVpWDBCYjdtYjdDSU1HSzlRenY1TmJlTHB6NldqWGVzRVpmckNhaHFfN2ROVTRhSmxNMjJTdTJOaEE5MFhlaWdaSEo2Tm4wWjhHNkYyYm5fNFBudVRVbWFSN0tNRktRN0dfeUMzUnNBRUN5NnNic2p5SUpwbUdmTl9UQlVCM3Z1WWVQdXlIbXhCVUhqWjZkYkFXYk9IZzhiUmdfNXZvV3AzaVAtRQ?oc=5",
+   "published_utc": "2026-12-10T04:14:00+00:00",
+   "title_original": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "74ce71ca5dbe806f"
   },
   {
    "source_id": "investing_fx",
@@ -1766,6 +1870,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b1c0490ffb74c57d"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBWdGp0bzZlWWNZaUlLckdvMkl5MENCR1RaT2ZJZlZZam9pV25LZzJwaFZtS1h3bDBhWm5Nb3g3R2x1U3diN2d3OWF0aHhNOU5ueTFmd3JhZmk2Ykx1VXVGQk9jSE9ia2hwaHFyeG5QVElHTnZ3X3RuNUFWdkVCdHB5YnB4eVNHUUNCVU9GYllaVXFtWVhhUXlqNjJEOU9UamZ5NFkzeFhrMHhhVzI4?oc=5",
+   "published_utc": "2026-12-10T01:03:49+00:00",
+   "title_original": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "521882ff636abef4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51786,129 +51908,6 @@
    "live_wire": false,
    "manual": false,
    "id": "41bdf8b29059bc35"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "New rules for US exports of AI chips to prevent transshipment Quanta and Wistron’s assessment will not be affected | Industrial Economics",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMUG81bTBrZUItM1JJaVBWWWk5Y0l5bHh6dlFZSWhTQlRzZkNQNVlScTN4QjR6YlZSNEdyZExVbWxxR2lzUWYwSTFrSmRZR2dRM3NxQnJKSXZXbTdpVEE?oc=5",
-   "published_utc": "2026-11-17T09:27:00+00:00",
-   "title_original": "美祭AI晶片出口新規防轉運廣達、緯創評估不受影響| 產經",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd23b5d8cd7e0636"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC puts construction safety ahead of capacity milestones in its 2026 supplier awards",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEh6dWxYVFhHRUZDWVdNYlA3VFB4aWZKZWlQdDBmNFdKcDJuQUhaTGd0V0hLYUFIMTJrc1RlM3ZJS3BkMm1GU1h6UDlPM2daZkVkdXc3YW54OWZjLVBmYmtzVmVkZWdoVGJBZVZPMzlVS0gyRTlkT3BzWW5CLWRYMUF3QllVVnc?oc=5",
-   "published_utc": "2026-11-17T09:08:17+00:00",
-   "title_original": "TSMC puts construction safety ahead of capacity milestones in its 2026 supplier awards",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b6229c7515e54b73"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "AI Server Tracker: AI upgrades spark structural shift across Taiwan's PCB supply chain amid rising material costs and CapEx boom",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWdxSXJiZ0ZWby1GaE1xU3hDbzVoak9kMkVZcjBnYk1obkdQR1U5dTZxZnZsR2RzSkNzczU3Z3BvdGtQT2NBZnluMThRQjlOLWxONFdGcU1nb0RoQWVWS3ozTEFEd2RMLUNSYkYxLTc2Um5idEI3cmxxN20xRU1FZklBd2VKbUQ4Y3c?oc=5",
-   "published_utc": "2026-11-17T09:02:01+00:00",
-   "title_original": "AI Server Tracker: AI upgrades spark structural shift across Taiwan's PCB supply chain amid rising material costs and CapEx boom",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "24fda52cf3e6b830"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "AI Server Tracker: AI upgrades spark structural shift across Taiwan's PCB supply chain amid rising material costs, capex boom",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWdxSXJiZ0ZWby1GaE1xU3hDbzVoak9kMkVZcjBnYk1obkdQR1U5dTZxZnZsR2RzSkNzczU3Z3BvdGtQT2NBZnluMThRQjlOLWxONFdGcU1nb0RoQWVWS3ozTEFEd2RMLUNSYkYxLTc2Um5idEI3cmxxN20xRU1FZklBd2VKbUQ4Y3c?oc=5",
-   "published_utc": "2026-11-17T09:02:01+00:00",
-   "title_original": "AI Server Tracker: AI upgrades spark structural shift across Taiwan's PCB supply chain amid rising material costs, capex boom",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2318b8dcfd335a7"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Chip Stocks Slide as US Sets New Curbs on China’s Compute Access",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSVVjUlBfX1ZxOFRWZ243YkxEbTVJSm1BSkNJLUpCTzdrZlAtU3ktZzdmekJCZVhVc1lubi0tbklQX2wwTEh6WU8wUkI2M05Ecy1OTWJUNk5UVTV6bjltOWZkaXF3UHpJazUwaVlmTGljMFZBUGd3bFliN21xRWItdWhHeHVvSncxLXQ4SHZael9ySVF4QmlQOTNIQTZWTWl2NGdwaTA4eFhDUm5LVzZQc2JhZmFJQQ?oc=5",
-   "published_utc": "2026-11-17T09:01:04+00:00",
-   "title_original": "Chip Stocks Slide as US Sets New Curbs on China’s Compute Access",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8e2d0c22d2ea7d1c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버 프리미엄콘텐츠",
-   "title_en": "Who sets the base interest rate and how?: A summary of the Monetary Policy Committee",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3FLSEJmTlgyM20yQVNSNzRvLUhMOGFFTEE4dEl2enh1WUVXc1dNNWhSUU5zckZHRnFNWFNuQmZaRGtHYk5sZkNnY2lXQzhVcG5FcnJRakdBRmxtYUdrQ1F0Y0xzZVR6eGlQRjQwbzVqUURiNHhBWmJOdTRGTUlUYXBfZlVDTkF4Qi1jTTFqSDRjV3hwV0tjcElOSQ?oc=5",
-   "published_utc": "2026-11-17T09:00:00+00:00",
-   "title_original": "기준금리는 누가, 어떻게 정할까: 금융통화위원회 한 장 정리",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a5d5a06639f2b0c"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Although the local stock market is sluggish due to weak semiconductor stocks, Celltrion has risen ne..",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xdzdXeERuaHlBbmcwTzJ2VkRyaE9xMnJ6c21vbEdqbEhkZkxZRmpHbGZjUGRFUWs3ZmhteGIweUdQeVM1TWRqUFVOOHNydmM?oc=5",
-   "published_utc": "2026-11-17T08:41:46+00:00",
-   "title_original": "Although the local stock market is sluggish due to weak semiconductor stocks, Celltrion has risen ne..",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "389a71c803d2db9f"
   },
   {
    "source_id": "manual_ia",
