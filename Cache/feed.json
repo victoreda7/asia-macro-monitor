@@ -1,18 +1,26 @@
 {
- "generated_at_utc": "2026-12-10T17:23:10.202965+00:00",
- "collected_at_utc": "2026-12-10T17:23:10.202965+00:00",
+ "generated_at_utc": "2026-12-10T17:34:05.391507+00:00",
+ "collected_at_utc": "2026-12-10T17:34:05.391507+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 907,
-  "china": 917,
+  "japan": 906,
+  "china": 918,
   "taiwan": 308,
   "korea": 868
  },
- "elapsed_s": 52.4,
+ "elapsed_s": 109.9,
  "sources": [
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T17:20:08+00:00"
+   "newest": "2026-12-10T17:25:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +251,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T16:42:26+00:00"
+   "newest": "2026-12-10T17:29:20+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,15 +275,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T17:22:13+00:00"
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-10T14:15:14+00:00"
+   "newest": "2026-12-10T17:31:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -342,7 +342,9 @@
    "newest": "2026-12-10T12:18:00+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_tw_udn": 1
+ },
  "items": [
   {
    "source_id": "tradingview_live",
@@ -517,7 +519,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Trump Says US Will Extend Its Trade Truce With China",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
    "published_utc": "2026-12-10T14:53:07+00:00",
@@ -688,7 +690,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb01EQThxM3pzLWdWTkxCWUhOYTdUbmx0NTdMQVFBdW42VXoyX1dWTV9RTDhfZ3hQZGRlbVlKOWZSOE01dWYwcmp3eVEtbUFUeHFjTnVBN2ZIVkRSYTZuLUZwVER6TkRkMWU0djhMQk1yMlcxQ2tmTU1tYnRZUW9raWVVRkhIZzNCWG4zR3dSRmh1WWhjX2NmMHRnM0plOE51dlJXeF9hbTVncmQwRTZ6UQ?oc=5",
    "published_utc": "2026-12-10T13:53:01+00:00",
@@ -2406,7 +2408,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWE91WjBtZEZDaFY4LTJKN0hRcEVpWDBCYjdtYjdDSU1HSzlRenY1TmJlTHB6NldqWGVzRVpmckNhaHFfN2ROVTRhSmxNMjJTdTJOaEE5MFhlaWdaSEo2Tm4wWjhHNkYyYm5fNFBudVRVbWFSN0tNRktRN0dfeUMzUnNBRUN5NnNic2p5SUpwbUdmTl9UQlVCM3Z1WWVQdXlIbXhCVUhqWjZkYkFXYk9IZzhiUmdfNXZvV3AzaVAtRQ?oc=5",
    "published_utc": "2026-12-10T04:14:00+00:00",
@@ -3135,25 +3137,6 @@
    "id": "1e83963f1ac5fee2"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
-   "published_utc": "2026-12-10T00:30:21+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e713304f54e1b540"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -3240,6 +3223,25 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
+   "published_utc": "2026-12-10T00:07:11+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3585,7 +3587,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3pfaGt4VjRqOTVEY3NFV3BHTVI0RGR2VnpUN3lNRlFnMVB4N2R5MFZDNXM2QXVoRGwyZWg5d1JidDA0MUt4TTVLSGgwYzY3djYxbFV4Um5wN0p6QzEzRlpFUE14T05zdHAyMERkMnhiWEU3M0c5bW1jTk5LcnlPMHExOXRjRXM2elRMclRhcGJIdzh0d1VGQktCckd0QzMtYXpUQUtnU3dIYTNkdmQwdDR4cUIzUQ?oc=5",
    "published_utc": "2026-12-09T21:48:24+00:00",
@@ -6829,8 +6831,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6844,7 +6846,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7761,7 +7763,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
+   "source_name": "news.qq.com",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
@@ -11230,6 +11232,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "https://m.capwhale.com/",
+   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHhvNUFGNmxfUUl6NFZSVEpWTHdZV09DSlFTbFphS19IOG05YUVFem9OQnh5eUZuVlZuVE9wbzQ3dW1PSnp3bHl6bURuTHQyR1I2OE5oNGF0MjJhMlY4UjRkQmM4NlRSU0NVUkp4end0bUpEWWhaMGZhUXBLYXBOUHVtdnRBenJrN1hWc2JvQjU4Zw?oc=5",
+   "published_utc": "2026-12-07T01:32:54+00:00",
+   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b9bd4ecebf379c04"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新浪网",
    "title_en": "The central bank's reverse repurchase operation achieved a net withdrawal of 382.5 billion yuan on the same day",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTkF1XzNEOFhsVFhEd1lsakp0endMSlJOcXhpT0lWNjNFc012NlJfcWdiUlVKWUJELVU0NzRNc041SUVVS3pkaEVjOA?oc=5",
@@ -11245,24 +11265,6 @@
    "live_wire": false,
    "manual": false,
    "id": "030779cb219d68be"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCZVFQdnc3NVNnZTJwYlJ2cFhWcUJaYU9GYTFueXpjUTd6R1ctNGpGYmxjUlhZQjVFV0Qxd1JZZEY3OW1Hb3l0VjNiRGFrcWU4MTRtV2lSRXh1bUdrQ1hONA?oc=5",
-   "published_utc": "2026-12-07T01:26:04+00:00",
-   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed33add6e6b4827c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -14925,6 +14927,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e1bbe7f2210aabbe"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "재경일보",
+   "title_en": "The central bank launched an 800 billion yuan buyout reverse repurchase operation, achieving a net investment of 300 billion yuan",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoY01HUzkycGV6UWlqOEtmNDlzXzRKZXpSMUxsR2hTdGJ6SkJ3UF9zWlVlQTBmNVdiNDBFLWI3N1ZLYldNcElDMVlDOWlwV3o0OXJZenhsSklwVlZ6TkRUaEZB?oc=5",
+   "published_utc": "2026-12-04T03:03:04+00:00",
+   "title_original": "央行开展8000亿元买断式逆回购操作 实现净投放3000亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "63ec8fd14c9b47de"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51894,24 +51914,6 @@
    "live_wire": true,
    "manual": false,
    "id": "57aa7b8f59c5bac7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT IMPORT VALUE REACHES RECORD HIGH OF 12.25 TRLN YEN",
-   "url": "https://www.tradingview.com/news/macenews:d58a19859094b:0-japan-oct-import-value-reaches-record-high-of-12-25-trln-yen/",
-   "published_utc": "2026-11-17T23:55:00+00:00",
-   "title_original": "JAPAN OCT IMPORT VALUE REACHES RECORD HIGH OF 12.25 TRLN YEN",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "78af3d1b8f847144"
   },
   {
    "source_id": "manual_ia",
