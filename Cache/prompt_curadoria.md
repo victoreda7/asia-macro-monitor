@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T07:42:43.841634+00:00
+Última coleta: 2026-12-10T07:52:43.290769+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          924
+  🇯🇵 Japão          923
   🇨🇳 China          894
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  877
+  🇰🇷 Coreia do Sul  878
 
 ## O que já está no feed (não repita)
 
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
   - [taiwan] TSMC November revenue up 63.5%, highest ever for month
   - [taiwan] TSMC November Sales Jumps 64%, But Stock Keeps Sliding
+  - [korea] The Bank of Korea also pressures to raise interest rates due to the US's announcement of additional tightening
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
   - [taiwan] Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
   - [korea] The interest rate gap between Korea and the United States widens again to 1%p... The Bank of Korea is deeply t
-  - [korea] South Korea Plans to Raise K-Food Exports to $21 Billion by 2030
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T07:42:44+00:00",
+      "published_utc": "2026-12-10T07:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
