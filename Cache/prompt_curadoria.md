@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T08:12:42.069026+00:00
+Última coleta: 2026-12-10T08:22:43.307671+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food consumption tax reduction bill agreed with Prime Minister Asutaka after questioning Liberal Democratic Pa
   - [china] Table: Yuan Ding Investment Corp. Nov Rev NT$2.01B Vs NT$1.79B
   - [china] China's overall tariff level drops to 7.3 pct 25 years after WTO accession
   - [japan] Bank of Japan to raise interest rate to 1.5%, warning of upward movement in prices, December meeting (Jiji Pre
@@ -37,7 +38,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
   - [japan] Japan's Nikkei ends higher as investors look past Fed rate hike
   - [korea] The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next 
-  - [japan] Food consumption tax reduction bill agreed with Prime Minister Asutaka after questioning Liberal Democratic Pa
   - [taiwan] NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers
   - [korea] [Planning] The base interest rate is expected to rise again next year... Should we control housing prices in S
   - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T08:12:42+00:00",
+      "published_utc": "2026-12-10T08:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
