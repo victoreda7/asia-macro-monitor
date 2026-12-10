@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T14:32:50.617278+00:00
+Última coleta: 2026-12-10T14:42:43.031634+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          915
-  🇨🇳 China          908
+  🇯🇵 Japão          914
+  🇨🇳 China          909
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
   - [china] Trump Says US Will Extend China Trade Truce
   - [china] Trump on China: will extend trade truce
   - [china] Nvidia's chip prices surge in Chinese black market after new US rule: report
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Plans to Guide Financial Institutions to Increase Support for Technological Innovation, Service Consumpt
   - [china] China Says Will Utilize Monetary Policy Tools Including Cuts on RRR and Interest Rates
   - [china] China Pledges Moderately Loose Monetary Policy
-  - [china] China to Optimize Fiscal Expenditure, Increase Transfer Payments to Local Governments
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T14:32:50+00:00",
+      "published_utc": "2026-12-10T14:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

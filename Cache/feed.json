@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T14:32:50.617278+00:00",
- "collected_at_utc": "2026-12-10T14:32:50.617278+00:00",
+ "generated_at_utc": "2026-12-10T14:42:43.031634+00:00",
+ "collected_at_utc": "2026-12-10T14:42:43.031634+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 915,
-  "china": 908,
+  "japan": 914,
+  "china": 909,
   "taiwan": 305,
   "korea": 872
  },
- "elapsed_s": 37.5,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T14:29:03+00:00"
+   "newest": "2026-12-10T14:39:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T14:14:24+00:00"
+   "newest": "2026-12-10T14:24:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T23:07:53+09:00"
+   "newest": "2026-12-10T23:40:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:56:24+00:00"
+   "newest": "2026-12-10T06:08:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:36:56+00:00"
+   "newest": "2026-12-10T13:37:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T14:31:55+00:00"
+   "newest": "2026-12-10T14:41:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump signals extended China trade truce, soybean purchases, and Fed frustration",
+   "url": "https://www.investing.com/news/economy-news/trump-signals-extended-china-trade-truce-soybean-purchases-and-fed-frustration-5079730",
+   "published_utc": "2026-12-10T14:37:57+00:00",
+   "title_original": "Trump signals extended China trade truce, soybean purchases, and Fed frustration",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2cd1212f914bb108"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1871,6 +1888,24 @@
    "id": "4b205cc6a3b8308c"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "The central bank launches 244.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LS0VldzhFV2ozakMyX05lTER2RUp5NXRqZEphelFWVDVYdEdCR1Byczk3NDFxcTZrN291Y2djZmVERVl3U0N2ZVNjT0JfVUt6b0xIejU2S2E?oc=5",
+   "published_utc": "2026-12-10T06:08:00+00:00",
+   "title_original": "央行开展2445亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3724c5166f215acb"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom",
@@ -2721,24 +2756,6 @@
    "id": "4c4200832347e8c9"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank launches 244.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93UXBqbWNXWHdZQUx5NkNKUWR6OWV2VE5iN1I1Nnd2Z19jVnhPSlZsWVVOVGMwNk9tOGFPYUIxSWgyMDlBVE84OGJuTzJHSHh2UElj?oc=5",
-   "published_utc": "2026-12-10T01:21:00+00:00",
-   "title_original": "央行开展2445亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "00d38d1279522e35"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "뉴닉",
    "title_en": "US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase and impact on Korean economy 📈",
@@ -3435,7 +3452,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "PRESS9",
    "title_en": "The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYzZCYU5yc0owNVpyaWkyaV81anlranFQLWdNU3V4QnpoLTRheEhPWDdpMDlNLU9EcmZGZVlXRTIzVTJUcF9IbE5aanBBcFpHczdrNVc4TDVnX205Z29kbUhJTF8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aNTZCMGxDdWlkSHgxWV9qQm96a3BpTElwYnVWcVFmMWItSkJ5eEdhRVhwUVJJbkFzU3ZldmpUdlF1OHI5anJtSWVweWVGaVZVNGluU0NZSnYwNy1TUFBEbWR6R0t0UQ?oc=5",
    "published_utc": "2026-12-09T21:01:22+00:00",
    "title_original": "美 내년에도 두 번 더 올릴 듯…한은 금리 3.75% 가나",
    "region": "korea",
@@ -3446,7 +3463,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1d3afff52d277a67"
+   "id": "c7eae4eee57d0b06"
   },
   {
    "source_id": "toyo_keizai",
@@ -51899,24 +51916,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8294bda52a4a7315"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "The economic effect is supposed to be 1 billion yen, but the vendors are in the red...The Tottori Gourmet Festival fire reflects the dangerous belief that \"people will come if we have the numbers\" | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964953?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-17T21:15:00+00:00",
-   "title_original": "経済効果10億円のはずが出店者は大赤字…鳥取グルメフェス炎上が映す｢数字さえあれば人が来る｣という危うい思い込み | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "21ba6428050f7647"
   },
   {
    "source_id": "manual_ia",
