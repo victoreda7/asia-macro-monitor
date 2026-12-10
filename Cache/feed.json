@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T01:22:42.130001+00:00",
- "collected_at_utc": "2026-12-10T01:22:42.130001+00:00",
+ "generated_at_utc": "2026-12-10T01:32:52.870174+00:00",
+ "collected_at_utc": "2026-12-10T01:32:52.870174+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 921,
-  "china": 908,
-  "taiwan": 309,
-  "korea": 862
+  "japan": 919,
+  "china": 910,
+  "taiwan": 308,
+  "korea": 863
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:33:25+00:00"
+   "newest": "2026-12-10T00:44:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T01:10:48+00:00"
+   "newest": "2026-12-10T01:30:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T10:20:00+09:00"
+   "newest": "2026-12-10T10:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T01:36:00+00:00"
+   "newest": "2026-12-10T01:21:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:20:22+00:00"
+   "newest": "2026-12-10T00:50:54+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T01:21:15+00:00"
+   "newest": "2026-12-10T01:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Announcement of 20-year JGBs to Be Issued in December 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/announcement/auct20261210e.htm",
+   "published_utc": "2026-12-10T01:30:00+00:00",
+   "title_original": "Announcement of 20-year JGBs to Be Issued in December 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7446d90ed0819a4d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "央行开展2445亿元隔夜逆回购操作",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93UXBqbWNXWHdZQUx5NkNKUWR6OWV2VE5iN1I1Nnd2Z19jVnhPSlZsWVVOVGMwNk9tOGFPYUIxSWgyMDlBVE84OGJuTzJHSHh2UElj?oc=5",
+   "published_utc": "2026-12-10T01:21:00+00:00",
+   "title_original": "央行开展2445亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "00d38d1279522e35"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "S. Korea's fiscal balance improves through October: Budget Ministry",
@@ -360,6 +394,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a43648985ade9f59"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump",
+   "url": "https://www.tradingview.com/news/cnbctv:1db3b1215094b:0/",
+   "published_utc": "2026-12-10T01:14:52+00:00",
+   "title_original": "Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e0d83f3c79e4483"
   },
   {
    "source_id": "gn_kr_ked",
@@ -446,6 +497,41 @@
    "live_wire": false,
    "manual": false,
    "id": "4095b9638f633228"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
+   "published_utc": "2026-12-10T00:44:00+00:00",
+   "title_original": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4a8d841f0663741"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vZVNsOHVBNTI1bXFJbm80SENaU1Itbk0zRk5ac3hzQmRvb0REamFxV05LWkZOQnJ3NDluV1ByRldMY0lRYklNX2ZHU2dvWDVFcUZWd0FXYk5xZFdoZU5CaVpPMlQ1Y1pkSWpSZGZ4ZGRNYUdJT0Rmaw?oc=5",
+   "published_utc": "2026-12-10T00:41:26+00:00",
+   "title_original": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e83963f1ac5fee2"
   },
   {
    "source_id": "gn_kr_bok",
@@ -2742,6 +2828,24 @@
    "id": "53e56e78be5f19b4"
   },
   {
+   "source_id": "gn_tw_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
+   "published_utc": "2026-12-09T01:43:45+00:00",
+   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "region": "korea",
+   "topics": [
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5de288b3f14db86"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国青年网",
    "title_en": "On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.",
@@ -3053,24 +3157,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c2c569ba6a8a540"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
-   "published_utc": "2026-12-09T00:04:00+00:00",
-   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "region": "korea",
-   "topics": [
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5de288b3f14db86"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -13242,24 +13328,6 @@
    "id": "977c1c57c5095f7a"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "同花顺",
-   "title_en": "The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1Z28xYTNwZkdlVVA5RnZlWW1uZGVsaC04MmZISnNETGFuNmtfOVhvMXp4WWRhU0hmY2NleUZXeWJiOWpsYUNOUVJfdEpwdV9zbmlVR1cxck9lR1o4Z3FsS1FB?oc=5",
-   "published_utc": "2026-12-03T13:52:25+00:00",
-   "title_original": "央行宣布，将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7567953735fdef5f"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "Yen Climbs Amid Rising Intervention Risks",
@@ -13397,6 +13465,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7cffa63128626363"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "新浪财经",
+   "title_en": "The central bank announced that it will carry out an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaTRqQVlvcHVIVXZuZ1JsZVJXeTNsX2F0RlA4M2J4NEFzcTBTb2EzOUs4RWtMUWU1cWVKX0x6TXBhMmVuSktiMzRFMEFFVDJLUExjd2dtY1E5ME80OVlGQ0lQRFJZQWZzZDBDaGRfNmQyaWtTUWNZQm9xNXdwcFF6eWV4TkJweXRaSGlFem5n?oc=5",
+   "published_utc": "2026-12-03T11:53:36+00:00",
+   "title_original": "央行宣布，将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1c90fd3f80ee30a1"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51820,91 +51906,6 @@
    "live_wire": true,
    "manual": false,
    "id": "747a88deaa3b264c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC Stocks Slide 5.7% Despite October Sales Jumping 59.7% to a 2026 High",
-   "url": "https://www.tradingview.com/news/gurufocus:00b5ea637094b:0-tsmc-stocks-slide-5-7-despite-october-sales-jumping-59-7-to-a-2026-high/",
-   "published_utc": "2026-11-16T18:19:25+00:00",
-   "title_original": "TSMC Stocks Slide 5.7% Despite October Sales Jumping 59.7% to a 2026 High",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "62f48ae1be448746"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "US voice AI developer ElevenLabs to buy Japanese-focused peer Kotoba",
-   "url": "https://asia.nikkei.com/business/business-deals/us-voice-ai-developer-elevenlabs-to-buy-japanese-focused-peer-kotoba",
-   "published_utc": "2026-11-16T18:02:42.719481+00:00",
-   "title_original": "US voice AI developer ElevenLabs to buy Japanese-focused peer Kotoba",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e09707ec3026b05"
-  },
-  {
-   "source_id": "scmp_business",
-   "source_name": "SCMP Business",
-   "title_en": "Nvidia scandal, AI anger, Beijing’s mockery: 7 US-China relations reads",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3374513/nvidia-scandal-ai-anger-beijings-mockery-7-us-china-relations-reads",
-   "published_utc": "2026-11-16T17:47:31+00:00",
-   "title_original": "Nvidia scandal, AI anger, Beijing’s mockery: 7 US-China relations reads",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "67d12ee788b42e1f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Teradyne Stocks Drop 6.14% as Advantest's 11% Tokyo Plunge Hits Chip Testers",
-   "url": "https://www.tradingview.com/news/gurufocus:09409fe1d094b:0-teradyne-stocks-drop-6-14-as-advantest-s-11-tokyo-plunge-hits-chip-testers/",
-   "published_utc": "2026-11-16T17:45:05+00:00",
-   "title_original": "Teradyne Stocks Drop 6.14% as Advantest's 11% Tokyo Plunge Hits Chip Testers",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c61d317fef5308f3"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan eyes two-pronged approach to cover tax cut, growth investments",
-   "url": "https://asia.nikkei.com/politics/japan-eyes-two-pronged-approach-to-cover-tax-cut-growth-investments",
-   "published_utc": "2026-11-16T17:32:55.595174+00:00",
-   "title_original": "Japan eyes two-pronged approach to cover tax cut, growth investments",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b5c1f5ba2ec6f1a"
   },
   {
    "source_id": "manual_ia",

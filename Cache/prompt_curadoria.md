@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T01:22:42.130001+00:00
+Última coleta: 2026-12-10T01:32:52.870174+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          908
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  862
+  🇯🇵 Japão          919
+  🇨🇳 China          910
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
+  - [china] 央行开展2445亿元隔夜逆回购操作
   - [korea] S. Korea's fiscal balance improves through October: Budget Ministry
+  - [korea] Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
+  - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
+  - [china] US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung
   - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
   - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
   - [japan] JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is expected to con
   - [japan] Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates
-  - [china] Nvidia files delayed quarterly report amid growing governance concerns and scrutiny over chips in China
-  - [japan] US dollar jumps against yen after Fed delivers hawkish rate hike
-  - [korea] The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%
-  - [japan] Earnings are at record highs, and major securities companies with strong financial results are being asked wha
-  - [japan] Aozora Bank is back from a huge deficit...President Omi reveals a growth strategy and unique profit model diff
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T01:22:42+00:00",
+      "published_utc": "2026-12-10T01:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
