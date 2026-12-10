@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T12:12:48.346636+00:00
+Última coleta: 2026-12-10T12:22:45.288179+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
-  🇨🇳 China          900
+  🇨🇳 China          899
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  874
+  🇰🇷 Coreia do Sul  875
 
 ## O que já está no feed (não repita)
 
+  - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
+  - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
   - [japan] Prime Minister Takaichi held a press conference regarding the detention of Japanese nationals in Russia.
   - [korea] They say the interest rate hike is coming to an end... The unstable premise of corporate bond market optimism
-  - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
-  - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T12:12:48+00:00",
+      "published_utc": "2026-12-10T12:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
