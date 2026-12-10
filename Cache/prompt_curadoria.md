@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T22:33:08.293213+00:00
+Última coleta: 2026-12-10T22:42:51.256452+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          902
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [japan] Bank of Japan will discuss raising policy interest rate to 1.5% at next week's decision meeting, first rate hi
+  - [japan] Bank of Japan's Monetary Policy Board Meeting: Policy Rate to be Raised to 1.5% in Response to Upside Risks to
   - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
   - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
   - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
-  - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T22:33:08+00:00",
+      "published_utc": "2026-12-10T22:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
