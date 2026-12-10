@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T01:32:52.870174+00:00
+Última coleta: 2026-12-10T01:43:07.060100+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
-  🇨🇳 China          910
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  863
+  🇯🇵 Japão          918
+  🇨🇳 China          911
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  864
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”
+  - [china] CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
-  - [china] 央行开展2445亿元隔夜逆回购操作
+  - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
   - [korea] S. Korea's fiscal balance improves through October: Budget Ministry
   - [korea] Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
@@ -36,6 +39,7 @@ Total: 3000 manchetes
   - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
   - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
   - [japan] Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)
+  - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
   - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
   - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Co
   - [korea] US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Kor
   - [japan] US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News
-  - [china] Nvidia Files Delayed Quarterly Report Amid Growing Governance Concerns, Chip Scrutiny in China
-  - [japan] BOJ to raise rates in December and twice more to reach 2% next year
-  - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is expected to con
-  - [japan] Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T01:32:53+00:00",
+      "published_utc": "2026-12-10T01:43:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T01:32:52.870174+00:00",
- "collected_at_utc": "2026-12-10T01:32:52.870174+00:00",
+ "generated_at_utc": "2026-12-10T01:43:07.060100+00:00",
+ "collected_at_utc": "2026-12-10T01:43:07.060100+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
-  "china": 910,
-  "taiwan": 308,
-  "korea": 863
+  "japan": 918,
+  "china": 911,
+  "taiwan": 307,
+  "korea": 864
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 52.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T01:30:38+00:00"
+   "newest": "2026-12-10T01:31:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T01:06:22+00:00"
+   "newest": "2026-12-10T01:30:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T01:32:00+00:00"
+   "newest": "2026-12-10T01:40:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,64 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:01:46+00:00"
+   "newest": "2026-12-10T01:39:35+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "서울경제TV",
+   "title_en": "Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RYkdHaEpid3FqZjkwcUstd2VwR1R2S19ycHhCWTM3bU85RndJMVlDZUVWeVJHTkd1R0otaWMxSllGNHV2YXYxTjlzeFJWTk80WnVtckFjWjg1aW5PeFl1VjYwREU?oc=5",
+   "published_utc": "2026-12-10T01:39:35+00:00",
+   "title_original": "한은 “美 통화정책, 물가 안정 위한 긴축 기조 당분간 지속”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b2007cd639255abc"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS",
+   "url": "https://www.tradingview.com/news/dpa_afx:ccc0021ed45ee:0-china-pboc-conducts-cny244-5-bln-via-o-n-reverse-repo-thurs/",
+   "published_utc": "2026-12-10T01:38:10+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c4f835d76d62377a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081",
+   "url": "https://www.tradingview.com/news/dpa_afx:6d89579e5de02:0-china-sets-yuan-central-parity-at-6-7053-thurs-vs-6-7081/",
+   "published_utc": "2026-12-10T01:32:57+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f82225b1e7839863"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -364,16 +417,17 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
-   "title_en": "央行开展2445亿元隔夜逆回购操作",
+   "title_en": "The central bank launches 244.5 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93UXBqbWNXWHdZQUx5NkNKUWR6OWV2VE5iN1I1Nnd2Z19jVnhPSlZsWVVOVGMwNk9tOGFPYUIxSWgyMDlBVE84OGJuTzJHSHh2UElj?oc=5",
    "published_utc": "2026-12-10T01:21:00+00:00",
    "title_original": "央行开展2445亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
-    "monetary"
+    "monetary",
+    "fx"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "00d38d1279522e35"
@@ -672,6 +726,24 @@
    "live_wire": false,
    "manual": false,
    "id": "99d1bcbdf07a1751"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "KB Think",
+   "title_en": "Deputy Governor of the Bank of Korea Kwon Min-soo \"US monetary policy will continue to tighten... Check market impact\"",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QYWx6dDVnQzhNVHhwWkRsdWdqRFh0S0YwYUdoZ0dsVERwcl9yYXEwWGMzTmZfSG8zRXRtWHZ0T0pPNWRFQjQzOWpmZ2VpdGp5UTdYOG5DbG54b1hPYzhxZHM3T0hWVW1hT01rb0h4WFNldw?oc=5",
+   "published_utc": "2026-12-10T00:02:06+00:00",
+   "title_original": "권민수 한은 부총재 \"美 통화정책 긴축 이어갈 것…시장 영향 점검\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d3862a367bbf9da"
   },
   {
    "source_id": "tradingview_live",
@@ -51838,74 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a89962e1ad701a9f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Nvidia China Trouble Could Spill Over to These AI Chip Stocks",
-   "url": "https://www.tradingview.com/news/benzinga:fa9ae70b3094b:0-nvidia-china-trouble-could-spill-over-to-these-ai-chip-stocks/",
-   "published_utc": "2026-11-16T19:30:11+00:00",
-   "title_original": "Nvidia China Trouble Could Spill Over to These AI Chip Stocks",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "00fea5911f2f5943"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Tiger Global Management Cuts Share Stake In Meta, TSMC, GE Vernova",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46X150:0-tiger-global-management-cuts-share-stake-in-meta-tsmc-ge-vernova/",
-   "published_utc": "2026-11-16T19:25:58+00:00",
-   "title_original": "Tiger Global Management Cuts Share Stake In Meta, TSMC, GE Vernova",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2852bb5fd0637fc4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Advantest Stocks Tumble 11.12% as Tokyo Chip Selloff Drags Nikkei Below 60,00",
-   "url": "https://www.tradingview.com/news/gurufocus:cf4d76b26094b:0-advantest-stocks-tumble-11-12-as-tokyo-chip-selloff-drags-nikkei-below-60-00/",
-   "published_utc": "2026-11-16T18:58:23+00:00",
-   "title_original": "Advantest Stocks Tumble 11.12% as Tokyo Chip Selloff Drags Nikkei Below 60,00",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ee2fde1b989faf91"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "SK hynix Stocks Sink 7.89% Despite 80% Margin and 100 Trillion Won Payout",
-   "url": "https://www.tradingview.com/news/gurufocus:6eec97051094b:0-sk-hynix-stocks-sink-7-89-despite-80-margin-and-100-trillion-won-payout/",
-   "published_utc": "2026-11-16T18:54:57+00:00",
-   "title_original": "SK hynix Stocks Sink 7.89% Despite 80% Margin and 100 Trillion Won Payout",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "747a88deaa3b264c"
   },
   {
    "source_id": "manual_ia",
