@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T11:32:42.350176+00:00
+Última coleta: 2026-12-10T11:42:42.065561+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          900
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  874
+  🇯🇵 Japão          920
+  🇨🇳 China          901
+  🇹🇼 Taiwan         306
+  🇰🇷 Coreia do Sul  873
 
 ## O que já está no feed (não repita)
 
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
+  - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
+  - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
   - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
   - [china] China to Appropriately Expand Imports, Promote Balanced Trade Development
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Cactus and chips is TSMC's Arizona special dish
   - [korea] “Samsung Electronics and SK hynix Have 363 Trillion Won in Surplus Cash... Incentives Needed to Boost Dividend
   - [korea] Korea-U.S. Rate Gap Widens to 1 Percentage Point Again ... BOK Weighs Further Tightening Amid Weak Consumption
-  - [china] For the first time, China's automobile export volume exceeded 10 million units, an annual increase of 62.4% fr
-  - [japan] [October retail prices] One drive recorder was the highest in Naha City at 48,790 yen. The wards of Tokyo have
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T11:32:42+00:00",
+      "published_utc": "2026-12-10T11:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
