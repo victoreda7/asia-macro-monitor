@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T09:52:42.320203+00:00
+Última coleta: 2026-12-10T10:03:11.383468+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          922
+  🇯🇵 Japão          921
   🇨🇳 China          893
-  🇹🇼 Taiwan         305
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  880
 
 ## O que já está no feed (não repita)
 
+  - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
+  - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
   - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
   - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
   - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
   - [taiwan] TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach
-  - [japan] Bank of Japan likely to raise interest rates to around 1.5%; December meeting will be held for the first time 
-  - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T09:52:42+00:00",
+      "published_utc": "2026-12-10T10:03:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

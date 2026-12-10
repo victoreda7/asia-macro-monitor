@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T09:52:42.320203+00:00",
- "collected_at_utc": "2026-12-10T09:52:42.320203+00:00",
+ "generated_at_utc": "2026-12-10T10:03:11.383468+00:00",
+ "collected_at_utc": "2026-12-10T10:03:11.383468+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
+  "japan": 921,
   "china": 893,
-  "taiwan": 305,
+  "taiwan": 306,
   "korea": 880
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 56.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T09:48:19+00:00"
+   "newest": "2026-12-10T09:53:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T09:04:58+00:00"
+   "newest": "2026-12-10T09:48:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:01:48+00:00"
+   "newest": "2026-12-09T09:21:52+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T18:43:08+09:00"
+   "newest": "2026-12-10T19:00:13+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:43:41+00:00"
+   "newest": "2026-12-10T09:28:58+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:34:43+00:00"
+   "newest": "2026-12-10T09:47:59+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:49:39+00:00"
+   "newest": "2026-12-10T09:28:58+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T09:52:05+00:00"
+   "newest": "2026-12-10T10:02:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T09:28:00+00:00"
+   "newest": "2026-12-10T09:44:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China shares rise as bets on chipmakers rise after tighter US restrictions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L0LN:0/",
+   "published_utc": "2026-12-10T09:54:22+00:00",
+   "title_original": "Ações da China sobem com alta de apostas em fabricantes de chips após restrições mais rígidas dos EUA",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "f3f25e4697c45689"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4VTRwZ1ZESkRSajZoMEpwMnV6TG5MT2xnN1BEVVVKTUV0REdRaGdMRmplbzVDZmlPREZmdzZ6MjliWnZwalpCWWNidUFhSnk1TktxN0NvOHpPdWVFTndv?oc=5",
+   "published_utc": "2026-12-10T09:44:00+00:00",
+   "title_original": "瑞士央行維持0%利率不變緊盯通膨上升風險| 國際",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8607f58ae441e9be"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -1868,23 +1903,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1e10af086c9f4ab9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209010560:0-boj-faces-tougher-policy-path-amid-fed-tightening-market-talk/",
-   "published_utc": "2026-12-10T02:31:00+00:00",
-   "title_original": "BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8a6e8ba0f05e503f"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6051,8 +6069,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6066,7 +6084,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6569,23 +6587,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ef0f282861c3f956"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "published_utc": "2026-12-08T07:25:20+00:00",
-   "title_original": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "10c8ba3d092c33c2"
   },
   {
    "source_id": "investing_econ",
@@ -7271,6 +7272,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4e51d702e14eac5f"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "published_utc": "2026-12-08T02:44:00+00:00",
+   "title_original": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "10c8ba3d092c33c2"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51890,23 +51908,6 @@
    "live_wire": true,
    "manual": false,
    "id": "06f64812b60e59e4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Forvia Hella Wins Three Series-Production Radar Orders From Leading Chinese Car Manufacturers",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46X1UC:0-forvia-hella-wins-three-series-production-radar-orders-from-leading-chinese-car-manufacturers/",
-   "published_utc": "2026-11-17T12:10:36+00:00",
-   "title_original": "Forvia Hella Wins Three Series-Production Radar Orders From Leading Chinese Car Manufacturers",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "430003ec140f9c3c"
   },
   {
    "source_id": "manual_ia",
