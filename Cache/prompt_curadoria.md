@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T00:22:43.555387+00:00
+Última coleta: 2026-12-10T00:34:47.829958+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
-  🇨🇳 China          911
+  🇯🇵 Japão          921
+  🇨🇳 China          910
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  861
+  🇰🇷 Coreia do Sul  860
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
+  - [japan] JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%
+  - [japan] Corporate price index rose 7.7% in November, reflecting rising prices of petroleum-related products
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high By Investing.com
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
   - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
@@ -47,16 +50,13 @@ Total: 3000 manchetes
   - [japan] Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates
   - [china] Nvidia files delayed quarterly report amid growing governance concerns and scrutiny over chips in China
   - [japan] US dollar jumps against yen after Fed delivers hawkish rate hike
-  - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
   - [korea] The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%
   - [japan] Earnings are at record highs, and major securities companies with strong financial results are being asked wha
   - [japan] Aozora Bank is back from a huge deficit...President Omi reveals a growth strategy and unique profit model diff
+  - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
   - [japan] Yen hits 4-month low against dollar after Fed rate hike
   - [china] Tariffs, high raw material prices, Chinese competitors...Mazda President Katsuhiro Mogo talks about management
   - [japan] Fed chair expresses ``strong confidence'' in Bank of Japan governor's decision (Reuters)
-  - [japan] Fed's Warsh expresses confidence in Japan central bank chief
-  - [japan] Food service industry affected by consumption tax cut, support measures solidified, coupon issuance support al
-  - [japan] Consumption tax reduction bill: Ruling party says it will be voted on tomorrow, but opposition parties will no
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T00:22:43+00:00",
+      "published_utc": "2026-12-10T00:34:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

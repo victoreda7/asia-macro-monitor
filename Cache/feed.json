@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T00:22:43.555387+00:00",
- "collected_at_utc": "2026-12-10T00:22:43.555387+00:00",
+ "generated_at_utc": "2026-12-10T00:34:47.829958+00:00",
+ "collected_at_utc": "2026-12-10T00:34:47.829958+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
-  "china": 911,
+  "japan": 921,
+  "china": 910,
   "taiwan": 309,
-  "korea": 861
+  "korea": 860
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 154.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T00:13:38+00:00"
+   "newest": "2026-12-10T00:18:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:15:38+00:00"
+   "newest": "2026-12-09T08:33:46+00:00"
   },
   {
    "source_id": "ked_global",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T08:50:00+09:00"
+   "newest": "2026-12-10T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T08:23:47+09:00"
+   "newest": "2026-12-10T09:23:17+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T00:20:01+00:00"
+   "newest": "2026-12-10T00:30:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T20:12:16+00:00"
+   "newest": "2026-12-09T23:12:32+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -345,6 +345,58 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%",
+   "url": "https://www.tradingview.com/news/macenews:2c7639e4e094b:0-japan-nov-cgpi-import-index-28-0-y-y-in-yen-terms-for-12th-straight-rise-vs-oct-revised-up-to-26-5/",
+   "published_utc": "2026-12-10T00:28:00+00:00",
+   "title_original": "JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b3fdc2c13542450a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
+   "url": "https://www.tradingview.com/news/macenews:caaba1b20094b:0-japan-nov-cgpi-key-energy-prices-crude-oil-coal-products-20-1-vs-oct-15-9/",
+   "published_utc": "2026-12-10T00:27:00+00:00",
+   "title_original": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bb9a705f094735de"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Corporate price index rose 7.7% in November, reflecting rising prices of petroleum-related products",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89360",
+   "published_utc": "2026-12-10T00:23:17+00:00",
+   "title_original": "企業物価指数 11月は7.7％上昇 石油関連製品の値上がりを反映",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "370f3bcdaaa0353a"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Japan PPI rises more than expected in Nov to 4-mth high By Investing.com",
@@ -380,9 +432,9 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스 한민족센터",
+   "source_name": "매일경제 마켓",
    "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycHZZblQxbVRpLXp1VDA2T2k4aVhqSDVSWGNSTGs1dUNVQkgzWFVvMUNERHNJR3hLcmxZTHEtMDE4UWh3c21oQUhSdjBJRXQxSUFZalRkOC1XalRiX0diRUhjTzdvajFlQ3hBTnpGcm9EUE50?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6amJwWjgyR1AtUXQwZWRlNHViUWVLd1ZmT1VnMWlpcF9abTRCbndicVVoejdmb0FvdENLUHpsT3VCM0JsRWxKWjVkbjhRMll1X2c?oc=5",
    "published_utc": "2026-12-10T00:07:11+00:00",
    "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
    "region": "korea",
@@ -395,7 +447,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "142dee94c7cb158b"
+   "id": "bf41028ce347da9d"
   },
   {
    "source_id": "investing_econ",
@@ -539,7 +591,7 @@
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209010151:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010150:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
    "published_utc": "2026-12-09T23:51:00+00:00",
    "title_original": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
    "region": "japan",
@@ -550,7 +602,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "74c4d29cb8f1a387"
+   "id": "b6b12834c6673b61"
   },
   {
    "source_id": "mof_jp",
@@ -863,27 +915,6 @@
    "id": "268c36c6ae581499"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "What is the \"important statement\" hidden in the \"boring\" memoir of Bank of Japan Governor Kuroda? Why he “destroyed” his own economic policy with the consumption tax hike (Book review)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc0dBT3p3Qzdlbkp3dUZIVDkybU1aWVJlUEkxQkFlT0JfUzV0bEFEUnI2aEpURVpTenRxNk0yOVpEcmhuYU5ZbkdPSkZja0ZpSXVFdllTejJlOFNxVWJvT2QyNXROSm91QlUtS3Q2VkVSSDZXNVJyd3V2ZWVkQmM?oc=5",
-   "published_utc": "2026-12-09T21:08:07+00:00",
-   "title_original": "黒田前日銀総裁の“退屈な”回顧録に潜んでいた「重要な発言」とは？ 消費増税で自ら経済政策を“破壊した”理由（Bookレビュー）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "activity",
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ccb4015c655f7aa0"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "PRESS9",
    "title_en": "The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%",
@@ -933,6 +964,27 @@
    "live_wire": false,
    "manual": false,
    "id": "573ae6e0dbdce15b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "What is the \"important statement\" hidden in the \"boring\" memoir of Bank of Japan Governor Kuroda? Why he “destroyed” his own economic policy with the consumption tax hike (Book review)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc0dBT3p3Qzdlbkp3dUZIVDkybU1aWVJlUEkxQkFlT0JfUzV0bEFEUnI2aEpURVpTenRxNk0yOVpEcmhuYU5ZbkdPSkZja0ZpSXVFdllTejJlOFNxVWJvT2QyNXROSm91QlUtS3Q2VkVSSDZXNVJyd3V2ZWVkQmM?oc=5",
+   "published_utc": "2026-12-09T21:00:00+00:00",
+   "title_original": "黒田前日銀総裁の“退屈な”回顧録に潜んでいた「重要な発言」とは？ 消費増税で自ら経済政策を“破壊した”理由（Bookレビュー）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "activity",
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ccb4015c655f7aa0"
   },
   {
    "source_id": "nikkei_asia",
@@ -7274,6 +7326,23 @@
    "live_wire": false,
    "manual": false,
    "id": "85fbf7a33487c8a2"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWlkcG5hZXdreXdvR1ZqVVJEYm01Z0JxQVNsUU92ZG93OVRWbnFIaTZTYTJISnFyMEtXTEg0TU5raUd1a2JOc2VxTTBmUTRnUnY0S1lxSHlXVTJFX3h0bG5EN0dicVZDRDJHQ2RHTnJxRUFtSHBtSnVsbk12ZncyM1RCM2JsMFdNUVlwLUJ0dmZmNTFJUHhINEF2dDk4VEtPV2dQZFVMX1VfaFladkRuTzNHQmhGU1NFYS1QVjdn?oc=5",
+   "published_utc": "2026-12-07T06:43:45+00:00",
+   "title_original": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says By Reuters",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "df6e62eaeca17d65"
   },
   {
    "source_id": "investing_econ",
@@ -51835,74 +51904,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e899db11336d6641"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Could Strengthen Versus Dollar by Year-End — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261116005842:0-yen-could-strengthen-versus-dollar-by-year-end-market-talk/",
-   "published_utc": "2026-11-16T14:44:00+00:00",
-   "title_original": "Yen Could Strengthen Versus Dollar by Year-End — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1db69db7689f70c1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Samsung plans to build satellite chips at Texas fab for SpaceX: report",
-   "url": "https://www.tradingview.com/news/seekingalpha:684cfabe5094b:0-samsung-plans-to-build-satellite-chips-at-texas-fab-for-spacex-report/",
-   "published_utc": "2026-11-16T14:33:31+00:00",
-   "title_original": "Samsung plans to build satellite chips at Texas fab for SpaceX: report",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e72cba81ca9c70e9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Resources Power Posts October Net Generation Of Subsidiary Power Plants Up 20.9% To 20.1 MLN MWh",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46X0Q6:0-china-resources-power-posts-october-net-generation-of-subsidiary-power-plants-up-20-9-to-20-1-mln-mwh/",
-   "published_utc": "2026-11-16T14:06:54+00:00",
-   "title_original": "China Resources Power Posts October Net Generation Of Subsidiary Power Plants Up 20.9% To 20.1 MLN MWh",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f272dda633f49c9c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japanese Yen Offers Best Risk-Reward — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261116004598:0-japanese-yen-offers-best-risk-reward-market-talk/",
-   "published_utc": "2026-11-16T13:20:00+00:00",
-   "title_original": "Japanese Yen Offers Best Risk-Reward — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5655016a1ccaeb31"
   },
   {
    "source_id": "manual_ia",
