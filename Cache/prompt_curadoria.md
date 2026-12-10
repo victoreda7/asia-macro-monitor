@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T23:32:44.872767+00:00
+Última coleta: 2026-12-10T23:42:42.212391+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          902
-  🇨🇳 China          920
+  🇨🇳 China          922
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  868
+  🇰🇷 Coreia do Sul  866
 
 ## O que já está no feed (não repita)
 
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
+  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [japan] Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 an
+  - [china] China’s Strategy in the Race for AI Chip Supremacy
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
   - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
@@ -29,7 +31,6 @@ Total: 3000 manchetes
   - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
   - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
   - [japan] Bank of Japan's monetary policy meeting adjusts by raising policy interest rate to 1.5%... to respond to the r
-  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [korea] SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge
   - [china] Trump says US will extend China trade truce ahead of Xi meeting
   - [china] Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia's chip prices surge in Chinese black market after new US rule: report
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
-  - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T23:32:45+00:00",
+      "published_utc": "2026-12-10T23:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
