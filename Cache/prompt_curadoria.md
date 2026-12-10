@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T02:42:51.670914+00:00
+Última coleta: 2026-12-10T02:52:42.230058+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          915
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
   - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
   - [korea] Due to the US interest rate hike trend... Will loan interest rates rise further in the new year?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (LEAD) Seoul stocks open sharply higher after Fed's rate hike
   - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
   - [japan] JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%
-  - [japan] Corporate price index rose 7.7% in November, reflecting rising prices of petroleum-related products
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T02:42:51+00:00",
+      "published_utc": "2026-12-10T02:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
