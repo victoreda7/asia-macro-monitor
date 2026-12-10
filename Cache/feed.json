@@ -1,23 +1,23 @@
 {
- "generated_at_utc": "2026-12-10T23:42:42.212391+00:00",
- "collected_at_utc": "2026-12-10T23:42:42.212391+00:00",
+ "generated_at_utc": "2026-12-10T23:52:44.063320+00:00",
+ "collected_at_utc": "2026-12-10T23:52:44.063320+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 902,
-  "china": 922,
+  "japan": 903,
+  "china": 921,
   "taiwan": 310,
   "korea": 866
  },
- "elapsed_s": 29.8,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 48,
+   "count": 45,
    "error": "",
    "newest": "2026-12-10T16:30:00+09:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T23:31:56+00:00"
+   "newest": "2026-12-10T23:46:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 18,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T07:26:37+09:00"
+   "newest": "2026-12-11T08:42:10+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T22:57:24+00:00"
+   "newest": "2026-12-10T23:29:06+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T23:40:00+00:00"
+   "newest": "2026-12-10T23:51:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei May Fall After U.S. Inflation Raises Prospects of Fed Tightening — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210010586:0-nikkei-may-fall-after-u-s-inflation-raises-prospects-of-fed-tightening-market-talk/",
+   "published_utc": "2026-12-10T23:48:00+00:00",
+   "title_original": "Nikkei May Fall After U.S. Inflation Raises Prospects of Fed Tightening — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4f6ee32fac3e1167"
+  },
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
@@ -1619,24 +1637,6 @@
    "live_wire": true,
    "manual": false,
    "id": "29db60e74ddbe81f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Says Will Utilize Monetary Policy Tools Including Cuts on RRR and Interest Rates",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210002690_20261210002718:0-china-says-will-utilize-monetary-policy-tools-including-cuts-on-rrr-and-interest-rates/",
-   "published_utc": "2026-12-10T10:22:00+00:00",
-   "title_original": "China Says Will Utilize Monetary Policy Tools Including Cuts on RRR and Interest Rates",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "70b63b7b5e303f04"
   },
   {
    "source_id": "nhk_politics",
@@ -4487,6 +4487,24 @@
    "live_wire": false,
    "manual": false,
    "id": "508d1cf343672bfd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36kr",
+   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond? -36 krypton",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaF90dXQweUxOMlZVNXU2S0R2U0VtcU85SVVoV3JNOFBzNDV5MUxqVnhRWURMemdib2QzZjRIQXFoazRZaFUyV0tidTVvTjdx?oc=5",
+   "published_utc": "2026-12-09T15:44:00+00:00",
+   "title_original": "美联储加息，中国货币政策如何应对？-36氪",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d8c2530e09d340bb"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51895,24 +51913,6 @@
    "live_wire": false,
    "manual": false,
    "id": "25bcac193ec53da7"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank conducts RMB 700.2 billion overnight reverse repurchase operations today",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42YXNUbWtwY2RHQkNhOU9FQWRCTmVUeDU3SU5kQmtnalg5XzBQbFFSUHB5VU54UzVRb2llWE9ibUhwMEZ6bF9LVjJISzRBZkcxZ1ZHOFU4bHhXRnliaWN5VWNR?oc=5",
-   "published_utc": "2026-11-18T01:25:23+00:00",
-   "title_original": "央行今日进行7002亿元人民币隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "eaa3c7d27655a577"
   },
   {
    "source_id": "manual_ia",
