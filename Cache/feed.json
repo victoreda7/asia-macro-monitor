@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T10:42:51.487404+00:00",
- "collected_at_utc": "2026-12-10T10:42:51.487404+00:00",
+ "generated_at_utc": "2026-12-10T10:52:44.161782+00:00",
+ "collected_at_utc": "2026-12-10T10:52:44.161782+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 921,
+  "japan": 920,
   "china": 899,
-  "taiwan": 306,
+  "taiwan": 307,
   "korea": 874
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 30.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T08:55:00+00:00"
+   "newest": "2026-12-10T10:44:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T10:31:13+00:00"
+   "newest": "2026-12-10T10:36:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T10:42:01+00:00"
+   "newest": "2026-12-10T10:52:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:12:55+00:00"
+   "newest": "2026-12-10T08:14:55+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:54:30+00:00"
+   "newest": "2026-12-10T08:06:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T09:44:00+00:00"
+   "newest": "2026-12-10T10:29:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China Maps Out New Routes for AI Services Exports",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0M3Rm50YXZVMXVRa2Q4ZXZacjhKTmpjci1MNFYtaXJjdDQ1c0J5azUyTGprT1pfbnVJQWpsWjBIVElVb0J6LWVoT1lHUC0xbEJySHFRM3lxXzhTY3NiVTh1Y1ZXZWxJRmlrNDZJTW9rOXp3RmxKWWh4eGlmTUpTR0ZqUlJBWWtrYTY4N1ZuOHJMTnhPcVpLZGlZNXRUVmx1UXhUd0VBQQ?oc=5",
+   "published_utc": "2026-12-10T10:44:00+00:00",
+   "title_original": "China Maps Out New Routes for AI Services Exports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e2fe391976302a22"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -445,6 +462,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1a1deea3c67a7dc4"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Huida Export Control Review Gigabyte: Not Notified as Target of Investigation | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBId2p2Zi1aSTBKbzM2U2hDeXROSnF1dG0xaVRiS2c5ZHREQlotN3FFVTc3Z2RwMngtYkxBTmx6OXM1eXhiT0lUMENpTnd3MzRfNk5DVGpIbUNQTlNyQ1E?oc=5",
+   "published_utc": "2026-12-10T10:29:00+00:00",
+   "title_original": "輝達出口管制審查技嘉：未獲通知為調查對象| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c250a8fa56e9d928"
   },
   {
    "source_id": "investing_live",
@@ -6222,8 +6256,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6237,7 +6271,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51872,41 +51906,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1612ca8b3d096d02"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Rises Amid Fx Intervention Risks",
-   "url": "https://www.tradingview.com/news/dpa_afx:e21eab227b3da:0-yen-rises-amid-fx-intervention-risks/",
-   "published_utc": "2026-11-17T13:49:02+00:00",
-   "title_original": "Yen Rises Amid Fx Intervention Risks",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "32e186416a0f64ce"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "China's Ministry of Foreign Affairs opposes new U.S. rules for exporting advanced semiconductors",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261117de77425",
-   "published_utc": "2026-11-17T13:42:00+00:00",
-   "title_original": "中国外務省 米の先端半導体輸出新規則に反発",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "819da848ba232bb9"
   },
   {
    "source_id": "manual_ia",
