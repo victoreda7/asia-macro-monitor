@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T07:04:06.728481+00:00",
- "collected_at_utc": "2026-12-10T07:04:06.728481+00:00",
+ "generated_at_utc": "2026-12-10T07:12:42.934858+00:00",
+ "collected_at_utc": "2026-12-10T07:12:42.934858+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 925,
+  "japan": 924,
   "china": 897,
   "taiwan": 301,
-  "korea": 877
+  "korea": 878
  },
- "elapsed_s": 113.5,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 55,
    "error": "",
-   "newest": "2026-12-10T12:54:45+08:00"
+   "newest": "2026-12-10T14:04:52+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T06:54:27+00:00"
+   "newest": "2026-12-10T07:07:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:13:44+00:00"
+   "newest": "2026-12-10T07:07:35+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T06:24:07+00:00"
+   "newest": "2026-12-10T07:05:23+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T15:40:00+09:00"
+   "newest": "2026-12-10T16:02:59+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:22:06+00:00"
+   "newest": "2026-12-10T05:29:24+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T07:02:39+00:00"
+   "newest": "2026-12-10T07:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:34:00+00:00"
+   "newest": "2026-12-10T06:55:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T12:30:00+09:00"
+   "newest": "2026-12-10T16:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:53:57+00:00"
+   "newest": "2026-12-10T04:47:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:42:09+00:00"
+   "newest": "2026-12-10T07:03:29+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "7-Eleven Korea’s exports more than quintuple on K-food boom",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xbllfZTdtQ1pWdEprMzNaSVBDQ0lkQ0FHZmptbnVoZmdURTg4MXpLM1NGZDJxOFJUZ0J6ZkkxMGFYaGxJUHA3d29DTkFwSlBtdUpDWXd3Yk9rZUVraU5ST21hUjBWbVhN?oc=5",
+   "published_utc": "2026-12-10T07:07:35+00:00",
+   "title_original": "7-Eleven Korea’s exports more than quintuple on K-food boom",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b1c0490ffb74c57d"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "파이낸셜뉴스",
+   "title_en": "The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SYmstVFFVbmQzVjgtbWlQc0NMYWNNWXdOVnd1SDhDVHBJeHdMRVNfS2NRZU1pMmFTd1lGU1ZSQS1qVnRnNTIyNGZBQW1LRTRuYkJCWXZSR0N2QQ?oc=5",
+   "published_utc": "2026-12-10T07:03:29+00:00",
+   "title_original": "한은 기준금리 추가 인상 무게..내년 최고 3.75%까지 열려 있어",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5127fcdbcb32909f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Nikkei ends higher as investors look past Fed rate hike",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L05H:0-japan-s-nikkei-ends-higher-as-investors-look-past-fed-rate-hike/",
+   "published_utc": "2026-12-10T07:01:29+00:00",
+   "title_original": "Japan's Nikkei ends higher as investors look past Fed rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d786e101a4362c80"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "머니투데이",
@@ -1852,23 +1903,6 @@
    "id": "1e0d83f3c79e4483"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "7-Eleven Korea’s exports more than quintuple on K-food boom",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xbllfZTdtQ1pWdEprMzNaSVBDQ0lkQ0FHZmptbnVoZmdURTg4MXpLM1NGZDJxOFJUZ0J6ZkkxMGFYaGxJUHA3d29DTkFwSlBtdUpDWXd3Yk9rZUVraU5ST21hUjBWbVhN?oc=5",
-   "published_utc": "2026-12-10T01:07:34+00:00",
-   "title_original": "7-Eleven Korea’s exports more than quintuple on K-food boom",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b1c0490ffb74c57d"
-  },
-  {
    "source_id": "gn_jp_reuters",
    "source_name": "Reuters",
    "title_en": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
@@ -2061,23 +2095,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b3fdc2c13542450a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
-   "url": "https://www.tradingview.com/news/macenews:9b0a412d6094b:0-japan-nov-cgpi-key-energy-prices-crude-oil-coal-products-20-1-vs-oct-15-9/",
-   "published_utc": "2026-12-10T00:27:00+00:00",
-   "title_original": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8d2a4e945233f01e"
   },
   {
    "source_id": "nhk_economy",
@@ -51887,24 +51904,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c07907aa3ee5da1"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Local Finance Council “Take concrete steps through tax reform to correct uneven distribution of taxes”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261117de77257",
-   "published_utc": "2026-11-17T09:29:00+00:00",
-   "title_original": "地方財政審議会“税の偏在是正へ税制改正で具体的取り組みを”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "41bdf8b29059bc35"
   },
   {
    "source_id": "manual_ia",

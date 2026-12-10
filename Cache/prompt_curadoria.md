@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T07:04:06.728481+00:00
+Última coleta: 2026-12-10T07:12:42.934858+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
+  🇯🇵 Japão          924
   🇨🇳 China          897
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  877
+  🇰🇷 Coreia do Sul  878
 
 ## O que já está no feed (não repita)
 
+  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
+  - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
+  - [japan] Japan's Nikkei ends higher as investors look past Fed rate hike
   - [korea] The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next 
   - [japan] Food consumption tax reduction bill agreed with Prime Minister Asutaka after questioning Liberal Democratic Pa
   - [taiwan] NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
   - [korea] Banks to set more reserves against high-risk mortgage loans
   - [korea] Household loans rise to fresh record high despite tightened rules, higher rates
-  - [korea] Why is SK Hynix stock rallying today?
-  - [korea] Why is Samsung Electronics stock rising today?
-  - [japan] Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T07:04:06+00:00",
+      "published_utc": "2026-12-10T07:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
