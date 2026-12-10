@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T06:12:48.811157+00:00",
- "collected_at_utc": "2026-12-10T06:12:48.811157+00:00",
+ "generated_at_utc": "2026-12-10T06:22:42.369647+00:00",
+ "collected_at_utc": "2026-12-10T06:22:42.369647+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
+  "japan": 923,
   "china": 899,
   "taiwan": 303,
-  "korea": 876
+  "korea": 875
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T03:21:00+00:00"
+   "newest": "2026-12-10T05:23:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:02:00+00:00"
+   "newest": "2026-12-10T06:14:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T05:59:15+00:00"
+   "newest": "2026-12-10T06:06:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T05:36:22+00:00"
+   "newest": "2026-12-10T06:06:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T04:05:06+00:00"
+   "newest": "2026-12-10T05:59:15+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T03:23:44+00:00"
+   "newest": "2026-12-10T06:13:44+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T06:05:01+00:00"
+   "newest": "2026-12-10T06:15:34+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T12:35:00+09:00"
+   "newest": "2026-12-10T15:15:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T06:02:28+00:00"
+   "newest": "2026-12-10T06:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261210a.htm",
+   "published_utc": "2026-12-10T06:15:00+00:00",
+   "title_original": "Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "55b165b9b47e7819"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "BOJ to raise its policy rate to 1.5% next week",
@@ -362,6 +379,23 @@
    "id": "4b205cc6a3b8308c"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "TSMC’s November sales jump 64% as AI chip demand remains strong",
+   "url": "https://www.tradingview.com/news/seekingalpha:439ac9228094b:0-tsmc-s-november-sales-jump-64-as-ai-chip-demand-remains-strong/",
+   "published_utc": "2026-12-10T06:05:53+00:00",
+   "title_original": "TSMC’s November sales jump 64% as AI chip demand remains strong",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9751c1358af05673"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom",
@@ -377,6 +411,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8e2931bbca9a9a85"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "TSMC’s November revenue jumps 63.5% y/y on AI demand",
+   "url": "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208",
+   "published_utc": "2026-12-10T06:00:41+00:00",
+   "title_original": "TSMC’s November revenue jumps 63.5% y/y on AI demand",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aa032908f65ed1d3"
   },
   {
    "source_id": "tradingview_live",
@@ -448,23 +499,6 @@
    "id": "a5306d19d70e0296"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC's November revenue jumps 63.5% y/y on AI demand",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47L01N:0-tsmc-s-november-revenue-jumps-63-5-y-y-on-ai-demand/",
-   "published_utc": "2026-12-10T05:49:37+00:00",
-   "title_original": "TSMC's November revenue jumps 63.5% y/y on AI demand",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f004b64772301908"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The U.S. Federal Reserve raises interest rates in a hawk-like manner. China Economic and Social Council: Taiwan’s central bank is under increased pressure | Sankei",
@@ -532,6 +566,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e95df378e827c2da"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczVPWW1zak91VE9zQmtJZDdIbHZ0RnUyVl9ZRHZPVHNpbnQzZEl1T1BueWZYQUdydElVaUlLZmx6SG1YakhrZGw3NGlDalBrSU5lMEI0VTh2dDlybnY1bGVBRFQ2cnhKZmlRcHhlc0NWQjluV1lhSDdfRTFtdHRyTjBBZ1FTVE45RTZmcWtpQm9RZVFyZEFTa2d3SDN2bHFwZFQtWl96SmtaWFU5OUp3?oc=5",
+   "published_utc": "2026-12-10T05:23:00+00:00",
+   "title_original": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e6edc29d209e186"
   },
   {
    "source_id": "tradingview_live",
@@ -1311,24 +1363,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5131b9fb64f7abb0"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczVPWW1zak91VE9zQmtJZDdIbHZ0RnUyVl9ZRHZPVHNpbnQzZEl1T1BueWZYQUdydElVaUlLZmx6SG1YakhrZGw3NGlDalBrSU5lMEI0VTh2dDlybnY1bGVBRFQ2cnhKZmlRcHhlc0NWQjluV1lhSDdfRTFtdHRyTjBBZ1FTVE45RTZmcWtpQm9RZVFyZEFTa2d3SDN2bHFwZFQtWl96SmtaWFU5OUp3?oc=5",
-   "published_utc": "2026-12-10T01:53:00+00:00",
-   "title_original": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e6edc29d209e186"
   },
   {
    "source_id": "tradingview_live",
@@ -51871,40 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a65bf19b990e0d4d"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "[Exclusive] 1 Trillion Won Investment in Rare Earth Supply Chain... POSCO International Eyed for National Growth Fund’s First Key Minerals Investment",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wV2FJOEtXQlZ6OEZHNTFrMThrVTJlcExqU21YX0g5cVIzZmIxMjNUWGtEajlyQmFkWnJSUWxMWnZmNGRVRHZXdWJJUzU3Y3M5WEgw?oc=5",
-   "published_utc": "2026-11-17T08:21:58+00:00",
-   "title_original": "[Exclusive] 1 Trillion Won Investment in Rare Earth Supply Chain... POSCO International Eyed for National Growth Fund’s First Key Minerals Investment",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4ffe30f7ef05bdf1"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The catering industry cannot withstand inflation. Five brands in Wacheng will increase their prices by about 3.6% starting from 11/24.",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5POVJVY0lDUHBUWGNxQWRyUGRKa3FmVnlJYXZjSnFuMUhLYktfTXUwbEcyRU44NXE4VWxld2t0c1lqOGE4YmJ5Zy1uVmRRSUVkQlhaUUUtMksyZnB1dWc?oc=5",
-   "published_utc": "2026-11-17T08:12:00+00:00",
-   "title_original": "餐飲業扛不住通膨 瓦城11/24起5品牌調漲約3.6%",
-   "region": "taiwan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "38a5d5b8a8fe6a5a"
   },
   {
    "source_id": "manual_ia",
