@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T16:52:42.469499+00:00",
- "collected_at_utc": "2026-12-10T16:52:42.469499+00:00",
+ "generated_at_utc": "2026-12-10T17:03:12.801872+00:00",
+ "collected_at_utc": "2026-12-10T17:03:12.801872+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 910,
-  "china": 915,
+  "japan": 908,
+  "china": 917,
   "taiwan": 307,
   "korea": 868
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 55.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T16:46:20+00:00"
+   "newest": "2026-12-10T16:54:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T16:36:24+00:00"
+   "newest": "2026-12-10T16:54:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T14:37:42+00:00"
+   "newest": "2026-12-10T14:41:26+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T16:51:49+00:00"
+   "newest": "2026-12-10T17:02:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary",
+   "url": "https://www.tradingview.com/news/tradingview:d1eb39f4a8f44:0-hong-yuan-3q-2026-revenue-41-02k-eps-0-10-q-summary/",
+   "published_utc": "2026-12-10T17:01:00+00:00",
+   "title_original": "Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6bf841cd3042e685"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -497,6 +514,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6561d6eda46287b5"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
+   "published_utc": "2026-12-10T14:51:40+00:00",
+   "title_original": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "41fe1a05f67f6217"
   },
   {
    "source_id": "tradingview_live",
@@ -1466,24 +1500,6 @@
    "live_wire": false,
    "manual": false,
    "id": "279cbc8f6e27622e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210002274:0-advanced-chip-packaging-testing-seen-critical-to-china-s-supply-chain-market-talk/",
-   "published_utc": "2026-12-10T09:09:00+00:00",
-   "title_original": "Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "75bc32179429b4f5"
   },
   {
    "source_id": "kantei_jnews",
@@ -6796,8 +6812,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6811,7 +6827,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7728,7 +7744,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
+   "source_name": "news.qq.com",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
@@ -11197,6 +11213,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "https://m.capwhale.com/",
+   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHhvNUFGNmxfUUl6NFZSVEpWTHdZV09DSlFTbFphS19IOG05YUVFem9OQnh5eUZuVlZuVE9wbzQ3dW1PSnp3bHl6bURuTHQyR1I2OE5oNGF0MjJhMlY4UjRkQmM4NlRSU0NVUkp4end0bUpEWWhaMGZhUXBLYXBOUHVtdnRBenJrN1hWc2JvQjU4Zw?oc=5",
+   "published_utc": "2026-12-07T01:32:54+00:00",
+   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b9bd4ecebf379c04"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新浪网",
    "title_en": "The central bank's reverse repurchase operation achieved a net withdrawal of 382.5 billion yuan on the same day",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTkF1XzNEOFhsVFhEd1lsakp0endMSlJOcXhpT0lWNjNFc012NlJfcWdiUlVKWUJELVU0NzRNc041SUVVS3pkaEVjOA?oc=5",
@@ -11212,24 +11246,6 @@
    "live_wire": false,
    "manual": false,
    "id": "030779cb219d68be"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCZVFQdnc3NVNnZTJwYlJ2cFhWcUJaYU9GYTFueXpjUTd6R1ctNGpGYmxjUlhZQjVFV0Qxd1JZZEY3OW1Hb3l0VjNiRGFrcWU4MTRtV2lSRXh1bUdrQ1hONA?oc=5",
-   "published_utc": "2026-12-07T01:26:04+00:00",
-   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed33add6e6b4827c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -15154,10 +15170,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
+   "source_name": "中新经纬",
    "title_en": "The central bank launched a 223 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWDlyNTNsenJxQzBJOGczZkpQQ3I4Y2prV0NGSUtvV2JMSExNN0MzeUNNOFJ0Q2pId0hEM1RnRlBpZS1VN05vdmJldFJqQnY0QlRz?oc=5",
-   "published_utc": "2026-12-04T01:21:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TcmZnaHU2YkIxbGxTdVhQOEkybHh0NVBrZjBiV2t1d3hFamx3NllOX0N5VjFUM200T0RXU0VZcHo4bGh6RWRiNWREYWZJVkJ1VENab3d4ZU1ZNFNNS1dPRHNSOFo?oc=5",
+   "published_utc": "2026-12-04T01:24:00+00:00",
    "title_original": "央行开展2230亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -15168,7 +15184,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "d8aeadbfd8ac80f0"
+   "id": "081854608a9a78f9"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -15326,6 +15342,24 @@
    "live_wire": false,
    "manual": false,
    "id": "34f24379f51adc44"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "华人头条",
+   "title_en": "Today's Highlights | The People's Bank of China to Conduct 800 Billion Yuan in Outright Reverse Repo Operations_Suriname_News",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBubHdyOVc0UnBGdlhCbTFFQzlLaVlMTFRCTjE5a21UTDk0NVpldUtHYVVGR3lSWVNGNk5vUHNqRVlCYmp2QjFWMWU3Z050TEpNSUxCVmZqMlNyY2dmN3Fn?oc=5",
+   "published_utc": "2026-12-04T00:35:00+00:00",
+   "title_original": "今日看点｜央行将开展8000亿元买断式逆回购操作_苏里南_新闻",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2d7e3f61bf04542e"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51879,40 +51913,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8d4828c08db43604"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT IMPORTS +21.6 Y/Y (SEPT +18.9%), 9TH STRAIGHT RISE; MEDIAN FORECAST +27.0%",
-   "url": "https://www.tradingview.com/news/macenews:89ba3b633094b:0-japan-oct-imports-21-6-y-y-sept-18-9-9th-straight-rise-median-forecast-27-0/",
-   "published_utc": "2026-11-17T23:52:00+00:00",
-   "title_original": "JAPAN OCT IMPORTS +21.6 Y/Y (SEPT +18.9%), 9TH STRAIGHT RISE; MEDIAN FORECAST +27.0%",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5278a2e0c618c250"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT EXPORTS +20.5% Y/Y (SEPT REVISED +16.5%), 14TH STRAIGHT RISE; MEDIAN FORECAST +22.0%",
-   "url": "https://www.tradingview.com/news/macenews:7c96b30f6094b:0-japan-oct-exports-20-5-y-y-sept-revised-16-5-14th-straight-rise-median-forecast-22-0/",
-   "published_utc": "2026-11-17T23:51:00+00:00",
-   "title_original": "JAPAN OCT EXPORTS +20.5% Y/Y (SEPT REVISED +16.5%), 14TH STRAIGHT RISE; MEDIAN FORECAST +22.0%",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f09acceeed818d98"
   },
   {
    "source_id": "manual_ia",

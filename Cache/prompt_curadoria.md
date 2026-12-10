@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T16:52:42.469499+00:00
+Última coleta: 2026-12-10T17:03:12.801872+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          910
-  🇨🇳 China          915
+  🇯🇵 Japão          908
+  🇨🇳 China          917
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  868
 
 ## O que já está no feed (não repita)
 
+  - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
   - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
   - [china] Trump Says US Will Extend Its Trade Truce With China
+  - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
   - [china] China to Appropriately Expand Imports, Promote Balanced Trade Development
   - [china] China Says Will 'Resolutely' and 'Orderly' Resolve Local Government Debt Risks
-  - [china] China Says Will Implement Targeted Policies to Destock Existing Housing Inventory
-  - [china] China Plans to Improve Policies Supporting Housing Demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T16:52:42+00:00",
+      "published_utc": "2026-12-10T17:03:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
