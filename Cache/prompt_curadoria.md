@@ -7,20 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T03:12:43.322800+00:00
+Última coleta: 2026-12-10T03:22:42.765908+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          907
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  870
+  🇯🇵 Japão          918
+  🇨🇳 China          906
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  871
 
 ## O que já está no feed (não repita)
 
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
+  - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
   - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
-  - [japan] Dollar firms after Fed's hawkish hike; weak yen spurs trader caution
   - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
   - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [korea] D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
+  - [korea] US Federal Reserve raises interest rates to 4%... The Bank of Korea's monetary policy calculations have become
   - [korea] Austerity wave in the US... Interest rate burden placed on the Bank of Korea
   - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
   - [korea] US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
-  - [china] US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T03:12:43+00:00",
+      "published_utc": "2026-12-10T03:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
