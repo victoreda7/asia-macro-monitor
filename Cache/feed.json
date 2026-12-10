@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T13:22:47.925062+00:00",
- "collected_at_utc": "2026-12-10T13:22:47.925062+00:00",
+ "generated_at_utc": "2026-12-10T13:33:11.640211+00:00",
+ "collected_at_utc": "2026-12-10T13:33:11.640211+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
-  "china": 903,
+  "japan": 920,
+  "china": 905,
   "taiwan": 303,
   "korea": 872
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 57.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T13:18:56+00:00"
+   "newest": "2026-12-10T13:31:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T22:07:00+09:00"
+   "newest": "2026-12-10T22:29:12+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T22:20:03+09:00"
+   "newest": "2026-12-10T22:29:12+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T13:21:34+00:00"
+   "newest": "2026-12-10T13:31:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:32:00+00:00"
+   "newest": "2026-12-10T13:18:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Bank of Korea Q3 data shows tech GVA surged on memory prices",
+   "url": "https://www.investing.com/news/economy-news/bank-of-korea-q3-data-shows-tech-gva-surged-on-memory-prices-93CH-5079407",
+   "published_utc": "2026-12-10T13:27:09+00:00",
+   "title_original": "Bank of Korea Q3 data shows tech GVA surged on memory prices",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "957c91254c90f616"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China says EU plan to cut reliance will disrupt trade, investment, supply chain",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45L047:0-china-says-eu-plan-to-cut-reliance-will-disrupt-trade-investment-supply-chain/",
+   "published_utc": "2026-12-10T13:13:29+00:00",
+   "title_original": "China says EU plan to cut reliance will disrupt trade, investment, supply chain",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "add5798f8dea61b4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1665,23 +1699,6 @@
    "id": "43c1935c91e9b84c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46N04R:0-itochu-to-invest-more-than-100-billion-yen-in-air-water-nikkei-says/",
-   "published_utc": "2026-12-10T06:35:17+00:00",
-   "title_original": "Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9544c5a1f67d365b"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Machine Tool Association: Exports of complete machines and components increased monthly in November, market demand recovered | Industrial Economics",
@@ -2566,7 +2583,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
+   "source_name": "同花顺",
    "title_en": "Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VeDJsY3RZTFpTank0alNmanZZczlhVDFCNGU3X0M0Mk43NVpyVDdiSDZmalNsUDc1cG00QWxFcnN5bENaZEwzd0ZZcGZKV2VxdmFrU2NZNy00MmczRUE?oc=5",
    "published_utc": "2026-12-10T01:27:07+00:00",
@@ -2599,6 +2616,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ff040e8f9cd36727"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "www.caiwennews.com",
+   "title_en": "Central Bank: Launches 244.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNGpmWGNYQm9GUHptNVVxNEJaWVpPZ2xTRWYwYUo3QnpLODFMLV9ta2hKUTFpWFc3TTdsQzlLdFA2bXRrMTVrVlYwMTdLWUx5RUF5NXhLVmVIT001?oc=5",
+   "published_utc": "2026-12-10T01:24:57+00:00",
+   "title_original": "央行：开展2445亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "328c3ecab1b74ac5"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6487,8 +6522,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6502,7 +6537,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51884,42 +51919,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d9b1256ab89a4386"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Will housing prices in Seoul be put on hold due to concerns about an interest rate hike? Selective adjustment weight rather than plunge",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRWF3QS1LbEtBZHY0dlV5Y19fVzhxNjRBRkdIZnp2Zl9xaHJIcHc5U3ZxZjdQb0JhQ3pVNk45bmtka2h4c29WZ3NhdDUzTm9TZjFtdkZIRlQzY183?oc=5",
-   "published_utc": "2026-11-17T21:00:00+00:00",
-   "title_original": "기준금리 인상 우려에 서울 집값 제동 걸리나…급락보다 선별 조정 무게",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "825c3b97e3c6bbd7"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax cut: Ruling party \"accepts opposition party's insistence on passing through deliberations\"",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261118de77460",
-   "published_utc": "2026-11-17T20:19:00+00:00",
-   "title_original": "消費税減税 与党\"審議積み上げ成立を\"野党\"主張受け入れを\"",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5a3c3f648fbd925b"
   },
   {
    "source_id": "manual_ia",

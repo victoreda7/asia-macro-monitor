@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T13:22:47.925062+00:00
+Última coleta: 2026-12-10T13:33:11.640211+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          922
-  🇨🇳 China          903
+  🇯🇵 Japão          920
+  🇨🇳 China          905
   🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea Q3 data shows tech GVA surged on memory prices
+  - [china] China says EU plan to cut reliance will disrupt trade, investment, supply chain
   - [china] Brazil raises 4.5 billion yuan in debut bond issuance in China
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [The key to a "reversal" in Japanese stocks] Factors behind the "slow return" of the Nikkei Stock Average/What
   - [japan] What is the impact of “high prices” on the dining table? "Curry and rice prices have fallen by 35 yen since Ja
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
-  - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
-  - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T13:22:48+00:00",
+      "published_utc": "2026-12-10T13:33:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
