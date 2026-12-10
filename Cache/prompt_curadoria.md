@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T13:03:24.666979+00:00
+Última coleta: 2026-12-10T13:12:44.734578+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          903
+  🇯🇵 Japão          922
+  🇨🇳 China          902
   🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
+  - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
   - [china] China commits to more balanced trade before meeting between Trump and Xi
   - [china] China says domestic demand, employment are top 2027 priorities
   - [japan] Yomiuri: Japan to Raise Security Spending to 3% of GDP by Fiscal 2031
@@ -25,7 +27,6 @@ Total: 3000 manchetes
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
-  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
   - [japan] Bank of Japan plans to discuss interest rate hike at December meeting 1.25% → 1.5% to prevent price rise from 
-  - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T13:03:24+00:00",
+      "published_utc": "2026-12-10T13:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
