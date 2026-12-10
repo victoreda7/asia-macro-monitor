@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T06:22:42.369647+00:00
+Última coleta: 2026-12-10T06:34:50.843169+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
+  🇯🇵 Japão          922
   🇨🇳 China          899
-  🇹🇼 Taiwan         303
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  875
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
   - [japan] BOJ to raise its policy rate to 1.5% next week
   - [taiwan] TSMC’s November sales jump 64% as AI chip demand remains strong
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's SK Hynix considers chip back-end processing facility in Malaysia
   - [japan] Stock price rises slightly due to strong financial results of major US semiconductor companies
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
-  - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T06:22:42+00:00",
+      "published_utc": "2026-12-10T06:34:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

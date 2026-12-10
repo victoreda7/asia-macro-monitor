@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T06:22:42.369647+00:00",
- "collected_at_utc": "2026-12-10T06:22:42.369647+00:00",
+ "generated_at_utc": "2026-12-10T06:34:50.843169+00:00",
+ "collected_at_utc": "2026-12-10T06:34:50.843169+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 923,
+  "japan": 922,
   "china": 899,
-  "taiwan": 303,
+  "taiwan": 304,
   "korea": 875
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 157.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T06:15:34+00:00"
+   "newest": "2026-12-10T06:24:07+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T14:14:00+09:00"
+   "newest": "2026-12-10T15:30:03+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:23+00:00"
+   "newest": "2026-12-10T01:50:19+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:14:28+00:00"
+   "newest": "2026-12-10T05:50:03+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T06:22:00+00:00"
+   "newest": "2026-12-10T06:33:27+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:23:03+00:00"
+   "newest": "2026-12-10T06:00:23+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210000812:0-table-taiwan-semiconductor-mfg-nov-rev-nt-561-91b-vs-nt-343-61b/",
+   "published_utc": "2026-12-10T06:26:00+00:00",
+   "title_original": "Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "13b73dcffa7dd459"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -1957,23 +1974,6 @@
    "live_wire": true,
    "manual": false,
    "id": "bae445152e4b443d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%",
-   "url": "https://www.tradingview.com/news/dpa_afx:b30b437aba96a:0-japan-nov-corp-goods-price-index-0-6-m-m-oct-1-0/",
-   "published_utc": "2026-12-10T00:06:01+00:00",
-   "title_original": "JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1cb3da9c77a0f089"
   },
   {
    "source_id": "gn_jp_yahoo",
