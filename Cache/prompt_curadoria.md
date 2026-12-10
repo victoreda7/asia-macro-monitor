@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T14:22:50.228631+00:00
+Última coleta: 2026-12-10T14:32:50.617278+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          916
-  🇨🇳 China          907
+  🇯🇵 Japão          915
+  🇨🇳 China          908
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump Says US Will Extend China Trade Truce
+  - [china] Trump on China: will extend trade truce
+  - [china] Nvidia's chip prices surge in Chinese black market after new US rule: report
+  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
   - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
   - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
@@ -34,7 +38,6 @@ Total: 3000 manchetes
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
-  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
   - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Says Will Utilize Monetary Policy Tools Including Cuts on RRR and Interest Rates
   - [china] China Pledges Moderately Loose Monetary Policy
   - [china] China to Optimize Fiscal Expenditure, Increase Transfer Payments to Local Governments
-  - [china] China Pledges Appropriate Fiscal Deficit, Debt Scale, Fiscal Expenditure
-  - [china] China Pledges to Take More Proactive, Effective Fiscal Policy
-  - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T14:22:50+00:00",
+      "published_utc": "2026-12-10T14:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
