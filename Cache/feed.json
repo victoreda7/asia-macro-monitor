@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T01:43:07.060100+00:00",
- "collected_at_utc": "2026-12-10T01:43:07.060100+00:00",
+ "generated_at_utc": "2026-12-10T01:52:44.195979+00:00",
+ "collected_at_utc": "2026-12-10T01:52:44.195979+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
-  "china": 911,
+  "japan": 917,
+  "china": 910,
   "taiwan": 307,
-  "korea": 864
+  "korea": 866
  },
- "elapsed_s": 52.3,
+ "elapsed_s": 30.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:54:20+00:00"
+   "newest": "2026-12-10T00:41:26+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T01:31:10+00:00"
+   "newest": "2026-12-10T01:42:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T01:40:57+00:00"
+   "newest": "2026-12-10T01:50:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T20:55:07+00:00"
+   "newest": "2026-12-10T01:45:31+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:58:00+00:00"
+   "newest": "2026-12-09T23:39:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:44:32+00:00"
+   "newest": "2026-12-10T01:35:09+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Nikkei rises as investors look past Fed rate hike",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0O9:0-japan-s-nikkei-rises-as-investors-look-past-fed-rate-hike/",
+   "published_utc": "2026-12-10T01:47:48+00:00",
+   "title_original": "Japan's Nikkei rises as investors look past Fed rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c74ed064ca9c3e99"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Bond yields fall in Nov. despite BOK's rate hike",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43dXFFYlB5T29odE9SY2tKSXNSVlFZZWdiWU5idm9NUXJ1U2lSRlMzYkI4c19MMTZWNy1kYWg5RFRaT3lGa1ZBMTY4eUZ3TV9fWFBIQk1UY3pUQQ?oc=5",
+   "published_utc": "2026-12-10T01:45:31+00:00",
+   "title_original": "Bond yields fall in Nov. despite BOK's rate hike",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7a045c8a5db1da73"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "서울경제TV",
@@ -379,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "c4f835d76d62377a"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aOTV1SkF6MG5XaF9MUHFKRUJIYURFWXJCWV9BV1dhYWpRbHJPa2hUQ1k1V1RTdTJMeTBkZHBuaVdvWXc3b2Z1YXlsVQ?oc=5",
+   "published_utc": "2026-12-10T01:35:09+00:00",
+   "title_original": "D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab26b69f4b1782ef"
   },
   {
    "source_id": "tradingview_live",
@@ -431,6 +482,23 @@
    "live_wire": false,
    "manual": false,
    "id": "00d38d1279522e35"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴닉",
+   "title_en": "US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase and impact on Korean economy 📈",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85MXZLUm9CYXNSTVlvcTF3TVFmQkMxSFlNZlR0cE1RZnRTMUcwTDQ2RW5Cbl95T045MjdheEFYSlRrdVFsZmFlSFdBcmhieTlzNFE4?oc=5",
+   "published_utc": "2026-12-10T01:20:00+00:00",
+   "title_original": "미국 연준 기준금리 0.25%p 인상, 내년에도 두 차례 더? 금리 인상 배경과 한국 경제 영향 📈",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74cc78a2912015d6"
   },
   {
    "source_id": "korea_herald_biz",
@@ -881,6 +949,24 @@
    "live_wire": false,
    "manual": false,
    "id": "af611863e192652e"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
+   "published_utc": "2026-12-09T23:11:00+00:00",
+   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6de3b3db98925ca9"
   },
   {
    "source_id": "investing_live",
@@ -1387,24 +1473,6 @@
    "id": "528d5864fcfbe58c"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
-   "published_utc": "2026-12-09T18:58:00+00:00",
-   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6de3b3db98925ca9"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
@@ -1713,7 +1781,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
    "published_utc": "2026-12-09T13:45:25+00:00",
@@ -2124,7 +2192,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China’s Producer Inflation Cools for First Time in Four Months",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
    "published_utc": "2026-12-09T08:28:39+00:00",
@@ -2450,23 +2518,6 @@
    "id": "9fdb4981f24dfc33"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-   "published_utc": "2026-12-09T05:46:03+00:00",
-   "title_original": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "68b198378dea2ffb"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 3:00 p.m. - Diet sources (Reuters)",
@@ -2638,6 +2689,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27e6cba8ee2789fe"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+   "published_utc": "2026-12-09T04:13:54+00:00",
+   "title_original": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79bf1ae26d2be51f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3595,7 +3663,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEtSYm01R3A4cWgwbGpRQkszWTd3aDF2YzlQeXRzRlNmWHhqcjhqWWl1MEx5X3NBS0xYTFZJUEFIdFVwb2FuZVFfbGRlaUpMUVlUN3BmWGpld09BbGJRekFQYTdmSHJMU0lLVHphc3V6eDVNbEdxaHZvaDNaeEVacHdmX1JwVW51eWJPSXVuTTdlTXZva2p5RzhKaUFRRkFaRmRpaU9paFpRUkdoRHY2UkhHSjA?oc=5",
    "published_utc": "2026-12-08T22:40:14+00:00",
@@ -4018,23 +4086,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e0d4f4d3de43f1d1"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
-   "published_utc": "2026-12-08T14:16:00+00:00",
-   "title_original": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "79bf1ae26d2be51f"
   },
   {
    "source_id": "tradingview_live",
@@ -4850,6 +4901,23 @@
    "live_wire": false,
    "manual": false,
    "id": "afcba7ecf3bf95cb"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "published_utc": "2026-12-08T07:07:00+00:00",
+   "title_original": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "68b198378dea2ffb"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51840,76 +51908,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9693eef3ae345625"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "The famous soba, which has been priced at 555 yen for 40 years, is suddenly priced at 1,110 yen...The reason why the station cafeteria, which has been in the red for a long time, decided to \"raise the price by about twice\" | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964932?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-16T21:00:00+00:00",
-   "title_original": "40年間｢555円｣だった名物そばを､いきなり｢1110円｣に…《赤字続きの駅食堂》が\"約2倍の値上げ\"を決断した理由 | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d422533c78ba70e0"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Will the \"smart cash register special demand\" return due to food tax cuts? Reasons why smart cash registers and Recruit are cautious even with 78.1 billion yen of government support | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/964086?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-16T20:45:00+00:00",
-   "title_original": "食料品減税で｢スマートレジ特需｣は再来するか…781億円の政府支援あってもスマレジやリクルートが慎重な理由 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "786a6dd89d383b73"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "A $1 Billion Reason SK Hynix Stock Is Falling Today",
-   "url": "https://www.tradingview.com/news/gurufocus:e20667f8a094b:0-a-1-billion-reason-sk-hynix-stock-is-falling-today/",
-   "published_utc": "2026-11-16T19:41:46+00:00",
-   "title_original": "A $1 Billion Reason SK Hynix Stock Is Falling Today",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c9169eaa9a3101c7"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China developer Huafa's debt woes show resurgence of credit risk",
-   "url": "https://asia.nikkei.com/business/markets/property/china-developer-huafa-s-debt-woes-show-resurgence-of-credit-risk",
-   "published_utc": "2026-11-16T19:32:45.700889+00:00",
-   "title_original": "China developer Huafa's debt woes show resurgence of credit risk",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a89962e1ad701a9f"
   },
   {
    "source_id": "manual_ia",

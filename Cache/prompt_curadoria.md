@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T01:43:07.060100+00:00
+Última coleta: 2026-12-10T01:52:44.195979+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          911
+  🇯🇵 Japão          917
+  🇨🇳 China          910
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  864
+  🇰🇷 Coreia do Sul  866
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Nikkei rises as investors look past Fed rate hike
+  - [korea] Bond yields fall in Nov. despite BOK's rate hike
   - [korea] Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”
   - [china] CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS
+  - [korea] D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
   - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
+  - [korea] US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase
   - [korea] S. Korea's fiscal balance improves through October: Budget Ministry
   - [korea] Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
@@ -48,15 +52,11 @@ Total: 3000 manchetes
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Corporate Goods Price Index (Nov.)
   - [korea] With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank
+  - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
   - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
   - [japan] Japan Producer Price Data Due On Thursday
   - [korea] The U.S. base interest rate enters the 4% range and will be raised twice more next year... The Bank of Korea's
-  - [korea] Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips
-  - [korea] Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?
-  - [taiwan] Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Co
-  - [korea] US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Kor
-  - [japan] US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T01:43:07+00:00",
+      "published_utc": "2026-12-10T01:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
