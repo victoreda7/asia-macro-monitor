@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T22:12:47.244530+00:00
+Última coleta: 2026-12-10T22:22:41.625406+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          901
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
   - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [japan] Bank of Japan will discuss raising policy interest rate to 1.5% at next week's decision meeting, first rate hi
-  - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
   - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
   - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
@@ -39,7 +39,7 @@ Total: 3000 manchetes
   - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
-  - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs
+  - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on US tariffs
   - [taiwan] Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim
   - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T22:12:47+00:00",
+      "published_utc": "2026-12-10T22:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
