@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T13:12:44.734578+00:00
+Última coleta: 2026-12-10T13:22:47.925062+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
-  🇨🇳 China          902
-  🇹🇼 Taiwan         304
+  🇨🇳 China          903
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [china] Brazil raises 4.5 billion yuan in debut bond issuance in China
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
   - [china] China commits to more balanced trade before meeting between Trump and Xi
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
-  - [japan] Bank of Japan plans to discuss interest rate hike at December meeting 1.25% → 1.5% to prevent price rise from 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T13:12:44+00:00",
+      "published_utc": "2026-12-10T13:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
