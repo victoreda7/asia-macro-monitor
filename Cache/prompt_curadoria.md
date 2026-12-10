@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T22:03:15.080613+00:00
+Última coleta: 2026-12-10T22:12:47.244530+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          900
+  🇯🇵 Japão          901
   🇨🇳 China          920
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  870
+  🇰🇷 Coreia do Sul  869
 
 ## O que já está no feed (não repita)
 
+  - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
   - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [japan] Bank of Japan will discuss raising policy interest rate to 1.5% at next week's decision meeting, first rate hi
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
   - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
   - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
-  - [korea] Bank of Korea Q3 data shows tech GVA surged on memory prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T22:03:15+00:00",
+      "published_utc": "2026-12-10T22:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
