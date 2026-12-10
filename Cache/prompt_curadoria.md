@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T14:12:42.747460+00:00
+Última coleta: 2026-12-10T14:22:50.228631+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          916
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
   - [china] China commits to more balanced trade before meeting between Trump and Xi
+  - [taiwan] Why TSMC shares could fall 20% even with strong revenue growth
   - [china] China says domestic demand, employment are top 2027 priorities
   - [japan] Yomiuri: Japan to Raise Security Spending to 3% of GDP by Fiscal 2031
   - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Pledges Appropriate Fiscal Deficit, Debt Scale, Fiscal Expenditure
   - [china] China Pledges to Take More Proactive, Effective Fiscal Policy
   - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
-  - [japan] Bank of Japan to raise interest rate to 1.5% to curb inflation once every three months (Mainichi Shimbun)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T14:12:42+00:00",
+      "published_utc": "2026-12-10T14:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
