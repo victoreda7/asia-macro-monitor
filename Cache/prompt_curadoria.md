@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T00:04:52.028507+00:00
+Última coleta: 2026-12-10T00:12:46.350103+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
-  🇨🇳 China          914
+  🇯🇵 Japão          920
+  🇨🇳 China          911
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  858
+  🇰🇷 Coreia do Sul  860
 
 ## O que já está no feed (não repita)
 
+  - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
+  - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
+  - [korea] Seoul stocks open sharply higher after Fed's rate hike
+  - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
   - [japan] Japan's wholesale inflation accelerates, cements case for BOJ rate hike
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
   - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
@@ -24,6 +28,7 @@ Total: 3000 manchetes
   - [japan] Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Corporate Goods Price Index (Nov.)
+  - [korea] With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank
   - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
   - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Consumption tax reduction bill: Ruling party says it will be voted on tomorrow, but opposition parties will no
   - [japan] Warsh: lot of confidence in judgment of BoJ’s Ueda
   - [japan] Japan drone supply chain takes root in nation's automaking hub
-  - [china] Chinese robot developers stumble despite fancy dance moves
-  - [japan] Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names
-  - [china] Rubio Calls for Review of AI Chip Diversion to China
-  - [korea] BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News
-  - [china] US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANC
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T00:04:52+00:00",
+      "published_utc": "2026-12-10T00:12:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

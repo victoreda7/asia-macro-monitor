@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T00:04:52.028507+00:00",
- "collected_at_utc": "2026-12-10T00:04:52.028507+00:00",
+ "generated_at_utc": "2026-12-10T00:12:46.350103+00:00",
+ "collected_at_utc": "2026-12-10T00:12:46.350103+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
-  "china": 914,
+  "japan": 920,
+  "china": 911,
   "taiwan": 309,
-  "korea": 858
+  "korea": 860
  },
- "elapsed_s": 156.9,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-10T00:00:26+00:00"
+   "newest": "2026-12-09T23:54:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 24,
    "error": "",
-   "newest": "2026-12-09T16:31:00+09:00"
+   "newest": "2026-12-10T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T11:43:38+00:00"
+   "newest": "2026-12-09T13:22:57+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T00:02:00+00:00"
+   "newest": "2026-12-10T00:09:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T20:55:07+00:00"
+   "newest": "2026-12-10T00:03:17+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T08:58:00+09:00"
+   "newest": "2026-12-10T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T16:47:00+00:00"
+   "newest": "2026-12-09T23:09:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,75 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%",
+   "url": "https://www.tradingview.com/news/dpa_afx:5630a52c490d9:0-mni-japan-nov-corp-goods-price-index-7-7-y-y-oct-7-4/",
+   "published_utc": "2026-12-10T00:06:01+00:00",
+   "title_original": "MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bae445152e4b443d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%",
+   "url": "https://www.tradingview.com/news/dpa_afx:b30b437aba96a:0-japan-nov-corp-goods-price-index-0-6-m-m-oct-1-0/",
+   "published_utc": "2026-12-10T00:06:01+00:00",
+   "title_original": "JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1cb3da9c77a0f089"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Seoul stocks open sharply higher after Fed's rate hike",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0dMVk1mSkh3bUpjaHB3ckZDVzFWS0Z2cG1oWEdKdXRZUkgzenZ0Zkd4MUktaVlfdFFOamV2LUctaDBVRm5DMV9ZMUx1YlFrM1Zpb1ZUd0hWU3VURzJPY3VPN2g4YjAxVHFRTDdLUUpubnhzZGxzZDNRTWx3cGVVYlZiZVc?oc=5",
+   "published_utc": "2026-12-10T00:03:17+00:00",
+   "title_original": "Seoul stocks open sharply higher after Fed's rate hike",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fed0cd9d9ed0a3a5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
+   "url": "https://www.tradingview.com/news/stocktwits:dfd5bae22094b:0-nvidia-files-delayed-10-q-warns-material-fines-reasonably-possible-on-taiwan-chip-export-review/",
+   "published_utc": "2026-12-10T00:01:57+00:00",
+   "title_original": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "14bb2061c22e5420"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -463,6 +532,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5ec7034e957d030d"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "리드경제",
+   "title_en": "With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank of Korea also maintains tightness.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43UjF1RDl6amJ3Z0E5NVlqanZ1eVFXcmU2bGtHNFlPVWEwakhuRGdRX0ltV3BvWktTelFyZ2JEYmNabFZjOWJXbG9NZkpIbHBDbmV3VkZHRzNQc0VMQkUtZWF2NUpWTlVQYlBmbTVzbUw?oc=5",
+   "published_utc": "2026-12-09T23:13:00+00:00",
+   "title_original": "美 0.25%p 인상에 한미 금리차 1%p 한은도 긴축 유지",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "af611863e192652e"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1380,6 +1466,23 @@
    "id": "b9d87234d2129281"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan govt. mulls defense funding without tax hike for now",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
+   "published_utc": "2026-12-09T13:22:57+00:00",
+   "title_original": "Japan govt. mulls defense funding without tax hike for now",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e09ea124963fa204"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "Yen Falls Against Majors",
@@ -2203,23 +2306,6 @@
    "live_wire": false,
    "manual": false,
    "id": "27e6cba8ee2789fe"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan govt. mulls defense funding without tax hike for now",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
-   "published_utc": "2026-12-09T04:23:57+00:00",
-   "title_original": "Japan govt. mulls defense funding without tax hike for now",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e09ea124963fa204"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3845,8 +3931,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -3860,7 +3946,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6610,8 +6696,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -6625,7 +6711,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -15147,7 +15233,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "东方财富网",
    "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbHNIX0tXLVZ1THZVaW10VGxTUUtJVk42UmN1RmtYUjZtSkp1NEF2RW1BYlJHMzJBclRxaF9rbkNsRHN2ZngxNk1IV3ZsaHJyaWNVVk1jQV84TVl4VlZoWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
    "published_utc": "2026-12-03T00:32:35+00:00",
    "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
    "region": "china",
@@ -15159,7 +15245,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3e6f13712909b2e3"
+   "id": "cbebc3d12db480a8"
   },
   {
    "source_id": "korea_herald_biz",
@@ -27630,23 +27716,6 @@
    "id": "9d5fcf1961e559cb"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b592cedd34eaba7f"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
@@ -28351,6 +28420,23 @@
    "live_wire": false,
    "manual": false,
    "id": "84282a9e24f7eab2"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
+   "published_utc": "2026-11-27T02:18:44+00:00",
+   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b592cedd34eaba7f"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51815,91 +51901,6 @@
    "live_wire": false,
    "manual": false,
    "id": "68e27f760acbe8d5"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "To Make in America, Start by Importing a Chinese Factory",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1NoUEVBdy1mdzB3eUlkSHplMTlVZDdVazdXMzYtc29CeUJYcEN3XzFlRXV4ZGpkeE5MdGx3ZnV5NWNnMXNzRno2bnJIekpyelRmZHhKYkgzUlFOYk8zcGR2ck52WExXQ2x6UzFTczU4NWhKUHVERmpFeG5pU3FKaEpjTGU0Q1RkdjVEcjJ0c3RNSHh3LUtPdk9ZMDNKMmplNnpaQ2pQMEZZbDJzVzFJMFFhZ2p4V3FrZjRtZHhSTG9MeHYzTkNjOGhjbw?oc=5",
-   "published_utc": "2026-11-16T12:48:07+00:00",
-   "title_original": "To Make in America, Start by Importing a Chinese Factory",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "26bb24dc9dba113a"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Approved FDI hits Jan.-Oct. high; TSMC boosts outbound investments",
-   "url": "https://focustaiwan.tw/business/202611160021",
-   "published_utc": "2026-11-16T12:39:03+00:00",
-   "title_original": "Approved FDI hits Jan.-Oct. high; TSMC boosts outbound investments",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6e29c9b6a36a9fb1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Alibaba details new AI safeguards as Chinese developers step up test disclosures",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N46X0OP:0-alibaba-details-new-ai-safeguards-as-chinese-developers-step-up-test-disclosures/",
-   "published_utc": "2026-11-16T12:27:42+00:00",
-   "title_original": "Alibaba details new AI safeguards as Chinese developers step up test disclosures",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1716e1e377f1796f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Quartr",
-   "title_en": "Japan Real Estate Investment: Strong leasing and higher distributions offset rate, refinancing and acquisition-market headwinds",
-   "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4638001:0-japan-real-estate-investment-strong-leasing-and-higher-distributions-offset-rate-refinancing-and-acquisition-market-headwinds/",
-   "published_utc": "2026-11-16T12:25:25+00:00",
-   "title_original": "Japan Real Estate Investment: Strong leasing and higher distributions offset rate, refinancing and acquisition-market headwinds",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fb5a3b797a9de280"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Jensen Huang’s Views On China Chips Market Stretch Back Years",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbC01NXNuNjZhRUlOejZxUUlhM0tmMTRHTUZqWG5aRHk3RWxaQzAta2gtYkxtTmMwc3k2NF93cng2ZzBmM3VSYXFPQzQyTXU0bTM5N01USWpyZDFEMHNQcFdxMk82dHJYVklkN2F5MHBJYnUxTkZlUXhUY2swNzFvWF9nQW5aMldyMno1cXRBXy1zSkNackpKQWNSN0EtRVBRQjRfTTkwYmc3eUVJ?oc=5",
-   "published_utc": "2026-11-16T12:05:03+00:00",
-   "title_original": "Jensen Huang’s Views On China Chips Market Stretch Back Years",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ec7106a630ffe73f"
   },
   {
    "source_id": "manual_ia",
