@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T20:33:04.350516+00:00",
- "collected_at_utc": "2026-12-10T20:33:04.350516+00:00",
+ "generated_at_utc": "2026-12-10T20:42:42.445127+00:00",
+ "collected_at_utc": "2026-12-10T20:42:42.445127+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 900,
-  "china": 920,
+  "japan": 901,
+  "china": 919,
   "taiwan": 310,
   "korea": 870
  },
- "elapsed_s": 50.0,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T17:39:13+00:00"
+   "newest": "2026-12-10T20:07:47+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T20:30:24+00:00"
+   "newest": "2026-12-10T20:31:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T20:12:58+00:00"
+   "newest": "2026-12-10T20:24:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T13:40:17+00:00"
+   "newest": "2026-12-10T20:30:24+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -345,23 +345,6 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
-   "published_utc": "2026-12-10T20:16:22+00:00",
-   "title_original": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "41fe1a05f67f6217"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang’s Return",
@@ -414,6 +397,23 @@
    "live_wire": false,
    "manual": false,
    "id": "792d49a72aacefbc"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Trump Says US Will Extend Its Trade Truce With China",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+   "published_utc": "2026-12-10T20:07:47+00:00",
+   "title_original": "Trump Says US Will Extend Its Trade Truce With China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6561d6eda46287b5"
   },
   {
    "source_id": "tradingview_live",
@@ -533,23 +533,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ae19bb52a0da09f2"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Trump Says US Will Extend Its Trade Truce With China",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-   "published_utc": "2026-12-10T17:39:13+00:00",
-   "title_original": "Trump Says US Will Extend Its Trade Truce With China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6561d6eda46287b5"
   },
   {
    "source_id": "nhk_politics",
@@ -7019,8 +7002,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -7034,7 +7017,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51910,6 +51893,23 @@
    "live_wire": false,
    "manual": false,
    "id": "420a36c414000b49"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
+   "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+   "published_utc": "2026-11-16T08:00:00+00:00",
+   "title_original": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "be0c8fcd9beaaa1d"
   },
   {
    "source_id": "manual_ia",

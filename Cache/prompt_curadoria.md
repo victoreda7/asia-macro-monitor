@@ -7,20 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T20:33:04.350516+00:00
+Última coleta: 2026-12-10T20:42:42.445127+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          900
-  🇨🇳 China          920
+  🇯🇵 Japão          901
+  🇨🇳 China          919
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  870
 
 ## O que já está no feed (não repita)
 
-  - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
   - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
   - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
   - [japan] Bank of Japan's monetary policy meeting adjusts by raising policy interest rate to 1.5%... to respond to the r
+  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [korea] SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge
   - [china] Trump says US will extend China trade truce ahead of Xi meeting
   - [china] Nvidia CEO to tell lawmakers he used ’poor judgment’ and lay out plan to limit China’s access to chips
@@ -28,7 +28,6 @@ Total: 3000 manchetes
   - [japan] Japan poised to tighten money-laundering safeguards at unlisted firms
   - [china] Nvidia's chief executive must tell parliamentarians that he made an “error of judgment” and present a plan to 
   - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
-  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
   - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [china] Brazil raises 4.5 billion yuan in debut bond issuance in China
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
+  - [china] Trade surplus momentum: why China’s yuan has further to run in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T20:33:04+00:00",
+      "published_utc": "2026-12-10T20:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
