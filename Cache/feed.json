@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T20:12:44.285251+00:00",
- "collected_at_utc": "2026-12-10T20:12:44.285251+00:00",
+ "generated_at_utc": "2026-12-10T20:22:43.620478+00:00",
+ "collected_at_utc": "2026-12-10T20:22:43.620478+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 901,
+  "japan": 900,
   "china": 921,
-  "taiwan": 308,
+  "taiwan": 309,
   "korea": 870
  },
- "elapsed_s": 29.7,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T18:32:44+00:00"
+   "newest": "2026-12-10T17:39:13+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T19:54:39+00:00"
+   "newest": "2026-12-10T20:13:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T19:18:35+00:00"
+   "newest": "2026-12-10T20:12:58+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T20:10:00+00:00"
+   "newest": "2026-12-10T20:21:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang’s Return",
+   "url": "https://www.tradingview.com/news/stocktwits:b8937226c094b:0-nvidia-to-tighten-grip-on-ai-hardware-retaining-ownership-to-curb-china-chip-smuggling-nvda-stock-erases-gains-from-huang-s-return/",
+   "published_utc": "2026-12-10T20:10:02+00:00",
+   "title_original": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang’s Return",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "50a81fad80fff998"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -1477,23 +1495,6 @@
    "live_wire": true,
    "manual": false,
    "id": "eb2e44c8da6a699b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China to Optimize Fiscal Expenditure, Increase Transfer Payments to Local Governments",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210002690_20261210002709:0-china-to-optimize-fiscal-expenditure-increase-transfer-payments-to-local-governments/",
-   "published_utc": "2026-12-10T10:20:00+00:00",
-   "title_original": "China to Optimize Fiscal Expenditure, Increase Transfer Payments to Local Governments",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9e631862b18ed57b"
   },
   {
    "source_id": "nhk_politics",
@@ -5830,6 +5831,24 @@
    "live_wire": false,
    "manual": false,
    "id": "29cfbe6253fecc10"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Synopsys enters fiscal 2027 with record backlog as chip IP margins recover",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2IyaHVTNFNSRDRmemdHZmVmYVFXZXJFVmNmMEVUdXdyQWFxZ29xZ3JNVk0xMy1HTTgtOGp2ZldGdjRMNmlVZnA3WFA2QnZfSHdCbVB5SXJObkRmRkNYYm1CbmpGLWRXTkR3QVAxNVk3UEFDUzN2czlxbElJa1daVWk4bFlXbE9ocTBJTWpB?oc=5",
+   "published_utc": "2026-12-09T00:58:00+00:00",
+   "title_original": "Synopsys enters fiscal 2027 with record backlog as chip IP margins recover",
+   "region": "taiwan",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79087e301223a55a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51892,23 +51911,6 @@
    "live_wire": false,
    "manual": false,
    "id": "420a36c414000b49"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan’s Trade Gap Narrows Even as Energy Imports Stay Elevated",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXl1aUs2Z2pJanVXM2J0NDhFRGtGb2xKOG1JXzdBTXFFREx6T3VwcTRwdUZwdjZJOW9tYVNsTGpkcVFzaDV1RDh3NFZpTkhHQlF2R1pEYkdkRTU4cU05Qk5wNV9yQ0dJWnlmcWpabWExSVlnV1A3Q1BBT1FwZk1wREIwWEY4QWFuaEhpMndaaXJ0RFk0YWRzejlNUXZua2lCOXpXT0NOS0xnUzZIaDMxU2RCQQ?oc=5",
-   "published_utc": "2026-11-18T00:29:00+00:00",
-   "title_original": "Japan’s Trade Gap Narrows Even as Energy Imports Stay Elevated",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fb41f7f2156da756"
   },
   {
    "source_id": "manual_ia",
