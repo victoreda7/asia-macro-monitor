@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T09:42:42.911947+00:00
+Última coleta: 2026-12-10T09:52:42.320203+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
+  🇯🇵 Japão          922
   🇨🇳 China          893
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  879
+  🇰🇷 Coreia do Sul  880
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
   - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters
   - [taiwan] Cactus and chips is TSMC's Arizona special dish
+  - [korea] “Samsung Electronics and SK hynix Have 363 Trillion Won in Surplus Cash... Incentives Needed to Boost Dividend
   - [korea] Korea-U.S. Rate Gap Widens to 1 Percentage Point Again ... BOK Weighs Further Tightening Amid Weak Consumption
   - [china] For the first time, China's automobile export volume exceeded 10 million units, an annual increase of 62.4% fr
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
@@ -51,12 +53,10 @@ Total: 3000 manchetes
   - [taiwan] NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers
   - [korea] [Planning] The base interest rate is expected to rise again next year... Should we control housing prices in S
   - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
-  - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
   - [taiwan] TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach
   - [japan] Bank of Japan likely to raise interest rates to around 1.5%; December meeting will be held for the first time 
   - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
-  - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T09:42:43+00:00",
+      "published_utc": "2026-12-10T09:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
