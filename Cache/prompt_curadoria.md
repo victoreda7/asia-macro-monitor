@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T13:52:42.367766+00:00
+Última coleta: 2026-12-10T14:03:36.271063+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          906
-  🇹🇼 Taiwan         304
+  🇯🇵 Japão          916
+  🇨🇳 China          907
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
   - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
   - [korea] Bank of Korea Q3 data shows tech GVA surged on memory prices
   - [china] China says EU plan to cut reliance will disrupt trade, investment, supply chain
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japan to Raise Security Spending to 3% of GDP by Fiscal 2031
   - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
+  - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Pledges to Take More Proactive, Effective Fiscal Policy
   - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
   - [japan] Bank of Japan to raise interest rate to 1.5% to curb inflation once every three months (Mainichi Shimbun)
-  - [japan] [The key to a "reversal" in Japanese stocks] Factors behind the "slow return" of the Nikkei Stock Average/What
-  - [japan] What is the impact of “high prices” on the dining table? "Curry and rice prices have fallen by 35 yen since Ja
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T13:52:42+00:00",
+      "published_utc": "2026-12-10T14:03:36+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
