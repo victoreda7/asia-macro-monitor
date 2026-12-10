@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T16:12:46.014993+00:00
+Última coleta: 2026-12-10T16:22:48.093752+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          911
+  🇯🇵 Japão          912
   🇨🇳 China          913
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  869
+  🇰🇷 Coreia do Sul  868
 
 ## O que já está no feed (não repita)
 
+  - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
+  - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
+  - [china] Trump says US will extend trade truce with China
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
   - [china] Trump Says US Will Extend Its Trade Truce With China
-  - [china] Trump says US will extend trade truce with China
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Pledges to Stabilize Real Estate Market
   - [china] Chinese leaders pledge to maintain proper levels of fiscal deficit and spending in agenda-setting meeting
   - [taiwan] GIGABYTE clarifies that it has not been notified by Huida that it is subject to export control review | Sankei
-  - [taiwan] Huida Export Control Review Gigabyte: Not Notified as Target of Investigation | Sankei
-  - [china] Chinese executive charged in US Nvidia chip case says company operating normally
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T16:12:46+00:00",
+      "published_utc": "2026-12-10T16:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
