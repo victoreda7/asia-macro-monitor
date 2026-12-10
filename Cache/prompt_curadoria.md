@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T08:02:50.757015+00:00
+Última coleta: 2026-12-10T08:12:42.069026+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
-  🇨🇳 China          893
+  🇯🇵 Japão          922
+  🇨🇳 China          894
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  879
 
 ## O que já está no feed (não repita)
 
+  - [china] Table: Yuan Ding Investment Corp. Nov Rev NT$2.01B Vs NT$1.79B
   - [china] China's overall tariff level drops to 7.3 pct 25 years after WTO accession
   - [japan] Bank of Japan to raise interest rate to 1.5%, warning of upward movement in prices, December meeting (Jiji Pre
   - [japan] BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027
@@ -30,6 +31,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC November Sales Jumps 64%, But Stock Keeps Sliding
   - [korea] The Bank of Korea also pressures to raise interest rates due to the US's announcement of additional tightening
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
+  - [taiwan] Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix
   - [taiwan] Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] US Fed's rate hike puts Korea in a tighter spot
   - [taiwan] TSMC's November revenue jumps 63.5% year-on-year with demand for AI
   - [korea] Why Samsung, SK Hynix Shares Soar Despite Fed Rate Hike
-  - [taiwan] The U.S. Federal Reserve raises interest rates in a hawk-like manner. China Economic and Social Council: Taiwa
-  - [korea] AMRO raises Korea's 2026 growth forecast to 3.9% on AI boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T08:02:50+00:00",
+      "published_utc": "2026-12-10T08:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
