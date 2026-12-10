@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T03:42:43.287798+00:00",
- "collected_at_utc": "2026-12-10T03:42:43.287798+00:00",
+ "generated_at_utc": "2026-12-10T03:52:52.243634+00:00",
+ "collected_at_utc": "2026-12-10T03:52:52.243634+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 918,
-  "china": 905,
+  "china": 906,
   "taiwan": 304,
-  "korea": 873
+  "korea": 872
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 35.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:00:00+00:00"
+   "newest": "2026-12-10T03:21:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-10T03:36:08+00:00"
+   "newest": "2026-12-10T03:30:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 24,
    "error": "",
-   "newest": "2026-12-10T09:00:00+09:00"
+   "newest": "2026-12-10T10:15:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T12:24:58+09:00"
+   "newest": "2026-12-10T12:50:56+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T03:41:51+00:00"
+   "newest": "2026-12-10T03:52:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:12:32+00:00"
+   "newest": "2026-12-10T02:14:13+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:40:00+00:00"
+   "newest": "2026-12-10T02:06:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -517,6 +517,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6c06f83b42fc8148"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Fed raise interest rates two or three times next year, which will also affect the Bank of Japan? Mr. Trump will push back (Asahi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FTjM0Vm5CVENteUhsREJqT2Z0Y09Pb2JqQnQyYTRLSVdXZmtvNExXMWcwRGMySV9fMTNNc2FuaWdYeWk3Qmduc2oxTVRKVy0teFJmVG5fYVplMEVQNXhVVElsa2RfRnJaMEVWSFBpRmRwZzFZMURMRm1FbFJFWUU?oc=5",
+   "published_utc": "2026-12-10T03:02:28+00:00",
+   "title_original": "FRB、来年に2～3回利上げも 日銀にも影響か トランプ氏は反発（朝日新聞）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "98fe1816c15c8de1"
   },
   {
    "source_id": "tradingview_live",
@@ -968,6 +985,24 @@
    "live_wire": false,
    "manual": false,
    "id": "4c4200832347e8c9"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "www.ifnews.com",
+   "title_en": "Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DSnBLdWZleFdJTm9Qd3BCd09nMjUtb3VyYTNvRGNpTno5MXNVOXVjYVVxLXFKRmFUT1dNUm5rQmtDVWhqcmx3T2tneTJGYXhNZXptYWwzOXNxWnpoTkZvVDBYRQ?oc=5",
+   "published_utc": "2026-12-10T01:21:00+00:00",
+   "title_original": "央行：12月10日开展了2445亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bd02ce507f2d12ed"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -14094,6 +14129,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
+   "published_utc": "2026-12-03T12:26:27+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f49557a33748bad2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -14144,24 +14197,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "南美侨报网",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
-   "published_utc": "2026-12-03T12:02:30+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51877,41 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "588942f53d22d1ae"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "센머니",
-   "title_en": "Bank of Korea weighs additional interest rate hike in November… U.S. tightening and increasing price pressures",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01U1hqMlhma3NXQWVSLUFKcUJpQ25CVFZvYTZyMjNsTl9wc1pjWnVOb2JaWC1QLW9paXdNX1NNM2YyVk80bk9xb01fRWtWYkpfYzhXN2ZmT0YzUWQzbmdWNVZSRVJXU1Q0ekoyUQ?oc=5",
-   "published_utc": "2026-11-17T04:16:00+00:00",
-   "title_original": "한은, 11월 추가 금리인상 무게…美 긴축·물가 압박 가중",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "64b7e449495d5e7a"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Europe and Japan deepen semiconductor ties as imec expands in Hokkaido and JASMINE mobilizes",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzMxa0RobDRDN3NtUXBySFVIWnBuQW0xXzJjNUNlNGpaMlVPMnRDeXVhU05oNG1VRnFPNVdad01OVUNYYWM3cWtKc19vRUNpWHN5T0hWeVBWZGp5NE9DOGlSOHNydkMyU0tzVmk0M1BTaHVVUnJTZ3hlSDZ6azlrSW82NUpueW9KLWNtTVNNakFuc1IxV2ZlZGM3U1c5TG1NbHpqQnMtS29JSEpVcVYzczZvV3E?oc=5",
-   "published_utc": "2026-11-17T04:15:29+00:00",
-   "title_original": "Europe and Japan deepen semiconductor ties as imec expands in Hokkaido and JASMINE mobilizes",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6e2bd3df4de15a3"
   },
   {
    "source_id": "manual_ia",

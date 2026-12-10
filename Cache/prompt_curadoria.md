@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T03:42:43.287798+00:00
+Última coleta: 2026-12-10T03:52:52.243634+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
-  🇨🇳 China          905
+  🇨🇳 China          906
   🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  873
+  🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Stock price rises slightly due to strong financial results of major US semiconductor companies
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
+  - [japan] Will the Fed raise interest rates two or three times next year, which will also affect the Bank of Japan? Mr. 
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
   - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
   - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
@@ -53,10 +54,9 @@ Total: 3000 manchetes
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
   - [korea] US Federal Reserve raises interest rates to 4%... The Bank of Korea's monetary policy calculations have become
   - [korea] Austerity wave in the US... Interest rate burden placed on the Bank of Korea
+  - [china] Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation
   - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
   - [korea] US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase
-  - [korea] S. Korea's fiscal balance improves through October: Budget Ministry
-  - [korea] Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T03:42:43+00:00",
+      "published_utc": "2026-12-10T03:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
