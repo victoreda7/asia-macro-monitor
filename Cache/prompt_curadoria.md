@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T11:12:43.388291+00:00
+Última coleta: 2026-12-10T11:22:44.537554+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          900
-  🇹🇼 Taiwan         306
+  🇨🇳 China          901
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
+  - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [china] China Maps Out New Routes for AI Services Exports
@@ -44,7 +45,6 @@ Total: 3000 manchetes
   - [japan] What is the impact of “high prices” on the dining table? "Curry and rice prices have fallen by 35 yen since Ja
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
-  - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
   - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
   - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T11:12:43+00:00",
+      "published_utc": "2026-12-10T11:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

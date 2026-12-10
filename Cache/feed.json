@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T11:12:43.388291+00:00",
- "collected_at_utc": "2026-12-10T11:12:43.388291+00:00",
+ "generated_at_utc": "2026-12-10T11:22:44.537554+00:00",
+ "collected_at_utc": "2026-12-10T11:22:44.537554+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 920,
-  "china": 900,
-  "taiwan": 306,
+  "china": 901,
+  "taiwan": 305,
   "korea": 874
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T08:16:00+00:00"
+   "newest": "2026-12-10T09:50:34+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T10:54:23+00:00"
+   "newest": "2026-12-10T11:14:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T10:49:43+00:00"
+   "newest": "2026-12-10T11:12:52+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T11:11:35+00:00"
+   "newest": "2026-12-10T11:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T08:06:15+00:00"
+   "newest": "2026-12-10T11:16:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's leaders promise to maintain adequate levels of fiscal deficit and spending",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L0OY:0/",
+   "published_utc": "2026-12-10T11:21:10+00:00",
+   "title_original": "Líderes da China prometem manter níveis adequados de déficit fiscal e gastos",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "78f505ea425c75b2"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -811,24 +828,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8607f58ae441e9be"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Machine Tool Association: Exports of complete machines and components increased monthly in November, market demand recovered | Industrial Economics",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WY2I1SnNaRkpJMExieldOVHBoTkFoRjI1Z3RpSTZhTnBFeGdPV0tuVVJ3YXFKLXRMVnFIZFZMOVR3Z0h1andNTFA5RHR5cjNRZndtczJZSG1ESzlKNVE?oc=5",
-   "published_utc": "2026-12-10T09:28:00+00:00",
-   "title_original": "工具機公會：11月整機及零組件出口月增市場需求回溫| 產經",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3b0583695a400f77"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1437,6 +1436,24 @@
    "id": "9544c5a1f67d365b"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Machine Tool Association: Exports of complete machines and components increased monthly in November, market demand recovered | Industrial Economics",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WY2I1SnNaRkpJMExieldOVHBoTkFoRjI1Z3RpSTZhTnBFeGdPV0tuVVJ3YXFKLXRMVnFIZFZMOVR3Z0h1andNTFA5RHR5cjNRZndtczJZSG1ESzlKNVE?oc=5",
+   "published_utc": "2026-12-10T06:34:00+00:00",
+   "title_original": "工具機公會：11月整機及零組件出口月增市場需求回溫| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3b0583695a400f77"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B",
@@ -1729,23 +1746,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c8c85f557ead2c3a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Tsmc November Revenue T$561.91 Billion (Versus T$343.61 Billion In November 2025)",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45G00U:0-tsmc-november-revenue-t-561-91-billion-versus-t-343-61-billion-in-november-2025/",
-   "published_utc": "2026-12-10T05:30:09+00:00",
-   "title_original": "Tsmc November Revenue T$561.91 Billion (Versus T$343.61 Billion In November 2025)",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4ad92fc2b5a4cdcd"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5241,7 +5241,7 @@
    "id": "9c2c569ba6a8a540"
   },
   {
-   "source_id": "gn_tw_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
@@ -5256,7 +5256,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d5de288b3f14db86"
+   "id": "5344b79b44ab6ab4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -10584,6 +10584,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fd92bff225664ebd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank launched a 304.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aTEFTclc5dllEQ0sxZzd4ZXdyY0FFOU5MWkt0a0w2aXhxVV9CZEUtaUlzeVQ1WTFLWkNreUxkWWQ5cWN5bWRfSUwxdlpoQjlLNWlBYW53?oc=5",
+   "published_utc": "2026-12-07T01:33:13+00:00",
+   "title_original": "央行今日开展3045亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fbdc100392841d8e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51890,23 +51908,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5c7ee6ec477890f2"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China says it will take countermeasures if US imposes new chip curbs",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRkNIbV91blZPQVFuSThXdzJHVkwtYUhEcHJ0eDBiM0xFWUYwZGRIUkctZm04MmZJZVFWanpabG1ad0NqeWRuNkhobERZLVdaeUJqbHRmd1RTWnRLdEQtSmlCVW9aTDRLSXZEbExDOHQtQngzVURZUnN1dzlndml3RDNpWThXSU9iR0U1cXZjUFRkQ1lGLThmdVpRTG5FLVlkZFVjM2RxUS1MazNDUV92YnVkQURkdTg?oc=5",
-   "published_utc": "2026-11-17T14:45:44+00:00",
-   "title_original": "China says it will take countermeasures if US imposes new chip curbs",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d97df63aadaf836"
   },
   {
    "source_id": "manual_ia",
