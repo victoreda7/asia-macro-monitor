@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T11:52:43.605896+00:00",
- "collected_at_utc": "2026-12-10T11:52:43.605896+00:00",
+ "generated_at_utc": "2026-12-10T12:03:29.366282+00:00",
+ "collected_at_utc": "2026-12-10T12:03:29.366282+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 920,
-  "china": 901,
+  "japan": 921,
+  "china": 900,
   "taiwan": 306,
   "korea": 873
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 73.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T16:53:07+08:00"
+   "newest": "2026-12-10T19:28:20+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T11:38:07+00:00"
+   "newest": "2026-12-10T12:02:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T11:31:42+00:00"
+   "newest": "2026-12-10T11:49:00+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T08:53:06+00:00"
+   "newest": "2026-12-10T11:08:53+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T09:28:58+00:00"
+   "newest": "2026-12-10T10:56:48+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T11:51:56+00:00"
+   "newest": "2026-12-10T12:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:12:55+00:00"
+   "newest": "2026-12-10T08:14:55+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T09:19:51+00:00"
+   "newest": "2026-12-10T11:51:25+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -2687,6 +2687,25 @@
    "id": "1e83963f1ac5fee2"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "MBC 뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
+   "published_utc": "2026-12-10T00:30:21+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e713304f54e1b540"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -2757,23 +2776,22 @@
    "id": "0d85026d1450473e"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
-   "published_utc": "2026-12-10T00:07:11+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Japan’s wholesale inflation accelerates, cements case for BOJ rate hike By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGxjaDJtRzBKY0RGRlVHdUVxbmRRYjZiU29kUk1OT2tDQ2wzZ3BWNzFWMU1wTmVadm04NEFsbUNuMTlIdWFsSGJ6MDVkUmgzLW0ybmlvSmFjZmRqX3dlb0xFekhLeHNmVXYyd1ZJX19tYUZCYU0tR2FTQ3cxTGpqU0VJekhGbXgwYXd2Snh3TWJZU2gtczdzTHFjUm5TQ3VUMkpxRzBUMzI4dHJkYlptZ3IwbVRwRzIwckFvbmpR?oc=5",
+   "published_utc": "2026-12-10T00:11:17+00:00",
+   "title_original": "Japan’s wholesale inflation accelerates, cements case for BOJ rate hike By Reuters",
+   "region": "japan",
    "topics": [
     "monetary",
-    "inflation",
-    "signaling"
+    "inflation"
    ],
-   "lang_original": "ko",
-   "translated": true,
+   "lang_original": "en",
+   "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "cc5cfa7e4d840834"
+   "id": "1192260fa0f67ca7"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6310,8 +6328,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6325,7 +6343,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -14024,6 +14042,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7d530abbbb8f1c8f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "news.qq.com",
+   "title_en": "The central bank's 800 billion reverse repurchase plan has been implemented. What ordinary people feel is not a \"flood\", but that it is easier to get loans.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZldWeWgtRVluR2szN3p4SWNQZHdCbG5GLXJaZjJ4bzVya2VoaDB0YWRPNHZ4QUwyRWJ6eE9VZDJFQndyY05tblRXbmdlNTVreVA0b0dR?oc=5",
+   "published_utc": "2026-12-04T06:12:57+00:00",
+   "title_original": "央行8000亿逆回购落地，普通人感受到的不是“大水漫灌”，而是贷款更容易批了",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c57c92801164c385"
   },
   {
    "source_id": "nikkei_asia",
@@ -51876,40 +51911,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d15821384ab80cbc"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "US blocks China’s indirect access to latest chips",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sX2Q2QWlBUTBGdW5PRmR0V1g5UHhLVFNnV0g3bzdMRVktbEkxUFBnZi1ud21xT3U1ZGlSaHM0QVVNTWsxdDRlVWlNTmM4MWV5dUIwQ1BDc3p1WFpyb2ZfUGMxWTVMc2t5N0ZUcWlIV1kxTzBOMXEtSw?oc=5",
-   "published_utc": "2026-11-17T16:00:00+00:00",
-   "title_original": "US blocks China’s indirect access to latest chips",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6c784c254920dde6"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s $17 Billion Crop Pledge Falters Ahead of Trump-Xi Summit",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWxUMDRsSC1YRjRGZTMtV2pZZlRfQ3YycDhJaGx0S05EWnNvbXpOdmU0cUJORmZ1NXd0d0Q1WXR1Y1l2MnJlWG4zcmxlRlFmRnV0Vzc3Q3NUYUxsMzlick80RG1uOUQ0MG95dkJrazFXdV84akNPWUxSN1FZcGxqdk1NclJ5WTRUeDBXLXRMM2lyVUp2SThGckluWUdiOV96Vm1zNVA1cDBJTHdSTUZ0N0NHWkk?oc=5",
-   "published_utc": "2026-11-17T15:49:45+00:00",
-   "title_original": "China’s $17 Billion Crop Pledge Falters Ahead of Trump-Xi Summit",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d677348f5b887d90"
   },
   {
    "source_id": "manual_ia",
