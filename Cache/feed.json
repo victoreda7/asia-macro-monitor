@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T22:22:41.625406+00:00",
- "collected_at_utc": "2026-12-10T22:22:41.625406+00:00",
+ "generated_at_utc": "2026-12-10T22:33:08.293213+00:00",
+ "collected_at_utc": "2026-12-10T22:33:08.293213+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 901,
+  "japan": 902,
   "china": 920,
   "taiwan": 310,
-  "korea": 869
+  "korea": 868
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 55.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T22:14:02+00:00"
+   "newest": "2026-12-10T22:24:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T07:15:05+09:00"
+   "newest": "2026-12-11T07:26:37+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T07:17:28+09:00"
+   "newest": "2026-12-11T07:21:42+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:07:39+00:00"
+   "newest": "2026-12-10T18:48:30+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T22:22:02+00:00"
+   "newest": "2026-12-10T22:31:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-11T07:00:00+09:00"
+   "newest": "2026-12-11T07:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 and a half months",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
+   "published_utc": "2026-12-10T22:21:42+00:00",
+   "title_original": "円相場 一時1ドル＝161円台後半に 約4か月半ぶり円安水準",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dbf10952e499b73c"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -51896,23 +51913,6 @@
    "live_wire": false,
    "manual": false,
    "id": "239db9a81cbc0dc2"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "From the KAI KF-21 Boramae and KUH-1 Surion to Attack Helicopters... Can KAI Expand the Export Market for Korean-Made Helicopters?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HV0trcFppbGpjc3FGaXJ6eWJmcWllTlpTbC0zVllPakdxZFdMS1E3NEJrdmNtU0hNUE1hN3dXT1N6bExQRnVnLTE0Q0k2cFF4MTV3?oc=5",
-   "published_utc": "2026-11-18T01:13:24+00:00",
-   "title_original": "From the KAI KF-21 Boramae and KUH-1 Surion to Attack Helicopters... Can KAI Expand the Export Market for Korean-Made Helicopters?",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "323ca5aee51ba295"
   },
   {
    "source_id": "manual_ia",

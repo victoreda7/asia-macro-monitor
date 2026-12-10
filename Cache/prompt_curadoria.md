@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T22:22:41.625406+00:00
+Última coleta: 2026-12-10T22:33:08.293213+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          901
+  🇯🇵 Japão          902
   🇨🇳 China          920
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  869
+  🇰🇷 Coreia do Sul  868
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 an
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
   - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
   - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
-  - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T22:22:41+00:00",
+      "published_utc": "2026-12-10T22:33:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
