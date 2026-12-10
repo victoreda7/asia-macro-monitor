@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T09:22:44.404693+00:00
+Última coleta: 2026-12-10T09:32:45.021763+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          922
-  🇨🇳 China          895
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  877
+  🇯🇵 Japão          923
+  🇨🇳 China          894
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  878
 
 ## O que já está no feed (não repita)
 
+  - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
+  - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
   - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
   - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
@@ -34,13 +36,13 @@ Total: 3000 manchetes
   - [taiwan] Machinery Association: Export value hit a new high in November, growing for 22 consecutive months | Industrial
   - [taiwan] TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk
   - [korea] Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... B
-  - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
   - [taiwan] TSMC November revenue up 63.5%, highest ever for month
+  - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
   - [taiwan] TSMC November Sales Jumps 64%, But Stock Keeps Sliding
   - [korea] The Bank of Korea also pressures to raise interest rates due to the US's announcement of additional tightening
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
-  - [taiwan] Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix
   - [taiwan] Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows
+  - [taiwan] Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
   - [japan] Japan's Nikkei ends higher as investors look past Fed rate hike
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
   - [japan] BOJ to raise its policy rate to 1.5% next week
-  - [taiwan] TSMC’s November sales jump 64% as AI chip demand remains strong
-  - [korea] Chip boom to drive Korea's 4% growth in 2027, but structural risks loom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T09:22:44+00:00",
+      "published_utc": "2026-12-10T09:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
