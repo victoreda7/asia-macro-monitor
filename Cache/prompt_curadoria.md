@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T07:12:42.934858+00:00
+Última coleta: 2026-12-10T07:22:43.858610+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
-  🇨🇳 China          897
-  🇹🇼 Taiwan         301
+  🇨🇳 China          895
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  878
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk
+  - [korea] Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... B
+  - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
+  - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
+  - [taiwan] Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
   - [japan] Japan's Nikkei ends higher as investors look past Fed rate hike
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Ignoring Trump's request to cut interest rates, the Fed will raise interest rates by 1 percentage point and ma
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [korea] [Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next
-  - [japan] Japan bond yields steady after soft 5-year JGB auction results
-  - [korea] Gov't aims to expand K-food exports to $21b by 2030: PM
-  - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
-  - [korea] Banks to set more reserves against high-risk mortgage loans
-  - [korea] Household loans rise to fresh record high despite tightened rules, higher rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T07:12:43+00:00",
+      "published_utc": "2026-12-10T07:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

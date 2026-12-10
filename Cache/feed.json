@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T07:12:42.934858+00:00",
- "collected_at_utc": "2026-12-10T07:12:42.934858+00:00",
+ "generated_at_utc": "2026-12-10T07:22:43.858610+00:00",
+ "collected_at_utc": "2026-12-10T07:22:43.858610+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 924,
-  "china": 897,
-  "taiwan": 301,
+  "china": 895,
+  "taiwan": 303,
   "korea": 878
  },
- "elapsed_s": 30.0,
+ "elapsed_s": 30.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:14:12+00:00"
+   "newest": "2026-12-10T05:32:44+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T11:16:00+00:00"
+   "newest": "2026-12-10T07:11:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T07:07:30+00:00"
+   "newest": "2026-12-10T07:16:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T06:18:23+00:00"
+   "newest": "2026-12-10T07:12:44+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:43:50+00:00"
+   "newest": "2026-12-09T08:33:46+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 22,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T07:11:00+00:00"
+   "newest": "2026-12-10T07:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:55:00+00:00"
+   "newest": "2026-12-10T07:19:45+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:47:51+00:00"
+   "newest": "2026-12-10T06:53:57+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,99 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:03:29+00:00"
+   "newest": "2026-12-10T07:19:28+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210001392:0-tsmc-s-4q-revenue-likely-weighed-by-china-shipment-halt-market-talk/",
+   "published_utc": "2026-12-10T07:21:00+00:00",
+   "title_original": "TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d254e01a0f230602"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "더밸류뉴스",
+   "title_en": "Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... Bank of Korea's monetary policy burden increases",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3VHFJN3Z2T0NfTG42Wkh0WFRfYjRERXdHVHQ1UENPT201SmhYM194QmJtMzZGRUY1NDNTMHBBYW1hWWg3Z1hZV2tYbU1sRER2QmZJbA?oc=5",
+   "published_utc": "2026-12-10T07:19:28+00:00",
+   "title_original": "美 추가 긴축에 한미 금리차 다시 1%p…한은 통화정책 부담 커진다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7d96207a8f43d76f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan futures rise for fourth session, hit 2-month high on weaker yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L063:0-japan-futures-rise-for-fourth-session-hit-2-month-high-on-weaker-yen/",
+   "published_utc": "2026-12-10T07:18:43+00:00",
+   "title_original": "Japan futures rise for fourth session, hit 2-month high on weaker yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0c2834824ad6ade6"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution",
+   "url": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056",
+   "published_utc": "2026-12-10T07:12:44+00:00",
+   "title_original": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6c06f83b42fc8148"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tMlpUN1dWVTBaaFB2WmdXRGlhNVlKLUJ0aFNnSlQ4QkFWSHVqN3FGR3o2aTVxR3NEaUozQXpuWHBfTktmdFVmYUZJS0tOT3J6emNIU1MwSQ?oc=5",
+   "published_utc": "2026-12-10T07:11:00+00:00",
+   "title_original": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0d228986f999ac98"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -1261,23 +1349,6 @@
    "id": "02873ee429099509"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution",
-   "url": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056",
-   "published_utc": "2026-12-10T03:06:19+00:00",
-   "title_original": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6c06f83b42fc8148"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Will the Fed raise interest rates two or three times next year, which will also affect the Bank of Japan? Mr. Trump will push back (Asahi Shimbun)",
@@ -1659,6 +1730,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "허프포스트코리아",
+   "title_en": "KOSPI rebounds despite US interest rate hike: Unlike the smiling stock market, the Bank of Korea has become deeply troubled.",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mRHR3TndJdVNHRlZtQmRxWkdEYXBKSEJ6ZlBJNlNWTzZPdWxJTGZ0OFFSMlhEeHlZalpjR1R1bmc5U1hXZzdBS0hmc0RtXzQ0WDE5blJ5NA?oc=5",
+   "published_utc": "2026-12-10T01:42:47+00:00",
+   "title_original": "미국 금리 인상에도 코스피는 반등 : 웃는 증시와 달리 한국은행은 고민 깊어졌다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e05c87aca3da1ee1"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "서울경제TV",
    "title_en": "Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RYkdHaEpid3FqZjkwcUstd2VwR1R2S19ycHhCWTM3bU85RndJMVlDZUVWeVJHTkd1R0otaWMxSllGNHV2YXYxTjlzeFJWTk80WnVtckFjWjg1aW5PeFl1VjYwREU?oc=5",
@@ -1886,23 +1974,6 @@
    "id": "a43648985ade9f59"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump",
-   "url": "https://www.tradingview.com/news/cnbctv:1db3b1215094b:0/",
-   "published_utc": "2026-12-10T01:14:52+00:00",
-   "title_original": "Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1e0d83f3c79e4483"
-  },
-  {
    "source_id": "gn_jp_reuters",
    "source_name": "Reuters",
    "title_en": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
@@ -2077,24 +2148,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0ffccf0b43726403"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%",
-   "url": "https://www.tradingview.com/news/macenews:2c7639e4e094b:0-japan-nov-cgpi-import-index-28-0-y-y-in-yen-terms-for-12th-straight-rise-vs-oct-revised-up-to-26-5/",
-   "published_utc": "2026-12-10T00:28:00+00:00",
-   "title_original": "JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b3fdc2c13542450a"
   },
   {
    "source_id": "nhk_economy",
@@ -5667,8 +5720,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -5682,7 +5735,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -27269,6 +27322,24 @@
    "id": "b55f83f9922639d1"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
+   "published_utc": "2026-11-29T08:00:00+00:00",
+   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "52d2dfda5a68b71f"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "With the Republican Party's crushing defeat and the \"consumer revolt\" against tariffs, the Democratic Party returns to the tug-of-war between national and local interests, with no hope of restoring free trade | Politics, Economy, and Investment | Toyo Keizai Online",
@@ -27319,24 +27390,6 @@
    "live_wire": false,
    "manual": false,
    "id": "19ae35c6fef6a358"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
-   "published_utc": "2026-11-29T05:06:00+00:00",
-   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "52d2dfda5a68b71f"
   },
   {
    "source_id": "yahoo_business",
@@ -51850,60 +51903,6 @@
    "live_wire": false,
    "manual": false,
    "id": "60d5b93798ae988f"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China and Canada agree tariff, currency deal to boost ‘strategic partnership’",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObS0tODI0X01wN2YxMHJWTVNFNVBVUGswN2w0aXkwUkpLMkNMOTR1cFNIN0lUN2Jkd2FmUXE0OXBfdDNjWmkwX3FQWlVzSUpwU09ySEdwMm1yN2JmbU1RYmNuZkIyektsVFlsRGM5SG9vV2lWTVkwTndVRGp2MkFQMDlyM2YwbkVETzM1Y1lLQXFWQXRja044ZzUzOU9NZXlHcndyNG94WEtyeHlQcVHSAa4BQVVfeXFMTUZxU2JCeE55eHBfNEV5b0JBSFJxLVlLdmNRdTE4YmNKY2lYa2tOTGlrdy1IQUQ4c2lWczhpQW5sREZDQlRBcWF6V2kxLUh5R3htdVU3YjJOZ0dBNTlUNkttSm90MDhUMmZ2NldCcF9BYWQ1UlNheVRKZVoyRDlRTjB3VWdMNE01TDdPQ3VCRWkzb2xzSUN5WFNPSXdRcGU0NWt5SVdjTkl3NWRMVGl3?oc=5",
-   "published_utc": "2026-11-17T09:30:18+00:00",
-   "title_original": "China and Canada agree tariff, currency deal to boost ‘strategic partnership’",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2d639cc6921744a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "아주경제",
-   "title_en": "[Counterattack of digital dollar hegemony] Strengthening dollar hegemony through financial innovation... Bank of Korea monetary policy also has influence",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1keFRsWm1QTDZhMXc5OEQ2SThpRFNiY0swRWdwVDRxY2lsak0yalJmc2hmaklEZlYyMnplLVZrVWdlU20yUkZjYU9QNnZ3a1Y3RFoySjNnZ3FnQdIBWEFVX3lxTFB5NGJVRVo3dXNmaGdKbS1LcUY1Szd3dWRlY3cxZ0N0c210UVNraVlkbi1TdkFqN0hzcXNpbFQ1UThVRjMxTjlJVVdlWnNqekdlS2RVQUF1QTA?oc=5",
-   "published_utc": "2026-11-17T09:30:00+00:00",
-   "title_original": "[디지털 달러패권의 역습] 금융혁신에 달러 패권 강화…한은 통화정책도 영향권",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "db847cf5cba31bf6"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese envoy says chip equipment export curbs threaten EU-China trade thaw",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHhKT29qSUliWTg1SHhrT1JKUTJsYzVLSmZUalhkYkdEcXM0QzNzczQtVjI0dGF4cmdaOTVaaEdBbnBQR29lbGxZTUxCNlAzWnlta3V1TVFTTVFwYy11b1Q5eVRtYXpCMHZLZ0ZHRFRWWDc5ZVpOYmw1WDlkVUJFOHZ0bm1fVzh4NUdMWUlaeFd1VmIwa01LVUJOMVNtandGVUhyQXJyWXFtLWhOaC1PbndtTHlHYmJ0T1VaY1p1Y3c?oc=5",
-   "published_utc": "2026-11-17T09:29:43+00:00",
-   "title_original": "Chinese envoy says chip equipment export curbs threaten EU-China trade thaw",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9c07907aa3ee5da1"
   },
   {
    "source_id": "manual_ia",
