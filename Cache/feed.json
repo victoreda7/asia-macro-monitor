@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-10T04:33:53.755155+00:00",
- "collected_at_utc": "2026-12-10T04:33:53.755155+00:00",
+ "generated_at_utc": "2026-12-10T04:42:42.408943+00:00",
+ "collected_at_utc": "2026-12-10T04:42:42.408943+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 920,
   "china": 902,
-  "taiwan": 304,
-  "korea": 874
+  "taiwan": 303,
+  "korea": 875
  },
- "elapsed_s": 94.4,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T04:18:25+00:00"
+   "newest": "2026-12-10T04:39:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:02:00+00:00"
+   "newest": "2026-12-10T03:53:49+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T04:29:10+00:00"
+   "newest": "2026-12-10T04:41:13+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T04:32:53+00:00"
+   "newest": "2026-12-10T04:41:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T03:27:00+00:00"
+   "newest": "2026-12-10T02:12:28+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:11:46+00:00"
+   "newest": "2026-12-10T04:37:26+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Estonia's economy minister hopes for deepened startup partnerships with S. Korea",
+   "url": "https://www.koreaherald.com/article/10965593",
+   "published_utc": "2026-12-10T04:41:13+00:00",
+   "title_original": "Estonia's economy minister hopes for deepened startup partnerships with S. Korea",
+   "region": "korea",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e44a3035a931235f"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일일보",
+   "title_en": "[Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next year’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNblhZWlBSb2k4dFdEWGNSYkRaVHJydXJOLWpvYjNoaTFISlJjWTg5anNBTXNCRUlyNHc5MTNqZEdxaVNvTW1URUlPbmhwa1RUNndzdXpidkVKWjFxZnJlZ29vTDA?oc=5",
+   "published_utc": "2026-12-10T04:37:26+00:00",
+   "title_original": "[기획] 한·미 금리차 1%p 재확대…한은 ‘내년 초 인상’ 딜레마",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "852d9ec04bc3ce63"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -653,23 +687,6 @@
    "live_wire": false,
    "manual": false,
    "id": "02873ee429099509"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Estonia's economy minister hopes for deepened startup partnerships with S. Korea",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2SUNVa0p1RWRVdlB6djV2b25Qa1hNa1dGcnU4YkhmZmgtVmRTcGxDLWVSbi1mdXlfallQZS12c3M5YVdHeXFYeHVHZkZPNmIzb1B6ZG15eWdIdw?oc=5",
-   "published_utc": "2026-12-10T03:10:12+00:00",
-   "title_original": "Estonia's economy minister hopes for deepened startup partnerships with S. Korea",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ac4bbdeed14fcdcb"
   },
   {
    "source_id": "investing_econ",
@@ -5129,8 +5146,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -5144,7 +5161,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7911,8 +7928,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -7926,7 +7943,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -14335,6 +14352,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
+   "published_utc": "2026-12-03T12:26:27+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f49557a33748bad2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -14385,24 +14420,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "南美侨报网",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
-   "published_utc": "2026-12-03T12:02:30+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51886,24 +51903,6 @@
    "live_wire": false,
    "manual": false,
    "id": "feadb4dda1480311"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The United States strictly controls the export supply chain of advanced AI chips: the manufacturing flow has an established mechanism to supervise | Industrial Economics",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkNHBFVEZ1V3pmV3JSeTZoNkhhLXJxX25uX2tJcGtYVUk5N1BNdzVzSEprNUV3Y0ROSHFueFBzc3BFU3NWT3FhN2lwU1Q5MGVBQzhvcm85VzJtRzVHTlE?oc=5",
-   "published_utc": "2026-11-17T05:44:00+00:00",
-   "title_original": "美嚴控先進AI晶片出口供應鏈：製造流向有既定機制監管| 產經",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a75c4dc3b231fa55"
   },
   {
    "source_id": "manual_ia",

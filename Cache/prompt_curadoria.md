@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T04:33:53.755155+00:00
+Última coleta: 2026-12-10T04:42:42.408943+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
   🇨🇳 China          902
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  874
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  875
 
 ## O que já está no feed (não repita)
 
+  - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
+  - [korea] [Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next
   - [japan] Japan bond yields steady after soft 5-year JGB auction results
   - [korea] Gov't aims to expand K-food exports to $21b by 2030: PM
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
@@ -35,7 +37,6 @@ Total: 3000 manchetes
   - [korea] South Korea's SK Hynix considers chip back-end processing facility in Malaysia
   - [japan] Stock price rises slightly due to strong financial results of major US semiconductor companies
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
-  - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
   - [japan] Will the Fed raise interest rates two or three times next year, which will also affect the Bank of Japan? Mr. 
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of 
   - [china] On December 10, the central bank launched a 244.5 billion yuan overnight reverse repurchase operation.
   - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
-  - [japan] Japan's Nikkei rises as investors look past Fed rate hike
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T04:33:53+00:00",
+      "published_utc": "2026-12-10T04:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
