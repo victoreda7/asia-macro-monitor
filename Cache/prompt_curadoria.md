@@ -7,24 +7,31 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T05:52:47.996037+00:00
+Última coleta: 2026-12-10T06:03:24.156904+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
   🇨🇳 China          899
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  874
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  875
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's Chip Exports Likely to Boost Growth — Market Talk
+  - [korea] Pressure to raise the Bank of Korea due to additional U.S. tightening... How much will the base interest rate 
+  - [korea] US Fed's rate hike puts Korea in a tighter spot
+  - [taiwan] TSMC's November revenue jumps 63.5% year-on-year with demand for AI
+  - [taiwan] TSMC's November revenue jumps 63.5% y/y on AI demand
   - [taiwan] The U.S. Federal Reserve raises interest rates in a hawk-like manner. China Economic and Social Council: Taiwa
   - [korea] AMRO raises Korea's 2026 growth forecast to 3.9% on AI boom
   - [taiwan] Tsmc November Revenue T$561.91 Billion (Versus T$343.61 Billion In November 2025)
   - [taiwan] The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervi
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
   - [japan] Restaurant industry affected by consumption tax cut Government measures to support 7% discount coupons
+  - [korea] South Korea Plans to Raise K-Food Exports to $21 Billion by 2030
   - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
   - [taiwan] TSMC will keep core operations in Taiwan: Founder Morris Chang
+  - [china] Goldman's Si Fu Says US-China Friction Speeds China's Chip Self-Sufficiency Push
   - [taiwan] Ignoring Trump's request to cut interest rates, the Fed will raise interest rates by 1 percentage point and ma
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [korea] [Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
   - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
   - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
-  - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
-  - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
-  - [korea] [Knock Knock One Spoon] The interest rate gap between Korea and the United States has widened again... Where w
-  - [korea] Due to the US interest rate hike trend... Will loan interest rates rise further in the new year?
-  - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
-  - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
-  - [japan] [Illustration] Corporate prices rise 7.7% in November = Growth expands in electricity and gas - Bank of Japan 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T05:52:48+00:00",
+      "published_utc": "2026-12-10T06:03:24+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
