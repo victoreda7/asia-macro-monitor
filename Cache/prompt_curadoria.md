@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T04:22:43.851740+00:00
+Última coleta: 2026-12-10T04:33:53.755155+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          903
+  🇯🇵 Japão          920
+  🇨🇳 China          902
   🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  875
+  🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan bond yields steady after soft 5-year JGB auction results
+  - [korea] Gov't aims to expand K-food exports to $21b by 2030: PM
   - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
   - [korea] Banks to set more reserves against high-risk mortgage loans
   - [korea] Household loans rise to fresh record high despite tightened rules, higher rates
@@ -39,6 +41,7 @@ Total: 3000 manchetes
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
   - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
   - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
+  - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
   - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
   - [korea] [Knock Knock One Spoon] The interest rate gap between Korea and the United States has widened again... Where w
@@ -52,11 +55,8 @@ Total: 3000 manchetes
   - [japan] Japan futures rangebound as lower oil prices counter weaker yen
   - [japan] (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of 
   - [china] On December 10, the central bank launched a 244.5 billion yuan overnight reverse repurchase operation.
+  - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
   - [japan] Japan's Nikkei rises as investors look past Fed rate hike
-  - [taiwan] Priced out of OLED masks, Taiwan's FineMat sells a plant and bets on chip materials
-  - [korea] Bond yields fall in Nov. despite BOK's rate hike
-  - [korea] Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”
-  - [china] CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T04:22:44+00:00",
+      "published_utc": "2026-12-10T04:33:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

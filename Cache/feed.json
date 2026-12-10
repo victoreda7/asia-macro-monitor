@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T04:22:43.851740+00:00",
- "collected_at_utc": "2026-12-10T04:22:43.851740+00:00",
+ "generated_at_utc": "2026-12-10T04:33:53.755155+00:00",
+ "collected_at_utc": "2026-12-10T04:33:53.755155+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
-  "china": 903,
+  "japan": 920,
+  "china": 902,
   "taiwan": 304,
-  "korea": 875
+  "korea": 874
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 94.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T04:14:06+00:00"
+   "newest": "2026-12-10T04:18:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:33:46+00:00"
+   "newest": "2026-12-10T00:02:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T04:20:29+00:00"
+   "newest": "2026-12-10T04:29:10+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:28:19+00:00"
+   "newest": "2026-12-10T03:52:56+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:28:19+00:00"
+   "newest": "2026-12-09T19:53:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T02:47:23+00:00"
+   "newest": "2026-12-10T04:24:03+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T04:21:00+00:00"
+   "newest": "2026-12-10T04:32:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:12:32+00:00"
+   "newest": "2026-12-10T02:14:13+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:27:34+00:00"
+   "newest": "2026-12-10T02:11:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan bond yields steady after soft 5-year JGB auction results",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L02O:0-japan-bond-yields-steady-after-soft-5-year-jgb-auction-results/",
+   "published_utc": "2026-12-10T04:32:53+00:00",
+   "title_original": "Japan bond yields steady after soft 5-year JGB auction results",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a51e3878899be8d1"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Gov't aims to expand K-food exports to $21b by 2030: PM",
+   "url": "https://www.koreaherald.com/article/10965551",
+   "published_utc": "2026-12-10T04:29:10+00:00",
+   "title_original": "Gov't aims to expand K-food exports to $21b by 2030: PM",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "50ec310481f9e7c8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -725,6 +759,23 @@
    "id": "d52aa918d2b2a04f"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
+   "published_utc": "2026-12-10T02:43:00+00:00",
+   "title_original": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4a8d841f0663741"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk",
@@ -948,6 +999,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5131b9fb64f7abb0"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczVPWW1zak91VE9zQmtJZDdIbHZ0RnUyVl9ZRHZPVHNpbnQzZEl1T1BueWZYQUdydElVaUlLZmx6SG1YakhrZGw3NGlDalBrSU5lMEI0VTh2dDlybnY1bGVBRFQ2cnhKZmlRcHhlc0NWQjluV1lhSDdfRTFtdHRyTjBBZ1FTVE45RTZmcWtpQm9RZVFyZEFTa2d3SDN2bHFwZFQtWl96SmtaWFU5OUp3?oc=5",
+   "published_utc": "2026-12-10T01:53:00+00:00",
+   "title_original": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e6edc29d209e186"
   },
   {
    "source_id": "tradingview_live",
@@ -1365,23 +1434,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4095b9638f633228"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
-   "published_utc": "2026-12-10T00:44:00+00:00",
-   "title_original": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4a8d841f0663741"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -2219,6 +2271,23 @@
    "id": "528d5864fcfbe58c"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
+   "published_utc": "2026-12-09T18:47:14+00:00",
+   "title_original": "Rubio Calls for Review of AI Chip Diversion to China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31387de080418091"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News",
@@ -2234,23 +2303,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b1e21de2612ccdd4"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
-   "published_utc": "2026-12-09T18:30:25+00:00",
-   "title_original": "Rubio Calls for Review of AI Chip Diversion to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "31387de080418091"
   },
   {
    "source_id": "tradingview_live",
@@ -3731,6 +3783,24 @@
    "id": "53e56e78be5f19b4"
   },
   {
+   "source_id": "gn_tw_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
+   "published_utc": "2026-12-09T01:43:45+00:00",
+   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
+   "region": "korea",
+   "topics": [
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d5de288b3f14db86"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国青年网",
    "title_en": "On December 9, the central bank launched a 242.5 billion yuan overnight reverse repurchase operation.",
@@ -4042,24 +4112,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9c2c569ba6a8a540"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
-   "published_utc": "2026-12-09T00:04:00+00:00",
-   "title_original": "South Korean trade minister says US chip investment decisions should be left to firms",
-   "region": "korea",
-   "topics": [
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5de288b3f14db86"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51852,58 +51904,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a75c4dc3b231fa55"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "서울파이낸스",
-   "title_en": "Even during rising interest rates, the four major banks take a step back in NIM... pressure on financing costs is a 'variable'",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvYllmek9FWmlyMHdFR3N4b1V1c1B5cDM2eGZDdmpQQnNpMldIUzNHSjNsV2RqOGpWaU5UOHNZcXFLcDJ0a0Vid01ybV9WUFo4bVJUbDQySWYxcDNIbWVKT01hWTFVMDFJaFE?oc=5",
-   "published_utc": "2026-11-17T05:36:31+00:00",
-   "title_original": "금리 상승기에도 4대 은행 NIM 뒷걸음···조달비용 압박 '변수'",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1855ae1881227f15"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "이투데이",
-   "title_en": "Citi: “The Bank of Korea will further increase the base interest rate this month... The downside risk is private consumption.”",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rN2VmYkd5OGNaVzM5WkVKZzlwdEdHMnVXWDNQaWdxVThocWVqZkxIbTBVQ1IxdE9DcGVNSUJmQl9hdXlpOTFpZWx1YnA3VS14LXBuNw?oc=5",
-   "published_utc": "2026-11-17T05:35:00+00:00",
-   "title_original": "씨티 \"한은, 이달 기준금리 추가 인상할 것⋯하방리스크는 민간소비\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d67bef7b03dad99e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China and Canada Expand Tariff Relief as Xi Meets Carney",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDF2Y3hmbXN1MWVDZGE5LVJDUE9NeEltNDdEU1hwckVTSmhHcmFNTWczVVhGSGtnaTVSM0hybGh5amRNOHl3a19RUHlHN0ttX1ZGeWNvdTFzTzRBUm84djJ3TG9FS29nQUd2dDlSS09JQWROaWRwZFJhS2ZRaTNCQ0xKbmtoYzgteHg0eGJ6bmlrX2FuWTFuNm1IaDl2cEdCWFhKOTBoU3cwOWc2?oc=5",
-   "published_utc": "2026-11-17T05:19:00+00:00",
-   "title_original": "China and Canada Expand Tariff Relief as Xi Meets Carney",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "27e52373a3e8bd57"
   },
   {
    "source_id": "manual_ia",
