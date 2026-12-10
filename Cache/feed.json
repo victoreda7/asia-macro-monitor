@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-10T07:32:44.328317+00:00",
- "collected_at_utc": "2026-12-10T07:32:44.328317+00:00",
+ "generated_at_utc": "2026-12-10T07:42:43.841634+00:00",
+ "collected_at_utc": "2026-12-10T07:42:43.841634+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 924,
   "china": 894,
-  "taiwan": 304,
-  "korea": 878
+  "taiwan": 305,
+  "korea": 877
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 30.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-10T07:23:02+00:00"
+   "newest": "2026-12-10T07:33:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 24,
    "error": "",
-   "newest": "2026-12-10T10:15:00+09:00"
+   "newest": "2026-12-10T16:09:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:34:52+00:00"
+   "newest": "2026-12-09T16:34:52+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T04:24:03+00:00"
+   "newest": "2026-12-10T07:40:33+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T07:32:01+00:00"
+   "newest": "2026-12-10T07:42:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:19:45+00:00"
+   "newest": "2026-12-10T07:27:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
+   "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
+   "published_utc": "2026-12-10T07:42:41.746582+00:00",
+   "title_original": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "61d521cdda081273"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210001558:0-japan-faces-2027-test-as-boj-pushes-rates-toward-neutral/",
+   "published_utc": "2026-12-10T07:38:00+00:00",
+   "title_original": "Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2ebecc451da06263"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B",
@@ -362,21 +396,21 @@
    "id": "accaafe3b9b0e5f5"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210001406:0-japan-faces-2027-test-as-boj-pushes-rates-toward-neutral/",
-   "published_utc": "2026-12-10T07:23:00+00:00",
-   "title_original": "Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral",
-   "region": "japan",
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Machinery Association: Export value hit a new high in November, growing for 22 consecutive months | Industrial Economics",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05TnU2ZXRVSldodS1oWHduRFltbllqaUlINElucU5TVnVqbDJnN3N0cmdmeEdEdk52NzFucHVxNk9ZQVhqbl9yT2hHQXhJVjNra2s4VjlaX1RFOEpTdnc?oc=5",
+   "published_utc": "2026-12-10T07:27:00+00:00",
+   "title_original": "機械公會：11月出口值創新高連22個月成長| 產經",
+   "region": "taiwan",
    "topics": [
-    "monetary"
+    "trade"
    ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
    "manual": false,
-   "id": "1a8acbb83c724eec"
+   "id": "6372c7f84c222e6c"
   },
   {
    "source_id": "tradingview_live",
@@ -2340,23 +2374,6 @@
    "id": "5ec7034e957d030d"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
-   "published_utc": "2026-12-09T23:34:52+00:00",
-   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6579a3f21386d63"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "리드경제",
    "title_en": "With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank of Korea also maintains tightness.",
@@ -3081,6 +3098,23 @@
    "live_wire": true,
    "manual": false,
    "id": "aaf7567aff729472"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
+   "published_utc": "2026-12-09T16:34:52+00:00",
+   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6579a3f21386d63"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51868,41 +51902,6 @@
    "live_wire": false,
    "manual": false,
    "id": "71cf4e28b48a895b"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Samsung and Apple near long-term DRAM supply agreement",
-   "url": "https://www.investing.com/news/stock-market-news/samsung-and-apple-near-longterm-dram-supply-agreement-93CH-5032106",
-   "published_utc": "2026-11-17T09:44:36+00:00",
-   "title_original": "Samsung and Apple near long-term DRAM supply agreement",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e356c331872a86b6"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "House of Councilors Special Committee Confirms Second Question Asked for Prime Minister Takaichi's Attendance on Consumption Tax Reduction Bill",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261117de77296",
-   "published_utc": "2026-11-17T09:41:11+00:00",
-   "title_original": "参院特別委 消費税減税法案 高市首相出席求め2回目質疑を確認",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "46cda6b56686ec86"
   },
   {
    "source_id": "manual_ia",

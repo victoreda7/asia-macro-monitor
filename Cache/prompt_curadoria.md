@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T07:32:44.328317+00:00
+Última coleta: 2026-12-10T07:42:43.841634+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
   🇨🇳 China          894
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  878
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  877
 
 ## O que já está no feed (não repita)
 
-  - [china] Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B
+  - [japan] BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027
   - [japan] Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral
+  - [china] Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B
+  - [taiwan] Machinery Association: Export value hit a new high in November, growing for 22 consecutive months | Industrial
   - [taiwan] TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk
   - [korea] Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... B
   - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
   - [korea] The interest rate gap between Korea and the United States widens again to 1%p... The Bank of Korea is deeply t
   - [korea] South Korea Plans to Raise K-Food Exports to $21 Billion by 2030
-  - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
-  - [taiwan] TSMC will keep core operations in Taiwan: Founder Morris Chang
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T07:32:44+00:00",
+      "published_utc": "2026-12-10T07:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
