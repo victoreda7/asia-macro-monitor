@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T02:03:01.006323+00:00
+Última coleta: 2026-12-10T02:12:43.679746+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
@@ -17,9 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea to extend interest payments on excess FX deposits for another six months
+  - [japan] Japan futures rangebound as lower oil prices counter weaker yen
+  - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
   - [japan] (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of 
   - [china] On December 10, the central bank launched a 244.5 billion yuan overnight reverse repurchase operation.
   - [japan] Japan's Nikkei rises as investors look past Fed rate hike
+  - [taiwan] Priced out of OLED masks, Taiwan's FineMat sells a plant and bets on chip materials
   - [korea] Bond yields fall in Nov. despite BOK's rate hike
   - [korea] Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”
   - [china] CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS
@@ -46,7 +50,6 @@ Total: 3000 manchetes
   - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
   - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
   - [japan] Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)
-  - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
   - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
   - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Corporate Goods Price Index (Nov.)
-  - [korea] With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank
-  - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
-  - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T02:03:01+00:00",
+      "published_utc": "2026-12-10T02:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
