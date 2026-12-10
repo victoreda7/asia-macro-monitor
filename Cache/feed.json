@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T03:32:44.634815+00:00",
- "collected_at_utc": "2026-12-10T03:32:44.634815+00:00",
+ "generated_at_utc": "2026-12-10T03:42:43.287798+00:00",
+ "collected_at_utc": "2026-12-10T03:42:43.287798+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 918,
-  "china": 906,
-  "taiwan": 303,
+  "china": 905,
+  "taiwan": 304,
   "korea": 873
  },
- "elapsed_s": 30.4,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T03:22:50+00:00"
+   "newest": "2026-12-10T03:36:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T03:06:19+00:00"
+   "newest": "2026-12-10T03:24:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T10:30:00+09:00"
+   "newest": "2026-12-10T12:35:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T03:31:07+00:00"
+   "newest": "2026-12-10T03:41:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:32:19+00:00"
+   "newest": "2026-12-10T03:27:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-10T03:09:07+00:00"
+   "newest": "2026-12-10T03:41:23+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:39:00+00:00"
+   "newest": "2026-12-10T03:39:49+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T12:00:00+09:00"
+   "newest": "2026-12-10T12:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:06:01+00:00"
+   "newest": "2026-12-10T02:40:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,95 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese yuan firms despite US rate hike; future appreciation path seen choppy",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L08C:0-chinese-yuan-firms-despite-us-rate-hike-future-appreciation-path-seen-choppy/",
+   "published_utc": "2026-12-10T03:41:51+00:00",
+   "title_original": "Chinese yuan firms despite US rate hike; future appreciation path seen choppy",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a74c31701a0a891f"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Rubio calls out Zelensky as \"ungrateful\" and urges implementation of AI chip export controls",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FdWJXd19DWW5vazYwcUJpQ2JtVmlsQXRwTC1oQzNvUy1iaDJvaGRydnZsT19ZenJaRGlYZ0hzemZCREFDdTRGb3VvRWVfYzhSb0ww?oc=5",
+   "published_utc": "2026-12-10T03:39:49+00:00",
+   "title_original": "盧比歐批澤倫斯基「忘恩負義」 促落實AI晶片出口管制",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5af092e019ab76bd"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
+   "published_utc": "2026-12-10T03:38:00+00:00",
+   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6de3b3db98925ca9"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 5-Year JGBs on December 10, 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261210.htm",
+   "published_utc": "2026-12-10T03:35:00+00:00",
+   "title_original": "Auction Result of 5-Year JGBs on December 10, 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ab60db58b1e35ea"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "U.S. Chip-Equipment Export Curbs on China Could Take Time to Implement — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010653:0-u-s-chip-equipment-export-curbs-on-china-could-take-time-to-implement-market-talk/",
+   "published_utc": "2026-12-10T03:32:00+00:00",
+   "title_original": "U.S. Chip-Equipment Export Curbs on China Could Take Time to Implement — Market Talk",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9dc3d4f751a816d9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1939,24 +2028,6 @@
    "live_wire": true,
    "manual": false,
    "id": "528d5864fcfbe58c"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
-   "published_utc": "2026-12-09T18:58:00+00:00",
-   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6de3b3db98925ca9"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51841,74 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f6e2bd3df4de15a3"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Government, Bank of Japan to grasp loan information of Shinkin Banks (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsYmdvX2pKcldxQ1JQcHUzMF95RmNsUG9McXZhTVJ5cDBCMUMxN2FfTFFnVXpBUTR4YzdOTURwWndILUhzNVNvYW0xVlZ0V2ZiaXRVeW5GSGZwMXFKVVYzMFUyV1IzTktscm5NMU90d043VE1lSVhZVHR6NnpaV2s?oc=5",
-   "published_utc": "2026-11-17T04:08:06+00:00",
-   "title_original": "政府と日銀、信金信組の融資情報把握へ（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f3d092d9dc06fc94"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "TradingView",
-   "title_en": "China’s money market: The central bank’s overnight reverse repurchases were launched during the tax period and continued to increase funds, and funding rates remained stable overall.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUEx4OEVJSk1jQlZmc1NrVGphRWhrT3ZLaDVFVFd5R2M0b0RFZ0UzTWNJcG1WODRrTXEwRVBKMFM5dkQ3MEJPMktpWnRNa19tN2l0MElraWpHaEdwZEJ3enRIR201TFlhNXgtRHNYNmdmcXRQbVdj?oc=5",
-   "published_utc": "2026-11-17T03:57:00+00:00",
-   "title_original": "中国货币市场：税期走款启动央行隔夜逆回购继续加码，资金利率整体持稳",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "48adc9982555104a"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China AI Highflier Crashes 85% as Chip Fears Hit Model Makers",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGQyUHJhYU9tbExCT0hWcTdsd1cxUTRxa0pIaFRGdGxXbF8yMFlJVEdWRl9VOERQZEJCRWtZMzNGOE8yWjlhSG9WMkNNN2x6ME01NGxCXzNKSlBDLXF0YXlSMWtoMTAwLXdKNzF5MWlnSzU1S1Y0UDVmaG10dTlYVGFJUktYR1VKN1JvQW1abnltX3BVV0hYczJXc2sxQmM4TThlak5FczFwZjZXVm1LLQ?oc=5",
-   "published_utc": "2026-11-17T03:50:00+00:00",
-   "title_original": "China AI Highflier Crashes 85% as Chip Fears Hit Model Makers",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3dd8aa71480d7d8f"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China, Canada Expand Tariff Relief in Deepening Trade Thaw",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDF2Y3hmbXN1MWVDZGE5LVJDUE9NeEltNDdEU1hwckVTSmhHcmFNTWczVVhGSGtnaTVSM0hybGh5amRNOHl3a19RUHlHN0ttX1ZGeWNvdTFzTzRBUm84djJ3TG9FS29nQUd2dDlSS09JQWROaWRwZFJhS2ZRaTNCQ0xKbmtoYzgteHg0eGJ6bmlrX2FuWTFuNm1IaDl2cEdCWFhKOTBoU3cwOWc2?oc=5",
-   "published_utc": "2026-11-17T03:37:00+00:00",
-   "title_original": "China, Canada Expand Tariff Relief in Deepening Trade Thaw",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "293c08f69588127f"
   },
   {
    "source_id": "manual_ia",
