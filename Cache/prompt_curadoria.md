@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T03:22:42.765908+00:00
+Última coleta: 2026-12-10T03:30:48.357128+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
+  🇯🇵 Japão          917
   🇨🇳 China          906
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  871
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  873
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's SK Hynix considers setting up chip back-end processing unit in Malaysia
+  - [korea] South Korea's SK Hynix considers chip back-end processing facility in Malaysia
+  - [japan] Stock price rises slightly due to strong financial results of major US semiconductor companies
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Curry price is 335 yen per meal, 35 yen lower than the peak due to normalization of rice prices. Approximately
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the
   - [korea] Will the Bank of Korea follow suit with “US interest rate hike again”?
-  - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
-  - [korea] Seoul stocks open sharply higher after Fed's rate hike
-  - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T03:22:42+00:00",
+      "published_utc": "2026-12-10T03:30:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
