@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T18:47:57.788782+00:00
+Última coleta: 2026-12-10T18:52:46.857823+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          902
@@ -17,9 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia CEO to tell lawmakers he used ’poor judgment’ and lay out plan to limit China’s access to chips
   - [japan] Japan poised to tighten money-laundering safeguards at unlisted firms
   - [china] Nvidia's chief executive must tell parliamentarians that he made an “error of judgment” and present a plan to 
-  - [china] Nvidia CEO to tell lawmakers he used 'poor judgment' and lay out plan to limit China's access to chips
   - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
   - [china] Trump Says US Will Extend Its Trade Truce With China
   - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T18:47:58+00:00",
+      "published_utc": "2026-12-10T18:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
