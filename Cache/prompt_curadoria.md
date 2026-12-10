@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T19:32:44.153557+00:00
+Última coleta: 2026-12-10T19:42:43.665492+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          902
-  🇨🇳 China          921
+  🇯🇵 Japão          901
+  🇨🇳 China          922
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  869
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump says US will extend China trade truce ahead of Xi meeting
   - [china] Nvidia CEO to tell lawmakers he used ’poor judgment’ and lay out plan to limit China’s access to chips
   - [china] Trump says US will extend trade truce with China
   - [japan] Japan poised to tighten money-laundering safeguards at unlisted firms
   - [china] Nvidia's chief executive must tell parliamentarians that he made an “error of judgment” and present a plan to 
+  - [china] Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips
   - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
   - [china] Trump Says US Will Extend Its Trade Truce With China
   - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
   - [china] Breaking | Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami
+  - [china] Trump says US will extend China trade truce ahead of G20 meeting with Xi
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
   - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Trade surplus momentum: why China’s yuan has further to run in 2027
   - [china] China commits to more balanced trade before meeting between Trump and Xi
   - [taiwan] Why TSMC shares could fall 20% even with strong revenue growth
-  - [china] China says domestic demand, employment are top 2027 priorities
-  - [japan] Yomiuri: Japan to Raise Security Spending to 3% of GDP by Fiscal 2031
-  - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T19:32:44+00:00",
+      "published_utc": "2026-12-10T19:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
