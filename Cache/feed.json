@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T13:42:46.597394+00:00",
- "collected_at_utc": "2026-12-10T13:42:46.597394+00:00",
+ "generated_at_utc": "2026-12-10T13:52:42.367766+00:00",
+ "collected_at_utc": "2026-12-10T13:52:42.367766+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
-  "china": 905,
+  "japan": 918,
+  "china": 906,
   "taiwan": 304,
   "korea": 872
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T13:38:05+00:00"
+   "newest": "2026-12-10T13:50:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T12:30:07+00:00"
+   "newest": "2026-12-10T13:45:32+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T13:31:03+00:00"
+   "newest": "2026-12-10T13:51:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:36:45+00:00"
+   "newest": "2026-12-10T11:16:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T13:36:25+00:00"
+   "newest": "2026-12-10T13:46:52+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxima",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L0H5:0/",
+   "published_utc": "2026-12-10T13:33:18+00:00",
+   "title_original": "China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxima",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eedca69ed8e7c916"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -1628,23 +1645,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5127fcdbcb32909f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's Nikkei ends higher as investors look past Fed rate hike",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L05H:0-japan-s-nikkei-ends-higher-as-investors-look-past-fed-rate-hike/",
-   "published_utc": "2026-12-10T07:01:29+00:00",
-   "title_original": "Japan's Nikkei ends higher as investors look past Fed rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d786e101a4362c80"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6539,8 +6539,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6554,7 +6554,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7471,7 +7471,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "news.qq.com",
+   "source_name": "腾讯新闻",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
