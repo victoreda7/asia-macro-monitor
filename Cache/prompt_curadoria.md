@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T09:32:45.021763+00:00
+Última coleta: 2026-12-10T09:42:42.911947+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          923
-  🇨🇳 China          894
+  🇨🇳 China          893
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  878
+  🇰🇷 Coreia do Sul  879
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters
   - [taiwan] Cactus and chips is TSMC's Arizona special dish
+  - [korea] Korea-U.S. Rate Gap Widens to 1 Percentage Point Again ... BOK Weighs Further Tightening Amid Weak Consumption
   - [china] For the first time, China's automobile export volume exceeded 10 million units, an annual increase of 62.4% fr
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [taiwan] Taiwan's trade surplus tops NT$6 trillion on strong chip, server exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan likely to raise interest rates to around 1.5%; December meeting will be held for the first time 
   - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
-  - [japan] BOJ to raise its policy rate to 1.5% next week
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T09:32:45+00:00",
+      "published_utc": "2026-12-10T09:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
