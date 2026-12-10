@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T01:12:44.125003+00:00
+Última coleta: 2026-12-10T01:22:42.130001+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          922
+  🇯🇵 Japão          921
   🇨🇳 China          908
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  861
+  🇰🇷 Coreia do Sul  862
 
 ## O que já está no feed (não repita)
 
+  - [korea] S. Korea's fiscal balance improves through October: Budget Ministry
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
+  - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
-  - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
   - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%
   - [japan] Earnings are at record highs, and major securities companies with strong financial results are being asked wha
   - [japan] Aozora Bank is back from a huge deficit...President Omi reveals a growth strategy and unique profit model diff
-  - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T01:12:44+00:00",
+      "published_utc": "2026-12-10T01:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
