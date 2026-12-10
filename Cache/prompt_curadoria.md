@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T18:33:25.144100+00:00
+Última coleta: 2026-12-10T18:42:42.757203+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          904
-  🇨🇳 China          920
+  🇯🇵 Japão          902
+  🇨🇳 China          921
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  868
+  🇰🇷 Coreia do Sul  869
 
 ## O que já está no feed (não repita)
 
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim
   - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
+  - [china] Breaking | Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
   - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BREAKING NEWS: Japan eyes over 80 tril. yen for defense, related spending for next 5 years
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
-  - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T18:33:25+00:00",
+      "published_utc": "2026-12-10T18:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
