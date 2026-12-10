@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T17:03:12.801872+00:00
+Última coleta: 2026-12-10T17:12:42.380530+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          908
+  🇯🇵 Japão          907
   🇨🇳 China          917
-  🇹🇼 Taiwan         307
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  868
 
 ## O que já está no feed (não repita)
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
   - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs
+  - [taiwan] Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim
   - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
   - [china] Trump says US will extend trade truce with China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Maps Out New Routes for AI Services Exports
   - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
   - [china] China to Appropriately Expand Imports, Promote Balanced Trade Development
-  - [china] China Says Will 'Resolutely' and 'Orderly' Resolve Local Government Debt Risks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T17:03:13+00:00",
+      "published_utc": "2026-12-10T17:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
