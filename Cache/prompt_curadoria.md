@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T02:22:53.534680+00:00
+Última coleta: 2026-12-10T02:32:45.058789+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
+  🇯🇵 Japão          916
   🇨🇳 China          909
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  867
+  🇰🇷 Coreia do Sul  869
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
+  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
   - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
   - [korea] [News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Kore
@@ -34,6 +36,7 @@ Total: 3000 manchetes
   - [korea] D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
+  - [korea] Austerity wave in the US... Interest rate burden placed on the Bank of Korea
   - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
   - [korea] US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase
   - [korea] S. Korea's fiscal balance improves through October: Budget Ministry
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
   - [japan] Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)
   - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
-  - [japan] Japan PPI rises more than expected in Nov to 4-mth high
-  - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
-  - [japan] JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T02:22:53+00:00",
+      "published_utc": "2026-12-10T02:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T02:22:53.534680+00:00",
- "collected_at_utc": "2026-12-10T02:22:53.534680+00:00",
+ "generated_at_utc": "2026-12-10T02:32:45.058789+00:00",
+ "collected_at_utc": "2026-12-10T02:32:45.058789+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
+  "japan": 916,
   "china": 909,
   "taiwan": 306,
-  "korea": 867
+  "korea": 869
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T02:09:08+00:00"
+   "newest": "2026-12-10T02:30:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:07:34+00:00"
+   "newest": "2026-12-10T02:23:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:15:39+00:00"
+   "newest": "2026-12-09T22:47:49+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:55:16+00:00"
+   "newest": "2026-12-10T01:41:14+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:55:16+00:00"
+   "newest": "2026-12-10T01:41:14+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T02:20:52+00:00"
+   "newest": "2026-12-10T02:31:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:57:54+00:00"
+   "newest": "2026-12-10T02:06:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010560:0-boj-faces-tougher-policy-path-amid-fed-tightening-market-talk/",
+   "published_utc": "2026-12-10T02:31:00+00:00",
+   "title_original": "BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8a6e8ba0f05e503f"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ISzk1eHZMUXR5TjVneF9kQ2JnSGxrak9FYXBXSzA2Vk9zQnlZbU56RXVnWWdGOHVENTFUMzRab3J2c1NqTzZJV29iVlp5cXIzU0JVNEdGWXByRXhicHFDS3p2YkFZYmVxWlREcl9wRQ?oc=5",
+   "published_utc": "2026-12-10T02:23:00+00:00",
+   "title_original": "S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "02873ee429099509"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -637,6 +671,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7446d90ed0819a4d"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "공공뉴스",
+   "title_en": "Austerity wave in the US... Interest rate burden placed on the Bank of Korea",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QMEpQZnR2bkRPc19PekU1N2RWYzlBV3dRWVFMNExZazlnVEZ3bkw1R3hvRXZ3dWd3MVMzUDJ3anRQMUlub2ZkbjhaeTNKcnhtRzhodTJwZFlqbUJIUjBZdXIyclZVLTBjTXVUeVZR0gFuQVVfeXFMTlAwSlBmdHZuRE9zX096RTU3ZFZjOUFXd1FZUUw0TFlrOWdURnduTDVHeG9Fdnd1Z3cxUzNQMndqdFAxSW5vZmRuOFp5M0pyeG1HOGh1MnBkWWptQkhSMFl1cjJyVlUtMGNNdVR5VlE?oc=5",
+   "published_utc": "2026-12-10T01:23:33+00:00",
+   "title_original": "미국發 긴축 파고...한은에 쏠린 금리 부담",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4c4200832347e8c9"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1141,6 +1192,23 @@
    "id": "1a03df490bf2794a"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
+   "published_utc": "2026-12-09T22:47:49+00:00",
+   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6579a3f21386d63"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "Japan Producer Price Data Due On Thursday",
@@ -1241,23 +1309,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e2c31e51e3b730f4"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
-   "published_utc": "2026-12-09T22:15:39+00:00",
-   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6579a3f21386d63"
   },
   {
    "source_id": "tradingview_live",
@@ -51856,59 +51907,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1c1b0828c482c913"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "A weak yen causes prices to rise and consumption to shrink...Japanese economy has negative growth for the first time in a year (JoongAng Ilbo Japanese version)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGRHI5Rkk2UWY3aWQ5ak9MUmV0UWpWemRNRzdMelljdnJuT25yOHFTTXVhZUV3ZE40RWZjRFd5WTBnZEgyM3dxYjFaWjA5eFdrU3JiVHdtVFdIOVlGT0lqNV9odEZoblhQVWFqS1QyVHdpdWhpZkJlMFNGWWRCdDg?oc=5",
-   "published_utc": "2026-11-16T23:40:36+00:00",
-   "title_original": "円安で物価上昇し消費萎縮…日本経済、1年ぶりマイナス成長（中央日報日本語版）",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9e062837e5924ae"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Dollar's Bias Vs. Yen Looks Increasingly Bullish, Charts Show — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261116011652:0-dollar-s-bias-vs-yen-looks-increasingly-bullish-charts-show-market-talk/",
-   "published_utc": "2026-11-16T23:35:00+00:00",
-   "title_original": "Dollar's Bias Vs. Yen Looks Increasingly Bullish, Charts Show — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "65fb4d7cd27692ab"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "The trick of a subscription service that tricks your brain into thinking \"If it's less than 10,000 yen per month\"... Some people choose to pay monthly even though it's \"6,000 yen more per year\" than a lump sum payment | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963205?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-16T23:30:00+00:00",
-   "title_original": "｢月々1万円以下なら｣に脳がだまされるサブスクのカラクリ…一括払いより｢年6000円高い｣のに､月額払いを選んでいる人も | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0371379c84a8531e"
   },
   {
    "source_id": "manual_ia",
