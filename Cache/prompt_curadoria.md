@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T06:34:50.843169+00:00
+Última coleta: 2026-12-10T06:42:49.068973+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
-  🇨🇳 China          899
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  875
+  🇨🇳 China          898
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  877
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food consumption tax reduction bill: Liberal Democratic Party and Ritsumeikan agree to question Prime Minister
+  - [korea] [Planning] The base interest rate is expected to rise again next year... Should we control housing prices in S
+  - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
   - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
+  - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
   - [japan] BOJ to raise its policy rate to 1.5% next week
   - [taiwan] TSMC’s November sales jump 64% as AI chip demand remains strong
   - [korea] Chip boom to drive Korea's 4% growth in 2027, but structural risks loom
   - [taiwan] TSMC’s November revenue jumps 63.5% y/y on AI demand
+  - [korea] In the era of high interest rates, housing prices in Seoul are also falling ‘clearly’
   - [korea] South Korea's Chip Exports Likely to Boost Growth — Market Talk
   - [korea] Pressure to raise the Bank of Korea due to additional U.S. tightening... How much will the base interest rate 
   - [korea] US Fed's rate hike puts Korea in a tighter spot
@@ -33,7 +38,6 @@ Total: 3000 manchetes
   - [taiwan] The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervi
   - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
-  - [japan] Restaurant industry affected by consumption tax cut Government measures to support 7% discount coupons
   - [korea] South Korea Plans to Raise K-Food Exports to $21 Billion by 2030
   - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
   - [taiwan] TSMC will keep core operations in Taiwan: Founder Morris Chang
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Rubio calls out Zelensky as "ungrateful" and urges implementation of AI chip export controls
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026
   - [china] U.S. Chip-Equipment Export Curbs on China Could Take Time to Implement — Market Talk
-  - [korea] South Korea's SK Hynix considers setting up chip back-end processing unit in Malaysia
-  - [korea] South Korea's SK Hynix considers chip back-end processing facility in Malaysia
-  - [japan] Stock price rises slightly due to strong financial results of major US semiconductor companies
-  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T06:34:51+00:00",
+      "published_utc": "2026-12-10T06:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

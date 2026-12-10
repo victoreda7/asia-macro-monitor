@@ -1,18 +1,26 @@
 {
- "generated_at_utc": "2026-12-10T06:34:50.843169+00:00",
- "collected_at_utc": "2026-12-10T06:34:50.843169+00:00",
+ "generated_at_utc": "2026-12-10T06:42:49.068973+00:00",
+ "collected_at_utc": "2026-12-10T06:42:49.068973+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 922,
-  "china": 899,
-  "taiwan": 304,
-  "korea": 875
+  "china": 898,
+  "taiwan": 303,
+  "korea": 877
  },
- "elapsed_s": 157.2,
+ "elapsed_s": 35.5,
  "sources": [
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T06:06:30+00:00"
+   "newest": "2026-12-10T06:35:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T06:06:19+00:00"
+   "newest": "2026-12-10T06:18:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T15:30:03+09:00"
+   "newest": "2026-12-10T15:40:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -227,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:50:19+00:00"
+   "newest": "2026-12-10T03:52:56+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +275,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T06:33:27+00:00"
+   "newest": "2026-12-10T06:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:14:13+00:00"
+   "newest": "2026-12-09T23:12:32+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +299,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:00:23+00:00"
+   "newest": "2026-12-10T06:27:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -308,14 +316,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-10T03:10:12+00:00"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-10T05:34:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,66 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T05:55:23+00:00"
+   "newest": "2026-12-10T06:38:39+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_tw_cna": 1
+ },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Food consumption tax reduction bill: Liberal Democratic Party and Ritsumeikan agree to question Prime Minister Asutaka City",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
+   "published_utc": "2026-12-10T06:40:00+00:00",
+   "title_original": "食料品の消費税減税法案 自民・立民 あす高市総理に質疑で合意",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "26feef22e5463df0"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일일보",
+   "title_en": "[Planning] The base interest rate is expected to rise again next year... Should we control housing prices in Seoul?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
+   "published_utc": "2026-12-10T06:38:39+00:00",
+   "title_original": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "43c1935c91e9b84c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46N04R:0-itochu-to-invest-more-than-100-billion-yen-in-air-water-nikkei-says/",
+   "published_utc": "2026-12-10T06:35:17+00:00",
+   "title_original": "Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9544c5a1f67d365b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -360,6 +415,24 @@
    "live_wire": true,
    "manual": false,
    "id": "13b73dcffa7dd459"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+   "url": "https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
+   "published_utc": "2026-12-10T06:18:23+00:00",
+   "title_original": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "955ef81bdd0ba2f0"
   },
   {
    "source_id": "mof_jp",
@@ -445,6 +518,24 @@
    "live_wire": true,
    "manual": false,
    "id": "aa032908f65ed1d3"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일일보",
+   "title_en": "In the era of high interest rates, housing prices in Seoul are also falling ‘clearly’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rUk5iaXJvWFRtVTFLTk0xT09pTUxYV1hWMDZWZDhzUlpMcXNzWTNHbW9KeFlDWVU5cFJKWElhU0FBSFlNSm8wdmxjZU1JQk0xQmhKVFBHTUMxNFZ0aG9qQTBYdHA?oc=5",
+   "published_utc": "2026-12-10T06:00:28+00:00",
+   "title_original": "고금리 시대, 서울 집값도 하락세 '뚜렷'",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d62f78227f1faac9"
   },
   {
    "source_id": "tradingview_live",
@@ -619,24 +710,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2af543b3c4558197"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Restaurant industry affected by consumption tax cut Government measures to support 7% discount coupons",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
-   "published_utc": "2026-12-10T05:14:27+00:00",
-   "title_original": "消費税減税で影響の外食産業 政府が7％分の割引クーポン支援策",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6f095feab85c9fbb"
   },
   {
    "source_id": "tradingview_live",
@@ -1695,24 +1768,6 @@
    "id": "b1c0490ffb74c57d"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan’s wholesale inflation accelerates, cements case for BOJ rate hike",
-   "url": "https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
-   "published_utc": "2026-12-10T01:06:22+00:00",
-   "title_original": "Japan’s wholesale inflation accelerates, cements case for BOJ rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b6b60303b91c482d"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Curry prices are 335 yen per meal, down 35 yen from the peak due to normalization of rice prices. Approximately 80% of the decline is due to the drop in rice prices (Teikoku Databank)",
@@ -1957,23 +2012,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0d85026d1450473e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%",
-   "url": "https://www.tradingview.com/news/dpa_afx:5630a52c490d9:0-mni-japan-nov-corp-goods-price-index-7-7-y-y-oct-7-4/",
-   "published_utc": "2026-12-10T00:06:01+00:00",
-   "title_original": "MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bae445152e4b443d"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2388,27 +2426,6 @@
    "id": "268c36c6ae581499"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "What is the \"important statement\" hidden in the \"boring\" memoir of Bank of Japan Governor Kuroda? Why he “destroyed” his own economic policy with the consumption tax hike (Book review)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc0dBT3p3Qzdlbkp3dUZIVDkybU1aWVJlUEkxQkFlT0JfUzV0bEFEUnI2aEpURVpTenRxNk0yOVpEcmhuYU5ZbkdPSkZja0ZpSXVFdllTejJlOFNxVWJvT2QyNXROSm91QlUtS3Q2VkVSSDZXNVJyd3V2ZWVkQmM?oc=5",
-   "published_utc": "2026-12-09T21:08:07+00:00",
-   "title_original": "黒田前日銀総裁の“退屈な”回顧録に潜んでいた「重要な発言」とは？ 消費増税で自ら経済政策を“破壊した”理由（Bookレビュー）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "activity",
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ccb4015c655f7aa0"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "PRESS9",
    "title_en": "The U.S. is likely to raise it twice more next year... Bank of Korea interest rate 3.75%",
@@ -2458,6 +2475,27 @@
    "live_wire": false,
    "manual": false,
    "id": "573ae6e0dbdce15b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "What is the \"important statement\" hidden in the \"boring\" memoir of Bank of Japan Governor Kuroda? Why he “destroyed” his own economic policy with the consumption tax hike (Book review)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc0dBT3p3Qzdlbkp3dUZIVDkybU1aWVJlUEkxQkFlT0JfUzV0bEFEUnI2aEpURVpTenRxNk0yOVpEcmhuYU5ZbkdPSkZja0ZpSXVFdllTejJlOFNxVWJvT2QyNXROSm91QlUtS3Q2VkVSSDZXNVJyd3V2ZWVkQmM?oc=5",
+   "published_utc": "2026-12-09T21:00:00+00:00",
+   "title_original": "黒田前日銀総裁の“退屈な”回顧録に潜んでいた「重要な発言」とは？ 消費増税で自ら経済政策を“破壊した”理由（Bookレビュー）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "activity",
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ccb4015c655f7aa0"
   },
   {
    "source_id": "nikkei_asia",
@@ -5493,8 +5531,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -5508,7 +5546,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51871,40 +51909,6 @@
    "live_wire": false,
    "manual": false,
    "id": "389a71c803d2db9f"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Exclusive-China taps US AI models to train homegrown rivals as chip curbs bite",
-   "url": "https://www.investing.com/news/economy-news/exclusivechina-taps-us-ai-models-to-train-homegrown-rivals-as-chip-curbs-bite-5031568",
-   "published_utc": "2026-11-17T08:36:27+00:00",
-   "title_original": "Exclusive-China taps US AI models to train homegrown rivals as chip curbs bite",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a3dcc46c636d640"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "AI server tracker: TSMC, Alchip post big October gains powered by 2nm and ASIC orders",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlk3eHJvSUNkVlN2YS1QNWZhcEhaYVZoWWdNeWtHTlc5eWFVWUhTNEJuZ0loeDdoa19QUlF4bjhzd0pEOXpHNGNoTm14X0NxZlRiNmVPbGRGUm84cnlpZDNZQTNzOXhrV1ExTC1kT203ZkZEUTJ5cTVqU01EOS1IS3kzV0JYcUc4NVQ4WDd5eHN1QlhqVjRwamVrN2ZuZGJ0RHhQeFFOSW55NHR1?oc=5",
-   "published_utc": "2026-11-17T08:27:15+00:00",
-   "title_original": "AI server tracker: TSMC, Alchip post big October gains powered by 2nm and ASIC orders",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a65bf19b990e0d4d"
   },
   {
    "source_id": "manual_ia",
