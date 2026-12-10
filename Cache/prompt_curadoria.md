@@ -7,16 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T10:32:44.932826+00:00
+Última coleta: 2026-12-10T10:42:51.487404+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          897
+  🇯🇵 Japão          921
+  🇨🇳 China          899
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  877
+  🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
+  - [china] China to Appropriately Expand Imports, Promote Balanced Trade Development
+  - [china] China Says Will 'Resolutely' and 'Orderly' Resolve Local Government Debt Risks
+  - [china] China Says Will Implement Targeted Policies to Destock Existing Housing Inventory
+  - [china] China Plans to Improve Policies Supporting Housing Demand
+  - [china] China Pledges to Stabilize Real Estate Market
+  - [china] Chinese leaders pledge to maintain proper levels of fiscal deficit and spending in agenda-setting meeting
+  - [china] Chinese executive charged in US Nvidia chip case says company operating normally
   - [china] China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment
   - [china] China to Strengthen Employment-First Policy
   - [china] China Says It Plans to Maintain Yuan Exchange Rate Basically Stable
@@ -28,8 +35,8 @@ Total: 3000 manchetes
   - [china] China Pledges to Take More Proactive, Effective Fiscal Policy
   - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
   - [japan] Bank of Japan to raise interest rate to 1.5% to curb inflation once every three months (Mainichi Shimbun)
-  - [china] Chinese leaders pledge to maintain proper levels of fiscal deficit and spending in agenda-setting meeting
   - [japan] [The key to a "reversal" in Japanese stocks] Factors behind the "slow return" of the Nikkei Stock Average/What
+  - [japan] What is the impact of “high prices” on the dining table? "Curry and rice prices have fallen by 35 yen since Ja
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
   - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [china] China's overall tariff level drops to 7.3 pct 25 years after WTO accession
   - [japan] Bank of Japan to raise interest rate to 1.5%, warning of upward movement in prices, December meeting (Jiji Pre
   - [japan] BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027
-  - [japan] Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral
-  - [china] Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B
-  - [taiwan] Machinery Association: Export value hit a new high in November, growing for 22 consecutive months | Industrial
-  - [taiwan] TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk
-  - [korea] Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... B
-  - [taiwan] TSMC November revenue up 63.5%, highest ever for month
-  - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T10:32:45+00:00",
+      "published_utc": "2026-12-10T10:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
