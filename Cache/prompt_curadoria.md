@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T10:52:44.161782+00:00
+Última coleta: 2026-12-10T11:02:43.545258+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          899
-  🇹🇼 Taiwan         307
+  🇨🇳 China          900
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
+  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
+  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [china] China Maps Out New Routes for AI Services Exports
+  - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
   - [china] China to Appropriately Expand Imports, Promote Balanced Trade Development
   - [china] China Says Will 'Resolutely' and 'Orderly' Resolve Local Government Debt Risks
   - [china] China Says Will Implement Targeted Policies to Destock Existing Housing Inventory
@@ -53,10 +56,7 @@ Total: 3000 manchetes
   - [korea] “Samsung Electronics and SK hynix Have 363 Trillion Won in Surplus Cash... Incentives Needed to Boost Dividend
   - [korea] Korea-U.S. Rate Gap Widens to 1 Percentage Point Again ... BOK Weighs Further Tightening Amid Weak Consumption
   - [china] For the first time, China's automobile export volume exceeded 10 million units, an annual increase of 62.4% fr
-  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [taiwan] Taiwan's trade surplus tops NT$6 trillion on strong chip, server exports
-  - [china] Table: Yuan Ding Investment Corp. Nov Rev NT$2.01B Vs NT$1.79B
-  - [china] China's overall tariff level drops to 7.3 pct 25 years after WTO accession
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T10:52:44+00:00",
+      "published_utc": "2026-12-10T11:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
