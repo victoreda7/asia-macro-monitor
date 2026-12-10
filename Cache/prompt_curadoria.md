@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T17:52:58.309286+00:00
+Última coleta: 2026-12-10T18:03:53.041866+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          904
@@ -18,18 +18,18 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
+  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
   - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
+  - [china] Trump says US will extend trade truce with China
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
   - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs
   - [taiwan] Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim
   - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
-  - [china] Trump says US will extend trade truce with China
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
-  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [china] Nvidia's chip prices surge in Chinese black market after new US rule: report
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
+  - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
   - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
   - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
@@ -55,7 +56,6 @@ Total: 3000 manchetes
   - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
-  - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T17:52:58+00:00",
+      "published_utc": "2026-12-10T18:03:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

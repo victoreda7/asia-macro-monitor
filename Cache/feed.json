@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-10T17:52:58.309286+00:00",
- "collected_at_utc": "2026-12-10T17:52:58.309286+00:00",
+ "generated_at_utc": "2026-12-10T18:03:53.041866+00:00",
+ "collected_at_utc": "2026-12-10T18:03:53.041866+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,16 +11,8 @@
   "taiwan": 308,
   "korea": 868
  },
- "elapsed_s": 40.7,
+ "elapsed_s": 98.4,
  "sources": [
-  {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -28,6 +20,14 @@
    "count": 48,
    "error": "",
    "newest": "2026-12-10T16:30:00+09:00"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-10T17:39:13+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T17:49:30+00:00"
+   "newest": "2026-12-10T18:00:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T17:31:16+00:00"
+   "newest": "2026-12-10T17:54:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T17:05:13+00:00"
+   "newest": "2026-12-10T17:25:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T17:51:54+00:00"
+   "newest": "2026-12-10T18:02:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,9 +342,7 @@
    "newest": "2026-12-10T12:18:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_asia_bloomberg": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -362,6 +360,23 @@
    "live_wire": true,
    "manual": false,
    "id": "ae19bb52a0da09f2"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Trump Says US Will Extend Its Trade Truce With China",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+   "published_utc": "2026-12-10T17:39:13+00:00",
+   "title_original": "Trump Says US Will Extend Its Trade Truce With China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6561d6eda46287b5"
   },
   {
    "source_id": "nhk_politics",
@@ -413,6 +428,23 @@
    "live_wire": true,
    "manual": false,
    "id": "461c175bbc35df71"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump says US will extend trade truce with China",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "published_utc": "2026-12-10T16:48:45+00:00",
+   "title_original": "Trump says US will extend trade truce with China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f5fb43bfe31895a"
   },
   {
    "source_id": "scmp_business",
@@ -501,23 +533,6 @@
    "id": "db2c1a00d6eec205"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump says US will extend trade truce with China",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "published_utc": "2026-12-10T15:55:03+00:00",
-   "title_original": "Trump says US will extend trade truce with China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1f5fb43bfe31895a"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
@@ -550,23 +565,6 @@
    "live_wire": true,
    "manual": false,
    "id": "47ca77c1e3dccf04"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Trump Says US Will Extend Its Trade Truce With China",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-   "published_utc": "2026-12-10T14:53:07+00:00",
-   "title_original": "Trump Says US Will Extend Its Trade Truce With China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6561d6eda46287b5"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -721,6 +719,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8159f7c7f6798691"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
+   "published_utc": "2026-12-10T14:03:48+00:00",
+   "title_original": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fda37c749925e0f5"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -997,24 +1013,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b6a9b9f6539f0247"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
-   "published_utc": "2026-12-10T10:49:48+00:00",
-   "title_original": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fda37c749925e0f5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1522,7 +1520,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
    "published_utc": "2026-12-10T09:12:24+00:00",
@@ -2597,7 +2595,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
    "published_utc": "2026-12-10T02:43:00+00:00",
@@ -5850,7 +5848,7 @@
    "id": "9c2c569ba6a8a540"
   },
   {
-   "source_id": "gn_kr_reuters",
+   "source_id": "gn_tw_reuters",
    "source_name": "Reuters",
    "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
@@ -5865,7 +5863,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5344b79b44ab6ab4"
+   "id": "d5de288b3f14db86"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6883,8 +6881,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6898,7 +6896,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7815,7 +7813,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "news.qq.com",
+   "source_name": "腾讯新闻",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
