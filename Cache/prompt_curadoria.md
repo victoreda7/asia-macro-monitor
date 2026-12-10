@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T06:03:24.156904+00:00
+Última coleta: 2026-12-10T06:12:48.811157+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
+  🇯🇵 Japão          922
   🇨🇳 China          899
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  875
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  876
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ to raise its policy rate to 1.5% next week
+  - [korea] Chip boom to drive Korea's 4% growth in 2027, but structural risks loom
   - [korea] South Korea's Chip Exports Likely to Boost Growth — Market Talk
   - [korea] Pressure to raise the Bank of Korea due to additional U.S. tightening... How much will the base interest rate 
   - [korea] US Fed's rate hike puts Korea in a tighter spot
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Will the Fed raise interest rates two or three times next year, which will also affect the Bank of Japan? Mr. 
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
   - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
-  - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
-  - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T06:03:24+00:00",
+      "published_utc": "2026-12-10T06:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T06:03:24.156904+00:00",
- "collected_at_utc": "2026-12-10T06:03:24.156904+00:00",
+ "generated_at_utc": "2026-12-10T06:12:48.811157+00:00",
+ "collected_at_utc": "2026-12-10T06:12:48.811157+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 921,
+  "japan": 922,
   "china": 899,
-  "taiwan": 305,
-  "korea": 875
+  "taiwan": 303,
+  "korea": 876
  },
- "elapsed_s": 71.1,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T05:53:53+00:00"
+   "newest": "2026-12-10T06:05:01+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 21,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T14:12:24+09:00"
+   "newest": "2026-12-10T15:10:33+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "BOJ to raise its policy rate to 1.5% next week",
+   "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week",
+   "published_utc": "2026-12-10T06:12:45.480293+00:00",
+   "title_original": "BOJ to raise its policy rate to 1.5% next week",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4b205cc6a3b8308c"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom",
+   "url": "https://www.koreaherald.com/article/10965731",
+   "published_utc": "2026-12-10T06:05:01+00:00",
+   "title_original": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8e2931bbca9a9a85"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -6768,6 +6802,24 @@
    "live_wire": false,
    "manual": false,
    "id": "53db45328f7d6bd4"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank launches 185.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PWkhadHlWNkNpWXFCWmJvNG5nM0s4dHRjWlpZa2xPX3lzV19iT0NMTWZNVGp2WndtSWswMmdNZzVoVllhRS1tWWlPZlZfZWFJZUlyZjFR?oc=5",
+   "published_utc": "2026-12-08T01:32:14+00:00",
+   "title_original": "央行开展1855亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "81962e1af7523c8c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -14648,24 +14700,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
-   "published_utc": "2026-12-03T12:26:27+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f49557a33748bad2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -14716,6 +14750,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "南美侨报网",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
+   "published_utc": "2026-12-03T12:02:30+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51853,58 +51905,6 @@
    "live_wire": false,
    "manual": false,
    "id": "38a5d5b8a8fe6a5a"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Before the Trump-Xi meeting, the US strictly controlled the export of advanced AI chips and Beijing approved economic coercion | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxR25nMzg0c214emZaTHd6YXlkUzV5UElNOXlhX2NNRllRa0xSZlFUVTdKTzJyUF8yWjNwWl9ZZm9CazFRcmticlhjRnRncEZRd0s4WThkVzhKYkU4TXc?oc=5",
-   "published_utc": "2026-11-17T08:01:00+00:00",
-   "title_original": "川習會前美嚴控先進AI晶片出口北京批經濟脅迫| 兩岸",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74e110ce0b5d14a0"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Xintec, TSMC sign 7-year capacity outsourcing agreement to build on-substrate production line",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUh5czJkQ3NEMWNIUjh6WEFVR1MycW5NOXpEdkxjVXp6RU1XVVRaZGY5Y3NuRnN5WGpXTFlwOWJrc3Z3VndiamUxQ1dCOEpOLTVkQVFNUHpBODE2YVNLYm9TTjhKVFpPdC1JWWxrZ3JyS0dYaFZVODhWOFhVUjJQa1hRYUdDM0JDTHFmMzg5SWFmZFBDSi05WWlVN3NmM1N3aGJLZXlWTQ?oc=5",
-   "published_utc": "2026-11-17T08:00:00+00:00",
-   "title_original": "Xintec, TSMC sign 7-year capacity outsourcing agreement to build on-substrate production line",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc53edafcf44c013"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "AI server tracker: TSMC, Alchip post big October gains powered by 2nm, ASIC orders",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlk3eHJvSUNkVlN2YS1QNWZhcEhaYVZoWWdNeWtHTlc5eWFVWUhTNEJuZ0loeDdoa19QUlF4bjhzd0pEOXpHNGNoTm14X0NxZlRiNmVPbGRGUm84cnlpZDNZQTNzOXhrV1ExTC1kT203ZkZEUTJ5cTVqU01EOS1IS3kzV0JYcUc4NVQ4WDd5eHN1QlhqVjRwamVrN2ZuZGJ0RHhQeFFOSW55NHR1?oc=5",
-   "published_utc": "2026-11-17T08:00:00+00:00",
-   "title_original": "AI server tracker: TSMC, Alchip post big October gains powered by 2nm, ASIC orders",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3ddd272997cfdb54"
   },
   {
    "source_id": "manual_ia",
