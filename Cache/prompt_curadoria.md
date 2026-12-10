@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T10:03:11.383468+00:00
+Última coleta: 2026-12-10T10:12:56.172193+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
@@ -17,13 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
   - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
   - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
-  - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
   - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters
   - [taiwan] Cactus and chips is TSMC's Arizona special dish
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T10:03:11+00:00",
+      "published_utc": "2026-12-10T10:12:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

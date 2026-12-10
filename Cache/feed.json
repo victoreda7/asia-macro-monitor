@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-10T10:03:11.383468+00:00",
- "collected_at_utc": "2026-12-10T10:03:11.383468+00:00",
+ "generated_at_utc": "2026-12-10T10:12:56.172193+00:00",
+ "collected_at_utc": "2026-12-10T10:12:56.172193+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 306,
   "korea": 880
  },
- "elapsed_s": 56.2,
+ "elapsed_s": 35.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T08:02:49+00:00"
+   "newest": "2026-12-10T09:28:07+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T09:53:20+00:00"
+   "newest": "2026-12-10T10:12:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T18:20:00+09:00"
+   "newest": "2026-12-10T19:10:26+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T10:02:06+00:00"
+   "newest": "2026-12-10T10:12:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after questioning Prime Minister Asutaka",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
+   "published_utc": "2026-12-10T10:10:26+00:00",
+   "title_original": "食料品の消費税減税法案 あす高市首相に質疑で与野党 正式合意",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6841774efce5ed8c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -449,24 +467,6 @@
    "live_wire": true,
    "manual": false,
    "id": "75bc32179429b4f5"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after questioning Prime Minister Asutaka",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
-   "published_utc": "2026-12-10T08:55:00+00:00",
-   "title_original": "食料品の消費税減税法案 あす高市首相に質疑で与野党 正式合意",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6841774efce5ed8c"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -2655,23 +2655,6 @@
    "id": "5ec7034e957d030d"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
-   "published_utc": "2026-12-09T23:34:52+00:00",
-   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6579a3f21386d63"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "리드경제",
    "title_en": "With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank of Korea also maintains tightness.",
@@ -3585,6 +3568,23 @@
    "live_wire": true,
    "manual": false,
    "id": "3ec48e579a4e7436"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
+   "published_utc": "2026-12-09T13:34:52+00:00",
+   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6579a3f21386d63"
   },
   {
    "source_id": "nhk_politics",
@@ -6069,8 +6069,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6084,7 +6084,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
