@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-10T05:32:42.220171+00:00",
- "collected_at_utc": "2026-12-10T05:32:42.220171+00:00",
+ "generated_at_utc": "2026-12-10T05:42:47.766502+00:00",
+ "collected_at_utc": "2026-12-10T05:42:47.766502+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 920,
+  "japan": 921,
   "china": 900,
   "taiwan": 305,
-  "korea": 875
+  "korea": 874
  },
  "elapsed_s": 28.7,
  "sources": [
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T05:24:33+00:00"
+   "newest": "2026-12-10T05:35:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T05:12:36+00:00"
+   "newest": "2026-12-10T05:24:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T05:31:00+00:00"
+   "newest": "2026-12-10T05:38:29+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 22,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T14:14:27+09:00"
+   "newest": "2026-12-10T14:14:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T05:31:16+00:00"
+   "newest": "2026-12-10T05:42:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:57:17+00:00"
+   "newest": "2026-12-10T05:23:03+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:49:00+00:00"
+   "newest": "2026-12-10T05:28:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -378,6 +378,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4ad92fc2b5a4cdcd"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervisory Commission to promote platform governance | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITjJkMl9HTFdsR1pLSGdybFcyYktsa3Z6T1hpdEpsYmU2WmZzUEI5M090cXk4SHlTUXBIS0MwdUpTNm1Kc091NEtHclR0RmxHQU1BdXBManl3TFRpMnc?oc=5",
+   "published_utc": "2026-12-10T05:28:00+00:00",
+   "title_original": "央行示警代幣化金融潛在風險將與金管會共促平台治理| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e95df378e827c2da"
   },
   {
    "source_id": "tradingview_live",
@@ -640,23 +657,6 @@
    "id": "b83614080e4a5f8e"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervisory Commission to promote platform governance | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITjJkMl9HTFdsR1pLSGdybFcyYktsa3Z6T1hpdEpsYmU2WmZzUEI5M090cXk4SHlTUXBIS0MwdUpTNm1Kc091NEtHclR0RmxHQU1BdXBManl3TFRpMnc?oc=5",
-   "published_utc": "2026-12-10T03:55:00+00:00",
-   "title_original": "央行示警代幣化金融潛在風險將與金管會共促平台治理| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e95df378e827c2da"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Chinese yuan firms despite US rate hike; future appreciation path seen choppy",
@@ -691,24 +691,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5af092e019ab76bd"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
-   "published_utc": "2026-12-10T03:38:00+00:00",
-   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6de3b3db98925ca9"
   },
   {
    "source_id": "mof_jp",
@@ -2463,6 +2445,24 @@
    "live_wire": true,
    "manual": false,
    "id": "528d5864fcfbe58c"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Huida chips flow into China Rubio: US export controls must be implemented | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkpsY0pOUmpxZDdDZVdQUng0S0NrTnJoYWF3NFI4MGMxTHpEdW1sNjRmWWtoVTR2azhJZ2dzMVJoc0RPWXNTWHNZa1pueEUtNkxwbmFuVnM0TmV3RjVN?oc=5",
+   "published_utc": "2026-12-09T18:58:00+00:00",
+   "title_original": "輝達晶片流入中國盧比歐：美國出口管制須落實| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6de3b3db98925ca9"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -9153,6 +9153,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c63054c3b8125823"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Hegseth urges Japan to boost defense spending ahead of security review By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUVJ2dmNEUEhveElkVDBIbk80b1NYQjlRTXNLZzNsWXo1WHhYTC1jMHZmMzNRTjVuTS1uSzFzWUg1WWNwZjVrc2R4NkpENmhvcTFsa0otNUVBNDdlVmM2bGI0cXZnenc3bTlNazY5ZVNWSlhILXBxZjFwbFp4ejVGNGdVLVo0MVhTT1RmaVljR1owb0FycTZrclRDc0E3MFJuUldNVkZzNTBMX2FNajgzY0hiMFJ0WU8yUWUxcnhB?oc=5",
+   "published_utc": "2026-12-07T03:57:28+00:00",
+   "title_original": "Hegseth urges Japan to boost defense spending ahead of security review By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cf151023c391e73b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51890,23 +51907,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2521a81bac39982f"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "“Key Players in Accelerating the $1 Trillion Export Milestone”... World Class Products Expand to 1,100 Companies",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qOFYzZ2tNMVFsazIySmtRb05PTFQxeTRqREs1anR2aXhmQXhVczI1Tmo3S0pPYWtlaGNVa0ZwdW4zZDVBaExYRjI3OUZqWHMzSWdr?oc=5",
-   "published_utc": "2026-11-17T07:17:01+00:00",
-   "title_original": "“Key Players in Accelerating the $1 Trillion Export Milestone”... World Class Products Expand to 1,100 Companies",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddd18d4075127a09"
   },
   {
    "source_id": "manual_ia",
