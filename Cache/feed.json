@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-10T21:22:42.745854+00:00",
- "collected_at_utc": "2026-12-10T21:22:42.745854+00:00",
+ "generated_at_utc": "2026-12-10T21:32:44.207299+00:00",
+ "collected_at_utc": "2026-12-10T21:32:44.207299+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 901,
-  "china": 919,
+  "japan": 900,
+  "china": 920,
   "taiwan": 310,
   "korea": 870
  },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T21:19:02+00:00"
+   "newest": "2026-12-10T21:32:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T03:05:24+09:00"
+   "newest": "2026-12-11T06:23:11+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T20:43:49+00:00"
+   "newest": "2026-12-10T21:24:15+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T21:11:51+00:00"
+   "newest": "2026-12-10T21:32:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-11T06:15:00+09:00"
+   "newest": "2026-12-11T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "China announces economic policy for next year “Expanding domestic demand and paying close attention to the impact of AI on employment”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89913",
+   "published_utc": "2026-12-10T21:23:11+00:00",
+   "title_original": "中国 来年の経済方針示す “内需拡大・AIの雇用への影響注視”",
+   "region": "china",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75eb28080ab02e5d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210003864:0-spacex-gets-a-gift-as-tsmc-takes-swipe-at-equipment-suppliers-barrons-com/",
+   "published_utc": "2026-12-10T21:22:00+00:00",
+   "title_original": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b87b43c82ed46f7f"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -791,23 +826,6 @@
    "live_wire": true,
    "manual": false,
    "id": "47ca77c1e3dccf04"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210003864:0-spacex-gets-a-gift-as-tsmc-takes-swipe-at-equipment-suppliers-barrons-com/",
-   "published_utc": "2026-12-10T14:49:00+00:00",
-   "title_original": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b87b43c82ed46f7f"
   },
   {
    "source_id": "investing_econ",
@@ -51893,24 +51911,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cf4a8cc5b5304b14"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda will attend a special committee meeting of the House of Councilors from 10am = sources (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnJxT3ZESnEwcjdZb3FBRWhLMUNfM3d2WWlEVjlmSGNYaXRGRGdCdG05TDRaSVF5dUFQWHJ2MGF6MU00LXFpV05SbmRjWHctRUg4TWs4V05GLS1QaERkUmhjVWhRSHlGUkhRYmE2dFNIQzRtZnN5TmJqLWg1NmN1TUVhTDhBQVVlOVdmX3JB?oc=5",
-   "published_utc": "2026-11-18T00:48:33+00:00",
-   "title_original": "植田日銀総裁、10時から参院特別委に出席＝関係筋 (ロイター)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "123212bcec9c3543"
   },
   {
    "source_id": "manual_ia",
