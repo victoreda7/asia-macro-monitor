@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T12:42:42.462349+00:00",
- "collected_at_utc": "2026-12-10T12:42:42.462349+00:00",
+ "generated_at_utc": "2026-12-10T12:52:44.988406+00:00",
+ "collected_at_utc": "2026-12-10T12:52:44.988406+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
-  "china": 900,
-  "taiwan": 305,
-  "korea": 873
+  "japan": 921,
+  "china": 903,
+  "taiwan": 304,
+  "korea": 872
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T10:50:43+00:00"
+   "newest": "2026-12-10T12:11:49+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T12:40:02+00:00"
+   "newest": "2026-12-10T12:50:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T12:42:04+00:00"
+   "newest": "2026-12-10T12:52:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China commits to more balanced trade before meeting between Trump and Xi",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L0S3:0/",
+   "published_utc": "2026-12-10T12:49:03+00:00",
+   "title_original": "China se compromete com comércio mais equilibrado antes de encontro entre Trump e Xi",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "80a26ac23f31ddbb"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -984,6 +1001,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7d9ef00d16b4f5c6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan plans to discuss interest rate hike at December meeting 1.25% → 1.5% to prevent price rise from 2% (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84OVhYT29LVFJjZm5FR2lLZ1Z5SmI0UEE3c1JST2JkZW0wRTVGcjhfRGJMQXM3RTNHTXd0RHZTaWVhNTRYUFF6RFZSNlkxbW9rS1U2SmphdzJHdzk5RjhObnEtd3RjdWhuZHd1dWFzeENRbHUteXRCU0Jkak1NZTA?oc=5",
+   "published_utc": "2026-12-10T09:13:06+00:00",
+   "title_original": "日銀、12月会合で利上げ議論の方針 1.25％→1.5％ 物価2％からの上ぶれ防ぐ（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3122a1eb81f2606"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1730,23 +1765,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4b205cc6a3b8308c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "TSMC’s November sales jump 64% as AI chip demand remains strong",
-   "url": "https://www.tradingview.com/news/seekingalpha:439ac9228094b:0-tsmc-s-november-sales-jump-64-as-ai-chip-demand-remains-strong/",
-   "published_utc": "2026-12-10T06:05:53+00:00",
-   "title_original": "TSMC’s November sales jump 64% as AI chip demand remains strong",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9751c1358af05673"
   },
   {
    "source_id": "korea_herald_biz",
@@ -3741,6 +3759,24 @@
    "live_wire": true,
    "manual": false,
    "id": "aaf7567aff729472"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "A full analysis of China’s monetary policy response strategies in the context of the Fed’s interest rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PbFNsbUxlN2hQVmFhdTktSlZ1RHZaYjFWRC1YbGYtbmJ5TGJyaFNnYmY0OHdqMWNvdWY0cnBZal90eFQ3Y2FQSHg1TU5XLTg4UlRj?oc=5",
+   "published_utc": "2026-12-09T15:44:00+00:00",
+   "title_original": "美联储加息背景下中国货币政策应对策略全解析",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "508d1cf343672bfd"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6432,8 +6468,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6447,7 +6483,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -14734,6 +14770,24 @@
    "live_wire": false,
    "manual": false,
    "id": "af40221a5191c4a2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank conducted a 223 billion yuan overnight reverse repurchase operation today, with an operating interest rate of 1.25%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wcjVWb0RJLU82ZXZXSVAtRDdBZV9tZExLT29aMGlwTjFObjJiOXpmYVBjUHM3ZnBHUHFrRVlKTUJ6eDdyNTN4Y19Wdy1ROGhqTGVmRmRn?oc=5",
+   "published_utc": "2026-12-04T01:28:25+00:00",
+   "title_original": "央行今日进行2230亿元隔夜逆回购操作，操作利率1.25%",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc7beb3e44bd1c7c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51864,57 +51918,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d2c364ab44d2b7b1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Quartr",
-   "title_en": "ASICS: Scale to JPY 1.5 trillion by 2029 while targeting 50% ROE",
-   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4665935:0-asics-scale-to-jpy-1-5-trillion-by-2029-while-targeting-50-roe/",
-   "published_utc": "2026-11-17T18:43:09+00:00",
-   "title_original": "ASICS: Scale to JPY 1.5 trillion by 2029 while targeting 50% ROE",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9ba6ce779cebc3a4"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "S.Korean investors park $13.8 bn in money market funds as chip rout deepens",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vek1jTnJjblp2b0pqZnVFbUxvQjBGbEdqRWxxeVFYN1VJd3VOdzlGWi1QV1ExYWR2bUF5VTIybnVORWhQN0ZfeGJiWnBSN1V5SndPM1dBRVNFSjRIcWRJQm5XRDQwTUk2cUZhVEtUcHItYXIzNUE?oc=5",
-   "published_utc": "2026-11-17T18:05:11+00:00",
-   "title_original": "S.Korean investors park $13.8 bn in money market funds as chip rout deepens",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6f52e2f39a9971d1"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan to bolster defense ties with Chile, paving way for exports",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-to-bolster-defense-ties-with-chile-paving-way-for-exports",
-   "published_utc": "2026-11-17T18:04:13.909080+00:00",
-   "title_original": "Japan to bolster defense ties with Chile, paving way for exports",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0d347912234211ff"
   },
   {
    "source_id": "manual_ia",
