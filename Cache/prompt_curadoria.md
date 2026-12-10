@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T14:42:43.031634+00:00
+Última coleta: 2026-12-10T14:52:49.016886+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          914
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
   - [china] Trump Says US Will Extend China Trade Truce
   - [china] Trump on China: will extend trade truce
@@ -35,7 +36,6 @@ Total: 3000 manchetes
   - [china] China says domestic demand, employment are top 2027 priorities
   - [japan] Yomiuri: Japan to Raise Security Spending to 3% of GDP by Fiscal 2031
   - [korea] US interest rate hike... Will the Bank of Korea implement further tightening measures?
-  - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T14:42:43+00:00",
+      "published_utc": "2026-12-10T14:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
