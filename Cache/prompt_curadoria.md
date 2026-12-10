@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T06:53:05.198353+00:00
+Última coleta: 2026-12-10T07:04:06.728481+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
@@ -18,7 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [korea] The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next 
-  - [japan] Food consumption tax reduction bill: Liberal Democratic Party and Ritsumeikan agree to question Prime Minister
+  - [japan] Food consumption tax reduction bill agreed with Prime Minister Asutaka after questioning Liberal Democratic Pa
   - [taiwan] NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers
   - [korea] [Planning] The base interest rate is expected to rise again next year... Should we control housing prices in S
   - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
@@ -39,7 +39,6 @@ Total: 3000 manchetes
   - [taiwan] The U.S. Federal Reserve raises interest rates in a hawk-like manner. China Economic and Social Council: Taiwa
   - [korea] AMRO raises Korea's 2026 growth forecast to 3.9% on AI boom
   - [taiwan] Tsmc November Revenue T$561.91 Billion (Versus T$343.61 Billion In November 2025)
-  - [taiwan] The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervi
   - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
   - [korea] The interest rate gap between Korea and the United States widens again to 1%p... The Bank of Korea is deeply t
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [korea] Household loans rise to fresh record high despite tightened rules, higher rates
   - [korea] Why is SK Hynix stock rallying today?
   - [korea] Why is Samsung Electronics stock rising today?
+  - [japan] Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T06:53:05+00:00",
+      "published_utc": "2026-12-10T07:04:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

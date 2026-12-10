@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-10T06:53:05.198353+00:00",
- "collected_at_utc": "2026-12-10T06:53:05.198353+00:00",
+ "generated_at_utc": "2026-12-10T07:04:06.728481+00:00",
+ "collected_at_utc": "2026-12-10T07:04:06.728481+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 301,
   "korea": 877
  },
- "elapsed_s": 44.4,
+ "elapsed_s": 113.5,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -89,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-10T06:20:36+00:00"
+   "newest": "2026-12-10T06:54:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:18:00+00:00"
+   "newest": "2026-12-10T05:43:50+00:00"
   },
   {
    "source_id": "ked_global",
@@ -177,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-09T23:34:52+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-10T15:40:00+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-10T15:10:33+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T06:52:00+00:00"
+   "newest": "2026-12-10T07:02:39+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:47:51+00:00"
+   "newest": "2026-12-10T06:53:57+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,10 +342,7 @@
    "newest": "2026-12-10T06:42:09+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "gn_kr_bok",
@@ -367,10 +364,10 @@
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
-   "title_en": "Food consumption tax reduction bill: Liberal Democratic Party and Ritsumeikan agree to question Prime Minister Asutaka City",
+   "title_en": "Food consumption tax reduction bill agreed with Prime Minister Asutaka after questioning Liberal Democratic Party/Ritsunmin",
    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
    "published_utc": "2026-12-10T06:40:00+00:00",
-   "title_original": "食料品の消費税減税法案 自民・立民 あす高市総理に質疑で合意",
+   "title_original": "食料品の消費税減税法案 あす高市首相に質疑で合意 自民・立民",
    "region": "japan",
    "topics": [
     "fiscal",
@@ -380,7 +377,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "26feef22e5463df0"
+   "id": "6aca48b582b285cd"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -729,23 +726,6 @@
    "id": "4ad92fc2b5a4cdcd"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervisory Commission to promote platform governance | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITjJkMl9HTFdsR1pLSGdybFcyYktsa3Z6T1hpdEpsYmU2WmZzUEI5M090cXk4SHlTUXBIS0MwdUpTNm1Kc091NEtHclR0RmxHQU1BdXBManl3TFRpMnc?oc=5",
-   "published_utc": "2026-12-10T05:28:00+00:00",
-   "title_original": "央行示警代幣化金融潛在風險將與金管會共促平台治理| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e95df378e827c2da"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
@@ -1072,6 +1052,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b83614080e4a5f8e"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervisory Commission to promote platform governance | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITjJkMl9HTFdsR1pLSGdybFcyYktsa3Z6T1hpdEpsYmU2WmZzUEI5M090cXk4SHlTUXBIS0MwdUpTNm1Kc091NEtHclR0RmxHQU1BdXBManl3TFRpMnc?oc=5",
+   "published_utc": "2026-12-10T03:55:00+00:00",
+   "title_original": "央行示警代幣化金融潛在風險將與金管會共促平台治理| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e95df378e827c2da"
   },
   {
    "source_id": "tradingview_live",
@@ -5653,8 +5650,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -5668,7 +5665,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
