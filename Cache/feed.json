@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T16:42:43.599048+00:00",
- "collected_at_utc": "2026-12-10T16:42:43.599048+00:00",
+ "generated_at_utc": "2026-12-10T16:52:42.469499+00:00",
+ "collected_at_utc": "2026-12-10T16:52:42.469499+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 911,
-  "china": 914,
+  "japan": 910,
+  "china": 915,
   "taiwan": 307,
   "korea": 868
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:02:23+00:00"
+   "newest": "2026-12-10T10:23:14+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T16:35:03+00:00"
+   "newest": "2026-12-10T16:46:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T01:21:23+09:00"
+   "newest": "2026-12-11T01:43:30+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T16:40:27+00:00"
+   "newest": "2026-12-10T16:42:26+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T16:42:04+00:00"
+   "newest": "2026-12-10T16:51:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more",
+   "url": "https://www.tradingview.com/news/seekingalpha:9332f9972094b:0-midday-need-to-know-broadcom-rallies-nvidia-chip-prices-surge-on-china-black-market-more/",
+   "published_utc": "2026-12-10T16:49:58+00:00",
+   "title_original": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "461c175bbc35df71"
+  },
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+   "published_utc": "2026-12-10T16:42:26+00:00",
+   "title_original": "Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1ddbd0eb39c44484"
+  },
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
@@ -1625,23 +1659,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0eb90a81f764da50"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Table: Yuan Ding Investment Corp. Nov Rev NT$2.01B Vs NT$1.79B",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210001715:0-table-yuan-ding-investment-corp-nov-rev-nt-2-01b-vs-nt-1-79b/",
-   "published_utc": "2026-12-10T08:03:00+00:00",
-   "title_original": "Table: Yuan Ding Investment Corp. Nov Rev NT$2.01B Vs NT$1.79B",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "06cf0e0cb932e3f4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51896,25 +51913,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f09acceeed818d98"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Japan logs 476.5 billion yen trade deficit in Oct.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QVTV4RWVoNElHZXdDV0htYmZnMnpHUEhjVFJyNW9MR1QxTEtRWi1OVUFwTXU1cld0V2phbl9uVG5BaFRoc2h0MTBQVGF0b2JaMEFndy1RRFBVUQ?oc=5",
-   "published_utc": "2026-11-17T23:51:00+00:00",
-   "title_original": "BREAKING NEWS: Japan logs 476.5 billion yen trade deficit in Oct.",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3e83fe77db4fd913"
   },
   {
    "source_id": "manual_ia",
