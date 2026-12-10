@@ -7,19 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T07:22:43.858610+00:00
+Última coleta: 2026-12-10T07:32:44.328317+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
-  🇨🇳 China          895
-  🇹🇼 Taiwan         303
+  🇨🇳 China          894
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  878
 
 ## O que já está no feed (não repita)
 
+  - [china] Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B
+  - [japan] Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral
   - [taiwan] TSMC's 4Q Revenue Likely Weighed by China Shipment Halt — Market Talk
   - [korea] Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... B
   - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
+  - [taiwan] TSMC November revenue up 63.5%, highest ever for month
+  - [taiwan] TSMC November Sales Jumps 64%, But Stock Keeps Sliding
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
   - [taiwan] Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Plans to Raise K-Food Exports to $21 Billion by 2030
   - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
   - [taiwan] TSMC will keep core operations in Taiwan: Founder Morris Chang
-  - [china] Goldman's Si Fu Says US-China Friction Speeds China's Chip Self-Sufficiency Push
-  - [taiwan] Ignoring Trump's request to cut interest rates, the Fed will raise interest rates by 1 percentage point and ma
-  - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
-  - [korea] [Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T07:22:44+00:00",
+      "published_utc": "2026-12-10T07:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

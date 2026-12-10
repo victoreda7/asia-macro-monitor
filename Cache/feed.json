@@ -1,25 +1,25 @@
 {
- "generated_at_utc": "2026-12-10T07:22:43.858610+00:00",
- "collected_at_utc": "2026-12-10T07:22:43.858610+00:00",
+ "generated_at_utc": "2026-12-10T07:32:44.328317+00:00",
+ "collected_at_utc": "2026-12-10T07:32:44.328317+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 924,
-  "china": 895,
-  "taiwan": 303,
+  "china": 894,
+  "taiwan": 304,
   "korea": 878
  },
- "elapsed_s": 30.6,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 47,
+   "count": 48,
    "error": "",
-   "newest": "2026-12-10T11:00:00+09:00"
+   "newest": "2026-12-10T16:30:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T07:11:00+00:00"
+   "newest": "2026-12-10T07:21:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T07:16:30+00:00"
+   "newest": "2026-12-10T07:23:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T07:21:00+00:00"
+   "newest": "2026-12-10T07:32:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T06:53:57+00:00"
+   "newest": "2026-12-10T07:29:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210001460:0-table-chun-yuan-steel-industry-nov-rev-nt-2-10b-vs-nt-2-06b/",
+   "published_utc": "2026-12-10T07:30:00+00:00",
+   "title_original": "Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "accaafe3b9b0e5f5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210001406:0-japan-faces-2027-test-as-boj-pushes-rates-toward-neutral/",
+   "published_utc": "2026-12-10T07:23:00+00:00",
+   "title_original": "Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1a8acbb83c724eec"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -396,6 +430,40 @@
    "live_wire": true,
    "manual": false,
    "id": "0c2834824ad6ade6"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "TSMC November revenue up 63.5%, highest ever for month",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVMWlvazZYVDVndmRpN1FrU2JDbWZTdHJNYjdPXzFnOEQ2SHRGaXhPT0R0V0FFa1NjR1JDeXpCTEJJQ1FLMTZkT3dpdkZiMjlPcWlOdDhWRQ?oc=5",
+   "published_utc": "2026-12-10T07:18:00+00:00",
+   "title_original": "TSMC November revenue up 63.5%, highest ever for month",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a2bf1a4bb7b65ad"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+   "url": "https://www.tradingview.com/news/stocktwits:1d6f2506f094b:0-tsmc-november-sales-jumps-64-but-stock-keeps-sliding/",
+   "published_utc": "2026-12-10T07:17:45+00:00",
+   "title_original": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d0b245de64cf4c0d"
   },
   {
    "source_id": "investing_econ",
@@ -1678,23 +1746,6 @@
    "id": "5131b9fb64f7abb0"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's Nikkei rises as investors look past Fed rate hike",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K0O9:0-japan-s-nikkei-rises-as-investors-look-past-fed-rate-hike/",
-   "published_utc": "2026-12-10T01:47:48+00:00",
-   "title_original": "Japan's Nikkei rises as investors look past Fed rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c74ed064ca9c3e99"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Priced out of OLED masks, Taiwan's FineMat sells a plant and bets on chip materials",
@@ -1765,23 +1816,6 @@
    "id": "b2007cd639255abc"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS",
-   "url": "https://www.tradingview.com/news/dpa_afx:ccc0021ed45ee:0-china-pboc-conducts-cny244-5-bln-via-o-n-reverse-repo-thurs/",
-   "published_utc": "2026-12-10T01:38:10+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c4f835d76d62377a"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "紫荆网",
    "title_en": "The central bank launched 244.5 billion yuan of overnight reverse repurchase, with an interest rate of 1.25%",
@@ -1815,23 +1849,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ab26b69f4b1782ef"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081",
-   "url": "https://www.tradingview.com/news/dpa_afx:6d89579e5de02:0-china-sets-yuan-central-parity-at-6-7053-thurs-vs-6-7081/",
-   "published_utc": "2026-12-10T01:32:57+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f82225b1e7839863"
   },
   {
    "source_id": "mof_jp",
@@ -1870,6 +1887,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "同花顺财经",
+   "title_en": "Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VeDJsY3RZTFpTank0alNmanZZczlhVDFCNGU3X0M0Mk43NVpyVDdiSDZmalNsUDc1cG00QWxFcnN5bENaZEwzd0ZZcGZKV2VxdmFrU2NZNy00MmczRUE?oc=5",
+   "published_utc": "2026-12-10T01:27:07+00:00",
+   "title_original": "央行：12月10日开展了2445亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "934a3998a1a268ab"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank launched a 244.5 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaTmE5MHV6aURUblVUc1JjMVc3TENIcHNvdTNNSHFRQlhmQ3BvbkZhcy05TnhsRHVLY0xVNFlWX1pnQ3E3VnpIOVNxRDUteHV6dU5POUVwOHRNNVZhOXpTVg?oc=5",
@@ -1902,24 +1937,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4c4200832347e8c9"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "www.ifnews.com",
-   "title_en": "Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DSnBLdWZleFdJTm9Qd3BCd09nMjUtb3VyYTNvRGNpTno5MXNVOXVjYVVxLXFKRmFUT1dNUm5rQmtDVWhqcmx3T2tneTJGYXhNZXptYWwzOXNxWnpoTkZvVDBYRQ?oc=5",
-   "published_utc": "2026-12-10T01:21:00+00:00",
-   "title_original": "央行：12月10日开展了2445亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd02ce507f2d12ed"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -5720,8 +5737,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -5735,7 +5752,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -27322,24 +27339,6 @@
    "id": "b55f83f9922639d1"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
-   "published_utc": "2026-11-29T08:00:00+00:00",
-   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "52d2dfda5a68b71f"
-  },
-  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "With the Republican Party's crushing defeat and the \"consumer revolt\" against tariffs, the Democratic Party returns to the tug-of-war between national and local interests, with no hope of restoring free trade | Politics, Economy, and Investment | Toyo Keizai Online",
@@ -27390,6 +27389,24 @@
    "live_wire": false,
    "manual": false,
    "id": "19ae35c6fef6a358"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
+   "published_utc": "2026-11-29T05:06:00+00:00",
+   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "52d2dfda5a68b71f"
   },
   {
    "source_id": "yahoo_business",
@@ -51886,23 +51903,6 @@
    "live_wire": false,
    "manual": false,
    "id": "46cda6b56686ec86"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Star Fusion Group integrates semiconductor, energy, and AI businesses",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMW1LODVzbDRRejBoY0ktZTRQbFhkTFF1YmtIREVSdlh1TnRYY3RHZU9lUkJuQVBLbkhzbUVFa0F3dDg2aTdIV3ZOaTdvT0ZJX051OUgzRUVYZjBETVlIcXNNUU1qRllkZ0Q5SDdUc01SOWFMS3A0djk4OXBqalNaNFlacXB2WXdHWjJxSjZ2UVJweVQ4Yl9VUlJaeGdkdGpQNTc1aA?oc=5",
-   "published_utc": "2026-11-17T09:38:19+00:00",
-   "title_original": "Star Fusion Group integrates semiconductor, energy, and AI businesses",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "60d5b93798ae988f"
   },
   {
    "source_id": "manual_ia",
