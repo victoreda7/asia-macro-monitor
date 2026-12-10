@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T00:34:47.829958+00:00
+Última coleta: 2026-12-10T00:42:43.159895+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
+  🇯🇵 Japão          922
   🇨🇳 China          910
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  860
+  🇰🇷 Coreia do Sul  859
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
   - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
+  - [japan] Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)
   - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
   - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
   - [japan] Yen hits 4-month low against dollar after Fed rate hike
   - [china] Tariffs, high raw material prices, Chinese competitors...Mazda President Katsuhiro Mogo talks about management
-  - [japan] Fed chair expresses ``strong confidence'' in Bank of Japan governor's decision (Reuters)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T00:34:48+00:00",
+      "published_utc": "2026-12-10T00:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

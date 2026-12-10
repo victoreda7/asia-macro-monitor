@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T00:34:47.829958+00:00",
- "collected_at_utc": "2026-12-10T00:34:47.829958+00:00",
+ "generated_at_utc": "2026-12-10T00:42:43.159895+00:00",
+ "collected_at_utc": "2026-12-10T00:42:43.159895+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 921,
+  "japan": 922,
   "china": 910,
   "taiwan": 309,
-  "korea": 860
+  "korea": 859
  },
- "elapsed_s": 154.4,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T00:18:36+00:00"
+   "newest": "2026-12-10T00:34:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T00:12:26+00:00"
+   "newest": "2026-12-10T00:30:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-09T12:15:04+00:00"
+   "newest": "2026-12-10T00:35:10+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:43:22+00:00"
+   "newest": "2026-12-10T00:20:22+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T00:30:51+00:00"
+   "newest": "2026-12-10T00:40:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:16:51+00:00"
+   "newest": "2026-12-10T00:30:56+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T09:00:00+09:00"
+   "newest": "2026-12-10T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -366,7 +366,7 @@
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
-   "url": "https://www.tradingview.com/news/macenews:caaba1b20094b:0-japan-nov-cgpi-key-energy-prices-crude-oil-coal-products-20-1-vs-oct-15-9/",
+   "url": "https://www.tradingview.com/news/macenews:9b0a412d6094b:0-japan-nov-cgpi-key-energy-prices-crude-oil-coal-products-20-1-vs-oct-15-9/",
    "published_utc": "2026-12-10T00:27:00+00:00",
    "title_original": "JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%",
    "region": "japan",
@@ -377,7 +377,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "bb9a705f094735de"
+   "id": "8d2a4e945233f01e"
   },
   {
    "source_id": "nhk_economy",
@@ -517,6 +517,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fed0cd9d9ed0a3a5"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RajctSDJOcmR6T19SRzMxM0tsLUNkaFRDUWZYUlFCcW1wS3lKbHJoMjdRYmwtRzFOQmtxdHVwWVB4OFVmOXZTenVMNEdWaTFvb2M3alZpRTJRdnNtMzFSTHFJUkxuWVVzYk0zeHlTMkNJeUg5MEdPeDR4b0tTQ2c?oc=5",
+   "published_utc": "2026-12-10T00:02:57+00:00",
+   "title_original": "11月の企業物価、7．7％上昇 日銀（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "99d1bcbdf07a1751"
   },
   {
    "source_id": "tradingview_live",
@@ -51887,23 +51905,6 @@
    "live_wire": true,
    "manual": false,
    "id": "15a8efe0b6be6503"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stock Story",
-   "title_en": "Micron, SK hynix, and Sandisk shares plummet, what you need to know",
-   "url": "https://www.tradingview.com/news/stockstory:e5aef4f39094b:0-micron-sk-hynix-and-sandisk-shares-plummet-what-you-need-to-know/",
-   "published_utc": "2026-11-16T15:25:55+00:00",
-   "title_original": "Micron, SK hynix, and Sandisk shares plummet, what you need to know",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e899db11336d6641"
   },
   {
    "source_id": "manual_ia",
