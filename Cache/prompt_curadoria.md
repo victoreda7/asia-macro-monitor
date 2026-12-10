@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T05:12:47.752382+00:00
+Última coleta: 2026-12-10T05:23:04.284241+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          903
-  🇹🇼 Taiwan         303
+  🇯🇵 Japão          921
+  🇨🇳 China          901
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
   - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
+  - [japan] Restaurant industry affected by consumption tax cut Government measures to support 7% discount coupons
   - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
+  - [taiwan] TSMC will keep core operations in Taiwan: Founder Morris Chang
   - [taiwan] Ignoring Trump's request to cut interest rates, the Fed will raise interest rates by 1 percentage point and ma
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [korea] [Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [Illustration] Corporate prices rise 7.7% in November = Growth expands in electricity and gas - Bank of Japan 
   - [korea] [News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Kore
   - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
-  - [korea] Bank of Korea to extend interest payments on excess FX deposits for another six months
-  - [japan] Japan futures rangebound as lower oil prices counter weaker yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T05:12:48+00:00",
+      "published_utc": "2026-12-10T05:23:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
