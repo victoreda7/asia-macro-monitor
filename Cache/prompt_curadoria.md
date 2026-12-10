@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T03:03:00.172463+00:00
+Última coleta: 2026-12-10T03:12:43.322800+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          917
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [china] Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls — WSJ
   - [japan] BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings — Market Talk
   - [japan] Dollar firms after Fed's hawkish hike; weak yen spurs trader caution
@@ -28,9 +29,9 @@ Total: 3000 manchetes
   - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
   - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
   - [korea] [News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Kore
+  - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
   - [korea] Bank of Korea to extend interest payments on excess FX deposits for another six months
   - [japan] Japan futures rangebound as lower oil prices counter weaker yen
-  - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
   - [japan] (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of 
   - [china] On December 10, the central bank launched a 244.5 billion yuan overnight reverse repurchase operation.
   - [japan] Japan's Nikkei rises as investors look past Fed rate hike
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
   - [china] US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung
-  - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T03:03:00+00:00",
+      "published_utc": "2026-12-10T03:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
