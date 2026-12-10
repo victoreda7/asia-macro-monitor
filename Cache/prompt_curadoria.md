@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T00:12:46.350103+00:00
+Última coleta: 2026-12-10T00:22:43.555387+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
+  🇯🇵 Japão          919
   🇨🇳 China          911
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  860
+  🇰🇷 Coreia do Sul  861
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan PPI rises more than expected in Nov to 4-mth high By Investing.com
+  - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
+  - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
+  - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
   - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
   - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
-  - [japan] Japan's wholesale inflation accelerates, cements case for BOJ rate hike
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
   - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
   - [japan] JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%
@@ -38,7 +41,6 @@ Total: 3000 manchetes
   - [korea] Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?
   - [taiwan] Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Co
   - [korea] US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Kor
-  - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
   - [china] Nvidia Files Delayed Quarterly Report Amid Growing Governance Concerns, Chip Scrutiny in China
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is expected to con
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Fed's Warsh expresses confidence in Japan central bank chief
   - [japan] Food service industry affected by consumption tax cut, support measures solidified, coupon issuance support al
   - [japan] Consumption tax reduction bill: Ruling party says it will be voted on tomorrow, but opposition parties will no
-  - [japan] Warsh: lot of confidence in judgment of BoJ’s Ueda
-  - [japan] Japan drone supply chain takes root in nation's automaking hub
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T00:12:46+00:00",
+      "published_utc": "2026-12-10T00:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T00:12:46.350103+00:00",
- "collected_at_utc": "2026-12-10T00:12:46.350103+00:00",
+ "generated_at_utc": "2026-12-10T00:22:43.555387+00:00",
+ "collected_at_utc": "2026-12-10T00:22:43.555387+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 920,
+  "japan": 919,
   "china": 911,
   "taiwan": 309,
-  "korea": 860
+  "korea": 861
  },
- "elapsed_s": 30.0,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-09T23:54:36+00:00"
+   "newest": "2026-12-10T00:13:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T23:54:22+00:00"
+   "newest": "2026-12-10T00:12:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:33:46+00:00"
+   "newest": "2026-12-10T00:15:38+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T22:10:08+00:00"
+   "newest": "2026-12-09T22:43:22+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T00:09:29+00:00"
+   "newest": "2026-12-10T00:20:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-09T21:11:34+00:00"
+   "newest": "2026-12-10T00:13:08+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:03:17+00:00"
+   "newest": "2026-12-09T20:55:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,11 +339,82 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:56:00+00:00"
+   "newest": "2026-12-10T00:08:54+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan PPI rises more than expected in Nov to 4-mth high By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPaDdRRjFic0hKUzloWVBvVDVITHlMNE5tVkFWa0dNcTVWTXlMU1o1TDFJUjBwSjdrUl9JNlNnUDFhSHd6MFFsU2RWRWNUTzJnSjZDZVRXVTRxV0pLV19RdG9pUmZ1TEFNZDlRNEp0bWxDRU5NeEpFbUZXdE01ZGd6NU1BaklrWlJlUFh2cHg1R0dOWF9lV0xVcEV0Ql9ldnJNN29sTDhXLTFZdjd5WFltYWM1N0JMTnhpYmNqUjNQMjE4UjYyQ19KMWV2X1FGRW9PY1gtUEFjTEp1NGVFbGdtUHNoMl9lNnVyanZRVmdzZS1LOUdoMjN2c2tMZ1FvVVFyMlFidEFvdHVodVkwOWw4Z1BjaUxvM3c?oc=5",
+   "published_utc": "2026-12-10T00:15:38+00:00",
+   "title_original": "Japan PPI rises more than expected in Nov to 4-mth high By Investing.com",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5891541933aeda4"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
+   "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
+   "published_utc": "2026-12-10T00:07:30+00:00",
+   "title_original": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a043d5ab72314781"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스 한민족센터",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycHZZblQxbVRpLXp1VDA2T2k4aVhqSDVSWGNSTGs1dUNVQkgzWFVvMUNERHNJR3hLcmxZTHEtMDE4UWh3c21oQUhSdjBJRXQxSUFZalRkOC1XalRiX0diRUhjTzdvajFlQ3hBTnpGcm9EUE50?oc=5",
+   "published_utc": "2026-12-10T00:07:11+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "142dee94c7cb158b"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan’s wholesale inflation accelerates, cements case for BOJ rate hike",
+   "url": "https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
+   "published_utc": "2026-12-10T00:06:29+00:00",
+   "title_original": "Japan’s wholesale inflation accelerates, cements case for BOJ rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b6b60303b91c482d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -414,24 +485,6 @@
    "id": "14bb2061c22e5420"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K1YY:0-japan-s-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike/",
-   "published_utc": "2026-12-10T00:01:19+00:00",
-   "title_original": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d3de9b1abf305cee"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Japan PPI rises more than expected in Nov to 4-mth high",
@@ -486,7 +539,7 @@
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209010150:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010151:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
    "published_utc": "2026-12-09T23:51:00+00:00",
    "title_original": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
    "region": "japan",
@@ -497,7 +550,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "b6b12834c6673b61"
+   "id": "74c4d29cb8f1a387"
   },
   {
    "source_id": "mof_jp",
@@ -589,8 +642,8 @@
    "source_id": "gn_kr_bok",
    "source_name": "뉴스로드",
    "title_en": "The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening until prices converge to 2%”",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fV1VBM05fT0lHNnF0aVlLNFc5SUFtdHRoa3BOdlJPckZVdXpSU05nWUFUamZ5dTJrbUljYVZBazBBaHRrR1FRUEFlX0xkcW1HYzVXRU56S19sTHlWSUNoTG8xc1N5M0xZMjhB0gFvQVVfeXFMTUtFVDJ4OGkwZlBOd1ltMmNZdW1TcUdaa0c1b25ZTnpOc3AyVmFsOFk4ZEVIZElFYXIyNC1XZ0ZIMnRGUHVnaEVPX0pROEgwN0I0ZzlKN0FVcllaRUxKRVVvc0lGYk5wVGtNd0Z5bF9z?oc=5",
-   "published_utc": "2026-12-09T22:48:36+00:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfc9IBb0FVX3lxTE1LRVQyeDhpMGZQTndZbTJjWXVtU3FHWmtHNW9uWU56TnNwMlZhbDhZOGRFSGRJRWFyMjQtV2dGSDJ0RlB1Z2hFT19KUThIMDdCNGc5SjdBVXJZWkVMSkVVb3NJRmJOcFRrTXdGeWxfcw?oc=5",
+   "published_utc": "2026-12-09T22:55:33+00:00",
    "title_original": "한미 금리차 다시 1%p…한은·연준 “물가 2% 수렴까지 긴축”",
    "region": "korea",
    "topics": [
@@ -601,7 +654,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2379981cd5f86187"
+   "id": "1a03df490bf2794a"
   },
   {
    "source_id": "tradingview_live",
@@ -704,23 +757,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e2c31e51e3b730f4"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
-   "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
-   "published_utc": "2026-12-09T22:13:32+00:00",
-   "title_original": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a043d5ab72314781"
   },
   {
    "source_id": "tradingview_live",
@@ -27716,6 +27752,23 @@
    "id": "9d5fcf1961e559cb"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
+   "published_utc": "2026-11-27T08:00:00+00:00",
+   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b592cedd34eaba7f"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
@@ -28420,23 +28473,6 @@
    "live_wire": false,
    "manual": false,
    "id": "84282a9e24f7eab2"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
-   "published_utc": "2026-11-27T02:18:44+00:00",
-   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b592cedd34eaba7f"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51867,40 +51903,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5655016a1ccaeb31"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals",
-   "url": "https://www.tradingview.com/news/DJN_DN20261116004537:0-yomiuri-jic-expects-capital-gain-of-over-900-billion-yen-from-sale-of-jsr-shares-to-mitsui-chemicals/",
-   "published_utc": "2026-11-16T13:15:00+00:00",
-   "title_original": "Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "82f998c81a8cb0b8"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Bank of Japan Councilor Takada: “Move to a good position: Flexible interest rate hikes”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261116de76840",
-   "published_utc": "2026-11-16T12:58:12+00:00",
-   "title_original": "日銀 高田審議委員「グッドポジションへ 機動的利上げを」",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "68e27f760acbe8d5"
   },
   {
    "source_id": "manual_ia",
