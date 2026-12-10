@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T21:12:43.176366+00:00
+Última coleta: 2026-12-10T21:22:42.745854+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          902
-  🇨🇳 China          918
+  🇯🇵 Japão          901
+  🇨🇳 China          919
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  870
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan will discuss raising policy interest rate to 1.5% at next week's decision meeting, first rate hi
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
   - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [china] Trump Says US Will Extend Its Trade Truce With China
   - [korea] SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge
   - [china] Trump says US will extend China trade truce ahead of Xi meeting
+  - [china] Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips
   - [china] Nvidia CEO to tell lawmakers he used ’poor judgment’ and lay out plan to limit China’s access to chips
   - [china] Trump says US will extend trade truce with China
   - [japan] Japan poised to tighten money-laundering safeguards at unlisted firms
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea Q3 data shows tech GVA surged on memory prices
   - [china] China says EU plan to cut reliance will disrupt trade, investment, supply chain
   - [china] Brazil raises 4.5 billion yuan in debut bond issuance in China
-  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
-  - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T21:12:43+00:00",
+      "published_utc": "2026-12-10T21:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
