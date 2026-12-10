@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T04:02:42.882896+00:00
+Última coleta: 2026-12-10T04:12:43.055745+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
+  🇯🇵 Japão          918
   🇨🇳 China          905
-  🇹🇼 Taiwan         304
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  872
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike
+  - [taiwan] The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervi
   - [china] Chinese yuan firms despite US rate hike; future appreciation path seen choppy
   - [taiwan] Rubio calls out Zelensky as "ungrateful" and urges implementation of AI chip export controls
   - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
   - [korea] US Federal Reserve raises interest rates to 4%... The Bank of Korea's monetary policy calculations have become
   - [korea] Austerity wave in the US... Interest rate burden placed on the Bank of Korea
-  - [china] Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation
-  - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T04:02:43+00:00",
+      "published_utc": "2026-12-10T04:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

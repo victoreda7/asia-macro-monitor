@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T04:02:42.882896+00:00",
- "collected_at_utc": "2026-12-10T04:02:42.882896+00:00",
+ "generated_at_utc": "2026-12-10T04:12:43.055745+00:00",
+ "collected_at_utc": "2026-12-10T04:12:43.055745+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
+  "japan": 918,
   "china": 905,
-  "taiwan": 304,
+  "taiwan": 305,
   "korea": 872
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T03:54:20+00:00"
+   "newest": "2026-12-10T04:06:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T08:33:46+00:00"
+   "newest": "2026-12-10T00:02:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:34:52+00:00"
+   "newest": "2026-12-09T19:34:52+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T03:58:02+00:00"
+   "newest": "2026-12-10T04:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T03:39:49+00:00"
+   "newest": "2026-12-10T03:55:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+   "published_utc": "2026-12-10T04:05:06+00:00",
+   "title_original": "Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cbd66746f9bd8483"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervisory Commission to promote platform governance | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ITjJkMl9HTFdsR1pLSGdybFcyYktsa3Z6T1hpdEpsYmU2WmZzUEI5M090cXk4SHlTUXBIS0MwdUpTNm1Kc091NEtHclR0RmxHQU1BdXBManl3TFRpMnc?oc=5",
+   "published_utc": "2026-12-10T03:55:00+00:00",
+   "title_original": "央行示警代幣化金融潛在風險將與金管會共促平台治理| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e95df378e827c2da"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1562,23 +1596,6 @@
    "id": "5ec7034e957d030d"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
-   "published_utc": "2026-12-09T23:34:52+00:00",
-   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6579a3f21386d63"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "리드경제",
    "title_en": "With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank of Korea also maintains tightness.",
@@ -2049,6 +2066,23 @@
    "id": "a3a20c23ca40fb61"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSDRQWm1LaHpjWkhncTczUVZNcGJLQ3FRMHJTS25oQS1HNy1udnVIamtybUFPcTNYRW9wdUJxcnFIZTJ3dWk1cFM0NXpmR2pHU3U4T3kzcHBJajAyNUlxckFUUQ?oc=5",
+   "published_utc": "2026-12-09T19:34:52+00:00",
+   "title_original": "US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6579a3f21386d63"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Chinese robot developers stumble despite fancy dance moves",
@@ -2083,23 +2117,6 @@
    "id": "528d5864fcfbe58c"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
-   "published_utc": "2026-12-09T18:47:14+00:00",
-   "title_original": "Rubio Calls for Review of AI Chip Diversion to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "31387de080418091"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News",
@@ -2115,6 +2132,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b1e21de2612ccdd4"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Rubio Calls for Review of AI Chip Diversion to China",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
+   "published_utc": "2026-12-09T18:30:25+00:00",
+   "title_original": "Rubio Calls for Review of AI Chip Diversion to China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31387de080418091"
   },
   {
    "source_id": "tradingview_live",
@@ -4941,8 +4975,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -4956,7 +4990,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7723,8 +7757,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -7738,7 +7772,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51877,41 +51911,6 @@
    "live_wire": false,
    "manual": false,
    "id": "864f97b5c61cbb47"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Understanding the loans of the government, the Bank of Japan, and credit unions; analyzing the soundness of management in preparation for a crisis (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83VGtmR0VjWTNxaFpjd0NLVjNJSjRRdlJ6RWJsQjRkT1Nnb3VVQVJuZGlTT0hlSmtLeTJvZWVKZF9FYzIzWDZCcTJHYndZTEFkSi1EYTlYNUg0ZzZBdnQ0ZnpqaTRyWGhSd24ya2MzRUdZRFlTejJWdG1jOEctRGc?oc=5",
-   "published_utc": "2026-11-17T04:25:48+00:00",
-   "title_original": "政府・日銀、信金信組の融資把握 危機に備え、経営の健全性を分析（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa1c935eeb20318e"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Liberal Democratic Party Policy Research Council Chairman Kobayashi ``negotiates to gain understanding'' of consumption tax reduction bill",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261117de77068",
-   "published_utc": "2026-11-17T04:25:00+00:00",
-   "title_original": "自民 小林政調会長 消費税減税法案“理解得られるよう交渉”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f50a5bc4f4b77e9d"
   },
   {
    "source_id": "manual_ia",
