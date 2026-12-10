@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T11:22:44.537554+00:00
+Última coleta: 2026-12-10T11:32:42.350176+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          901
+  🇯🇵 Japão          921
+  🇨🇳 China          900
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  874
 
@@ -56,7 +56,7 @@ Total: 3000 manchetes
   - [korea] “Samsung Electronics and SK hynix Have 363 Trillion Won in Surplus Cash... Incentives Needed to Boost Dividend
   - [korea] Korea-U.S. Rate Gap Widens to 1 Percentage Point Again ... BOK Weighs Further Tightening Amid Weak Consumption
   - [china] For the first time, China's automobile export volume exceeded 10 million units, an annual increase of 62.4% fr
-  - [taiwan] Taiwan's trade surplus tops NT$6 trillion on strong chip, server exports
+  - [japan] [October retail prices] One drive recorder was the highest in Naha City at 48,790 yen. The wards of Tokyo have
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T11:22:44+00:00",
+      "published_utc": "2026-12-10T11:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T11:22:44.537554+00:00",
- "collected_at_utc": "2026-12-10T11:22:44.537554+00:00",
+ "generated_at_utc": "2026-12-10T11:32:42.350176+00:00",
+ "collected_at_utc": "2026-12-10T11:32:42.350176+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 920,
-  "china": 901,
+  "japan": 921,
+  "china": 900,
   "taiwan": 305,
   "korea": 874
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T11:14:00+00:00"
+   "newest": "2026-12-10T11:19:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:16:00+00:00"
+   "newest": "2026-12-10T08:06:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1019,6 +1019,25 @@
    "live_wire": false,
    "manual": false,
    "id": "1e26adf5a36069b6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[October retail prices] One drive recorder was the highest in Naha City at 48,790 yen. The wards of Tokyo have increased by 6,600 yen in one year to 37,800 yen (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4LUVTaXFhNWRiTVNZTk1STHRxRGVxUW9wY1N2LURaSF9nbFlLZ3FLdGh5THhaVkdfR3JaN25nWFkxRzZxZllrZ1E5aE5iOHE3dGJEX1QyNVhFU2JMSkYwWU91WjVyZF83aWpwZ2hDYUFKUVFyZEVsbkZYTmdUWUU?oc=5",
+   "published_utc": "2026-12-10T08:33:00+00:00",
+   "title_original": "【10月の小売物価】ドライブレコーダー1台は那覇市が4万8790円で最高。東京都区部は1年で6600円上がり3万7800円（LIMO）",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f82eb7fc47faefbb"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -2651,6 +2670,25 @@
    "id": "1e83963f1ac5fee2"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "MBC 뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
+   "published_utc": "2026-12-10T00:30:21+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e713304f54e1b540"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -2719,25 +2757,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0d85026d1450473e"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
-   "published_utc": "2026-12-10T00:07:11+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5241,7 +5260,7 @@
    "id": "9c2c569ba6a8a540"
   },
   {
-   "source_id": "gn_kr_reuters",
+   "source_id": "gn_tw_reuters",
    "source_name": "Reuters",
    "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
@@ -5256,7 +5275,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5344b79b44ab6ab4"
+   "id": "d5de288b3f14db86"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51891,23 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5ba646903c6ab966"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Valor Economico",
-   "title_en": "Dutch restrictions on chips create friction between EU and China, diplomat says",
-   "url": "https://www.tradingview.com/news/moodys:bd1b52a976ef8:0/",
-   "published_utc": "2026-11-17T15:21:40+00:00",
-   "title_original": "Restrições da Holanda a chips criam atrito entre UE e China, diz diplomata",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "5c7ee6ec477890f2"
   },
   {
    "source_id": "manual_ia",
