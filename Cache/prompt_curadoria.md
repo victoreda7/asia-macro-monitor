@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T03:52:52.243634+00:00
+Última coleta: 2026-12-10T04:02:42.882896+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          906
+  🇯🇵 Japão          919
+  🇨🇳 China          905
   🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  872
 
@@ -25,6 +25,7 @@ Total: 3000 manchetes
   - [korea] South Korea's SK Hynix considers setting up chip back-end processing unit in Malaysia
   - [korea] South Korea's SK Hynix considers chip back-end processing facility in Malaysia
   - [japan] Stock price rises slightly due to strong financial results of major US semiconductor companies
+  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
   - [japan] Will the Fed raise interest rates two or three times next year, which will also affect the Bank of Japan? Mr. 
@@ -34,9 +35,9 @@ Total: 3000 manchetes
   - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
   - [korea] Due to the US interest rate hike trend... Will loan interest rates rise further in the new year?
-  - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
   - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
+  - [japan] [Illustration] Corporate prices rise 7.7% in November = Growth expands in electricity and gas - Bank of Japan 
   - [korea] [News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Kore
   - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
   - [korea] Bank of Korea to extend interest payments on excess FX deposits for another six months
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Austerity wave in the US... Interest rate burden placed on the Bank of Korea
   - [china] Central Bank: On December 10, it launched a 244.5 billion yuan overnight reverse repurchase operation
   - [china] The central bank launches 244.5 billion yuan overnight reverse repurchase operation
-  - [korea] US Federal Reserve base interest rate hike of 0.25%p, two more next year? Background of interest rate increase
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T03:52:52+00:00",
+      "published_utc": "2026-12-10T04:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
