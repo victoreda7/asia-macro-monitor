@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T00:42:43.159895+00:00
+Última coleta: 2026-12-10T00:52:44.375664+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
   - [japan] JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%
   - [japan] Corporate price index rose 7.7% in November, reflecting rising prices of petroleum-related products
@@ -26,7 +27,6 @@ Total: 3000 manchetes
   - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
   - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
   - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
-  - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [japan] Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)
   - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T00:42:43+00:00",
+      "published_utc": "2026-12-10T00:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
