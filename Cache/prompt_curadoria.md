@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T07:52:43.290769+00:00
+Última coleta: 2026-12-10T08:02:50.757015+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          923
-  🇨🇳 China          894
+  🇨🇳 China          893
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  878
+  🇰🇷 Coreia do Sul  879
 
 ## O que já está no feed (não repita)
 
+  - [china] China's overall tariff level drops to 7.3 pct 25 years after WTO accession
+  - [japan] Bank of Japan to raise interest rate to 1.5%, warning of upward movement in prices, December meeting (Jiji Pre
   - [japan] BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027
   - [japan] Japan Faces 2027 Test as BOJ Pushes Rates Toward Neutral
   - [china] Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B
@@ -39,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
   - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
+  - [taiwan] TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach
   - [japan] Bank of Japan likely to raise interest rates to around 1.5%; December meeting will be held for the first time 
   - [japan] Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes
   - [japan] Auction Result of 5-Year JGBs on December 10, 2026 (For JGB Market Special Participants)
@@ -51,12 +54,9 @@ Total: 3000 manchetes
   - [korea] Pressure to raise the Bank of Korea due to additional U.S. tightening... How much will the base interest rate 
   - [korea] US Fed's rate hike puts Korea in a tighter spot
   - [taiwan] TSMC's November revenue jumps 63.5% year-on-year with demand for AI
+  - [korea] Why Samsung, SK Hynix Shares Soar Despite Fed Rate Hike
   - [taiwan] The U.S. Federal Reserve raises interest rates in a hawk-like manner. China Economic and Social Council: Taiwa
   - [korea] AMRO raises Korea's 2026 growth forecast to 3.9% on AI boom
-  - [taiwan] Tsmc November Revenue T$561.91 Billion (Versus T$343.61 Billion In November 2025)
-  - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
-  - [china] Chinese Chip-Equipment Makers Rally on Proposed U.S. Export Restrictions
-  - [korea] The interest rate gap between Korea and the United States widens again to 1%p... The Bank of Korea is deeply t
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T07:52:43+00:00",
+      "published_utc": "2026-12-10T08:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
