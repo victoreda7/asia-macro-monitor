@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T02:12:43.679746+00:00",
- "collected_at_utc": "2026-12-10T02:12:43.679746+00:00",
+ "generated_at_utc": "2026-12-10T02:22:53.534680+00:00",
+ "collected_at_utc": "2026-12-10T02:22:53.534680+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 918,
-  "china": 911,
+  "china": 909,
   "taiwan": 306,
-  "korea": 865
+  "korea": 867
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 30.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T01:54:19+00:00"
+   "newest": "2026-12-10T02:00:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T02:08:40+00:00"
+   "newest": "2026-12-10T02:19:12+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T00:50:54+00:00"
+   "newest": "2026-12-10T01:28:19+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:41:34+00:00"
+   "newest": "2026-12-10T01:28:19+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T02:11:47+00:00"
+   "newest": "2026-12-10T02:20:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:02:07+00:00"
+   "newest": "2026-12-10T02:11:46+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Malaysian ringgit rises, South Korean won slips among Asian currencies",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L01M:0-malaysian-ringgit-rises-south-korean-won-slips-among-asian-currencies/",
+   "published_utc": "2026-12-10T02:17:26+00:00",
+   "title_original": "Malaysian ringgit rises, South Korean won slips among Asian currencies",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "de35ef7d985f139a"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister",
+   "url": "https://www.koreaherald.com/article/10965311",
+   "published_utc": "2026-12-10T02:15:34+00:00",
+   "title_original": "S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister",
+   "region": "korea",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce7b4e4e2b8d0bac"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "전자신문",
+   "title_en": "[News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Korea to raise interest rates and shrinking domestic demand.",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VT1MycDNPM3h4SWpzMXVtRFZZNV9qRXFYcXFvbGd3cTkyTmVUY3BMaklGWXhNaFFUakRLWTNhRVZPQ2ZlbzY1SFM2Nng4dw?oc=5",
+   "published_utc": "2026-12-10T02:11:46+00:00",
+   "title_original": "[뉴스줌인] 한미 금리차 다시 1.00%p…한은 금리 인상 압박·내수 위축 우려 커진다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3a50c75f62d49a26"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1663,7 +1714,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
    "published_utc": "2026-12-09T17:50:14+00:00",
@@ -4418,8 +4469,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -4433,7 +4484,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7200,8 +7251,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -7215,7 +7266,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06f1752538818518"
+   "id": "8687651e325c0864"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51858,58 +51909,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0371379c84a8531e"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "COMMENTARY: China resumes storing crude oil, giving it fuel export options",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdPSGVUVVVvclhweGJEWFJrY3Nsd1BCLXJYNG0tZkRWeUl6dHVseVE1cDRwRzlJWFJ3REVmOVNULTJIYWhCZFAwdFJtZWNOTXIxY1Q3VVhtQW1VRU9jY3RDUWxCWGw4cndLYkZWRlA0aG84WllTU3QzY1F1RllsMXdGXzJCRkNRQW82bDJwc0NFTldTVm5ldk0yNkhlU0tNVE4xVHFPdlFHWWMxdGNfMkFhMldtNndWQVF0elpEYzhobFdYWndGalZ3?oc=5",
-   "published_utc": "2026-11-16T23:20:00+00:00",
-   "title_original": "COMMENTARY: China resumes storing crude oil, giving it fuel export options",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "13a92cdd2cfff167"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "U.S. Department of Commerce launches new rules to prevent detouring of advanced semiconductors to China and other countries",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261117de76902",
-   "published_utc": "2026-11-16T23:14:00+00:00",
-   "title_original": "アメリカ商務省 先端半導体の中国などへのう回輸出防ぐ新規則",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1557de117a9e9d30"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한겨레",
-   "title_en": "The Bank of Korea is likely to raise its benchmark interest rate by 0.25%p this month.",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BRGR2dWo0VlNOSFlZcTk3ZXN3MmJXZ1MxczRibTFKRWc5WXptQnJBM1NoRmZnYm9Wa1ZkaGRwZFd2Q29YSVVhSVRZM25MelpiWGFIalo1SWxFMEJBY1hOTDZSenJMQV9aenZfNkVldTNUZw?oc=5",
-   "published_utc": "2026-11-16T23:05:00+00:00",
-   "title_original": "한은, 이달 기준금리 0.25%p 인상 가능성 커져",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1bf5e85fae4425a"
   },
   {
    "source_id": "manual_ia",

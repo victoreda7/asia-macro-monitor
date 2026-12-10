@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T02:12:43.679746+00:00
+Última coleta: 2026-12-10T02:22:53.534680+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
-  🇨🇳 China          911
+  🇨🇳 China          909
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  865
+  🇰🇷 Coreia do Sul  867
 
 ## O que já está no feed (não repita)
 
+  - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
+  - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
+  - [korea] [News Zoom In] Korea-US interest rate difference again 1.00%p... There is growing pressure on the Bank of Kore
   - [korea] Bank of Korea to extend interest payments on excess FX deposits for another six months
   - [japan] Japan futures rangebound as lower oil prices counter weaker yen
   - [korea] Deputy Governor of the Bank of Korea Kwon Min-soo "US monetary policy will continue to tighten... Check market
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan PPI rises more than expected in Nov to 4-mth high
   - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
   - [japan] JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%
-  - [japan] Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk
-  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
-  - [japan] Corporate Goods Price Index (Nov.)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T02:12:43+00:00",
+      "published_utc": "2026-12-10T02:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
