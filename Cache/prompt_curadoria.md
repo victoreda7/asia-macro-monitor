@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T01:03:09.776329+00:00
+Última coleta: 2026-12-10T01:12:44.125003+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
-  🇨🇳 China          910
+  🇨🇳 China          908
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  859
+  🇰🇷 Coreia do Sul  861
 
 ## O que já está no feed (não repita)
 
+  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
+  - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
   - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
@@ -36,7 +38,6 @@ Total: 3000 manchetes
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Corporate Goods Price Index (Nov.)
   - [korea] With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank
-  - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
   - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
   - [japan] Japan Producer Price Data Due On Thursday
@@ -45,6 +46,7 @@ Total: 3000 manchetes
   - [korea] Korea-US interest rate gap widens to 1.00%p... When will Han Eun's next 'Homi'?
   - [taiwan] Nvidia Says Potential Fines & Penalties Related To Taiwan Export Control Compliance Matter Are Possible And Co
   - [korea] US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Kor
+  - [japan] US Federal Reserve resumes rate hikes | NHK WORLD-JAPAN News
   - [china] Nvidia Files Delayed Quarterly Report Amid Growing Governance Concerns, Chip Scrutiny in China
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is expected to con
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Earnings are at record highs, and major securities companies with strong financial results are being asked wha
   - [japan] Aozora Bank is back from a huge deficit...President Omi reveals a growth strategy and unique profit model diff
   - [japan] What is the "important statement" hidden in the "boring" memoir of Bank of Japan Governor Kuroda? Why he “dest
-  - [japan] Yen hits 4-month low against dollar after Fed rate hike
-  - [china] Tariffs, high raw material prices, Chinese competitors...Mazda President Katsuhiro Mogo talks about management
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T01:03:10+00:00",
+      "published_utc": "2026-12-10T01:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
