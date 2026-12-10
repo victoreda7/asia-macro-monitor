@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T20:03:12.433310+00:00
+Última coleta: 2026-12-10T20:12:44.285251+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          901
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan's monetary policy meeting adjusts by raising policy interest rate to 1.5%... to respond to the r
   - [korea] SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge
   - [china] Trump says US will extend China trade truce ahead of Xi meeting
   - [china] Nvidia CEO to tell lawmakers he used ’poor judgment’ and lay out plan to limit China’s access to chips
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
   - [china] Trade surplus momentum: why China’s yuan has further to run in 2027
   - [china] China commits to more balanced trade before meeting between Trump and Xi
-  - [taiwan] Why TSMC shares could fall 20% even with strong revenue growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T20:03:12+00:00",
+      "published_utc": "2026-12-10T20:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
