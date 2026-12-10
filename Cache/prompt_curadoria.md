@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T04:12:43.055745+00:00
+Última coleta: 2026-12-10T04:22:43.851740+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          918
-  🇨🇳 China          905
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  872
+  🇨🇳 China          903
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  875
 
 ## O que já está no feed (não repita)
 
+  - [china] China Unlikely to Roll out Large-Scale Stimulus in Near Term — Market Talk
+  - [korea] Banks to set more reserves against high-risk mortgage loans
+  - [korea] Household loans rise to fresh record high despite tightened rules, higher rates
+  - [korea] Why is SK Hynix stock rallying today?
+  - [korea] Why is Samsung Electronics stock rising today?
   - [japan] Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike
   - [taiwan] The central bank warns about the potential risks of tokenized finance and will work with the Financial Supervi
   - [china] Chinese yuan firms despite US rate hike; future appreciation path seen choppy
@@ -36,6 +41,7 @@ Total: 3000 manchetes
   - [japan] BOJ Unlikely to Signal Back-to-Back Rate Hikes Next Week — Market Talk
   - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
+  - [korea] [Knock Knock One Spoon] The interest rate gap between Korea and the United States has widened again... Where w
   - [korea] Due to the US interest rate hike trend... Will loan interest rates rise further in the new year?
   - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
   - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [korea] Bond yields fall in Nov. despite BOK's rate hike
   - [korea] Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”
   - [china] CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS
-  - [china] The central bank launched 244.5 billion yuan of overnight reverse repurchase, with an interest rate of 1.25%
-  - [korea] D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081
-  - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
-  - [korea] US Federal Reserve raises interest rates to 4%... The Bank of Korea's monetary policy calculations have become
-  - [korea] Austerity wave in the US... Interest rate burden placed on the Bank of Korea
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T04:12:43+00:00",
+      "published_utc": "2026-12-10T04:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
