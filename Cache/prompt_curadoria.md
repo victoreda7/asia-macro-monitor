@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T01:52:44.195979+00:00
+Última coleta: 2026-12-10T02:03:01.006323+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
-  🇨🇳 China          910
-  🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  866
+  🇯🇵 Japão          918
+  🇨🇳 China          911
+  🇹🇼 Taiwan         306
+  🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [japan] (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of 
+  - [china] On December 10, the central bank launched a 244.5 billion yuan overnight reverse repurchase operation.
   - [japan] Japan's Nikkei rises as investors look past Fed rate hike
   - [korea] Bond yields fall in Nov. despite BOK's rate hike
   - [korea] Bank of Korea: “US monetary policy will continue its tightening stance for price stability for the time being”
   - [china] CHINA PBOC CONDUCTS CNY244.5 BLN VIA O/N REVERSE REPO THURS
+  - [china] The central bank launched 244.5 billion yuan of overnight reverse repurchase, with an interest rate of 1.25%
   - [korea] D&D Pharmatech Seeks to Terminate 860 Billion Won Technology Transfer Deal With Metsera, a Pfizer Subsidiary
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7053 THURS VS 6.7081
   - [japan] Announcement of 20-year JGBs to Be Issued in December 2026
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] With the US rate hike of 0.25% point, the interest rate gap between Korea and the US is 1% point, and the Bank
   - [china] Huida chips flow into China Rubio: US export controls must be implemented | International
   - [china] Nvidia files delayed quarterly report as governance, China chip scrutiny mounts
-  - [korea] The interest rate gap between Korea and the US is 1%p again... Bank of Korea and Federal Reserve “tightening u
-  - [japan] Japan Producer Price Data Due On Thursday
-  - [korea] The U.S. base interest rate enters the 4% range and will be raised twice more next year... The Bank of Korea's
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T01:52:44+00:00",
+      "published_utc": "2026-12-10T02:03:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
