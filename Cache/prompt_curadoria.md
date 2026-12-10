@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T23:22:46.337853+00:00
+Última coleta: 2026-12-10T23:32:44.872767+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          902
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [japan] Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 an
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
@@ -55,7 +56,6 @@ Total: 3000 manchetes
   - [china] Nvidia's chip prices surge in Chinese black market after new US rule: report
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
-  - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
 
 ## O que fazer
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T23:22:46+00:00",
+      "published_utc": "2026-12-10T23:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
