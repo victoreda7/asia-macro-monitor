@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T04:52:43.869803+00:00
+Última coleta: 2026-12-10T05:04:42.517240+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          902
+  🇨🇳 China          903
   🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  875
+  🇰🇷 Coreia do Sul  874
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Inflation Likely to Remain Subdued in Near Term — Market Talk
+  - [taiwan] Ignoring Trump's request to cut interest rates, the Fed will raise interest rates by 1 percentage point and ma
   - [korea] Estonia's economy minister hopes for deepened startup partnerships with S. Korea
   - [korea] [Planning] Korea-US interest rate gap widens again by 1% point... Bank of Korea’s dilemma of ‘raise early next
   - [japan] Japan bond yields steady after soft 5-year JGB auction results
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea to extend interest payments on excess FX deposits for another six months
   - [japan] Japan futures rangebound as lower oil prices counter weaker yen
   - [japan] (Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of 
-  - [china] On December 10, the central bank launched a 244.5 billion yuan overnight reverse repurchase operation.
-  - [japan] BOJ Risks Fueling Yen Weakness as Intervention Worries Grow
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T04:52:44+00:00",
+      "published_utc": "2026-12-10T05:04:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T04:52:43.869803+00:00",
- "collected_at_utc": "2026-12-10T04:52:43.869803+00:00",
+ "generated_at_utc": "2026-12-10T05:04:42.517240+00:00",
+ "collected_at_utc": "2026-12-10T05:04:42.517240+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 920,
-  "china": 902,
+  "china": 903,
   "taiwan": 303,
-  "korea": 875
+  "korea": 874
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 148.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T04:39:03+00:00"
+   "newest": "2026-12-10T05:01:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T04:06:34+00:00"
+   "newest": "2026-12-10T04:48:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:18:00+00:00"
+   "newest": "2026-12-10T03:53:49+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T04:49:32+00:00"
+   "newest": "2026-12-10T05:00:18+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T04:51:35+00:00"
+   "newest": "2026-12-10T05:02:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T03:27:00+00:00"
+   "newest": "2026-12-10T04:45:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-10T04:43:43+00:00"
+   "newest": "2026-12-10T04:51:33+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T03:55:00+00:00"
+   "newest": "2026-12-10T04:49:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,43 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Inflation Likely to Remain Subdued in Near Term — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010774:0-china-s-inflation-likely-to-remain-subdued-in-near-term-market-talk/",
+   "published_utc": "2026-12-10T04:58:00+00:00",
+   "title_original": "China's Inflation Likely to Remain Subdued in Near Term — Market Talk",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3899be3fc03096bc"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Ignoring Trump's request to cut interest rates, the Fed will raise interest rates by 1 percentage point and may continue to tighten next year｜Wash: U.S. inflation is still too high and lowering inflation is our responsibility｜Huida rushes to submit financial reports to the deadline to control whether chip shipments to Taiwan are illegal and may be subject to heavy fines｜2026/12/10 Central News Agency Global Noon Express",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tbkVTcDFlblhIdXlDbUpNNmJTMGtWSVp4V0hGMVNGM0hOZlJNQWoyNkdNMk4xZThVaWpEakJlZDFiSVpqZ2FEb1Exd1NiNDFCRlZGbXc5b2RONE0?oc=5",
+   "published_utc": "2026-12-10T04:49:00+00:00",
+   "title_original": "無視川普降息要求美聯準會升息1碼明年恐續緊縮｜華許：美國通膨仍過高降低通膨是職責｜輝達趕最後期限補交財報管制晶片運往台灣是否違法恐挨重罰｜2026/12/10 中央社全球午間快報",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e225908abd85aea6"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -777,7 +814,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
    "published_utc": "2026-12-10T02:43:00+00:00",
@@ -1208,6 +1245,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ff4caffb49631cec"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 244.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaTmE5MHV6aURUblVUc1JjMVc3TENIcHNvdTNNSHFRQlhmQ3BvbkZhcy05TnhsRHVLY0xVNFlWX1pnQ3E3VnpIOVNxRDUteHV6dU5POUVwOHRNNVZhOXpTVg?oc=5",
+   "published_utc": "2026-12-10T01:25:55+00:00",
+   "title_original": "央行今日开展2445亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff040e8f9cd36727"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1853,6 +1908,23 @@
    "id": "f2e0bbe734e8e3bb"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mYUEtdnNrbUVMaGdKdktZY2ktVU9zV1oxUUd2Vnh1Zm9xNEdrd1VkOWx5QTRjSmE1d1pyRDVvQU90Um5Yc1kydnRGblc1NzBxWXBjdHVwWHhUVFVLVjNadldrV2FLZzktajZTMmVjQzRiaTh2eDQ1M0gxTQ?oc=5",
+   "published_utc": "2026-12-09T22:42:48+00:00",
+   "title_original": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c145e976c598762c"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "OBC 뉴스",
    "title_en": "The U.S. base interest rate enters the 4% range and will be raised twice more next year... The Bank of Korea's dilemma deepens",
@@ -2424,23 +2496,6 @@
    "id": "9355cdb171027435"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mYUEtdnNrbUVMaGdKdktZY2ktVU9zV1oxUUd2Vnh1Zm9xNEdrd1VkOWx5QTRjSmE1d1pyRDVvQU90Um5Yc1kydnRGblc1NzBxWXBjdHVwWHhUVFVLVjNadldrV2FLZzktajZTMmVjQzRiaTh2eDQ1M0gxTQ?oc=5",
-   "published_utc": "2026-12-09T17:45:05+00:00",
-   "title_original": "Korea's two state-run banks IBK, KDB plan merger of life insurance subsidiaries",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c145e976c598762c"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
    "title_en": "RBC Capital maintains SK hynix at Outperform, keeps price target at $200",
@@ -2596,7 +2651,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
    "published_utc": "2026-12-09T13:45:25+00:00",
@@ -51851,58 +51906,6 @@
    "live_wire": false,
    "manual": false,
    "id": "51f1a569c1e84989"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank has raised the foreign exchange deposit reserve ratio to 6%. If banks lose US dollars, what will happen to the RMB exchange rate?",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PNy1zN1p5VlB3VnJPUGtTUW9kc1N2OU5zZk1aRUh2YXh2d253YzltZ2dwVmpxdUVyREk5RUJ3VTJBa0xXQ3h4YzJId0xGMDZIWXRodEtR?oc=5",
-   "published_utc": "2026-11-17T05:58:09+00:00",
-   "title_original": "央行把外汇存款准备金率提到6%，银行少了美元，人民币汇率会怎么走？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e4a60040311b5b7b"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Anthropic IPO tests next leg of rally in Samsung, SK hynix",
-   "url": "https://www.koreaherald.com/article/10939942",
-   "published_utc": "2026-11-17T05:47:22+00:00",
-   "title_original": "Anthropic IPO tests next leg of rally in Samsung, SK hynix",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eea3b0017d416c8e"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Candidates address Taoyuan's bus woes at TV policy presentation",
-   "url": "https://focustaiwan.tw/politics/202611170007",
-   "published_utc": "2026-11-17T05:45:44+00:00",
-   "title_original": "Candidates address Taoyuan's bus woes at TV policy presentation",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "feadb4dda1480311"
   },
   {
    "source_id": "manual_ia",
