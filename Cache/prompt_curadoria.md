@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T08:42:42.064223+00:00
+Última coleta: 2026-12-10T08:52:41.405182+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
-  🇨🇳 China          894
-  🇹🇼 Taiwan         305
+  🇨🇳 China          893
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  879
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Cactus and chips is TSMC's Arizona special dish
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [japan] Food consumption tax reduction bill agreed with Prime Minister Asutaka after questioning Liberal Democratic Pa
   - [china] Table: Yuan Ding Investment Corp. Nov Rev NT$2.01B Vs NT$1.79B
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's Chip Exports Likely to Boost Growth — Market Talk
   - [korea] Pressure to raise the Bank of Korea due to additional U.S. tightening... How much will the base interest rate 
   - [korea] US Fed's rate hike puts Korea in a tighter spot
-  - [taiwan] TSMC's November revenue jumps 63.5% year-on-year with demand for AI
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T08:42:42+00:00",
+      "published_utc": "2026-12-10T08:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
