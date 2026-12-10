@@ -7,28 +7,37 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T10:22:42.135818+00:00
+Última coleta: 2026-12-10T10:32:44.932826+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
+  🇯🇵 Japão          920
   🇨🇳 China          897
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  879
+  🇰🇷 Coreia do Sul  877
 
 ## O que já está no feed (não repita)
 
+  - [china] China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment
+  - [china] China to Strengthen Employment-First Policy
+  - [china] China Says It Plans to Maintain Yuan Exchange Rate Basically Stable
+  - [china] China Plans to Guide Financial Institutions to Increase Support for Technological Innovation, Service Consumpt
   - [china] China Says Will Utilize Monetary Policy Tools Including Cuts on RRR and Interest Rates
   - [china] China Pledges Moderately Loose Monetary Policy
   - [china] China to Optimize Fiscal Expenditure, Increase Transfer Payments to Local Governments
   - [china] China Pledges Appropriate Fiscal Deficit, Debt Scale, Fiscal Expenditure
   - [china] China Pledges to Take More Proactive, Effective Fiscal Policy
   - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
+  - [japan] Bank of Japan to raise interest rate to 1.5% to curb inflation once every three months (Mainichi Shimbun)
+  - [china] Chinese leaders pledge to maintain proper levels of fiscal deficit and spending in agenda-setting meeting
+  - [japan] [The key to a "reversal" in Japanese stocks] Factors behind the "slow return" of the Nikkei Stock Average/What
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
   - [taiwan] Machine Tool Association: Exports of complete machines and components increased monthly in November, market de
   - [korea] The interest rate gap between Korea and the US has widened again... Bank of Korea predicts ‘austerity’ next ye
   - [japan] Bank of Japan discusses interest rate hike policy at December meeting 1.25% → 1.5% to prevent price rise from 
+  - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
   - [china] Advanced Chip Packaging, Testing Seen Critical to China's Supply Chain — Market Talk
+  - [japan] Prime Minister Takaichi held a press conference regarding the detention of Japanese nationals in Russia.
   - [china] Commentary: Better Lives Are China’s Best Economic Stimulus
   - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters
   - [taiwan] Cactus and chips is TSMC's Arizona special dish
@@ -48,15 +57,6 @@ Total: 3000 manchetes
   - [korea] Due to additional U.S. tightening, the interest rate gap between Korea and the U.S. increases by 1% again... B
   - [taiwan] TSMC November revenue up 63.5%, highest ever for month
   - [japan] Japan futures rise for fourth session, hit 2-month high on weaker yen
-  - [taiwan] TSMC November Sales Jumps 64%, But Stock Keeps Sliding
-  - [korea] The Bank of Korea also pressures to raise interest rates due to the US's announcement of additional tightening
-  - [japan] Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution
-  - [taiwan] Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows
-  - [taiwan] Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix
-  - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
-  - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
-  - [japan] Japan's Nikkei ends higher as investors look past Fed rate hike
-  - [korea] The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T10:22:42+00:00",
+      "published_utc": "2026-12-10T10:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
