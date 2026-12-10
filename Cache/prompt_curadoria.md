@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T17:34:05.391507+00:00
+Última coleta: 2026-12-10T17:44:36.867679+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          906
-  🇨🇳 China          918
+  🇯🇵 Japão          905
+  🇨🇳 China          919
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  868
 
 ## O que já está no feed (não repita)
 
+  - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
+  - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
   - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
-  - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
-  - [china] China to Appropriately Expand Imports, Promote Balanced Trade Development
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T17:34:05+00:00",
+      "published_utc": "2026-12-10T17:44:37+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-12-10T17:34:05.391507+00:00",
- "collected_at_utc": "2026-12-10T17:34:05.391507+00:00",
+ "generated_at_utc": "2026-12-10T17:44:36.867679+00:00",
+ "collected_at_utc": "2026-12-10T17:44:36.867679+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 906,
-  "china": 918,
+  "japan": 905,
+  "china": 919,
   "taiwan": 308,
   "korea": 868
  },
- "elapsed_s": 109.9,
+ "elapsed_s": 142.4,
  "sources": [
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T17:25:14+00:00"
+   "newest": "2026-12-10T17:42:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T17:13:34+00:00"
+   "newest": "2026-12-10T17:31:16+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T22:29:12+09:00"
+   "newest": "2026-12-11T02:35:42+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -275,7 +267,15 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T17:31:48+00:00"
+   "newest": "2026-12-10T17:43:12+00:00"
+  },
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-10T14:15:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -342,10 +342,42 @@
    "newest": "2026-12-10T12:18:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_tw_udn": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L1R1:0-seacon-shipping-group-says-subsidiary-enters-loan-agreement-with-industrial-bank-shanghai-branch/",
+   "published_utc": "2026-12-10T17:42:16+00:00",
+   "title_original": "Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ae19bb52a0da09f2"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation tax is “inappropriate”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89879",
+   "published_utc": "2026-12-10T17:35:42+00:00",
+   "title_original": "地方財政審 東京都提案の交付税見直し具体策は“不適当”",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4ee93f685ff88216"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -1416,23 +1448,6 @@
    "id": "09c839c7056c43a3"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China shares rise as bets on chipmakers rise after tighter US restrictions",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L0LN:0/",
-   "published_utc": "2026-12-10T09:54:22+00:00",
-   "title_original": "Ações da China sobem com alta de apostas em fabricantes de chips após restrições mais rígidas dos EUA",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "f3f25e4697c45689"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation | International",
@@ -1694,6 +1709,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0eb90a81f764da50"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Yoshiko Sakurai makes an urgent proposal for the defense budget bill, saying, ``It has the same meaning as surrendering to China.'' ``The Prime Minister's explanation is hard to believe.'' (Daily Shincho)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sSGdDeklrTmtTUjMzTlp3OW1oOW5NS2QyNGZRZ0lPM0w3Mk5SdXlxQm5rYnh3OXRxd05RQUlwdzhzR2hwdHcxVzhiOGhjSzdENTc0VFk2OUhDSnZ3UjVaeWJ6ZzI5TjZLdzBkc0hIbUp2YS1aMHpOT3pyR2JFRG8?oc=5",
+   "published_utc": "2026-12-10T08:00:35+00:00",
+   "title_original": "「中国への屈服に等しい意味を持つ」 櫻井よしこ氏が防衛予算案に緊急提言 「首相の説明は信じ難い」（デイリー新潮）",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "868075e8e06512d2"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -7763,7 +7795,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "news.qq.com",
+   "source_name": "腾讯新闻",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
@@ -11232,24 +11264,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "https://m.capwhale.com/",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHhvNUFGNmxfUUl6NFZSVEpWTHdZV09DSlFTbFphS19IOG05YUVFem9OQnh5eUZuVlZuVE9wbzQ3dW1PSnp3bHl6bURuTHQyR1I2OE5oNGF0MjJhMlY4UjRkQmM4NlRSU0NVUkp4end0bUpEWWhaMGZhUXBLYXBOUHVtdnRBenJrN1hWc2JvQjU4Zw?oc=5",
-   "published_utc": "2026-12-07T01:32:54+00:00",
-   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9bd4ecebf379c04"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "新浪网",
    "title_en": "The central bank's reverse repurchase operation achieved a net withdrawal of 382.5 billion yuan on the same day",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTkF1XzNEOFhsVFhEd1lsakp0endMSlJOcXhpT0lWNjNFc012NlJfcWdiUlVKWUJELVU0NzRNc041SUVVS3pkaEVjOA?oc=5",
@@ -11265,6 +11279,24 @@
    "live_wire": false,
    "manual": false,
    "id": "030779cb219d68be"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCZVFQdnc3NVNnZTJwYlJ2cFhWcUJaYU9GYTFueXpjUTd6R1ctNGpGYmxjUlhZQjVFV0Qxd1JZZEY3OW1Hb3l0VjNiRGFrcWU4MTRtV2lSRXh1bUdrQ1hONA?oc=5",
+   "published_utc": "2026-12-07T01:26:04+00:00",
+   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ed33add6e6b4827c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51879,41 +51911,6 @@
    "live_wire": true,
    "manual": false,
    "id": "283a38024cf7fdc6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT TRADE DEFICIT ¥476.5 BLN (SEPT REVISED ¥556.48 BLN DEFICIT); 6TH STRAIGHT DEFICIT; MEDIAN FORECAST ¥954.2 BLN DEFICIT",
-   "url": "https://www.tradingview.com/news/macenews:7c60479e9094b:0-japan-oct-trade-deficit-476-5-bln-sept-revised-556-48-bln-deficit-6th-straight-deficit-median-forecast-954-2-bln-deficit/",
-   "published_utc": "2026-11-17T23:56:00+00:00",
-   "title_original": "JAPAN OCT TRADE DEFICIT ¥476.5 BLN (SEPT REVISED ¥556.48 BLN DEFICIT); 6TH STRAIGHT DEFICIT; MEDIAN FORECAST ¥954.2 BLN DEFICIT",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3553593505295473"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan exports rise 20.5% year/year in October",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TVMKZ:0-japan-exports-rise-20-5-year-year-in-october/",
-   "published_utc": "2026-11-17T23:55:38+00:00",
-   "title_original": "Japan exports rise 20.5% year/year in October",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "57aa7b8f59c5bac7"
   },
   {
    "source_id": "manual_ia",
