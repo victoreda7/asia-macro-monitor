@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-10T15:03:43.644798+00:00",
- "collected_at_utc": "2026-12-10T15:03:43.644798+00:00",
+ "generated_at_utc": "2026-12-10T15:12:44.369112+00:00",
+ "collected_at_utc": "2026-12-10T15:12:44.369112+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 305,
   "korea": 872
  },
- "elapsed_s": 89.5,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-10T14:55:27+00:00"
+   "newest": "2026-12-10T15:12:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:08:53+00:00"
+   "newest": "2026-12-10T14:08:17+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-09T19:01:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T13:37:43+00:00"
+   "newest": "2026-12-10T14:51:40+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T15:02:45+00:00"
+   "newest": "2026-12-10T15:12:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
+   "url": "https://www.tradingview.com/news/gurufocus:964c444ce094b:0-nvidia-ai-chips-are-selling-for-2-7-million-on-china-black-market/",
+   "published_utc": "2026-12-10T15:05:10+00:00",
+   "title_original": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1ed9f146f604a77a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
@@ -1558,23 +1575,6 @@
    "id": "2ebecc451da06263"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210001460:0-table-chun-yuan-steel-industry-nov-rev-nt-2-10b-vs-nt-2-06b/",
-   "published_utc": "2026-12-10T07:30:00+00:00",
-   "title_original": "Table: Chun Yuan Steel Industry Nov Rev NT$2.10B Vs NT$2.06B",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "accaafe3b9b0e5f5"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Machinery Association: Export value hit a new high in November, growing for 22 consecutive months | Industrial Economics",
@@ -2352,6 +2352,24 @@
    "live_wire": false,
    "manual": false,
    "id": "17190ca68cdbdba0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财中社",
+   "title_en": "The central bank launched a 244.5 billion yuan overnight reverse repurchase operation with an interest rate of 1.25% and a net investment of 2 billion yuan.",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01OThhS3ZFU2hLQUlRUUdNZmljc1hEWUVWd3FJci1JWVY5TnhCaWl5eElSZTRpaGZ1ZERtSF92djBVeFdPN3dIcldIUnBTWmdoS0ExdG9xeHRoQ1BXaVpuSEtzd1Q?oc=5",
+   "published_utc": "2026-12-10T03:24:00+00:00",
+   "title_original": "央行开展2445亿元隔夜逆回购操作 利率1.25% 净投放20亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6c23acd20b438ee6"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6623,8 +6641,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6638,7 +6656,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7555,7 +7573,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
+   "source_name": "news.qq.com",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
@@ -51898,23 +51916,6 @@
    "live_wire": false,
    "manual": false,
    "id": "931471f8a49d83f7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nvidia Corporation Shipments Of Data Center Hopper Products To China During The Quarter Were $2.4 Billion",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46Y18T:0-nvidia-corporation-shipments-of-data-center-hopper-products-to-china-during-the-quarter-were-2-4-billion/",
-   "published_utc": "2026-11-17T21:26:12+00:00",
-   "title_original": "Nvidia Corporation Shipments Of Data Center Hopper Products To China During The Quarter Were $2.4 Billion",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8294bda52a4a7315"
   },
   {
    "source_id": "manual_ia",
