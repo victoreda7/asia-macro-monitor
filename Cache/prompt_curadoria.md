@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T10:12:56.172193+00:00
+Última coleta: 2026-12-10T10:22:42.135818+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          893
+  🇯🇵 Japão          918
+  🇨🇳 China          897
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  880
+  🇰🇷 Coreia do Sul  879
 
 ## O que já está no feed (não repita)
 
+  - [china] China Says Will Utilize Monetary Policy Tools Including Cuts on RRR and Interest Rates
+  - [china] China Pledges Moderately Loose Monetary Policy
+  - [china] China to Optimize Fiscal Expenditure, Increase Transfer Payments to Local Governments
+  - [china] China Pledges Appropriate Fiscal Deficit, Debt Scale, Fiscal Expenditure
+  - [china] China Pledges to Take More Proactive, Effective Fiscal Policy
   - [japan] Food consumption tax reduction bill Official agreement reached by ruling and opposition parties after question
   - [china] China shares rise as bets on chipmakers rise after tighter US restrictions
   - [taiwan] The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea plans to further increase the base interest rate, up to 3.75% next year.
   - [japan] Japan's Nikkei ends higher as investors look past Fed rate hike
   - [korea] The U.S. and Korea both raise interest rate forecasts... Will Korea's base interest rate be set at 3.75% next 
-  - [taiwan] NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers
-  - [korea] [Planning] The base interest rate is expected to rise again next year... Should we control housing prices in S
-  - [japan] Itochu To Invest More Than 100 Billion Yen In Air Water, Nikkei Says
-  - [taiwan] Table: Taiwan Semiconductor Mfg Nov Rev NT$561.91B Vs NT$343.61B
-  - [taiwan] TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T10:12:56+00:00",
+      "published_utc": "2026-12-10T10:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
