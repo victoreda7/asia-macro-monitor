@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-09T23:52:52.886526+00:00",
- "collected_at_utc": "2026-12-09T23:52:52.886526+00:00",
+ "generated_at_utc": "2026-12-10T00:04:52.028507+00:00",
+ "collected_at_utc": "2026-12-10T00:04:52.028507+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 918,
-  "china": 915,
-  "taiwan": 310,
-  "korea": 857
+  "japan": 919,
+  "china": 914,
+  "taiwan": 309,
+  "korea": 858
  },
- "elapsed_s": 38.5,
+ "elapsed_s": 156.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-09T23:48:17+00:00"
+   "newest": "2026-12-10T00:00:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-09T23:30:15+00:00"
+   "newest": "2026-12-09T23:54:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-09T23:51:08+00:00"
+   "newest": "2026-12-10T00:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T17:12:01+00:00"
+   "newest": "2026-12-09T20:12:16+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T08:30:00+09:00"
+   "newest": "2026-12-10T08:58:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:09:06+00:00"
+   "newest": "2026-12-09T16:47:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,16 +339,85 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T23:45:16+00:00"
+   "newest": "2026-12-09T23:56:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K1YY:0-japan-s-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike/",
+   "published_utc": "2026-12-10T00:01:19+00:00",
+   "title_original": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d3de9b1abf305cee"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan PPI rises more than expected in Nov to 4-mth high",
+   "url": "https://www.investing.com/news/economic-indicators/japan-ppi-rises-more-than-expected-in-nov-to-4mth-high-5077860",
+   "published_utc": "2026-12-10T00:00:23+00:00",
+   "title_original": "Japan PPI rises more than expected in Nov to 4-mth high",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8ac8041557630fa9"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "서울경제TV",
+   "title_en": "U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
+   "published_utc": "2026-12-09T23:56:00+00:00",
+   "title_original": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "76b449b8fb6c119a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%",
+   "url": "https://www.tradingview.com/news/macenews:c3ce1144a094b:0-japan-nov-producer-prices-0-6-m-m-2nd-straight-rise-oct-revised-up-to-1-0-median-forecast-0-3/",
+   "published_utc": "2026-12-09T23:53:00+00:00",
+   "title_original": "JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a0393059d9db555e"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209010151:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010150:0-nikkei-may-rise-as-concerns-about-energy-costs-ease-market-talk/",
    "published_utc": "2026-12-09T23:51:00+00:00",
    "title_original": "Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk",
    "region": "japan",
@@ -359,7 +428,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "74c4d29cb8f1a387"
+   "id": "b6b12834c6673b61"
   },
   {
    "source_id": "mof_jp",
@@ -1328,6 +1397,23 @@
    "id": "0e008f8597422400"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "After US tariffs, South Korean exporters face new EU hurdles",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51NUlVSnBhY2h1aHlBOFloWHpiX2FDd0FxODlXamFMRUtaaEIwUHp6Z2Y3N2F1Sl85aWNGUFowRHpHSV9nREMxa3ZUTzAwckRpVEU0S1p3OVdRUGJPTGVKb19EZHhsLXBHSTBBMHppNDFpRERwaWcw?oc=5",
+   "published_utc": "2026-12-09T11:43:00+00:00",
+   "title_original": "After US tariffs, South Korean exporters face new EU hurdles",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "587347ed0afbe8a7"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan exports extend record growth streak to 37 months, top US$800 billion",
@@ -1497,23 +1583,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a8c55b4ea317a6bc"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japanese Yen Falls Ahead of Fed Decision — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261209002084:0-japanese-yen-falls-ahead-of-fed-decision-market-talk/",
-   "published_utc": "2026-12-09T09:39:00+00:00",
-   "title_original": "Japanese Yen Falls Ahead of Fed Decision — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f799d504405b103"
   },
   {
    "source_id": "gn_kr_bok",
@@ -3776,8 +3845,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -3791,7 +3860,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6541,8 +6610,8 @@
    "id": "4834d7e72a3fad0c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill agreed upon on the 9th question-and-answer session, House of Councilors Liberal Democratic Party, National Relations Committee Chairman",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774",
    "published_utc": "2026-12-07T08:55:58+00:00",
@@ -6556,7 +6625,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8687651e325c0864"
+   "id": "06f1752538818518"
   },
   {
    "source_id": "gn_tw_cna",
@@ -13019,7 +13088,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "资鲸",
+   "source_name": "https://m.capwhale.com/",
    "title_en": "Central Bank: Launching 800 billion yuan buyout reverse repurchase operation on December 4 with a period of 3 months",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeW5CdWRjNWd0dGpwLXJCUkE5SVhSWGpieUZyUUtSZ29XRDJRTWQ1dkMzQVAzd0JrRmFQUDVaSFhyRUVPdWNRT2RHMkR4cGotX1FFb1F0YVE3QjJPSkN4MjQySWRkSEpWcFpNSWFha1JxYWM1dWlTR2JPU1U2MkYxc3RlQVNwNHVQeUI3SWM3ektKdw?oc=5",
    "published_utc": "2026-12-03T12:09:48+00:00",
@@ -27561,6 +27630,23 @@
    "id": "9d5fcf1961e559cb"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
+   "published_utc": "2026-11-27T08:00:00+00:00",
+   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b592cedd34eaba7f"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
@@ -28265,23 +28351,6 @@
    "live_wire": false,
    "manual": false,
    "id": "84282a9e24f7eab2"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16RWowMWZDT2JSQTNkN3JndXZiVFlGUEl2SzZ3VjJmNmwzcHNpeVpEc0ZSSkhWcTViWkRLVF9wWEZQYi1nRXJ5ZGV1UXo4Z0NobU9weDd3SUl3bU5EZXplUldLbXAxdXdhcnpaQ2J3?oc=5",
-   "published_utc": "2026-11-27T02:18:44+00:00",
-   "title_original": "Expert: Prices, protests fuel Eurozone fiscal fears | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b592cedd34eaba7f"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51831,75 +51900,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ec7106a630ffe73f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Coatue Management Raises Stake In Meta, Reports Stake in SK Hynix - SEC Filing",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46X0NE:0-coatue-management-raises-stake-in-meta-reports-stake-in-sk-hynix-sec-filing/",
-   "published_utc": "2026-11-16T11:34:57+00:00",
-   "title_original": "Coatue Management Raises Stake In Meta, Reports Stake in SK Hynix - SEC Filing",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dec2bf875e755e66"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Negotiations resume between national and local governments, aiming to settle financial burden ratio of support funds within the year",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261116de76806",
-   "published_utc": "2026-11-16T11:34:36+00:00",
-   "title_original": "国と地方の協議再開 支援金の財政負担割合年内決着目指す 政府",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "42ed486e8e90ba2f"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Offshore yuan bond sales top US dollar debt in Hong Kong for first time",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT21MQVJPLXRhODN4R1FOanpzeEx1dm1pdFlsNDJIc1hrQzNwZzdJUjl5YkkyWXJfd0U0RF9CMjZQVGRjZXgtbmpibUpoV0F0c0FtQUR1cDZ6clAweHJ4b0QzckVBc3hIN2wxcVZ4QVFGTDFXX18tYmJabUU2cERWb0MyMFQ2VkxYd3d0aTJXaWJiSTE2NlU4UXMtQ1l4by1PNkI3OHlueU5SYk92OG1ZbVMyMERvR195UXNLN1ViZXBJMFo5SFBYMTdUSWxFaXBxcWJBYjRuOURlN0E5SUdCYQ?oc=5",
-   "published_utc": "2026-11-16T11:00:09+00:00",
-   "title_original": "Offshore yuan bond sales top US dollar debt in Hong Kong for first time",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e0827574de5371ac"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "London Stock Exchange",
-   "title_en": "REG - Hon Hai Prec.Ind.Co - Announcement on behalf of subsidiary FII",
-   "url": "https://www.tradingview.com/news/reuters.com,2026-11-16:newsml_RSP3151Da:0-reg-hon-hai-prec-ind-co-announcement-on-behalf-of-subsidiary-fii/",
-   "published_utc": "2026-11-16T10:53:59+00:00",
-   "title_original": "REG - Hon Hai Prec.Ind.Co - Announcement on behalf of subsidiary FII",
-   "region": "taiwan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5fc0f3bf73594858"
   },
   {
    "source_id": "manual_ia",

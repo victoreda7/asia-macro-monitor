@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-09T23:52:52.886526+00:00
+Última coleta: 2026-12-10T00:04:52.028507+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          918
-  🇨🇳 China          915
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  857
+  🇯🇵 Japão          919
+  🇨🇳 China          914
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  858
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's wholesale inflation accelerates, cements case for BOJ rate hike
+  - [japan] Japan PPI rises more than expected in Nov to 4-mth high
+  - [korea] U.S. base interest rate rises by 0.25%p... Interest rate gap between Korea and the US widens again to 1%p
+  - [japan] JAPAN NOV PRODUCER PRICES +0.6% M/M, 2ND STRAIGHT RISE (OCT REVISED UP TO +1.0%); MEDIAN FORECAST +0.3%
   - [japan] Nikkei May Rise as Concerns About Energy Costs Ease — Market Talk
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Corporate Goods Price Index (Nov.)
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Rubio Calls for Review of AI Chip Diversion to China
   - [korea] BMO seeks to grow EM currency trading with push in Brazil, Korea - Bloomberg News
   - [china] US STATE DEPT'S RUBIO Q&A: SHOULDN'T SURPRISE ANYONE THAT CHINA AND OTHER COUNTRIES WANT ACCESS TO MOST ADVANC
-  - [china] Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations
-  - [japan] US keeps defense spending pressure on Japan, eyeing China's rise
-  - [japan] Yen Weakens as Fed Decision Looms, Raising Intervention Risk
-  - [china] US STATE DEPT'S RUBIO Q&A: TO KNOW A LOT MORE SOON ABOUT NVIDIA CHIP LEAKAGE TO CHINA; INVESTIGATIONS UNDER WA
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-09T23:52:53+00:00",
+      "published_utc": "2026-12-10T00:04:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
