@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T02:32:45.058789+00:00
+Última coleta: 2026-12-10T02:42:51.670914+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          916
-  🇨🇳 China          909
+  🇯🇵 Japão          915
+  🇨🇳 China          906
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  869
+  🇰🇷 Coreia do Sul  873
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk
   - [japan] BOJ Faces Tougher Policy Path Amid Fed Tightening — Market Talk
+  - [korea] Due to the US interest rate hike trend... Will loan interest rates rise further in the new year?
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [korea] Malaysian ringgit rises, South Korean won slips among Asian currencies
   - [korea] S. Korea to closely monitor financial markets after Fed's 'somewhat hawkish' signal: finance minister
@@ -43,20 +45,18 @@ Total: 3000 manchetes
   - [korea] Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
+  - [japan] Curry price is 335 yen per meal, 35 yen lower than the peak due to normalization of rice prices. Approximately
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the
+  - [korea] Will the Bank of Korea follow suit with “US interest rate hike again”?
   - [japan] BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll
   - [korea] Seoul stocks open sharply higher after Fed's rate hike
   - [china] China Executive Charged by US Sold Underwear Before Nvidia Chips
   - [china] US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung
   - [korea] Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”
+  - [korea] (LEAD) Seoul stocks open sharply higher after Fed's rate hike
   - [japan] JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%
   - [japan] JAPAN NOV CGPI KEY ENERGY PRICES: CRUDE OIL/COAL PRODUCTS +20.1% VS. OCT +15.9%
   - [japan] Corporate price index rose 7.7% in November, reflecting rising prices of petroleum-related products
-  - [japan] Japan PPI rises more than expected in Nov to 4-mth high By Investing.com
-  - [japan] MNI: JAPAN NOV CORP GOODS PRICE INDEX +7.7% Y/Y; OCT +7.4%
-  - [japan] JAPAN NOV CORP GOODS PRICE INDEX +0.6% M/M; OCT +1.0%
-  - [japan] Corporate prices rose 7.7% in November Bank of Japan (Jiji Press)
-  - [taiwan] Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T02:32:45+00:00",
+      "published_utc": "2026-12-10T02:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

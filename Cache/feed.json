@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T02:32:45.058789+00:00",
- "collected_at_utc": "2026-12-10T02:32:45.058789+00:00",
+ "generated_at_utc": "2026-12-10T02:42:51.670914+00:00",
+ "collected_at_utc": "2026-12-10T02:42:51.670914+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 916,
-  "china": 909,
+  "japan": 915,
+  "china": 906,
   "taiwan": 306,
-  "korea": 869
+  "korea": 873
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 38.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-10T02:30:17+00:00"
+   "newest": "2026-12-10T02:36:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T02:00:21+00:00"
+   "newest": "2026-12-10T02:30:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T02:19:12+00:00"
+   "newest": "2026-12-10T02:36:51+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T19:01:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T02:31:29+00:00"
+   "newest": "2026-12-10T02:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T01:00:05+00:00"
+   "newest": "2026-12-10T01:02:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-10T11:00:00+09:00"
+   "newest": "2026-12-10T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T02:11:46+00:00"
+   "newest": "2026-12-10T02:24:24+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261209010582:0-boj-likely-to-keep-hawkish-guidance-to-curb-yen-slide-market-talk/",
+   "published_utc": "2026-12-10T02:40:00+00:00",
+   "title_original": "BOJ Likely to Keep Hawkish Guidance to Curb Yen Slide — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e10af086c9f4ab9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -360,6 +378,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8a6e8ba0f05e503f"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴시스",
+   "title_en": "Due to the US interest rate hike trend... Will loan interest rates rise further in the new year?",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oeGNCc2RIeDRMamZhM2hLZUJDaVNkVGVheUpzOTU2UWo2amVhY09TOE5vR3N0aUNOajhza2c3dnF5Vjd4ZU1XUXFuX0hOek9DenNhMVBGallWT1ZhZ25VMNIBeEFVX3lxTE9PZ003S0YzVExIUEZhbjJVbUxRSXFMU2Y3bHJmNzRwLTZkaWJOTmRJTTVKSjNOa0Fab1puX245UV91ZWFWQVRNYjFCN1lUM2hReDJkOThzeEJ2dTlwb0ptZzhMejlmTjBsaDVacHRuZ25RSWhOaWw3MQ?oc=5",
+   "published_utc": "2026-12-10T02:24:24+00:00",
+   "title_original": "美기준금리 인상 기조에…새해 대출금리 더 오르나",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6ea0534204f4eabf"
   },
   {
    "source_id": "gn_kr_ked",
@@ -794,6 +829,24 @@
    "id": "b6b60303b91c482d"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Curry price is 335 yen per meal, 35 yen lower than the peak due to normalization of rice prices. Approximately 80% of the decline is due to the drop in rice prices (Teikoku Databank)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PazZDSkN6Q3NQLXRLalpudFNLSF9QY3IydHRzemdOSDdabWh5VmZoQ0dZWE9nTGRoeXBGbUJhQWxOSnNRM1ExaWtWRGVsY3dtVHZsRmhZb2pMNWRMcnlpRG5rQzNORVo0Q1BKWTZ2NTREU1lTRXZjMjAyc0FUTDQ?oc=5",
+   "published_utc": "2026-12-10T01:02:02+00:00",
+   "title_original": "カレー物価、1食335円 米価正常化で ピークから35円安 下落幅の約8割がコメ価格の値下がり分（帝国データバンク）",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9f1bbdf5e8dbde08"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "더파워",
    "title_en": "The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the US's announcement of additional hikes.",
@@ -809,6 +862,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b2c07ab10ad2644c"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한경매거진",
+   "title_en": "Will the Bank of Korea follow suit with “US interest rate hike again”?",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WWG5JWV9WdjlKX1pJT3MtZlBONUcxTng4cktkQWstOHVPb0JPcWlMaDAtVzVHR2RGS3psdzBoci16bURnWjE5TERRRUpxWUxiTEdibEJMeTY3YkRua3JOYzVYRlZZWThYbi1iQg?oc=5",
+   "published_utc": "2026-12-10T00:57:00+00:00",
+   "title_original": "“美 금리 또 인상” 한은도 따라가나",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e48e0dca35c7cfa7"
   },
   {
    "source_id": "investing_econ",
@@ -899,6 +969,23 @@
    "id": "e713304f54e1b540"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVRscDNZcGNqMXpZMUVNOW5EMHd1d0JQemZRUGUwdHVicTdsUXM5MVQ0dURvRXNxMk1qUWVTa2dDbGxYMUNQeWVUTXZSbkYyMjlyUnd4RzVxWkUxTU0xYW1HLVJCZzJvci1wMDZDN3ZyN3JyTnl3czk5YWRYNG82N2F5SzY?oc=5",
+   "published_utc": "2026-12-10T00:28:33+00:00",
+   "title_original": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0ffccf0b43726403"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "JAPAN NOV CGPI IMPORT INDEX +28.0% Y/Y IN YEN TERMS FOR 12TH STRAIGHT RISE VS. OCT REVISED UP TO +26.5%",
@@ -966,6 +1053,25 @@
    "live_wire": false,
    "manual": false,
    "id": "f5891541933aeda4"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "미디어펜",
+   "title_en": "Bank of Korea says, “US monetary policy will remain tight for the time being…Inspection of financial and foreign exchange markets”",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtblN0dS1BVjNDTnQxWURxNERscnpNZDh4WEhJcTFIdWIwZGNNQlJTclZ5T3NETHN5LXhpTXRqU0lNZTZzWl8yMk5iRlNxZjY2U2NNedIBWEFVX3lxTFB0UHQwNEdJWnlhZzJDN1V3eHlCWGFkTzhLNGFWTG5xd2t1eWdqSHpRRzhTdUlVTmFaTm9NU1JQWk9FSXNDZG9WMVhPZU1VTTZpWG1iYkxUV08?oc=5",
+   "published_utc": "2026-12-10T00:15:37+00:00",
+   "title_original": "한은 \"미 통화정책 당분간 긴축 기조…금융·외환시장 점검\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0d85026d1450473e"
   },
   {
    "source_id": "tradingview_live",
@@ -3174,7 +3280,7 @@
    "id": "53e56e78be5f19b4"
   },
   {
-   "source_id": "gn_tw_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
@@ -3189,7 +3295,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d5de288b3f14db86"
+   "id": "5344b79b44ab6ab4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -13726,6 +13832,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOUNRMGtTLTBVOE9KRkFDMENBVElDTkFERUpqQjNIQUxmVDhJNzc1YjdIY09HdWhXVDIyTmJSRDZUb2ZLU3lHRHVmREJCdTZXSmc?oc=5",
+   "published_utc": "2026-12-03T12:26:27+00:00",
+   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f49557a33748bad2"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新京报",
    "title_en": "People's Bank of China: Will operate 800 billion yuan buyout reverse repurchase",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ycG9tN1B5UnQ0Zml0TXJ5NkxUSkRoUDduaEpRejk4TFJoNGJTNTd4Q3MydWNZRHh2RWFQRGhCZnVGdGd6ZzRtdENqdTlISVlXVW1kMlV6SVY0STctakQzTXNFUmM?oc=5",
@@ -13776,24 +13900,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7128df8f1c55a5e8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "南美侨报网",
-   "title_en": "The People's Bank of China will launch an 800 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVRkalk5eW90bElKOUxxcGE5VmhHdXlHV1h2bThBY2JPSUJySHhlOVM1bXliZDJBMzJuQWlOdmdqbWxaa3ZIWHlwQkNRRFZZZGoyYWRuQ2dWbjFYTUhGdXd2ZTN2TjhPVDRqVm12dWZ0aWJaa0puZ05kNzk0VEdkaVRCYlk2RWgybWtVVzVn?oc=5",
-   "published_utc": "2026-12-03T12:02:30+00:00",
-   "title_original": "中国央行将开展8000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "df734860a860bcef"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -23488,6 +23594,23 @@
    "id": "0990f20fb416f4af"
   },
   {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, interprets the China Purchasing Managers Index in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42azdpNVRWSkxzRkxSV1N6eE1UVE9LemZPWURsa2c4NGp5RU14WkVBQmhsem93QmtsM0dGajNnNEM2TTM3YXFvWk9WVEg5a1JPeGJpQUdsRExpWmpnVVpqRmhITEJUbXZfR1UyalVBY0VVM1U?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "565009a5bee7f163"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "House Foods to sell curry chain subsidiary to KKR | NHK WORLD-JAPAN News",
@@ -24973,23 +25096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "35f25848ab1f34e7"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, interprets the China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42azdpNVRWSkxzRkxSV1N6eE1UVE9LemZPWURsa2c4NGp5RU14WkVBQmhsem93QmtsM0dGajNnNEM2TTM3YXFvWk9WVEg5a1JPeGJpQUdsRExpWmpnVVpqRmhITEJUbXZfR1UyalVBY0VVM1U?oc=5",
-   "published_utc": "2026-11-30T01:30:00+00:00",
-   "title_original": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "565009a5bee7f163"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51800,113 +51906,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4442f101fa504a2a"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Difference over “financial burden”? Jeonbuk-Seoul joint hosting of the Olympics has been canceled (1) (JoongAng Ilbo Japanese version)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56YkNtazNSbnk1b3JUVU8waHdjSDhwcHc1V2tBYWNUSm1aT1IzZlcteDZ0Q3FySE1UeE1kUVdGYURUNTJkM0tFc3pmZnhVUGRVNElkcnVfVXVPWUN1b2pnS3FYR0RYVkFvUXkxWjRMSzd0ekI2ZUdfMFdtRWZOREE?oc=5",
-   "published_utc": "2026-11-17T02:03:09+00:00",
-   "title_original": "「財政負担」めぐり隔たりか…全北・ソウルの五輪共同開催が白紙に（1）（中央日報日本語版）",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "736b472939ae7ff5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "On January 17, the central bank launched a 714 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yNHJUVDBIWmxTcEQxQms1LUNoTGcxYTFzcktoZFNFTlVOb1ZYUFY4Q3owZDBRYmM5OFh3VTRmRy0xT3Izck85eFRtdGQ?oc=5",
-   "published_utc": "2026-11-17T01:46:33+00:00",
-   "title_original": "1月17日央行开展7140亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8634bd2a2f090b08"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Japan's Q3 real GDP shrinks 0.1 pct",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iUDd2QXdKclVSVk85VDEtSUp4RF90S0NvMDRZOUpEdzhOMFVCdER6REFfSDdQdFVYTW9iaERlMWZmT213cEVsVnlVZUstWkVzLWJXbGlfenU1YTBJWlhuaEpkbEFkQzRuVk5rSlhaR045d2tqUTlmbjFOcWs?oc=5",
-   "published_utc": "2026-11-17T01:37:15+00:00",
-   "title_original": "Japan's Q3 real GDP shrinks 0.1 pct",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c0c50a7e12c2176"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan policy management, comprehensive judgment and understanding of the economy and prices, including personal consumption - Minister of Economy, Finance and Finance Jouchi (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOTRqOW5DQ0pGV2FzWkpzOFotSzUtUnBtZWdRSmdWdExaRi0xMDBWbkNCNk8zR3EwU1FhcUlycGNyOHF1enpOSXlDMjZTQXFiQ2tiQjlPenZMTGRvV2J3V1FTWHViOTJsdVZjNTNReUpPU2ZxQVg4QTFKZWtuNW8?oc=5",
-   "published_utc": "2026-11-17T01:13:57+00:00",
-   "title_original": "日銀政策運営、個人消費含む経済・物価を総合判断と理解＝城内経財相（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "37572d3af279a394"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机新浪网",
-   "title_en": "The central bank raised the foreign exchange deposit reserve ratio by 2 percentage points",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdTFWZmkybW8zaGZEbWVJcnJUTGFhMzR0YTZGLWZQbWFjcnZVcW5xQThDLVV1MWFYTmpnVTV0VGVBTk5sMEFZTUlJTl90bTE4MjkzWlFEVDd3OU1Od3paaVdXZGt0MXdYV1J2RFRWczZlaWRpYmxmRkNLNnhFclZ2bjVPdTE?oc=5",
-   "published_utc": "2026-11-17T01:00:37+00:00",
-   "title_original": "央行上调外汇存款准备金率2个百分点",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d4af3ce05ad1c52c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "阿波罗新闻网",
-   "title_en": "The People's Bank of China sends a signal of concern over the sharp rise in the yuan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CQUhtQ1FhZS1KX0VrSlQ5V0t6UUpPdUROUFJ2dXp0VS1GMHdYbUlkRFhvaWtOdHJFZ19YanFKVlFVaVFEZFlDWUFRc2ZiZWFWSVRNTU1YakQ4QlhKTWc?oc=5",
-   "published_utc": "2026-11-17T00:11:45+00:00",
-   "title_original": "中共央行释放对人民币急升不安信号",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1c1b0828c482c913"
   },
   {
    "source_id": "manual_ia",
