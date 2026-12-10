@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T14:03:36.271063+00:00
+Última coleta: 2026-12-10T14:12:42.747460+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          916
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
   - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
   - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
   - [korea] Bank of Korea Q3 data shows tech GVA surged on memory prices
@@ -33,7 +34,6 @@ Total: 3000 manchetes
   - [china] China's leaders promise to maintain adequate levels of fiscal deficit and spending
   - [taiwan] TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
-  - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] China Maps Out New Routes for AI Services Exports
   - [china] Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T14:03:36+00:00",
+      "published_utc": "2026-12-10T14:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
