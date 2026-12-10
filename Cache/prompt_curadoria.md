@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T15:12:44.369112+00:00
+Última coleta: 2026-12-10T15:23:51.516362+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          914
-  🇨🇳 China          909
+  🇯🇵 Japão          913
+  🇨🇳 China          911
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  872
+  🇰🇷 Coreia do Sul  871
 
 ## O que já está no feed (não repita)
 
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
+  - [china] Trump Says US Will Extend Its Trade Truce With China
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
+  - [china] Trump says US will extend trade truce with China
   - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
   - [china] Trump Says US Will Extend China Trade Truce
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese executive charged in US Nvidia chip case says company operating normally
   - [china] China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment
   - [china] China to Strengthen Employment-First Policy
-  - [china] China Says It Plans to Maintain Yuan Exchange Rate Basically Stable
-  - [china] China Plans to Guide Financial Institutions to Increase Support for Technological Innovation, Service Consumpt
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T15:12:44+00:00",
+      "published_utc": "2026-12-10T15:23:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
