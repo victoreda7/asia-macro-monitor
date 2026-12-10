@@ -7,21 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T15:23:51.516362+00:00
+Última coleta: 2026-12-10T15:32:56.168536+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          913
-  🇨🇳 China          911
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  871
+  🇯🇵 Japão          912
+  🇨🇳 China          912
+  🇹🇼 Taiwan         306
+  🇰🇷 Coreia do Sul  870
 
 ## O que já está no feed (não repita)
 
   - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
   - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
   - [china] Trump Says US Will Extend Its Trade Truce With China
-  - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] Trump says US will extend trade truce with China
+  - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
   - [china] ‘We want to buy, yet they refuse to sell’: China defends trade surplus on 25th WTO anniversary
   - [china] Trump Says US Will Extend China Trade Truce
@@ -29,6 +29,7 @@ Total: 3000 manchetes
   - [china] Nvidia's chip prices surge in Chinese black market after new US rule: report
   - [korea] S.Korea’s auto rental sector pushes back as lawmakers seek tenfold tax hike for $1.6 bn revenue
   - [china] China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit
+  - [china] China Vows Retaliation Over US Chip, AI Curbs in Defense Bill
   - [taiwan] Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in O
   - [china] China afirma que buscará um comércio mais equilibrado, à medida que outro encontro entre Trump e Xi se aproxim
   - [korea] Bank of Korea Q3 data shows tech GVA surged on memory prices
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Huida Export Control Review Gigabyte: Not Notified as Target of Investigation | Sankei
   - [china] Chinese executive charged in US Nvidia chip case says company operating normally
   - [china] China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment
-  - [china] China to Strengthen Employment-First Policy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T15:23:51+00:00",
+      "published_utc": "2026-12-10T15:32:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

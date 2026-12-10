@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-10T15:23:51.516362+00:00",
- "collected_at_utc": "2026-12-10T15:23:51.516362+00:00",
+ "generated_at_utc": "2026-12-10T15:32:56.168536+00:00",
+ "collected_at_utc": "2026-12-10T15:32:56.168536+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 913,
-  "china": 911,
-  "taiwan": 305,
-  "korea": 871
+  "japan": 912,
+  "china": 912,
+  "taiwan": 306,
+  "korea": 870
  },
- "elapsed_s": 97.3,
+ "elapsed_s": 33.5,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -27,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T14:53:07+00:00"
+   "newest": "2026-12-10T15:23:34+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T04:02:23+00:00"
+   "newest": "2026-12-10T10:23:14+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T15:14:55+00:00"
+   "newest": "2026-12-10T15:19:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-10T08:58:11+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-10T22:29:12+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-10T23:40:23+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T15:23:01+00:00"
+   "newest": "2026-12-10T15:32:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,7 +342,10 @@
    "newest": "2026-12-10T12:18:00+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "tradingview_live",
@@ -396,6 +399,23 @@
    "id": "6561d6eda46287b5"
   },
   {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump says US will extend trade truce with China",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "published_utc": "2026-12-10T14:51:13+00:00",
+   "title_original": "Trump says US will extend trade truce with China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f5fb43bfe31895a"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com",
@@ -411,23 +431,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b87b43c82ed46f7f"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump says US will extend trade truce with China",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "published_utc": "2026-12-10T14:41:58+00:00",
-   "title_original": "Trump says US will extend trade truce with China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1f5fb43bfe31895a"
   },
   {
    "source_id": "investing_econ",
@@ -548,6 +551,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8159f7c7f6798691"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb01EQThxM3pzLWdWTkxCWUhOYTdUbmx0NTdMQVFBdW42VXoyX1dWTV9RTDhfZ3hQZGRlbVlKOWZSOE01dWYwcmp3eVEtbUFUeHFjTnVBN2ZIVkRSYTZuLUZwVER6TkRkMWU0djhMQk1yMlcxQ2tmTU1tYnRZUW9raWVVRkhIZzNCWG4zR3dSRmh1WWhjX2NmMHRnM0plOE51dlJXeF9hbTVncmQwRTZ6UQ?oc=5",
+   "published_utc": "2026-12-10T13:53:01+00:00",
+   "title_original": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f965054c09c7e6a3"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1029,6 +1049,23 @@
    "live_wire": true,
    "manual": false,
    "id": "6ebfb3b2a6e34b40"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Systex revenue reaches record highs as AI and semiconductor demand accelerates",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDNiTjluWUJxSUdSZ1l4OUF1M2dKWjVfelpaYzZKd1FtM0RsOV95Qk41T2RIbHhiNWhPOGs3ZDdrUkV2Znh3aVNPVlJ4emduNjJvb18zc2NPRjRIcHlGcGZTbnBFVjdwM2xpVFBSdWFvaGZ2Nl9FQ19VZi03NklITkQtQlRFSjNjbnY1b2Fjd0JqV1YxWEJv?oc=5",
+   "published_utc": "2026-12-10T10:23:14+00:00",
+   "title_original": "Systex revenue reaches record highs as AI and semiconductor demand accelerates",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a0af4c9091d22a34"
   },
   {
    "source_id": "tradingview_live",
@@ -5642,7 +5679,7 @@
    "id": "9c2c569ba6a8a540"
   },
   {
-   "source_id": "gn_tw_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "South Korean trade minister says US chip investment decisions should be left to firms",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
@@ -5657,7 +5694,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d5de288b3f14db86"
+   "id": "5344b79b44ab6ab4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7607,7 +7644,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
+   "source_name": "news.qq.com",
    "title_en": "The central bank’s 800 billion reverse repurchase plan will change your mortgage deposit interest",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BbWlhdUNpcU41Y0V2U29ac0VvVWNjaVVWZ2VySkUyd1hlQkdLdDBwNUVmS0FtdEx4QlVZZU1qMVhuRldLbGVCc2FHbjBFb2tlSDNXblpR?oc=5",
    "published_utc": "2026-12-08T04:12:52+00:00",
@@ -51880,40 +51917,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a19ae8994ab23779"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "더스쿠프",
-   "title_en": "The economic indicators are improving, but why are we struggling to make ends meet? The paradox of 3.9% growth rate",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kcEluOGxqaGlJYTFHVlM3VDVYSmVDWVJKYU5yOC14eTRYSGFiZFI1d0F0SE4zVDU4M0k4dnJiZGktQVFRZDczajZpaFBzX2dfaG50QVplZjl3MXNNMklIWWtIS2RnbFllNVRCc2xn?oc=5",
-   "published_utc": "2026-11-17T22:59:14+00:00",
-   "title_original": "경제지표 좋아지는데 살림살이는 왜… 성장률 3.9%의 역설",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "02e08db7d13cf06b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 8,156, Implies 139% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:99b1dd20b1a9c:0-softbank-group-corp-stock-12-month-price-target-cut-to-jpy-8-156-implies-139-upside/",
-   "published_utc": "2026-11-17T22:20:00+00:00",
-   "title_original": "SoftBank Group Corp. Stock 12‑Month Price Target Cut to JPY 8,156, Implies 139% Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dc58a280504e673f"
   },
   {
    "source_id": "manual_ia",
