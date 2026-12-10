@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T03:30:48.357128+00:00
+Última coleta: 2026-12-10T03:32:44.634815+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          917
+  🇯🇵 Japão          918
   🇨🇳 China          906
-  🇹🇼 Taiwan         304
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  873
 
 ## O que já está no feed (não repita)
@@ -54,9 +54,9 @@ Total: 3000 manchetes
   - [korea] Asian markets surge after US Fed rate hike; KOSPI leads with 2.50% jump
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] Japan’s wholesale inflation accelerates, cements case for BOJ rate hike
+  - [japan] Curry prices are 335 yen per meal, down 35 yen from the peak due to normalization of rice prices. Approximatel
   - [japan] Curry price is 335 yen per meal, 35 yen lower than the peak due to normalization of rice prices. Approximately
   - [korea] The interest rate gap between Korea and the United States is again 1%p... The Bank of Korea is burdened by the
-  - [korea] Will the Bank of Korea follow suit with “US interest rate hike again”?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T03:30:48+00:00",
+      "published_utc": "2026-12-10T03:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
