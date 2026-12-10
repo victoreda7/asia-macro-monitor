@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-10T16:33:14.660589+00:00",
- "collected_at_utc": "2026-12-10T16:33:14.660589+00:00",
+ "generated_at_utc": "2026-12-10T16:42:43.599048+00:00",
+ "collected_at_utc": "2026-12-10T16:42:43.599048+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 912,
-  "china": 913,
+  "japan": 911,
+  "china": 914,
   "taiwan": 307,
   "korea": 868
  },
- "elapsed_s": 50.7,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T16:21:53+00:00"
+   "newest": "2026-12-10T16:35:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T16:00:41+00:00"
+   "newest": "2026-12-10T16:36:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T14:54:07+00:00"
+   "newest": "2026-12-10T16:40:27+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T16:32:40+00:00"
+   "newest": "2026-12-10T16:42:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T14:59:11+00:00"
+   "newest": "2026-12-10T16:37:06+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs",
+   "url": "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs",
+   "published_utc": "2026-12-10T16:40:27+00:00",
+   "title_original": "Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "60585095ceec9c8b"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -6762,8 +6779,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6777,7 +6794,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -34135,6 +34152,24 @@
   },
   {
    "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(3rd LD) BOK raises key rate to 3.25 pct amid strong growth, inflation, revises up 2027 forecast to 4.1 pct",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJN0REM0ZDSW1VQW9tbXMxSzJHcnZFeHdyNkxQdFpLYzR1dWF4QU1CaThaN2RadnlkZXRxZkoydUlFZDFWUm9CWXdMMnBWV1drNWZWQ2xSUkR2UQ?oc=5",
+   "published_utc": "2026-11-26T08:00:00+00:00",
+   "title_original": "(3rd LD) BOK raises key rate to 3.25 pct amid strong growth, inflation, revises up 2027 forecast to 4.1 pct",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "16aefdadc8ea0282"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
    "source_name": "연합뉴스",
    "title_en": "[Video] Gangwon Boosts Agri-Food Export Cooperation",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MM1B3Y2RHaVRZWjM3YnJLbXY5Ql9TRGs3X29obks4UHN1THpuNVBBbnN1Rno1a3dFZW5keERoRUw0Uzk3RGpIOE1zck1wdWZUOUs5ZkxCODFPZWM?oc=5",
@@ -34820,24 +34855,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7448972a8c731289"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(3rd LD) BOK raises key rate to 3.25 pct amid strong growth, inflation, revises up 2027 forecast to 4.1 pct",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJN0REM0ZDSW1VQW9tbXMxSzJHcnZFeHdyNkxQdFpLYzR1dWF4QU1CaThaN2RadnlkZXRxZkoydUlFZDFWUm9CWXdMMnBWV1drNWZWQ2xSUkR2UQ?oc=5",
-   "published_utc": "2026-11-26T04:17:23+00:00",
-   "title_original": "(3rd LD) BOK raises key rate to 3.25 pct amid strong growth, inflation, revises up 2027 forecast to 4.1 pct",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "16aefdadc8ea0282"
   },
   {
    "source_id": "investing_econ",
@@ -51898,23 +51915,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3e83fe77db4fd913"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Trade Statistics (October 2026[Provisional])",
-   "url": "https://www.mof.go.jp/outside_link/20261117114920.html",
-   "published_utc": "2026-11-17T23:50:00+00:00",
-   "title_original": "Trade Statistics (October 2026[Provisional])",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9d00ebecfd5d487"
   },
   {
    "source_id": "manual_ia",
