@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-10T15:32:56.168536+00:00
+Última coleta: 2026-12-10T15:42:42.830816+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          912
-  🇨🇳 China          912
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  870
+  🇯🇵 Japão          911
+  🇨🇳 China          913
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  869
 
 ## O que já está no feed (não repita)
 
@@ -37,6 +37,7 @@ Total: 3000 manchetes
   - [china] Brazil raises 4.5 billion yuan in debut bond issuance in China
   - [korea] 7-Eleven Korea’s exports more than quintuple on K-food boom
   - [japan] As the end of the session approaches, will the food consumption tax reduction bill be voted on or will the ses
+  - [china] Trade surplus momentum: why China’s yuan has further to run in 2027
   - [china] China commits to more balanced trade before meeting between Trump and Xi
   - [taiwan] Why TSMC shares could fall 20% even with strong revenue growth
   - [china] China says domestic demand, employment are top 2027 priorities
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] GIGABYTE clarifies that it has not been notified by Huida that it is subject to export control review | Sankei
   - [taiwan] Huida Export Control Review Gigabyte: Not Notified as Target of Investigation | Sankei
   - [china] Chinese executive charged in US Nvidia chip case says company operating normally
-  - [china] China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-10T15:32:56+00:00",
+      "published_utc": "2026-12-10T15:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

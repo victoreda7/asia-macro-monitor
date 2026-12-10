@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-10T15:32:56.168536+00:00",
- "collected_at_utc": "2026-12-10T15:32:56.168536+00:00",
+ "generated_at_utc": "2026-12-10T15:42:42.830816+00:00",
+ "collected_at_utc": "2026-12-10T15:42:42.830816+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 912,
-  "china": 912,
-  "taiwan": 306,
-  "korea": 870
+  "japan": 911,
+  "china": 913,
+  "taiwan": 307,
+  "korea": 869
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 28.7,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -59,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T10:23:14+00:00"
+   "newest": "2026-12-10T04:02:23+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -67,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T09:50:34+00:00"
+   "newest": "2026-12-10T11:00:07+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-10T15:19:01+00:00"
+   "newest": "2026-12-10T15:34:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-10T15:12:19+00:00"
+   "newest": "2026-12-10T15:30:41+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-10T08:58:11+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-10T22:29:12+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-10T23:40:23+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-10T15:32:17+00:00"
+   "newest": "2026-12-10T15:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,10 +342,7 @@
    "newest": "2026-12-10T12:18:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -689,6 +686,24 @@
    "live_wire": false,
    "manual": false,
    "id": "105a5502760a5819"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Trade surplus momentum: why China’s yuan has further to run in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONU53ZnQ3Q3kxeFdYS0Y3ZHpCYmotVW8xZllJS09MTF9tWURoeTRrRklRSXpLNHpRS3NoOHVxdUtvWk9MbHF3TVhoYlZQZkY1b1dJV0hnS2RfM2R5aDVyclhEQTRZelhjUFplWTJlbzhxZUMxd0U0MDN3Vkt4VW45anM1NTdMUlVzTDZFZkhmYUdraEdxSmdERXg4dXVnS2tGd09rWkpDTDU2MjQzMmZxZ09xWG5TcnYzU0tmS3lLVS1UeTlVUDY3aWRTcW1rN0Q5OFU1OVNiMNIB1wFBVV95cUxPQUlOcHJCT2NQTXZndk8zQzhIWksxaGJTZlpKZmVHRExDaTBJTVpqNW9raThyTDhycWJuYVdmYVZ3YmpJOUhzYklGcTY4aGtCdnpXUlVUczg5Vk92RXJ5Y2ZTMDAxQXRfcVEwSmJxaF9BNFFPaFR0LUtfWWJSUnlfcms0SlZaTGFSU3ZhNFBHUzNxUlRJSG1TOVFtTURIOUI3b3R6T08wRGt6WjktNXVBZ3pEWnNzbmU3SVZ3dEtKSnRuZUJvWHIzN0VFOFhLWEZGVVVEa3ptYw?oc=5",
+   "published_utc": "2026-12-10T13:00:07+00:00",
+   "title_original": "Trade surplus momentum: why China’s yuan has further to run in 2027",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9635dd26eb784e4a"
   },
   {
    "source_id": "tradingview_live",
@@ -3035,6 +3050,25 @@
    "id": "1e83963f1ac5fee2"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "MBC 뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
+   "published_utc": "2026-12-10T00:30:21+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e713304f54e1b540"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -3121,25 +3155,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
-   "published_utc": "2026-12-10T00:07:11+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4003,6 +4018,23 @@
    "live_wire": true,
    "manual": false,
    "id": "aaf7567aff729472"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "More charges announced in illegal Nvidia chip shipping case",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNXR5d2VHUWJoTjNIQXBLcUZGY0dpSzgtTkNDUmJnODFrRjRHODZ4a0tJUVpCejRocHhaR2laczBNYTZkdTlXcWhnRlFLSlZ0V1ExMTZjQUhlbFBMQVBzUWdDdXNYdGxXR0QtaWwwWVhhMWFQRnc?oc=5",
+   "published_utc": "2026-12-09T16:00:00+00:00",
+   "title_original": "More charges announced in illegal Nvidia chip shipping case",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "55d7ea2918fa0dab"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -6712,8 +6744,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -6727,7 +6759,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8767,6 +8799,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a57b45c98653bb64"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Foreigners Sell 1.49 Trillion Won of Samsung, SK Hynix Stock in Two Days",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kYzk2eldTcWFCWWkwbVRIbWlhNzBHRlNLVzVjWnUwSmI4a2FSMzV1aUl1ekd6clRXZEliN25sOWpOVDNPQnVLdWpHYktHWVU?oc=5",
+   "published_utc": "2026-12-07T23:40:43+00:00",
+   "title_original": "Foreigners Sell 1.49 Trillion Won of Samsung, SK Hynix Stock in Two Days",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6aa0ea037ad6bd3a"
   },
   {
    "source_id": "tradingview_live",
@@ -51865,58 +51914,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d314234f71516441"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KB Think",
-   "title_en": "Will interest rates be raised further despite the strong won? After stabilizing the exchange rate, the Bank of Korea’s choice is",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hQWNRbUJmZW5sSndpdGtJZWJfMGlfbGpJbm9EaWdRWmFkdGZWcHJrS1c4NHd3SHR2TmNpNzkwMmVncWd6XzNlQW1MYndNYzBNMDY5UHBCYmlxckx1OTZtUVllc0NUVXVfNzF1TDB6SjhCdw?oc=5",
-   "published_utc": "2026-11-17T23:34:04+00:00",
-   "title_original": "원화 강세에도 금리 더 올리나…환율 안정 이후 한은 선택은",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5190d24504caa464"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Government bonds for individuals Adjusted by forgoing tax benefits",
-   "url": "https://news.yahoo.co.jp/pickup/6602987?source=rss",
-   "published_utc": "2026-11-17T23:15:14+00:00",
-   "title_original": "個人向け国債 税優遇見送りで調整",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ae9da0f4acd03976"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Samsung chip testing supplier Micronics Japan poised to ramp up capacity",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/samsung-chip-testing-supplier-micronics-japan-poised-to-ramp-up-capacity",
-   "published_utc": "2026-11-17T23:02:40.441549+00:00",
-   "title_original": "Samsung chip testing supplier Micronics Japan poised to ramp up capacity",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a19ae8994ab23779"
   },
   {
    "source_id": "manual_ia",
