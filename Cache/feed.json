@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T03:12:45.157943+00:00",
- "collected_at_utc": "2026-12-11T03:12:45.157943+00:00",
+ "generated_at_utc": "2026-12-11T03:22:42.631438+00:00",
+ "collected_at_utc": "2026-12-11T03:22:42.631438+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 911,
+  "japan": 912,
   "china": 914,
-  "taiwan": 310,
-  "korea": 865
+  "taiwan": 311,
+  "korea": 863
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T02:21:00+00:00"
+   "newest": "2026-12-11T03:10:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T03:05:45+00:00"
+   "newest": "2026-12-11T03:18:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T02:48:18+00:00"
+   "newest": "2026-12-11T02:54:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:38:22+00:00"
+   "newest": "2026-12-11T02:43:15+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T02:34:38+00:00"
+   "newest": "2026-12-11T02:59:28+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:31:42+00:00"
+   "newest": "2026-12-11T02:00:56+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:31:42+00:00"
+   "newest": "2026-12-11T02:00:56+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T03:00:45+00:00"
+   "newest": "2026-12-11T03:17:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T02:30:00+00:00"
+   "newest": "2026-12-11T03:12:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210011589:0-boj-likely-to-raise-rate-next-week-with-more-hikes-in-march-june-market-talk/",
+   "published_utc": "2026-12-11T03:17:00+00:00",
+   "title_original": "BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e4cd69d95964fd12"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan likely to raise policy interest rate to around 1.5% at next week's monetary policy meeting (NTV NEWS NNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WcU9WUVY0RDdKZ184eFoxbXN4c1FkUld6eFV4VTV4bk1MdTBlRGIteHJiTUZ5SFBITFNhbGRVWHBGc2V0YzNNb2NyU3JZNW9ieHlNVDBBcDNwRVhGVk55RzVTLWNCT3RqZ3ZlcXdqenJCSmtMZGhUUnNLZVVtXzg?oc=5",
+   "published_utc": "2026-12-11T03:12:00+00:00",
+   "title_original": "日銀、政策金利1.5％程度に引き上げの公算 来週の金融政策決定会合で（日テレNEWS NNN）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0c8507db3799a750"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1127,7 +1162,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdm40S1JRVXJDa0dITjJFWGxGdXZKd2dNY1N5ZEVCOWNEX1doZzRMbUhKcmhVaHFoeTdaTWZ6cllzc3BGU1Uxbm1xU004a180amRuNXp4MlRJSy04bnEyRENfQW9QbWVHQUhWdXh3T2w5VEdqOGl0blJ3a0tfTXIyXzNneGdKeUs4Z0hScE96a3N4RnFkOS1fNnVLeS1ZYy15MlhXRDFNZ01sdERzTkhJMzRfVQ?oc=5",
    "published_utc": "2026-12-10T22:26:56+00:00",
@@ -1627,6 +1662,23 @@
    "live_wire": true,
    "manual": false,
    "id": "db2c1a00d6eec205"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "TSMC to keep core operations in Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR2YzREZaX3VkWWRCc0hJRXFmOU9oUlIwNk5SMXZaQzNYbkZPYjdTSXhfN1NIeGV5clVJRk5sTHZMajRoNjdwLXZUUVN3SnlGbW5mQmNkcEpXT2UtLVRSUU0yQVpkT2lHNFM4VDloeFVnU2doNFE?oc=5",
+   "published_utc": "2026-12-10T16:00:00+00:00",
+   "title_original": "TSMC to keep core operations in Taiwan",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c7e0077d150c12b8"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51855,58 +51907,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93daa25de044176c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Swiss Franc Expected to Weaken Against Yen on Policy Divergence — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261118001571:0-swiss-franc-expected-to-weaken-against-yen-on-policy-divergence-market-talk/",
-   "published_utc": "2026-11-18T09:04:00+00:00",
-   "title_original": "Swiss Franc Expected to Weaken Against Yen on Policy Divergence — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "21a01a9252e5ea88"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "글로벌이코노믹",
-   "title_en": "[Principal and interest bomb] ‘Base interest rate hike trend’ Interest rates on variable mortgage loans have risen further... Borrowers ‘screaming’",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUtPZ3loWUg0dGR1WVh0RFdBOTBkMnBLTFEtaEFuMmhDWFdtVnVqajEwTGFnWEN2UkxCT01DQXNjM2NoT1RkSGZEaFluQmdsdzhtZTE2UjhteGlyVXUwNkl6dGVpQ2NsanVQaEtObl90Uk1XbVB2eEI2cHVjblZlWWFoZk4?oc=5",
-   "published_utc": "2026-11-18T09:00:00+00:00",
-   "title_original": "[원리금 폭탄] ‘기준금리 인상 기조’ 변동형 주담대 금리 더 높아졌다... 차주들 ‘비명’",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "016e88707a061b75"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "More than half of the listed companies in Korea recorded a net profit deficit in the third quarter o..",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JVDAwenItT0dwekhJYnJ0al9PaHRiQzNWNUtjaGZSbU9UNjhmZ3ZYbjA3WHp4MWNwRFlwR2Y1aWF3RzczTXZocm05MTEwem8?oc=5",
-   "published_utc": "2026-11-18T08:43:45+00:00",
-   "title_original": "More than half of the listed companies in Korea recorded a net profit deficit in the third quarter o..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2bef396ac28cc749"
   },
   {
    "source_id": "manual_ia",
