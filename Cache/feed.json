@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-11T14:03:05.724994+00:00",
- "collected_at_utc": "2026-12-11T14:03:05.724994+00:00",
+ "generated_at_utc": "2026-12-11T14:13:25.183942+00:00",
+ "collected_at_utc": "2026-12-11T14:13:25.183942+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 923,
+  "japan": 925,
   "china": 909,
-  "taiwan": 307,
-  "korea": 861
+  "taiwan": 306,
+  "korea": 860
  },
- "elapsed_s": 43.5,
+ "elapsed_s": 29.3,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T12:02:39+00:00"
+   "newest": "2026-12-11T08:43:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -67,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:02:21+00:00"
+   "newest": "2026-12-11T06:00:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T13:58:01+00:00"
+   "newest": "2026-12-11T14:07:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -177,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 22,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-11T13:11:54+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-11T23:02:32+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-11T23:02:32+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-11T12:46:27+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T14:02:34+00:00"
+   "newest": "2026-12-11T14:12:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T06:34:00+00:00"
+   "newest": "2026-12-11T09:34:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -342,11 +342,43 @@
    "newest": "2026-12-10T23:53:19+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261211003668:0-japanese-forex-intervention-less-likely-for-now-commerzbank-says-market-talk/",
+   "published_utc": "2026-12-11T14:07:00+00:00",
+   "title_original": "Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "66b5bdbce5ce350d"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
+   "published_utc": "2026-12-11T14:02:32+00:00",
+   "title_original": "参院特別委 食料品の消費税減税関連法案 否決 法案の行方は",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce28a3192afe003e"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -661,8 +693,8 @@
    "id": "e5e5fa093d013bdf"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-11T11:25:16+00:00",
@@ -676,7 +708,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "58fde6170de5fd6d"
+   "id": "92817fa2ee1e93ee"
   },
   {
    "source_id": "tradingview_live",
@@ -1525,23 +1557,6 @@
    "id": "a328d08f0f6af0a0"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year",
-   "url": "https://www.tradingview.com/news/prnewswire:3157ab337a1a5:0-sands-china-hosts-hygiene-kit-build-for-13th-consecutive-year/",
-   "published_utc": "2026-12-11T04:08:00+00:00",
-   "title_original": "Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "516916dda9077d32"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com",
@@ -1735,7 +1750,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
+   "source_name": "凤凰网",
    "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond?",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2Ny1sSGdwdEViU09relVhbTdzSGdyV2NsTnVrQzk1QnJ5WjQwdE9UU2Jac2hwbl8wb3hxZTBwVlZ3dmxoOXZCbElpSUtlc3NN?oc=5",
    "published_utc": "2026-12-11T03:07:04+00:00",
@@ -3070,8 +3085,26 @@
    "id": "02873ee429099509"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "手机网易网",
+   "title_en": "Experts interpret the Central Economic Work Conference: The timing of RRR cuts and interest rate cuts remains to be seen. The issuance scale of new policy financial instruments in 2027 is expected to reach 1 trillion",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11MnQxNU50WWJMUHUyR2JGR25iTjQ3V29BTFFMbEttcWpvNGpwQU13bFFFN1g2RjhTYlBoRzA4V1RnSHpuWUo4cC1FQmFCNkl0MldSbGpNeXc1bm9YTXNvcFBR?oc=5",
+   "published_utc": "2026-12-10T13:57:12+00:00",
+   "title_original": "专家解读中央经济工作会议：降准降息时点仍待观察 2027年新型政策性金融工具发行规模预计达1万亿",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bd929c3f03a74c20"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb01EQThxM3pzLWdWTkxCWUhOYTdUbmx0NTdMQVFBdW42VXoyX1dWTV9RTDhfZ3hQZGRlbVlKOWZSOE01dWYwcmp3eVEtbUFUeHFjTnVBN2ZIVkRSYTZuLUZwVER6TkRkMWU0djhMQk1yMlcxQ2tmTU1tYnRZUW9raWVVRkhIZzNCWG4zR3dSRmh1WWhjX2NmMHRnM0plOE51dlJXeF9hbTVncmQwRTZ6UQ?oc=5",
    "published_utc": "2026-12-10T13:53:01+00:00",
@@ -25490,23 +25523,6 @@
    "id": "8d2805f9d3de543b"
   },
   {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlF2dFFrLXVPRDdNRFNzZ21uVGlUMHdoN21YRGloeTR4MGVkZzVXWXZtUmUxRGxRdkd0M3UxTkEwcEVrRks4cU1ZMFRlNUpzMjhCeXN0WU9LV2tlNEdJNk03NzVRWnVaTW5HSnhmV0RTdkJDZzlJdzVYeklxTEdUZDlGdTdCWjRrVFdOYnFESDI3aks5WGVzLVdJRl9ob20xaWlCU2NnYkJGd2dXMDkxVzNzSS1VMlk1aWx4U2lzUnlCRndVVWlOTmE0X1A?oc=5",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "428c81b54a96e020"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth rate next year will be 6.48%",
@@ -27200,6 +27216,23 @@
    "id": "8fa4d27e206c46e7"
   },
   {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlF2dFFrLXVPRDdNRFNzZ21uVGlUMHdoN21YRGloeTR4MGVkZzVXWXZtUmUxRGxRdkd0M3UxTkEwcEVrRks4cU1ZMFRlNUpzMjhCeXN0WU9LV2tlNEdJNk03NzVRWnVaTW5HSnhmV0RTdkJDZzlJdzVYeklxTEdUZDlGdTdCWjRrVFdOYnFESDI3aks5WGVzLVdJRl9ob20xaWlCU2NnYkJGd2dXMDkxVzNzSS1VMlk1aWx4U2lzUnlCRndVVWlOTmE0X1A?oc=5",
+   "published_utc": "2026-11-30T21:29:00+00:00",
+   "title_original": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "428c81b54a96e020"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at a critical moment to rebuild its independence...Direct interview with Chairman Shigeru Kane, a native of Japan | Business | Toyo Keizai Online",
@@ -28666,6 +28699,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8d19361c8c22e47c"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUMEZJQlBZR1hJLWVpQXIydzRqOU1pa1IyeGp0eG5zYldVLVVFVXlCZTlGMEY0bVZ0OHVGQmlNeFFjRGNOVGNVTGpKMTBXZTVYVnBheFZrMjdVTjAtMU95aXhqbw?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5662c84c72d763b2"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -30864,23 +30914,6 @@
    "live_wire": false,
    "manual": false,
    "id": "659e0ed317357ee7"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUMEZJQlBZR1hJLWVpQXIydzRqOU1pa1IyeGp0eG5zYldVLVVFVXlCZTlGMEY0bVZ0OHVGQmlNeFFjRGNOVGNVTGpKMTBXZTVYVnBheFZrMjdVTjAtMU95aXhqbw?oc=5",
-   "published_utc": "2026-11-29T18:38:00+00:00",
-   "title_original": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5662c84c72d763b2"
   },
   {
    "source_id": "nikkei_asia",
@@ -51879,40 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2c5fa6f99ad2af68"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "독립신문",
-   "title_en": "[Reporter Ki's Money Story⑪] Why is the loan interest rate rising even though the base interest rate remains the same?",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pcnliWUtZWDhySWdnU051V0tTcHhBdjVLeE0wUWNxanlZdFM3OEN2NWV3UjF0ZkZsbjhNbUlHT0haYndDSVBwUkVTUmF3OEtfU3ZoRjRka3FYbXBwT2E4NmRkYkYtUng5TWc0?oc=5",
-   "published_utc": "2026-11-19T02:48:40+00:00",
-   "title_original": "[기 기자의 돈 이야기⑪] 기준금리는 그대로인데 대출이자는 왜 오를까?",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "79f979c8538d4df8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Lam Research's Taiwan R&D expansion targets faster chip development with TSMC",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVU5XbVpnamVIN05jaXY5cDhhQ21xSlhDMG14aEhNaDVQelNfZElDSnllbV9jUXM1dlRVUW9PVTZhUnBXWUlIbE81WGVzMXQtbUNqX0NLRl9NNjRTZWpUckNfZ0ZqMXkyZEwzTU05ckZKTUlqYzkxc2dwRjM2SXZYeUU1OEd1bjRuWUx5SDlRVEl6bEtWQU9kWm0tUFhwQQ?oc=5",
-   "published_utc": "2026-11-19T02:39:31+00:00",
-   "title_original": "Lam Research's Taiwan R&D expansion targets faster chip development with TSMC",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5ddf1c92ffbbe535"
   },
   {
    "source_id": "manual_ia",

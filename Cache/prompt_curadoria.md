@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T14:03:05.724994+00:00
+Última coleta: 2026-12-11T14:13:25.183942+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
+  🇯🇵 Japão          925
   🇨🇳 China          909
-  🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  861
+  🇹🇼 Taiwan         306
+  🇰🇷 Coreia do Sul  860
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk
+  - [japan] House of Councilors special committee rejects bill related to consumption tax reduction for food products What
   - [japan] Japan ramps 5-year defense budget to $413bn under duel US, China pressure
   - [japan] Concord Biotech Reports Completion Of Japan Regulatory Inspection At Unit-I API Manufacturing Facility In Dhol
   - [japan] Japan's Takaichi announces $413bn defense budget for next five years
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Proposals calling for a review of guidelines for "secret childbirth" and financial support for medical institu
   - [japan] Benchmark JGB yield sinks to 7-month low as equity selloff boosts haven demand
   - [china] China blue-chips register weekly loss as AI jitters hit tech
-  - [japan] [Topical topic on Yahoo! Comments] "Aggressive fiscal policy is a contributing factor to pressure on the yen's
-  - [china] Sharp decline in China's oil consumption cements last year as demand peak, think tank says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T14:03:05+00:00",
+      "published_utc": "2026-12-11T14:13:25+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
