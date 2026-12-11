@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T06:52:55.873087+00:00
+Última coleta: 2026-12-11T07:03:10.358393+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          909
+  🇨🇳 China          908
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  862
+  🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK-KCCI seminar
+  - [japan] Dollar Likely Capped Against Yen on Haven Flows, Intervention Risk — Market Talk
+  - [japan] Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk
   - [japan] Corporate Price Outlooks Key Focus in BOJ Tankan — Market Talk
   - [japan] BOJ Tankan Expected to Back Rate-Hike Case — Market Talk
   - [china] Ohashi Technica Inc - Notice Concerning Liquidation Of Consolidated Subsidiary In China
@@ -34,7 +37,6 @@ Total: 3000 manchetes
   - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
   - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com
   - [japan] JGB Yields Drop, Though Early 2027 Uptrend Expected — Market Talk
-  - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low
   - [japan] BOJ's Premature Rate Increases Could Derail Japan Investment Cycle — Market Talk
   - [japan] Japan core inflation seen above BOJ price target for third month: Reuters poll
   - [japan] Regional companies will continue to raise wages ``at the same level as this year'' in FY2027 - Bank of Japan s
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix to build memory chip packaging plant in Malaysia
   - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
   - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
-  - [korea] Samsung, SK hynix to amass $272bn in surplus funds: BOK
-  - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T06:52:56+00:00",
+      "published_utc": "2026-12-11T07:03:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
