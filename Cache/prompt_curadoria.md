@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T02:32:45.534567+00:00
+Última coleta: 2026-12-11T02:42:44.089858+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          910
-  🇨🇳 China          914
+  🇨🇳 China          913
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  865
+  🇰🇷 Coreia do Sul  866
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix to build memory chip packaging plant in Malaysia
+  - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
+  - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
   - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
   - [china] Brazil raises $674 million in debut yuan bond issuance in China
   - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
   - [japan] Yen Hovers Above 161 as Katayama Reiterates FX Stance — Market Talk
+  - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
   - [china] Soybeans set for weekly gain on strong exports, China trade optimism
   - [japan] Takaichi’s fiscal alchemy gets new reality check
   - [japan] Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk
-  - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
   - [taiwan] TSMC Falls 6.0%; Foxconn Technology Drops 2.6%
   - [korea] Newcomer Enki White Hat Ranks Third in Trading Value Behind Samsung Electronics, SK hynix
   - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Nikkei May Fall After U.S. Inflation Raises Prospects of Fed Tightening — Market Talk
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] Trump Says US Will Extend Its Trade Truce With China
-  - [japan] Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention
-  - [japan] Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 an
-  - [china] China’s Strategy in the Race for AI Chip Supremacy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T02:32:45+00:00",
+      "published_utc": "2026-12-11T02:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
