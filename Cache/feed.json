@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T04:32:47.758305+00:00",
- "collected_at_utc": "2026-12-11T04:32:47.758305+00:00",
+ "generated_at_utc": "2026-12-11T04:42:43.124752+00:00",
+ "collected_at_utc": "2026-12-11T04:42:43.124752+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 920,
-  "china": 912,
-  "taiwan": 309,
+  "china": 911,
+  "taiwan": 310,
   "korea": 859
  },
- "elapsed_s": 28.2,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T04:20:01+00:00"
+   "newest": "2026-12-11T04:36:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-11T01:42:13+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T02:00:56+00:00"
+   "newest": "2026-12-11T03:18:58+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T02:00:56+00:00"
+   "newest": "2026-12-11T03:18:58+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:02:28+00:00"
+   "newest": "2026-12-11T04:30:04+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "TSMC housewives turn entrepreneurs in Arizona makeover",
+   "url": "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover",
+   "published_utc": "2026-12-11T04:42:42.067841+00:00",
+   "title_original": "TSMC housewives turn entrepreneurs in Arizona makeover",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "62345f1854192d1b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -8339,8 +8356,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -8354,7 +8371,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51890,23 +51907,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b499d165af5becfa"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia Makes Major China Decision After $2.4 Billion in AI Chip Sales",
-   "url": "https://www.tradingview.com/news/gurufocus:e8b7a36df094b:0-nvidia-makes-major-china-decision-after-2-4-billion-in-ai-chip-sales/",
-   "published_utc": "2026-11-18T11:14:07+00:00",
-   "title_original": "Nvidia Makes Major China Decision After $2.4 Billion in AI Chip Sales",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "280b720e0333ee54"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T04:32:47.758305+00:00
+Última coleta: 2026-12-11T04:42:43.124752+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          912
-  🇹🇼 Taiwan         309
+  🇨🇳 China          911
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  859
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC housewives turn entrepreneurs in Arizona makeover
   - [china] Yuan dips to three-week low as dollar strength, weak fixing weigh
   - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
   - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] On December 11, the central bank launched a 256 billion yuan overnight reverse repurchase operation.
   - [china] The central bank launched a 256 billion yuan overnight reverse repurchase operation today
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053
-  - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T04:32:47+00:00",
+      "published_utc": "2026-12-11T04:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
