@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T08:03:56.621594+00:00",
- "collected_at_utc": "2026-12-11T08:03:56.621594+00:00",
+ "generated_at_utc": "2026-12-11T08:12:44.374589+00:00",
+ "collected_at_utc": "2026-12-11T08:12:44.374589+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 921,
+  "japan": 922,
   "china": 906,
   "taiwan": 308,
-  "korea": 865
+  "korea": 864
  },
- "elapsed_s": 96.8,
+ "elapsed_s": 29.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T07:10:14+00:00"
+   "newest": "2026-12-11T07:35:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T04:06:00+00:00"
+   "newest": "2026-12-11T03:32:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T05:12:59+00:00"
+   "newest": "2026-12-11T05:00:12+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T08:00:35+00:00"
+   "newest": "2026-12-11T08:06:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T07:04:27+00:00"
+   "newest": "2026-12-11T08:05:12+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T07:05:11+00:00"
+   "newest": "2026-12-11T08:05:12+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T08:02:25+00:00"
+   "newest": "2026-12-11T08:12:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T06:34:00+00:00"
+   "newest": "2026-12-11T03:34:23+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:16:30+00:00"
+   "newest": "2026-12-11T03:28:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-11T12:00:00+09:00"
+   "newest": "2026-12-11T17:01:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Where will the Takaichi administration head? Blind spots and fiscal risks of the huge ruling party, Ushio Shioda, Kensuke Karube, and Izuru Makihara read Japanese politics in 2027 | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967206?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-11T08:01:00+00:00",
+   "title_original": "高市政権はどこに向かうか 巨大与党の死角と財政リスク､塩田潮･軽部謙介･牧原出が2027年の日本政治を読む | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d7aa2dd5f5a13f7c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -394,6 +411,23 @@
    "live_wire": true,
    "manual": false,
    "id": "96124271a6cb7b18"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUctLTdZYkhEbjF1X2pMaWJBQUJSOW5na3h6Q2kwOTF6eXNLX1NHUnBob1VsRmM4UzFjT01xcmh4MFZCbmxxbWQ3c1l5dG9uV1c4SGh3N2I3NERvcGhHakdlXzRhV3hIX1c1MnNOTzlZbEQwU1pQeEhWSjh0XzlYVzdvbXdHTHotZ3BNS3hpSTJneDdac2N0Q1ZBczFnOEswekVSa2s4UWlGakxERHZCTGVMMnlRQQ?oc=5",
+   "published_utc": "2026-12-11T07:35:00+00:00",
+   "title_original": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a94e422d743bf3d"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -689,23 +723,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b9a3080d81640658"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUctLTdZYkhEbjF1X2pMaWJBQUJSOW5na3h6Q2kwOTF6eXNLX1NHUnBob1VsRmM4UzFjT01xcmh4MFZCbmxxbWQ3c1l5dG9uV1c4SGh3N2I3NERvcGhHakdlXzRhV3hIX1c1MnNOTzlZbEQwU1pQeEhWSjh0XzlYVzdvbXdHTHotZ3BNS3hpSTJneDdac2N0Q1ZBczFnOEswekVSa2s4UWlGakxERHZCTGVMMnlRQQ?oc=5",
-   "published_utc": "2026-12-11T05:04:00+00:00",
-   "title_original": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1a94e422d743bf3d"
   },
   {
    "source_id": "tradingview_live",
@@ -4954,25 +4971,6 @@
    "id": "1e83963f1ac5fee2"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
-   "published_utc": "2026-12-10T00:30:21+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e713304f54e1b540"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -5059,6 +5057,25 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
+   "published_utc": "2026-12-10T00:07:11+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -8736,8 +8753,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -8751,7 +8768,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51891,23 +51908,6 @@
    "live_wire": true,
    "manual": false,
    "id": "981a10eac51ed133"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "S.Korean pension funds dump SK Hynix, rotate into Samsung and defensive plays",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpSWdId2tvZkd3UXJIWVluTGstYzA4dnlqM3dYcVBfSVBPQXdONFB1MTJqVGZ1WXRieEhhc3JidkRLSnBxYjhNOUlCMTRUS2Zhd0JzaTdpaUF0enI3alhlUHBTVjBESnBZY0dWTi1MSGVxZw?oc=5",
-   "published_utc": "2026-11-18T19:00:39+00:00",
-   "title_original": "S.Korean pension funds dump SK Hynix, rotate into Samsung and defensive plays",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "43883e0c284e1c4d"
   },
   {
    "source_id": "manual_ia",
