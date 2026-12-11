@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T13:42:43.757303+00:00",
- "collected_at_utc": "2026-12-11T13:42:43.757303+00:00",
+ "generated_at_utc": "2026-12-11T13:53:29.038037+00:00",
+ "collected_at_utc": "2026-12-11T13:53:29.038037+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
-  "china": 910,
+  "japan": 923,
+  "china": 909,
   "taiwan": 307,
   "korea": 861
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 74.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T13:33:58+00:00"
+   "newest": "2026-12-11T13:52:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
    "newest": "2026-12-11T12:46:27+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T11:32:11+00:00"
+   "newest": "2026-12-11T12:14:17+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T11:53:46+00:00"
+   "newest": "2026-12-11T12:14:17+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T13:42:18+00:00"
+   "newest": "2026-12-11T13:52:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan ramps 5-year defense budget to $413bn under duel US, China pressure",
+   "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-duel-us-china-pressure",
+   "published_utc": "2026-12-11T13:53:28.033264+00:00",
+   "title_original": "Japan ramps 5-year defense budget to $413bn under duel US, China pressure",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5544ab43853eb1c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -51893,24 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5ddf1c92ffbbe535"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "The central bank launches 767.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zc1JvdlRzMkJmbFZNcnpaRkt5QXJWY0lxOHBqdFh0MFdZNDhSdFdpWnZKakQ3WEllZUttb081SjN0SnU4T1UtYmU4dDBOdk1pckpaa0pn?oc=5",
-   "published_utc": "2026-11-19T02:31:38+00:00",
-   "title_original": "央行开展7675亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d18f1367e96a867d"
   },
   {
    "source_id": "manual_ia",
