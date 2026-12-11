@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T18:52:43.131254+00:00
+Última coleta: 2026-12-11T19:04:59.127640+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
+  🇯🇵 Japão          924
   🇨🇳 China          915
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  854
+  🇰🇷 Coreia do Sul  853
 
 ## O que já está no feed (não repita)
 
@@ -41,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Japan's Takaichi announces $413bn defense budget for next five years
   - [japan] Japan sets ¥66.3 trillion defense budget over five years
   - [japan] Japan PM commits 66 trillion yen to defense over 5 years
+  - [japan] BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi
   - [china] Next week, 256 billion yuan of reverse repos will mature in the central bank’s open market
   - [taiwan] Taiwan Semiconductor's November sales show AI spending continues, Wedbush says
   - [japan] BOJ likely to raise key rate next week
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to ma
   - [china] The Party Leadership Group of the National Bureau of Statistics conveyed and studied the spirit of the Central
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interes
-  - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T18:52:43+00:00",
+      "published_utc": "2026-12-11T19:04:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
