@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T23:02:56.059854+00:00
+Última coleta: 2026-12-11T23:12:43.625170+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
+  🇯🇵 Japão          927
   🇨🇳 China          914
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  852
+  🇰🇷 Coreia do Sul  851
 
 ## O que já está no feed (não repita)
 
+  - [japan] [October retail prices] The cost of replacing tatami mats in the wards of Tokyo is 10,143 yen per tatami mat, 
   - [japan] Japan's social support for foreigners lags as rules tighten
   - [china] Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy
   - [china] China clears Minerva, MBRF meat plants for exports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Semiconductor's November sales show AI spending continues, Wedbush says
   - [japan] BOJ likely to raise key rate next week
   - [japan] Yomiuri: Japan Govt Eyes Defense Budget of Around 65 Trillion Yen Over 5 Fiscal Years
-  - [china] The RRR cut and interest rate cut are coming, and the central bank also emphasized the stability of employment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T23:02:56+00:00",
+      "published_utc": "2026-12-11T23:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

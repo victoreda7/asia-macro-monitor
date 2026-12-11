@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-12-11T23:02:56.059854+00:00",
- "collected_at_utc": "2026-12-11T23:02:56.059854+00:00",
+ "generated_at_utc": "2026-12-11T23:12:43.625170+00:00",
+ "collected_at_utc": "2026-12-11T23:12:43.625170+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 926,
+  "japan": 927,
   "china": 914,
   "taiwan": 308,
-  "korea": 852
+  "korea": 851
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 29.1,
  "sources": [
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -59,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:02:21+00:00"
+   "newest": "2026-12-11T06:05:52+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -155,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T20:09:46+00:00"
+   "newest": "2026-12-11T14:51:37+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -299,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T21:20:31+00:00"
+   "newest": "2026-12-11T23:10:55+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -318,12 +310,20 @@
    "newest": "2026-12-11T06:57:03+00:00"
   },
   {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-11T17:19:00+00:00"
+  },
+  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-12T07:45:00+09:00"
+   "newest": "2026-12-12T08:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -342,10 +342,27 @@
    "newest": "2026-12-10T23:53:19+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_tw_cna": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[October retail prices] The cost of replacing tatami mats in the wards of Tokyo is 10,143 yen per tatami mat, 933 yen higher than a year ago. Hachinohe City was the most expensive of the 81 cities surveyed at 19,000 yen (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ZFF0SGN4UjZPZTZ1ZVRYYjQ3bDBWM3NQdHN1M2NlOG9LNXBNUHgxZ3E5ZTRRc19zWEJ3STdhemNsVGVXUnh0QVZTWjV1VjRKN0hwU3FXYzZLQmZBallUNVgtZlBnd0hDSXlwaVY5TGoxNFZZYmk3YzhuVUhBUzA?oc=5",
+   "published_utc": "2026-12-11T23:10:55+00:00",
+   "title_original": "【10月の小売物価】畳替え代、東京都区部は1枚1万143円で1年前より933円高い。調査した81市で最も高かった八戸市は1万9000円（LIMO）",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4c39b52a046ac5a2"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -51897,24 +51914,6 @@
    "live_wire": false,
    "manual": false,
    "id": "95497d81adcbdb2a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "아시아타임즈",
-   "title_en": "[Kim Yong-hoon’s Column] The mismatch between Korea-US monetary policies",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kcF96U21Xc1ZKZmx2azlhTzkzV0lPM3luTGxTMVJQZE0tLW12Tms5MFJ1Zk14aVoxQm9admRQY3Z6Qm5idGlsM3NwcG1UR2c3d01FeXEyY1cxQmVTa2c?oc=5",
-   "published_utc": "2026-11-19T07:37:00+00:00",
-   "title_original": "[김용훈 칼럼] 한·미 통화정책의 엇박자",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7de5433699655210"
   },
   {
    "source_id": "manual_ia",
