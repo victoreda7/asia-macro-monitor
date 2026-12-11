@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T17:53:35.344086+00:00
+Última coleta: 2026-12-11T18:03:41.040785+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
-  🇨🇳 China          914
+  🇨🇳 China          915
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  855
+  🇰🇷 Coreia do Sul  854
 
 ## O que já está no feed (não repita)
 
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Semiconductor's November sales show AI spending continues, Wedbush says
   - [japan] BOJ likely to raise key rate next week
   - [japan] Yomiuri: Japan Govt Eyes Defense Budget of Around 65 Trillion Yen Over 5 Fiscal Years
+  - [china] The RRR cut and interest rate cut are coming, and the central bank also emphasized the stability of employment
   - [china] Chinese premier chairs State Council executive meeting
   - [japan] Takaichi’s fiscal alchemy gets new reality check
   - [china] Regarding RRR and interest rate cuts, the central bank’s latest statement
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
   - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
   - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
-  - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T17:53:35+00:00",
+      "published_utc": "2026-12-11T18:03:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
