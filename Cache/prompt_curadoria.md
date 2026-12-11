@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T01:02:52.717102+00:00
+Última coleta: 2026-12-11T01:12:41.756794+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          906
-  🇨🇳 China          917
+  🇯🇵 Japão          907
+  🇨🇳 China          916
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  867
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan steps up currency warnings as officials flag excessive FX moves
   - [japan] Japan MOF To Auction Y700.0B Of 20-Year Govt Bonds Dec 17
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
   - [korea] Seoul stocks open sharply lower on AI funding, rate hike fears
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
   - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on US tariffs
-  - [taiwan] Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T01:02:52+00:00",
+      "published_utc": "2026-12-11T01:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
