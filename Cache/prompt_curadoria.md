@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T07:22:45.071602+00:00
+Última coleta: 2026-12-11T07:32:49.892930+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          921
-  🇨🇳 China          906
+  🇯🇵 Japão          920
+  🇨🇳 China          907
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Rate-Hike View Likely to Hold If Tankan Meets Forecasts — Market Talk
+  - [china] Iron ore logs weekly loss as China stimulus hopes fade
   - [japan] Stock price falls by more than 2,200 yen Sell orders centered on AI/semiconductor related stocks
   - [korea] Can Samsung catch TSMC in optical engine race?
   - [korea] Global Sae-A Affiliates Win Awards for Labor Cooperation and Export Growth
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
   - [china] 25 years on, China's WTO accession fuels debate as its trade surplus swells
   - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
-  - [china] Iron ore heads for weekly loss as China stimulus hopes fade
-  - [korea] TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T07:22:45+00:00",
+      "published_utc": "2026-12-11T07:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
