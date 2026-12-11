@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-11T08:22:42.761801+00:00",
- "collected_at_utc": "2026-12-11T08:22:42.761801+00:00",
+ "generated_at_utc": "2026-12-11T08:32:43.559383+00:00",
+ "collected_at_utc": "2026-12-11T08:32:43.559383+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 307,
   "korea": 864
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T12:17:00+00:00"
+   "newest": "2026-12-10T12:53:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-11T08:06:46+00:00"
+   "newest": "2026-12-11T08:13:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T07:32:59+00:00"
+   "newest": "2026-12-11T08:23:31+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T17:17:02+09:00"
+   "newest": "2026-12-11T17:27:07+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-11T04:15:06+00:00"
+   "newest": "2026-12-11T08:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T08:12:07+00:00"
+   "newest": "2026-12-11T08:31:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:07:24+00:00"
+   "newest": "2026-12-11T08:22:25+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:16:30+00:00"
+   "newest": "2026-12-11T03:28:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,60 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China blue-chips register weekly loss as AI jitters hit tech",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M08H:0-china-blue-chips-register-weekly-loss-as-ai-jitters-hit-tech/",
+   "published_utc": "2026-12-11T08:31:14+00:00",
+   "title_original": "China blue-chips register weekly loss as AI jitters hit tech",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f2c0332346276bdc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Topical topic on Yahoo! Comments] \"Aggressive fiscal policy is a contributing factor to pressure on the yen's depreciation\" \"Pay attention to concerns about fiscal deterioration and the direction of monetary policy\" - Discussions over the progress of the yen's depreciation and Japan's fiscal management",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZzY5Vl9wZmc5a3VQSmhybG5QMUc5NWlPWWxETWhuWlZ5YlJhdkdiQ2t3amxpbWdLenp3a1p1Mk9GSmZFdnY2Y2VxckFUdm5hOHVXc3lvd05DRW5wWEFCOVQ4OGtscVppNk5JUGhRb1pmcGpuZmdSdVRTal9aX2c?oc=5",
+   "published_utc": "2026-12-11T08:22:25+00:00",
+   "title_original": "【ヤフコメで話題】「積極財政が円安圧力の一因」「財政悪化懸念と金融政策の行方に注目」 - 円安進行と日本の財政運営を巡る議論",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0ce492b1cc0948b0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M06P:0-sharp-decline-in-china-s-oil-consumption-cements-last-year-as-demand-peak-think-tank-says/",
+   "published_utc": "2026-12-11T08:14:41+00:00",
+   "title_original": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f5208d636924da9c"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -797,7 +851,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity will be 400 billion yuan on December 25.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLX09TZWFFdWxpU29yb2k0bzlGcC1WejVReVpKYUVPc0FyWlZXdHYxam53X1dPNWpGcmhJdm96cWozM1VBS1F1U0FmY1FXaVYxYTBySEFXYmJQLWxuamlsODN1XzVzYXl4aTY3ZVRNbFh3Q2d6NklF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COGtCVUJLVzhaX1hZdFYySVdVX2VPNmdOaExzWC16N0ZSTktnMGNHUWh5M2pCRXZ3eVlpNThTRXhnSWNzaE1sRWJUWmNzeGdMZ2J6R194dTk4ZDlhWk0tOVAtS3h3WnJ4RGlRTkZteWEzckdFYkpV?oc=5",
    "published_utc": "2026-12-11T04:34:31+00:00",
    "title_original": "中国央行MLF未到期余额维持72,000亿元，下次到期在12月25日规模4,000亿",
    "region": "china",
@@ -809,7 +863,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6bb6f7aa2daa8552"
+   "id": "8bca2af7c78de606"
   },
   {
    "source_id": "tradingview_live",
@@ -1521,23 +1575,6 @@
    "id": "3c1d58a7d219c525"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053",
-   "url": "https://www.tradingview.com/news/dpa_afx:ace18945b3b64:0-china-sets-yuan-central-parity-at-6-7088-fri-vs-6-7053/",
-   "published_utc": "2026-12-11T01:34:38+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eb45a29cb9ca1200"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "Sohu",
    "title_en": "Central Bank: Launches 256 billion yuan overnight reverse repurchase operation",
@@ -1554,23 +1591,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cc5e74b86b4cc80b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Might Tap Fed Facility to Defend Yen — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210011349:0-japan-might-tap-fed-facility-to-defend-yen-market-talk/",
-   "published_utc": "2026-12-11T01:30:00+00:00",
-   "title_original": "Japan Might Tap Fed Facility to Defend Yen — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "af5f6735cfdfad9c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4312,7 +4332,7 @@
    "source_name": "Reuters",
    "title_en": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
-   "published_utc": "2026-12-10T03:28:26+00:00",
+   "published_utc": "2026-12-10T03:28:00+00:00",
    "title_original": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia",
    "region": "korea",
    "topics": [
@@ -51891,23 +51911,6 @@
    "live_wire": true,
    "manual": false,
    "id": "aa15139b96c95e44"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "JD.com, Inc. Class A Stock 12‑Month Price Target Cut to CNY 125.39, Implies 40% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:bb0a80b1389fd:0-jd-com-inc-class-a-stock-12-month-price-target-cut-to-cny-125-39-implies-40-upside/",
-   "published_utc": "2026-11-18T19:20:00+00:00",
-   "title_original": "JD.com, Inc. Class A Stock 12‑Month Price Target Cut to CNY 125.39, Implies 40% Upside",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0e945b49897ac64e"
   },
   {
    "source_id": "manual_ia",
