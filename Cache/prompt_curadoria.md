@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T09:36:41.698770+00:00
+Última coleta: 2026-12-11T09:38:48.092661+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
-  🇨🇳 China          904
+  🇨🇳 China          905
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  864
+  🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [china] OpenAI sets up first mainland China subsidiary
+  - [japan] Analysis: Why Japan's consumption tax cut is causing a stir
   - [taiwan] Taiwan Central Bank's Decision Next Week Could Be Close Call — Market Talk
   - [japan] Proposals calling for a review of guidelines for "secret childbirth" and financial support for medical institu
   - [japan] Benchmark JGB yield sinks to 7-month low as equity selloff boosts haven demand
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
   - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com
   - [japan] JGB Yields Drop, Though Early 2027 Uptrend Expected — Market Talk
-  - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low
-  - [japan] BOJ's Premature Rate Increases Could Derail Japan Investment Cycle — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T09:36:41+00:00",
+      "published_utc": "2026-12-11T09:38:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
