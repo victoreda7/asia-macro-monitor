@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T00:43:09.495773+00:00
+Última coleta: 2026-12-11T00:52:42.316045+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          905
-  🇨🇳 China          920
+  🇯🇵 Japão          906
+  🇨🇳 China          918
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  865
+  🇰🇷 Coreia do Sul  866
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan MOF To Auction Y700.0B Of 20-Year Govt Bonds Dec 17
+  - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
+  - [korea] Seoul stocks open sharply lower on AI funding, rate hike fears
   - [japan] Long-Term JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [japan] Benchmark JGB yield sinks to near 6-month low as equity selloff boosts demand
   - [japan] Interest Rate (December 10 2026)
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
   - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on US tariffs
   - [taiwan] Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim
-  - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
-  - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
-  - [china] Breaking | Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T00:43:09+00:00",
+      "published_utc": "2026-12-11T00:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
