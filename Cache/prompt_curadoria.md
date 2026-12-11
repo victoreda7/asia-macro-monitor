@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T11:22:42.900845+00:00
+Última coleta: 2026-12-11T11:32:49.854501+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
-  🇨🇳 China          905
+  🇯🇵 Japão          926
+  🇨🇳 China          904
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
+  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
   - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
-  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
   - [china] China's Top Meeting Signals Measured Policy Stance in 2027 — Market Talk
   - [japan] [Correcting uneven distribution of tax revenue] Tokyo refutes the opinion of the Ministry of Internal Affairs 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] As KOSPI Drops 5%... Heavy Buying of Samsung Electronics and SK hynix [Top Stock Investors Now]
   - [japan] Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk
   - [japan] Corporate Price Outlooks Key Focus in BOJ Tankan — Market Talk
-  - [japan] BOJ Tankan Expected to Back Rate-Hike Case — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T11:22:43+00:00",
+      "published_utc": "2026-12-11T11:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
