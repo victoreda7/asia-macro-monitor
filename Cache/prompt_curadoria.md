@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T12:22:45.339998+00:00
+Última coleta: 2026-12-11T12:32:58.496794+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          922
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ likely to raise key rate next week
+  - [japan] Yomiuri: Japan Govt Eyes Defense Budget of Around 65 Trillion Yen Over 5 Fiscal Years
   - [china] Chinese premier chairs State Council executive meeting
   - [japan] Takaichi’s fiscal alchemy gets new reality check
   - [china] Central Bank: Comprehensive use of multiple monetary policy tools such as reserve requirement ratio and intere
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japanese Yen Has Room to Strengthen, Albeit in Uneven Way — Market Talk
   - [china] China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet
   - [japan] Japan's finance minister warns market over yen moves
-  - [japan] BOJ Rate-Hike View Likely to Hold If Tankan Meets Forecasts — Market Talk
-  - [china] Iron ore logs weekly loss as China stimulus hopes fade
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T12:22:45+00:00",
+      "published_utc": "2026-12-11T12:32:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
