@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T03:42:45.543601+00:00
+Última coleta: 2026-12-11T03:52:44.100334+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          914
   🇨🇳 China          914
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  862
+  🇹🇼 Taiwan         311
+  🇰🇷 Coreia do Sul  861
 
 ## O que já está no feed (não repita)
 
   - [japan] Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says
   - [japan] Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk
+  - [china] Analysis: China Targets Housing Glut in Renewed Push to Revive Property Market
+  - [taiwan] The Central Bank convened the Board of Supervisors on the 17th and the All-China Federation of Real Estate Bro
   - [japan] BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk
   - [japan] Bank of Japan likely to raise policy interest rate to around 1.5% at next week's monetary policy meeting (NTV 
   - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
@@ -43,7 +45,6 @@ Total: 3000 manchetes
   - [japan] Japan food price hikes move forward ahead of consumption tax cut
   - [korea] Exports up 83 pct in first 10 days of Dec.
   - [china] On December 11, the central bank launched a 256 billion yuan overnight reverse repurchase operation.
-  - [japan] Japan eyes over 80 tril. yen for defense, related spending over next 5 years
   - [china] The central bank launched a 256 billion yuan overnight reverse repurchase operation today
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053
   - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y700.0B Of 20-Year Govt Bonds Dec 17
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
   - [korea] Seoul stocks open sharply lower on AI funding, rate hike fears
-  - [japan] Long-Term JGB Yields Fall as Chip Stocks Drop — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T03:42:45+00:00",
+      "published_utc": "2026-12-11T03:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
