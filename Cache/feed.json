@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T11:43:43.318684+00:00",
- "collected_at_utc": "2026-12-11T11:43:43.318684+00:00",
+ "generated_at_utc": "2026-12-11T11:52:42.389172+00:00",
+ "collected_at_utc": "2026-12-11T11:52:42.389172+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 927,
-  "china": 904,
+  "japan": 925,
+  "china": 906,
   "taiwan": 307,
   "korea": 862
  },
- "elapsed_s": 89.3,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:29:00+00:00"
+   "newest": "2026-12-11T08:43:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T11:37:47+00:00"
+   "newest": "2026-12-11T11:42:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-11T16:30:00+09:00"
+   "newest": "2026-12-11T18:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "error": "",
-   "newest": "2026-12-11T04:34:31+00:00"
+   "newest": "2026-12-11T11:48:36+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "Central Bank: Comprehensive use of multiple monetary policy tools such as reserve requirement ratio and interest rate cuts to maintain sufficient liquidity - 36 Krypton",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SbUQ5V3ZYT2prLXFjNVBnVG1rSUczTTg3TUxfMnpyanJESDlmSE5XS2xVOEk1M2VheU9yWEtKT2JoMnlTZC0xSGpRNWdPYTVyTUtnMlFzOEpHcVdtbVE?oc=5",
+   "published_utc": "2026-12-11T11:48:36+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕-36氪",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "625b6ad3143794f9"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Japan nears passage of consumption tax cut on food",
@@ -378,6 +396,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f5b2b783964b5f66"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
+   "published_utc": "2026-12-11T11:33:14+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "52b404f1c1503ea6"
   },
   {
    "source_id": "nhk_politics",
@@ -1486,7 +1522,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Xi Puts AI Job Risks on China’s Economic Agenda for First Time",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
    "published_utc": "2026-12-11T03:16:00+00:00",
@@ -1587,24 +1623,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d89cafb676ad3951"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "https://m.capwhale.com/",
-   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXZhNFlXM1JIUllYUjdSdlZUN19OV1BPbzNWelFldy1XOVBXQWZNNWxkdlNEeV92aG9hazk0Vnd5SHp5YnZ5Yk81YXlpYWNwaEpsSlB5alB5QlFKdWFmemJSTGduUFBid1JGaHg1MDdUVFl5VWRDR1lqamxLWEpRdllOd3NyejNnNGF5a2dyT3ZJdw?oc=5",
-   "published_utc": "2026-12-11T02:38:58+00:00",
-   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9ef27ef86b6d6f4f"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1832,6 +1850,24 @@
    "live_wire": false,
    "manual": false,
    "id": "cc5e74b86b4cc80b"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nNWlORTE2cEhySDJndU9Zb21fNjJQSGJqakZPaUVIWnlQekhJSlFUVjdjRDhhNDUyRTlNdmhFb2VMZ3AzMnh1OGNpN29BRHNfeEJWclpqN29nXzBHRXBFTzlR?oc=5",
+   "published_utc": "2026-12-11T01:24:47+00:00",
+   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae32a4ce682d0355"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2079,7 +2115,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Trump Says US Will Extend Its Trade Truce With China",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
    "published_utc": "2026-12-10T22:44:15+00:00",
@@ -2630,6 +2666,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c7e0077d150c12b8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "手机网易网",
+   "title_en": "Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity. The central government sets the monetary policy for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWSEhSSm04aTdsXzUwSU9kODZJMHdEZGdXZFltWm11bEtIaTdLLTVPaTVsY0lFOEk5U3oySTdlVGZaT0xmNTB5eHNjVmloR2pIYmFKeUlzY3RZWmZrX2VhZkV3?oc=5",
+   "published_utc": "2026-12-10T15:51:48+00:00",
+   "title_original": "综合运用降准降息等多种货币政策工具，保持流动性充裕 中央定调2027年货币政策",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "edfaabc595835b9e"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5353,6 +5407,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0d85026d1450473e"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGxjaDJtRzBKY0RGRlVHdUVxbmRRYjZiU29kUk1OT2tDQ2wzZ3BWNzFWMU1wTmVadm04NEFsbUNuMTlIdWFsSGJ6MDVkUmgzLW0ybmlvSmFjZmRqX3dlb0xFekhLeHNmVXYyd1ZJX19tYUZCYU0tR2FTQ3cxTGpqU0VJekhGbXgwYXd2Snh3TWJZU2gtczdzTHFjUm5TQ3VUMkpxRzBUMzI4dHJkYlptZ3IwbVRwRzIwckFvbmpR?oc=5",
+   "published_utc": "2026-12-10T00:11:17+00:00",
+   "title_original": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ec92f6f443b17fd9"
   },
   {
    "source_id": "gn_jp_investing",
@@ -12495,6 +12567,24 @@
    "id": "907f3d1de8d5d68e"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "温州新闻网",
+   "title_en": "On December 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yR044SGhOaEw4ZGhVaFZ1allrVncwcDF0M1VTMTZUOFE5X3JfZmVNWGMtdnFuT1VvcURDa19XcnBtQm1oQnNVM3VGZGVaNk03eGhnRjllSWYtcXZzUWtBYUdyY2ZKZ2ZoRWc?oc=5",
+   "published_utc": "2026-12-07T06:57:39+00:00",
+   "title_original": "12月7日央行开展3045亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "95f6dbdb388f1cee"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "한국경제TV",
    "title_en": "Kim Jin-il, Monetary Policy Committee member, “Monetary policy must avoid major mistakes.”",
@@ -13391,24 +13481,6 @@
    "live_wire": false,
    "manual": false,
    "id": "be9f88858f5e85e0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 7, the central bank launched a 304.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXTGVlNmwxTmhNbUZLY0x4R2FjUUZzLVpEeWU2VFg0TExlMENiZ3ZGUTdiQUtvUFBpaFdQOVU1bFozZFpMOExOb0x6MUVLdk53QlRZdm9xNVRwUDZDRENtZUlfQ3ZWX2FT?oc=5",
-   "published_utc": "2026-12-07T01:49:12+00:00",
-   "title_original": "12月7日央行开展3045亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c05597299c95471c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -28296,6 +28368,25 @@
    "id": "565009a5bee7f163"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiVlNRMjNiYTM4SlhaZWNkTmZLX0RwOGVOYUlZNFB2N093MGNTZm9YdHctRnItWUF0bG5KTEhUaHBUSW1hdGFKQXNRWjRaT0Vlb0UzWWZrN3Nadw?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6fad6a50bcd173a0"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
@@ -29182,25 +29273,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf05c25ebd9d7619"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiVlNRMjNiYTM4SlhaZWNkTmZLX0RwOGVOYUlZNFB2N093MGNTZm9YdHctRnItWUF0bG5KTEhUaHBUSW1hdGFKQXNRWjRaT0Vlb0UzWWZrN3Nadw?oc=5",
-   "published_utc": "2026-11-30T04:13:56+00:00",
-   "title_original": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6fad6a50bcd173a0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51841,74 +51913,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c66122963e137d60"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Oil Imports Rebound as Beijing Turns Back to Stockpiling",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnpLZWhBN2lYaTVUaTgybXVoUGFES0JidHIxTXh6OWZSN0VOdmJQa3J4c3VYaWRTaDMyQ2NzSExnSW83ak5MTzJSLU9tcERfcG5heVNUZFVtQ0xfSlRENVExZmoza2N2b1RkN1djREpKcmMyS3FBVTBsODF1ODladlZOanV4c1hJMWJjNTA1bXhYWmlfR195ZUttNXZCRkQ5NzM1dEF2ZkdIQS1zYjZYdWtvOA?oc=5",
-   "published_utc": "2026-11-19T00:36:00+00:00",
-   "title_original": "China Oil Imports Rebound as Beijing Turns Back to Stockpiling",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d7f508cc40d43ae"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN JULY-SEPT CORE MACHINE ORDERS NON-MANUFACTURING SECTOR -0.8% Q/Q, 2ND STRAIGHT QUARTER FALL VS. -2.3% IN APR-JUNE",
-   "url": "https://www.tradingview.com/news/macenews:7dc8086d2094b:0-japan-july-sept-core-machine-orders-non-manufacturing-sector-0-8-q-q-2nd-straight-quarter-fall-vs-2-3-in-apr-june/",
-   "published_utc": "2026-11-18T23:59:00+00:00",
-   "title_original": "JAPAN JULY-SEPT CORE MACHINE ORDERS NON-MANUFACTURING SECTOR -0.8% Q/Q, 2ND STRAIGHT QUARTER FALL VS. -2.3% IN APR-JUNE",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c4dc911f984fc72d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN JULY-SEPT CORE MACHINE ORDERS MANUFACTURING SECTOR +8.0% Q/Q, 1ST RISE IN 2 QUARTERS VS. -1.3% IN APR-JUNE",
-   "url": "https://www.tradingview.com/news/macenews:ac3c43736094b:0-japan-july-sept-core-machine-orders-manufacturing-sector-8-0-q-q-1st-rise-in-2-quarters-vs-1-3-in-apr-june/",
-   "published_utc": "2026-11-18T23:59:00+00:00",
-   "title_original": "JAPAN JULY-SEPT CORE MACHINE ORDERS MANUFACTURING SECTOR +8.0% Q/Q, 1ST RISE IN 2 QUARTERS VS. -1.3% IN APR-JUNE",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7b479e1ccde87eb2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN CABINET OFFICE: OCT-DEC CORE MACHINE ORDERS PROJECTED AT +4.3% Q/Q, 5TH STRAIGHT RISE",
-   "url": "https://www.tradingview.com/news/macenews:da1e17a0f094b:0-japan-cabinet-office-oct-dec-core-machine-orders-projected-at-4-3-q-q-5th-straight-rise/",
-   "published_utc": "2026-11-18T23:56:00+00:00",
-   "title_original": "JAPAN CABINET OFFICE: OCT-DEC CORE MACHINE ORDERS PROJECTED AT +4.3% Q/Q, 5TH STRAIGHT RISE",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0f15a6a6d3b5c78d"
   },
   {
    "source_id": "manual_ia",

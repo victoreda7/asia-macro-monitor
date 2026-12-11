@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T11:43:43.318684+00:00
+Última coleta: 2026-12-11T11:52:42.389172+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          927
-  🇨🇳 China          904
+  🇯🇵 Japão          925
+  🇨🇳 China          906
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  862
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: Comprehensive use of multiple monetary policy tools such as reserve requirement ratio and intere
   - [japan] Japan nears passage of consumption tax cut on food
   - [china] China's stock exchanges release bond financing guidelines for home developers
+  - [china] Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to ma
   - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Can Samsung catch TSMC in optical engine race?
   - [korea] Global Sae-A Affiliates Win Awards for Labor Cooperation and Export Growth
   - [korea] BOK-KCCI seminar
-  - [japan] Dollar Likely Capped Against Yen on Haven Flows, Intervention Risk — Market Talk
-  - [korea] As KOSPI Drops 5%... Heavy Buying of Samsung Electronics and SK hynix [Top Stock Investors Now]
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T11:43:43+00:00",
+      "published_utc": "2026-12-11T11:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
