@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T07:12:46.214290+00:00
+Última coleta: 2026-12-11T07:22:45.071602+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
-  🇨🇳 China          908
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  862
+  🇨🇳 China          906
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock price falls by more than 2,200 yen Sell orders centered on AI/semiconductor related stocks
+  - [korea] Can Samsung catch TSMC in optical engine race?
+  - [korea] Global Sae-A Affiliates Win Awards for Labor Cooperation and Export Growth
   - [korea] BOK-KCCI seminar
   - [japan] Dollar Likely Capped Against Yen on Haven Flows, Intervention Risk — Market Talk
+  - [korea] As KOSPI Drops 5%... Heavy Buying of Samsung Electronics and SK hynix [Top Stock Investors Now]
   - [japan] Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk
   - [japan] Corporate Price Outlooks Key Focus in BOJ Tankan — Market Talk
   - [japan] BOJ Tankan Expected to Back Rate-Hike Case — Market Talk
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
   - [china] Iron ore heads for weekly loss as China stimulus hopes fade
   - [korea] TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger
-  - [japan] Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161
-  - [korea] SK hynix to build memory chip packaging plant in Malaysia
-  - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
-  - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T07:12:46+00:00",
+      "published_utc": "2026-12-11T07:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
