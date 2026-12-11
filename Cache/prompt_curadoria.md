@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T16:53:55.685057+00:00
+Última coleta: 2026-12-11T17:03:30.713936+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
+  - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
   - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
   - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
   - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T16:53:55+00:00",
+      "published_utc": "2026-12-11T17:03:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
