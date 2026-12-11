@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T02:42:44.089858+00:00",
- "collected_at_utc": "2026-12-11T02:42:44.089858+00:00",
+ "generated_at_utc": "2026-12-11T02:52:49.317487+00:00",
+ "collected_at_utc": "2026-12-11T02:52:49.317487+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 910,
+  "japan": 912,
   "china": 913,
-  "taiwan": 311,
-  "korea": 866
+  "taiwan": 310,
+  "korea": 865
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:54:00+00:00"
+   "newest": "2026-12-11T01:19:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 42,
+   "count": 45,
    "error": "",
-   "newest": "2026-12-10T20:53:26+08:00"
+   "newest": "2026-12-11T10:25:48+08:00"
   },
   {
    "source_id": "investing_live",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 21,
+   "count": 22,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
-   "newest": "2026-12-11T01:35:37+00:00"
+   "newest": "2026-12-11T01:42:13+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T00:33:37+00:00"
+   "newest": "2026-12-11T02:34:38+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T23:00:59+00:00"
+   "newest": "2026-12-11T01:31:42+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T02:32:02+00:00"
+   "newest": "2026-12-11T02:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T02:08:41+00:00"
+   "newest": "2026-12-11T02:30:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:51:50+00:00"
+   "newest": "2026-12-11T02:00:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,57 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Iron ore heads for weekly loss as China stimulus hopes fade",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M03T:0-iron-ore-heads-for-weekly-loss-as-china-stimulus-hopes-fade/",
+   "published_utc": "2026-12-11T02:48:29+00:00",
+   "title_original": "Iron ore heads for weekly loss as China stimulus hopes fade",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ac1273802bd8bcb3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161",
+   "url": "https://www.tradingview.com/news/cnbctv:0826de3c5094b:0/",
+   "published_utc": "2026-12-11T02:43:38+00:00",
+   "title_original": "Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f591a34713f28c58"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ signals conviction of broadening wage gains next year",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M023:0-boj-signals-conviction-of-broadening-wage-gains-next-year/",
+   "published_utc": "2026-12-11T02:36:17+00:00",
+   "title_original": "BOJ signals conviction of broadening wage gains next year",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c30b8e02476279f7"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -2441,7 +2492,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
    "published_utc": "2026-12-10T09:12:24+00:00",
@@ -51855,57 +51906,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4962f77e3067625c"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix surge as Nvidia eases AI investment concerns",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ENW9CUl9hWU5UVzc2azhmSE1LN2xSV2sydUNpU29ncFREY1VJSjF3c1FZRlZVVUVFUU9oLXZRYVdlRHh1NzFYWWdXbFpMNHlhLXFLR1NQWQ?oc=5",
-   "published_utc": "2026-11-18T08:00:00+00:00",
-   "title_original": "Samsung Electronics, SK hynix surge as Nvidia eases AI investment concerns",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e4d7e7c395c72ae7"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Economists Call for More Stimulus to Bolster Domestic Demand",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2dNSVEyQ3hacmdrR05GYnFtQ0lqZ3FCSlFkOWppUkFRMjVpWS15UEtOV3U0QlpFZVY0YXdfU0VhOHVYVTIyamVJM2wtQTdmaE1fOVRLdVZpMUQtNWNVeTdKa3Z4OThmd01hWGtpc1pXUFZBekdnU0VJLXZwcEtSRkEwVFZjWUk1WDc4TzFOb3ltQzhPUklmODBYQnhLcGk3SWZfWDBaWnEwMVBZLVI5SERuV2NMdw?oc=5",
-   "published_utc": "2026-11-18T08:00:00+00:00",
-   "title_original": "Economists Call for More Stimulus to Bolster Domestic Demand",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "915bed1e616a8963"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Lawmakers unfreeze 50 MND budget items totaling US$38.2 million",
-   "url": "https://focustaiwan.tw/politics/202611180015",
-   "published_utc": "2026-11-18T07:59:19+00:00",
-   "title_original": "Lawmakers unfreeze 50 MND budget items totaling US$38.2 million",
-   "region": "taiwan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d4fff11ed9712d34"
   },
   {
    "source_id": "manual_ia",
