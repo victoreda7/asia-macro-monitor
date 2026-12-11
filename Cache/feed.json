@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T02:22:42.195951+00:00",
- "collected_at_utc": "2026-12-11T02:22:42.195951+00:00",
+ "generated_at_utc": "2026-12-11T02:32:45.534567+00:00",
+ "collected_at_utc": "2026-12-11T02:32:45.534567+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 910,
-  "china": 912,
+  "china": 914,
   "taiwan": 311,
-  "korea": 867
+  "korea": 865
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 29.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T10:44:00+00:00"
+   "newest": "2026-12-11T02:21:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-11T02:14:52+00:00"
+   "newest": "2026-12-11T02:30:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T18:13:46+00:00"
+   "newest": "2026-12-11T02:23:30+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-11T02:18:15+00:00"
+   "newest": "2026-12-11T02:25:58+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T09:53:00+09:00"
+   "newest": "2026-12-11T11:30:21+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T02:21:55+00:00"
+   "newest": "2026-12-11T02:32:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T21:32:11+00:00"
+   "newest": "2026-12-11T00:32:50+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:51:50+00:00"
+   "newest": "2026-12-11T02:00:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
+   "published_utc": "2026-12-11T02:30:21+00:00",
+   "title_original": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b33fe1bd29dc429f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Brazil raises $674 million in debut yuan bond issuance in China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M01P:0-brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china/",
+   "published_utc": "2026-12-11T02:28:12+00:00",
+   "title_original": "Brazil raises $674 million in debut yuan bond issuance in China",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b63227a231f75251"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Asian Corporate Newswire",
@@ -624,6 +659,24 @@
    "id": "3c1d58a7d219c525"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "Central Bank: Launches 256 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWtHb3c1N05XMlpXNHlpd0JZQm1ZZDlaVUFuU054dDVXenFmN3l5dzMzbWphc0VJWGd3VTY3M0ZIXzBnVThiUkJwc0laZlVEV05jeExCU2Jnaks3RGNPMTBzUlZyNGg3alQ3cTJDTnc3eko1UWtKOGRlYTlyaFJtS0xiSnYxSld1ZV94NQ?oc=5",
+   "published_utc": "2026-12-11T01:31:00+00:00",
+   "title_original": "央行：开展2560亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc5e74b86b4cc80b"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Japan Might Tap Fed Facility to Defend Yen — Market Talk",
@@ -901,7 +954,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
    "published_utc": "2026-12-10T23:00:00+00:00",
@@ -970,7 +1023,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China’s Strategy in the Race for AI Chip Supremacy",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2loMnFVdTE3ZFVhcHhLeHdfQWxRczNsNGZFUmZKa0UxdUVOb3NLQUhOcnRuQ1BVSWlXSEdydVVMVUctUnNPQ0pGNDd5X3VXa09Jc1ZMT0lVeTNiNTFlZ2k0YzgzN0pwdmV3VDk4c1VUeVpDN3F3R3BkaUpMNUFTTU9nN0hyY1VrTnh0MjNDUGJxMXFFS3RkUDBmdmMtZ2R3bU5V?oc=5",
    "published_utc": "2026-12-10T22:18:09+00:00",
@@ -986,8 +1039,8 @@
    "id": "52fef49b6132d0e2"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-10T22:15:00+00:00",
@@ -1001,7 +1054,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e1159e8961c1d1e3"
+   "id": "406caed3398cccea"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1076,7 +1129,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "BOJ Watchers Expect Rate Hikes in Both December and March",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
    "published_utc": "2026-12-10T21:00:00+00:00",
@@ -1167,7 +1220,7 @@
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan's monetary policy meeting adjusts by raising policy interest rate to 1.5%... to respond to the risk of upward fluctuations in prices (Yomiuri Shimbun Online)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMS1VeXA1b1REWWh6ck9MN1RJWmNhZVNsQS1oM0JYUzRpQ2dONnZJbE9uejFRU2tJR2daZEE4b3BsWHc3Wmh5aWpkUkZaOUs3d2tDMUZOQXZsUzREak1EVW12VVF0WUlwazVRUHk4S2gtdUhZc2hlbGloMXdUcVE?oc=5",
-   "published_utc": "2026-12-10T20:08:59+00:00",
+   "published_utc": "2026-12-10T20:01:15+00:00",
    "title_original": "日銀の金融政策決定会合、政策金利１・５％への引き上げで調整…物価上振れリスクに対応（読売新聞オンライン）",
    "region": "japan",
    "topics": [
@@ -3481,7 +3534,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RUTkp1bHdfMXVFdWJHTFI1UHAwMmt5MmpzWmdxQkY1WmtPYk05dUdfZUh4RFlWX3JneUlzSUVrSmFMQ2dLaTVST2NndVVUdHg5ajJaVTlCVWZjb1BZVENXbnR6Ykp6VjBGRlhQLXBRRHVXZGRHbWdPNmc4aU9RM3ZoekQ3b3A3UzI2bnNTR1hBRkJTM0dFUHVQMWU0RTg5bi01Q0JPQzRWX2NWQmpXOFduRjdxUQ?oc=5",
    "published_utc": "2026-12-10T02:43:00+00:00",
@@ -7855,8 +7908,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -7870,7 +7923,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2c7377c185e57ab5"
+   "id": "3218a9838c3b5709"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51852,58 +51905,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5ad14dcf80df0378"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스티앤티",
-   "title_en": "Shinhan Bank performs well in the first half of the year despite the base interest rate cut and delayed domestic demand recovery… Selected performance in profitability, soundness, digital, and overseas",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EdDRGendxYktjMGlVVlJKOEVfUEd6UlV0bVJ3bWpzbEo5cUM1enp5cGxsYTB0M2ktNlRvQzVTeVJ5a2VEeWpzaHRSWXBrN05pOTJUNzFEOHhoTXFXU2JLd2NsMWZFblo2dlE?oc=5",
-   "published_utc": "2026-11-18T07:19:16+00:00",
-   "title_original": "신한은행, 기준금리 인하·내수 회복 지연 속에서도 상반기 ‘선방’…수익성·건전성·디지털·해외서 고른 성과",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "723249663f6f6a88"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "더퍼블릭",
-   "title_en": "Will the Bank of Korea raise the benchmark interest rate again this month? The US Federal Reserve's outlook for a hike is also favorable.",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QYWtQbTA0RktlRnQxblB5V3Y1UmZWcGFHYWVtc01EcjBGTWR3T3FJeEJOaDl5ZFpCTW1YRHFaWnhEWEpPOXI3YmptR0pmdVF5VGhYRXNXVU1GMTVVdTdPZ2JSUl83dVFDMTk5ZEE1MNIBb0FVX3lxTE9QYWtQbTA0RktlRnQxblB5V3Y1UmZWcGFHYWVtc01EcjBGTWR3T3FJeEJOaDl5ZFpCTW1YRHFaWnhEWEpPOXI3YmptR0pmdVF5VGhYRXNXVU1GMTVVdTdPZ2JSUl83dVFDMTk5ZEE1MA?oc=5",
-   "published_utc": "2026-11-18T07:11:33+00:00",
-   "title_original": "한은, 이달 기준금리 또 올리나…美 연준도 인상 전망 '우세'",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "db5a2c2bb9e1ae86"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Finance Minister Katayama: “A flat tax cut is not appropriate as it could affect social security.”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261118de77702",
-   "published_utc": "2026-11-18T07:06:02+00:00",
-   "title_original": "片山財務相“一律減税は社会保障に影響出かねず適切でない”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d9d509bed84875b"
   },
   {
    "source_id": "manual_ia",

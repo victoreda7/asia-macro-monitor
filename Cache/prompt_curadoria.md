@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T02:22:42.195951+00:00
+Última coleta: 2026-12-11T02:32:45.534567+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          910
-  🇨🇳 China          912
+  🇨🇳 China          914
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  867
+  🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
+  - [china] Brazil raises $674 million in debut yuan bond issuance in China
   - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
   - [japan] Yen Hovers Above 161 as Katayama Reiterates FX Stance — Market Talk
   - [china] Soybeans set for weekly gain on strong exports, China trade optimism
@@ -33,6 +35,7 @@ Total: 3000 manchetes
   - [china] The central bank launched a 256 billion yuan overnight reverse repurchase operation today
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053
   - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
+  - [china] Central Bank: Launches 256 billion yuan overnight reverse repurchase operation
   - [japan] Japan Might Tap Fed Facility to Defend Yen — Market Talk
   - [korea] What Stock Super Investors Are Buying Now: Semiconductor Rout Draws Top Buyers
   - [japan] BREAKING NEWS: Japan to take decisive action anytime vs. yen's slide: finance minister
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention
   - [japan] Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 an
   - [china] China’s Strategy in the Race for AI Chip Supremacy
-  - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
-  - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
-  - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T02:22:42+00:00",
+      "published_utc": "2026-12-11T02:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
