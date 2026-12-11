@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T20:22:43.550380+00:00",
- "collected_at_utc": "2026-12-11T20:22:43.550380+00:00",
+ "generated_at_utc": "2026-12-11T20:33:09.646122+00:00",
+ "collected_at_utc": "2026-12-11T20:33:09.646122+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 924,
-  "china": 914,
+  "japan": 925,
+  "china": 913,
   "taiwan": 308,
   "korea": 854
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 55.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-11T20:12:53+00:00"
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T14:51:37+00:00"
+   "newest": "2026-12-11T20:09:46+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-11T11:31:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-12T05:07:14+09:00"
+   "newest": "2026-12-12T05:30:54+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": "",
    "newest": "2026-12-11T14:22:54+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T20:20:28+00:00"
+   "newest": "2026-12-11T20:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Extension of Diet session; focus on plenary vote on consumption tax reduction bill",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494",
+   "published_utc": "2026-12-11T20:29:13+00:00",
+   "title_original": "国会の会期延長 消費税減税法案 本会議採決の行方が焦点に",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c4f71f287d0b1482"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "Will many restaurants close down due to the consumption tax cut? Restaurant chains are already implementing \"survival strategies\" | Life | Toyo Keizai Online",
@@ -361,6 +379,24 @@
    "live_wire": false,
    "manual": false,
    "id": "3e2f9adcfb76a0f4"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan's next 5-year defense spending to rise by 50% to 66.3 trillion yen",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHdE5kMUpQcWVCX28zOGEzald2RGxXemR2dEdxOHBpZVpBYy1lSVVQQUZKdjV4U0VWOTRmOG96aWRiRVNBbG1KTXlqUlMtWnNQeU5xcGZnVDhLQQ?oc=5",
+   "published_utc": "2026-12-11T20:09:46+00:00",
+   "title_original": "Japan's next 5-year defense spending to rise by 50% to 66.3 trillion yen",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "14f14a33c3c11870"
   },
   {
    "source_id": "nikkei_asia",
@@ -397,8 +433,8 @@
    "id": "dec2a9f122323e94"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-11T18:37:19+00:00",
@@ -412,7 +448,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "92817fa2ee1e93ee"
+   "id": "58fde6170de5fd6d"
   },
   {
    "source_id": "tradingview_live",
@@ -670,8 +706,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -685,7 +721,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -51876,40 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "57793796dc89a24c"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China, South Korea ‘substantively conclude’ talks on expanding free-trade deal",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEhlc0Z6MXRVeDh6YnZxZEdhZ0d4WTgtdnFGcXc0a0V3ZXFoNnpBZGdHV0NMdHI4LVRLV1Vaa2Zsem44azBwcHk1anlYY0t1M0V4UkVaeDQyd1NBS3c1WndRaU55WHVHSm43OGVZcGJWbzBCNDNvMW90V3dRQS1jeWtoZWt4VzRxRzl1aUx3STlpb0VxZ2FHaVZwVzVpMlp2eDVlY0JUTzh5cElpdDRSTmlQaUdrTUpRZWNqcWpvakFoNEUwUkpIa1NuSnR1aW52Y3dRUFk0ONIB1wFBVV95cUxONGZONy1zaDd5UmtiV0Z5UGF5N2hHZjRPQkxjUHZUOGxvLXlzbUlva01zaTJvUnBlR3BFeU0xTmZCMDV4aFVIanVWbVdIajlGbW5PVHZENkdVOTFDampJV1BTbS1zYkVTZ051dVFFOGJqZjFIZVRST01vc3ptbEdCYnVtUGNQbWo0Zm82aG93OWxrM084TjU0Ti1CcUkxNFNxVWdEZERyeFhpdFB0dE5QY0QzYnB0bmxOSW9Eb2RIT2hncjh3c1U1SE5OYnk2SDRkci1EblV3QQ?oc=5",
-   "published_utc": "2026-11-19T07:00:06+00:00",
-   "title_original": "China, South Korea ‘substantively conclude’ talks on expanding free-trade deal",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "284240bf950828a3"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Developments in Real Exports and Real Imports",
-   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
-   "published_utc": "2026-11-19T07:00:00+00:00",
-   "title_original": "Developments in Real Exports and Real Imports",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "660ca9ffa7c57e97"
   },
   {
    "source_id": "manual_ia",
