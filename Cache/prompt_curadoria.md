@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T01:22:44.171872+00:00
+Última coleta: 2026-12-11T01:32:43.370339+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          907
+  🇯🇵 Japão          908
   🇨🇳 China          916
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  867
+  🇰🇷 Coreia do Sul  866
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
+  - [japan] Japan Might Tap Fed Facility to Defend Yen — Market Talk
+  - [japan] BREAKING NEWS: Japan to take decisive action anytime vs. yen's slide: finance minister
   - [japan] Japan steps up currency warnings as officials flag excessive FX moves
   - [japan] Japan MOF To Auction Y700.0B Of 20-Year Govt Bonds Dec 17
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
   - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
   - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
-  - [china] Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more
-  - [china] Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China
-  - [china] Brazil may break G20 consensus in Miami and line up with China, Canada on US tariffs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T01:22:44+00:00",
+      "published_utc": "2026-12-11T01:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
