@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T00:22:41.088327+00:00
+Última coleta: 2026-12-11T00:32:51.699955+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          902
+  🇯🇵 Japão          904
   🇨🇳 China          920
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  868
+  🇰🇷 Coreia do Sul  866
 
 ## O que já está no feed (não repita)
 
+  - [japan] Benchmark JGB yield sinks to near 6-month low as equity selloff boosts demand
+  - [japan] Interest Rate (December 10 2026)
+  - [japan] Japan's top currency diplomat says excessive forex moves likely to correct
   - [china] Chinese car export exceeds 10 million units for the first time
   - [taiwan] Sinbon sees semiconductor equipment demand through 2030, capex over 5x
   - [korea] Korea-US interest rate gap widens to 1%p... The Bank of Korea imposes an additional increase on household loan
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
   - [china] Breaking | Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami
   - [china] Trump says US will extend China trade truce ahead of G20 meeting with Xi
-  - [china] Nvidia AI Chips Are Selling for $2.7 Million on China Black Market
-  - [taiwan] TSMC Revenue Cools in November, Still Up 64% on Year
-  - [china] Trump signals extended China trade truce, soybean purchases, and Fed frustration
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T00:22:41+00:00",
+      "published_utc": "2026-12-11T00:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

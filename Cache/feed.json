@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T00:22:41.088327+00:00",
- "collected_at_utc": "2026-12-11T00:22:41.088327+00:00",
+ "generated_at_utc": "2026-12-11T00:32:51.699955+00:00",
+ "collected_at_utc": "2026-12-11T00:32:51.699955+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 902,
+  "japan": 904,
   "china": 920,
   "taiwan": 310,
-  "korea": 868
+  "korea": 866
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 36.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T00:14:41+00:00"
+   "newest": "2026-12-11T00:31:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-10T09:07:20+00:00"
+   "newest": "2026-12-11T00:27:31+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T12:04:25+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-10T15:15:00+09:00"
+   "newest": "2026-12-11T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-10T06:08:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T00:20:00+00:00"
+   "newest": "2026-12-11T00:31:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T22:44:37+00:00"
+   "newest": "2026-12-11T00:25:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-11T00:08:47+00:00"
+   "newest": "2026-12-11T00:21:36+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,57 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Benchmark JGB yield sinks to near 6-month low as equity selloff boosts demand",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M00C:0-benchmark-jgb-yield-sinks-to-near-6-month-low-as-equity-selloff-boosts-demand/",
+   "published_utc": "2026-12-11T00:30:14+00:00",
+   "title_original": "Benchmark JGB yield sinks to near 6-month low as equity selloff boosts demand",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1ab0c0057fbb0543"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 10 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-11T00:30:00+00:00",
+   "title_original": "Interest Rate (December 10 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2ec0b8c71c1f832d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's top currency diplomat says excessive forex moves likely to correct",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46U001:0-japan-s-top-currency-diplomat-says-excessive-forex-moves-likely-to-correct/",
+   "published_utc": "2026-12-11T00:23:49+00:00",
+   "title_original": "Japan's top currency diplomat says excessive forex moves likely to correct",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e4eaf972dd0320c6"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -3114,6 +3165,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5131b9fb64f7abb0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "The central bank launches RMB 244.5 billion overnight reverse repurchase with an interest rate of 1.25%",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nN1l1OXJaYlFkYXlXdDVVZGRHN2hzNEc0YzEyV1A4V3FrdjE5WklpdTdnaVJ5UnlvZmlUTkxVZG9tWUg1QnJ2V0NNaUo?oc=5",
+   "published_utc": "2026-12-10T01:47:27+00:00",
+   "title_original": "央行开展2445亿元人民币隔夜逆回购 利率1.25%",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9330366ea83c8825"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6904,6 +6973,23 @@
    "id": "d3deb1e671a72c24"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "AMOne One Japanese Yen Bond Fund III 2024-03 Share Price Chart",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ucERBUDBTV2lfMlNid0hxSWs1WmxfUXRXY1QtSXhUQVA0Rmd3cFFFeDZadHpVZ0VmX2dCMGhUNHZKakE1Z1I3a1lOYWdrMDZYdUpRRjZtUDFsUmpGT3RBYlRjQ2JBek53bUxmbA?oc=5",
+   "published_utc": "2026-12-08T17:15:47+00:00",
+   "title_original": "AMOne One Japanese Yen Bond Fund III 2024-03 Share Price Chart",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8fdc33e5fd6c550e"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Samsung, Panasonic expand AI server supply chains in Southeast Asia",
@@ -7283,8 +7369,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -7298,7 +7384,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7488,6 +7574,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c735d8ff2020e91d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Dosya Haber",
+   "title_en": "The People's Bank of China launched 242.5 billion yuan of overnight reverse repos to fully meet the needs of primary dealers",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TcW50NEd6Z3JnQVFaN2ZQNk5QWF9aZUVEOW9SNzdoVVJuaEN2R2pLbE9jeFE2UFdQMllTMHdzUFl3bkttYk5XcjRKY2JjcVh1MFZ5aXpDUjFMcVpYUVlkVTVfMkJsSm8?oc=5",
+   "published_utc": "2026-12-08T10:02:00+00:00",
+   "title_original": "中国央行开展2425亿元隔夜逆回购 全额满足一级交易商需求",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "83e46ca38e1e0d77"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -11736,6 +11840,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "https://m.capwhale.com/",
+   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHhvNUFGNmxfUUl6NFZSVEpWTHdZV09DSlFTbFphS19IOG05YUVFem9OQnh5eUZuVlZuVE9wbzQ3dW1PSnp3bHl6bURuTHQyR1I2OE5oNGF0MjJhMlY4UjRkQmM4NlRSU0NVUkp4end0bUpEWWhaMGZhUXBLYXBOUHVtdnRBenJrN1hWc2JvQjU4Zw?oc=5",
+   "published_utc": "2026-12-07T01:32:54+00:00",
+   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b9bd4ecebf379c04"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "新浪网",
    "title_en": "The central bank's reverse repurchase operation achieved a net withdrawal of 382.5 billion yuan on the same day",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTkF1XzNEOFhsVFhEd1lsakp0endMSlJOcXhpT0lWNjNFc012NlJfcWdiUlVKWUJELVU0NzRNc041SUVVS3pkaEVjOA?oc=5",
@@ -11751,24 +11873,6 @@
    "live_wire": false,
    "manual": false,
    "id": "030779cb219d68be"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCZVFQdnc3NVNnZTJwYlJ2cFhWcUJaYU9GYTFueXpjUTd6R1ctNGpGYmxjUlhZQjVFV0Qxd1JZZEY3OW1Hb3l0VjNiRGFrcWU4MTRtV2lSRXh1bUdrQ1hONA?oc=5",
-   "published_utc": "2026-12-07T01:26:04+00:00",
-   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed33add6e6b4827c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -24753,23 +24857,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93478877884c7235"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (November 30 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-01T00:30:00+00:00",
-   "title_original": "Interest Rate (November 30 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aaf0a6f87bccfd9f"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51823,95 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8f50dbfff7296233"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "It is appropriate to raise policy interest rates and adjust the degree of easing according to economic, price and financial conditions - Bank of Japan Governor (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT1hrdWNTQXlsU1Rtamp2UWFDbWpxN3FldVJMcXhTT29LUmJmU2NHWUdjRXlBRXpmVE5XM29oZ2tEMUNUZ3pkUGRNTjdxYjVKR0JycFk0S0NLWXo5djlQS0FreDZhaVBhS2N4VnNaMjBYYzdVeVRuTFJnQVo5UU0?oc=5",
-   "published_utc": "2026-11-18T02:00:47+00:00",
-   "title_original": "経済・物価・金融情勢に応じ政策金利上げ、緩和度合い調整が適切＝日銀総裁（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2d6be8124975c00"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机新浪网",
-   "title_en": "The central bank withdraws a net 13.8 billion yuan today, and the reverse repurchase rate is 1.25% for 700.2 billion yuan | People's Bank of China | Central Bank | Reverse repurchase | Open market business_Sina News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42amk3bElGcGl1TVA3Y24yRGtHVGhOM3VtbGV1ZUxvWDhVdVhPRXI5enI4RU1Ga1hMdUpEZ3pRUWNIZGxyUHVmQjlWLXpmemlwU1pCc1Vha1piejdZVmJfX2M2cw?oc=5",
-   "published_utc": "2026-11-18T01:58:00+00:00",
-   "title_original": "央行今日净回笼138 亿元，7002 亿逆回购利率1.25%|中国人民银行|央行|逆回购|公开市场业务_新浪新闻",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c124e204365ab08"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On November 18, the central bank launched a 700.2 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0akVYM3pDNlFmVXUzVy1kN2g1VFZxZjV0Nk5UTjM1dl9EVEtSRTFzODNQSnNNaGpad3dxMGYzX04zMGdja0NCMWhPUWxvbHRVYm01QUNqWWhKbWF1OE50LWhDRjB0TnZE?oc=5",
-   "published_utc": "2026-11-18T01:55:05+00:00",
-   "title_original": "11月18日央行开展7002亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9426fcf1b70045e"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Boston Dynamics to deploy robots at GlobalFoundries' chip plants",
-   "url": "https://www.koreaherald.com/article/10940963",
-   "published_utc": "2026-11-18T01:47:45+00:00",
-   "title_original": "Boston Dynamics to deploy robots at GlobalFoundries' chip plants",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "778a6cef6ffdc803"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "국민기자뉴스",
-   "title_en": "Unanimous freeze on base interest rate... ‘Let’s watch the effects of two increases’",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84Sk45LWlUcjlZdmYxUkcwMzl2bFN1Q3N4LThiTXExSDFad3A2TEV3UlZFUlN2aWNSdWJLOXdMZU1CaWJCTFZBQWM2WjEtVjJnRl9wMHR1cmgwNVRPZ1J6WDY0cjc3dlHSAWdBVV95cUxPOEpOOS1pVHI5WXZmMVJHMDM5dmxTdUNzeC04Yk1xMUgxWndwNkxFd1JWRVJTdmljUnViSzl3TGVNQmliQkxWQUFjNloxLVYyZ0ZfcDB0dXJoMDVUT2dSelg2NHI3N3ZR?oc=5",
-   "published_utc": "2026-11-18T01:36:17+00:00",
-   "title_original": "만장일치 기준금리 동결…'두 차례 인상 효과 지켜보자'",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2f72af92b26390b6"
   },
   {
    "source_id": "manual_ia",
