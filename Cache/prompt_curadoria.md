@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T17:33:04.760142+00:00
+Última coleta: 2026-12-11T17:42:44.707265+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          924
-  🇨🇳 China          913
+  🇯🇵 Japão          923
+  🇨🇳 China          914
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  856
 
 ## O que já está no feed (não repita)
 
+  - [china] Minerva unit in MT obtains authorization to export beef to China
   - [china] Brazil's Minerva says Mato Grosso beef plant cleared to export to China
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
   - [china] China's Top Meeting Signals Measured Policy Stance in 2027 — Market Talk
-  - [japan] [Correcting uneven distribution of tax revenue] Tokyo refutes the opinion of the Ministry of Internal Affairs 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T17:33:05+00:00",
+      "published_utc": "2026-12-11T17:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T17:33:04.760142+00:00",
- "collected_at_utc": "2026-12-11T17:33:04.760142+00:00",
+ "generated_at_utc": "2026-12-11T17:42:44.707265+00:00",
+ "collected_at_utc": "2026-12-11T17:42:44.707265+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 924,
-  "china": 913,
+  "japan": 923,
+  "china": 914,
   "taiwan": 307,
   "korea": 856
  },
- "elapsed_s": 49.9,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T17:14:15+00:00"
+   "newest": "2026-12-11T17:30:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T17:12:30+00:00"
+   "newest": "2026-12-11T17:30:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T17:31:37+00:00"
+   "newest": "2026-12-11T17:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Minerva unit in MT obtains authorization to export beef to China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M0M2:0/",
+   "published_utc": "2026-12-11T17:20:33+00:00",
+   "title_original": "Unidade da Minerva em MT obtém habilitação para exportar carne bovina à China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "b5afc5725d6bb842"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1637,24 +1654,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2cdbc26cc8a1f0e2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Tankan Expected to Back Rate-Hike Case — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261211000862:0-boj-tankan-expected-to-back-rate-hike-case-market-talk/",
-   "published_utc": "2026-12-11T06:34:00+00:00",
-   "title_original": "BOJ Tankan Expected to Back Rate-Hike Case — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "394c69ba3f3fc27a"
   },
   {
    "source_id": "gn_jp_nhkworld",
