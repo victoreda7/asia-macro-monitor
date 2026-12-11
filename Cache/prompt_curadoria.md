@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T15:13:04.786564+00:00
+Última coleta: 2026-12-11T15:23:55.213670+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
-  🇨🇳 China          912
-  🇹🇼 Taiwan         305
+  🇨🇳 China          913
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  858
 
 ## O que já está no feed (não repita)
@@ -42,6 +42,7 @@ Total: 3000 manchetes
   - [japan] Japan nears passage of consumption tax cut on food
   - [china] China's stock exchanges release bond financing guidelines for home developers
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to ma
+  - [china] The Party Leadership Group of the National Bureau of Statistics conveyed and studied the spirit of the Central
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interes
   - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan not liable for accidents in US nuclear project it finances, trade minister says
   - [japan] The weakest yen since July this year, Finance Minister Katayama and Treasurer Mimura put a check on it
   - [japan] India's tech hub courts Japanese chip investment at Semicon event
-  - [japan] South Koreans Buy Cheap Yen, Dollars as Travel Card Exchanges Top 3 Trillion Won
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T15:13:05+00:00",
+      "published_utc": "2026-12-11T15:23:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
