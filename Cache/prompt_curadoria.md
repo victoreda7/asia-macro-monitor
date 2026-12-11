@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T02:12:43.627273+00:00
+Última coleta: 2026-12-11T02:22:42.195951+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          910
@@ -17,6 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
+  - [japan] Yen Hovers Above 161 as Katayama Reiterates FX Stance — Market Talk
+  - [china] Soybeans set for weekly gain on strong exports, China trade optimism
   - [japan] Takaichi’s fiscal alchemy gets new reality check
   - [japan] Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk
   - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [japan] [October Retail Prices] Shoe heel repair costs are 1,680 yen per pair in Tokyo's wards, 440 yen higher than fi
   - [china] China announces economic policy for next year “Expanding domestic demand and paying close attention to the imp
-  - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
-  - [japan] Bank of Japan will discuss raising policy interest rate to 1.5% at next week's decision meeting, first rate hi
-  - [japan] BOJ Watchers Expect Rate Hikes in Both December and March
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T02:12:43+00:00",
+      "published_utc": "2026-12-11T02:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
