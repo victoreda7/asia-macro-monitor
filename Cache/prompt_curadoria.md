@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T17:42:44.707265+00:00
+Última coleta: 2026-12-11T17:53:35.344086+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
+  🇯🇵 Japão          924
   🇨🇳 China          914
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  856
+  🇰🇷 Coreia do Sul  855
 
 ## O que já está no feed (não repita)
 
@@ -35,6 +35,7 @@ Total: 3000 manchetes
   - [japan] Japan ramps 5-year defense budget to $413bn under duel US, China pressure
   - [japan] Japan to spend 66.3 trillion yen on defense over next 5 years
   - [japan] Concord Biotech Reports Completion Of Japan Regulatory Inspection At Unit-I API Manufacturing Facility In Dhol
+  - [japan] Japan sets ¥66.3 trillion defense budget over five years By Investing.com
   - [japan] Japan's Takaichi announces $413bn defense budget for next five years
   - [japan] Japan sets ¥66.3 trillion defense budget over five years
   - [japan] Japan PM commits 66 trillion yen to defense over 5 years
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
   - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
-  - [china] China's Top Meeting Signals Measured Policy Stance in 2027 — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T17:42:44+00:00",
+      "published_utc": "2026-12-11T17:53:35+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
