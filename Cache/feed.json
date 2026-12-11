@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T19:42:42.856212+00:00",
- "collected_at_utc": "2026-12-11T19:42:42.856212+00:00",
+ "generated_at_utc": "2026-12-11T19:52:44.600592+00:00",
+ "collected_at_utc": "2026-12-11T19:52:44.600592+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 923,
+  "japan": 924,
   "china": 915,
-  "taiwan": 309,
+  "taiwan": 308,
   "korea": 853
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": "",
    "newest": "2026-12-11T14:22:54+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T19:41:16+00:00"
+   "newest": "2026-12-11T19:51:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T12:35:55+00:00"
+   "newest": "2026-12-11T15:37:25+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T10:06:56+00:00"
+   "newest": "2026-12-11T09:43:49+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:39:49+00:00"
+   "newest": "2026-12-10T23:53:19+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -379,8 +379,8 @@
    "id": "dec2a9f122323e94"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-11T18:37:19+00:00",
@@ -394,7 +394,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "92817fa2ee1e93ee"
+   "id": "58fde6170de5fd6d"
   },
   {
    "source_id": "tradingview_live",
@@ -652,8 +652,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -667,7 +667,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -2559,6 +2559,24 @@
    "live_wire": true,
    "manual": false,
    "id": "4f6ee32fac3e1167"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Is Japan's price rise accelerating as the yen weakens more than the dollar appreciates? #Expert Topic (Kota Takaguchi) - Expert",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1BHdWkwaDZPQkJrYVBwQ3hUVUtWSTFHdkgwdXFXNHZaR08ybDExR09zSHlzUW1aVVFGS2pPLXRMX29VUmoyZ3I2QTF1UTZGVldiOTBhbGQxUWoyNEU0SkY5WDZlOWhXbDVIbEdqVkU2bWViTlp6cXExbTF2OTFMbHVNc1JmYzZY?oc=5",
+   "published_utc": "2026-12-10T23:45:27+00:00",
+   "title_original": "円安ドル高以上の円安元高に、日本の物価上昇加速か #エキスパートトピ（高口康太） - エキスパート",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aa40a7d871321357"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5855,6 +5873,25 @@
    "id": "1e83963f1ac5fee2"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "MBC 뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
+   "published_utc": "2026-12-10T00:30:21+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e713304f54e1b540"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -5959,25 +5996,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
-   "published_utc": "2026-12-10T00:07:11+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51892,23 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7d68cc4c44b118f5"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Taiwan stocks plunge 4.6% as AI rout deepens; chip and PCB shares hit limit-down",
-   "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-plunge-46-as-ai-rout-deepens-chip-and-pcb-shares-hit-limitdown-5037869",
-   "published_utc": "2026-11-19T06:38:31+00:00",
-   "title_original": "Taiwan stocks plunge 4.6% as AI rout deepens; chip and PCB shares hit limit-down",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3f45981a7aa5b967"
   },
   {
    "source_id": "manual_ia",
