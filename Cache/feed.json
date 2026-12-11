@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-11T21:12:41.067261+00:00",
- "collected_at_utc": "2026-12-11T21:12:41.067261+00:00",
+ "generated_at_utc": "2026-12-11T21:22:43.984518+00:00",
+ "collected_at_utc": "2026-12-11T21:22:43.984518+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 854
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T21:06:36+00:00"
+   "newest": "2026-12-11T21:12:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T20:54:58+00:00"
+   "newest": "2026-12-11T21:12:53+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-11T11:31:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T21:03:01+00:00"
+   "newest": "2026-12-11T21:22:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T14:59:45+00:00"
+   "newest": "2026-12-11T20:08:48+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-12T06:05:00+09:00"
+   "newest": "2026-12-12T06:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Fitch 2027 Chemical Demand To Be Constrained By Weak Property Sector In China, Rising Interest Rates, High Hydrocarbon Prices, Rising Production Cost",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M1PZ:0-fitch-2027-chemical-demand-to-be-constrained-by-weak-property-sector-in-china-rising-interest-rates-high-hydrocarbon-prices-rising-production-cost/",
+   "published_utc": "2026-12-11T21:11:25+00:00",
+   "title_original": "Fitch 2027 Chemical Demand To Be Constrained By Weak Property Sector In China, Rising Interest Rates, High Hydrocarbon Prices, Rising Production Cost",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "17ccc6b509d44446"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -397,6 +415,24 @@
    "live_wire": false,
    "manual": false,
    "id": "14f14a33c3c11870"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Reasons why housing loans are becoming more and more 50 years old...The Bank of Japan warns of the risks of ultra-long-term loans and rising interest rates in household finances [Explanation by a former Bank of Japan FP]",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVBBZEhpMTFqcG80alM4TDJYVVB2cFdxV2JBZUJjYzljNEZ5d0o4Q0hwajkwMzBXWXIzMGZwakFMYjNPbUJsT2o0aEhLbnMyWEQzN0psQVlBWFl3ZTFVZS1xUlRUbG5lM0sxa245X3JNcjA3R3BremJpRW9DSDZWVUl5UW9ScGd2?oc=5",
+   "published_utc": "2026-12-11T20:08:48+00:00",
+   "title_original": "住宅ローン「50年化」が進む理由…日銀が注意喚起する超長期ローン、金利上昇で家計に潜むリスク【日銀出身FPが解説】",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef15b614c681e4ad"
   },
   {
    "source_id": "nikkei_asia",
@@ -639,7 +675,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Xi Puts AI Job Risks on China’s Economic Agenda for First Time",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
    "published_utc": "2026-12-11T14:19:27+00:00",
@@ -1674,23 +1710,6 @@
    "live_wire": true,
    "manual": false,
    "id": "63290f27f216cda5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Iron ore logs weekly loss as China stimulus hopes fade",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M06F:0-iron-ore-logs-weekly-loss-as-china-stimulus-hopes-fade/",
-   "published_utc": "2026-12-11T07:22:34+00:00",
-   "title_original": "Iron ore logs weekly loss as China stimulus hopes fade",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "66d9a1284151a472"
   },
   {
    "source_id": "nhk_economy",
@@ -51895,23 +51914,6 @@
    "live_wire": false,
    "manual": false,
    "id": "19bf7167e379c22a"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Nikkei average stock price rises AI/semiconductor related stocks Buying based on expectations",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261119de78267",
-   "published_utc": "2026-11-19T07:15:34+00:00",
-   "title_original": "日経平均株価値上がり AI・半導体関連銘柄 期待感から買う動き",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "57793796dc89a24c"
   },
   {
    "source_id": "manual_ia",
