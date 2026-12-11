@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T09:03:48.021882+00:00
+Última coleta: 2026-12-11T09:12:42.683568+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
+  🇯🇵 Japão          925
   🇨🇳 China          904
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  863
+  🇰🇷 Coreia do Sul  864
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] China blue-chips register weekly loss as AI jitters hit tech
   - [japan] [Topical topic on Yahoo! Comments] "Aggressive fiscal policy is a contributing factor to pressure on the yen's
   - [china] Sharp decline in China's oil consumption cements last year as demand peak, think tank says
+  - [korea] IMM PE acquires Kolon Industries’ display, chip materials businesses for $166 million
   - [japan] Where will the Takaichi administration head? Blind spots and fiscal risks of the huge ruling party, Ushio Shio
   - [china] China Vanke seeks second extension on yuan note due December 28, sources say
   - [japan] Analysis-The days of BOJ’s ’magic’ guidance for markets may be numbered
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ's Premature Rate Increases Could Derail Japan Investment Cycle — Market Talk
   - [japan] Japan core inflation seen above BOJ price target for third month: Reuters poll
   - [japan] Regional companies will continue to raise wages ``at the same level as this year'' in FY2027 - Bank of Japan s
-  - [japan] Local companies will continue raising wages ``at the same level as this year'' in FY2027 - Bank of Japan surve
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T09:03:48+00:00",
+      "published_utc": "2026-12-11T09:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
