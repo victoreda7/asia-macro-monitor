@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T03:03:05.473024+00:00
+Última coleta: 2026-12-11T03:12:45.157943+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          911
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
   - [china] 25 years on, China's WTO accession fuels debate as its trade surplus swells
   - [china] Iron ore heads for weekly loss as China stimulus hopes fade
   - [korea] TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest Rate (December 10 2026)
   - [japan] Japan's top currency diplomat says excessive forex moves likely to correct
   - [china] Chinese car export exceeds 10 million units for the first time
-  - [taiwan] Sinbon sees semiconductor equipment demand through 2030, capex over 5x
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T03:03:05+00:00",
+      "published_utc": "2026-12-11T03:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
