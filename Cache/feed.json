@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T12:04:58.823931+00:00",
- "collected_at_utc": "2026-12-11T12:04:58.823931+00:00",
+ "generated_at_utc": "2026-12-11T12:12:44.899551+00:00",
+ "collected_at_utc": "2026-12-11T12:12:44.899551+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 923,
-  "china": 909,
+  "japan": 922,
+  "china": 910,
   "taiwan": 306,
   "korea": 862
  },
- "elapsed_s": 165.5,
+ "elapsed_s": 31.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:43:00+00:00"
+   "newest": "2026-12-11T12:02:39+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T12:03:03+00:00"
+   "newest": "2026-12-11T12:08:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:14:24+00:00"
+   "newest": "2026-12-11T10:29:35+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:27:03+00:00"
+   "newest": "2026-12-11T10:44:55+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:53:55+00:00"
+   "newest": "2026-12-11T11:32:11+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T10:04:40+00:00"
+   "newest": "2026-12-11T11:32:11+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T12:03:27+00:00"
+   "newest": "2026-12-11T12:12:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:46:15+00:00"
+   "newest": "2026-12-11T12:08:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T11:13:00+00:00"
+   "newest": "2026-12-11T10:43:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:37:19+00:00"
+   "newest": "2026-12-11T09:43:49+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VM180XzhKVWhuWWFDLV9sSFVpWXd4bGpDb09jOEpEUmNZbVJPVkNyU2x0cGd6ZHY0Tmc3U281bFFnaEYzMmNVQTEtMFdWNmlfUkhPSy0zcThfZ0E2UE4zT09kRUV2R21FMzlvWFd0VEtVb05nSTRvR3JwOEo?oc=5",
+   "published_utc": "2026-12-11T12:08:15+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "335cd642c0eb9e71"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -448,6 +465,24 @@
    "live_wire": false,
    "manual": false,
    "id": "52b404f1c1503ea6"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interest rate cuts to maintain sufficient liquidity so that social financing scale and money supply grow at the same time.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbVJHVGFRaHItLVJFSllDWk5pS2dycmtPYUo4Tk5SOWNyR1VXbDRyTS0yOEpYc2FqTk43bS1jNHJCbDN2aEgtcnJhZVdsUDNGTG1McmllRHdfRUxLN2Z2aFJmLUR2X21WZ2VVN0diSlI1QUhncUl6emhhU1FIY1Vzb3pSa1BONjhkRVN2ZjJVUmwtUQ?oc=5",
+   "published_utc": "2026-12-11T11:30:25+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2b019cfae3e1c2ae"
   },
   {
    "source_id": "nhk_politics",
@@ -1590,6 +1625,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c64a028b9166e996"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网财经",
+   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond?",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2Ny1sSGdwdEViU09relVhbTdzSGdyV2NsTnVrQzk1QnJ5WjQwdE9UU2Jac2hwbl8wb3hxZTBwVlZ3dmxoOXZCbElpSUtlc3NN?oc=5",
+   "published_utc": "2026-12-11T03:07:04+00:00",
+   "title_original": "美联储加息，中国货币政策如何应对？",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75b6c01143e1bdba"
   },
   {
    "source_id": "nikkei_asia",
@@ -6447,24 +6500,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d8c2530e09d340bb"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36氪",
-   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond?",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwWGhLR3lyVzNjVnQ2b1JjcjNnM3ZOeWkwSVpabzFHZDZOR0Z6akJWSkJoR2NfOHU0YTdLcGtyOXQ5SlhHQVRBdGFkUmlqUQ?oc=5",
-   "published_utc": "2026-12-09T15:44:00+00:00",
-   "title_original": "美联储加息，中国货币政策如何应对？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3e2f21c3f6a4c9d7"
   },
   {
    "source_id": "gn_tw_cna",
@@ -33412,23 +33447,6 @@
   {
    "source_id": "gn_cn_xinhua",
    "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NdmJuZ2U5RUVkb202Y19NZjR3UlExWGFQS3VLVHA3eFU3ZUlCMFVlVjZwWFdjd3lzR2FVTTNqQm9MTFFhQnU5b1A5Z0dvcm1ZNWpaTmthaVFpWko3Q3RxNmVfcERNRkhhTEMtYlNneERud1RXeEdzOENmR08?oc=5",
-   "published_utc": "2026-11-27T07:38:30+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a398a9a2a3855af"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
    "title_en": "China's State Council appoints, removes officials",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5scWkyRUVTWXVKN0ZPWGl1dVJIYUV0QV9VSGItLWRlakhNWFE3cnFWMmRma3Z3RHI4Z1RLd1QyNDB5cWlHb0M3Y0VpWnRCUjl1R2ltY2g1V3JDOEVnYXRhRFpPUFpUYzViaW1aNGE5SklFeHY4dzVMMUJiNjg?oc=5",
    "published_utc": "2026-11-27T07:25:00+00:00",
@@ -51894,24 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21dd1a5adf96580d"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "BOJ chief offers upbeat view on consumption despite recent weakness",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZDZwZlgxbWlzQVM2T25wT25PVUNnUHVoa3F6YndBaVVkUHZXRVdRM2JoVG1tSk5jVzBjU01NemtjakhTYXF0ek9vVlhtUVEwWU1fYjBGdk9FU2ZhMnJyUU92NWNmcnNlTEhqeFpybGROMmg1WkZyamc1dmN6dXdRWk9UMHN2bjh5eUNwM0lKME1ZZ1RxRjJOVHppQ25EUjVlT3RxRkZVaG1pWTRhX3hTclpfTEtlUQ?oc=5",
-   "published_utc": "2026-11-19T01:34:00+00:00",
-   "title_original": "BOJ chief offers upbeat view on consumption despite recent weakness",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d9d6ac8f1477c7"
   },
   {
    "source_id": "manual_ia",
