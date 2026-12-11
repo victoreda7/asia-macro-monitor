@@ -7,19 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T06:33:05.178569+00:00
+Última coleta: 2026-12-11T06:42:42.782250+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          910
+  🇨🇳 China          909
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  861
+  🇰🇷 Coreia do Sul  862
 
 ## O que já está no feed (não repita)
 
+  - [japan] Corporate Price Outlooks Key Focus in BOJ Tankan — Market Talk
+  - [japan] BOJ Tankan Expected to Back Rate-Hike Case — Market Talk
+  - [china] Ohashi Technica Inc - Notice Concerning Liquidation Of Consolidated Subsidiary In China
+  - [korea] SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots
   - [china] Soybeans set for weekly gain on robust exports, China trade optimism
   - [japan] Ex-BOJ official sees policy rate rising to 1.5%
   - [japan] Consumption tax reduction bill Ruling party proposes multiple votes and continues talks House of Councilors sp
+  - [china] China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet
   - [china] China blue-chips head for weekly loss as AI jitters hit tech
   - [japan] Semiannual Report on Currency and Monetary Control (Summary)
   - [taiwan] TSMC housewives turn entrepreneurs in Arizona makeover
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
   - [korea] Samsung, SK hynix to amass $272bn in surplus funds: BOK
   - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
-  - [japan] Yen Hovers Above 161 as Katayama Reiterates FX Stance — Market Talk
-  - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
-  - [china] Soybeans set for weekly gain on strong exports, China trade optimism
-  - [japan] Takaichi’s fiscal alchemy gets new reality check
-  - [japan] Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T06:33:05+00:00",
+      "published_utc": "2026-12-11T06:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
