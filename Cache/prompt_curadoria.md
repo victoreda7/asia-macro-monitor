@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T01:52:53.871694+00:00
+Última coleta: 2026-12-11T02:03:34.645360+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          907
-  🇨🇳 China          915
-  🇹🇼 Taiwan         310
+  🇨🇳 China          914
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  868
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Falls 6.0%; Foxconn Technology Drops 2.6%
   - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
   - [japan] Japan food price hikes move forward ahead of consumption tax cut
   - [korea] Exports up 83 pct in first 10 days of Dec.
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
   - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
   - [japan] Bank of Japan's monetary policy meeting adjusts by raising policy interest rate to 1.5%... to respond to the r
-  - [korea] SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T01:52:54+00:00",
+      "published_utc": "2026-12-11T02:03:34+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
