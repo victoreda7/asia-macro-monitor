@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T14:43:00.294736+00:00
+Última coleta: 2026-12-11T14:53:09.792136+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
+  - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
   - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
   - [japan] Japan to spend 66.3 trillion yen on defense over 5 years
   - [japan] Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] India's tech hub courts Japanese chip investment at Semicon event
   - [japan] South Koreans Buy Cheap Yen, Dollars as Travel Card Exchanges Top 3 Trillion Won
   - [china] OpenAI sets up first mainland China subsidiary
-  - [japan] Analysis: Why Japan's consumption tax cut is causing a stir
-  - [taiwan] Taiwan Central Bank's Decision Next Week Could Be Close Call — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T14:43:00+00:00",
+      "published_utc": "2026-12-11T14:53:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
