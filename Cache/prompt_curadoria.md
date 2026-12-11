@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T20:12:42.713997+00:00
+Última coleta: 2026-12-11T20:22:43.550380+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Will many restaurants close down due to the consumption tax cut? Restaurant chains are already implementing "s
   - [japan] Japan tightens controls on purchases of security-sensitive land
   - [china] China's cotton production in 2026/27 is expected to fall by 4%, and imports by 11%
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Minério de ferro tem queda semanal conforme esperanças de novos estímulos na China diminuem
   - [japan] Japan nears passage of consumption tax cut on food
   - [china] China's stock exchanges release bond financing guidelines for home developers
-  - [china] Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to ma
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T20:12:42+00:00",
+      "published_utc": "2026-12-11T20:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
