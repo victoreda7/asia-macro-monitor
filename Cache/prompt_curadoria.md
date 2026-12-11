@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T04:22:43.031013+00:00
+Última coleta: 2026-12-11T04:32:47.758305+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
@@ -33,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan likely to raise policy interest rate to around 1.5% at next week's monetary policy meeting (NTV 
   - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
   - [china] 25 years on, China's WTO accession fuels debate as its trade surplus swells
+  - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
   - [china] Iron ore heads for weekly loss as China stimulus hopes fade
   - [korea] TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger
   - [japan] Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 256 billion yuan overnight reverse repurchase operation today
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053
   - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
-  - [china] Central Bank: Launches 256 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T04:22:43+00:00",
+      "published_utc": "2026-12-11T04:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
