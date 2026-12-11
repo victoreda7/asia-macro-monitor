@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T04:52:42.740032+00:00
+Última coleta: 2026-12-11T05:02:44.213283+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          911
+  🇯🇵 Japão          921
+  🇨🇳 China          910
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  859
 
 ## O que já está no feed (não repita)
 
+  - [china] China blue-chips head for weekly loss as AI jitters hit tech
+  - [japan] Semiannual Report on Currency and Monetary Control (Summary)
   - [taiwan] TSMC housewives turn entrepreneurs in Arizona makeover
+  - [china] Brazil raises $674 million in debut yuan bond issuance in China
   - [china] Yuan dips to three-week low as dollar strength, weak fixing weigh
   - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
   - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com
@@ -42,7 +45,6 @@ Total: 3000 manchetes
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
   - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
-  - [china] Brazil raises $674 million in debut yuan bond issuance in China
   - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
   - [japan] Yen Hovers Above 161 as Katayama Reiterates FX Stance — Market Talk
   - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan food price hikes move forward ahead of consumption tax cut
   - [korea] Exports up 83 pct in first 10 days of Dec.
   - [china] On December 11, the central bank launched a 256 billion yuan overnight reverse repurchase operation.
-  - [china] The central bank launched a 256 billion yuan overnight reverse repurchase operation today
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T04:52:42+00:00",
+      "published_utc": "2026-12-11T05:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

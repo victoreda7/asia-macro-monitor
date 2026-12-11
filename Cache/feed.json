@@ -1,25 +1,25 @@
 {
- "generated_at_utc": "2026-12-11T04:52:42.740032+00:00",
- "collected_at_utc": "2026-12-11T04:52:42.740032+00:00",
+ "generated_at_utc": "2026-12-11T05:02:44.213283+00:00",
+ "collected_at_utc": "2026-12-11T05:02:44.213283+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 920,
-  "china": 911,
+  "japan": 921,
+  "china": 910,
   "taiwan": 310,
   "korea": 859
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 45,
+   "count": 46,
    "error": "",
-   "newest": "2026-12-10T16:30:00+09:00"
+   "newest": "2026-12-11T14:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T04:42:23+00:00"
+   "newest": "2026-12-11T04:55:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T13:26:46+09:00"
+   "newest": "2026-12-11T13:52:10+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T04:51:56+00:00"
+   "newest": "2026-12-11T05:01:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:39:58+00:00"
+   "newest": "2026-12-11T04:38:31+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China blue-chips head for weekly loss as AI jitters hit tech",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0BQ:0-china-blue-chips-head-for-weekly-loss-as-ai-jitters-hit-tech/",
+   "published_utc": "2026-12-11T05:01:51+00:00",
+   "title_original": "China blue-chips head for weekly loss as AI jitters hit tech",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "be83ea24eef28a69"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Semiannual Report on Currency and Monetary Control (Summary)",
+   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "published_utc": "2026-12-11T05:00:00+00:00",
+   "title_original": "Semiannual Report on Currency and Monetary Control (Summary)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0b3ab9fbe4ba61a9"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "TSMC housewives turn entrepreneurs in Arizona makeover",
@@ -360,6 +394,24 @@
    "live_wire": false,
    "manual": false,
    "id": "62345f1854192d1b"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Brazil raises $674 million in debut yuan bond issuance in China",
+   "url": "https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+   "published_utc": "2026-12-11T04:42:38+00:00",
+   "title_original": "Brazil raises $674 million in debut yuan bond issuance in China",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a6dbd45bec3bdb51"
   },
   {
    "source_id": "tradingview_live",
@@ -773,24 +825,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b33fe1bd29dc429f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Brazil raises $674 million in debut yuan bond issuance in China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M01P:0-brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china/",
-   "published_utc": "2026-12-11T02:28:12+00:00",
-   "title_original": "Brazil raises $674 million in debut yuan bond issuance in China",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b63227a231f75251"
   },
   {
    "source_id": "tradingview_live",
@@ -8356,8 +8390,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -8371,7 +8405,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51873,40 +51907,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4893b13e37bc3cf3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Asian News International",
-   "title_en": "Chinese steel exports could hit 130 million tonnes in 2026, threaten Indian industry: T V Narendran",
-   "url": "https://www.tradingview.com/news/moodys:b1ef495fdb43f:0-chinese-steel-exports-could-hit-130-million-tonnes-in-2026-threaten-indian-industry-t-v-narendran/",
-   "published_utc": "2026-11-18T11:21:43+00:00",
-   "title_original": "Chinese steel exports could hit 130 million tonnes in 2026, threaten Indian industry: T V Narendran",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e45d2ec0f9a685c7"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Nvidia to Stop Selling Advanced AI Chips to China",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHhYTFgzTHYyTkUyc3Buay03cm1YWVpHUWRTZFczS3hiSk1WOEl4VEc2V3JRekJLY2xNcUJGekg3NHdiREQ4cVBYQldGZW56UnNkeTJKVFFXeU1DT1l4bFJZQ1lsS0tZM2ktdU50R0xNcHZuSy1QZ3NoZ3IxSWw0NUJNMXpHZGtGSTR6a3RsaUxNbmZPMldXN09ucDY0S3RUbEVwZC0ySQ?oc=5",
-   "published_utc": "2026-11-18T11:16:00+00:00",
-   "title_original": "Nvidia to Stop Selling Advanced AI Chips to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b499d165af5becfa"
   },
   {
    "source_id": "manual_ia",
