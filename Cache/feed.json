@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-11T18:32:49.933407+00:00",
- "collected_at_utc": "2026-12-11T18:32:49.933407+00:00",
+ "generated_at_utc": "2026-12-11T18:42:42.382205+00:00",
+ "collected_at_utc": "2026-12-11T18:42:42.382205+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 854
  },
- "elapsed_s": 35.6,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T15:28:59+00:00"
+   "newest": "2026-12-11T18:13:18+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T18:21:02+00:00"
+   "newest": "2026-12-11T18:31:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T18:14:03+00:00"
+   "newest": "2026-12-11T18:31:13+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-12T01:59:39+09:00"
+   "newest": "2026-12-12T03:37:19+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-12T01:59:39+09:00"
+   "newest": "2026-12-12T03:37:19+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+   "published_utc": "2026-12-11T18:37:19+00:00",
+   "title_original": "消費税減税法案 参院特別委で否決 与党側“本会議で成立を”",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "58fde6170de5fd6d"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's 2026/27 cotton output seen falling 4%, imports down 11%",
@@ -411,24 +429,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a44afb74caa496f4"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
-   "published_utc": "2026-12-11T16:59:39+00:00",
-   "title_original": "消費税減税法案 参院特別委で否決 与党側“本会議で成立を”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92817fa2ee1e93ee"
   },
   {
    "source_id": "tradingview_live",
@@ -618,8 +618,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -633,7 +633,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -788,6 +788,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2c1c1ff23d4e6360"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ likely to raise key rate next week",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kM3JBUlFpQmstenBZZV9OVFR6cUpjcGFDYnBFYUdKU1MyUEN0Umk2djJxcVlqdGlJU0pzUHJyOGI4VUxkMERFRGVERUxHZFBlMmc3Q1MxWDVTTmg5RU5UMjBMNA?oc=5",
+   "published_utc": "2026-12-11T12:26:33+00:00",
+   "title_original": "BOJ likely to raise key rate next week",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a2e9a02259894ca8"
   },
   {
    "source_id": "tradingview_live",
@@ -1533,23 +1550,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65f64fe17f0703c5"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ likely to raise key rate next week",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kM3JBUlFpQmstenBZZV9OVFR6cUpjcGFDYnBFYUdKU1MyUEN0Umk2djJxcVlqdGlJU0pzUHJyOGI4VUxkMERFRGVERUxHZFBlMmc3Q1MxWDVTTmg5RU5UMjBMNA?oc=5",
-   "published_utc": "2026-12-11T07:27:19+00:00",
-   "title_original": "BOJ likely to raise key rate next week",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a2e9a02259894ca8"
   },
   {
    "source_id": "tradingview_live",
@@ -3323,7 +3323,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb01EQThxM3pzLWdWTkxCWUhOYTdUbmx0NTdMQVFBdW42VXoyX1dWTV9RTDhfZ3hQZGRlbVlKOWZSOE01dWYwcmp3eVEtbUFUeHFjTnVBN2ZIVkRSYTZuLUZwVER6TkRkMWU0djhMQk1yMlcxQ2tmTU1tYnRZUW9raWVVRkhIZzNCWG4zR3dSRmh1WWhjX2NmMHRnM0plOE51dlJXeF9hbTVncmQwRTZ6UQ?oc=5",
    "published_utc": "2026-12-10T13:53:01+00:00",

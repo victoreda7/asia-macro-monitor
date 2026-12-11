@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T18:32:49.933407+00:00
+Última coleta: 2026-12-11T18:42:42.382205+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          923
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] China's 2026/27 cotton output seen falling 4%, imports down 11%
   - [china] Minerva unit in MT obtains authorization to export beef to China
   - [china] Brazil's Minerva says Mato Grosso beef plant cleared to export to China
   - [taiwan] Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain
-  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
   - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
   - [taiwan] TSMC Just Delivered Welcome News for Nvidia Stock Investors
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [japan] Japan PM commits 66 trillion yen to defense over 5 years
   - [china] Next week, 256 billion yuan of reverse repos will mature in the central bank’s open market
   - [taiwan] Taiwan Semiconductor's November sales show AI spending continues, Wedbush says
+  - [japan] BOJ likely to raise key rate next week
   - [japan] Yomiuri: Japan Govt Eyes Defense Budget of Around 65 Trillion Yen Over 5 Fiscal Years
   - [china] The RRR cut and interest rate cut are coming, and the central bank also emphasized the stability of employment
   - [china] Chinese premier chairs State Council executive meeting
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The Party Leadership Group of the National Bureau of Statistics conveyed and studied the spirit of the Central
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interes
   - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
-  - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T18:32:50+00:00",
+      "published_utc": "2026-12-11T18:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
