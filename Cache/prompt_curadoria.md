@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T03:52:44.100334+00:00
+Última coleta: 2026-12-11T04:02:58.761174+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          914
-  🇨🇳 China          914
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  861
+  🇯🇵 Japão          918
+  🇨🇳 China          913
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  859
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB Yields Drop, Though Early 2027 Uptrend Expected — Market Talk
+  - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
+  - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low
+  - [japan] BOJ's Premature Rate Increases Could Derail Japan Investment Cycle — Market Talk
+  - [japan] Japan core inflation seen above BOJ price target for third month: Reuters poll
   - [japan] Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says
   - [japan] Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk
   - [china] Analysis: China Targets Housing Glut in Renewed Push to Revive Property Market
@@ -50,13 +55,8 @@ Total: 3000 manchetes
   - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
   - [china] Central Bank: Launches 256 billion yuan overnight reverse repurchase operation
   - [japan] Japan Might Tap Fed Facility to Defend Yen — Market Talk
+  - [china] The central bank conducts 256 billion yuan in overnight reverse repurchase operations today
   - [korea] What Stock Super Investors Are Buying Now: Semiconductor Rout Draws Top Buyers
-  - [japan] BREAKING NEWS: Japan to take decisive action anytime vs. yen's slide: finance minister
-  - [japan] Japan steps up currency warnings as officials flag excessive FX moves
-  - [korea] Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains Th
-  - [japan] Japan MOF To Auction Y700.0B Of 20-Year Govt Bonds Dec 17
-  - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
-  - [korea] Seoul stocks open sharply lower on AI funding, rate hike fears
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T03:52:44+00:00",
+      "published_utc": "2026-12-11T04:02:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
