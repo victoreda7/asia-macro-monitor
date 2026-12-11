@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T11:52:42.389172+00:00
+Última coleta: 2026-12-11T12:04:58.823931+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
-  🇨🇳 China          906
-  🇹🇼 Taiwan         307
+  🇯🇵 Japão          923
+  🇨🇳 China          909
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  862
 
 ## O que já está no feed (não repita)
 
+  - [japan] Takaichi’s fiscal alchemy gets new reality check
   - [china] Central Bank: Comprehensive use of multiple monetary policy tools such as reserve requirement ratio and intere
+  - [china] Minério de ferro tem queda semanal conforme esperanças de novos estímulos na China diminuem
   - [japan] Japan nears passage of consumption tax cut on food
   - [china] China's stock exchanges release bond financing guidelines for home developers
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to ma
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Iron ore logs weekly loss as China stimulus hopes fade
   - [japan] Stock price falls by more than 2,200 yen Sell orders centered on AI/semiconductor related stocks
   - [korea] Can Samsung catch TSMC in optical engine race?
-  - [korea] Global Sae-A Affiliates Win Awards for Labor Cooperation and Export Growth
-  - [korea] BOK-KCCI seminar
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T11:52:42+00:00",
+      "published_utc": "2026-12-11T12:04:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T11:52:42.389172+00:00",
- "collected_at_utc": "2026-12-11T11:52:42.389172+00:00",
+ "generated_at_utc": "2026-12-11T12:04:58.823931+00:00",
+ "collected_at_utc": "2026-12-11T12:04:58.823931+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 925,
-  "china": 906,
-  "taiwan": 307,
+  "japan": 923,
+  "china": 909,
+  "taiwan": 306,
   "korea": 862
  },
- "elapsed_s": 30.0,
+ "elapsed_s": 165.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T11:42:33+00:00"
+   "newest": "2026-12-11T12:03:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T11:30:41+00:00"
+   "newest": "2026-12-11T11:48:50+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T20:26:00+09:00"
+   "newest": "2026-12-11T20:55:07+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T20:27:50+09:00"
+   "newest": "2026-12-11T21:01:07+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-11T11:48:36+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T11:42:36+00:00"
+   "newest": "2026-12-11T12:03:27+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:43:49+00:00"
+   "newest": "2026-12-11T08:37:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Takaichi’s fiscal alchemy gets new reality check",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0O0:0-takaichi-s-fiscal-alchemy-gets-new-reality-check/",
+   "published_utc": "2026-12-11T12:00:00+00:00",
+   "title_original": "Takaichi’s fiscal alchemy gets new reality check",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "95640d33adef80d3"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "36Kr",
@@ -361,6 +378,23 @@
    "live_wire": false,
    "manual": false,
    "id": "625b6ad3143794f9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Minério de ferro tem queda semanal conforme esperanças de novos estímulos na China diminuem",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0P4:0/",
+   "published_utc": "2026-12-11T11:47:28+00:00",
+   "title_original": "Minério de ferro tem queda semanal conforme esperanças de novos estímulos na China diminuem",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "82a41fa0fc40962f"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1383,6 +1417,24 @@
    "id": "e98288e740d967fd"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "Barclays predicts that China will cut interest rates by 10 basis points and RRR by 50 basis points in 2027, and the 10-year government bond yield will drop to a new low of 1.51%.",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaZWxWTnA0YUpfRTl0dThxSWxxaDFTNDByQ2RxZkJ6anQwMzB5Zlg1b1FocV9yb0N1NkxkZW5Rd0hwUl9ybDhPMV94MmtWZmN6ZXc?oc=5",
+   "published_utc": "2026-12-11T03:50:00+00:00",
+   "title_original": "巴克莱预计中国2027年降息10个基点、降准50个基点，10年期国债收益率降至1.51%创新低",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e8cbc7a9e2345fa"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan core inflation seen above BOJ price target for third month: Reuters poll",
@@ -1452,23 +1504,6 @@
    "id": "9b26f4bf2b1539c0"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210011614:0-yen-weakness-is-likely-result-of-sluggish-investment-in-japan-market-talk/",
-   "published_utc": "2026-12-11T03:32:00+00:00",
-   "title_original": "Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "559bfab8ce101c4c"
-  },
-  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "Analysis: China Targets Housing Glut in Renewed Push to Revive Property Market",
@@ -1502,23 +1537,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f242ac5e7e936070"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210011589:0-boj-likely-to-raise-rate-next-week-with-more-hikes-in-march-june-market-talk/",
-   "published_utc": "2026-12-11T03:17:00+00:00",
-   "title_original": "BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e4cd69d95964fd12"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1659,6 +1677,24 @@
    "id": "8c32341fa276c159"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank invested a net RMB 11.5 billion on December 11 and withdrew a net RMB 467 billion this week_Company News_Finance",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44UTRKaGl2UnY4d0hlNzB3dUp1aTRaWDd0QXZQVXBkcHN5TVRGeTdQNlE5WXFhTFV2YkVkblB4UlFKMFY5Y2xQTEgwZnozMmNtYl9UNVVSelpKX0RPWlRkdA?oc=5",
+   "published_utc": "2026-12-11T02:32:00+00:00",
+   "title_original": "央行12月11日净投放115亿元人民币本周净回笼4670亿元_公司新闻_财经",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a9048b5d1e6320d"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”",
@@ -1783,7 +1819,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan’s Mimura Warns Excessive Currency Moves Will Be Corrected",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2s5VUNzT2dQdVo1M1RvcnRRN3cweUdHV3d2NERXR0hzX09KYmtGWHgzSFJSbU00cmpBRUE3R0VnSmp2TTFRa1dVWFN1V3Q3MzBwTWY5eTBoTHR2WkwwdlpYM1pEbUZFN1NYcG5GM1MteW1nNXNhTmJKV0VfRXc4R1NtTnFWdFIweE9pbURwUy1pbTg5OWNGZEtuV0RhN3FzZmczTnBESmlvdUJhekg4cmtiZVc?oc=5",
    "published_utc": "2026-12-11T01:42:00+00:00",
@@ -1903,6 +1939,24 @@
    "live_wire": false,
    "manual": false,
    "id": "279e91a41b16dd31"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "The Central Bank of China: Today it launched a 256 billion yuan overnight reverse repurchase operation, with a bidding volume of 256 billion yuan and a winning bid of 256 billion yuan. The operating interest rate was 1.25%, the same as before.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVp2dGZjOXhmYUhJOWNlN1BLZTk1NU40VTdDWmNHdXk1aVpWY25udDlSM0tYNWppVHpTUC1QbXRzY1ZETTVaNWkxbGl4WjQwQXYyYzR6Z1d4VTFqdHIwZmNySWkyN2c0eXFoYldZUk5GVl9xUS1yZ2FPbG1GeU9WcGwtZ3pMb3lleHZuZEQwTDVISjdMYmhZ?oc=5",
+   "published_utc": "2026-12-11T01:21:08+00:00",
+   "title_original": "中国央行：今日开展2560亿元隔夜逆回购操作，投标量2560亿元，中标量2560亿元，操作利率为1.25%，与此前持平。",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "46d0e215494cc764"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -2166,7 +2220,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China’s Strategy in the Race for AI Chip Supremacy",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2loMnFVdTE3ZFVhcHhLeHdfQWxRczNsNGZFUmZKa0UxdUVOb3NLQUhOcnRuQ1BVSWlXSEdydVVMVUctUnNPQ0pGNDd5X3VXa09Jc1ZMT0lVeTNiNTFlZ2k0YzgzN0pwdmV3VDk4c1VUeVpDN3F3R3BkaUpMNUFTTU9nN0hyY1VrTnh0MjNDUGJxMXFFS3RkUDBmdmMtZ2R3bU5V?oc=5",
    "published_utc": "2026-12-10T22:18:09+00:00",
@@ -11349,6 +11403,23 @@
    "id": "5ca44c25a773eca0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "At the end of November, my country's foreign exchange reserves were US$3.3841 billion; the People's Bank of China increased its gold holdings for the 25th consecutive month | Financial Morning Participation",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBETHJsSG9fU0VTS29MdFN4NmZqOURFR0luOEVyUHMwYnRMQ2hYSERSd0RudG9mVm9pc3FVX3NZbHNPcC1fVndfNi1PeTc0NlNLbmFNVTFR?oc=5",
+   "published_utc": "2026-12-07T23:03:18+00:00",
+   "title_original": "11月末我国外汇储备规模为33841亿美元；中国央行连续第25个月增持黄金 | 金融早参",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9d148d02b53c139e"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster",
@@ -13006,6 +13077,24 @@
    "id": "1ffd4ce10e9f80b4"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "Central Bank's move: 304.5 billion yuan, operating interest rate 1.25%",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWEZIQVNXczdTakh3eUNSc1ZMVzVpcm94WHFuSERkUmR1WnpDZHpiczItdXdUM2cxbjJDMmlWZ0tjakdBZTlmQXFhLWdvZTh0cDVtenRsRUJ0SzBCekZJazNrUzJjUzQ?oc=5",
+   "published_utc": "2026-12-07T05:16:00+00:00",
+   "title_original": "央行出手：3045亿元，操作利率1.25%",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "658c9f092125d36f"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Poland’s Tusk Heads to Beijing as EU-China Trade Tensions Grow",
@@ -13304,24 +13393,6 @@
    "live_wire": false,
    "manual": false,
    "id": "55bb8ea8751bf399"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "每日经济新闻",
-   "title_en": "Central Bank's move: 304.5 billion yuan, operating interest rate 1.25%",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZ0doZHlKUVItQmwxR3JQdFBickVGelRNNG1GekFvOENCRVVCQmFkZjNDVEZXMndtY201aUJ0RDEwdnl5RTJBWk4xS0F5Ym5Bd3VGWUtyRmVtNFVHM3o3b3NGYUllQQ?oc=5",
-   "published_utc": "2026-12-07T03:10:00+00:00",
-   "title_original": "央行出手：3045亿元，操作利率1.25%",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a800c8a147a7ecb"
   },
   {
    "source_id": "scmp_business",
@@ -51841,78 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "92d9d6ac8f1477c7"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Financial environment is accommodative, interest rates will continue to rise depending on economic, price and financial conditions - Bank of Japan Governor (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObTRVajR6dWt0NEw1TUJOQVc1NHBQOUVscjlpUEhsS3ZoNVRaSHF0N1ZWTUhTcVN5eFhRWXNhTTlNOGhFdi1FWkJkbkx5amxnNVZLdmVpVDZyREVVbV9BMVZTMnBnclI3cHBVTkI3YktIeFpnNV9mMnZ4UDRrbGM?oc=5",
-   "published_utc": "2026-11-19T01:29:39+00:00",
-   "title_original": "金融環境は緩和的、経済・物価・金融情勢に応じて引き続き利上げ＝日銀総裁（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b3d65948a4add92"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 767.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04UkE0VFN2aHI3V1pCeUhkZTNtcFRvYXN4M0NRWFlCcXJjZWxQdTBUVl80M3FtQVJDd0pYLXVOc29EdGU1NlQ2eGt3ZGVhMHNHbHpCV0lIRFFoQXd2QkNCYg?oc=5",
-   "published_utc": "2026-11-19T01:24:40+00:00",
-   "title_original": "央行今日开展7675亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3c3fc0a5361dcc7f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中华网财经",
-   "title_en": "To protect money withdrawals during tax period, the central bank launches 700.2 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yQXhjUlNLYjZMNnhxVVQtSzFLbVAzQmwtbWczdUVyZlFadlg5RlItRjUxV3VHcnhJZDlmamNKV1NwSlFFekZRcFREY2ZITHhqRGpidzZGYks5alNEZ3lmR3dDZG12ZzBxQkotUEM5QU8tSmc?oc=5",
-   "published_utc": "2026-11-19T01:12:09+00:00",
-   "title_original": "呵护税期走款 央行开展7002亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7fe093c4c1a49372"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Microsoft’s chip packaging deal hands Intel credibility more than revenue",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3pCa3puMG8tMUcyVEJjSlhLMUtseXpiRTh5RzVRREdod1M3SUR0S1dnUnJ6dVhWVmdKX1U3YjhyeVhOekltc2NqSlc4UDUzUUFPMWJ6YU1EeFhvQ2hTdlI1cE9zOWR5anh5cmtUbFNQc3NtX0pSSDhGVFJXUGZmRGdEbmtmd2hlOURWdmhuaE9MQmdwaUFlYzNkc04?oc=5",
-   "published_utc": "2026-11-19T00:53:54+00:00",
-   "title_original": "Microsoft’s chip packaging deal hands Intel credibility more than revenue",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c66122963e137d60"
   },
   {
    "source_id": "manual_ia",
