@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T18:13:03.524151+00:00
+Última coleta: 2026-12-11T18:22:42.170848+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
-  🇨🇳 China          915
-  🇹🇼 Taiwan         307
+  🇨🇳 China          914
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  854
 
 ## O que já está no feed (não repita)
 
   - [china] Minerva unit in MT obtains authorization to export beef to China
   - [china] Brazil's Minerva says Mato Grosso beef plant cleared to export to China
+  - [taiwan] Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
   - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interes
   - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
   - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
-  - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T18:13:03+00:00",
+      "published_utc": "2026-12-11T18:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
