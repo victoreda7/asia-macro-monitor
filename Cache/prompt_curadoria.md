@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T17:22:46.688251+00:00
+Última coleta: 2026-12-11T17:33:04.760142+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          924
   🇨🇳 China          913
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  857
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  856
 
 ## O que já está no feed (não repita)
 
+  - [china] Brazil's Minerva says Mato Grosso beef plant cleared to export to China
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
   - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
   - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
   - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
+  - [china] Xi Puts AI Job Risks on China’s Economic Agenda for First Time
   - [japan] Japan to spend 66.3 trillion yen on defense over 5 years
   - [japan] Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk
   - [china] The central bank has deployed five key tasks in 2027: cutting reserve requirements and interest rates, and sta
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
   - [china] China's Top Meeting Signals Measured Policy Stance in 2027 — Market Talk
   - [japan] [Correcting uneven distribution of tax revenue] Tokyo refutes the opinion of the Ministry of Internal Affairs 
-  - [japan] Yomiuri: Suzuki Looks to the Skies, Aims for 35 Billon Yen Revenue Through Next-generation Mobility by FY30
-  - [china] China Signals Stimulus Status Quo Heading Into 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T17:22:46+00:00",
+      "published_utc": "2026-12-11T17:33:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
