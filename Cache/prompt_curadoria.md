@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T06:12:43.347859+00:00
+Última coleta: 2026-12-11T06:22:52.493921+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
   🇨🇳 China          910
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  860
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  861
 
 ## O que já está no feed (não repita)
 
+  - [china] Soybeans set for weekly gain on robust exports, China trade optimism
+  - [japan] Ex-BOJ official sees policy rate rising to 1.5%
   - [japan] Consumption tax reduction bill Ruling party proposes multiple votes and continues talks House of Councilors sp
   - [china] China blue-chips head for weekly loss as AI jitters hit tech
   - [japan] Semiannual Report on Currency and Monetary Control (Summary)
   - [taiwan] TSMC housewives turn entrepreneurs in Arizona makeover
   - [china] Brazil raises $674 million in debut yuan bond issuance in China
+  - [china] The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity
   - [china] Yuan dips to three-week low as dollar strength, weak fixing weigh
   - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
   - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Soybeans set for weekly gain on strong exports, China trade optimism
   - [japan] Takaichi’s fiscal alchemy gets new reality check
   - [japan] Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk
-  - [taiwan] TSMC Falls 6.0%; Foxconn Technology Drops 2.6%
-  - [korea] Newcomer Enki White Hat Ranks Third in Trading Value Behind Samsung Electronics, SK hynix
-  - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T06:12:43+00:00",
+      "published_utc": "2026-12-11T06:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
