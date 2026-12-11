@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T09:53:12.389951+00:00",
- "collected_at_utc": "2026-12-11T09:53:12.389951+00:00",
+ "generated_at_utc": "2026-12-11T10:03:00.941705+00:00",
+ "collected_at_utc": "2026-12-11T10:03:00.941705+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 926,
-  "china": 904,
+  "japan": 927,
+  "china": 903,
   "taiwan": 307,
   "korea": 863
  },
- "elapsed_s": 57.4,
+ "elapsed_s": 47.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:29:00+00:00"
+   "newest": "2026-12-11T08:43:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:11:15+00:00"
+   "newest": "2026-12-11T06:05:52+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T09:33:09+00:00"
+   "newest": "2026-12-11T09:54:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T09:13:18+00:00"
+   "newest": "2026-12-11T09:48:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T06:56:15+00:00"
+   "newest": "2026-12-11T08:14:24+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:18:00+00:00"
+   "newest": "2026-12-09T13:46:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 24,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T18:47:13+09:00"
+   "newest": "2026-12-11T18:57:09+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T18:47:13+09:00"
+   "newest": "2026-12-11T18:57:30+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T09:52:16+00:00"
+   "newest": "2026-12-11T10:02:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:45:00+00:00"
+   "newest": "2026-12-11T09:57:16+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:43:49+00:00"
+   "newest": "2026-12-11T08:37:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Signals Stimulus Status Quo Heading Into 2027",
+   "url": "https://www.tradingview.com/news/DJN_DN20261211002001:0-china-signals-stimulus-status-quo-heading-into-2027/",
+   "published_utc": "2026-12-11T09:59:00+00:00",
+   "title_original": "China Signals Stimulus Status Quo Heading Into 2027",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "950c84dfbce21d07"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "The weakest yen since July this year, Finance Minister Katayama and Treasurer Mimura put a check on it",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90282",
+   "published_utc": "2026-12-11T09:57:30+00:00",
+   "title_original": "ことし7月以来の円安水準 片山財務相と三村財務官がけん制",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6a9994bf396565ab"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -377,6 +412,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3715274466527a4f"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan not liable for accidents in US nuclear project it finances, trade minister says",
+   "url": "https://www.investing.com/news/economy-news/japan-not-liable-for-accidents-in-us-nuclear-project-it-finances-trade-minister-says-5081429",
+   "published_utc": "2026-12-11T09:42:18+00:00",
+   "title_original": "Japan not liable for accidents in US nuclear project it finances, trade minister says",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "22f3e80ea0b007f9"
   },
   {
    "source_id": "investing_live",
@@ -1572,23 +1624,6 @@
    "id": "59bbee7540ca2096"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261210011433:0-intervention-odds-rise-if-yen-keeps-crossing-mid-160s-lines-market-talk/",
-   "published_utc": "2026-12-11T02:04:00+00:00",
-   "title_original": "Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eec65118d4dbbb89"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Newcomer Enki White Hat Ranks Third in Trading Value Behind Samsung Electronics, SK hynix",
@@ -1919,6 +1954,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4f6ee32fac3e1167"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China property developers face prolonged funding strain despite Beijing’s pledge",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQek1LRnc0Rl9iZlZUYVVEc2pYM2J1Sjd1OW1GS3dxb3FDakJNdngwczBKQmYzYWhNamdNMGNEVjFHYmlQWGtOTW5tdGU3a0hxc1RVUDNNeU5LbHk1WDVLdHN5eWx2d0VkWkp1Y1Z2c19ZbmRwdGJyMzF0RkVkRlBjeXdZWkdWaWVRTEszSnRSM2Y4RlhhY0J1UlpCX2E5VG5tSVRad3FTZTFza3VyYkNqdXJLMTcyX003TlR0N24wTGV5VEpzdUZBeEhEVTA3R0lKY0ttQVRtbDnSAdgBQVVfeXFMUDVFNWtFVlVlTXg5SmpIdGQ4S3ZxRWYtM3Zibjg1NmhOUUtlSlM1TGo1M01VRjZIUG9OX29lTXVfQ1lqSjJuZXg4OTVvR1NCamR0bzBOeGhZUkRRMktseklueE9aV1lNdlZ1TGtYcEhEaFQ5dmV0bEpLWkV6NUhVYTU2Qlh1Vmx3TXZlbHliMXh6V0thclp6R3lEY25kQWdkU3BLRHZFQWZLMTBBZk5TZ3R2OVAtZkl6dVplcmlZTkFRM3NUQXVtS1JKTGZoQmZaY0NVYjJrNjFa?oc=5",
+   "published_utc": "2026-12-10T23:00:09+00:00",
+   "title_original": "China property developers face prolonged funding strain despite Beijing’s pledge",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f09a2a99700cc519"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51857,57 +51909,6 @@
    "live_wire": false,
    "manual": false,
    "id": "323eaa5bc08f8e10"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "JD.com, Inc. Class A Stock 12‑Month Price Target Cut to CNY 124.4, Implies 39% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:bb0a80b1389fd:0-jd-com-inc-class-a-stock-12-month-price-target-cut-to-cny-124-4-implies-39-upside/",
-   "published_utc": "2026-11-18T22:20:00+00:00",
-   "title_original": "JD.com, Inc. Class A Stock 12‑Month Price Target Cut to CNY 124.4, Implies 39% Upside",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ee3c395a5711925f"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China using Trump-Xi 'stability' to build strategic edge, US panel warns",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/china-using-trump-xi-stability-to-build-strategic-edge-us-panel-warns",
-   "published_utc": "2026-11-18T22:12:50.937673+00:00",
-   "title_original": "China using Trump-Xi 'stability' to build strategic edge, US panel warns",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "74e652d1718089b3"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "In Focus | Sign of the times? How China is quietly shifting global trade onto yuan payments",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGl2NThEanM1ZGFQaWxaN0huUkpuZTZrUk1Gd3dsWXJqcWxNTWRld2J1dXhPOEIxZExkYUNwUWp3Z3RZTEpDNEh5ZU4zTUlES29LUmtjM0ZvOXZHNExJdzdJSTRaWGU4Y2xlOE5tQlloYlNiNkI2VkR1M3loeE41UTktbW1sUVB5bVVzaTRvV3F3WFQ0X2VyM3lIb21NZ2FxaGpCS1RHUEtYdDhyMFhiS2g5ZWxvRGMyM19kRF9EVUY?oc=5",
-   "published_utc": "2026-11-18T22:00:10+00:00",
-   "title_original": "In Focus | Sign of the times? How China is quietly shifting global trade onto yuan payments",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "783e9676b495500b"
   },
   {
    "source_id": "manual_ia",
