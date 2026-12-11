@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T14:53:09.792136+00:00
+Última coleta: 2026-12-11T15:13:04.786564+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
-  🇨🇳 China          911
-  🇹🇼 Taiwan         306
+  🇨🇳 China          912
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  858
 
 ## O que já está no feed (não repita)
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japan Govt Eyes Defense Budget of Around 65 Trillion Yen Over 5 Fiscal Years
   - [china] Chinese premier chairs State Council executive meeting
   - [japan] Takaichi’s fiscal alchemy gets new reality check
+  - [china] Regarding RRR and interest rate cuts, the central bank’s latest statement
   - [china] Central Bank: Comprehensive use of multiple monetary policy tools such as reserve requirement ratio and intere
   - [china] Minério de ferro tem queda semanal conforme esperanças de novos estímulos na China diminuem
   - [japan] Japan nears passage of consumption tax cut on food
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The weakest yen since July this year, Finance Minister Katayama and Treasurer Mimura put a check on it
   - [japan] India's tech hub courts Japanese chip investment at Semicon event
   - [japan] South Koreans Buy Cheap Yen, Dollars as Travel Card Exchanges Top 3 Trillion Won
-  - [china] OpenAI sets up first mainland China subsidiary
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T14:53:10+00:00",
+      "published_utc": "2026-12-11T15:13:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
