@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T09:43:10.014962+00:00
+Última coleta: 2026-12-11T09:53:12.389951+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
-  🇨🇳 China          905
+  🇯🇵 Japão          926
+  🇨🇳 China          904
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [japan] India's tech hub courts Japanese chip investment at Semicon event
+  - [japan] South Koreans Buy Cheap Yen, Dollars as Travel Card Exchanges Top 3 Trillion Won
   - [china] OpenAI sets up first mainland China subsidiary
   - [japan] Analysis: Why Japan's consumption tax cut is causing a stir
   - [taiwan] Taiwan Central Bank's Decision Next Week Could Be Close Call — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The unexpired balance of MLF of the People's Bank of China remains at 7.2 trillion yuan, and the next maturity
   - [china] Yuan dips to three-week low as dollar strength, weak fixing weigh
   - [china] Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year
-  - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low By Investing.com
-  - [japan] JGB Yields Drop, Though Early 2027 Uptrend Expected — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T09:43:10+00:00",
+      "published_utc": "2026-12-11T09:53:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
