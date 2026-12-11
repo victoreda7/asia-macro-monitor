@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T00:32:51.699955+00:00
+Última coleta: 2026-12-11T00:43:09.495773+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          904
+  🇯🇵 Japão          905
   🇨🇳 China          920
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  866
+  🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [japan] Long-Term JGB Yields Fall as Chip Stocks Drop — Market Talk
   - [japan] Benchmark JGB yield sinks to near 6-month low as equity selloff boosts demand
   - [japan] Interest Rate (December 10 2026)
   - [japan] Japan's top currency diplomat says excessive forex moves likely to correct
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] India's Assam invites Japanese supply chain investment ahead of Tata chip plant start
   - [japan] TIMEE: Record Q2 margin funds growth while a new hiring service targets JPY 10 billion
   - [china] Breaking | Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami
-  - [china] Trump says US will extend China trade truce ahead of G20 meeting with Xi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T00:32:51+00:00",
+      "published_utc": "2026-12-11T00:43:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

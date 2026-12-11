@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T00:32:51.699955+00:00",
- "collected_at_utc": "2026-12-11T00:32:51.699955+00:00",
+ "generated_at_utc": "2026-12-11T00:43:09.495773+00:00",
+ "collected_at_utc": "2026-12-11T00:43:09.495773+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 904,
+  "japan": 905,
   "china": 920,
   "taiwan": 310,
-  "korea": 866
+  "korea": 865
  },
- "elapsed_s": 36.8,
+ "elapsed_s": 46.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T00:31:10+00:00"
+   "newest": "2026-12-11T00:36:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T00:06:31+00:00"
+   "newest": "2026-12-11T00:30:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-09T13:46:09+00:00"
+   "newest": "2026-12-10T12:04:25+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-10T06:08:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T00:31:40+00:00"
+   "newest": "2026-12-11T00:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-11T00:21:36+00:00"
+   "newest": "2026-12-11T00:38:30+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T19:39:00+00:00"
+   "newest": "2026-12-11T00:18:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-11T09:00:00+09:00"
+   "newest": "2026-12-11T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Long-Term JGB Yields Fall as Chip Stocks Drop — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210011077:0-long-term-jgb-yields-fall-as-chip-stocks-drop-market-talk/",
+   "published_utc": "2026-12-11T00:42:00+00:00",
+   "title_original": "Long-Term JGB Yields Fall as Chip Stocks Drop — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3b64c790f1121542"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -11840,24 +11858,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "https://m.capwhale.com/",
-   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHhvNUFGNmxfUUl6NFZSVEpWTHdZV09DSlFTbFphS19IOG05YUVFem9OQnh5eUZuVlZuVE9wbzQ3dW1PSnp3bHl6bURuTHQyR1I2OE5oNGF0MjJhMlY4UjRkQmM4NlRSU0NVUkp4end0bUpEWWhaMGZhUXBLYXBOUHVtdnRBenJrN1hWc2JvQjU4Zw?oc=5",
-   "published_utc": "2026-12-07T01:32:54+00:00",
-   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b9bd4ecebf379c04"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "新浪网",
    "title_en": "The central bank's reverse repurchase operation achieved a net withdrawal of 382.5 billion yuan on the same day",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTkF1XzNEOFhsVFhEd1lsakp0endMSlJOcXhpT0lWNjNFc012NlJfcWdiUlVKWUJELVU0NzRNc041SUVVS3pkaEVjOA?oc=5",
@@ -11873,6 +11873,24 @@
    "live_wire": false,
    "manual": false,
    "id": "030779cb219d68be"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 340.5 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCZVFQdnc3NVNnZTJwYlJ2cFhWcUJaYU9GYTFueXpjUTd6R1ctNGpGYmxjUlhZQjVFV0Qxd1JZZEY3OW1Hb3l0VjNiRGFrcWU4MTRtV2lSRXh1bUdrQ1hONA?oc=5",
+   "published_utc": "2026-12-07T01:26:04+00:00",
+   "title_original": "央行今日开展3405亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ed33add6e6b4827c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51892,24 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "da739166c8991e88"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "데이터투자",
-   "title_en": "The Bank of Korea is highly likely to raise its benchmark interest rate by 25bp in November amid the strong won.",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DdUZBTjZZSHdWRkl3bGk2dHF5Nmx0b3hDV3pkOFVlMUx1RGNmTDdCd3prZkV5MldCYWRMckZVSDFoZ2FWOWNhTGxxeFR1VGtjRnVpN1R2Wm8xeURhakhlYV8tVFdTbWRtTDBxSmdtRVUzX2s?oc=5",
-   "published_utc": "2026-11-18T02:04:25+00:00",
-   "title_original": "한국은행, 원화 강세 흐름 속 11월 기준금리 25bp 인상 가능성 우세",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f50dbfff7296233"
   },
   {
    "source_id": "manual_ia",
