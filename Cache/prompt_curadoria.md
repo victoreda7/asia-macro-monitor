@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T19:22:42.805248+00:00
+Última coleta: 2026-12-11T19:32:47.802668+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
-  🇨🇳 China          914
+  🇯🇵 Japão          924
+  🇨🇳 China          915
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  853
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan tightens controls on purchases of security-sensitive land
+  - [china] China's cotton production in 2026/27 is expected to fall by 4%, and imports by 11%
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] China's 2026/27 cotton output seen falling 4%, imports down 11%
   - [china] Minerva unit in MT obtains authorization to export beef to China
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan nears passage of consumption tax cut on food
   - [china] China's stock exchanges release bond financing guidelines for home developers
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to ma
-  - [china] The Party Leadership Group of the National Bureau of Statistics conveyed and studied the spirit of the Central
-  - [china] Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T19:22:43+00:00",
+      "published_utc": "2026-12-11T19:32:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
