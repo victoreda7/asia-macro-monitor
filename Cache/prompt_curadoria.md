@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T22:32:45.550319+00:00
+Última coleta: 2026-12-11T22:42:49.621610+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
+  🇯🇵 Japão          926
   🇨🇳 China          914
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  853
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's social support for foreigners lags as rules tighten
   - [china] Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy
   - [china] China clears Minerva, MBRF meat plants for exports
   - [china] Fitch 2027 Chemical Demand To Be Constrained By Weak Property Sector In China, Rising Interest Rates, High Hyd
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ likely to raise key rate next week
   - [japan] Yomiuri: Japan Govt Eyes Defense Budget of Around 65 Trillion Yen Over 5 Fiscal Years
   - [china] The RRR cut and interest rate cut are coming, and the central bank also emphasized the stability of employment
-  - [japan] Nikkei 225 retreats on AI, chip sell-off | NHK WORLD-JAPAN News
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T22:32:45+00:00",
+      "published_utc": "2026-12-11T22:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

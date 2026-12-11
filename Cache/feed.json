@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T22:32:45.550319+00:00",
- "collected_at_utc": "2026-12-11T22:32:45.550319+00:00",
+ "generated_at_utc": "2026-12-11T22:42:49.621610+00:00",
+ "collected_at_utc": "2026-12-11T22:42:49.621610+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 925,
+  "japan": 926,
   "china": 914,
   "taiwan": 308,
-  "korea": 853
+  "korea": 852
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T22:25:34+00:00"
+   "newest": "2026-12-11T22:30:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T20:09:46+00:00"
+   "newest": "2026-12-11T14:51:37+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 23,
+   "count": 22,
    "error": "",
    "newest": "2026-12-11T14:22:54+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T22:30:48+00:00"
+   "newest": "2026-12-11T22:40:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-12T07:15:00+09:00"
+   "newest": "2026-12-12T07:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T22:03:30+00:00"
+   "newest": "2026-12-11T09:43:49+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan's social support for foreigners lags as rules tighten",
+   "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten",
+   "published_utc": "2026-12-11T22:42:48.930712+00:00",
+   "title_original": "Japan's social support for foreigners lags as rules tighten",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8ba9cddbaff5689b"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -51896,23 +51913,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7de5433699655210"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "South Korea rides AI boom to new height as exports hit $1 trillion",
-   "url": "https://asia.nikkei.com/economy/south-korea-rides-ai-boom-to-new-height-as-exports-hit-1-trillion",
-   "published_utc": "2026-11-19T07:32:44.025591+00:00",
-   "title_original": "South Korea rides AI boom to new height as exports hit $1 trillion",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "32d77e3edf1a8c46"
   },
   {
    "source_id": "manual_ia",
