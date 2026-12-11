@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T16:22:43.130809+00:00
+Última coleta: 2026-12-11T16:33:12.297532+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
   - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
   - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
@@ -45,7 +46,6 @@ Total: 3000 manchetes
   - [china] The Party Leadership Group of the National Bureau of Statistics conveyed and studied the spirit of the Central
   - [china] Central Bank: Comprehensive use of various monetary policy tools such as reserve requirement ratio and interes
   - [japan] Finance Minister Katayama and Defense Minister Koizumi enter the official residence to discuss defense spendin
-  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
   - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T16:22:43+00:00",
+      "published_utc": "2026-12-11T16:33:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
