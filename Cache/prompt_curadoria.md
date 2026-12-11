@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T07:32:49.892930+00:00
+Última coleta: 2026-12-11T07:42:43.453451+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          907
+  🇯🇵 Japão          921
+  🇨🇳 China          906
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese Yen Has Room to Strengthen, Albeit in Uneven Way — Market Talk
+  - [japan] The days of BOJ's 'magic' guidance for markets may be numbered
+  - [japan] Japan's finance minister warns market over yen moves
   - [japan] BOJ Rate-Hike View Likely to Hold If Tankan Meets Forecasts — Market Talk
   - [china] Iron ore logs weekly loss as China stimulus hopes fade
   - [japan] Stock price falls by more than 2,200 yen Sell orders centered on AI/semiconductor related stocks
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk
   - [china] Xi Puts AI Job Risks on China’s Economic Agenda for First Time
   - [japan] Bank of Japan likely to raise policy interest rate to around 1.5% at next week's monetary policy meeting (NTV 
-  - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
-  - [china] 25 years on, China's WTO accession fuels debate as its trade surplus swells
-  - [china] Nvidia Chip Prices Jump 30% in China Black Market After US Curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T07:32:50+00:00",
+      "published_utc": "2026-12-11T07:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
