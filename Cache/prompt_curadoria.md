@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T08:32:43.559383+00:00
+Última coleta: 2026-12-11T08:42:42.997958+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          923
-  🇨🇳 China          906
+  🇯🇵 Japão          925
+  🇨🇳 China          905
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  864
+  🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [japan] Benchmark JGB yield sinks to 7-month low as equity selloff boosts haven demand
   - [china] China blue-chips register weekly loss as AI jitters hit tech
   - [japan] [Topical topic on Yahoo! Comments] "Aggressive fiscal policy is a contributing factor to pressure on the yen's
   - [china] Sharp decline in China's oil consumption cements last year as demand peak, think tank says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan core inflation seen above BOJ price target for third month: Reuters poll
   - [japan] Regional companies will continue to raise wages ``at the same level as this year'' in FY2027 - Bank of Japan s
   - [japan] Local companies will continue raising wages ``at the same level as this year'' in FY2027 - Bank of Japan surve
-  - [japan] Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T08:32:43+00:00",
+      "published_utc": "2026-12-11T08:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
