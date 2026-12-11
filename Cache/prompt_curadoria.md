@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T10:33:45.208382+00:00
+Última coleta: 2026-12-11T10:42:43.497039+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          926
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
   - [china] China's Top Meeting Signals Measured Policy Stance in 2027 — Market Talk
   - [japan] Yomiuri: Suzuki Looks to the Skies, Aims for 35 Billon Yen Revenue Through Next-generation Mobility by FY30
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots
   - [china] Soybeans set for weekly gain on robust exports, China trade optimism
   - [japan] Ex-BOJ official sees policy rate rising to 1.5%
-  - [japan] Consumption tax reduction bill Ruling party proposes multiple votes and continues talks House of Councilors sp
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T10:33:45+00:00",
+      "published_utc": "2026-12-11T10:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
