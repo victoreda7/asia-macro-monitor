@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T13:12:58.741002+00:00
+Última coleta: 2026-12-11T13:22:50.747858+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          921
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Takaichi announces $413bn defense budget for next five years
+  - [japan] Japan PM commits 66 trillion yen to defense over 5 years
   - [china] Next week, 256 billion yuan of reverse repos will mature in the central bank’s open market
   - [taiwan] Taiwan Semiconductor's November sales show AI spending continues, Wedbush says
   - [japan] BOJ likely to raise key rate next week
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] IMM PE acquires Kolon Industries’ display, chip materials businesses for $166 million
   - [japan] Where will the Takaichi administration head? Blind spots and fiscal risks of the huge ruling party, Ushio Shio
   - [china] China Vanke seeks second extension on yuan note due December 28, sources say
-  - [japan] Analysis-The days of BOJ’s ’magic’ guidance for markets may be numbered
-  - [japan] Japanese Yen Has Room to Strengthen, Albeit in Uneven Way — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T13:12:58+00:00",
+      "published_utc": "2026-12-11T13:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
