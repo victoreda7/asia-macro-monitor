@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T03:33:04.831572+00:00
+Última coleta: 2026-12-11T03:42:45.543601+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          912
+  🇯🇵 Japão          914
   🇨🇳 China          914
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  863
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  862
 
 ## O que já está no feed (não repita)
 
+  - [japan] Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says
+  - [japan] Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk
   - [japan] BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk
   - [japan] Bank of Japan likely to raise policy interest rate to around 1.5% at next week's monetary policy meeting (NTV 
   - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
   - [korea] Seoul stocks open sharply lower on AI funding, rate hike fears
   - [japan] Long-Term JGB Yields Fall as Chip Stocks Drop — Market Talk
-  - [japan] Benchmark JGB yield sinks to near 6-month low as equity selloff boosts demand
-  - [japan] Interest Rate (December 10 2026)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T03:33:05+00:00",
+      "published_utc": "2026-12-11T03:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

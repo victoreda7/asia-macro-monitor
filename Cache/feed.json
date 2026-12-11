@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T03:33:04.831572+00:00",
- "collected_at_utc": "2026-12-11T03:33:04.831572+00:00",
+ "generated_at_utc": "2026-12-11T03:42:45.543601+00:00",
+ "collected_at_utc": "2026-12-11T03:42:45.543601+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 912,
+  "japan": 914,
   "china": 914,
-  "taiwan": 311,
-  "korea": 863
+  "taiwan": 310,
+  "korea": 862
  },
- "elapsed_s": 49.6,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T03:30:25+00:00"
+   "newest": "2026-12-11T03:36:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T02:54:55+00:00"
+   "newest": "2026-12-11T03:36:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 21,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T03:32:12+00:00"
+   "newest": "2026-12-11T03:37:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T00:32:50+00:00"
+   "newest": "2026-12-10T21:32:11+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:09:00+00:00"
+   "newest": "2026-12-11T03:16:30+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N466011:0-itochu-others-to-acquire-singapore-based-bw-epic-cosan-for-about-100-billion-yen-nikkei-says/",
+   "published_utc": "2026-12-11T03:37:01+00:00",
+   "title_original": "Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9b26f4bf2b1539c0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261210011614:0-yen-weakness-is-likely-result-of-sluggish-investment-in-japan-market-talk/",
+   "published_utc": "2026-12-11T03:32:00+00:00",
+   "title_original": "Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "559bfab8ce101c4c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -4800,7 +4834,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3pfaGt4VjRqOTVEY3NFV3BHTVI0RGR2VnpUN3lNRlFnMVB4N2R5MFZDNXM2QXVoRGwyZWg5d1JidDA0MUt4TTVLSGgwYzY3djYxbFV4Um5wN0p6QzEzRlpFUE14T05zdHAyMERkMnhiWEU3M0c5bW1jTk5LcnlPMHExOXRjRXM2elRMclRhcGJIdzh0d1VGQktCckd0QzMtYXpUQUtnU3dIYTNkdmQwdDR4cUIzUQ?oc=5",
    "published_utc": "2026-12-09T21:48:24+00:00",
@@ -51873,40 +51907,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5e361b1579b4621a"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Samsung Electronics downplays concerns about neocloud firms and AI bubble",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUNyLVVjeVRlazF5djhJOTlXeGpvODRMeGJSWmFqRWJpSE9nZjk3WEpvRkhmVG41WDc1R3VoNVVDbHFwaDNBanpXWE9xWDJZbGlsU2NoaGpGMlhFOVlBN3B1QlQzSjdOaGhTZklFdFZVTXBuY0IwdWZnS3lSUWFvNi1LODN2NXRoem9IWXFoREljdmxfanZsc0ZxLVlKM01HWmlXYjhBMlBKR00xU1YyVGM4MWtBYkpxOGNFZ2VOY2lZUQ?oc=5",
-   "published_utc": "2026-11-18T09:09:00+00:00",
-   "title_original": "Samsung Electronics downplays concerns about neocloud firms and AI bubble",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1aa7276fe6415a47"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan completes Asia's largest single offshore wind project off central coast, connecting 1 GW of capacity to supply TSMC in 2027",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelpqdEl3TXRDdjBlUmhJXzdzSTFaOW5xOTF4R2wxZkRHY1Z3cnh2YWRQVDJiYUpQUFE1cnloM2NvYS1mbzZkSXhoYmV1b0dCZUJxSWROUWZLQXlIN3FnaVpDdzBZb2gzRVl2eXZhXzJLcmNwanVWRkZGZGNfMlBiNnpVRW1uSWxTRkpyWmt6WjVjZ0hN?oc=5",
-   "published_utc": "2026-11-18T09:07:26+00:00",
-   "title_original": "Taiwan completes Asia's largest single offshore wind project off central coast, connecting 1 GW of capacity to supply TSMC in 2027",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "93daa25de044176c"
   },
   {
    "source_id": "manual_ia",
