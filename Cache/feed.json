@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T08:12:44.374589+00:00",
- "collected_at_utc": "2026-12-11T08:12:44.374589+00:00",
+ "generated_at_utc": "2026-12-11T08:22:42.761801+00:00",
+ "collected_at_utc": "2026-12-11T08:22:42.761801+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 922,
+  "japan": 923,
   "china": 906,
-  "taiwan": 308,
+  "taiwan": 307,
   "korea": 864
  },
- "elapsed_s": 29.6,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-11T08:06:46+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T07:43:06+00:00"
+   "newest": "2026-12-11T08:06:46+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-11T09:00:00+09:00"
+   "newest": "2026-12-11T16:30:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-11T07:38:01+00:00"
+   "newest": "2026-12-11T08:15:00+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T16:58:59+09:00"
+   "newest": "2026-12-11T17:17:02+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T07:05:11+00:00"
+   "newest": "2026-12-11T08:06:35+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T07:45:00+00:00"
+   "newest": "2026-12-11T08:07:24+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:28:00+00:00"
+   "newest": "2026-12-11T03:16:30+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -878,6 +878,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5ec384ec966cd084"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXVMRjhDTm9TMEJsNDU1UU9UM1pSV3ZlU2dmc0dVTllSRGczQjJxWFJ3aFZtM0FmdDAzSk1waklKLU4zbkJ5a083WmFudlMzXzh2T1cyc3dvcldBZ1F6b2NuVDBjaFN5UmRSNU9WUWl5ZE9qSXh1b2h0aXg3cm5oa3lpak14MDVKamwzMldMUEt3MERRTkRFMFktYTBGNmdUbkVVTVllYUV6eUdKZDZJYjRCb19TdFZ2QmVFS3dkb3JlYk9HM2Q3Qg?oc=5",
+   "published_utc": "2026-12-11T03:54:00+00:00",
+   "title_original": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "abbb716c29837946"
   },
   {
    "source_id": "tradingview_live",
@@ -51891,23 +51908,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0e945b49897ac64e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia, Micron and TSMC Face a Massive Wave of Bearish Bets",
-   "url": "https://www.tradingview.com/news/gurufocus:2a75666ad094b:0-nvidia-micron-and-tsmc-face-a-massive-wave-of-bearish-bets/",
-   "published_utc": "2026-11-18T19:11:12+00:00",
-   "title_original": "Nvidia, Micron and TSMC Face a Massive Wave of Bearish Bets",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "981a10eac51ed133"
   },
   {
    "source_id": "manual_ia",
