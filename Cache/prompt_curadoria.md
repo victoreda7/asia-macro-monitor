@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T06:04:55.593647+00:00
+Última coleta: 2026-12-11T06:12:43.347859+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          920
-  🇨🇳 China          911
+  🇨🇳 China          910
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  859
+  🇰🇷 Coreia do Sul  860
 
 ## O que já está no feed (não repita)
 
@@ -47,6 +47,7 @@ Total: 3000 manchetes
   - [korea] SK hynix to build memory chip packaging plant in Malaysia
   - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
   - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
+  - [korea] Samsung, SK hynix to amass $272bn in surplus funds: BOK
   - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
   - [japan] Yen Hovers Above 161 as Katayama Reiterates FX Stance — Market Talk
   - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Falls 6.0%; Foxconn Technology Drops 2.6%
   - [korea] Newcomer Enki White Hat Ranks Third in Trading Value Behind Samsung Electronics, SK hynix
   - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
-  - [japan] Japan food price hikes move forward ahead of consumption tax cut
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T06:04:55+00:00",
+      "published_utc": "2026-12-11T06:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
