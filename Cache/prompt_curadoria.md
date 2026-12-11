@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T17:03:30.713936+00:00
+Última coleta: 2026-12-11T17:12:42.444196+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
-  🇨🇳 China          913
-  🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  859
+  🇨🇳 China          912
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  858
 
 ## O que já está no feed (não repita)
 
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
+  - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
   - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
+  - [taiwan] TSMC Just Delivered Welcome News for Nvidia Stock Investors
+  - [taiwan] Wedbush Has a Strong Message for TSMC Stock Fans
   - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
   - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
   - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] [Correcting uneven distribution of tax revenue] Tokyo refutes the opinion of the Ministry of Internal Affairs 
   - [japan] Yomiuri: Suzuki Looks to the Skies, Aims for 35 Billon Yen Revenue Through Next-generation Mobility by FY30
   - [china] China Signals Stimulus Status Quo Heading Into 2027
-  - [china] China blue chips post weekly loss on AI jitters
-  - [japan] Japan not liable for accidents in US nuclear project it finances, trade minister says
-  - [japan] The weakest yen since July this year, Finance Minister Katayama and Treasurer Mimura put a check on it
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T17:03:30+00:00",
+      "published_utc": "2026-12-11T17:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T17:03:30.713936+00:00",
- "collected_at_utc": "2026-12-11T17:03:30.713936+00:00",
+ "generated_at_utc": "2026-12-11T17:12:42.444196+00:00",
+ "collected_at_utc": "2026-12-11T17:12:42.444196+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 925,
-  "china": 913,
-  "taiwan": 303,
-  "korea": 859
+  "china": 912,
+  "taiwan": 305,
+  "korea": 858
  },
- "elapsed_s": 77.5,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T12:02:39+00:00"
+   "newest": "2026-12-11T08:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T09:02:21+00:00"
+   "newest": "2026-12-11T06:00:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T16:54:25+00:00"
+   "newest": "2026-12-11T17:08:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 27,
    "error": "",
    "newest": "2026-12-11T14:22:54+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T16:51:53+00:00"
+   "newest": "2026-12-11T17:11:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:39:49+00:00"
+   "newest": "2026-12-10T23:53:19+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -363,6 +363,23 @@
    "id": "58fde6170de5fd6d"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Caught Between Trump and China, Japan to Boost Defense Spending — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261211004913:0-caught-between-trump-and-china-japan-to-boost-defense-spending-wsj/",
+   "published_utc": "2026-12-11T16:59:00+00:00",
+   "title_original": "Caught Between Trump and China, Japan to Boost Defense Spending — WSJ",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c547d6830382db55"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
@@ -378,6 +395,40 @@
    "live_wire": false,
    "manual": false,
    "id": "49aa207bb0657844"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
+   "url": "https://www.tradingview.com/news/gurufocus:f81b809fa094b:0-tsmc-just-delivered-welcome-news-for-nvidia-stock-investors/",
+   "published_utc": "2026-12-11T16:43:46+00:00",
+   "title_original": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8fbf4a05551a9132"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Wedbush Has a Strong Message for TSMC Stock Fans",
+   "url": "https://www.tradingview.com/news/gurufocus:377d258e6094b:0-wedbush-has-a-strong-message-for-tsmc-stock-fans/",
+   "published_utc": "2026-12-11T16:33:31+00:00",
+   "title_original": "Wedbush Has a Strong Message for TSMC Stock Fans",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f193c87dfa429c61"
   },
   {
    "source_id": "nikkei_asia",
@@ -1555,40 +1606,6 @@
    "id": "351582008bd017bc"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44O07R:0-sk-group-chairman-sees-robust-memory-chip-demand-backed-by-ai-agents-humanoid-robots/",
-   "published_utc": "2026-12-11T06:29:41+00:00",
-   "title_original": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "931ca6356efffff1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Soybeans set for weekly gain on robust exports, China trade optimism",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M03V:0-soybeans-set-for-weekly-gain-on-robust-exports-china-trade-optimism/",
-   "published_utc": "2026-12-11T06:21:45+00:00",
-   "title_original": "Soybeans set for weekly gain on robust exports, China trade optimism",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2c9d081519348c3d"
-  },
-  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Ex-BOJ official sees policy rate rising to 1.5%",
@@ -1604,23 +1621,6 @@
    "live_wire": false,
    "manual": false,
    "id": "855656efaff902ed"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China blue-chips head for weekly loss as AI jitters hit tech",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0BQ:0-china-blue-chips-head-for-weekly-loss-as-ai-jitters-hit-tech/",
-   "published_utc": "2026-12-11T05:01:51+00:00",
-   "title_original": "China blue-chips head for weekly loss as AI jitters hit tech",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "be83ea24eef28a69"
   },
   {
    "source_id": "boj_whatsnew",
@@ -1883,24 +1883,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c64a028b9166e996"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond?",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2Ny1sSGdwdEViU09relVhbTdzSGdyV2NsTnVrQzk1QnJ5WjQwdE9UU2Jac2hwbl8wb3hxZTBwVlZ3dmxoOXZCbElpSUtlc3NN?oc=5",
-   "published_utc": "2026-12-11T03:07:04+00:00",
-   "title_original": "美联储加息，中国货币政策如何应对？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "75b6c01143e1bdba"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -6810,6 +6792,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d8c2530e09d340bb"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36氪",
+   "title_en": "When the Federal Reserve raises interest rates, how will China’s monetary policy respond?",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwWGhLR3lyVzNjVnQ2b1JjcjNnM3ZOeWkwSVpabzFHZDZOR0Z6akJWSkJoR2NfOHU0YTdLcGtyOXQ5SlhHQVRBdGFkUmlqUQ?oc=5",
+   "published_utc": "2026-12-09T15:44:00+00:00",
+   "title_original": "美联储加息，中国货币政策如何应对？",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e2f21c3f6a4c9d7"
   },
   {
    "source_id": "gn_tw_cna",
