@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T11:02:53.119356+00:00
+Última coleta: 2026-12-11T11:13:04.915699+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
-  🇨🇳 China          904
+  🇨🇳 China          905
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  864
+  🇰🇷 Coreia do Sul  863
 
 ## O que já está no feed (não repita)
 
+  - [china] OpenAI sets up first mainland China subsidiary with supply chain focus - report
   - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk
   - [japan] Corporate Price Outlooks Key Focus in BOJ Tankan — Market Talk
   - [japan] BOJ Tankan Expected to Back Rate-Hike Case — Market Talk
-  - [china] Ohashi Technica Inc - Notice Concerning Liquidation Of Consolidated Subsidiary In China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T11:02:53+00:00",
+      "published_utc": "2026-12-11T11:13:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
