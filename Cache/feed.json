@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T00:05:07.864920+00:00",
- "collected_at_utc": "2026-12-11T00:05:07.864920+00:00",
+ "generated_at_utc": "2026-12-11T00:12:44.272380+00:00",
+ "collected_at_utc": "2026-12-11T00:12:44.272380+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 903,
-  "china": 921,
-  "taiwan": 309,
-  "korea": 867
+  "japan": 902,
+  "china": 920,
+  "taiwan": 310,
+  "korea": 868
  },
- "elapsed_s": 173.0,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T16:30:00+00:00"
+   "newest": "2026-12-10T23:55:23+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": "",
    "newest": "2026-12-09T01:30:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T00:03:40+00:00"
+   "newest": "2026-12-11T00:10:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-10T22:18:47+00:00"
+   "newest": "2026-12-11T00:08:47+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-11T08:45:00+09:00"
+   "newest": "2026-12-11T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T23:02:55+00:00"
+   "newest": "2026-12-10T11:51:25+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Chinese car export exceeds 10 million units for the first time",
+   "url": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
+   "published_utc": "2026-12-11T00:08:47+00:00",
+   "title_original": "中国車輸出 初の1000万台突破",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0656e11472f67c65"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Sinbon sees semiconductor equipment demand through 2030, capex over 5x",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYjc4UXZpc3VHSWlLNUZoRUtjTGJYRF9qUkVSNzFkQTdLSVI0amxpMHNNRDZuRW1FaHhMMS1DUUprTEZYZVVqeS1UNlluWDZIUkxuZURBR2RtenRmZ0plLTVuczFhRFo3aGxYN1NUUVFyQ1BicEdxWW5pUFFxM2lNOE8tVkRRWldGOHpRY0lkckVFNEpkcW8tYWE1emFhYWhqb3Jv?oc=5",
+   "published_utc": "2026-12-10T23:55:23+00:00",
+   "title_original": "Sinbon sees semiconductor equipment demand through 2030, capex over 5x",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0916f5519452619a"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "더트래커",
@@ -536,6 +570,23 @@
    "live_wire": false,
    "manual": false,
    "id": "61f005bbc4ff60d1"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "BOJ Watchers Expect Rate Hikes in Both December and March",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
+   "published_utc": "2026-12-10T21:00:00+00:00",
+   "title_original": "BOJ Watchers Expect Rate Hikes in Both December and March",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "09f68c88d347eef3"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3467,25 +3518,6 @@
    "id": "1e83963f1ac5fee2"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
-   "published_utc": "2026-12-10T00:30:21+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e713304f54e1b540"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -3572,6 +3604,25 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
+   "published_utc": "2026-12-10T00:07:11+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7232,8 +7283,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -7247,7 +7298,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -8300,6 +8351,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bfbe93d4571715cd"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung rethinks SiC, GaN chip plans as key executives depart",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHJ4NVpCNEJ5cWNXSlZiZkZuUDlQUUdnNWRiOU1FaGRLTEprdnFtWkRSS2VfaVpaMEZVOGJoYWdrQXVWTlRmS2w3d05ISm14b3FydzlISVhGYVNkV0w2alpsXy16blc3VzhpdGxPZTdlRGc2Sl8xbE9SdTl0Wmp6LTVKUjdDQ2U2MmtaNVhMSy1CaU5DUHVhU29FbUU?oc=5",
+   "published_utc": "2026-12-08T03:22:47+00:00",
+   "title_original": "Samsung rethinks SiC, GaN chip plans as key executives depart",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fd9511e6697668e6"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51844,75 +51912,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2f72af92b26390b6"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机新浪网",
-   "title_en": "The central bank's 700.2 billion reverse repurchase, with an interest rate of 1.25%, fully meets the needs of traders | People's Bank of China | Overnight reverse repurchase_Sina News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SY29fNUZOWjhWemlWcF9xRmxkRnQ2V1Z5Rkg4Y0x6eDQ5TWUzNmRVTEt6MDZ3V1lhWVF1R1l6dTNOQnVia3NaOHpvYTV2VzBjMzV4c2lqa3Y3NXBkQVdtOC1NQQ?oc=5",
-   "published_utc": "2026-11-18T01:34:00+00:00",
-   "title_original": "央行 7002 亿逆回购，利率 1.25% 全额满足交易商需求|中国人民银行|隔夜逆回购_新浪新闻",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf4ff381735e0763"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan eyes dropping nonnuclear principle reference from arms export rules",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aXzhaYkEwQ0p6QUtmLUdRSVZZa2NGZ1RJYlFWMWxDUVdBdXBQbDlPX05jdjQ0WmhMejZtYlpnNExSWHNQalJlVExTRzdsM3B3VHh5NGtubXhLZw?oc=5",
-   "published_utc": "2026-11-18T01:32:00+00:00",
-   "title_original": "Japan eyes dropping nonnuclear principle reference from arms export rules",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2a29af89df1ce6a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机网易网",
-   "title_en": "The central bank conducts 700.2 billion yuan in overnight reverse repurchase operations today",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BQVVCNU1kTF8ydmxNQXZ3ZkhiY1NhZTFKUHRJNWYzTDR0MDJKVnNQWkdZX0Y1bHVUTFRoU2gyQklyUWU0N1ZCOTJnUXRTMHU2NzI0N3dyT0drd1o2N2lpeVd3?oc=5",
-   "published_utc": "2026-11-18T01:31:04+00:00",
-   "title_original": "央行今日进行7002亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "46506fa1ae3b73a5"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Announcement of 40-year JGBs to Be Issued in November 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/announcement/auct20261118e.htm",
-   "published_utc": "2026-11-18T01:30:00+00:00",
-   "title_original": "Announcement of 40-year JGBs to Be Issued in November 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "99c4640b479bcb42"
   },
   {
    "source_id": "manual_ia",
