@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T22:03:16.121366+00:00",
- "collected_at_utc": "2026-12-11T22:03:16.121366+00:00",
+ "generated_at_utc": "2026-12-11T22:12:41.781909+00:00",
+ "collected_at_utc": "2026-12-11T22:12:41.781909+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 925,
-  "china": 913,
+  "china": 914,
   "taiwan": 308,
-  "korea": 854
+  "korea": 853
  },
- "elapsed_s": 56.0,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:43:00+00:00"
+   "newest": "2026-12-11T12:02:39+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-11T21:49:30+00:00"
+   "newest": "2026-12-11T22:05:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T20:09:46+00:00"
+   "newest": "2026-12-11T14:51:37+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-12-11T14:22:54+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T22:02:04+00:00"
+   "newest": "2026-12-11T22:11:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T18:36:54+00:00"
+   "newest": "2026-12-11T15:37:25+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-12T06:45:00+09:00"
+   "newest": "2026-12-12T07:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T10:06:56+00:00"
+   "newest": "2026-12-11T09:43:49+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy",
+   "url": "https://www.investing.com/analysis/nvidias-china-chip-controversy-exposes-deep-cracks-in-us-export-policy-200693434",
+   "published_utc": "2026-12-11T21:40:22+00:00",
+   "title_original": "Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "df8c4c87d87c0490"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -398,24 +416,6 @@
    "id": "c4f71f287d0b1482"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Reasons why housing loans are becoming more and more 50 years old...The Bank of Japan warns of the risks of ultra-long-term loans and rising interest rates in household finances [Explanation by a former Bank of Japan FP]",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0lXQkpRcmUwWFlDSDRxaThZUFVCc0NlM2NWRzRtcDBkQ211M0ViYmUtT1pPY09rRWRia2tfWE9mSWxfcVlZbzRQYWdXdVZPbkItbllPV05ZTG9yMXNPMWttTDF0Mmg2TUtWLUNUUUdtcEFfQ1ZaTjFXc2RRc0h4cEhVa3lnQW1E?oc=5",
-   "published_utc": "2026-12-11T20:20:34+00:00",
-   "title_original": "住宅ローン「50年化」が進む理由…日銀が注意喚起する超長期ローン、金利上昇で家計に潜むリスク【日銀出身FPが解説】",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ace1dea132f061f4"
-  },
-  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "Will many restaurants close down due to the consumption tax cut? Restaurant chains are already implementing \"survival strategies\" | Life | Toyo Keizai Online",
@@ -450,6 +450,24 @@
    "live_wire": false,
    "manual": false,
    "id": "14f14a33c3c11870"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Reasons why housing loans are becoming more and more 50 years old...The Bank of Japan warns of the risks of ultra-long-term loans and rising interest rates in household finances [Explanation by a former Bank of Japan FP]",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVBBZEhpMTFqcG80alM4TDJYVVB2cFdxV2JBZUJjYzljNEZ5d0o4Q0hwajkwMzBXWXIzMGZwakFMYjNPbUJsT2o0aEhLbnMyWEQzN0psQVlBWFl3ZTFVZS1xUlRUbG5lM0sxa245X3JNcjA3R3BremJpRW9DSDZWVUl5UW9ScGd2?oc=5",
+   "published_utc": "2026-12-11T20:08:48+00:00",
+   "title_original": "住宅ローン「50年化」が進む理由…日銀が注意喚起する超長期ローン、金利上昇で家計に潜むリスク【日銀出身FPが解説】",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef15b614c681e4ad"
   },
   {
    "source_id": "nikkei_asia",
@@ -5979,25 +5997,6 @@
    "id": "fe6ba5045f23a3c9"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
-   "published_utc": "2026-12-10T00:30:21+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e713304f54e1b540"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -6102,6 +6101,25 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
+   "published_utc": "2026-12-10T00:07:11+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51895,24 +51913,6 @@
    "live_wire": false,
    "manual": false,
    "id": "32d77e3edf1a8c46"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "에너지경제신문",
-   "title_en": "② In the era of 1,200 trillion won in debt, the interest rate on mortgage loans rises... both borrowers and banks ‘sigh’ [Money+]",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xS1otb0NwVFVVdHZmX000SFRkVDZ4ZU9HYkdVa0dKel9VMEs4dUdHSXNkTDVuU2xILWZXSEliZTV0Q0NFN1dhb0xIb3FXanhKM1NJT2ZtSV81RWtyUGc?oc=5",
-   "published_utc": "2026-11-19T07:29:49+00:00",
-   "title_original": "②빚 1200조 시대, 주담대 금리↑...차주도 은행도 ‘한숨’ [머니+]",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a1b349e18c73580"
   },
   {
    "source_id": "manual_ia",
