@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T02:52:49.317487+00:00
+Última coleta: 2026-12-11T03:03:05.473024+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          912
-  🇨🇳 China          913
+  🇯🇵 Japão          911
+  🇨🇳 China          914
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  865
 
 ## O que já está no feed (não repita)
 
+  - [china] 25 years on, China's WTO accession fuels debate as its trade surplus swells
   - [china] Iron ore heads for weekly loss as China stimulus hopes fade
+  - [korea] TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger
   - [japan] Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161
-  - [japan] BOJ signals conviction of broadening wage gains next year
   - [korea] SK hynix to build memory chip packaging plant in Malaysia
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's top currency diplomat says excessive forex moves likely to correct
   - [china] Chinese car export exceeds 10 million units for the first time
   - [taiwan] Sinbon sees semiconductor equipment demand through 2030, capex over 5x
-  - [korea] Korea-US interest rate gap widens to 1%p... The Bank of Korea imposes an additional increase on household loan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T02:52:49+00:00",
+      "published_utc": "2026-12-11T03:03:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

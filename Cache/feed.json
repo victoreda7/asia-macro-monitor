@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T02:52:49.317487+00:00",
- "collected_at_utc": "2026-12-11T02:52:49.317487+00:00",
+ "generated_at_utc": "2026-12-11T03:03:05.473024+00:00",
+ "collected_at_utc": "2026-12-11T03:03:05.473024+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 912,
-  "china": 913,
+  "japan": 911,
+  "china": 914,
   "taiwan": 310,
   "korea": 865
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 50.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T18:49:07+00:00"
+   "newest": "2026-12-11T02:28:09+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T02:36:37+00:00"
+   "newest": "2026-12-11T02:48:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T02:36:21+00:00"
+   "newest": "2026-12-11T02:48:18+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T01:38:22+00:00"
+   "newest": "2026-12-11T02:43:15+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T11:34:35+09:00"
+   "newest": "2026-12-11T12:00:40+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T11:34:35+09:00"
+   "newest": "2026-12-11T12:00:40+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-11T01:42:13+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T02:51:00+00:00"
+   "newest": "2026-12-11T03:00:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "25 years on, China's WTO accession fuels debate as its trade surplus swells",
+   "url": "https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells",
+   "published_utc": "2026-12-11T03:03:03.586663+00:00",
+   "title_original": "25 years on, China's WTO accession fuels debate as its trade surplus swells",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5a1b24822cd8402"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Iron ore heads for weekly loss as China stimulus hopes fade",
@@ -363,6 +380,23 @@
   },
   {
    "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+   "url": "https://www.tradingview.com/news/stocktwits:49ff22938094b:0-tsla-spcx-slip-overnight-as-terafab-samsung-and-tsmc-reportedly-vie-for-chip-talent-gary-black-sees-merger-talks-returning-in-weeks/",
+   "published_utc": "2026-12-11T02:47:04+00:00",
+   "title_original": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5819b8084efd4cfc"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
    "title_en": "Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161",
    "url": "https://www.tradingview.com/news/cnbctv:0826de3c5094b:0/",
@@ -377,23 +411,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f591a34713f28c58"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ signals conviction of broadening wage gains next year",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M023:0-boj-signals-conviction-of-broadening-wage-gains-next-year/",
-   "published_utc": "2026-12-11T02:36:17+00:00",
-   "title_original": "BOJ signals conviction of broadening wage gains next year",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c30b8e02476279f7"
   },
   {
    "source_id": "korea_herald_biz",
@@ -452,7 +469,7 @@
    "source_name": "NHK 経済",
    "title_en": "NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
-   "published_utc": "2026-12-11T02:30:21+00:00",
+   "published_utc": "2026-12-11T02:30:00+00:00",
    "title_original": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
    "region": "japan",
    "topics": [
@@ -1766,7 +1783,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb01EQThxM3pzLWdWTkxCWUhOYTdUbmx0NTdMQVFBdW42VXoyX1dWTV9RTDhfZ3hQZGRlbVlKOWZSOE01dWYwcmp3eVEtbUFUeHFjTnVBN2ZIVkRSYTZuLUZwVER6TkRkMWU0djhMQk1yMlcxQ2tmTU1tYnRZUW9raWVVRkhIZzNCWG4zR3dSRmh1WWhjX2NmMHRnM0plOE51dlJXeF9hbTVncmQwRTZ6UQ?oc=5",
    "published_utc": "2026-12-10T13:53:01+00:00",
@@ -2436,6 +2453,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8607f58ae441e9be"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "부산일보",
+   "title_en": "U.S. interest rate rises 0.25%P, impact on Korean economy felt",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zMjJGbG1MbHNWZzVZZnJPbWk4Z01uOENlTHZobk1XVGV4ckU4a2Q1QjdrN0hTNi1HWXdSbXN4UG1RdHo3WVVYZVRJNlJXNmFucGo4ZDAxaWEtRHRVSWpZXzkzVFBlOEVCOXRuMkhGOTF2UzQ2REpsUA?oc=5",
+   "published_utc": "2026-12-10T09:34:36+00:00",
+   "title_original": "美 금리 0.25%P ↑, 韓 경제 파장 촉각",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "51511e0865a58c1d"
   },
   {
    "source_id": "gn_kr_bok",
@@ -4229,6 +4263,25 @@
    "id": "1e83963f1ac5fee2"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "MBC 뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
+   "published_utc": "2026-12-10T00:30:21+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e713304f54e1b540"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -4315,25 +4368,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
-   "published_utc": "2026-12-10T00:07:11+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -35524,6 +35558,24 @@
    "id": "26681175b0961bb1"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Full text of BOK statement on monetary policy decision in Nov.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTT1h1cHkwcEZiQndXUjhDTjBtVnhpRFg4eWt2UXJ4aDgzajlTSXNkS1lqUWowTlliYzJ3aTB5My1jSXRJZnhETXZwSGlERWFiTlZVLUljbXJIdw?oc=5",
+   "published_utc": "2026-11-26T08:00:00+00:00",
+   "title_original": "Full text of BOK statement on monetary policy decision in Nov.",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7381c48b2ded5d3a"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "SK Hynix seeks TSMC 3nm expertise as Micron steps up hiring",
@@ -36636,24 +36688,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a5a8e10801a4ed2e"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Full text of BOK statement on monetary policy decision in Nov.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTT1h1cHkwcEZiQndXUjhDTjBtVnhpRFg4eWt2UXJ4aDgzajlTSXNkS1lqUWowTlliYzJ3aTB5My1jSXRJZnhETXZwSGlERWFiTlZVLUljbXJIdw?oc=5",
-   "published_utc": "2026-11-26T01:37:49+00:00",
-   "title_original": "Full text of BOK statement on monetary policy decision in Nov.",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7381c48b2ded5d3a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51872,40 +51906,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3256fa004742b5c5"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "[Exclusive] 1 Trillion Won Investment in Rare Earth Supply Chain... National Growth Fund’s First ‘Core Minerals’ Pick: POSCO International",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wV2FJOEtXQlZ6OEZHNTFrMThrVTJlcExqU21YX0g5cVIzZmIxMjNUWGtEajlyQmFkWnJSUWxMWnZmNGRVRHZXdWJJUzU3Y3M5WEgw?oc=5",
-   "published_utc": "2026-11-18T08:00:00+00:00",
-   "title_original": "[Exclusive] 1 Trillion Won Investment in Rare Earth Supply Chain... National Growth Fund’s First ‘Core Minerals’ Pick: POSCO International",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "140002254e9ea09d"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "In the face of the budget situation, the budget bill is being decided one after another by each stan..",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wVGpicm5WYWhpMm1NRmJSTWtLRE1TeWpkX2FJZVE4bXNZeUs1UzF0RVh6cUsyTWRkUjdoRGprS1lGbVFOUXpKN0xFemxvVVBWdlNj?oc=5",
-   "published_utc": "2026-11-18T08:00:00+00:00",
-   "title_original": "In the face of the budget situation, the budget bill is being decided one after another by each stan..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4962f77e3067625c"
   },
   {
    "source_id": "manual_ia",
