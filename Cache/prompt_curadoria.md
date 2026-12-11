@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T01:32:43.370339+00:00
+Última coleta: 2026-12-11T01:43:02.495263+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          908
-  🇨🇳 China          916
+  🇨🇳 China          915
   🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  866
+  🇰🇷 Coreia do Sul  867
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan food price hikes move forward ahead of consumption tax cut
+  - [china] The central bank launched a 256 billion yuan overnight reverse repurchase operation today
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053
   - [china] Central Bank: On December 11, it launched a 256 billion yuan overnight reverse repurchase operation
   - [japan] Japan Might Tap Fed Facility to Defend Yen — Market Talk
+  - [korea] What Stock Super Investors Are Buying Now: Semiconductor Rout Draws Top Buyers
   - [japan] BREAKING NEWS: Japan to take decisive action anytime vs. yen's slide: finance minister
   - [japan] Japan steps up currency warnings as officials flag excessive FX moves
+  - [korea] Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains Th
   - [japan] Japan MOF To Auction Y700.0B Of 20-Year Govt Bonds Dec 17
   - [japan] Japan MOF To Auction Y3.1T Of TD-Bills Dec 17
   - [korea] Seoul stocks open sharply lower on AI funding, rate hike fears
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips
   - [china] Nvidia CEO to tell lawmakers he used ’poor judgment’ and lay out plan to limit China’s access to chips
   - [china] Trump says US will extend trade truce with China
-  - [japan] Japan poised to tighten money-laundering safeguards at unlisted firms
-  - [china] Nvidia's chief executive must tell parliamentarians that he made an “error of judgment” and present a plan to 
-  - [china] Seacon Shipping Group Says Subsidiary Enters Loan Agreement With Industrial Bank Shanghai Branch
-  - [japan] Local Fiscal Council: Tokyo Metropolitan Government’s proposal for specific measures to review the allocation 
-  - [china] Hong Yuan 3Q 2026: Revenue $41.02K, EPS ($0) — 10-Q Summary
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T01:32:43+00:00",
+      "published_utc": "2026-12-11T01:43:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T01:32:43.370339+00:00",
- "collected_at_utc": "2026-12-11T01:32:43.370339+00:00",
+ "generated_at_utc": "2026-12-11T01:43:02.495263+00:00",
+ "collected_at_utc": "2026-12-11T01:43:02.495263+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 908,
-  "china": 916,
+  "china": 915,
   "taiwan": 310,
-  "korea": 866
+  "korea": 867
  },
- "elapsed_s": 29.9,
+ "elapsed_s": 48.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T01:22:33+00:00"
+   "newest": "2026-12-11T01:31:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T01:12:23+00:00"
+   "newest": "2026-12-11T01:30:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,9 +161,9 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 19,
+   "count": 22,
    "error": "",
-   "newest": "2026-12-09T01:30:00+00:00"
+   "newest": "2026-12-11T01:30:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
-   "newest": "2026-12-11T01:31:11+00:00"
+   "newest": "2026-12-11T01:35:37+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T17:40:21+00:00"
+   "newest": "2026-12-10T20:42:43+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T01:32:10+00:00"
+   "newest": "2026-12-11T01:39:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-11T10:00:00+09:00"
+   "newest": "2026-12-11T10:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T11:51:25+00:00"
+   "newest": "2026-12-11T01:23:11+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,60 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan food price hikes move forward ahead of consumption tax cut",
+   "url": "https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut",
+   "published_utc": "2026-12-11T01:43:00.944143+00:00",
+   "title_original": "Japan food price hikes move forward ahead of consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "97295f157c8504e6"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "m.capwhale.com",
+   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXZhNFlXM1JIUllYUjdSdlZUN19OV1BPbzNWelFldy1XOVBXQWZNNWxkdlNEeV92aG9hazk0Vnd5SHp5YnZ5Yk81YXlpYWNwaEpsSlB5alB5QlFKdWFmemJSTGduUFBid1JGaHg1MDdUVFl5VWRDR1lqamxLWEpRdllOd3NyejNnNGF5a2dyT3ZJdw?oc=5",
+   "published_utc": "2026-12-11T01:35:37+00:00",
+   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9ef27ef86b6d6f4f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053",
+   "url": "https://www.tradingview.com/news/dpa_afx:ace18945b3b64:0-china-sets-yuan-central-parity-at-6-7088-fri-vs-6-7053/",
+   "published_utc": "2026-12-11T01:34:38+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7088 FRI VS 6.7053",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eb45a29cb9ca1200"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "同花顺",
@@ -380,6 +434,23 @@
    "id": "af5f6735cfdfad9c"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "What Stock Super Investors Are Buying Now: Semiconductor Rout Draws Top Buyers",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13XzVPZGt6c0hiYjBuV3JBZW1QdldPZnVod0w4aTBhaDJzMWIxNVg3NGNzOXZ1WTBvcGlNNjJLMWpBZG1Cd3lyWjcxMG1KMEE?oc=5",
+   "published_utc": "2026-12-11T01:23:11+00:00",
+   "title_original": "What Stock Super Investors Are Buying Now: Semiconductor Rout Draws Top Buyers",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "279e91a41b16dd31"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan to take decisive action anytime vs. yen's slide: finance minister",
@@ -413,6 +484,24 @@
    "live_wire": true,
    "manual": false,
    "id": "611531500a883abd"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVFEybjdpN0xSMFBzdWR3NFZTbVowdnRla1oyWldMVUVvcEtzQUo0VzNhTnhLdXE2Q05yN1dUTHNGanMtb3RqY0tLMlgyNEk?oc=5",
+   "published_utc": "2026-12-11T01:00:36+00:00",
+   "title_original": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a09187f6e9a69a6"
   },
   {
    "source_id": "tradingview_live",
@@ -2390,7 +2479,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "한국일보",
    "title_en": "The Bank of Korea also pressures to raise interest rates due to the US's announcement of additional tightening... The impact of high interest rates increases",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEUjVJc0ctbE1ZYXRtZGowaW1SX05oQl8xMmUwMjh6Y3M3UjNLTktFSVFxamFMQ0o2T05kZWtwQWQtcnRlc05JUmtJaGtLS0hxYzlDM0dTaTZMSVBzMkpobzRIeHlYZThHRU9sVWt30gFzQVVfeXFMT0RfNjJ1ZF8xX3RqWmpvQm1XMU5IRmVFbHZLTTZZenhfMDQ2ZmREakh2R0xYT2J6ak9QaHpOcnRKUnBwcmEwRE9vM0JPdFlqYzU5U2JlN3AyakRYc0lmQUhSek9Bczg4Z3JRZ0U2bElOR0JZMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EXzYydWRfMV90alpqb0JtVzFOSEZlRWx2S002WXp4XzA0NmZkRGpIdkdMWE9iempPUGh6TnJ0SlJwcHJhMERPbzNCT3RZamM1OVNiZTdwMmpEWHNJZkFIUnpPQXM4OGdyUWdFNmxJTkdCWTDSAXNBVV95cUxPRF82MnVkXzFfdGpaam9CbVcxTkhGZUVsdktNNll6eF8wNDZmZERqSHZHTFhPYnpqT1Boek5ydEpScHByYTBET28zQk90WWpjNTlTYmU3cDJqRFhzSWZBSFJ6T0FzODhnclFnRTZsSU5HQlkw?oc=5",
    "published_utc": "2026-12-10T07:17:00+00:00",
    "title_original": "美 추가 긴축 예고에 한은도 금리 인상 압박…고금리 충격 커진다",
    "region": "korea",
@@ -2401,7 +2490,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "52fb881c61254dd9"
+   "id": "e65cfa05ce83cafe"
   },
   {
    "source_id": "investing_econ",
@@ -3743,25 +3832,6 @@
    "id": "1e83963f1ac5fee2"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlN1ZkaUYyeDVPUEdCWGFUaFV4WGxtdUVrXzlfNnZlSWloRC03VVdCSHRaYW9NUUtFUHFmVFllYi1Ba24ydU1YbzJiMGxUMUVaMU1MRFJUd3BEai1NWWpveXExUXNadXF1YkNRMVdiZFAwbURX0gF0QVVfeXFMT3JDRkczWENjM3pEbHZTWFJEVGptNEFiWmMwU0MwYlBPV1J2czVEXzBaUzY1MWh4TmRJVnBVYldOQm5uX3Q0MFR0TUFuWmY4QjVXM252RUF5N2twSDM2ZGM1TTdfXzFLWkMzeW5nUEFsZEtHOEg?oc=5",
-   "published_utc": "2026-12-10T00:30:21+00:00",
-   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e713304f54e1b540"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) Seoul stocks open sharply higher after Fed's rate hike",
@@ -3848,6 +3918,25 @@
    "live_wire": false,
    "manual": false,
    "id": "1192260fa0f67ca7"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Bank of Korea says, “US monetary policy will take a tightening stance to stabilize prices for the time being.”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWdIBYEFVX3lxTE9taUFYVV9NZnZDaWdGamlKNUtvbWdrWnF2cWZZR0FLbnltYXJVdjlCZlNYR1JPbUZqbkNDeF8wSTljSWtJU1pGQXNjbkVmTXdFekdFQmlpV3BYYzc5SUpSWQ?oc=5",
+   "published_utc": "2026-12-10T00:07:11+00:00",
+   "title_original": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cc5cfa7e4d840834"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -8426,7 +8515,7 @@
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeV9CWWlUNGRiOWpreDBWcGpSc1VuMHdIY0tvNjdlQklMSFFTMHRMV0RkSkE3VDViZlZxZldWbzkyT3FEVnlKX2ltR1dXTUdBcFMyVVYtdUxLMXpEc0M0V2dYZkd4QkdrZnNaT0lDVHFBdFZ5TW1zbWVSOWYzX2tlWmZwMUxiZ3Nqa0piRE1FeHBtXzUtMzJMUzFna0tYbllT?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnRNQmdEdWcydGVMM1p6ZExZZUV5VHVjYkQ4WVpxdHY0ZmtvWHFKWlpBd0MwMHNrbnJXd01LNUh4dEQ1SXBwT21abmpvODgyS1laQnBJeHFRS0pVOVZCOVhSdGh6aEtwWE9lY095d0Z5YURncnNIM3JzcGh4NkhoVXYwMmx2YUdoMzJ4LU83NmpVZXQ2R0E?oc=5",
    "published_utc": "2026-12-08T04:51:25+00:00",
    "title_original": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
    "region": "taiwan",
@@ -8437,7 +8526,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "1c512089e21c0857"
+   "id": "55a793eb740c3c57"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51821,92 +51910,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3ccc1d1ba3ffdf73"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "조세일보",
-   "title_en": "Will the Bank of Korea raise interest rates in November and suggest further hikes? Bond market ‘tension’",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yLXNDN2ttZlJMOWtkckJfYjQzQWhjTVZOYVZYOHNDa3lkVW9QYzlkMVdaYU84WXhRT1ZKYjdzT3Z3UllkU1hfcnlURDJ5SU9WM2hsZ3A3b1V6ZTBoMXB3MmhiejdSUVQxTVpUek5Naw?oc=5",
-   "published_utc": "2026-11-18T04:02:41+00:00",
-   "title_original": "한은, 11월 금리 올리고 추가 인상 시사할까…채권시장 ‘긴장’",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "241485e6f1a1c02d"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "UBS Group Sees Yuan Rising to 6.25 in Most Bullish Market Call",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2hSQ1JJUG5PS1Q0VGZvOTd5Tmw0RWxqODZQWjNncktmU1ctTkdheGxEX0kyc0pBUGJMZ1JXUllQQmI1LU9vcVNRTEFRVG5YQWZNUHFQSUpVRXlOMUw0T1FsYXA2N0VzbXVLUFphQkp5RElaVTdkWl9BT21ON0lKMjd5Nkt4U1JPamVJX2ptYmp5QnNKMVRDNlR0bW1HLW1MUW1veFM3OGliV2pYdmFaTkJ5TQ?oc=5",
-   "published_utc": "2026-11-18T04:01:00+00:00",
-   "title_original": "UBS Group Sees Yuan Rising to 6.25 in Most Bullish Market Call",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0fdd0ee37f510cbe"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "PBOC Sets Strongest Yuan Fix Since 2022 to Allow Further Gains",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWktWbDdabmdxdFFjUXFFZkFPRnlxY2tOVlk0a2U0ZUM5VENHVlRnNDZoemFGSWdCbGRjTWpSbHI5X09pSUg1dENHaFZQTUhqTnRMNjlJYmM1ZHVObllRYTkwQm1obDJONnEwWkZiSEZuV0dJbWpuVm5GMHZQbEJ6VVR1VUROYTdfbXJDSWRZQ3Npd3lDektpZkhnLVJyejh4eG5LalUyS01IWFRRM28wTmxINA?oc=5",
-   "published_utc": "2026-11-18T03:53:00+00:00",
-   "title_original": "PBOC Sets Strongest Yuan Fix Since 2022 to Allow Further Gains",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d6fb89bd3bd78da"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 20-Year JGBs on November 18, 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261118.htm",
-   "published_utc": "2026-11-18T03:35:00+00:00",
-   "title_original": "Auction Result of 20-Year JGBs on November 18, 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "225858d7380e8a37"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Xi, Putin blast Western 'protectionism', sanctions as Trump lands in China",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb21UOHp4X2E2V05LRUhhUjhnSzI5b1NmNDRVQWhCb2RTV3gwQng0N3lKQ2lnV3JrbjB2cTBpSkNObTdwbXowR2d0UEt5NFp5blJtallNRjdFSjNoVDdxNkNXWFI4bmpETEV5TUs2OE16WW1lLTR0NkZCbEdXZF9OVDVycUFYV2p2aklNS3dR?oc=5",
-   "published_utc": "2026-11-18T03:21:00+00:00",
-   "title_original": "Xi, Putin blast Western 'protectionism', sanctions as Trump lands in China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d64aa2913d226300"
   },
   {
    "source_id": "manual_ia",
