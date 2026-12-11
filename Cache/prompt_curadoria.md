@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T16:42:42.689018+00:00
+Última coleta: 2026-12-11T16:53:55.685057+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          925
   🇨🇳 China          913
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  858
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  859
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
   - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China blue chips post weekly loss on AI jitters
   - [japan] Japan not liable for accidents in US nuclear project it finances, trade minister says
   - [japan] The weakest yen since July this year, Finance Minister Katayama and Treasurer Mimura put a check on it
-  - [japan] India's tech hub courts Japanese chip investment at Semicon event
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T16:42:42+00:00",
+      "published_utc": "2026-12-11T16:53:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
