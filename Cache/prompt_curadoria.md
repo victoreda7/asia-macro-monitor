@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T02:03:34.645360+00:00
+Última coleta: 2026-12-11T02:12:43.627273+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          907
-  🇨🇳 China          914
+  🇯🇵 Japão          910
+  🇨🇳 China          912
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  868
+  🇰🇷 Coreia do Sul  867
 
 ## O que já está no feed (não repita)
 
+  - [japan] Takaichi’s fiscal alchemy gets new reality check
+  - [japan] Intervention Odds Rise if Yen Keeps Crossing Mid-160s Lines — Market Talk
+  - [japan] Many smaller Japan firms expected to sustain wage hikes next year, BOJ says
   - [taiwan] TSMC Falls 6.0%; Foxconn Technology Drops 2.6%
+  - [korea] Newcomer Enki White Hat Ranks Third in Trading Value Behind Samsung Electronics, SK hynix
   - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
   - [japan] Japan food price hikes move forward ahead of consumption tax cut
   - [korea] Exports up 83 pct in first 10 days of Dec.
@@ -44,6 +48,7 @@ Total: 3000 manchetes
   - [japan] Nikkei May Fall After U.S. Inflation Raises Prospects of Fed Tightening — Market Talk
   - [china] China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit
   - [china] Trump Says US Will Extend Its Trade Truce With China
+  - [japan] Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention
   - [japan] Yen exchange rate temporarily fell to the low 161 yen level to the dollar, the weakest yen level in about 4 an
   - [china] China’s Strategy in the Race for AI Chip Supremacy
   - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [taiwan] SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers — Barrons.com
   - [japan] Bank of Japan will discuss raising policy interest rate to 1.5% at next week's decision meeting, first rate hi
   - [japan] BOJ Watchers Expect Rate Hikes in Both December and March
-  - [japan] Bank of Japan's Monetary Policy Board Meeting: Policy Rate to be Raised to 1.5% in Response to Upside Risks to
-  - [china] China says it will aim for more balanced trade, as another Trump-Xi meet looms
-  - [china] Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gai
-  - [taiwan] TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October
-  - [japan] Bank of Japan's monetary policy meeting adjusts by raising policy interest rate to 1.5%... to respond to the r
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T02:03:34+00:00",
+      "published_utc": "2026-12-11T02:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
