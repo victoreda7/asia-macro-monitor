@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T21:42:43.984553+00:00
+Última coleta: 2026-12-11T21:52:43.721043+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          925
-  🇨🇳 China          913
+  🇯🇵 Japão          924
+  🇨🇳 China          914
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  854
 
 ## O que já está no feed (não repita)
 
+  - [china] China clears Minerva, MBRF meat plants for exports
   - [china] Fitch 2027 Chemical Demand To Be Constrained By Weak Property Sector In China, Rising Interest Rates, High Hyd
   - [japan] Extension of Diet session; focus on plenary vote on consumption tax reduction bill
   - [japan] Will many restaurants close down due to the consumption tax cut? Restaurant chains are already implementing "s
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The RRR cut and interest rate cut are coming, and the central bank also emphasized the stability of employment
   - [china] Chinese premier chairs State Council executive meeting
   - [japan] Takaichi’s fiscal alchemy gets new reality check
-  - [china] Regarding RRR and interest rate cuts, the central bank’s latest statement
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T21:42:44+00:00",
+      "published_utc": "2026-12-11T21:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
