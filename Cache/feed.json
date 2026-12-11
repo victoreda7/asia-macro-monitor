@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T05:52:42.170276+00:00",
- "collected_at_utc": "2026-12-11T05:52:42.170276+00:00",
+ "generated_at_utc": "2026-12-11T06:04:55.593647+00:00",
+ "collected_at_utc": "2026-12-11T06:04:55.593647+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 919,
-  "china": 912,
+  "japan": 920,
+  "china": 911,
   "taiwan": 310,
   "korea": 859
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 162.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:21:00+00:00"
+   "newest": "2026-12-11T03:19:09+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T05:51:36+00:00"
+   "newest": "2026-12-11T06:00:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T05:12:57+00:00"
+   "newest": "2026-12-11T05:54:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T03:54:00+00:00"
+   "newest": "2026-12-11T04:03:21+00:00"
   },
   {
    "source_id": "ked_global",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T12:30:00+09:00"
+   "newest": "2026-12-11T15:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 22,
+   "count": 21,
    "error": "",
    "newest": "2026-12-11T01:30:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T14:43:00+09:00"
+   "newest": "2026-12-11T14:56:13+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T13:24:08+09:00"
+   "newest": "2026-12-11T14:58:22+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T05:51:52+00:00"
+   "newest": "2026-12-11T06:03:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Consumption tax reduction bill Ruling party proposes multiple votes and continues talks House of Councilors special committee",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+   "published_utc": "2026-12-11T05:56:13+00:00",
+   "title_original": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b9a3080d81640658"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -532,6 +550,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ec6ba243e5b61627"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Regional companies will continue to raise wages ``at the same level as this year'' in FY2027 - Bank of Japan survey (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWRTS29vU19VUG5uM3dla05sUS1SdVI5RThtYmVlank1S3RPMlFrQ1daMDFjTzlUcTRJVC1sRThLLTNyQklDQndWV1J0Sm1oVFRBZW5zZEhWVG0wazExR1dxNDhOa1AwY3NRdDVHMERVSnVlZV9EYzBrQzBVQ0pzMGR3SkNjeHdhNDVFaF9n?oc=5",
+   "published_utc": "2026-12-11T03:39:58+00:00",
+   "title_original": "地域企業、27年度も「今年度並み」賃上げ継続＝日銀調査 (ロイター)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "46016392d1e7ef7a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -790,24 +825,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3d0168b969b8f06a"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
-   "published_utc": "2026-12-11T02:34:35+00:00",
-   "title_original": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1159e8961c1d1e3"
   },
   {
    "source_id": "gn_tw_cna",
@@ -8407,8 +8424,8 @@
    "id": "311e8bd080b6c8fb"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Draft growth strategy plan Sales of domestically produced semiconductors to reach 15 trillion yen in 2030",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88579",
    "published_utc": "2026-12-08T11:18:31+00:00",
@@ -8422,7 +8439,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3218a9838c3b5709"
+   "id": "2c7377c185e57ab5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -24323,24 +24340,6 @@
    "id": "6142596d7fc8ed13"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlVOdTFWUFhpMzdTRWt3VDhRYWRfZjNSVDZ3U3FnU1NweVhQSjNtb1lrSDJxVHZzR2RSVXBKcWZmbk9KWmU0WjZmVzNtajFac0d4RUhSbDBoc0tpTjl3YkhIVktGUlVpdWowN0VZNTdHMjk0eElNTmt3U1FoUzFfa3R1b2ZJYXRHNjJJTWU0NWdZX1lfamtxb01mTVQ1NThsZC1tN042a2lDUDVhaElYa2djZEpEUFVHcDFYZG1fVQ?oc=5",
-   "published_utc": "2026-12-01T08:39:31+00:00",
-   "title_original": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d2805f9d3de543b"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand",
@@ -24563,6 +24562,24 @@
    "live_wire": false,
    "manual": false,
    "id": "62d2ebd1b2cb3ba3"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlVOdTFWUFhpMzdTRWt3VDhRYWRfZjNSVDZ3U3FnU1NweVhQSjNtb1lrSDJxVHZzR2RSVXBKcWZmbk9KWmU0WjZmVzNtajFac0d4RUhSbDBoc0tpTjl3YkhIVktGUlVpdWowN0VZNTdHMjk0eElNTmt3U1FoUzFfa3R1b2ZJYXRHNjJJTWU0NWdZX1lfamtxb01mTVQ1NThsZC1tN042a2lDUDVhaElYa2djZEpEUFVHcDFYZG1fVQ?oc=5",
+   "published_utc": "2026-12-01T08:00:00+00:00",
+   "title_original": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8d2805f9d3de543b"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51888,23 +51905,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6d60eb3ed16ebf6d"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Nvidia stops shipping US-approved AI chips to China",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0dHN3dEWU8xaElLV21veDdXMWI3eUpBYWNYV2ZXSWZTUkJLX3dELUNmeEZhSGtlczFEMWFjXzZMTWhNRUJrZnlHT0VqN0ZYcXZwQ1dXTzJLSnJCREtWZXhQWVlQY20waTh4WlVZNmVTemVLM1l4UXNrbUJDd3p4OUhweklHT2F2SDRXTXpiWTRab3dIalpnQjVJNmc?oc=5",
-   "published_utc": "2026-11-18T12:08:59+00:00",
-   "title_original": "Nvidia stops shipping US-approved AI chips to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "93e3cc172f49cf42"
   },
   {
    "source_id": "manual_ia",

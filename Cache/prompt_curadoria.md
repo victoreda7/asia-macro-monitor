@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T05:52:42.170276+00:00
+Última coleta: 2026-12-11T06:04:55.593647+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          919
-  🇨🇳 China          912
+  🇯🇵 Japão          920
+  🇨🇳 China          911
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  859
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax reduction bill Ruling party proposes multiple votes and continues talks House of Councilors sp
   - [china] China blue-chips head for weekly loss as AI jitters hit tech
   - [japan] Semiannual Report on Currency and Monetary Control (Summary)
   - [taiwan] TSMC housewives turn entrepreneurs in Arizona makeover
@@ -28,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low
   - [japan] BOJ's Premature Rate Increases Could Derail Japan Investment Cycle — Market Talk
   - [japan] Japan core inflation seen above BOJ price target for third month: Reuters poll
+  - [japan] Regional companies will continue to raise wages ``at the same level as this year'' in FY2027 - Bank of Japan s
   - [japan] Local companies will continue raising wages ``at the same level as this year'' in FY2027 - Bank of Japan surve
   - [japan] Itochu, Others To Acquire Singapore-Based Bw Epic Cosan For About 100 Billion Yen, Nikkei Says
   - [japan] Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk
@@ -43,7 +45,6 @@ Total: 3000 manchetes
   - [korea] TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger
   - [japan] Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161
   - [korea] SK hynix to build memory chip packaging plant in Malaysia
-  - [japan] Last-minute adjustments to vote on consumption tax reduction bill, ruling party considering extending session
   - [china] Mainland China's new export tax rebate system is on the way, Zicheng calls on Taiwanese businessmen to re-exam
   - [japan] NVIDIA CEO “Strengthening measures such as understanding the location of semiconductors”
   - [china] As the U.S. Tightens AI Chip Export Licensing, China Accelerates Its Domestic Computing Foundation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Newcomer Enki White Hat Ranks Third in Trading Value Behind Samsung Electronics, SK hynix
   - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
   - [japan] Japan food price hikes move forward ahead of consumption tax cut
-  - [korea] Exports up 83 pct in first 10 days of Dec.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T05:52:42+00:00",
+      "published_utc": "2026-12-11T06:04:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
