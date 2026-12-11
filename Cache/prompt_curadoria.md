@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T05:22:41.488860+00:00
+Última coleta: 2026-12-11T05:32:48.276483+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          920
-  🇨🇳 China          911
+  🇯🇵 Japão          919
+  🇨🇳 China          912
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  859
 
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [china] Analysis: China Targets Housing Glut in Renewed Push to Revive Property Market
   - [taiwan] The Central Bank convened the Board of Supervisors on the 17th and the All-China Federation of Real Estate Bro
   - [japan] BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk
+  - [china] Xi Puts AI Job Risks on China’s Economic Agenda for First Time
   - [japan] Bank of Japan likely to raise policy interest rate to around 1.5% at next week's monetary policy meeting (NTV 
   - [japan] Bank of Japan Monetary Policy Meeting to discuss interest rate hike from 17th
   - [china] 25 years on, China's WTO accession fuels debate as its trade surplus swells
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI
   - [japan] Japan food price hikes move forward ahead of consumption tax cut
   - [korea] Exports up 83 pct in first 10 days of Dec.
-  - [china] On December 11, the central bank launched a 256 billion yuan overnight reverse repurchase operation.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T05:22:41+00:00",
+      "published_utc": "2026-12-11T05:32:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
