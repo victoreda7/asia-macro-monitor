@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-11T10:52:42.714833+00:00",
- "collected_at_utc": "2026-12-11T10:52:42.714833+00:00",
+ "generated_at_utc": "2026-12-11T11:02:53.119356+00:00",
+ "collected_at_utc": "2026-12-11T11:02:53.119356+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 926,
-  "china": 903,
+  "japan": 925,
+  "china": 904,
   "taiwan": 307,
   "korea": 864
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 39.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T08:29:00+00:00"
+   "newest": "2026-12-11T08:43:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T06:00:10+00:00"
+   "newest": "2026-12-11T10:50:26+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-11T10:50:02+00:00"
+   "newest": "2026-12-11T10:52:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T10:22:44+00:00"
+   "newest": "2026-12-11T10:48:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-11T09:22:34+00:00"
+   "newest": "2026-12-11T10:43:42+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-11T19:33:00+09:00"
+   "newest": "2026-12-11T19:53:54+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-11T08:30:08+00:00"
+   "newest": "2026-12-11T10:55:56+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-11T10:52:18+00:00"
+   "newest": "2026-12-11T11:02:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T06:34:00+00:00"
+   "newest": "2026-12-11T03:34:23+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-11T10:08:24+00:00"
+   "newest": "2026-12-11T10:28:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-11T10:43:40+00:00"
+   "newest": "2026-12-11T10:59:50+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,14 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-10T23:53:19+00:00"
+   "newest": "2026-12-11T01:39:49+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0QX:0-jiangsu-wuyang-automation-control-technology-plans-to-invest-1-5-billion-yuan-in-project/",
+   "published_utc": "2026-12-11T10:43:46+00:00",
+   "title_original": "Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "264790a28837e9ab"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-11T10:33:00+00:00",
@@ -360,7 +377,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "58fde6170de5fd6d"
+   "id": "92817fa2ee1e93ee"
   },
   {
    "source_id": "tradingview_live",
@@ -395,6 +412,23 @@
    "live_wire": true,
    "manual": false,
    "id": "4e3d11f748c26489"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Correcting uneven distribution of tax revenue] Tokyo refutes the opinion of the Ministry of Internal Affairs and Communications and the Local Fiscal Council...Governor Koike: \"Maybe it would be better to change the name of the government office.\"",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TeGplazJIZ1lRV1hoTGQzMm42Tm1KQ3BZS1hiXzU4QXhqcV8wVWpZOVA2U3htR0RnSFZiRUhUQ1JEaTEta0laVy1rUnJOUURqSTNGUTFvVDZrM3JTQUVYR05XcHFYTW1EUkt4QlBTaUs0Qkh5dmNZTnBMZER1bUU?oc=5",
+   "published_utc": "2026-12-11T10:28:00+00:00",
+   "title_original": "【税収の偏在是正】東京都が総務省・地方財政審の見解に反論…小池知事「役所の名前を変えた方がいいんじゃないか」",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "32c27bf9d3404a87"
   },
   {
    "source_id": "tradingview_live",
@@ -1209,10 +1243,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
+   "source_name": "Investing.com UK",
    "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUxKVWV4ZkVYQk8xMHYxMDNKVS1qR0FVWW5ldmt6VDdfUG9VZGU0bFVSQS1wWDh1TFhONGNJTVJtekJPNHVQNnBtVkJoSXhkc21FTVk5WGNiTUZjQ2g1WmkwZEd4dXBrdUpkQmwweXJmZ0RleFhDSVY0dUoyeUp2V2Q1anVJeXJ6NktrZm5UUWJ6Vm91Q1lBaFZrTDhLYnlqcGFjVG5jUkJMRDQ2UTk4WVF0MmdhQ1RxWkktamxwRVpHcE5OTUItXzFn?oc=5",
-   "published_utc": "2026-12-11T03:53:19+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXVMRjhDTm9TMEJsNDU1UU9UM1pSV3ZlU2dmc0dVTllSRGczQjJxWFJ3aFZtM0FmdDAzSk1waklKLU4zbkJ5a083WmFudlMzXzh2T1cyc3dvcldBZ1F6b2NuVDBjaFN5UmRSNU9WUWl5ZE9qSXh1b2h0aXg3cm5oa3lpak14MDVKamwzMldMUEt3MERRTkRFMFktYTBGNmdUbkVVTVllYUV6eUdKZDZJYjRCb19TdFZ2QmVFS3dkb3JlYk9HM2Q3Qg?oc=5",
+   "published_utc": "2026-12-11T03:54:00+00:00",
    "title_original": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
    "region": "japan",
    "topics": [
@@ -1222,7 +1256,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "bc7bcd0fd2718dda"
+   "id": "abbb716c29837946"
   },
   {
    "source_id": "tradingview_live",
@@ -1516,23 +1550,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d89cafb676ad3951"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161",
-   "url": "https://www.tradingview.com/news/cnbctv:0826de3c5094b:0/",
-   "published_utc": "2026-12-11T02:43:38+00:00",
-   "title_original": "Japan’s senior finance ministry officials warn speculators after Yen stumbles past 161",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f591a34713f28c58"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51890,23 +51907,6 @@
    "live_wire": false,
    "manual": false,
    "id": "49bc7f28924483ee"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan to raise interest rates in December and again by end-March, economists say",
-   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-interest-rates-in-december-and-again-by-endmarch-economistssay-5037220",
-   "published_utc": "2026-11-18T22:30:51+00:00",
-   "title_original": "Bank of Japan to raise interest rates in December and again by end-March, economists say",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a62c8110800126d0"
   },
   {
    "source_id": "manual_ia",

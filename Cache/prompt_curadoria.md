@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T10:52:42.714833+00:00
+Última coleta: 2026-12-11T11:02:53.119356+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
-  🇨🇳 China          903
+  🇯🇵 Japão          925
+  🇨🇳 China          904
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  864
 
 ## O que já está no feed (não repita)
 
+  - [china] Jiangsu Wuyang Automation Control Technology Plans To Invest 1.5 Billion Yuan In Project
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
   - [china] China Longyuan Power Logs November 2026 Power Generation 7.2 Million Mwh
   - [china] China's Top Meeting Signals Measured Policy Stance in 2027 — Market Talk
+  - [japan] [Correcting uneven distribution of tax revenue] Tokyo refutes the opinion of the Ministry of Internal Affairs 
   - [japan] Yomiuri: Suzuki Looks to the Skies, Aims for 35 Billon Yen Revenue Through Next-generation Mobility by FY30
   - [china] China Signals Stimulus Status Quo Heading Into 2027
   - [china] China blue chips post weekly loss on AI jitters
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Corporate Price Outlooks Key Focus in BOJ Tankan — Market Talk
   - [japan] BOJ Tankan Expected to Back Rate-Hike Case — Market Talk
   - [china] Ohashi Technica Inc - Notice Concerning Liquidation Of Consolidated Subsidiary In China
-  - [korea] SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots
-  - [china] Soybeans set for weekly gain on robust exports, China trade optimism
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T10:52:42+00:00",
+      "published_utc": "2026-12-11T11:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
