@@ -7,20 +7,34 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-12T03:08:53.505214+00:00
+Última coleta: 2026-12-12T18:49:09.296759+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          926
-  🇨🇳 China          915
+  🇯🇵 Japão          929
+  🇨🇳 China          919
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  852
+  🇰🇷 Coreia do Sul  845
 
 ## O que já está no feed (não repita)
 
+  - [china] US-China AI safety talks falter under fresh chip export curbs
+  - [china] China convoca GM e outras montadoras dos EUA por projeto de lei sobre segurança de veículos conectados
+  - [japan] National Secretary General Shinba consumption tax reduction bill “Accept the committee’s rejection and make a 
+  - [china] Cream Puffs, Shrimp Chips, and Massive Lines: Inside China's Fresh Snack Craze — Barrons.com
+  - [china] China calls on GM and other US automakers to discuss bill on connected vehicle safety
+  - [japan] U.S. "encouraged" by Japan's higher defense spending plan: spokesman
+  - [taiwan] Lin Jialong meets with Ito Yasuichi and hopes that Taiwan and Japan will accelerate the promotion of the Econo
+  - [japan] The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal
+  - [china] UN Security Council should respect Sudan's sovereignty in adjusting sanctions regime: Chinese envoy
+  - [taiwan] Wei Shangao takes over from Pelosi and advocates strict control of AI chip exports
+  - [china] Central Bank: Strengthen financial support for the real economy! Comprehensive use of various monetary policy 
+  - [korea] Addition of "Malatan" and exclusion of "bracken" to Korean price survey...Reflecting changes in household cons
+  - [japan] [October retail prices] One serving of ginger-grilled set meal is the highest in Fukui City at 1,463 yen. The 
   - [japan] The dangerous logic of the "debt arms expansionists" who seek defense spending of 70 trillion to 80 trillion y
   - [korea] Semiconductor, Leveraged ETFs Draw 53 Trillion Won in U.S. Overnight Trading's First Week
   - [japan] Ahead of tax cuts, moves to bring forward food price increases
   - [korea] Shin Hyun-song “I brought a hoe to the office”… Suggestion of further increase in base interest rate
+  - [korea] [Exclusive] Samsung Electronics Chairman Lee Jae-yong's Eldest Daughter Joins Google in Silicon Valley
   - [china] US battery probe poses new tariff threat for China and Asian suppliers
   - [china] China authorizes seven more Brazilian establishments to export meat, says ministry
   - [japan] [October retail prices] The cost of replacing tatami mats in the wards of Tokyo is 10,143 yen per tatami mat, 
@@ -35,6 +49,7 @@ Total: 3000 manchetes
   - [japan] Japan tightens controls on purchases of security-sensitive land
   - [china] China's cotton production in 2026/27 is expected to fall by 4%, and imports by 11%
   - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
+  - [japan] Japan sets ¥66.3 trillion defense budget over five years By Investing.com
   - [china] China's 2026/27 cotton output seen falling 4%, imports down 11%
   - [china] Minerva unit in MT obtains authorization to export beef to China
   - [china] Brazil's Minerva says Mato Grosso beef plant cleared to export to China
@@ -42,21 +57,6 @@ Total: 3000 manchetes
   - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
   - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
   - [taiwan] TSMC Just Delivered Welcome News for Nvidia Stock Investors
-  - [taiwan] Wedbush Has a Strong Message for TSMC Stock Fans
-  - [japan] Japan ramps 5-year defense budget to $413bn under dual US, China pressure
-  - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
-  - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
-  - [china] Xi Puts AI Job Risks on China’s Economic Agenda for First Time
-  - [japan] Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk
-  - [china] The central bank has deployed five key tasks in 2027: cutting reserve requirements and interest rates, and sta
-  - [japan] House of Councilors special committee rejects bill related to consumption tax reduction for food products What
-  - [japan] Japan ramps 5-year defense budget to $413bn under duel US, China pressure
-  - [japan] Japan to spend 66.3 trillion yen on defense over next 5 years
-  - [japan] Concord Biotech Reports Completion Of Japan Regulatory Inspection At Unit-I API Manufacturing Facility In Dhol
-  - [japan] Japan sets ¥66.3 trillion defense budget over five years By Investing.com
-  - [japan] Japan's Takaichi announces $413bn defense budget for next five years
-  - [japan] Japan sets ¥66.3 trillion defense budget over five years
-  - [japan] BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-12T03:08:53+00:00",
+      "published_utc": "2026-12-12T18:49:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
