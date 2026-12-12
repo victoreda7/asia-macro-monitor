@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-11T23:52:42.718827+00:00
+Última coleta: 2026-12-12T03:08:53.505214+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          926
-  🇨🇳 China          916
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  850
+  🇨🇳 China          915
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [japan] The dangerous logic of the "debt arms expansionists" who seek defense spending of 70 trillion to 80 trillion y
+  - [korea] Semiconductor, Leveraged ETFs Draw 53 Trillion Won in U.S. Overnight Trading's First Week
+  - [japan] Ahead of tax cuts, moves to bring forward food price increases
+  - [korea] Shin Hyun-song “I brought a hoe to the office”… Suggestion of further increase in base interest rate
   - [china] US battery probe poses new tariff threat for China and Asian suppliers
   - [china] China authorizes seven more Brazilian establishments to export meat, says ministry
   - [japan] [October retail prices] The cost of replacing tatami mats in the wards of Tokyo is 10,143 yen per tatami mat, 
@@ -43,7 +47,6 @@ Total: 3000 manchetes
   - [china] Beijing Yandong Micro Electronic's Unit To Invest In Company For Wafer Manufacturing Production Line Project
   - [china] A lot of information! The central bank has just spoken! Comprehensive use of RRR and interest rate cuts to fir
   - [china] Xi Puts AI Job Risks on China’s Economic Agenda for First Time
-  - [japan] Japan to spend 66.3 trillion yen on defense over 5 years
   - [japan] Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk
   - [china] The central bank has deployed five key tasks in 2027: cutting reserve requirements and interest rates, and sta
   - [japan] House of Councilors special committee rejects bill related to consumption tax reduction for food products What
@@ -53,10 +56,7 @@ Total: 3000 manchetes
   - [japan] Japan sets ¥66.3 trillion defense budget over five years By Investing.com
   - [japan] Japan's Takaichi announces $413bn defense budget for next five years
   - [japan] Japan sets ¥66.3 trillion defense budget over five years
-  - [japan] Japan PM commits 66 trillion yen to defense over 5 years
   - [japan] BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi
-  - [china] Next week, 256 billion yuan of reverse repos will mature in the central bank’s open market
-  - [taiwan] Taiwan Semiconductor's November sales show AI spending continues, Wedbush says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-11T23:52:42+00:00",
+      "published_utc": "2026-12-12T03:08:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
