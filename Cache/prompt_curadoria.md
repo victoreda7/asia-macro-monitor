@@ -7,56 +7,56 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-12T18:49:09.296759+00:00
+Última coleta: 2026-12-13T07:55:25.599330+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          929
-  🇨🇳 China          919
-  🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  845
+  🇯🇵 Japão          933
+  🇨🇳 China          914
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  850
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan, Ecuador move toward trade talks as Tokyo expands South American ties
+  - [china] Pakistan seeks Africa-style zero-tariff with China; experts skeptical
+  - [japan] BOJ and Japan banks race to catch up on tokenized deposits
+  - [china] BOMESC Signs LNG Plant Modules Construction Contract With JGC Fluor Worth 1.2-1.7 Bln Yuan
+  - [korea] Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap
+  - [korea] Samsung Electronics weighs investment in fabless firm Rebellions: sources
+  - [china] Iran war deepens energy crisis as U.S. claims China oil exports cut off
+  - [japan] Bank of Japan is likely to raise interest rates to 1.5%; loan households in their 30s will have to pay an addi
+  - [japan] [October retail prices] A bowl of tempura bowl eaten out is the highest in Yamagata City at 1,450 yen. Tokyo's
+  - [china] David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping'
+  - [taiwan] Scholars believe that the central bank has a high chance of raising interest rates by half a percentage on the
+  - [china] Canada seals India trade deal after China outreach, as Trump tariff threat looms
+  - [korea] Samsung Electronics to map out 2027 business strategy at global meetings
+  - [japan] Expectations of an additional interest rate hike by the Bank of Japan in December have suddenly emerged...The 
+  - [korea] SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia
+  - [japan] Clarifying the government's supplementary budget, where the actual situation was unknown, and the wasteful use
+  - [japan] [Weekly Financial Issue] Following the US, Europe, the UK, and Japan are also expected to increase interest ra
+  - [korea] South Korea's High-Precision Map in Google's Hands by Next Year... Export Approved, but What if Conditions Are
   - [china] US-China AI safety talks falter under fresh chip export curbs
   - [china] China convoca GM e outras montadoras dos EUA por projeto de lei sobre segurança de veículos conectados
   - [japan] National Secretary General Shinba consumption tax reduction bill “Accept the committee’s rejection and make a 
   - [china] Cream Puffs, Shrimp Chips, and Massive Lines: Inside China's Fresh Snack Craze — Barrons.com
   - [china] China calls on GM and other US automakers to discuss bill on connected vehicle safety
   - [japan] U.S. "encouraged" by Japan's higher defense spending plan: spokesman
+  - [china] Great profit! The Standing Committee of the State Council made important arrangements, and there were new deve
   - [taiwan] Lin Jialong meets with Ito Yasuichi and hopes that Taiwan and Japan will accelerate the promotion of the Econo
   - [japan] The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal
+  - [korea] Samsung, TSMC, Tesla compete for engineers in Texas
   - [china] UN Security Council should respect Sudan's sovereignty in adjusting sanctions regime: Chinese envoy
+  - [korea] Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semicon
   - [taiwan] Wei Shangao takes over from Pelosi and advocates strict control of AI chip exports
+  - [china] 央行：加强对实体经济的金融支持！综合运用降准降息等工具
   - [china] Central Bank: Strengthen financial support for the real economy! Comprehensive use of various monetary policy 
   - [korea] Addition of "Malatan" and exclusion of "bracken" to Korean price survey...Reflecting changes in household cons
   - [japan] [October retail prices] One serving of ginger-grilled set meal is the highest in Fukui City at 1,463 yen. The 
   - [japan] The dangerous logic of the "debt arms expansionists" who seek defense spending of 70 trillion to 80 trillion y
   - [korea] Semiconductor, Leveraged ETFs Draw 53 Trillion Won in U.S. Overnight Trading's First Week
   - [japan] Ahead of tax cuts, moves to bring forward food price increases
+  - [japan] iShares MSCI Japan Semiconductor Materials & Equipment Top 10 ETF (691A)
   - [korea] Shin Hyun-song “I brought a hoe to the office”… Suggestion of further increase in base interest rate
-  - [korea] [Exclusive] Samsung Electronics Chairman Lee Jae-yong's Eldest Daughter Joins Google in Silicon Valley
-  - [china] US battery probe poses new tariff threat for China and Asian suppliers
-  - [china] China authorizes seven more Brazilian establishments to export meat, says ministry
-  - [japan] [October retail prices] The cost of replacing tatami mats in the wards of Tokyo is 10,143 yen per tatami mat, 
-  - [japan] Japan's social support for foreigners lags as rules tighten
-  - [china] Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy
-  - [china] China clears Minerva, MBRF meat plants for exports
-  - [china] Fitch 2027 Chemical Demand To Be Constrained By Weak Property Sector In China, Rising Interest Rates, High Hyd
-  - [japan] Extension of Diet session; focus on plenary vote on consumption tax reduction bill
-  - [japan] Will many restaurants close down due to the consumption tax cut? Restaurant chains are already implementing "s
-  - [japan] Japan's next 5-year defense spending to rise by 50% to 66.3 trillion yen
-  - [japan] Reasons why housing loans are becoming more and more 50 years old...The Bank of Japan warns of the risks of ul
-  - [japan] Japan tightens controls on purchases of security-sensitive land
-  - [china] China's cotton production in 2026/27 is expected to fall by 4%, and imports by 11%
-  - [japan] Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it i
-  - [japan] Japan sets ¥66.3 trillion defense budget over five years By Investing.com
-  - [china] China's 2026/27 cotton output seen falling 4%, imports down 11%
-  - [china] Minerva unit in MT obtains authorization to export beef to China
-  - [china] Brazil's Minerva says Mato Grosso beef plant cleared to export to China
-  - [taiwan] Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain
-  - [china] Caught Between Trump and China, Japan to Boost Defense Spending — WSJ
-  - [korea] South Korea's SK Hynix to build chip-packaging plant in Malaysia
-  - [taiwan] TSMC Just Delivered Welcome News for Nvidia Stock Investors
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-12T18:49:09+00:00",
+      "published_utc": "2026-12-13T07:55:25+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
