@@ -7,24 +7,46 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-13T07:55:25.599330+00:00
+Última coleta: 2026-12-13T23:39:31.962913+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          933
-  🇨🇳 China          914
+  🇯🇵 Japão          934
+  🇨🇳 China          911
   🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  850
+  🇰🇷 Coreia do Sul  852
 
 ## O que já está no feed (não repita)
 
+  - [china] US and India should invest together to break China's grip on supply chains
+  - [japan] Takaichi seeks to win over Trump on Japan's defense spending at G20
+  - [taiwan] Good Morning World" Scholars believe that the central bank has a high chance of raising interest rates on the 
+  - [china] Weekly Recap: November sales hit 13.8 billion yuan and Site P1 tender win
+  - [china] Weekly Recap: Chairman released from detention and 470m yuan supply deal
+  - [japan] BoJ Tankan Survey Due On Monday
+  - [japan] Consumption tax reduction bill voted on today at plenary session, opposition parties protest as ``unprecedente
+  - [japan] Housing and infrastructure crisis behind Spain's economic boom "shifting to the right"...People's dissatisfact
+  - [japan] 〈Converting from LCD to AI semiconductors〉 Renesas to acquire Sharp Kameyama factory, steering toward expansio
+  - [china] Congress advances AI chip-tracking legislation to combat smuggling into China
+  - [china] Greer defends tighter U.S. chip export controls despite China’s retaliation threats
+  - [china] US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says
+  - [china] Funding rules tightened amid KMT’s China visit issue
+  - [japan] Interest rates likely to rise, housing loan burden
+  - [china] China releases a signal of monetary policy easing in 2027. The central bank is planning to cut interest rates 
+  - [china] Good weekend! National Standing Committee, major deployment! The central bank and the Ministry of Finance, the
+  - [japan] H.K. activist fund files 441 bil. yen suit against former Nidec executives
+  - [korea] South Korea's Chief of Staff Lim to Front-Load 825 Trillion Won Budget in First Half
+  - [korea] “Struggling Just to Stay Afloat, Let Alone Grow” ... Corporate Bond Issuance for Investment Hits 10-Year Low
+  - [japan] Prime Minister Takaichi held a press conference regarding his attendance at the G20 Miami Summit, etc.
   - [japan] Japan, Ecuador move toward trade talks as Tokyo expands South American ties
   - [china] Pakistan seeks Africa-style zero-tariff with China; experts skeptical
   - [japan] BOJ and Japan banks race to catch up on tokenized deposits
   - [china] BOMESC Signs LNG Plant Modules Construction Contract With JGC Fluor Worth 1.2-1.7 Bln Yuan
   - [korea] Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap
   - [korea] Samsung Electronics weighs investment in fabless firm Rebellions: sources
+  - [china] China Details Fiscal Priorities, Sets Out to Clear Overdue Bills
   - [china] Iran war deepens energy crisis as U.S. claims China oil exports cut off
   - [japan] Bank of Japan is likely to raise interest rates to 1.5%; loan households in their 30s will have to pay an addi
+  - [japan] What percentage is the ``10-year floating'' December bond for individuals? Long-term interest rates fall despi
   - [japan] [October retail prices] A bowl of tempura bowl eaten out is the highest in Yamagata City at 1,450 yen. Tokyo's
   - [china] David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping'
   - [taiwan] Scholars believe that the central bank has a high chance of raising interest rates by half a percentage on the
@@ -35,28 +57,6 @@ Total: 3000 manchetes
   - [japan] Clarifying the government's supplementary budget, where the actual situation was unknown, and the wasteful use
   - [japan] [Weekly Financial Issue] Following the US, Europe, the UK, and Japan are also expected to increase interest ra
   - [korea] South Korea's High-Precision Map in Google's Hands by Next Year... Export Approved, but What if Conditions Are
-  - [china] US-China AI safety talks falter under fresh chip export curbs
-  - [china] China convoca GM e outras montadoras dos EUA por projeto de lei sobre segurança de veículos conectados
-  - [japan] National Secretary General Shinba consumption tax reduction bill “Accept the committee’s rejection and make a 
-  - [china] Cream Puffs, Shrimp Chips, and Massive Lines: Inside China's Fresh Snack Craze — Barrons.com
-  - [china] China calls on GM and other US automakers to discuss bill on connected vehicle safety
-  - [japan] U.S. "encouraged" by Japan's higher defense spending plan: spokesman
-  - [china] Great profit! The Standing Committee of the State Council made important arrangements, and there were new deve
-  - [taiwan] Lin Jialong meets with Ito Yasuichi and hopes that Taiwan and Japan will accelerate the promotion of the Econo
-  - [japan] The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal
-  - [korea] Samsung, TSMC, Tesla compete for engineers in Texas
-  - [china] UN Security Council should respect Sudan's sovereignty in adjusting sanctions regime: Chinese envoy
-  - [korea] Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semicon
-  - [taiwan] Wei Shangao takes over from Pelosi and advocates strict control of AI chip exports
-  - [china] 央行：加强对实体经济的金融支持！综合运用降准降息等工具
-  - [china] Central Bank: Strengthen financial support for the real economy! Comprehensive use of various monetary policy 
-  - [korea] Addition of "Malatan" and exclusion of "bracken" to Korean price survey...Reflecting changes in household cons
-  - [japan] [October retail prices] One serving of ginger-grilled set meal is the highest in Fukui City at 1,463 yen. The 
-  - [japan] The dangerous logic of the "debt arms expansionists" who seek defense spending of 70 trillion to 80 trillion y
-  - [korea] Semiconductor, Leveraged ETFs Draw 53 Trillion Won in U.S. Overnight Trading's First Week
-  - [japan] Ahead of tax cuts, moves to bring forward food price increases
-  - [japan] iShares MSCI Japan Semiconductor Materials & Equipment Top 10 ETF (691A)
-  - [korea] Shin Hyun-song “I brought a hoe to the office”… Suggestion of further increase in base interest rate
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-13T07:55:25+00:00",
+      "published_utc": "2026-12-13T23:39:32+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
