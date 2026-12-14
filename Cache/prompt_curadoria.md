@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T22:12:51.680141+00:00
+Última coleta: 2026-12-14T22:22:56.117179+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          944
@@ -52,11 +52,11 @@ Total: 3000 manchetes
   - [china] Economic Watch: China's yuan loans post reasonable growth in first 11 months
   - [china] China vows to protect interests over new US quantum, chip export curbs
   - [china] The People's Bank of China will launch a 500 billion yuan six-month buyout reverse repurchase operation
+  - [japan] Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News
   - [china] 500 billion yuan + 400 billion yuan, the central bank will operate tomorrow
   - [china] The central bank will carry out 500 billion yuan of buyout reverse repurchase operations and 400 billion yuan 
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [japan] Japan enacts 2-year food tax cut, cash aid amid rising prices
-  - [china] The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T22:12:51+00:00",
+      "published_utc": "2026-12-14T22:22:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
