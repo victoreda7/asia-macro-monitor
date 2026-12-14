@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-14T22:52:49.909901+00:00",
- "collected_at_utc": "2026-12-14T22:52:49.909901+00:00",
+ "generated_at_utc": "2026-12-14T23:02:56.805312+00:00",
+ "collected_at_utc": "2026-12-14T23:02:56.805312+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 944,
-  "china": 916,
+  "china": 915,
   "taiwan": 297,
-  "korea": 843
+  "korea": 844
  },
- "elapsed_s": 28.2,
+ "elapsed_s": 35.0,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -27,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T19:51:52+00:00"
+   "newest": "2026-12-14T21:59:55+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,13 +67,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:28:40+00:00"
+   "newest": "2026-12-14T06:29:44+00:00"
   },
   {
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
    "newest": "2026-12-14T12:51:00+00:00"
   },
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-14T22:43:45+00:00"
+   "newest": "2026-12-14T22:54:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-14T22:18:52+00:00"
+   "newest": "2026-12-14T22:48:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T13:06:00+00:00"
+   "newest": "2026-12-14T11:48:59+00:00"
   },
   {
    "source_id": "ked_global",
@@ -174,22 +190,6 @@
    "newest": "2026-12-14T12:53:22+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-15T07:01:15+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-15T04:59:35+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:34:00+00:00"
+   "newest": "2026-12-14T13:14:26+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-14T22:52:05+00:00"
+   "newest": "2026-12-14T23:00:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,29 +339,14 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:58:45+00:00"
+   "newest": "2026-12-14T02:41:57+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "The central bank will launch a 500 billion yuan buyout reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeE5CWFRTSWpFWjR3dUV1QlN5NzhUVlROR21XeVJKQ2tXQmI5b0NnUk02S1BtbVRXMFdsTnMycTNYd1hhVlYyNnNaeE9ueVNxYmpoLUkyYU42c1ZjbFl3YmhNNThsTlFVcmk1QmFFaVBsSUtrR0phQU04bTBvdmt4ejU4bk5pdHl3VmVYZg?oc=5",
-   "published_utc": "2026-12-14T22:34:00+00:00",
-   "title_original": "央行将开展5000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c4c2f725a6140c1d"
-  },
   {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
@@ -1038,6 +1023,24 @@
    "id": "73fd4799be8bb2ab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 500 billion yuan buyout reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pSkttX0J4ZnVSQWl0M3NBV0pPelVWN2ZvVVhKeTdPeXc4T1dzU2JDLXRUYzdMM3pVQTRKU3NrNF9ucmZ0RHJ1UkFkV1kxdXl6QTYzSjFKWkotcDAwOFE?oc=5",
+   "published_utc": "2026-12-14T12:38:52+00:00",
+   "title_original": "央行将开展5000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f2044cb7da5cc179"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
@@ -1058,8 +1061,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Jiemian.com",
    "title_en": "The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPUmxVeFFab0psSXpSMG9tM1BXeDRFRjJMNDN4eUNxR1FfbXh6NnMyekZBOUZtWDJmU1Ryc0hyODA0Yy1SVTRmWXh4amMtNEpPS1dpNWdnTGQ?oc=5",
-   "published_utc": "2026-12-14T12:20:21+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LcW5CS0xWSm9yRWNSMHp4cVB2RUFKNFkzLVBxTTVjRnBqd3ZfOFdBZTBjV0RaaWJ5U2hiVFV1RWQ0U2NLZkJDLXlWWnB1NWNfNHRjN3l3?oc=5",
+   "published_utc": "2026-12-14T12:20:53+00:00",
    "title_original": "央行出手！5000亿元买断式逆回购操作来了",
    "region": "china",
    "topics": [
@@ -1070,7 +1073,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce5cafb5f1b124b8"
+   "id": "5fd294fdfc096867"
   },
   {
    "source_id": "yahoo_business",
@@ -1527,7 +1530,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiN3VPaU5pVDVKeks0UzNuSm01S0lRYUJVd0ZhY3ZMZTV4Z3R6UDFaR1o4QmxtUHBhUE96bU1yQUo4WXpCWHhxRzdOVk0zblFyZUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fa3g0UXB2dmdwSTNMWHcwamJVV0hOYXczelVPdDliVFpoUk84M2NteTJOLWwxUjR2WVZlcEsxUXBpMk9CSi1mZTh2VE5tUElWSjRBYUlueXo3Z3ZhanlfYUdrdjRkMXVTYnc?oc=5",
    "published_utc": "2026-12-14T09:11:48+00:00",
    "title_original": "央行明日开展9000亿元逆回购操作",
    "region": "china",
@@ -1539,7 +1542,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "f0b3f1131c58f504"
+   "id": "eb7f97e1f175f7af"
   },
   {
    "source_id": "nhk_economy",
@@ -1946,7 +1949,7 @@
    "source_name": "Financial Times",
    "title_en": "Key Nvidia China partner cuts financing for chip purchases",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYm5idEF6b2NzY0txMlVpVmpYTDlURnFkQ1NKZUJuUERDbGpmRTJhQm4za1JjN2hXMGhEU3hmZE50c3ZnQzVFTC1GX1hIeDV1amRfTHRNOTdkSDVEb0FYeEZXY0FaREdpZXFfa3I4UnNJc245eFRadml4dklRekNtbWdmWDQ?oc=5",
-   "published_utc": "2026-12-14T06:28:40+00:00",
+   "published_utc": "2026-12-14T06:29:44+00:00",
    "title_original": "Key Nvidia China partner cuts financing for chip purchases",
    "region": "china",
    "topics": [
@@ -6480,6 +6483,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0656e11472f67c65"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "자본시장뉴스",
+   "title_en": "The Bank of Korea is worried about whether to raise it once or twice next year... Core inflation 2.9% variable",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aTF9VaEo4aW1vWXp1LWsxcGNZRmlUR09DY3M2WmJrUF9xQW9yN0MxY2JaRGgzNU5yMzhsT2MxdHBOTlp2U2I0UEhmVzVnY1JXRkFDRjNBNU0yLTE4OFlBNHF0NXltM0U?oc=5",
+   "published_utc": "2026-12-11T00:00:00+00:00",
+   "title_original": "한은, 내년 인상 1회냐 2회냐 고민…근원물가 2.9% 변수",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0be5c92dfbc089b6"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -15318,10 +15339,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
+   "source_name": "凤凰网",
    "title_en": "Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cGQtWTA0VmVCYWNvck5ldGZXTGo5WjIxNTNBdlNpZ2RKTWxDdE1uQTY2cmF1aHhYOG9DQnpoVVFUQ0xNVzJ2WnBtdjV1R3dFV0pKazZ2RDlwWlU3NUE?oc=5",
-   "published_utc": "2026-12-08T01:25:09+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hdzdVWVhxVGpDdG5BUE1reFBqa3M0WklRNW9fbHZSTGZVT3FCc2VaMDRmY2ZOYjZvMWtfLVBnNi0tUm1GT1VsY0lLbGk?oc=5",
+   "published_utc": "2026-12-08T01:26:31+00:00",
    "title_original": "央行：12月8日开展了1855亿元隔夜逆回购操作",
    "region": "china",
    "topics": [
@@ -15332,7 +15353,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "96327e2c4d374773"
+   "id": "2594f17f71ed12e8"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51932,23 +51953,6 @@
    "live_wire": true,
    "manual": false,
    "id": "faf4ea34eac79600"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump says only older chips should be sold to China",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFEtNXdjeFdVNFdzb2gyY0R6cENORm5IRHNyNWY0RWVYcEY0SHRpQ2RTZEEzT0RnTnhWUVNHNV9qaVl0N1RjaExzcUtCdmFybmwzSUFKUG42T1ZLT19UTm1YbFdESzVtQWxQeHhaZWVBSXA3aGdSVDB4NTd6ZzdRS1NKbl80YVV4RlpiYXE3VVRFMXVvVktaQ2pwcDk?oc=5",
-   "published_utc": "2026-11-20T18:40:12+00:00",
-   "title_original": "Trump says only older chips should be sold to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff16d3fd9bd380a6"
   },
   {
    "source_id": "manual_ia",
