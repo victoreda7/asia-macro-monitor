@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T21:12:58.949119+00:00
+Última coleta: 2026-12-14T21:23:20.977137+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
-  🇨🇳 China          921
+  🇯🇵 Japão          944
+  🇨🇳 China          919
   🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  840
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?
+  - [japan] Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions
   - [korea] Import prices fall sharply in Nov. on lower oil prices
   - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
   - [japan] Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as empl
@@ -40,6 +42,7 @@ Total: 3000 manchetes
   - [china] China’s new yuan loans rebound more than expected on policy support
   - [china] China could restrict rare earth exports if US passes new chip controls: analyst
   - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
+  - [china] Update: China's yuan loans post reasonable growth in first 11 months
   - [japan] Japan manufacturers' business confidence hits highest level since 1991
   - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
   - [japan] Japan passes 2-year food tax cut as fiscal pressures rise
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] High-priced Christmas “pure white cake”
   - [japan] The “side effects” of the consumption tax cut make the industry anxious
   - [taiwan] TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head
-  - [korea] Korean police probe suspected illegal export of torpedo tubes to Taiwan
-  - [china] China’s Economic Policy for 2027 Central Finance Office: Fiscal expenditures will only increase but not decrea
-  - [china] Central Bank: On December 15, it will launch a 500 billion yuan six-month buyout reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T21:12:59+00:00",
+      "published_utc": "2026-12-14T21:23:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

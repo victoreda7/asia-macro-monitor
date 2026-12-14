@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-12-14T21:12:58.949119+00:00",
- "collected_at_utc": "2026-12-14T21:12:58.949119+00:00",
+ "generated_at_utc": "2026-12-14T21:23:20.977137+00:00",
+ "collected_at_utc": "2026-12-14T21:23:20.977137+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 942,
-  "china": 921,
+  "japan": 944,
+  "china": 919,
   "taiwan": 297,
   "korea": 840
  },
- "elapsed_s": 46.9,
+ "elapsed_s": 61.1,
  "sources": [
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-14T21:07:46+00:00"
+   "newest": "2026-12-14T21:21:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-14T20:43:51+00:00"
+   "newest": "2026-12-14T21:07:46+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T13:06:00+00:00"
+   "newest": "2026-12-14T11:48:59+00:00"
   },
   {
    "source_id": "ked_global",
@@ -169,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": "",
    "newest": "2026-12-14T01:30:00+00:00"
   },
@@ -187,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T05:56:09+09:00"
+   "newest": "2026-12-15T06:19:29+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -275,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-14T21:02:19+00:00"
+   "newest": "2026-12-14T21:21:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +323,15 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-15T06:05:00+09:00"
+   "newest": "2026-12-15T06:15:00+09:00"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-14T11:41:55+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T04:37:55+00:00"
+   "newest": "2026-12-14T05:58:45+00:00"
   }
  ],
- "falhas_seguidas": {
-  "gn_kr_mk": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91565",
+   "published_utc": "2026-12-14T21:19:29+00:00",
+   "title_original": "日伊首脳会談 EV優遇措置について強い懸念伝達か",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3cf84e7a0cec333e"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273",
+   "published_utc": "2026-12-14T21:18:30+00:00",
+   "title_original": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bd7e844b94318d5d"
+  },
   {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
@@ -741,6 +773,23 @@
    "live_wire": false,
    "manual": false,
    "id": "40f8bd1797d5ff96"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Update: China's yuan loans post reasonable growth in first 11 months",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrOTRBdVpZbUR6c0RvdW9wRWEyNENNQkYtYld1WTlqeUxWaVA4VTFVSzJ4Y2xEaEJmbEk5LWlJdmU2NGxKRFhaSThYRGVGWDltZ3RPdElFMkRPcTBNRDR1b19jV3BPUEFHSzdJV2lPc2h5YlpxQXlLYUphaFE?oc=5",
+   "published_utc": "2026-12-14T13:34:16+00:00",
+   "title_original": "Update: China's yuan loans post reasonable growth in first 11 months",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0808960ae2223aba"
   },
   {
    "source_id": "nikkei_asia",
@@ -1319,24 +1368,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -1351,6 +1382,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -12277,24 +12326,6 @@
    "id": "9816fcdc2faaf931"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PUHJoTkg2RHFNNnZJVUpseGkxZmVmbmg0b2RCeW1LUGVwQnNxMWRhOU91TkRCX0lnempIQWUzMkEtdjV6Qk5hUWMwN0lacG94eVBGRVVPSjQ?oc=5",
-   "published_utc": "2026-12-09T01:47:00+00:00",
-   "title_original": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "038ce44f5d7458ab"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -12785,6 +12816,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c22324e01ee280e4"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00cEU5WWtWTFV2aU5ZUlFXOTQ4SlpwMmYtNzljRXdWR3NGdm55TWdWMUZyMkc2OThfOW5UTVdPY0dCbnowRUFpLThNTUtLQ3hjMFE?oc=5",
+   "published_utc": "2026-12-08T23:48:32+00:00",
+   "title_original": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b64aa35d730d117a"
   },
   {
    "source_id": "investing_live",
@@ -51899,57 +51948,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d67000a181f98ecf"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Senador republicano Tom Cotton diz que Lutnick ignorou alertas sobre chips para a China, reporta WSJ",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N4710QQ:0/",
-   "published_utc": "2026-11-20T17:52:05+00:00",
-   "title_original": "Senador republicano Tom Cotton diz que Lutnick ignorou alertas sobre chips para a China, reporta WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4a53c381fd19e017"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Republican Senator Tom Cotton says Lutnick ignored his China chip warnings, WSJ reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47113L:0-republican-senator-tom-cotton-says-lutnick-ignored-his-china-chip-warnings-wsj-reports/",
-   "published_utc": "2026-11-20T17:36:03+00:00",
-   "title_original": "Republican Senator Tom Cotton says Lutnick ignored his China chip warnings, WSJ reports",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9feccb6d31ee3ecf"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Commerce Secretary, Top Officials Ignored Communications About Nvidia Chips Being Diverted to China, Cotton Says — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261120006144_20261120006145:0-commerce-secretary-top-officials-ignored-communications-about-nvidia-chips-being-diverted-to-china-cotton-says-wsj/",
-   "published_utc": "2026-11-20T17:35:00+00:00",
-   "title_original": "Commerce Secretary, Top Officials Ignored Communications About Nvidia Chips Being Diverted to China, Cotton Says — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "96b34b88f23c7114"
   },
   {
    "source_id": "manual_ia",
