@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T23:42:58.704081+00:00
+Última coleta: 2026-12-14T23:52:41.613020+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          943
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Tankan (Dec.): Comprehensive Data Set
+  - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
   - [china] Turk Telekom expands club loan with yuan tranche
   - [china] China-Based JV Company to Manufacture Bonded SiC Substrates, Primarily for Chinese Market
   - [taiwan] Good Morning World》The world welcomes super central banks at the end of the year, Zhou Ying, Europe and Japan 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Update: China's yuan loans post reasonable growth in first 11 months
   - [japan] Japan manufacturers' business confidence hits highest level since 1991
   - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
-  - [japan] Japan passes 2-year food tax cut as fiscal pressures rise
-  - [china] Economic Watch: China's yuan loans post reasonable growth in first 11 months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T23:42:58+00:00",
+      "published_utc": "2026-12-14T23:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-14T23:42:58.704081+00:00",
- "collected_at_utc": "2026-12-14T23:42:58.704081+00:00",
+ "generated_at_utc": "2026-12-14T23:52:41.613020+00:00",
+ "collected_at_utc": "2026-12-14T23:52:41.613020+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,15 +11,15 @@
   "taiwan": 299,
   "korea": 843
  },
- "elapsed_s": 45.8,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 41,
+   "count": 42,
    "error": "",
-   "newest": "2026-12-14T17:00:00+09:00"
+   "newest": "2026-12-15T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:16:21+00:00"
+   "newest": "2026-12-14T23:35:41+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T11:48:59+00:00"
+   "newest": "2026-12-14T13:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-14T21:45:30+00:00"
+   "newest": "2026-12-14T23:44:42+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-13T16:00:00+00:00"
+   "newest": "2026-12-14T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T04:37:55+00:00"
+   "newest": "2026-12-14T05:58:45+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Tankan (Dec.): Comprehensive Data Set",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "published_utc": "2026-12-14T23:50:00+00:00",
+   "title_original": "Tankan (Dec.): Comprehensive Data Set",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31793e3ca183cdaf"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Unveils Major Tax Reform Plan in Move to Spur Consumption",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk12Uy1kSnB6Z3BPMm1PVnVMbDlKbDRJdnFUZlFrdUxKY21TVHgxV1FEWjM1cWtXNVFKQlNvQ0hLZnpPXzZ6RkFhUVNhcDFkbTJveDdqY0NDS2l0WVNXdGJJVFpZMkZneFIySHY3aXdXT1g0TzF4SkNZQzdibnZQeVRaNXRSbDJ2SEg0cnhrS1ZmcEpDMGVjLTRHOUFpRl91WkpGWkpMMlV0Z21FTVByWDdTTFE?oc=5",
+   "published_utc": "2026-12-14T23:35:41+00:00",
+   "title_original": "China Unveils Major Tax Reform Plan in Move to Spur Consumption",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b03b7f1a8fb0214a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "bne Intellinews",
@@ -1299,24 +1334,6 @@
    "live_wire": false,
    "manual": false,
    "id": "22d5849b76051755"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Unveils Major Tax Reform Plan in Move to Spur Consumption",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk12Uy1kSnB6Z3BPMm1PVnVMbDlKbDRJdnFUZlFrdUxKY21TVHgxV1FEWjM1cWtXNVFKQlNvQ0hLZnpPXzZ6RkFhUVNhcDFkbTJveDdqY0NDS2l0WVNXdGJJVFpZMkZneFIySHY3aXdXT1g0TzF4SkNZQzdibnZQeVRaNXRSbDJ2SEg0cnhrS1ZmcEpDMGVjLTRHOUFpRl91WkpGWkpMMlV0Z21FTVByWDdTTFE?oc=5",
-   "published_utc": "2026-12-14T10:59:47+00:00",
-   "title_original": "China Unveils Major Tax Reform Plan in Move to Spur Consumption",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b03b7f1a8fb0214a"
   },
   {
    "source_id": "nhk_economy",
@@ -51936,23 +51953,6 @@
    "live_wire": false,
    "manual": false,
    "id": "564256d8508c2db2"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Nvidia Server Suppliers Halt Southeast Asia Shipments - Nikkei",
-   "url": "https://www.investing.com/news/pro/nvidia-server-suppliers-halt-southeast-asia-shipments--nikkei-432SI-5042563",
-   "published_utc": "2026-11-20T20:43:02+00:00",
-   "title_original": "Nvidia Server Suppliers Halt Southeast Asia Shipments - Nikkei",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7d039f3990e9ce04"
   },
   {
    "source_id": "manual_ia",
