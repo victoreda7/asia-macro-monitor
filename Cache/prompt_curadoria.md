@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T15:42:42.633163+00:00
+Última coleta: 2026-12-14T15:52:51.119136+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          940
-  🇨🇳 China          926
+  🇨🇳 China          927
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  833
+  🇰🇷 Coreia do Sul  832
 
 ## O que já está no feed (não repita)
 
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [china] China Wan Tong Yuan (Holdings) Says No Progress In JV Company's Application For Cemetery JV Project Approvals
   - [china] 500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to av
   - [china] China’s new yuan loans rebound more than expected on policy support
+  - [china] China could restrict rare earth exports if US passes new chip controls: analyst
   - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
   - [japan] Japan manufacturers' business confidence hits highest level since 1991
   - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Financial data from the central bank in November: social financing stock increased by 7% year-on-year, M2 incr
   - [china] Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive In
   - [china] Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive In
-  - [china] Foreign Investors Face Risks as China Chipmaker Faces Delisting
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T15:42:42+00:00",
+      "published_utc": "2026-12-14T15:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
