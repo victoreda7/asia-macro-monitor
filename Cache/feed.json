@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-14T23:22:42.706163+00:00",
- "collected_at_utc": "2026-12-14T23:22:42.706163+00:00",
+ "generated_at_utc": "2026-12-14T23:32:50.209125+00:00",
+ "collected_at_utc": "2026-12-14T23:32:50.209125+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 298,
   "korea": 844
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-14T23:14:55+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-14T23:21:45+00:00"
+   "newest": "2026-12-14T23:31:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:29:34+00:00"
+   "newest": "2026-12-14T20:54:04+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T04:37:55+00:00"
+   "newest": "2026-12-14T02:41:57+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -415,6 +415,24 @@
    "id": "34db09f08cb2c590"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary capital is essential for returning to normal monetary policy.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGROZjZXOG1kaWhNLXBKU0NmbEFVeWV3aWFJV0xGa2tYV2VPY0pPTktxSnFacmtXeDlkemhVbnI0Z3hOdW1tZ3NsTE1XZjkyT01kRjFEQy1xQkN2QUJoUEhJSUVqcF9vNXM1aFdfM1Z1NFRaSGJBeldqVjVBdWluUXJzdUthRE4z?oc=5",
+   "published_utc": "2026-12-14T22:14:43+00:00",
+   "title_original": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "84fc5f74a5c3633b"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "South Korea's SK Hynix to build first-ever Japan chip fab",
@@ -464,24 +482,6 @@
    "live_wire": false,
    "manual": false,
    "id": "22d4079744922e2b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary capital is essential for returning to normal monetary policy.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3RudTg1bjFORGlOdnVGQlNKV0NqVERIR3pkTmcxMloydE4yNVpUWGZqeDFfdTdhdi1INzUwMVVJa2R5dkRMUVlPR1FnSDBhMUxRSjBMM1llQlR1blVTWkJKSjI1R1BqRTgtZHgwekszNVVoU3I0RFZ5dlNodC04YmVvQ3JMR3huYkpCTUJ3?oc=5",
-   "published_utc": "2026-12-14T21:14:18+00:00",
-   "title_original": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d684f19bf681208b"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -622,8 +622,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -637,7 +637,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -862,8 +862,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -877,7 +877,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1147,7 +1147,7 @@
    "source_name": "KED Global",
    "title_en": "Korean police probe suspected illegal export of torpedo tubes to Taiwan",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56YmhPdnE0Q1pscmlSaWF1Z0VGU19hRkt3eEFMWGZmcW8wNEx5Y1Z3ODdDSHB6UmZxb2YxN2JYenlGU2Z1SVhiOHdYeUt2Z3ZoRW5vSnlBVlhpanlHbngyckUyWk9RaFhTd3lxd0U2MUc0YnZoYkNCdzh0eDc?oc=5",
-   "published_utc": "2026-12-14T11:29:00+00:00",
+   "published_utc": "2026-12-14T11:29:32+00:00",
    "title_original": "Korean police probe suspected illegal export of torpedo tubes to Taiwan",
    "region": "korea",
    "topics": [
@@ -1213,8 +1213,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1228,7 +1228,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1249,8 +1249,8 @@
    "id": "b03b7f1a8fb0214a"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1263,7 +1263,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4469,8 +4469,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -4484,7 +4484,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -15354,7 +15354,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
+   "source_name": "同花顺",
    "title_en": "Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cGQtWTA0VmVCYWNvck5ldGZXTGo5WjIxNTNBdlNpZ2RKTWxDdE1uQTY2cmF1aHhYOG9DQnpoVVFUQ0xNVzJ2WnBtdjV1R3dFV0pKazZ2RDlwWlU3NUE?oc=5",
    "published_utc": "2026-12-08T01:25:09+00:00",
