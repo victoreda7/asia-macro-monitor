@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T13:34:02.992898+00:00
+Última coleta: 2026-12-14T15:25:10.523576+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          923
-  🇹🇼 Taiwan         304
+  🇯🇵 Japão          940
+  🇨🇳 China          926
+  🇹🇼 Taiwan         302
   🇰🇷 Coreia do Sul  832
 
 ## O que já está no feed (não repita)
 
+  - [japan] Panasonic: BSO shifts toward integrated, AI-enabled solutions, targeting JPY 500 billion+ AOP by FY 2033
+  - [china] China Wan Tong Yuan (Holdings) Says No Progress In JV Company's Application For Cemetery JV Project Approvals
+  - [china] 500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to av
+  - [china] China’s new yuan loans rebound more than expected on policy support
+  - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
   - [japan] Japan manufacturers' business confidence hits highest level since 1991
   - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
   - [japan] Japan passes 2-year food tax cut as fiscal pressures rise
@@ -32,9 +37,11 @@ Total: 3000 manchetes
   - [korea] Korean police probe suspected illegal export of torpedo tubes to Taiwan
   - [china] China’s Economic Policy for 2027 Central Finance Office: Fiscal expenditures will only increase but not decrea
   - [china] Central Bank: On December 15, it will launch a 500 billion yuan six-month buyout reverse repurchase operation
+  - [japan] Japan passes two-year food tax cut in win for PM Takaichi By Reuters
   - [japan] [Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Coun
   - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
   - [japan] Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.
+  - [korea] BOK Makes First Purchase of Domestically Produced Gold
   - [china] China's rare earth export control impacts supply chain, expected to become an important topic at Sichuan-Xi me
   - [china] China Lifts Sanctions on German Company in ASML Supply Chain
   - [china] Huawei Eyes Record 2026 Revenue as AI Chip Business Grows
@@ -45,18 +52,11 @@ Total: 3000 manchetes
   - [japan] Indicator of quality: “Response rate” Reasons for not “correcting” the results
   - [china] Xi Arrives for G20 as US Shrugs Off China’s Chip Threats
   - [china] Financial data from the central bank in November: social financing stock increased by 7% year-on-year, M2 incr
+  - [china] Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive In
   - [china] Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive In
   - [china] Foreign Investors Face Risks as China Chipmaker Faces Delisting
   - [china] The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow
   - [japan] Yen market price declines; outlook widens as interest rate differential between Japan and the U.S. widens
-  - [japan] Liberal Democratic Taxation Research Committee: Additional funding sources for defense costs to be discussed i
-  - [japan] Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News
-  - [korea] BOK purchases 350 kg of domestically produced gold for 1st time
-  - [japan] Japan passes two-year food tax cut in win for PM Takaichi
-  - [japan] The Oita Branch of the Bank of Japan raises its assessment of the prefecture's economy as "moderately recoveri
-  - [korea] Samsung Electro-Mechanics faces new competition in AI chip glass substrates
-  - [japan] Japan's Diet passes bill to cut consumption tax on food
-  - [japan] Bank of Japan Tankan Manufacturing of large companies improved for 7th consecutive quarter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T13:34:03+00:00",
+      "published_utc": "2026-12-14T15:25:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
