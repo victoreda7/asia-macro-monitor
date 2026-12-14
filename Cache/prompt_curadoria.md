@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T20:12:59.483425+00:00
+Última coleta: 2026-12-14T20:22:43.561196+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          939
-  🇨🇳 China          921
-  🇹🇼 Taiwan         301
+  🇨🇳 China          922
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  839
 
 ## O que já está no feed (não repita)
 
+  - [japan] 66% of children's SNS use should be regulated based on age, NHK poll
   - [japan] Consumption tax cut: Opportunity to switch to price tags: Office furniture majors take advantage of electronic
   - [japan] Food consumption tax reduction: focus on smooth implementation and policy effects
   - [japan] Yen's 160 Level May No Longer Be Line in the Sand for Intervention — Market Talk
@@ -29,7 +30,6 @@ Total: 3000 manchetes
   - [japan] Panasonic: BSO shifts toward integrated, AI-enabled solutions, targeting JPY 500 billion+ AOP by FY 2033
   - [china] China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth
   - [china] China Wan Tong Yuan (Holdings) Says No Progress In JV Company's Application For Cemetery JV Project Approvals
-  - [china] 500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to av
   - [china] China’s new yuan loans rebound more than expected on policy support
   - [china] China could restrict rare earth exports if US passes new chip controls: analyst
   - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
@@ -37,6 +37,7 @@ Total: 3000 manchetes
   - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
   - [japan] Japan passes 2-year food tax cut as fiscal pressures rise
   - [china] Economic Watch: China's yuan loans post reasonable growth in first 11 months
+  - [china] China vows to protect interests over new US quantum, chip export curbs
   - [china] The People's Bank of China will launch a 500 billion yuan six-month buyout reverse repurchase operation
   - [china] 500 billion yuan + 400 billion yuan, the central bank will operate tomorrow
   - [china] The central bank will carry out 500 billion yuan of buyout reverse repurchase operations and 400 billion yuan 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK Makes First Purchase of Domestically Produced Gold
   - [china] China's rare earth export control impacts supply chain, expected to become an important topic at Sichuan-Xi me
   - [china] China Lifts Sanctions on German Company in ASML Supply Chain
-  - [china] Huawei Eyes Record 2026 Revenue as AI Chip Business Grows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T20:12:59+00:00",
+      "published_utc": "2026-12-14T20:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
