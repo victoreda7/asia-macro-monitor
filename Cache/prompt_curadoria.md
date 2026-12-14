@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T23:02:56.805312+00:00
+Última coleta: 2026-12-14T23:12:48.502608+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          944
-  🇨🇳 China          915
-  🇹🇼 Taiwan         297
+  🇨🇳 China          914
+  🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  844
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Analysis: Taiwan's AI supply chain faces a delayed reckoning as US chip controls test demand resilience
+  - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [korea] South Korea's November Import Prices Fall 4.1% for Second Month as Oil Plunges
   - [korea] SK Hynix to build semiconductor facility in Japan, Nikkei reports
   - [korea] South Korea's SK Hynix to build first-ever Japan chip fab
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The People's Bank of China will launch a 500 billion yuan six-month buyout reverse repurchase operation
   - [japan] Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News
   - [china] 500 billion yuan + 400 billion yuan, the central bank will operate tomorrow
-  - [china] The central bank will carry out 500 billion yuan of buyout reverse repurchase operations and 400 billion yuan 
-  - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T23:02:57+00:00",
+      "published_utc": "2026-12-14T23:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
