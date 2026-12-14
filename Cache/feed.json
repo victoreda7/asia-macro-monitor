@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-14T20:33:22.793304+00:00",
- "collected_at_utc": "2026-12-14T20:33:22.793304+00:00",
+ "generated_at_utc": "2026-12-14T20:42:42.568303+00:00",
+ "collected_at_utc": "2026-12-14T20:42:42.568303+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 939,
+  "japan": 941,
   "china": 922,
-  "taiwan": 300,
+  "taiwan": 298,
   "korea": 839
  },
- "elapsed_s": 69.9,
+ "elapsed_s": 30.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:28:40+00:00"
+   "newest": "2026-12-14T07:01:38+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-14T20:30:26+00:00"
+   "newest": "2026-12-14T20:37:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-14T19:30:31+00:00"
+   "newest": "2026-12-14T20:30:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T13:06:00+00:00"
+   "newest": "2026-12-14T11:48:59+00:00"
   },
   {
    "source_id": "ked_global",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T16:27:10+00:00"
+   "newest": "2026-12-14T20:37:05+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-14T20:32:24+00:00"
+   "newest": "2026-12-14T20:41:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T16:02:28+00:00"
+   "newest": "2026-12-14T19:02:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-15T05:00:00+09:00"
+   "newest": "2026-12-15T05:35:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:58:45+00:00"
+   "newest": "2026-12-14T06:57:49+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "<Interest Rate Edition> How will the market move in 2027? Is the long-term interest rate of 3% predicted by three experts the new normal? | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967208?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-14T20:35:00+00:00",
+   "title_original": "〈金利編〉2027年マーケットはどう動く？ 3人の専門家が予想する長期金利｢3％｣は新常態か | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4a5809a50f59c04a"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "<Stock Price Edition> How will the market move in 2027? Six experts make bold predictions for the Nikkei average stock price and exchange rate, with a prediction of \"80,000 yen at the end of the year\" | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967207?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-14T20:30:00+00:00",
+   "title_original": "〈株価編〉2027年 マーケットはどう動く？ 6人の専門家が日経平均株価＆為替を大胆予測､｢年末8万円｣の予想も | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3ddc6c5f602f6943"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1214,24 +1248,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -1246,6 +1262,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -10137,9 +10171,9 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "매일경제",
+   "source_name": "매일경제 마켓",
    "title_en": "US interest rates rise again... Interest rate difference between Korea and the US is 1%p, will the Bank of Korea raise it further next year?",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zVTQ0VHo4Q3BWMlZFVEFmV21tSE5iSDVkSExKdVVEang1SW5qVFMxM1VwSGZUNG9OcXNqMzNDV0tUUk5nQVAyWVIyWEdBMHNmcHc?oc=5",
    "published_utc": "2026-12-09T22:23:50+00:00",
    "title_original": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
    "region": "korea",
@@ -10150,7 +10184,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "39d62b90ba18c0df"
+   "id": "e2c31e51e3b730f4"
   },
   {
    "source_id": "tradingview_live",
@@ -51913,40 +51947,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3c9330150c675214"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Google reportedly cuts Broadcom-designed TPU plans, eyes more MediaTek chips",
-   "url": "https://www.investing.com/news/stock-market-news/google-reportedly-cuts-broadcomdesigned-tpu-plans-eyes-more-mediatek-chips-5042253",
-   "published_utc": "2026-11-20T16:25:18+00:00",
-   "title_original": "Google reportedly cuts Broadcom-designed TPU plans, eyes more MediaTek chips",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8afe9d89c1dc26d9"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Additional budget passes with no cuts",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sbEdLX3R2UzcyRUROUXZjZWhNVTkzUWE1X01mVjVKRDJtcmw5N19nQ3pJdVJHVElqZlVBRWZ1UGcyYzJxT2NnSFR0Q2p4ckVhY21CZzZqdTdodmFYN1FFZGRRS0VQUWhVYnZFUU5zdk8zNFc3ekhFRg?oc=5",
-   "published_utc": "2026-11-20T16:00:00+00:00",
-   "title_original": "Additional budget passes with no cuts",
-   "region": "taiwan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ed442a35d13ab60d"
   },
   {
    "source_id": "manual_ia",
