@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T16:42:42.652303+00:00
+Última coleta: 2026-12-14T16:52:48.876996+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          937
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [japan] Panasonic: BSO shifts toward integrated, AI-enabled solutions, targeting JPY 500 billion+ AOP by FY 2033
   - [china] China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth
   - [china] China Wan Tong Yuan (Holdings) Says No Progress In JV Company's Application For Cemetery JV Project Approvals
+  - [china] 500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to av
   - [china] China’s new yuan loans rebound more than expected on policy support
   - [china] China could restrict rare earth exports if US passes new chip controls: analyst
   - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Indicator of quality: “Response rate” Reasons for not “correcting” the results
   - [china] Xi Arrives for G20 as US Shrugs Off China’s Chip Threats
   - [china] Financial data from the central bank in November: social financing stock increased by 7% year-on-year, M2 incr
-  - [china] Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive In
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T16:42:42+00:00",
+      "published_utc": "2026-12-14T16:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
