@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-14T15:52:51.119136+00:00",
- "collected_at_utc": "2026-12-14T15:52:51.119136+00:00",
+ "generated_at_utc": "2026-12-14T16:04:45.972328+00:00",
+ "collected_at_utc": "2026-12-14T16:04:45.972328+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 940,
-  "china": 927,
+  "japan": 939,
+  "china": 928,
   "taiwan": 301,
   "korea": 832
  },
- "elapsed_s": 38.0,
+ "elapsed_s": 152.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:28:40+00:00"
+   "newest": "2026-12-14T10:01:48+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-14T15:43:03+00:00"
+   "newest": "2026-12-14T15:54:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T11:37:48+00:00"
+   "newest": "2026-12-14T13:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T14:13:47+00:00"
+   "newest": "2026-12-14T13:14:26+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-14T15:52:11+00:00"
+   "newest": "2026-12-14T16:03:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T10:42:21+00:00"
+   "newest": "2026-12-14T11:41:55+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:58:45+00:00"
+   "newest": "2026-12-14T04:37:55+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -413,24 +413,6 @@
    "id": "7b45b73655dd16c9"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社电报",
-   "title_en": "500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to avoid excessive liquidity injection in the mid-term. The overall funding situation at the end of the year is optimistic.",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tRjRkS1RQVWZiRU1CaUt0cW9jdWhlZWRrc2ZQVl83Zzk0Ykc0Q3ZaZDItYnpKdy1tazRNMFZJYzhIVFJIU1E?oc=5",
-   "published_utc": "2026-12-14T14:13:47+00:00",
-   "title_original": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6451058982c94abd"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "China’s new yuan loans rebound more than expected on policy support",
@@ -466,8 +448,8 @@
    "id": "4e26e32ce5497507"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -481,7 +463,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "nikkei_asia",
@@ -569,6 +551,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b0c36f16716957dd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "500 billion yuan + 400 billion yuan, the central bank will operate tomorrow",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nYkEtVm9DRzEzbE83S3dvMVRqQ0lETm83N09ib0Z1YWFGRmVOcVZmdGZCdkE3T3JSWFV6OXJEcTQzc3JBZDlCUGtIZ3BMSFZ6?oc=5",
+   "published_utc": "2026-12-14T12:39:39+00:00",
+   "title_original": "5000亿元+4000亿元，央行明日操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd2c53a8013ed020"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -764,8 +764,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -779,7 +779,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -800,8 +800,8 @@
    "id": "b03b7f1a8fb0214a"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -814,7 +814,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1056,6 +1056,24 @@
    "live_wire": false,
    "manual": false,
    "id": "9fcd5d09c3d54b0f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社",
+   "title_en": "500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to avoid excessive liquidity injection in the mid-term. The overall funding situation at the end of the year is optimistic.",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pcFV4TzBRam4xLUJBdFNpWlFGTEIwSm9MTlRxNnVlbVlja19ldEI2TlczLS1GQmdwMzJzZU1UaGJpTXdLaXBhcg?oc=5",
+   "published_utc": "2026-12-14T09:12:00+00:00",
+   "title_original": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "64c02113c5d07a59"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3539,8 +3557,8 @@
    "id": "dec2a9f122323e94"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-11T18:37:19+00:00",
@@ -3554,7 +3572,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "58fde6170de5fd6d"
+   "id": "92817fa2ee1e93ee"
   },
   {
    "source_id": "gn_jp_investing",
@@ -3863,8 +3881,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -3878,7 +3896,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -5650,24 +5668,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "https://m.capwhale.com/",
-   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjNmbHdFS2liVGk4bTlMNmFjS3UyUmZLdTA2cWc2NzNWa2VVZGV3RHpwclBMakJNNUxLZ0dzSExJWnhoQU1QSEdJYWtTSTNab1pQN09hVW8wa2ctWnlNcmVCbWIxeURVUGdSV0kzYUNvVzVYNHphZmkzSHJnR0lEUmdOZFY3SkZYWXE0SHJMWlZWZw?oc=5",
-   "published_utc": "2026-12-11T01:35:27+00:00",
-   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "45fec0faec5f7ecd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "www.caiwennews.com",
    "title_en": "Central Bank: Launches 256 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTmNpRHpzV0NNM0ZGbWQtNTJxMktKdU1oVVl6SXpYenhrYWVNd1dQNTl4d25uc2hXdXFRMHZud3lqdUZXR1l2a3drUzZ3a3ZCQWV2RzIzd3cyR0cz?oc=5",
@@ -5683,6 +5683,24 @@
    "live_wire": false,
    "manual": false,
    "id": "83566cdc9e797a07"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nNWlORTE2cEhySDJndU9Zb21fNjJQSGJqakZPaUVIWnlQekhJSlFUVjdjRDhhNDUyRTlNdmhFb2VMZ3AzMnh1OGNpN29BRHNfeEJWclpqN29nXzBHRXBFTzlR?oc=5",
+   "published_utc": "2026-12-11T01:24:47+00:00",
+   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae32a4ce682d0355"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -32530,6 +32548,23 @@
   {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
+   "title_en": "BOK to serve as vice chair at global central banks network for green financial system",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91aGZPVjdEZkNLUzlEcVNuNHZUYjlDblI3NnM5bk1vNWZ1ckNSLVFaTS00djhtVnA2NW5MWlBEVTR2VkVKcVQyRFdNcjJXX2dDemdPZnZodlpDZw?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "BOK to serve as vice chair at global central banks network for green financial system",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "822f1e130b33db71"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
    "title_en": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiVlNRMjNiYTM4SlhaZWNkTmZLX0RwOGVOYUlZNFB2N093MGNTZm9YdHctRnItWUF0bG5KTEhUaHBUSW1hdGFKQXNRWjRaT0Vlb0UzWWZrN3Nadw?oc=5",
    "published_utc": "2026-11-30T08:00:00+00:00",
@@ -33591,23 +33626,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6756972d8d69c5f8"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK to serve as vice chair at global central banks network for green financial system",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91aGZPVjdEZkNLUzlEcVNuNHZUYjlDblI3NnM5bk1vNWZ1ckNSLVFaTS00djhtVnA2NW5MWlBEVTR2VkVKcVQyRFdNcjJXX2dDemdPZnZodlpDZw?oc=5",
-   "published_utc": "2026-11-30T03:00:12+00:00",
-   "title_original": "BOK to serve as vice chair at global central banks network for green financial system",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "822f1e130b33db71"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -40776,6 +40794,24 @@
    "id": "7381c48b2ded5d3a"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK raises key rate to 3.25 pct to curb inflationary pressure",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xUTZ4bzBwLUpIOEFRUGMwdlc0YWgwUkljRVJRMTB5Ylk1MHNfNEwxMHJQem9nTjVkNWpsenhzRlk0RGF0Q3hXdV9NbGMzc1N6VzZ1VWp3bERrdw?oc=5",
+   "published_utc": "2026-11-26T08:00:00+00:00",
+   "title_original": "BOK raises key rate to 3.25 pct to curb inflationary pressure",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cce01bb3f7a6e210"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "SK Hynix seeks TSMC 3nm expertise as Micron steps up hiring",
@@ -42260,24 +42296,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f5005ffdc821b06e"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK raises key rate to 3.25 pct to curb inflationary pressure",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xUTZ4bzBwLUpIOEFRUGMwdlc0YWgwUkljRVJRMTB5Ylk1MHNfNEwxMHJQem9nTjVkNWpsenhzRlk0RGF0Q3hXdV9NbGMzc1N6VzZ1VWp3bERrdw?oc=5",
-   "published_utc": "2026-11-26T00:51:59+00:00",
-   "title_original": "BOK raises key rate to 3.25 pct to curb inflationary pressure",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cce01bb3f7a6e210"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51931,23 +51949,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8a58467dc51e1d45"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Japan-Chile Summit: Cooperation to maintain and strengthen international order based on the rule of law",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261120de79403",
-   "published_utc": "2026-11-20T11:28:38+00:00",
-   "title_original": "日本チリ首脳会談 法の支配に基づく国際秩序の維持強化で協力",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf4d3988bb238d79"
   },
   {
    "source_id": "manual_ia",
