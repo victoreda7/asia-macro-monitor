@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T21:02:56.103447+00:00
+Última coleta: 2026-12-14T21:12:58.949119+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
-  🇨🇳 China          922
-  🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  839
+  🇯🇵 Japão          942
+  🇨🇳 China          921
+  🇹🇼 Taiwan         297
+  🇰🇷 Coreia do Sul  840
 
 ## O que já está no feed (não repita)
 
+  - [korea] Import prices fall sharply in Nov. on lower oil prices
+  - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
+  - [japan] Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as empl
   - [japan] <Interest Rate Edition> How will the market move in 2027? Is the long-term interest rate of 3% predicted by th
   - [japan] <Stock Price Edition> How will the market move in 2027? Six experts make bold predictions for the Nikkei avera
   - [korea] SK Hynix Plans To Build Its First Japan Chip Plant - Nikkei
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Korean police probe suspected illegal export of torpedo tubes to Taiwan
   - [china] China’s Economic Policy for 2027 Central Finance Office: Fiscal expenditures will only increase but not decrea
   - [china] Central Bank: On December 15, it will launch a 500 billion yuan six-month buyout reverse repurchase operation
-  - [japan] Japan passes two-year food tax cut in win for PM Takaichi By Reuters
-  - [japan] [Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Coun
-  - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T21:02:56+00:00",
+      "published_utc": "2026-12-14T21:12:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

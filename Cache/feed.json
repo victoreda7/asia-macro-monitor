@@ -1,32 +1,24 @@
 {
- "generated_at_utc": "2026-12-14T21:02:56.103447+00:00",
- "collected_at_utc": "2026-12-14T21:02:56.103447+00:00",
+ "generated_at_utc": "2026-12-14T21:12:58.949119+00:00",
+ "collected_at_utc": "2026-12-14T21:12:58.949119+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 941,
-  "china": 922,
-  "taiwan": 298,
-  "korea": 839
+  "japan": 942,
+  "china": 921,
+  "taiwan": 297,
+  "korea": 840
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 46.9,
  "sources": [
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
    "ok": true,
    "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -43,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T19:31:56+00:00"
+   "newest": "2026-12-14T19:49:56+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -59,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:40:00+00:00"
+   "newest": "2026-12-14T08:20:00+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -89,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-14T20:53:20+00:00"
+   "newest": "2026-12-14T21:07:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T11:48:59+00:00"
+   "newest": "2026-12-14T13:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -187,7 +179,23 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T07:54:22+00:00"
+   "newest": "2026-12-14T03:27:05+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-15T05:56:09+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-15T04:59:35+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +251,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-14T20:30:25+00:00"
+   "newest": "2026-12-14T21:04:50+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -291,7 +299,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T17:35:46+00:00"
+   "newest": "2026-12-14T21:03:26+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T09:00:11+00:00"
+   "newest": "2026-12-14T21:00:04+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,15 +331,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-15T05:45:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-14T11:41:55+00:00"
+   "newest": "2026-12-15T06:05:00+09:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,10 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "gn_kr_mk": 1
  },
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Import prices fall sharply in Nov. on lower oil prices",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GajNMZ2Y4WVpmdFRGdWg4ZFdzQkhVVVNJOFV6V2Q0UDNJV3pFQ29XcEJia1BycUp4OU5nN0dNbUpSYlFfNDFkdjVlY0M3cjFoZmFCQTlWYkJrQQ?oc=5",
+   "published_utc": "2026-12-14T21:00:04+00:00",
+   "title_original": "Import prices fall sharply in Nov. on lower oil prices",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "91f4070c8b1b42cb"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Why \"nuclear\" and \"America\" ​​were not mentioned at the China-North Korea summit meeting, and the contents of both sides' diplomatic strategies hidden in the \"silence\" of Xi Jinping and Kim Jong Un | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967261?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-14T21:00:00+00:00",
+   "title_original": "中朝首脳会談でなぜ｢核｣と｢アメリカ｣は語られなかったのか､習近平と金正恩の｢沈黙｣に隠された双方の外交戦略の中身 | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cb25ab8a315a1dfa"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as employee stock ownership...Nikkei average is ``high at 76,000 yen'' | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967437?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-14T21:00:00+00:00",
+   "title_original": "野村HD社長｢金利上昇で債券に商機｣､従業員持ち株会など職域にも注力…日経平均は｢高値7万6000円｣もあり | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "464cc27909557c6e"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -434,8 +485,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:25+00:00",
@@ -449,7 +500,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -674,8 +725,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -689,7 +740,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "nikkei_asia",
@@ -1008,8 +1059,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1023,7 +1074,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1044,8 +1095,8 @@
    "id": "b03b7f1a8fb0214a"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1058,7 +1109,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1634,24 +1685,6 @@
    "id": "f2c08f76f7609a1f"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtbm9aOHJMYkxuWU56dWdlUXlYUzBhaXhLWGRHOG44c0lLTkM0WlBWN0RCeklmVDhwUjJlYVI4TTQ4b01NUFhqVHlSR2oxMVl2Zk15MlBhQUhKYjFfWlZLZ0ZhNA?oc=5",
-   "published_utc": "2026-12-14T07:54:22+00:00",
-   "title_original": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7bf4886766658982"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "“If AI Bubble Bursts, South Korea and Taiwan to Be Hit Hardest... Global GDP to Shrink by 2,500 Trillion Won”",
@@ -2161,6 +2194,24 @@
    "live_wire": false,
    "manual": false,
    "id": "222e04ebef57cb7e"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtbm9aOHJMYkxuWU56dWdlUXlYUzBhaXhLWGRHOG44c0lLTkM0WlBWN0RCeklmVDhwUjJlYVI4TTQ4b01NUFhqVHlSR2oxMVl2Zk15MlBhQUhKYjFfWlZLZ0ZhNA?oc=5",
+   "published_utc": "2026-12-14T01:54:22+00:00",
+   "title_original": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7bf4886766658982"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3939,8 +3990,8 @@
    "id": "dec2a9f122323e94"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction bill rejected by House of Councilors special committee, ruling party says “pass it in plenary session”",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
    "published_utc": "2026-12-11T18:37:19+00:00",
@@ -3954,7 +4005,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "92817fa2ee1e93ee"
+   "id": "58fde6170de5fd6d"
   },
   {
    "source_id": "gn_jp_investing",
@@ -4263,8 +4314,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -4278,7 +4329,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -15148,7 +15199,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺",
+   "source_name": "同花顺财经",
    "title_en": "Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cGQtWTA0VmVCYWNvck5ldGZXTGo5WjIxNTNBdlNpZ2RKTWxDdE1uQTY2cmF1aHhYOG9DQnpoVVFUQ0xNVzJ2WnBtdjV1R3dFV0pKazZ2RDlwWlU3NUE?oc=5",
    "published_utc": "2026-12-08T01:25:09+00:00",
@@ -51899,57 +51950,6 @@
    "live_wire": true,
    "manual": false,
    "id": "96b34b88f23c7114"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Sen. Tom Cotton: Commerce Department Ignored His Warnings About Megaspeed, China Chip Diversion — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261120006144_20261120006144:0-sen-tom-cotton-commerce-department-ignored-his-warnings-about-megaspeed-china-chip-diversion-wsj/",
-   "published_utc": "2026-11-20T17:35:00+00:00",
-   "title_original": "Sen. Tom Cotton: Commerce Department Ignored His Warnings About Megaspeed, China Chip Diversion — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "24d1334a13c24274"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Top Republican Senator Says Lutnick Ignored His China Chip Warnings — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261120006144:0-top-republican-senator-says-lutnick-ignored-his-china-chip-warnings-wsj/",
-   "published_utc": "2026-11-20T17:35:00+00:00",
-   "title_original": "Top Republican Senator Says Lutnick Ignored His China Chip Warnings — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1e5a09856c7cb46d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Seven funds trim positions in Taiwan Semiconductor in Q3",
-   "url": "https://www.tradingview.com/news/seekingalpha:7071d3a10094b:0-seven-funds-trim-positions-in-taiwan-semiconductor-in-q3/",
-   "published_utc": "2026-11-20T17:20:01+00:00",
-   "title_original": "Seven funds trim positions in Taiwan Semiconductor in Q3",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7cd9e171c9870d00"
   },
   {
    "source_id": "manual_ia",
