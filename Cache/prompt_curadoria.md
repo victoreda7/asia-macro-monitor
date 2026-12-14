@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T19:22:42.533900+00:00
+Última coleta: 2026-12-14T19:33:23.216473+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          936
+  🇯🇵 Japão          937
   🇨🇳 China          924
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  839
+  🇰🇷 Coreia do Sul  838
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen's 160 Level May No Longer Be Line in the Sand for Intervention — Market Talk
   - [japan] How Japan's Takaichi outmaneuvered opposition to win key tax cut
   - [korea] SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Notice of Adjourned Meeting - 3x SK Hyni
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Huawei Eyes Record 2026 Revenue as AI Chip Business Grows
   - [korea] BOK resumes gold purchases for first time in 13 years, buys 350 kg domestically
   - [japan] Bank of Japan December Tankan, business confidence at the highest level in 35 and a half years, investment app
-  - [japan] Support rate for each party: “Liberal Democratic Party” 34.9% “No support” 39.8% NHK public opinion poll
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T19:22:42+00:00",
+      "published_utc": "2026-12-14T19:33:23+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
