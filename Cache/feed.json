@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-14T23:32:50.209125+00:00",
- "collected_at_utc": "2026-12-14T23:32:50.209125+00:00",
+ "generated_at_utc": "2026-12-14T23:42:58.704081+00:00",
+ "collected_at_utc": "2026-12-14T23:42:58.704081+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 944,
-  "china": 914,
-  "taiwan": 298,
-  "korea": 844
+  "japan": 943,
+  "china": 915,
+  "taiwan": 299,
+  "korea": 843
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 45.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-14T23:14:55+00:00"
+   "newest": "2026-12-14T23:34:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-14T23:06:51+00:00"
+   "newest": "2026-12-14T23:32:52+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-14T23:31:00+00:00"
+   "newest": "2026-12-14T23:40:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T18:07:00+00:00"
+   "newest": "2026-12-14T23:31:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-15T08:15:00+09:00"
+   "newest": "2026-12-15T08:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T20:54:04+00:00"
+   "newest": "2026-12-14T22:29:34+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T02:41:57+00:00"
+   "newest": "2026-12-14T04:37:55+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "Turk Telekom expands club loan with yuan tranche",
+   "url": "https://www.tradingview.com/news/moodys:09ffbe226ebf5:0-turk-telekom-expands-club-loan-with-yuan-tranche/",
+   "published_utc": "2026-12-14T23:34:14+00:00",
+   "title_original": "Turk Telekom expands club loan with yuan tranche",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d9684dd22b758aee"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China-Based JV Company to Manufacture Bonded SiC Substrates, Primarily for Chinese Market",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214008544_20261214008589:0-china-based-jv-company-to-manufacture-bonded-sic-substrates-primarily-for-chinese-market/",
+   "published_utc": "2026-12-14T23:32:00+00:00",
+   "title_original": "China-Based JV Company to Manufacture Bonded SiC Substrates, Primarily for Chinese Market",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "551d2b7b0c384049"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Good Morning World》The world welcomes super central banks at the end of the year, Zhou Ying, Europe and Japan are expected to raise interest rates to fight inflation | Life",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yUTJvSmp5OXd1dnhMRlJWY3VrbUViSy1hSHU0U3BlS2ZST2hONnJIVFVhT3BNTE5qR2lfQ3NoN3RhRDM4Zks5aGt1QWxPczBieFAzWTB0Y3VSSHBtdFg4?oc=5",
+   "published_utc": "2026-12-14T23:31:00+00:00",
+   "title_original": "早安世界》全球年終迎超級央行週英歐日料接力升息抗通膨| 生活",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae4ea7722928143f"
+  },
   {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
@@ -415,24 +467,6 @@
    "id": "34db09f08cb2c590"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary capital is essential for returning to normal monetary policy.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGROZjZXOG1kaWhNLXBKU0NmbEFVeWV3aWFJV0xGa2tYV2VPY0pPTktxSnFacmtXeDlkemhVbnI0Z3hOdW1tZ3NsTE1XZjkyT01kRjFEQy1xQkN2QUJoUEhJSUVqcF9vNXM1aFdfM1Z1NFRaSGJBeldqVjVBdWluUXJzdUthRE4z?oc=5",
-   "published_utc": "2026-12-14T22:14:43+00:00",
-   "title_original": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "84fc5f74a5c3633b"
-  },
-  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "South Korea's SK Hynix to build first-ever Japan chip fab",
@@ -482,6 +516,24 @@
    "live_wire": false,
    "manual": false,
    "id": "22d4079744922e2b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary capital is essential for returning to normal monetary policy.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3RudTg1bjFORGlOdnVGQlNKV0NqVERIR3pkTmcxMloydE4yNVpUWGZqeDFfdTdhdi1INzUwMVVJa2R5dkRMUVlPR1FnSDBhMUxRSjBMM1llQlR1blVTWkJKSjI1R1BqRTgtZHgwekszNVVoU3I0RFZ5dlNodC04YmVvQ3JMR3huYkpCTUJ3?oc=5",
+   "published_utc": "2026-12-14T21:14:18+00:00",
+   "title_original": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d684f19bf681208b"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -622,8 +674,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -637,7 +689,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -827,6 +879,24 @@
    "id": "7b45b73655dd16c9"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "同花顺",
+   "title_en": "500 billion yuan + 400 billion yuan, the central bank announced that it will operate tomorrow!",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SjB0a3pkeG8tSE9vdkxuQlo4QjhyRzRGUmJXV3U0SkJ4UXBZX3NLVW5nN2dOQV9vNW1PNUlpcF9zYTFnWUdOZVBVU3VrRFZUV2dmUmoxbW5pS00xWVE?oc=5",
+   "published_utc": "2026-12-14T14:26:15+00:00",
+   "title_original": "5000亿元+4000亿元，央行宣布，明日操作！",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e15b69e633ef6610"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "China’s new yuan loans rebound more than expected on policy support",
@@ -862,8 +932,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -877,7 +947,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1213,8 +1283,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1228,7 +1298,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1249,8 +1319,8 @@
    "id": "b03b7f1a8fb0214a"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1263,7 +1333,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4469,8 +4539,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -4484,7 +4554,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -15354,7 +15424,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺",
+   "source_name": "同花顺财经",
    "title_en": "Central Bank: On December 8, it launched a 185.5 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cGQtWTA0VmVCYWNvck5ldGZXTGo5WjIxNTNBdlNpZ2RKTWxDdE1uQTY2cmF1aHhYOG9DQnpoVVFUQ0xNVzJ2WnBtdjV1R3dFV0pKazZ2RDlwWlU3NUE?oc=5",
    "published_utc": "2026-12-08T01:25:09+00:00",
@@ -26965,23 +27035,6 @@
    "id": "cd696f8e4a5db0f1"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
-   "published_utc": "2026-12-02T09:53:00+00:00",
-   "title_original": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5809bc37cd085187"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "SK Hynix readies PCIe 6.0 SSDs for 2027",
@@ -27203,6 +27256,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3809a5f8cf176b0c"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
+   "published_utc": "2026-12-02T08:00:00+00:00",
+   "title_original": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5809bc37cd085187"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51883,74 +51953,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7d039f3990e9ce04"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "FCC approves 71 firms to import tech gear despite China ban",
-   "url": "https://www.investing.com/news/economy-news/fcc-approves-71-firms-to-import-tech-gear-despite-china-ban-93CH-5042546",
-   "published_utc": "2026-11-20T20:29:01+00:00",
-   "title_original": "FCC approves 71 firms to import tech gear despite China ban",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ebd016088d5a5d44"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stock Story",
-   "title_en": "SK hynix, IPG Photonics, and Diodes shares plummet, what you need to know",
-   "url": "https://www.tradingview.com/news/stockstory:0fb2750c4094b:0-sk-hynix-ipg-photonics-and-diodes-shares-plummet-what-you-need-to-know/",
-   "published_utc": "2026-11-20T20:20:48+00:00",
-   "title_original": "SK hynix, IPG Photonics, and Diodes shares plummet, what you need to know",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "acedee48cc94ac8f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "U.S. Approves 879,000 AI Chips To China",
-   "url": "https://www.tradingview.com/news/dpa_afx:47a773a1671fb:0-u-s-approves-879-000-ai-chips-to-china/",
-   "published_utc": "2026-11-20T20:17:31+00:00",
-   "title_original": "U.S. Approves 879,000 AI Chips To China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d644f94950b193d1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Dollar weaker as Fed-fueled rally stalls; lower US yields help yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N4710TC:0-dollar-weaker-as-fed-fueled-rally-stalls-lower-us-yields-help-yen/",
-   "published_utc": "2026-11-20T20:07:35+00:00",
-   "title_original": "Dollar weaker as Fed-fueled rally stalls; lower US yields help yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "95156fca4c6ed24f"
   },
   {
    "source_id": "manual_ia",
