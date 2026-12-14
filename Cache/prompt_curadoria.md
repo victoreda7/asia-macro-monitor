@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T16:52:48.876996+00:00
+Última coleta: 2026-12-14T17:02:43.577068+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          937
+  🇯🇵 Japão          936
   🇨🇳 China          928
-  🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  835
+  🇹🇼 Taiwan         299
+  🇰🇷 Coreia do Sul  837
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory
+  - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Notice of Adjourned Meeting - 3x SK Hyni
   - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
   - [china] Shenzhen Investment Says It Intends To Participate In Equity Investment Deal Involving Independent Third Party
   - [china] China Vows to Raise Fiscal Spending in 2027 to Support Growth
@@ -35,6 +37,7 @@ Total: 3000 manchetes
   - [china] 500 billion yuan + 400 billion yuan, the central bank will operate tomorrow
   - [china] The central bank will carry out 500 billion yuan of buyout reverse repurchase operations and 400 billion yuan 
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
+  - [japan] Japan enacts 2-year food tax cut, cash aid amid rising prices
   - [china] The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here
   - [japan] High-priced Christmas “pure white cake”
   - [japan] The “side effects” of the consumption tax cut make the industry anxious
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan December Tankan, business confidence at the highest level in 35 and a half years, investment app
   - [japan] Support rate for each party: “Liberal Democratic Party” 34.9% “No support” 39.8% NHK public opinion poll
   - [japan] High approval rate for the city cabinet: 51%, 34% disapproval, NHK survey
-  - [japan] Indicator of quality: “Response rate” Reasons for not “correcting” the results
-  - [china] Xi Arrives for G20 as US Shrugs Off China’s Chip Threats
-  - [china] Financial data from the central bank in November: social financing stock increased by 7% year-on-year, M2 incr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T16:52:49+00:00",
+      "published_utc": "2026-12-14T17:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
