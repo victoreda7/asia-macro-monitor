@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T20:52:41.965048+00:00
+Última coleta: 2026-12-14T21:02:56.103447+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          941
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [japan] How Japan's Takaichi outmaneuvered opposition to win key tax cut
   - [korea] SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Notice of Adjourned Meeting - 3x SK Hyni
+  - [china] Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally
   - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
   - [china] Shenzhen Investment Says It Intends To Participate In Equity Investment Deal Involving Independent Third Party
   - [china] China Vows to Raise Fiscal Spending in 2027 to Support Growth
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan passes two-year food tax cut in win for PM Takaichi By Reuters
   - [japan] [Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Coun
   - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
-  - [japan] Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T20:52:42+00:00",
+      "published_utc": "2026-12-14T21:02:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
