@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T16:13:00.228467+00:00
+Última coleta: 2026-12-14T16:22:58.133753+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          939
-  🇨🇳 China          929
-  🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  831
+  🇯🇵 Japão          938
+  🇨🇳 China          927
+  🇹🇼 Taiwan         300
+  🇰🇷 Coreia do Sul  835
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
   - [china] Shenzhen Investment Says It Intends To Participate In Equity Investment Deal Involving Independent Third Party
   - [china] China Vows to Raise Fiscal Spending in 2027 to Support Growth
   - [japan] Panasonic: BSO shifts toward integrated, AI-enabled solutions, targeting JPY 500 billion+ AOP by FY 2033
@@ -33,7 +34,6 @@ Total: 3000 manchetes
   - [china] The central bank will carry out 500 billion yuan of buyout reverse repurchase operations and 400 billion yuan 
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [china] The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here
-  - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
   - [japan] High-priced Christmas “pure white cake”
   - [japan] The “side effects” of the consumption tax cut make the industry anxious
   - [taiwan] TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T16:13:00+00:00",
+      "published_utc": "2026-12-14T16:22:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
