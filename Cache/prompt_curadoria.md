@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T19:52:44.058673+00:00
+Última coleta: 2026-12-14T20:03:04.234781+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          937
-  🇨🇳 China          923
+  🇯🇵 Japão          939
+  🇨🇳 China          921
   🇹🇼 Taiwan         301
   🇰🇷 Coreia do Sul  839
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax cut: Opportunity to switch to price tags: Office furniture majors take advantage of electronic
+  - [japan] Food consumption tax reduction: focus on smooth implementation and policy effects
   - [japan] Yen's 160 Level May No Longer Be Line in the Sand for Intervention — Market Talk
   - [japan] How Japan's Takaichi outmaneuvered opposition to win key tax cut
   - [korea] SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's rare earth export control impacts supply chain, expected to become an important topic at Sichuan-Xi me
   - [china] China Lifts Sanctions on German Company in ASML Supply Chain
   - [china] Huawei Eyes Record 2026 Revenue as AI Chip Business Grows
-  - [korea] BOK resumes gold purchases for first time in 13 years, buys 350 kg domestically
-  - [japan] Bank of Japan December Tankan, business confidence at the highest level in 35 and a half years, investment app
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T19:52:44+00:00",
+      "published_utc": "2026-12-14T20:03:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
