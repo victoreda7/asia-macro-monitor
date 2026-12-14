@@ -7,56 +7,56 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-13T23:39:31.962913+00:00
+Última coleta: 2026-12-14T13:34:02.992898+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          934
-  🇨🇳 China          911
-  🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  852
+  🇯🇵 Japão          941
+  🇨🇳 China          923
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  832
 
 ## O que já está no feed (não repita)
 
-  - [china] US and India should invest together to break China's grip on supply chains
-  - [japan] Takaichi seeks to win over Trump on Japan's defense spending at G20
-  - [taiwan] Good Morning World" Scholars believe that the central bank has a high chance of raising interest rates on the 
-  - [china] Weekly Recap: November sales hit 13.8 billion yuan and Site P1 tender win
-  - [china] Weekly Recap: Chairman released from detention and 470m yuan supply deal
-  - [japan] BoJ Tankan Survey Due On Monday
-  - [japan] Consumption tax reduction bill voted on today at plenary session, opposition parties protest as ``unprecedente
-  - [japan] Housing and infrastructure crisis behind Spain's economic boom "shifting to the right"...People's dissatisfact
-  - [japan] 〈Converting from LCD to AI semiconductors〉 Renesas to acquire Sharp Kameyama factory, steering toward expansio
-  - [china] Congress advances AI chip-tracking legislation to combat smuggling into China
-  - [china] Greer defends tighter U.S. chip export controls despite China’s retaliation threats
-  - [china] US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says
-  - [china] Funding rules tightened amid KMT’s China visit issue
-  - [japan] Interest rates likely to rise, housing loan burden
-  - [china] China releases a signal of monetary policy easing in 2027. The central bank is planning to cut interest rates 
-  - [china] Good weekend! National Standing Committee, major deployment! The central bank and the Ministry of Finance, the
-  - [japan] H.K. activist fund files 441 bil. yen suit against former Nidec executives
-  - [korea] South Korea's Chief of Staff Lim to Front-Load 825 Trillion Won Budget in First Half
-  - [korea] “Struggling Just to Stay Afloat, Let Alone Grow” ... Corporate Bond Issuance for Investment Hits 10-Year Low
-  - [japan] Prime Minister Takaichi held a press conference regarding his attendance at the G20 Miami Summit, etc.
-  - [japan] Japan, Ecuador move toward trade talks as Tokyo expands South American ties
-  - [china] Pakistan seeks Africa-style zero-tariff with China; experts skeptical
-  - [japan] BOJ and Japan banks race to catch up on tokenized deposits
-  - [china] BOMESC Signs LNG Plant Modules Construction Contract With JGC Fluor Worth 1.2-1.7 Bln Yuan
-  - [korea] Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap
-  - [korea] Samsung Electronics weighs investment in fabless firm Rebellions: sources
-  - [china] China Details Fiscal Priorities, Sets Out to Clear Overdue Bills
-  - [china] Iran war deepens energy crisis as U.S. claims China oil exports cut off
-  - [japan] Bank of Japan is likely to raise interest rates to 1.5%; loan households in their 30s will have to pay an addi
-  - [japan] What percentage is the ``10-year floating'' December bond for individuals? Long-term interest rates fall despi
-  - [japan] [October retail prices] A bowl of tempura bowl eaten out is the highest in Yamagata City at 1,450 yen. Tokyo's
-  - [china] David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping'
-  - [taiwan] Scholars believe that the central bank has a high chance of raising interest rates by half a percentage on the
-  - [china] Canada seals India trade deal after China outreach, as Trump tariff threat looms
-  - [korea] Samsung Electronics to map out 2027 business strategy at global meetings
-  - [japan] Expectations of an additional interest rate hike by the Bank of Japan in December have suddenly emerged...The 
-  - [korea] SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia
-  - [japan] Clarifying the government's supplementary budget, where the actual situation was unknown, and the wasteful use
-  - [japan] [Weekly Financial Issue] Following the US, Europe, the UK, and Japan are also expected to increase interest ra
-  - [korea] South Korea's High-Precision Map in Google's Hands by Next Year... Export Approved, but What if Conditions Are
+  - [japan] Japan manufacturers' business confidence hits highest level since 1991
+  - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
+  - [japan] Japan passes 2-year food tax cut as fiscal pressures rise
+  - [china] Economic Watch: China's yuan loans post reasonable growth in first 11 months
+  - [china] The People's Bank of China will launch a 500 billion yuan six-month buyout reverse repurchase operation
+  - [china] The central bank will carry out 500 billion yuan of buyout reverse repurchase operations and 400 billion yuan 
+  - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
+  - [china] The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here
+  - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
+  - [japan] High-priced Christmas “pure white cake”
+  - [japan] The “side effects” of the consumption tax cut make the industry anxious
+  - [taiwan] TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head
+  - [korea] Korean police probe suspected illegal export of torpedo tubes to Taiwan
+  - [china] China’s Economic Policy for 2027 Central Finance Office: Fiscal expenditures will only increase but not decrea
+  - [china] Central Bank: On December 15, it will launch a 500 billion yuan six-month buyout reverse repurchase operation
+  - [japan] [Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Coun
+  - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
+  - [japan] Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.
+  - [china] China's rare earth export control impacts supply chain, expected to become an important topic at Sichuan-Xi me
+  - [china] China Lifts Sanctions on German Company in ASML Supply Chain
+  - [china] Huawei Eyes Record 2026 Revenue as AI Chip Business Grows
+  - [korea] BOK resumes gold purchases for first time in 13 years, buys 350 kg domestically
+  - [japan] Bank of Japan December Tankan, business confidence at the highest level in 35 and a half years, investment app
+  - [japan] Support rate for each party: “Liberal Democratic Party” 34.9% “No support” 39.8% NHK public opinion poll
+  - [japan] High approval rate for the city cabinet: 51%, 34% disapproval, NHK survey
+  - [japan] Indicator of quality: “Response rate” Reasons for not “correcting” the results
+  - [china] Xi Arrives for G20 as US Shrugs Off China’s Chip Threats
+  - [china] Financial data from the central bank in November: social financing stock increased by 7% year-on-year, M2 incr
+  - [china] Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive In
+  - [china] Foreign Investors Face Risks as China Chipmaker Faces Delisting
+  - [china] The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow
+  - [japan] Yen market price declines; outlook widens as interest rate differential between Japan and the U.S. widens
+  - [japan] Liberal Democratic Taxation Research Committee: Additional funding sources for defense costs to be discussed i
+  - [japan] Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News
+  - [korea] BOK purchases 350 kg of domestically produced gold for 1st time
+  - [japan] Japan passes two-year food tax cut in win for PM Takaichi
+  - [japan] The Oita Branch of the Bank of Japan raises its assessment of the prefecture's economy as "moderately recoveri
+  - [korea] Samsung Electro-Mechanics faces new competition in AI chip glass substrates
+  - [japan] Japan's Diet passes bill to cut consumption tax on food
+  - [japan] Bank of Japan Tankan Manufacturing of large companies improved for 7th consecutive quarter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-13T23:39:32+00:00",
+      "published_utc": "2026-12-14T13:34:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
