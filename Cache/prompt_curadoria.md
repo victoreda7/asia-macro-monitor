@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T22:04:39.807144+00:00
+Última coleta: 2026-12-14T22:12:51.680141+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          944
@@ -25,7 +25,7 @@ Total: 3000 manchetes
   - [korea] Import prices fall sharply in Nov. on lower oil prices
   - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
   - [japan] Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as empl
-  - [japan] <Interest Rate Edition> How will the market move in 2027? Is the long-term interest rate of 3% predicted by th
+  - [japan] How will the market move in 2027? Is the long-term interest rate of 3% predicted by three experts the new norm
   - [japan] How will the market move in 2027? Six experts make bold predictions for the Nikkei average stock price and exc
   - [korea] SK Hynix Plans To Build Its First Japan Chip Plant - Nikkei
   - [japan] 66% of children's SNS use should be regulated based on age, NHK poll
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T22:04:39+00:00",
+      "published_utc": "2026-12-14T22:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
