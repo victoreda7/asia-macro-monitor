@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T21:52:43.396995+00:00
+Última coleta: 2026-12-14T22:04:39.807144+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          943
-  🇨🇳 China          919
+  🇯🇵 Japão          944
+  🇨🇳 China          917
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  841
+  🇰🇷 Coreia do Sul  842
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix to build semiconductor facility in Japan, Nikkei reports
   - [korea] South Korea's SK Hynix to build first-ever Japan chip fab
   - [japan] Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?
   - [japan] Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions
+  - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
   - [korea] Import prices fall sharply in Nov. on lower oil prices
   - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
   - [japan] Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as empl
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [japan] Japan enacts 2-year food tax cut, cash aid amid rising prices
   - [china] The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here
-  - [japan] High-priced Christmas “pure white cake”
-  - [japan] The “side effects” of the consumption tax cut make the industry anxious
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T21:52:43+00:00",
+      "published_utc": "2026-12-14T22:04:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
