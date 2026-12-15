@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T07:52:47.327387+00:00
+Última coleta: 2026-12-15T08:02:44.931179+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          948
+  🇯🇵 Japão          949
   🇨🇳 China          941
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  815
+  🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
 
+  - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
+  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
+  - [korea] “Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November,
+  - [china] The central bank launched a 500 billion yuan buyout reverse repurchase operation today
+  - [japan] The ins and outs of Japan's food tax cut
   - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
   - [china] Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Cu
   - [korea] Bank of Korea Expects Inflation to Remain Elevated Through 2027
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
-  - [china] The central bank launched a 500 billion yuan buyout reverse repurchase operation today
   - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
   - [korea] (LEAD) BOK sees inflation staying above target for considerable period
   - [china] After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position
@@ -51,12 +55,8 @@ Total: 3000 manchetes
   - [korea] BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures
   - [china] Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters
   - [korea] BOK Gov: Inflation Expected to Remain Above Target as Demand-Side Pressures Intensify
-  - [china] Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say
   - [korea] Bank of Korea Gov: Inflation Target to Continue to Remain at 2%
   - [korea] [Breaking] BOK Governor: “Decision Made to Maintain the 2% Consumer Price Inflation Targeting Regime”
-  - [china] Eastar Jet Plans China Sales Subsidiary, Targets 1.4 Trillion Won Revenue by 2029
-  - [japan] Japan to help firms cope with consumption tax cut
-  - [china] The United States expands export controls to include quantum computing and other technologies, and China threa
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T07:52:47+00:00",
+      "published_utc": "2026-12-15T08:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
