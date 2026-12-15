@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T05:32:43.539342+00:00
+Última coleta: 2026-12-15T05:42:41.880027+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          943
-  🇨🇳 China          941
+  🇨🇳 China          942
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  815
+  🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK sees inflation staying above target for considerable period
+  - [korea] S. Korea becomes 2nd largest exporter of cosmetics in 2025
+  - [japan] Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 B
+  - [china] Nvidia Halts China Shipments of U.S.-Compliant AI Chips, Sources Say
   - [korea] SK hynix eyes Japan expansion as AI memory race intensifies
   - [china] Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters
   - [korea] BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target
@@ -24,11 +28,12 @@ Total: 3000 manchetes
   - [korea] BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures
   - [china] Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters
   - [korea] BOK Gov: Inflation Expected to Remain Above Target as Demand-Side Pressures Intensify
-  - [korea] Bank of Korea Gov: Inflation Target to Continue to Remain at 2%
   - [china] Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say
+  - [korea] Bank of Korea Gov: Inflation Target to Continue to Remain at 2%
+  - [korea] [Breaking] BOK Governor: “Decision Made to Maintain the 2% Consumer Price Inflation Targeting Regime”
+  - [china] Eastar Jet Plans China Sales Subsidiary, Targets 1.4 Trillion Won Revenue by 2029
   - [china] The United States expands export controls to include quantum computing and other technologies, and China threa
   - [china] China Retail Sales Growth Edges Up but Misses Forecasts
-  - [korea] BOK sees inflation staying above target for considerable period
   - [korea] Bank of Korea sees inflation staying above target before easing next year
   - [china] Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high
   - [china] President of chipmaker Hygon warns of shortage of computing capacity in China in the next 3 to 5 years
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike
   - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
   - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
-  - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
-  - [china] China's new home prices fall again in November despite big-city gains
-  - [china] China's home prices slide again despite big-city gains
-  - [korea] Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD
-  - [taiwan] TSMC's $265bn bet on America
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T05:32:43+00:00",
+      "published_utc": "2026-12-15T05:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
