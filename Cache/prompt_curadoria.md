@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T06:12:42.796266+00:00
+Última coleta: 2026-12-15T06:22:48.023567+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          944
@@ -43,7 +43,7 @@ Total: 3000 manchetes
   - [china] The United States expands export controls to include quantum computing and other technologies, and China threa
   - [china] China Retail Sales Growth Edges Up but Misses Forecasts
   - [korea] Bank of Korea sees inflation staying above target before easing next year
-  - [china] Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high
+  - [china] Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data
   - [china] President of chipmaker Hygon warns of shortage of computing capacity in China in the next 3 to 5 years
   - [china] Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years
   - [japan] Yen Edges Higher Against Dollar as Intervention Risks Loom — Market Talk
@@ -54,9 +54,9 @@ Total: 3000 manchetes
   - [china] China's Economy Sputters Further, Leaving Exports as the Only Plus — WSJ
   - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
   - [taiwan] Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk
+  - [korea] LS Automotive Technologies Wins $200 Million Export Tower After Three Years of Growth
   - [china] China's economy falters as consumption and investment weaken
   - [china] China's yuan slips to two-month low, breaches key threshold
-  - [taiwan] Woman, 2 children die after residential fire in Taoyuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T06:12:42+00:00",
+      "published_utc": "2026-12-15T06:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
