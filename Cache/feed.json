@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T02:12:39.979200+00:00",
- "collected_at_utc": "2026-12-15T02:12:39.979200+00:00",
+ "generated_at_utc": "2026-12-15T02:22:50.629134+00:00",
+ "collected_at_utc": "2026-12-15T02:22:50.629134+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 945,
-  "china": 924,
+  "china": 927,
   "taiwan": 298,
-  "korea": 833
+  "korea": 830
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 34,
+   "count": 35,
    "error": "",
-   "newest": "2026-12-14T20:51:45+08:00"
+   "newest": "2026-12-15T09:06:02+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T01:54:21+00:00"
+   "newest": "2026-12-15T02:13:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T01:30:40+00:00"
+   "newest": "2026-12-15T02:12:44+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T11:08:00+09:00"
+   "newest": "2026-12-15T11:20:19+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:16:44+00:00"
+   "newest": "2026-12-14T23:47:59+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:16:44+00:00"
+   "newest": "2026-12-14T23:47:59+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-14T23:44:42+00:00"
+   "newest": "2026-12-15T02:17:24+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T02:11:59+00:00"
+   "newest": "2026-12-15T02:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,114 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:57:49+00:00"
+   "newest": "2026-12-14T05:58:45+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Residential Property Market Remains Under Pressure — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009114:0-china-s-residential-property-market-remains-under-pressure-update/",
+   "published_utc": "2026-12-15T02:21:00+00:00",
+   "title_original": "China's Residential Property Market Remains Under Pressure — Update",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "90c4c8f609749246"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009109:0-china-economic-momentum-stays-soft-but-not-enough-to-spur-stimulus-market-talk/",
+   "published_utc": "2026-12-15T02:18:00+00:00",
+   "title_original": "China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3178d879ad34ef2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y",
+   "url": "https://www.tradingview.com/news/dpa_afx:70e8489eaf453:0-china-ytd-industrial-output-5-2-y-y-vs-jan-oct-5-3-y-y/",
+   "published_utc": "2026-12-15T02:15:13+00:00",
+   "title_original": "CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5d0fbdbaf7b5f8b1"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA YTD RETAIL SALES +1.0% Y/Y VS JAN-OCT +1.0% Y/Y",
+   "url": "https://www.tradingview.com/news/dpa_afx:c07ec1ff1d621:0-china-ytd-retail-sales-1-0-y-y-vs-jan-oct-1-0-y-y/",
+   "published_utc": "2026-12-15T02:15:13+00:00",
+   "title_original": "CHINA YTD RETAIL SALES +1.0% Y/Y VS JAN-OCT +1.0% Y/Y",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d8bfeeb24ba823f7"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Chinese industrial production grows less than expected in Nov, retail sales lag",
+   "url": "https://www.investing.com/news/economic-indicators/chinese-industrial-production-grows-less-than-expected-in-nov-retail-sales-lag-5086108",
+   "published_utc": "2026-12-15T02:13:23+00:00",
+   "title_original": "Chinese industrial production grows less than expected in Nov, retail sales lag",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f8eadfbbd96af2bd"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China’s factory output slows in November, retail sales pick up slightly",
+   "url": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103",
+   "published_utc": "2026-12-15T02:12:44+00:00",
+   "title_original": "China’s factory output slows in November, retail sales pick up slightly",
+   "region": "china",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "030b706c185d042a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -394,24 +497,6 @@
    "live_wire": true,
    "manual": false,
    "id": "12a76f730d357546"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's factory output slows in November, retail sales pick up slightly",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46F04T:0-china-s-factory-output-slows-in-november-retail-sales-pick-up-slightly/",
-   "published_utc": "2026-12-15T02:00:07+00:00",
-   "title_original": "China's factory output slows in November, retail sales pick up slightly",
-   "region": "china",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1e268ea14181c507"
   },
   {
    "source_id": "tradingview_live",
@@ -1262,8 +1347,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1277,7 +1362,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1538,8 +1623,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1553,7 +1638,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1889,8 +1974,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1904,11 +1989,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1921,7 +2006,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2148,24 +2233,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -2180,6 +2247,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5180,8 +5265,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5195,7 +5280,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -51866,94 +51951,6 @@
    "live_wire": false,
    "manual": false,
    "id": "838bab5b1d894cb4"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "머니투데이",
-   "title_en": "All 10 experts said, “Interest rate hike in November… Raise it to 3.5% next year” - Money Today",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvdWNRc1lZWG90ZzR1cTlZTTY0UlBLMmYya3R3NWRIMmFWWGRUNG1fWVhmUzRJQUhVa0lPUDRjVnpVVEFpQnlZUlp1VndvYmFoYzlxeWxSd0VEM2pXeDA4d2RBaGRPSG1jaFQw0gFwQVVfeXFMTTEzSkV5V2VMNXNlWFBPZFFCR0xtNUxlZEhMSU5ZNEZ3ZllzaEZwMkFEQXRtYTBHclQ1UWttSGI1SmRCOVZVWjhjLTZhMW4xR0JtN19kdXBaT2tHSElhbXZUa2RnWExtZFloZ2hlSzB3MQ?oc=5",
-   "published_utc": "2026-11-21T21:00:00+00:00",
-   "title_original": "전문가 10명 전원 \"11월 금리인상…내년 3.5%까지 올린다\" - 머니투데이",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "49acefe0714b54c4"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "The Bank of Korea expects to resume raising interest rates for the first time in three months... “Austerity until next year”",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2a2w0dkxyOERFRTZnSW0zUEJsUGtWUDZmQ0hkWnJERFlpeElnN2lwcHEzSWhFZmhILU5LYVdzZzFJaGE1RU4tSFF5bWdVczhkZDd6RjJVZmNrRVnSAWBBVV95cUxPOEFtQTczV1JEYUFMb2ZFVlk1LS1VeEFOVEhBT2RHRVhIRGx6dUxMSmVTeDBwNE5MYVVLaEN6ZkNBRVM2T0V6eXhlQ012clA5RVJVMi1MR3lJMXA2bmd4enY?oc=5",
-   "published_utc": "2026-11-21T20:45:01+00:00",
-   "title_original": "한은, 석 달 만에 금리 인상 재개 전망…\"내년까지 긴축\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea62f36cb055cd5c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "글로벌이코노믹",
-   "title_en": "[This week's Monetary Policy Committee] Bank of Korea tightens again due to high inflation and high growth... 3.25% increase possible ↑",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUppdEt0ZHZIMDJFcDFuNmluS3lvN3I2cldmcWRCdEpfUzNOVGVoN3JGSjAyUUxuRzRoTlBFOEtXVkJScHF0eFcxRzhYeWN2MHpvSjhrSXFFM1Y0ZjB5NHcwRF96a3VYM1BPY1A5WW1PNzJFZHR5a25mbmdrVEVybWozWUk?oc=5",
-   "published_utc": "2026-11-21T20:00:00+00:00",
-   "title_original": "[이번주 금통위] 한국은행, 高물가·高성장에 재차 긴축...3.25% 인상 가능성↑",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3f51f8601d95bc92"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Canada deepens trade relations with China, Chen Mingqi warns of risks of economic coercion from Beijing | Politics",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16Sy1BRDhpa0lLSjdTMjd0eTg4UmEybXlXSzFVNTBYY0J4UTdWNEExMDFuazhxWDNGcGlEY085OEZQTkNJSjVlUU5QZzNHVWVXMnhRMDgxdWVNXzFWY19v?oc=5",
-   "published_utc": "2026-11-21T19:30:00+00:00",
-   "title_original": "加拿大深化對中貿易關係陳明祺示警北京經濟脅迫風險| 政治",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1796ffc85faf3a8"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Trump boasts of unprecedented achievements in U.S.-China-Russia talks and exceeded full marks | Trump: The relationship with Chinese and Russian leaders is excellent and the United States is safe | \"Huang Renxun is a talent\" Trump urges Huida to give another chance | Trump is only willing to give old chips to China | 2026/11/21 Central News Agency Global Lunchtime Express",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Va2VFMUpoSTFrOHA5N3ljN0pMZ1pvSnNMc3drdU5FRUJTc3gxREVuSWpfZ2FNSWh5eHY4TTB3ekw3RE1pLW9nSEpnTnFZb2M5SElKZGxFdHgtakk?oc=5",
-   "published_utc": "2026-11-21T16:54:46+00:00",
-   "title_original": "美中俄會談川普誇史無前例成就超越滿分｜川普：與中俄領導人關係極佳美國安全無虞｜「黃仁勳是人才」川普籲輝達再給機會｜對中出口晶片川普只願給舊款｜2026/11/21 中央社全球午間快報",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "170e187a8e4dfa30"
   },
   {
    "source_id": "manual_ia",

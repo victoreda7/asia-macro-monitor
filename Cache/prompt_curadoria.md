@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T02:12:39.979200+00:00
+Última coleta: 2026-12-15T02:22:50.629134+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          945
-  🇨🇳 China          924
+  🇨🇳 China          927
   🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  833
+  🇰🇷 Coreia do Sul  830
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Residential Property Market Remains Under Pressure — Update
+  - [china] China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk
+  - [china] CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y
+  - [china] CHINA YTD RETAIL SALES +1.0% Y/Y VS JAN-OCT +1.0% Y/Y
+  - [china] Chinese industrial production grows less than expected in Nov, retail sales lag
+  - [china] China’s factory output slows in November, retail sales pick up slightly
   - [japan] Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk
   - [korea] South Korean won slips, while Thai baht edges higher
   - [china] China's Residential Property Market Remains Under Pressure
-  - [china] China's factory output slows in November, retail sales pick up slightly
   - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
   - [china] China Nov Industrial Output +0.31% On Month
   - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Tankan (Dec.): Comprehensive Data Set
   - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
   - [china] Turk Telekom expands club loan with yuan tranche
-  - [china] China-Based JV Company to Manufacture Bonded SiC Substrates, Primarily for Chinese Market
-  - [taiwan] Good Morning World》The world welcomes super central banks at the end of the year, Zhou Ying, Europe and Japan 
-  - [taiwan] TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
-  - [taiwan] Analysis: Taiwan's AI supply chain faces a delayed reckoning as US chip controls test demand resilience
-  - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T02:12:40+00:00",
+      "published_utc": "2026-12-15T02:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
