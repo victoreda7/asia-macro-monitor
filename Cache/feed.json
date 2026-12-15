@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T13:22:42.850798+00:00",
- "collected_at_utc": "2026-12-15T13:22:42.850798+00:00",
+ "generated_at_utc": "2026-12-15T13:32:42.417808+00:00",
+ "collected_at_utc": "2026-12-15T13:32:42.417808+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 958,
-  "china": 945,
+  "china": 944,
   "taiwan": 297,
-  "korea": 800
+  "korea": 801
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T09:26:41+00:00"
+   "newest": "2026-12-15T07:20:00+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T13:18:50+00:00"
+   "newest": "2026-12-15T13:30:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T10:44:48+00:00"
+   "newest": "2026-12-15T13:18:50+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T11:29:00+00:00"
+   "newest": "2026-12-15T13:29:05+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T10:44:29+00:00"
+   "newest": "2026-12-15T12:38:56+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T13:21:55+00:00"
+   "newest": "2026-12-15T13:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:02:53+00:00"
+   "newest": "2026-12-15T10:05:06+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WQVMta1JlTnU0bS1rempsS2x6M1dPQ1VGWlJQS3ZZUEMxM3VmX1FHX3VVTlFxZlB2aVhLSl92U3duTUhyYTdHczA0amhRaUNhcjZ4dXQtRXljNjY3dUE5dlNscmc?oc=5",
+   "published_utc": "2026-12-15T13:29:05+00:00",
+   "title_original": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "87d3eab76ef023e8"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS",
+   "url": "https://www.investing.com/news/company-news/marwynn-unit-signs-scrap-metal-trade-deal-with-south-koreas-hynos-93CH-5087432",
+   "published_utc": "2026-12-15T13:20:27+00:00",
+   "title_original": "Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ee32efea20c6b7fe"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -569,23 +603,6 @@
    "id": "a5ed1491b3fdafd8"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WQVMta1JlTnU0bS1rempsS2x6M1dPQ1VGWlJQS3ZZUEMxM3VmX1FHX3VVTlFxZlB2aVhLSl92U3duTUhyYTdHczA0amhRaUNhcjZ4dXQtRXljNjY3dUE5dlNscmc?oc=5",
-   "published_utc": "2026-12-15T11:01:08+00:00",
-   "title_original": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "87d3eab76ef023e8"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Lutnick blames Biden as US senators scrutinize his China chip record",
@@ -725,10 +742,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
+   "source_name": "Investing.com South Africa",
    "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3lVWjBXZW56TU45MFNjeDNaMUtUU1ZOM1BEdVQ3ZE1vMno5b19EU1drdjNTb0pmSXFRM1pCNDRKY1N6WHc3LW8tcXIydG9NNXdDdUV4QmpUd0stOVNORjJwdkRrc0t1ZVJFaklEd3ZKdXQzU0pyVklRWjloUjlRbkRmMTk0RzR0MnM2a2tkajFjaUZLUUJJaDZkeXU4TnZoRTRnaFA3Z2UzaUx6SDFtZS1jUHE4TUVJWHdsWEtB?oc=5",
-   "published_utc": "2026-12-15T10:20:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXlQTnNBUlgzdTYwblhrSFRaTHRqbzRjd01Fa0djaXNBNWpQTVlwR2hkMzhwY3BRWmppVlVrSDdRWmpwMjZWc0RkZUdudE9wZXVCaHA4RjBhSGJaemFaT1MtZE85c0VxbWJOWjk5aEh6bEV3a3ZZOHVYcFI3enZDMmpVOXNHQ0pYRXNiYVNuZXVCVzVqWFczZUx2MGphcml0WFlaUGd1RWRoQWgtOE1KaGdUbGRJdkctYXhvQ2xB?oc=5",
+   "published_utc": "2026-12-15T10:22:39+00:00",
    "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
    "region": "japan",
    "topics": [
@@ -738,7 +755,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "68c922d522f9e94a"
+   "id": "a688af767b47b736"
   },
   {
    "source_id": "investing_fx",
@@ -3077,7 +3094,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Trump Eyes US Oil Exports to China for First Time in Two Years",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekdoZ0s0MVJjNjJoYzd1cF9SeTl3aWhJd1VhQjBXenJCQlhlVTlCaUVOS1VpbjlHU1BMTWkxM1Etbk9abGlLOVB3TGlLTVRTWnNfZmM2cXZMdUVYdlhDNVJ1ckROMkpyT3lUdWx3a3dWaGxGRzV2SmRzZEdFUEh3S2I3S0lwRS1jZTdnNDR2U2FGb1lKcHdLdmxickJERmp3Y0NGaHZCNzNoWWktWEh2aUpjV05zWXhPbHdKd0ZJaw?oc=5",
    "published_utc": "2026-12-14T19:31:56+00:00",
@@ -51947,23 +51964,6 @@
    "live_wire": false,
    "manual": false,
    "id": "659cf7bcf5f2b52e"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Chinese state media hits out at ‘deflation trap’ warnings, defends economy",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeHh4c3JJUHVBakpPNlR2N0hFQXlYREI1SkVtTjAwU0JKMnBncXFNajVjaUJxWTM0NjdiMnZBRWgxVk9JNjNOb1VGRnN1ZEFlSGtQNXR3SjVVQkE4Nl9lNnhiY3ladm9WV29pWUVjSzFEaGZZVUZfXzlGd1FGMUNZT2wxQjI4U1laUnY3bzFSMzZiRUF1S1U2ZjVHejN0aHVRYkNfNEozWVlwMzloeXFVUk9nVVdwaGJUZ2NzV29QWmlFUkJMN0pxZWVCLVVpTjItUEV5UWlDONIB1wFBVV95cUxNTnNmTUVIOVczNTJpSkZNaXFERG9teE9SLXp1blpXcGFQOXllNlN4TUktODlka1BXRmlJZE1nWTg1S0JnbGVPNG5lRHQ2MHJndDN0V2R6TldZNklNVW5EZ0NFVUxrY2pCOVJsOFM3eGlPNTktbmtaamZrR2JZN3cwTHcxTk56SmlQTU8xclJGand2S2c0SXRLQlpSR0xScnRBakt5VU1DWVFCUmxOWGVrWnZzaHJQQW4xTXhILVZWTE9BUmtEQzJpaFR3YjdIWVRpWWlRc3NUOA?oc=5",
-   "published_utc": "2026-11-23T08:06:50+00:00",
-   "title_original": "Chinese state media hits out at ‘deflation trap’ warnings, defends economy",
-   "region": "china",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c8b4688cf1da69eb"
   },
   {
    "source_id": "manual_ia",
