@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T20:52:39.627476+00:00
+Última coleta: 2026-12-15T21:02:50.264101+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          960
-  🇨🇳 China          951
+  🇯🇵 Japão          962
+  🇨🇳 China          949
   🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Will the "bad price rise" caused by the supply shock be resolved after the spring of 2027 after the last-minut
+  - [japan] Unprecedented political intervention in Suruga Bank's fraudulent loan issue, behind-the-scenes details behind 
+  - [japan] FX options: Key expiry levels for EUR, JPY, AUD and more
   - [china] Volvo explores new manufacturing arrangements with Geely in Belgium, China
   - [japan] G20 Leaders Declaration Adjusts “avoidance of export restrictions on important minerals, etc.” based on Japan’
   - [china] US trade chief eyes short term China truce extension ahead of Trump-Xi meeting
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness
   - [japan] U.S. Treasury Department Extension of Japan's import license for Sakhalin 2
   - [japan] Global market outlook for semiconductors, etc. Will be 1.6 times that of this year in 2030 due to the spread o
-  - [japan] Background of national sports and AI-related demand Bank of Japan Tankan Business conditions at highest level 
-  - [china] Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment
-  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T20:52:39+00:00",
+      "published_utc": "2026-12-15T21:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
