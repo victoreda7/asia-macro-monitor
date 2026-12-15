@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T23:12:43.282521+00:00",
- "collected_at_utc": "2026-12-15T23:12:43.282521+00:00",
+ "generated_at_utc": "2026-12-15T23:23:07.465425+00:00",
+ "collected_at_utc": "2026-12-15T23:23:07.465425+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 964,
-  "china": 946,
-  "taiwan": 294,
-  "korea": 796
+  "china": 944,
+  "taiwan": 295,
+  "korea": 797
  },
- "elapsed_s": 29.5,
+ "elapsed_s": 54.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T08:09:28+09:00"
+   "newest": "2026-12-16T08:09:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T21:52:27+00:00"
+   "newest": "2026-12-15T22:56:42+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T19:36:40+00:00"
+   "newest": "2026-12-15T20:40:22+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T23:11:14+00:00"
+   "newest": "2026-12-15T23:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T22:39:50+00:00"
+   "newest": "2026-12-15T21:03:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Select Us Markets Beginning In 2027",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1MQ:0-samsung-electronics-co-ltd-samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets-beginning-in-2027/",
+   "published_utc": "2026-12-15T23:14:39+00:00",
+   "title_original": "Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Select Us Markets Beginning In 2027",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2785bc7a3732528c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1345,8 +1362,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -1359,7 +1376,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -1730,23 +1747,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products",
-   "url": "https://www.tradingview.com/news/tradingview:67968aec4f4ba:0-key-facts-nvidia-disclosed-probes-71-72-margin-forecast-china-shipments-halted-for-four-products/",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "627b69c6f48f98e4"
   },
   {
    "source_id": "gn_kr_bok",
@@ -2366,8 +2366,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -2380,7 +2380,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "nikkei_asia",
@@ -3543,8 +3543,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -3558,7 +3558,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -3871,8 +3871,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3886,7 +3886,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -4222,8 +4222,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -4237,11 +4237,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -4254,7 +4254,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4498,24 +4498,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -4530,6 +4512,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5519,7 +5519,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "观点网",
    "title_en": "The People's Bank of China launched 319 billion yuan of overnight reverse repos with an interest rate of 1.25% and a net investment of 63 billion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYWE0WlJhNG5EQXUyU3h6S1VNTW5qOTdROHlfRUZkQXY0SVI4OUhoQi1TV182OXdaRnQ4TGQtZV9zOVZ3UDVEVkwxVUVGUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ieFBtSXJmZF9GWUppamZQcjg3ZTd3d3VTdGgtQ0g5cy1GVlZzT25WZXpOT2NTclpVVF9hM0dObEpfR3Z1TmdDcHlvMWFaWDNxVUhHb083a3BqR3FLYmdLaTVB?oc=5",
    "published_utc": "2026-12-14T01:25:55+00:00",
    "title_original": "中国央行开展3190亿元隔夜逆回购 利率1.25% 净投放630亿元",
    "region": "china",
@@ -5531,7 +5531,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "62cd3d18fec4fc74"
+   "id": "96e2568dcd5cb6a8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -8550,6 +8550,23 @@
    "live_wire": false,
    "manual": false,
    "id": "baf1d546313bb48c"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2JxUUhyaEQ0S1J5NWhxSUxJX3FyNXR2eFY1TkpDREdOM3dsWmE5U1N0SlhuU1V3dUJXa1NORTZnajNtOGE4ZWlmQ1pHRU5GaVVtQXJyX0VMeG1SQzl1MUZEYnR3U2I5Z1FoY0JOaFRydFpST2tHZXd4YnFlY3BqTG1TZlJBYk4xWGlDMFJkQ3MybUt4ck5V?oc=5",
+   "published_utc": "2026-12-11T08:00:00+00:00",
+   "title_original": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "df52e39c346d93db"
   },
   {
    "source_id": "tradingview_live",
@@ -51954,23 +51971,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1f48709b887f6591"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia Faces November 25 Deadline -- Treasury Says Chipmaker Has Yet to Answer China Probe",
-   "url": "https://www.tradingview.com/news/gurufocus:04f1832b9094b:0-nvidia-faces-november-25-deadline-treasury-says-chipmaker-has-yet-to-answer-china-probe/",
-   "published_utc": "2026-11-23T15:29:16+00:00",
-   "title_original": "Nvidia Faces November 25 Deadline -- Treasury Says Chipmaker Has Yet to Answer China Probe",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "105b598d499edd4c"
   },
   {
    "source_id": "manual_ia",

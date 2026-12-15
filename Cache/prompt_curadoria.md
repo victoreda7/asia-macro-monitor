@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T23:12:43.282521+00:00
+Última coleta: 2026-12-15T23:23:07.465425+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          964
-  🇨🇳 China          946
-  🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  796
+  🇨🇳 China          944
+  🇹🇼 Taiwan         295
+  🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Sele
   - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
   - [japan] [Live streaming schedule] Prime Minister Takaichi press conference
   - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Record Dollar Receipts Signal Source of Yuan Support
   - [china] Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
   - [china] Huaqin's Singapore Unit To Invest 543.7 Million Yuan For 35% Stake In DBG Technology Unit
-  - [korea] AP Systems to acquire Samsung chip supplier Wooik with S.Korean buyout firm for $97 mn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T23:12:43+00:00",
+      "published_utc": "2026-12-15T23:23:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
