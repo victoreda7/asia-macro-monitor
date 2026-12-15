@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T03:32:41.443748+00:00
+Última coleta: 2026-12-15T03:42:43.319279+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          947
-  🇨🇳 China          936
+  🇯🇵 Japão          949
+  🇨🇳 China          935
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  817
+  🇰🇷 Coreia do Sul  816
 
 ## O que já está no feed (não repita)
 
-  - [china] China Industrial Output Climbs 4.6% On Year In November
   - [japan] Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus
+  - [japan] Result of Liquidity Enhancement Auction on December 15, 2026(For JGB Market Special Participants)
+  - [japan] Japan to help firms cope with consumption tax cut
+  - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
+  - [china] China Industrial Output Climbs 4.6% On Year In November
   - [japan] Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike
   - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
+  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
   - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
   - [china] China's new home prices fall again in November despite big-city gains
-  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [taiwan] TSMC's $265bn bet on America
   - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
   - [china] China's Residential Property Market Remains Under Pressure — Update
@@ -46,7 +49,6 @@ Total: 3000 manchetes
   - [china] China’s Home Price Slump Persists Despite Support Pledge
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
   - [china] China's new home prices fall again in November
-  - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
   - [china] On December 15, the central bank launched a 181.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: On December 15, it launched an overnight reverse repurchase operation of 181.5 billion yuan_Stoc
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation in the open market on De
   - [china] The central bank launches 181.5 billion yuan overnight reverse repurchase operation
-  - [korea] “Will Homes Worth Over 2.5 Billion Won Feel Even More Pain?” Experts Say “Not So Sure” as Regulators Tighten T
-  - [japan] Bank of Japan Tankan, large company manufacturing DI improves for 7 consecutive quarters (Hiroyuki Kubota) - E
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T03:32:41+00:00",
+      "published_utc": "2026-12-15T03:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
