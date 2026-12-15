@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T04:52:41.715386+00:00",
- "collected_at_utc": "2026-12-15T04:52:41.715386+00:00",
+ "generated_at_utc": "2026-12-15T05:02:39.776814+00:00",
+ "collected_at_utc": "2026-12-15T05:02:39.776814+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 950,
-  "china": 937,
+  "japan": 949,
+  "china": 936,
   "taiwan": 301,
-  "korea": 812
+  "korea": 814
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-14T21:18:30+00:00"
+   "newest": "2026-12-15T04:40:23+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T04:24:32+00:00"
+   "newest": "2026-12-15T05:01:24+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T13:48:23+09:00"
+   "newest": "2026-12-15T13:56:17+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T04:42:18+00:00"
+   "newest": "2026-12-15T05:01:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T21:00:04+00:00"
+   "newest": "2026-12-15T05:00:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -345,8 +345,44 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK sees inflation staying above target for considerable period",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBZlJKWFk4cFNKTE40R1g2RU0zczFhS29jcVRLR2Z2Y3kyUktZUUFrcG9ldGR4aGpvUmxnQzRXVzI3WURwOVg1X3NNQWdPTW82b1FUbmVySXhhUQ?oc=5",
+   "published_utc": "2026-12-15T05:00:07+00:00",
+   "title_original": "BOK sees inflation staying above target for considerable period",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ca5f8612ff793cd4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Korea sees inflation staying above target before easing next year",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q0BL:0-bank-of-korea-sees-inflation-staying-above-target-before-easing-next-year/",
+   "published_utc": "2026-12-15T05:00:00+00:00",
+   "title_original": "Bank of Korea sees inflation staying above target before easing next year",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ada0c1085db26ddc"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high",
    "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371",
    "published_utc": "2026-12-15T04:40:23+00:00",
@@ -357,9 +393,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "beaa839460648752"
+   "id": "a533584a56e1e848"
   },
   {
    "source_id": "tradingview_live",
@@ -2850,24 +2886,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -2882,6 +2900,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51900,42 +51936,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b02731b8deb2cf10"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Week Ahead: Rising Costs, Weak Yen Hurting Households but BOJ Board Seen Leaning Toward Another Rate Hike in December",
-   "url": "https://www.tradingview.com/news/macenews:b459fd8cd094b:0-japan-week-ahead-rising-costs-weak-yen-hurting-households-but-boj-board-seen-leaning-toward-another-rate-hike-in-december/",
-   "published_utc": "2026-11-22T22:19:00+00:00",
-   "title_original": "Japan Week Ahead: Rising Costs, Weak Yen Hurting Households but BOJ Board Seen Leaning Toward Another Rate Hike in December",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "69fcf88b1e5b15f5"
-  },
-  {
-   "source_id": "scmp_business",
-   "source_name": "SCMP Business",
-   "title_en": "US seeks answers on Nvidia’s sale of chips to China, Bessent says",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says",
-   "published_utc": "2026-11-22T20:03:17+00:00",
-   "title_original": "US seeks answers on Nvidia’s sale of chips to China, Bessent says",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c4e8b33b8512efbb"
   },
   {
    "source_id": "manual_ia",

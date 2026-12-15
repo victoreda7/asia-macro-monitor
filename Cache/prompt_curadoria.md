@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T04:52:41.715386+00:00
+Última coleta: 2026-12-15T05:02:39.776814+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          950
-  🇨🇳 China          937
+  🇯🇵 Japão          949
+  🇨🇳 China          936
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  812
+  🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK sees inflation staying above target for considerable period
+  - [korea] Bank of Korea sees inflation staying above target before easing next year
   - [china] Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high
   - [china] President of chipmaker Hygon warns of shortage of computing capacity in China in the next 3 to 5 years
   - [china] Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korean won slips, while Thai baht edges higher
   - [china] China's Residential Property Market Remains Under Pressure
   - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
-  - [china] China Nov Industrial Output +0.31% On Month
-  - [china] The added value of industries above designated size increased by 4.6% in November 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T04:52:41+00:00",
+      "published_utc": "2026-12-15T05:02:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
