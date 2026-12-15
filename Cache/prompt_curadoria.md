@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T23:42:40.243898+00:00
+Última coleta: 2026-12-15T23:52:43.266290+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          964
+  🇯🇵 Japão          965
   🇨🇳 China          944
-  🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  797
+  🇹🇼 Taiwan         296
+  🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [japan] Trade Statistics (November 2026[Provisional])
   - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
+  - [taiwan] Taiwan-based Contrel reshuffles management, invests in Deuvtek to deepen semiconductor, laser equipment push
   - [korea] Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Sele
   - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
-  - [japan] [Live streaming schedule] Prime Minister Takaichi press conference
+  - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
-  - [china] [Updated from time to time] G20 concludes, followed by US-China summit meeting
+  - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
   - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
   - [china] US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS
   - [china] China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical
   - [japan] Special tax measures for small and medium-sized enterprises continue with stricter requirements, LDP Tax Commi
-  - [china] China’s Record Dollar Receipts Signal Source of Yuan Support
-  - [china] Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T23:42:40+00:00",
+      "published_utc": "2026-12-15T23:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T23:42:40.243898+00:00",
- "collected_at_utc": "2026-12-15T23:42:40.243898+00:00",
+ "generated_at_utc": "2026-12-15T23:52:43.266290+00:00",
+ "collected_at_utc": "2026-12-15T23:52:43.266290+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 964,
+  "japan": 965,
   "china": 944,
-  "taiwan": 295,
-  "korea": 797
+  "taiwan": 296,
+  "korea": 795
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:20:00+00:00"
+   "newest": "2026-12-15T23:34:02+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-15T23:19:55+00:00"
+   "newest": "2026-12-15T23:48:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T23:12:48+00:00"
+   "newest": "2026-12-15T23:30:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T17:59:54+00:00"
+   "newest": "2026-12-15T17:14:50+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T08:00:00+09:00"
+   "newest": "2026-12-16T08:50:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T20:40:22+00:00"
+   "newest": "2026-12-15T21:55:02+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T23:40:00+00:00"
+   "newest": "2026-12-15T23:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Trade Statistics (November 2026[Provisional])",
+   "url": "https://www.mof.go.jp/outside_link/20261215101341.html",
+   "published_utc": "2026-12-15T23:50:00+00:00",
+   "title_original": "Trade Statistics (November 2026[Provisional])",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "453438134be73632"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "네이버페이 머니스토리",
    "title_en": "They say the economic growth rate will exceed 4% next year, but why can’t I feel it?",
@@ -360,6 +377,23 @@
    "live_wire": false,
    "manual": false,
    "id": "dccefc2bc6c09de0"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan-based Contrel reshuffles management, invests in Deuvtek to deepen semiconductor, laser equipment push",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUFUcUoxZWN6aUNqRzZ6V1VFYzIzaE1hUXFpS0lsUjBzaGk3LWVFLWNKY1Y3emdfTTZmRTFvYTNnU0VRdTBLUEU0TnZqN1FXOVVPT0hvaVJxUktKRXhfYnRWeEhUeEVjbVFoYVNzREttQVNHa3R6eUtsTHJLcm1odDNpQWFKME53amtMeE9CbnoyQVlmVzNz?oc=5",
+   "published_utc": "2026-12-15T23:31:06+00:00",
+   "title_original": "Taiwan-based Contrel reshuffles management, invests in Deuvtek to deepen semiconductor, laser equipment push",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e7c3bddbfe4170f8"
   },
   {
    "source_id": "tradingview_live",
@@ -398,10 +432,10 @@
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
-   "title_en": "[Live streaming schedule] Prime Minister Takaichi press conference",
+   "title_en": "Prime Minister Takaichi announces \"soon announcement of national security strategy\" at Japan-U.S. summit meeting",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
-   "published_utc": "2026-12-15T23:09:28+00:00",
-   "title_original": "【ライブ配信予定】高市首相 記者会見",
+   "published_utc": "2026-12-15T23:09:00+00:00",
+   "title_original": "高市首相 日米首脳会談で\"国家安保戦略近く発表\"伝える",
    "region": "japan",
    "topics": [
     "signaling"
@@ -410,7 +444,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "65e91c82c3b8d472"
+   "id": "0bef373fb53c0f4b"
   },
   {
    "source_id": "mof_jp",
@@ -432,10 +466,10 @@
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
-   "title_en": "[Updated from time to time] G20 concludes, followed by US-China summit meeting",
+   "title_en": "[Updated from time to time] G20 ends, 4th US-China summit meeting begins this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
    "published_utc": "2026-12-15T22:50:00+00:00",
-   "title_original": "【随時更新】G20閉幕 このあと米中首脳会談へ",
+   "title_original": "【随時更新】G20閉幕 ことし4回目の米中首脳会談始まる",
    "region": "china",
    "topics": [
     "trade",
@@ -445,7 +479,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d0c3a29bb814553"
+   "id": "3ac1ccfe796dbd75"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1379,8 +1413,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -1393,7 +1427,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -2383,8 +2417,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -2397,7 +2431,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "nikkei_asia",
@@ -3543,8 +3577,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -3558,7 +3592,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -3871,8 +3905,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3886,7 +3920,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -4222,8 +4256,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -4237,11 +4271,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -4254,7 +4288,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51937,40 +51971,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a5a89d41cfee87b3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "SoftBank's Masayoshi explored $1T buyout of SK Hynix - The Information",
-   "url": "https://www.tradingview.com/news/seekingalpha:f1f6182ea094b:0-softbank-s-masayoshi-explored-1t-buyout-of-sk-hynix-the-information/",
-   "published_utc": "2026-11-23T15:31:34+00:00",
-   "title_original": "SoftBank's Masayoshi explored $1T buyout of SK Hynix - The Information",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dedd1b585ee0655a"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "SK hynix's U.S.-traded shares surge over 20 pct early Mon. morning after Nvidia CEO's reinstatement",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNVM0V3RyLUhjUVV1UnJ4TmZScnFONlNtZ2l0VWRjRWVUdmlCSEVBbDFpc0hwUHVwWGt2cXdYemF1bHlJcEZ3SDJucTlCOFFzS1V0amVDYWJkZw?oc=5",
-   "published_utc": "2026-11-23T15:30:48+00:00",
-   "title_original": "SK hynix's U.S.-traded shares surge over 20 pct early Mon. morning after Nvidia CEO's reinstatement",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1f48709b887f6591"
   },
   {
    "source_id": "manual_ia",
