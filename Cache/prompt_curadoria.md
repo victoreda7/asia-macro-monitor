@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T03:12:43.503467+00:00
+Última coleta: 2026-12-15T03:22:42.695292+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          945
-  🇨🇳 China          934
+  🇯🇵 Japão          946
+  🇨🇳 China          935
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  821
+  🇰🇷 Coreia do Sul  819
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike
   - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
   - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
   - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
-  - [china] China’s new home prices fall again in November despite big-city gains
+  - [china] China's new home prices fall again in November despite big-city gains
   - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [taiwan] TSMC's $265bn bet on America
   - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
@@ -40,6 +41,7 @@ Total: 3000 manchetes
   - [china] Basic situation of the national real estate market from January to November 2026
   - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
   - [japan] FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures
+  - [china] China’s Home Price Slump Persists Despite Support Pledge
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
   - [china] China's new home prices fall again in November
   - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Tankan, large company manufacturing DI improves for 7 consecutive quarters (Hiroyuki Kubota) - E
   - [china] A-share pre-market report | U.S. stocks fell more than 1%, the central bank's 900 billion reverse repurchase c
   - [korea] South Korea's SK Hynix To Build First-Ever Japan Chip Fab, Nikkei Reports
-  - [japan] Japan Christmas spending rises 9.9% amid inflation pressures
-  - [japan] Japan large manufacturers' confidence rises for seventh quarter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T03:12:43+00:00",
+      "published_utc": "2026-12-15T03:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
