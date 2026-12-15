@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T14:12:42.908984+00:00
+Última coleta: 2026-12-15T14:22:42.253077+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          958
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [korea] Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS
   - [china] China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical
   - [japan] Special tax measures for small and medium-sized enterprises continue with stricter requirements, LDP Tax Commi
+  - [china] China’s Record Dollar Receipts Signal Source of Yuan Support
   - [china] Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
   - [china] Huaqin's Singapore Unit To Invest 543.7 Million Yuan For 35% Stake In DBG Technology Unit
   - [japan] Hokuriku Shinkansen extension, the government will adjust by including construction start adjustment costs in 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] When the "AI central bank" starts to "cut reserve requirements and interest rates"
   - [korea] Kye-Ryong Construction Industrial Co Ltd To Acquire 24.7 Billion Won Worth Of Shares In Subsidiary Kr D&D Co
   - [taiwan] Cathay Gold revised up Taiwan's economic growth forecast to 13.1% and estimated that the central bank may rais
-  - [china] Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T14:12:43+00:00",
+      "published_utc": "2026-12-15T14:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
