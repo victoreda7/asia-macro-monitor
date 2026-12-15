@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T02:42:41.629930+00:00",
- "collected_at_utc": "2026-12-15T02:42:41.629930+00:00",
+ "generated_at_utc": "2026-12-15T02:52:42.122409+00:00",
+ "collected_at_utc": "2026-12-15T02:52:42.122409+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 946,
-  "china": 928,
+  "japan": 945,
+  "china": 931,
   "taiwan": 299,
-  "korea": 827
+  "korea": 825
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:06:00+00:00"
+   "newest": "2026-12-15T02:04:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T00:00:00+00:00"
+   "newest": "2026-12-14T22:43:47+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T02:31:52+00:00"
+   "newest": "2026-12-15T02:41:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-14T23:59:00+09:00"
+   "newest": "2026-12-15T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:47:46+00:00"
+   "newest": "2026-12-14T12:51:48+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
    "newest": "2026-12-15T02:00:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T02:39:00+00:00"
+   "newest": "2026-12-15T02:50:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-15T01:51:16+00:00"
+   "newest": "2026-12-15T02:49:40+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:48:21+00:00"
+   "newest": "2026-12-15T02:32:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T02:07:06+00:00"
+   "newest": "2026-12-15T02:32:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T04:37:55+00:00"
+   "newest": "2026-12-14T05:58:45+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
+   "published_utc": "2026-12-15T02:41:56+00:00",
+   "title_original": "Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8545dccdcb468b4d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -377,6 +394,23 @@
    "live_wire": false,
    "manual": false,
    "id": "03270435c741c1b3"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kTlhiLXJWRGxUWm1sdDdmRmJId3czN3pRUVJVWjRyWkxBZXAwVUY2dmlkWnBKR0t0UC12c0hvczd5ekRwZGx2cUtIWHhhMnVyQ0Vv?oc=5",
+   "published_utc": "2026-12-15T02:32:06+00:00",
+   "title_original": "ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cf3a0c27bb5f9d9a"
   },
   {
    "source_id": "tradingview_live",
@@ -531,6 +565,23 @@
    "live_wire": true,
    "manual": false,
    "id": "12a76f730d357546"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
+   "published_utc": "2026-12-15T02:04:00+00:00",
+   "title_original": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5bea6974f5d0ff9"
   },
   {
    "source_id": "tradingview_live",
@@ -1052,6 +1103,23 @@
    "id": "b03b7f1a8fb0214a"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Moves to Spur Consumption With Major Tax Overhaul Plan",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk12Uy1kSnB6Z3BPMm1PVnVMbDlKbDRJdnFUZlFrdUxKY21TVHgxV1FEWjM1cWtXNVFKQlNvQ0hLZnpPXzZ6RkFhUVNhcDFkbTJveDdqY0NDS2l0WVNXdGJJVFpZMkZneFIySHY3aXdXT1g0TzF4SkNZQzdibnZQeVRaNXRSbDJ2SEg0cnhrS1ZmcEpDMGVjLTRHOUFpRl91WkpGWkpMMlV0Z21FTVByWDdTTFE?oc=5",
+   "published_utc": "2026-12-14T23:35:41+00:00",
+   "title_original": "China Moves to Spur Consumption With Major Tax Overhaul Plan",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d2db3b3ff8de2431"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "bne Intellinews",
    "title_en": "Turk Telekom expands club loan with yuan tranche",
@@ -1398,8 +1466,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1413,7 +1481,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1540,7 +1608,7 @@
    "source_name": "Jiemian.com",
    "title_en": "The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPUmxVeFFab0psSXpSMG9tM1BXeDRFRjJMNDN4eUNxR1FfbXh6NnMyekZBOUZtWDJmU1Ryc0hyODA0Yy1SVTRmWXh4amMtNEpPS1dpNWdnTGQ?oc=5",
-   "published_utc": "2026-12-14T15:35:55+00:00",
+   "published_utc": "2026-12-14T15:42:35+00:00",
    "title_original": "央行出手！5000亿元买断式逆回购操作来了",
    "region": "china",
    "topics": [
@@ -1692,8 +1760,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1707,7 +1775,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -2025,8 +2093,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -2040,11 +2108,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -2057,7 +2125,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -3232,6 +3300,41 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "手机网易网",
+   "title_en": "The central bank conducted an overnight reverse repurchase operation of 319 billion yuan, with an interest rate of 1.25%.",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rMVBqYm9yUW11eklaMWoycVJ3Q0hCa0ZrcnNESEVuRUFQaF9vZ3RVNkZRYlk4RkhPLW51S1VXS0ZSMnVDb3c3QlJGcnp2eGVRTGtiY0V1R3MybDFMbGNfdk9R?oc=5",
+   "published_utc": "2026-12-14T01:35:10+00:00",
+   "title_original": "央行进行3190亿元隔夜逆回购操作，操作利率为1.25%",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1d7517f26fe0e0df"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Eight years of US chip curbs push China toward self-reliance as quantum computing emerges as next frontier",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2hPUDJiTjZNbnJOWE1NRDljSHdKcTl6MHdFaTVnWnhfVENsV0VvUEtwRzZHaERodUhEdVVvNVlXci1tTm5YNzV1RzZwbzV2U013UzNiODEyR1J3MVBmX1JEMzZsdnh2Rjg2VGJ2RzZNWmdFVkllSFFiamRxUDNHS0xpTi1FRFhTRDRlMUtSYVZ4TkFZLUdaaXJKdThIdHQyNWxHZg?oc=5",
+   "published_utc": "2026-12-14T01:33:39+00:00",
+   "title_original": "Eight years of US chip curbs push China toward self-reliance as quantum computing emerges as next frontier",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "410083a721865382"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "潮起网",
    "title_en": "[Titanium Morning News] China’s central bank has deployed five key tasks in 2027: cutting reserve requirements and interest rates, and stabilizing stocks and bonds; many important A-share indexes are undergoing adjustments today; Pinduoduo founder Huang Zheng plans to reduce his stake by 581 million yuan",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGT2dKSWJzWXBhR2VFWllHTk1kWUUzZGM5Skg0NHY1YTJtODlZbFVtbkhqaEk3Sk84TDFybEdlNGNwOE5USjlQZE41Snh4U2FWOHYtUlg5dHBoek5UUnZjdEFqdw?oc=5",
@@ -3266,24 +3369,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62cd3d18fec4fc74"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "www.mrjjxw.com",
-   "title_en": "The central bank conducted an overnight reverse repurchase operation of 319 billion yuan, with an interest rate of 1.25%.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiMF9wQVB4WjJicDQ0NGhUM3I4TkpBTHpfbzdpSE1LZEhYUk9JOE9nTHc4YlY1VXpSd3BIZERPWHM3UG9RaVB1ek5mVDZZYXNtSGlHaWdiX1czMDNKSEFzR21MN0xxZw?oc=5",
-   "published_utc": "2026-12-14T01:22:48+00:00",
-   "title_original": "央行进行3190亿元隔夜逆回购操作，操作利率为1.25%",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "330d0294c173c9fc"
   },
   {
    "source_id": "boj_whatsnew",
@@ -5316,8 +5401,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5331,7 +5416,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -51859,95 +51944,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2c601106a45152b9"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "월요신문",
-   "title_en": "With the burden of growth and prices increasing, will the Bank of Korea raise interest rates at the last Monetary Policy Committee meeting this year?",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtY3ZNZ0xnMTZhczc4aVM2ejZPUV9NWXMtU1ZUUzEzMnNVcHhidTNaWHg3QzRiaUYyRFRYUGlVWHJXbDRteVZrY09EMTZVTFdkbS1sZlhiYmNvcncwejRlSXVnQ0F3ZlU2RWc?oc=5",
-   "published_utc": "2026-11-22T01:55:13+00:00",
-   "title_original": "성장률·물가 부담 커진 한은...올해 마지막 금통위서 금리 인상할까",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f9ba008697f92f43"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "There are no ``main disagreements'' with the BOJ's ``main opinions''; cautious arguments by members Asada and Sato and the future of the December interest rate hike (TBS CROSS DIG with Bloomberg)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFItNzRhT2lQVmRwa3F5VUJGRUVGQm5rRE9LcXZ2dDA4TURzMThXdXRqNFZzT2xBN1JEbkxTX05XZWhYVURCcUJZR0VqNzFnRlRmckJiQUl5dl81UU54SHI4WkxtSHgwLTVveGVzb2RsUmFPWnRPak04c1c3U3BqMHVoV3RyMkJ3?oc=5",
-   "published_utc": "2026-11-22T00:00:34+00:00",
-   "title_original": "日銀の『主な意見』に「主な異見」なし 浅田・佐藤両委員らの慎重論と12月利上げの行方（TBS CROSS DIG with Bloomberg）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f874148c54969795"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "What will happen to Japan's \"salaries\" and \"prices\" if Trump loses... Experts warn of double punch to household finances (Weekly Women's PRIME)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQUVpqa3R2c0lvU1NLdUlHQXZjV0NsRWtIUkRrU3p3dl9yLW4wbURzbkk3eGxCVV9kd1psTzEtQ1NyQ0NtaE93Y0lLTHZtbDdfd096NzVwbWJzckR3QkszMWJXMU9BcVlQZElwVE5zbW5ZNG43VW0xR3VnY0kwVWM?oc=5",
-   "published_utc": "2026-11-21T22:30:36+00:00",
-   "title_original": "トランプ敗北で日本の「給料」と「物価」はどうなる…専門家が警告する家計へのダブルパンチ（週刊女性PRIME）",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "12e7699978525c9f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "SBS Biz",
-   "title_en": "[Global economic indicators] New York stock market likely to be quiet on ‘Thanksgiving’… Pay attention to the possibility of a Bank of Korea interest rate hike",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4S2RfNW5leTNLcmVRTThLSEJCMnNsdURpMzN5S3dXSGl3REtlenkzbTBOZk81MG1Md25pUUlVVUQzRDM4T05DUTEtelRjaWxlbk400gFYQVVfeXFMT2wzWmo1dHo5eXZwYV9BX0tEQk15R19yZFVNTHA3U0hmYlAtX3RwUjl1MDlDaTIxWVZPcW93M21JaVdZd2tTVEFfM1R1azhKaVl3cTJWMHJTSA?oc=5",
-   "published_utc": "2026-11-21T22:00:00+00:00",
-   "title_original": "[글로벌 경제지표] '추수감사절' 뉴욕증시 한산할 듯…한국은행 기준금리 인상 가능성 주목",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f6b4a719f109211a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스1",
-   "title_en": "“The Bank of Korea will raise the base interest rate on the 26th” in one voice… 9 out of 10 “3.50% next year” [Monetary Policy Committee poll]",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UQnpILTlnSTVIc3VUcWo2NFpHd09rRVhUcWxvZHo4eS1YR2FVQVZpZVVCWFd5dll6MlhheXRjaTVhMXJmcm1hNWkwRktWaHBWakd4dA?oc=5",
-   "published_utc": "2026-11-21T21:29:18+00:00",
-   "title_original": "\"한은, 26일 기준금리 인상\" 한목소리…10곳 중 9곳 \"내년 3.50%\" [금통위 폴]",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0915e2a59d51f929"
   },
   {
    "source_id": "manual_ia",

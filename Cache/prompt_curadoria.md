@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T02:42:41.629930+00:00
+Última coleta: 2026-12-15T02:52:42.122409+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          946
-  🇨🇳 China          928
+  🇯🇵 Japão          945
+  🇨🇳 China          931
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  827
+  🇰🇷 Coreia do Sul  825
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
   - [china] China's new home prices fall again in November despite big-city gains
   - [taiwan] TSMC's $265bn bet on America
+  - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
   - [china] China's Residential Property Market Remains Under Pressure — Update
   - [china] China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk
   - [china] CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y
@@ -28,6 +30,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk
   - [korea] South Korean won slips, while Thai baht edges higher
   - [china] China's Residential Property Market Remains Under Pressure
+  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
   - [china] China Nov Industrial Output +0.31% On Month
   - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Recreational Sports Funding Rises 83.8%... KSOC Approves 452.8 Billion Won Budget for Next Year
   - [korea] Samsung E&A Co Wins 2.57 Trillion Won Construction Contract From Samsung Electronics For Pyeongtaek Chip Plant
   - [korea] Import prices fall sharply in Nov. on lower oil prices
-  - [china] Sumitomo Metal to Form Chip-Making Materials JV With Chinese Companies
-  - [taiwan] Semiconductor Supply Chain Reshaping: Precision Logistics Is Key to Resilience
-  - [japan] Tankan (Dec.): Comprehensive Data Set
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T02:42:41+00:00",
+      "published_utc": "2026-12-15T02:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
