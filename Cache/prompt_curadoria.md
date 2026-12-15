@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T02:22:50.629134+00:00
+Última coleta: 2026-12-15T02:32:41.346908+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          945
+  🇯🇵 Japão          946
   🇨🇳 China          927
-  🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  830
+  🇹🇼 Taiwan         299
+  🇰🇷 Coreia do Sul  828
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC's $265bn bet on America
   - [china] China's Residential Property Market Remains Under Pressure — Update
   - [china] China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk
   - [china] CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Semiconductor Supply Chain Reshaping: Precision Logistics Is Key to Resilience
   - [japan] Tankan (Dec.): Comprehensive Data Set
   - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
-  - [china] Turk Telekom expands club loan with yuan tranche
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T02:22:50+00:00",
+      "published_utc": "2026-12-15T02:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
