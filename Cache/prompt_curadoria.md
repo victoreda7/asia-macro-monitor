@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T00:02:43.840965+00:00
+Última coleta: 2026-12-15T00:12:43.507143+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          942
   🇨🇳 China          916
-  🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  843
+  🇹🇼 Taiwan         300
+  🇰🇷 Coreia do Sul  842
 
 ## O que já está no feed (não repita)
 
+  - [korea] Import prices fall sharply in Nov. on lower oil prices
+  - [china] Sumitomo Metal to Form Chip-Making Materials JV With Chinese Companies
+  - [taiwan] Semiconductor Supply Chain Reshaping: Precision Logistics Is Key to Resilience
   - [japan] Tankan (Dec.): Comprehensive Data Set
   - [china] China Unveils Major Tax Reform Plan in Move to Spur Consumption
   - [china] Turk Telekom expands club loan with yuan tranche
@@ -26,11 +29,10 @@ Total: 3000 manchetes
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [korea] South Korea's November Import Prices Fall 4.1% for Second Month as Oil Plunges
   - [korea] SK Hynix to build semiconductor facility in Japan, Nikkei reports
+  - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
   - [korea] South Korea's SK Hynix to build first-ever Japan chip fab
   - [japan] Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?
   - [japan] Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions
-  - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
-  - [korea] Import prices fall sharply in Nov. on lower oil prices
   - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
   - [japan] Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as empl
   - [japan] How will the market move in 2027? Is the long-term interest rate of 3% predicted by three experts the new norm
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China’s new yuan loans rebound more than expected on policy support
   - [china] China could restrict rare earth exports if US passes new chip controls: analyst
   - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
-  - [china] Update: China's yuan loans post reasonable growth in first 11 months
-  - [japan] Japan manufacturers' business confidence hits highest level since 1991
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T00:02:44+00:00",
+      "published_utc": "2026-12-15T00:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
