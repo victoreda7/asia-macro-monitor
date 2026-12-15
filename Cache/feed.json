@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-15T09:12:53.957327+00:00",
- "collected_at_utc": "2026-12-15T09:12:53.957327+00:00",
+ "generated_at_utc": "2026-12-15T09:22:48.092846+00:00",
+ "collected_at_utc": "2026-12-15T09:22:48.092846+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 951,
-  "china": 940,
-  "taiwan": 297,
-  "korea": 812
+  "china": 942,
+  "taiwan": 298,
+  "korea": 809
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 29.2,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -81,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 43,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-15T14:59:26+08:00"
+   "newest": "2026-12-15T16:17:42+08:00"
   },
   {
    "source_id": "investing_live",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T09:05:39+00:00"
+   "newest": "2026-12-15T09:14:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-15T07:50:58+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-15T18:17:05+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-15T18:13:06+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:51:00+00:00"
+   "newest": "2026-12-15T09:01:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -342,10 +342,7 @@
    "newest": "2026-12-15T07:57:14+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "nikkei_asia",
@@ -380,6 +377,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c55b1fc869769f2a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "When the \"AI central bank\" starts to \"cut reserve requirements and interest rates\"",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNm1Ka1gwMUs1bTV4RVlydWRMVHJNQldUZ0l3dGg2VzhxdnBHUVp4X0l4MjZhc0Nla2lxWEVtOHFJNTJZZTNPWXlJQmFYdEVNS1VTelY3XzhqSllkUXhiRWY4SVYyRTR6bUIzVEFsbjVKX1pYTHEtM1doNHY1YUxWU3pFNUJ2S0VZNVMzWQ?oc=5",
+   "published_utc": "2026-12-15T09:01:00+00:00",
+   "title_original": "当“AI央行”开始“降准降息”",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "402dda9fe935b965"
   },
   {
    "source_id": "tradingview_live",
@@ -484,6 +498,23 @@
    "live_wire": true,
    "manual": false,
    "id": "18504c1875243743"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "AI pushing materials suppliers into earlier stages of chip development: SEMI",
+   "url": "https://focustaiwan.tw/business/202612150014",
+   "published_utc": "2026-12-15T08:01:36+00:00",
+   "title_original": "AI pushing materials suppliers into earlier stages of chip development: SEMI",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd66ab62df3dcaa0"
   },
   {
    "source_id": "investing_econ",
@@ -1911,6 +1942,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b9b36f3bed32bb7e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 181.5 billion yuan overnight reverse repurchase, with a net withdrawal of 737.5 billion yuan that day_Company News",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SaHJlckg0MkRBQWxrTGs1YmRMa1VrdzhuRXdxLTRLdWF0SlZBZlVqWkxyWHVkbHgxZUgyNkJKRzF5dEM3VTBSVnJPcXZXeS02MFRDY2dKLTd5N1BIeDVJVllQY1I?oc=5",
+   "published_utc": "2026-12-15T01:54:00+00:00",
+   "title_original": "央行开展1815亿元隔夜逆回购当日净回笼7375亿元_公司新闻",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fe30227e3eee4b81"
   },
   {
    "source_id": "gn_jp_investing",
@@ -51908,57 +51957,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e53f76587c2155fe"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Trinity Fab in talks to use SK Hynix's EUV tools",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcE8xLXo0UXdpWC1LeFJjcXBER3RxbjFWX192clljRU5zWDRFRE5Yb0VjRGNYbFB1b3k2dXZsWGpNRndFOTE3V1BrWi1CYWExNWw5V0VHNkVYdDRMeEJlNDYza2loLTc4eWxsRTZCOEswcDhQQTBtcmRVUjE1STdQZnJGUHBtX05LN0w1R0tUcmFEbUNFb1FZ?oc=5",
-   "published_utc": "2026-11-23T03:55:00+00:00",
-   "title_original": "Trinity Fab in talks to use SK Hynix's EUV tools",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "253f0a435f42f6de"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "South Korea's KOSPI drops 5% as AI fears trigger broader stock sell-off",
-   "url": "https://www.tradingview.com/news/seekingalpha:fc9eeb36a094b:0-south-korea-s-kospi-drops-5-as-ai-fears-trigger-broader-stock-sell-off/",
-   "published_utc": "2026-11-23T03:45:50+00:00",
-   "title_original": "South Korea's KOSPI drops 5% as AI fears trigger broader stock sell-off",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "013ea99331c324b7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "AASTOCKS",
-   "title_en": "Report: Masayoshi Son Seels Wall Street Financing for USD1T Acquisition of SK hynix",
-   "url": "https://www.tradingview.com/news/moodys:a171eba77a8b2:0-report-masayoshi-son-seels-wall-street-financing-for-usd1t-acquisition-of-sk-hynix/",
-   "published_utc": "2026-11-23T03:31:28+00:00",
-   "title_original": "Report: Masayoshi Son Seels Wall Street Financing for USD1T Acquisition of SK hynix",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "436c47c2ec521aae"
   },
   {
    "source_id": "manual_ia",

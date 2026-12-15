@@ -7,24 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T09:12:53.957327+00:00
+Última coleta: 2026-12-15T09:22:48.092846+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          951
-  🇨🇳 China          940
-  🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  812
+  🇨🇳 China          942
+  🇹🇼 Taiwan         298
+  🇰🇷 Coreia do Sul  809
 
 ## O que já está no feed (não repita)
 
   - [japan] Singapore's Bridge Data Centres enters Japan amid US chip curbs
   - [korea] LG Innotek to invest W3tr in chip substrates in AI push
+  - [china] When the "AI central bank" starts to "cut reserve requirements and interest rates"
   - [korea] Kye-Ryong Construction Industrial Co Ltd To Acquire 24.7 Billion Won Worth Of Shares In Subsidiary Kr D&D Co
   - [taiwan] Cathay Gold revised up Taiwan's economic growth forecast to 13.1% and estimated that the central bank may rais
   - [china] Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk
   - [china] DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
   - [china] China Industrial Output Growth Decelerates; Retail Sales Remain Weak
+  - [taiwan] AI pushing materials suppliers into earlier stages of chip development: SEMI
   - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
   - [china] Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
   - [korea] South Korea's LG Innotek announces investments in chip packaging component
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [October retail prices] One day medical checkup is the highest in the wards of Tokyo at 61,600 yen. 14,300 yen
   - [japan] Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 B
   - [china] Nvidia Halts China Shipments of U.S.-Compliant AI Chips, Sources Say
-  - [japan] December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of this meeting [Sumitomo Mitsu
-  - [japan] December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of the meeting [Sumitomo Mitsui
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T09:12:54+00:00",
+      "published_utc": "2026-12-15T09:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
