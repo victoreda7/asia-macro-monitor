@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T10:12:44.427419+00:00
+Última coleta: 2026-12-15T10:22:48.537057+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          951
-  🇨🇳 China          943
-  🇹🇼 Taiwan         298
+  🇯🇵 Japão          953
+  🇨🇳 China          942
+  🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  808
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment
+  - [japan] National Governors Association: Many say the financial burden on local governments of support funds is ``unavo
+  - [japan] Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill
   - [china] Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan
+  - [japan] Japan to help firms cope with consumption tax cut
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
   - [china] Chinese executive accused in Nvidia chip smuggling case resigns
   - [japan] Yomiuri: Nidec Founder Nagamori, 2 Other Ex-Board Members Sued by Activist Fund for 441.6 Billion Yen
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] [Topical topic on Yahoo!com] "Compared to other countries, wages in Japan cannot keep up with price increases"
   - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
-  - [korea] Chip boom-driven inflationary pressures to intensify next year: BOK
-  - [china] Asia stocks slip as China macro data disappoints; markets eye G20 summit and major rate decisions
-  - [china] Property Sector May Become More Resilient in China's Top-Tier Cities — Market Talk
-  - [china] China’s Industrial Output Growth Slows, Missing Forecasts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T10:12:44+00:00",
+      "published_utc": "2026-12-15T10:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

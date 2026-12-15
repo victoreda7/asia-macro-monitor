@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T10:12:44.427419+00:00",
- "collected_at_utc": "2026-12-15T10:12:44.427419+00:00",
+ "generated_at_utc": "2026-12-15T10:22:48.537057+00:00",
+ "collected_at_utc": "2026-12-15T10:22:48.537057+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 951,
-  "china": 943,
-  "taiwan": 298,
+  "japan": 953,
+  "china": 942,
+  "taiwan": 297,
   "korea": 808
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 30.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T10:06:27+00:00"
+   "newest": "2026-12-15T10:16:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T12:51:48+00:00"
+   "newest": "2026-12-15T04:13:42+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:50:58+00:00"
+   "newest": "2026-12-15T09:53:50+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T19:10:00+09:00"
+   "newest": "2026-12-15T19:17:01+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T18:48:28+09:00"
+   "newest": "2026-12-15T19:19:54+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T05:16:03+00:00"
+   "newest": "2026-12-15T08:36:42+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T10:12:04+00:00"
+   "newest": "2026-12-15T10:21:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:02:53+00:00"
+   "newest": "2026-12-15T04:02:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T08:41:43+00:00"
+   "newest": "2026-12-15T08:43:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,62 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:52:00+00:00"
+   "newest": "2026-12-15T07:57:14+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q0OH:0-chinese-executive-shao-resigns-from-lettall-days-after-us-nvidia-chip-indictment/",
+   "published_utc": "2026-12-15T10:19:58+00:00",
+   "title_original": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d90816941e5cd8fe"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "National Governors Association: Many say the financial burden on local governments of support funds is ``unavoidable''",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de92069",
+   "published_utc": "2026-12-15T10:16:39+00:00",
+   "title_original": "全国知事会 支援金の地方の財政負担「やむをえない」の声多く",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fe6aea123de3006c"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
+   "published_utc": "2026-12-15T10:13:01+00:00",
+   "title_original": "自民議員連盟“成長投資の抜本的な拡充を”来年度予算案で要望",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5b674a0937c122b1"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,6 +411,24 @@
    "live_wire": true,
    "manual": false,
    "id": "02c053003b224959"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to help firms cope with consumption tax cut",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
+   "published_utc": "2026-12-15T09:53:50+00:00",
+   "title_original": "Japan to help firms cope with consumption tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "db1156ed99aa0920"
   },
   {
    "source_id": "tradingview_live",
@@ -1345,24 +1414,6 @@
    "id": "806eedc5d6d18008"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to help firms cope with consumption tax cut",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WM08yX3Z1SGJhRGVhWU1rOEJJb01hNHdYTFZMd1pud0V5OUNBS3dPRndIMjFhS04xZWtrVzNuTEQzUVFGbHpna28yeHJsaUJRRmNiYUVCY3pRWFhZY25KRHpJNA?oc=5",
-   "published_utc": "2026-12-15T05:09:02+00:00",
-   "title_original": "Japan to help firms cope with consumption tax cut",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db1156ed99aa0920"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The United States expands export controls to include quantum computing and other technologies, and China threatens to defend its rights | Cross-Strait",
@@ -1484,7 +1535,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
    "published_utc": "2026-12-15T04:30:00+00:00",
@@ -1566,23 +1617,6 @@
    "live_wire": false,
    "manual": false,
    "id": "86e41b4f63263511"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Economy Sputters Further, Leaving Exports as the Only Plus — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261214009242:0-china-s-economy-sputters-further-leaving-exports-as-the-only-plus-wsj/",
-   "published_utc": "2026-12-15T04:12:00+00:00",
-   "title_original": "China's Economy Sputters Further, Leaving Exports as the Only Plus — WSJ",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "41d2a42c604c2ffd"
   },
   {
    "source_id": "gn_kr_bok",
@@ -3249,24 +3283,6 @@
    "id": "6d3eb817d6cbcb95"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtbm9aOHJMYkxuWU56dWdlUXlYUzBhaXhLWGRHOG44c0lLTkM0WlBWN0RCeklmVDhwUjJlYVI4TTQ4b01NUFhqVHlSR2oxMVl2Zk15MlBhQUhKYjFfWlZLZ0ZhNA?oc=5",
-   "published_utc": "2026-12-14T12:11:36+00:00",
-   "title_original": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7bf4886766658982"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "The “side effects” of the consumption tax cut make the industry anxious",
@@ -3459,7 +3475,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Lifts Sanctions on German Company in ASML Supply Chain",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
    "published_utc": "2026-12-14T10:22:18+00:00",
@@ -3648,24 +3664,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -3680,6 +3678,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4220,6 +4236,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b930dfef0d0c7068"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtbm9aOHJMYkxuWU56dWdlUXlYUzBhaXhLWGRHOG44c0lLTkM0WlBWN0RCeklmVDhwUjJlYVI4TTQ4b01NUFhqVHlSR2oxMVl2Zk15MlBhQUhKYjFfWlZLZ0ZhNA?oc=5",
+   "published_utc": "2026-12-14T06:11:36+00:00",
+   "title_original": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7bf4886766658982"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51924,40 +51958,6 @@
    "live_wire": true,
    "manual": false,
    "id": "86d53b0fa3f37195"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Beijing steps up market rescue with record 90B yuan ETF purchases",
-   "url": "https://www.tradingview.com/news/seekingalpha:f7e77cec3094b:0-beijing-steps-up-market-rescue-with-record-90b-yuan-etf-purchases/",
-   "published_utc": "2026-11-23T04:37:10+00:00",
-   "title_original": "Beijing steps up market rescue with record 90B yuan ETF purchases",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2bfec31031c4282b"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Apple enters silicon photonics race with optical packaging hires for custom chips",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdEFVelR2djRid3VscWFtQTViUHlaVjZXRGIyZjJkWEVDOFU0MV9MZlUzUUFzaHJwaTAtLXhjakRCOWJYX1hKSnpTQmpnQ1BaclY4THgzS19ERUQ0N2VaRzF4STV6OUpwV1VCVlVMdGpNaHRUMmdUQTBQTFVyZEM1UldUMHhOamxZTEp4ZzN3VjJXdnZN?oc=5",
-   "published_utc": "2026-11-23T04:29:40+00:00",
-   "title_original": "Apple enters silicon photonics race with optical packaging hires for custom chips",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5a3c3e3d5866b94"
   },
   {
    "source_id": "manual_ia",
