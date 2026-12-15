@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T05:42:41.880027+00:00
+Última coleta: 2026-12-15T05:52:42.694319+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          943
-  🇨🇳 China          942
-  🇹🇼 Taiwan         301
+  🇨🇳 China          943
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
 
+  - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
   - [korea] BOK sees inflation staying above target for considerable period
   - [korea] S. Korea becomes 2nd largest exporter of cosmetics in 2025
   - [japan] Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 B
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Industrial Output Climbs 4.6% On Year In November
   - [japan] Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike
   - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
-  - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T05:42:42+00:00",
+      "published_utc": "2026-12-15T05:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
