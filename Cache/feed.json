@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T14:22:42.253077+00:00",
- "collected_at_utc": "2026-12-15T14:22:42.253077+00:00",
+ "generated_at_utc": "2026-12-15T14:32:41.839090+00:00",
+ "collected_at_utc": "2026-12-15T14:32:41.839090+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 958,
-  "china": 943,
+  "japan": 959,
+  "china": 942,
   "taiwan": 297,
   "korea": 802
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T14:22:03+00:00"
+   "newest": "2026-12-15T14:28:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T14:00:40+00:00"
+   "newest": "2026-12-15T14:24:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T04:13:42+00:00"
+   "newest": "2026-12-15T11:34:38+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T14:21:22+00:00"
+   "newest": "2026-12-15T14:32:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T10:05:06+00:00"
+   "newest": "2026-12-15T07:02:53+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T08:00:01+00:00"
+   "newest": "2026-12-15T07:04:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Looks Unlikely to Intervene to Support Yen — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215004217:0-boj-looks-unlikely-to-intervene-to-support-yen-market-talk/",
+   "published_utc": "2026-12-15T14:29:00+00:00",
+   "title_original": "BOJ Looks Unlikely to Intervene to Support Yen — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cfb930cdd426e50f"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1793,23 +1811,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8cae858ecc7a6820"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%",
-   "url": "https://www.tradingview.com/news/seekingalpha:a4e85c4e9094b:0-china-s-nov-retail-sales-and-industrial-production-miss-estimates-fixed-asset-investment-drops-8-9/",
-   "published_utc": "2026-12-15T05:21:51+00:00",
-   "title_original": "China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c6402eb2f9eab1ba"
   },
   {
    "source_id": "investing_live",
