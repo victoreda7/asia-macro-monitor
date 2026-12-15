@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T11:22:42.788534+00:00
+Última coleta: 2026-12-15T11:32:51.782144+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          954
-  🇨🇳 China          943
-  🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  806
+  🇯🇵 Japão          955
+  🇨🇳 China          941
+  🇹🇼 Taiwan         296
+  🇰🇷 Coreia do Sul  808
 
 ## O que já está no feed (não repita)
 
+  - [japan] The yen: if not now, when?
+  - [korea] LG Innotek to invest record $2.2 bn to ramp up chip substrate output
   - [china] Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips
   - [china] EHang raises RMB1.17 billion for its China operating subsidiary
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
@@ -48,15 +50,13 @@ Total: 3000 manchetes
   - [china] DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
   - [china] China Industrial Output Growth Decelerates; Retail Sales Remain Weak
+  - [korea] Bank of Korea maintains 2% inflation target for two more years, Governor Shin Hyun-song "We will respond until
   - [taiwan] AI pushing materials suppliers into earlier stages of chip development: SEMI
   - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
   - [china] Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
   - [korea] South Korea's LG Innotek announces investments in chip packaging component
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [korea] “Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November,
-  - [china] The central bank launched a 500 billion yuan buyout reverse repurchase operation today
-  - [japan] The ins and outs of Japan's food tax cut
-  - [china] Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Cu
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T11:22:43+00:00",
+      "published_utc": "2026-12-15T11:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
