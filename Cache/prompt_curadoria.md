@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T07:42:43.317610+00:00
+Última coleta: 2026-12-15T07:52:47.327387+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          949
+  🇯🇵 Japão          948
   🇨🇳 China          941
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  814
+  🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
+  - [china] Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Cu
   - [korea] Bank of Korea Expects Inflation to Remain Elevated Through 2027
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
   - [china] The central bank launched a 500 billion yuan buyout reverse repurchase operation today
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Eastar Jet Plans China Sales Subsidiary, Targets 1.4 Trillion Won Revenue by 2029
   - [japan] Japan to help firms cope with consumption tax cut
   - [china] The United States expands export controls to include quantum computing and other technologies, and China threa
-  - [china] China Retail Sales Growth Edges Up but Misses Forecasts
-  - [korea] Bank of Korea sees inflation staying above target before easing next year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T07:42:43+00:00",
+      "published_utc": "2026-12-15T07:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
