@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T16:32:43.232091+00:00
+Última coleta: 2026-12-15T16:42:42.435532+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          958
@@ -55,8 +55,8 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill
   - [china] Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan
   - [japan] [What will happen to the budget in 2027? ] Are interest rate hikes and active fiscal policy a contradiction? /
-  - [japan] Japan to help firms cope with consumption tax cut
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
+  - [china] Chinese executive accused in Nvidia chip smuggling case resigns
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T16:32:43+00:00",
+      "published_utc": "2026-12-15T16:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
