@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T12:52:42.255980+00:00",
- "collected_at_utc": "2026-12-15T12:52:42.255980+00:00",
+ "generated_at_utc": "2026-12-15T13:02:44.039142+00:00",
+ "collected_at_utc": "2026-12-15T13:02:44.039142+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 957,
-  "china": 944,
-  "taiwan": 298,
-  "korea": 801
+  "japan": 958,
+  "china": 945,
+  "taiwan": 297,
+  "korea": 800
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,15 +51,15 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:08:34+00:00"
+   "newest": "2026-12-15T12:03:27+00:00"
   },
   {
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 25,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-15T11:44:00+00:00"
+   "newest": "2026-12-15T12:49:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T12:44:46+00:00"
+   "newest": "2026-12-15T12:55:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T20:16:58+09:00"
+   "newest": "2026-12-15T21:52:22+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T11:40:55+00:00"
+   "newest": "2026-12-15T12:55:46+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T12:51:14+00:00"
+   "newest": "2026-12-15T13:01:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:42:17+00:00"
+   "newest": "2026-12-15T08:05:59+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q13Z:0-china-meheco-group-and-subsidiary-to-sell-stakes-in-3-units-to-c-q-pharmaceutical/",
+   "published_utc": "2026-12-15T12:54:14+00:00",
+   "title_original": "China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3ce47f49f97f314b"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Special tax measures for small and medium-sized enterprises continue with stricter requirements, LDP Tax Commission",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de92144",
+   "published_utc": "2026-12-15T12:52:22+00:00",
+   "title_original": "中小企業向け租税特別措置 要件厳格化し継続 自民税制調査会",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a866f3c2999a72c2"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
@@ -674,10 +708,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
+   "source_name": "Investing.com UK",
    "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXlQTnNBUlgzdTYwblhrSFRaTHRqbzRjd01Fa0djaXNBNWpQTVlwR2hkMzhwY3BRWmppVlVrSDdRWmpwMjZWc0RkZUdudE9wZXVCaHA4RjBhSGJaemFaT1MtZE85c0VxbWJOWjk5aEh6bEV3a3ZZOHVYcFI3enZDMmpVOXNHQ0pYRXNiYVNuZXVCVzVqWFczZUx2MGphcml0WFlaUGd1RWRoQWgtOE1KaGdUbGRJdkctYXhvQ2xB?oc=5",
-   "published_utc": "2026-12-15T10:22:39+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3lVWjBXZW56TU45MFNjeDNaMUtUU1ZOM1BEdVQ3ZE1vMno5b19EU1drdjNTb0pmSXFRM1pCNDRKY1N6WHc3LW8tcXIydG9NNXdDdUV4QmpUd0stOVNORjJwdkRrc0t1ZVJFaklEd3ZKdXQzU0pyVklRWjloUjlRbkRmMTk0RzR0MnM2a2tkajFjaUZLUUJJaDZkeXU4TnZoRTRnaFA3Z2UzaUx6SDFtZS1jUHE4TUVJWHdsWEtB?oc=5",
+   "published_utc": "2026-12-15T10:20:00+00:00",
    "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
    "region": "japan",
    "topics": [
@@ -687,7 +721,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "a688af767b47b736"
+   "id": "68c922d522f9e94a"
   },
   {
    "source_id": "investing_fx",
@@ -724,8 +758,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -738,7 +772,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -1709,24 +1743,6 @@
    "id": "c6402eb2f9eab1ba"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215000032_20261215000038:0-bok-gov-core-inflation-accelerating-on-pass-through-of-cost-pressures/",
-   "published_utc": "2026-12-15T05:20:00+00:00",
-   "title_original": "BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6424efb10ef21202"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters",
@@ -1866,8 +1882,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -1880,7 +1896,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "nikkei_asia",
@@ -3008,8 +3024,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -3023,7 +3039,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -3336,8 +3352,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3351,7 +3367,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -3669,8 +3685,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -3684,11 +3700,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -3701,7 +3717,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4017,7 +4033,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fa3g0UXB2dmdwSTNMWHcwamJVV0hOYXczelVPdDliVFpoUk84M2NteTJOLWwxUjR2WVZlcEsxUXBpMk9CSi1mZTh2VE5tUElWSjRBYUlueXo3Z3ZhanlfYUdrdjRkMXVTYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiN3VPaU5pVDVKeks0UzNuSm01S0lRYUJVd0ZhY3ZMZTV4Z3R6UDFaR1o4QmxtUHBhUE96bU1yQUo4WXpCWHhxRzdOVk0zblFyZUE?oc=5",
    "published_utc": "2026-12-14T09:11:48+00:00",
    "title_original": "央行明日开展9000亿元逆回购操作",
    "region": "china",
@@ -4029,7 +4045,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb7f97e1f175f7af"
+   "id": "f0b3f1131c58f504"
   },
   {
    "source_id": "nhk_economy",
@@ -51948,23 +51964,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0a0398ae56d51c77"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Microsoft, Google turn to Intel EMIB as CSPs seek alternatives to TSMC CoWoS",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONElwbFRYeVpObXcxUHg2cTdHWEpSWWxIV2JlR0l3c1NTVXJScnh4OWZFSzZBWUl6aDlvYjQyXzg3TTZ3Q0RSbXNlVnloNENwTUdiX29pV2xMLU5WZl9kMmh3d0U4NGNkQm12TmFPSHd6MmNQNHBfSGFwOVoydlBLRzJDdDA3RTk2RHlZeg?oc=5",
-   "published_utc": "2026-11-23T08:00:00+00:00",
-   "title_original": "Microsoft, Google turn to Intel EMIB as CSPs seek alternatives to TSMC CoWoS",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7df41635052ad866"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T12:52:42.255980+00:00
+Última coleta: 2026-12-15T13:02:44.039142+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          957
-  🇨🇳 China          944
-  🇹🇼 Taiwan         298
-  🇰🇷 Coreia do Sul  801
+  🇯🇵 Japão          958
+  🇨🇳 China          945
+  🇹🇼 Taiwan         297
+  🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [china] China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical
+  - [japan] Special tax measures for small and medium-sized enterprises continue with stricter requirements, LDP Tax Commi
   - [china] Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
   - [china] Huaqin's Singapore Unit To Invest 543.7 Million Yuan For 35% Stake In DBG Technology Unit
   - [japan] Hokuriku Shinkansen extension, the government will adjust by including construction start adjustment costs in 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Cathay Gold revised up Taiwan's economic growth forecast to 13.1% and estimated that the central bank may rais
   - [china] Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk
   - [china] DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk
-  - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
-  - [china] China Industrial Output Growth Decelerates; Retail Sales Remain Weak
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T12:52:42+00:00",
+      "published_utc": "2026-12-15T13:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
