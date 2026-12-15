@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T10:58:02.633289+00:00",
- "collected_at_utc": "2026-12-15T10:58:02.633289+00:00",
+ "generated_at_utc": "2026-12-15T11:02:42.123538+00:00",
+ "collected_at_utc": "2026-12-15T11:02:42.123538+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 955,
-  "china": 942,
+  "china": 943,
   "taiwan": 297,
-  "korea": 806
+  "korea": 805
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T10:54:22+00:00"
+   "newest": "2026-12-15T10:57:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:47:00+00:00"
+   "newest": "2026-12-15T11:01:10+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T10:57:14+00:00"
+   "newest": "2026-12-15T10:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T04:02:33+00:00"
+   "newest": "2026-12-15T07:02:53+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:16:00+00:00"
+   "newest": "2026-12-15T10:48:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WQVMta1JlTnU0bS1rempsS2x6M1dPQ1VGWlJQS3ZZUEMxM3VmX1FHX3VVTlFxZlB2aVhLSl92U3duTUhyYTdHczA0amhRaUNhcjZ4dXQtRXljNjY3dUE5dlNscmc?oc=5",
+   "published_utc": "2026-12-15T11:01:08+00:00",
+   "title_original": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "87d3eab76ef023e8"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -465,8 +482,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -479,7 +496,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -957,23 +974,6 @@
    "id": "c2a9a05b8d36a074"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WQVMta1JlTnU0bS1rempsS2x6M1dPQ1VGWlJQS3ZZUEMxM3VmX1FHX3VVTlFxZlB2aVhLSl92U3duTUhyYTdHczA0amhRaUNhcjZ4dXQtRXljNjY3dUE5dlNscmc?oc=5",
-   "published_utc": "2026-12-15T07:29:04+00:00",
-   "title_original": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "87d3eab76ef023e8"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
@@ -1328,7 +1328,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of this meeting [Sumitomo Mitsui DS Asset Management Chief Market Strategist] (THE GOLD ONLINE)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TdE9VMDNaQlRGYkJ4T1pTa2pkWlhmb0lqU3ZPUUJySGp1M2JlbldLMzVqRWhmcHJBbjIxM1dnNWQ3blhCb0kycGl6djg0ZU9LZ21JUTBHT1JyVUFtdVc4V1h3Y2E5N1F3anNTcmYxcWEzU1lVWWpFS3VLajJlN1k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWS1PaUNYOHZpVFNjN0RWaWRyRzBOb3VTb2htR0Yya25HYW1OMFNVbXhBX2J5WG8tejdwSmF4c01hT3d4MHpSVTJZM2M0UnhFQnk2bkZtUmowZzFTa3J6NjdQekNJN1Z0NjY1SlNib1dkNURaRzRQS2lIRm5qMk9BVlpqUTVkZzl0TFdZcWZn?oc=5",
    "published_utc": "2026-12-15T05:30:36+00:00",
    "title_original": "2026年12月日銀政策会合プレビュー～今回の注目点を整理する【三井住友DSアセットマネジメント・チーフマーケットストラテジスト】（THE GOLD ONLINE（ゴールドオンライン））",
    "region": "japan",
@@ -1340,7 +1340,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "18c3a5afd2074ff8"
+   "id": "75920ba2de470d23"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1694,8 +1694,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -1708,7 +1708,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "nikkei_asia",
@@ -2836,8 +2836,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -2851,7 +2851,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -3164,8 +3164,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3179,7 +3179,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -3497,8 +3497,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -3512,11 +3512,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -3529,7 +3529,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -3773,24 +3773,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -3805,6 +3787,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -6092,24 +6092,6 @@
    "id": "ad51ec561f5fbf36"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券时报",
-   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmUDV2eks3RUV4cWJvVGFFNWtJX0VTUlZZdlZkcFJ4VEdwOHlzQmswbkRaQW5lb3U5Z1ZBMFFPbGFuYmo2Q3JJSHU0UGZNQlZ2MHRPZEpHMnJMLU5ObHc?oc=5",
-   "published_utc": "2026-12-12T04:52:00+00:00",
-   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3827c4910089d75b"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Wei Shangao takes over from Pelosi and advocates strict control of AI chip exports",
@@ -6977,6 +6959,24 @@
    "id": "915ce795dffaf22a"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTVaSUpMWlQwSDVLcFhEY0Q2Zi1vS0VGUFJ0OTRic3dUSWVmczNYbXFwWklmVkJ5U0dmNldDYW9MMFpoNEZmZ2dKT3dqc014WUV0SmJPVjk0cUZoMHlxMW9lVVlkaG5DdDFSOTVSdlJiaFNSWl90Tkt2WjlUOFpJUDVyRDNZQWRrbzY4ZA?oc=5",
+   "published_utc": "2026-12-11T12:56:46+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a7fb90fad57cb734"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi",
@@ -7325,6 +7325,23 @@
    "live_wire": true,
    "manual": false,
    "id": "264790a28837e9ab"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Chart of the Day: China’s Yearly Car Exports Top 10 Million for First Time",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGcxMThXMWROa0ZxWGdJVExUZnlxMnVpUjVtZHFGdVR5TXFnVmVtMmZLVDFUbGhfVXhWenloTG5EX3pOQVhkOEx3N3hpMWZNMTYxZmZPeEVQY01tUmgxQmN4dThBbFppQWlmZWY1bHNyUWREWWFPVEE3dWNXazN1Zlh5bktfMmFzbW44cVczN09jWGNVZEJyUGVRb1hxXy1PaDRNY3lkdGxpUVFtWUtNczMta0NtS19QNlVzZw?oc=5",
+   "published_utc": "2026-12-11T10:31:00+00:00",
+   "title_original": "Chart of the Day: China’s Yearly Car Exports Top 10 Million for First Time",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6d3db610a8569d80"
   },
   {
    "source_id": "tradingview_live",
@@ -51948,23 +51965,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a356377b17f9d644"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "아시아타임즈",
-   "title_en": "“Strong growth next year”... 한은 기준금리 3.5% 바라보나",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kc3ZOTl9CZ1plWEZLVWZ2b01TUGprR0lmVmRnSFBZZ1JMM1kyWkpDZWRVWGx5TGdxSTA4QVdWXzBCLU9YQXlrb3ZLaGxoTjQ1UDhLZlZNUHJfc3M4dkE?oc=5",
-   "published_utc": "2026-11-23T05:28:00+00:00",
-   "title_original": "\"내년에도 강한 성장\"…한은 기준금리 3.5% 바라보나",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "eeb6256ca3e98fbb"
   },
   {
    "source_id": "manual_ia",
