@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T00:52:40.842001+00:00
+Última coleta: 2026-12-15T01:12:43.759654+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          940
+  🇯🇵 Japão          943
   🇨🇳 China          915
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  844
+  🇰🇷 Coreia do Sul  841
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Tankan, large company manufacturing DI improves for 7 consecutive quarters (Hiroyuki Kubota) - E
+  - [korea] South Korea's SK Hynix To Build First-Ever Japan Chip Fab, Nikkei Reports
+  - [japan] Japan Christmas spending rises 9.9% amid inflation pressures
   - [japan] Japan large manufacturers' confidence rises for seventh quarter
   - [korea] Lee Yeon-bok, Michelin-Starred Chefs Join Culinary Class Wars 3 Restaurant Battle
+  - [japan] Japan finance minister says new bond issuance can be kept under control
   - [japan] Interest Rate (December 14 2026)
   - [korea] Recreational Sports Funding Rises 83.8%... KSOC Approves 452.8 Billion Won Budget for Next Year
   - [korea] Samsung E&A Co Wins 2.57 Trillion Won Construction Contract From Samsung Electronics For Pyeongtaek Chip Plant
@@ -34,7 +38,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [korea] South Korea's November Import Prices Fall 4.1% for Second Month as Oil Plunges
   - [korea] SK Hynix to build semiconductor facility in Japan, Nikkei reports
-  - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
   - [korea] South Korea's SK Hynix to build first-ever Japan chip fab
   - [japan] Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?
   - [japan] Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions
@@ -43,6 +46,7 @@ Total: 3000 manchetes
   - [japan] How will the market move in 2027? Is the long-term interest rate of 3% predicted by three experts the new norm
   - [japan] How will the market move in 2027? Six experts make bold predictions for the Nikkei average stock price and exc
   - [korea] SK Hynix Plans To Build Its First Japan Chip Plant - Nikkei
+  - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
   - [japan] 66% of children's SNS use should be regulated based on age, NHK poll
   - [japan] Consumption tax cut: Opportunity to switch to price tags: Office furniture majors take advantage of electronic
   - [japan] Food consumption tax reduction: focus on smooth implementation and policy effects
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Notice of Adjourned Meeting - 3x SK Hyni
   - [china] Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally
   - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
-  - [china] Shenzhen Investment Says It Intends To Participate In Equity Investment Deal Involving Independent Third Party
-  - [china] China Vows to Raise Fiscal Spending in 2027 to Support Growth
-  - [japan] Panasonic: BSO shifts toward integrated, AI-enabled solutions, targeting JPY 500 billion+ AOP by FY 2033
-  - [china] China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T00:52:41+00:00",
+      "published_utc": "2026-12-15T01:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
