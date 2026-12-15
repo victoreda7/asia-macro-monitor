@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T15:52:42.848176+00:00",
- "collected_at_utc": "2026-12-15T15:52:42.848176+00:00",
+ "generated_at_utc": "2026-12-15T16:03:56.243775+00:00",
+ "collected_at_utc": "2026-12-15T16:03:56.243775+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 959,
-  "china": 945,
+  "japan": 958,
+  "china": 946,
   "taiwan": 296,
   "korea": 800
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 103.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T15:44:07+00:00"
+   "newest": "2026-12-15T15:55:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T13:50:00+00:00"
+   "newest": "2026-12-15T10:15:12+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T15:42:16+00:00"
+   "newest": "2026-12-15T16:03:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:04:12+00:00"
+   "newest": "2026-12-15T08:00:01+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "PRES TRUMP Q&A/G20: AT DINNER WITH CHINA'S XI, TO DISCUSS SEVERAL IMPORTANT ISSUES, LIKE TRADE; G20 PLENARY SESSION NEXT",
+   "url": "https://www.tradingview.com/news/macenews:b77aacd13094b:0-pres-trump-q-a-g20-at-dinner-with-china-s-xi-to-discuss-several-important-issues-like-trade-g20-plenary-session-next/",
+   "published_utc": "2026-12-15T15:52:00+00:00",
+   "title_original": "PRES TRUMP Q&A/G20: AT DINNER WITH CHINA'S XI, TO DISCUSS SEVERAL IMPORTANT ISSUES, LIKE TRADE; G20 PLENARY SESSION NEXT",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e32b57e08b9b9c34"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Xin Yuan Enterprises Says Ocean Vivo Buys 21.94% Stake In Co",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q0OL:0-xin-yuan-enterprises-says-ocean-vivo-buys-21-94-stake-in-co/",
+   "published_utc": "2026-12-15T15:43:12+00:00",
+   "title_original": "Xin Yuan Enterprises Says Ocean Vivo Buys 21.94% Stake In Co",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1d75dcb5d297d0c2"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Quartr",
@@ -1686,23 +1720,6 @@
    "id": "50dfcf1aedccc912"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Property Sector May Become More Resilient in China's Top-Tier Cities — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215000096:0-property-sector-may-become-more-resilient-in-china-s-top-tier-cities-market-talk/",
-   "published_utc": "2026-12-15T05:56:00+00:00",
-   "title_original": "Property Sector May Become More Resilient in China's Top-Tier Cities — Market Talk",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "de2c5128d30f2070"
-  },
-  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "China’s Industrial Output Growth Slows, Missing Forecasts",
@@ -1772,23 +1789,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1486a45b56f93be8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 Billion Yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P21P:0-ishihara-chemical-co-ltd-to-expand-buy-back-limit-to-up-to-10-72-4-35-billion-yen-from-previous-2-20-1-billion-yen/",
-   "published_utc": "2026-12-15T05:32:30+00:00",
-   "title_original": "Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 Billion Yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e63641d65e6ad210"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4170,7 +4170,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fa3g0UXB2dmdwSTNMWHcwamJVV0hOYXczelVPdDliVFpoUk84M2NteTJOLWwxUjR2WVZlcEsxUXBpMk9CSi1mZTh2VE5tUElWSjRBYUlueXo3Z3ZhanlfYUdrdjRkMXVTYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiN3VPaU5pVDVKeks0UzNuSm01S0lRYUJVd0ZhY3ZMZTV4Z3R6UDFaR1o4QmxtUHBhUE96bU1yQUo4WXpCWHhxRzdOVk0zblFyZUE?oc=5",
    "published_utc": "2026-12-14T09:11:48+00:00",
    "title_original": "央行明日开展9000亿元逆回购操作",
    "region": "china",
@@ -4182,7 +4182,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb7f97e1f175f7af"
+   "id": "f0b3f1131c58f504"
   },
   {
    "source_id": "nhk_economy",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T15:52:42.848176+00:00
+Última coleta: 2026-12-15T16:03:56.243775+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          959
-  🇨🇳 China          945
+  🇯🇵 Japão          958
+  🇨🇳 China          946
   🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [china] PRES TRUMP Q&A/G20: AT DINNER WITH CHINA'S XI, TO DISCUSS SEVERAL IMPORTANT ISSUES, LIKE TRADE; G20 PLENARY SE
+  - [china] Xin Yuan Enterprises Says Ocean Vivo Buys 21.94% Stake In Co
   - [china] EH: Revenue contracted sharply amid regulatory delays; a CNY 1.17 billion injection backs commercialization an
   - [china] China Removes German Supplier to ASML From Export Control List
   - [korea] Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [What will happen to the budget in 2027? ] Are interest rate hikes and active fiscal policy a contradiction? /
   - [japan] Japan to help firms cope with consumption tax cut
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
-  - [china] Chinese executive accused in Nvidia chip smuggling case resigns
-  - [korea] The base interest rate was raised due to the semiconductor boom... ‘Speed ​​control theory’ at the Monetary Po
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T15:52:43+00:00",
+      "published_utc": "2026-12-15T16:03:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
