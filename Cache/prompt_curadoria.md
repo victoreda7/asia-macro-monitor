@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T19:02:42.677957+00:00
+Última coleta: 2026-12-15T19:12:42.197360+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          959
+  🇯🇵 Japão          960
   🇨🇳 China          949
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  797
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan regional banks' bond issuance soars sevenfold in funding race
   - [china] Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance
   - [japan] Fed tightening dims outlook for another US-Japan yen intervention
   - [japan] Japan bond yields fall as foreign investors reassess fiscal risks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Citi sees further yen strength against the Australian dollar By Investing.com
   - [japan] Citi sees further yen strength against the Australian dollar
   - [japan] National Governors Association: Many say the financial burden on local governments of support funds is ``unavo
-  - [japan] Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T19:02:42+00:00",
+      "published_utc": "2026-12-15T19:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
