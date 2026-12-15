@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T00:12:43.507143+00:00
+Última coleta: 2026-12-15T00:22:42.891660+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
+  🇯🇵 Japão          941
   🇨🇳 China          916
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  842
+  🇰🇷 Coreia do Sul  843
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung E&A Co Wins 2.57 Trillion Won Construction Contract From Samsung Electronics For Pyeongtaek Chip Plant
   - [korea] Import prices fall sharply in Nov. on lower oil prices
   - [china] Sumitomo Metal to Form Chip-Making Materials JV With Chinese Companies
   - [taiwan] Semiconductor Supply Chain Reshaping: Precision Logistics Is Key to Resilience
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] 500 billion yuan + 400 billion yuan, the central bank announced that it will operate tomorrow!
   - [china] China’s new yuan loans rebound more than expected on policy support
   - [china] China could restrict rare earth exports if US passes new chip controls: analyst
-  - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T00:12:43+00:00",
+      "published_utc": "2026-12-15T00:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
