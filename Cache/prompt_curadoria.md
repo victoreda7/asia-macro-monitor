@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T22:42:40.437049+00:00
+Última coleta: 2026-12-15T22:52:43.769218+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          963
@@ -17,13 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] [Updated from time to time] G20 concludes, followed by US-China summit meeting
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
   - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
   - [china] US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner
   - [china] Brazil's Suzano open to more debt issuance in China, seeks longer-term financing
   - [korea] BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call
   - [korea] “60 Billion Won Lent, Yet the Principal May Not Be Recovered”... No Exit in Sight for Regional Real Estate
-  - [china] G20 closes, followed by Chairman's meeting and US-China summit meeting
   - [japan] Will the "bad price rise" caused by the supply shock be resolved after the spring of 2027 after the last-minut
   - [japan] Unprecedented political intervention in Suruga Bank's fraudulent loan issue, behind-the-scenes details behind 
   - [japan] FX options: Key expiry levels for EUR, JPY, AUD and more
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T22:42:40+00:00",
+      "published_utc": "2026-12-15T22:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

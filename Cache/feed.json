@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-15T22:42:40.437049+00:00",
- "collected_at_utc": "2026-12-15T22:42:40.437049+00:00",
+ "generated_at_utc": "2026-12-15T22:52:43.769218+00:00",
+ "collected_at_utc": "2026-12-15T22:52:43.769218+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 294,
   "korea": 796
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-15T22:32:01+00:00"
+   "newest": "2026-12-15T22:42:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T22:06:29+00:00"
+   "newest": "2026-12-15T22:36:26+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T07:34:44+09:00"
+   "newest": "2026-12-16T07:50:32+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T22:41:04+00:00"
+   "newest": "2026-12-15T22:52:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-16T07:30:00+09:00"
+   "newest": "2026-12-16T07:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T22:00:00+00:00"
+   "newest": "2026-12-15T11:48:15+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:42:17+00:00"
+   "newest": "2026-12-15T07:56:15+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "[Updated from time to time] G20 concludes, followed by US-China summit meeting",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
+   "published_utc": "2026-12-15T22:50:32+00:00",
+   "title_original": "【随時更新】G20閉幕 このあと米中首脳会談へ",
+   "region": "china",
+   "topics": [
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0d0c3a29bb814553"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -447,24 +465,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f9089371987719d6"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "G20 closes, followed by Chairman's meeting and US-China summit meeting",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
-   "published_utc": "2026-12-15T21:01:00+00:00",
-   "title_original": "G20閉幕 このあと議長国会見と米中首脳会談へ",
-   "region": "china",
-   "topics": [
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9879658c97a6c1be"
   },
   {
    "source_id": "toyo_keizai",
@@ -917,7 +917,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China’s Record Dollar Receipts Signal Source of Yuan Support",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3VHai1lV2toaU12aHJnLWNKRndTVjRadHIxWU1KRGFicFpMWDBZam5aUU1lZUpEdTU2UnNmWUtUM3dxV29QRzhLRFlpY0ozczRSTVBfM3dsM0JWTXhueUtmTHZoMXJLc1pLeG82VktReFNCeUNwQ2s3Zi1SZmk2VndBODVZbU5LYl9lYzRMbmRMSVU5d1ZCbUFWSmlITVNSeEZYOTlzNWZuQjZ3MTZiYQ?oc=5",
    "published_utc": "2026-12-15T12:45:53+00:00",
@@ -3631,7 +3631,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
    "published_utc": "2026-12-14T16:31:07+00:00",
@@ -4464,24 +4464,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -4496,6 +4478,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7632,24 +7632,6 @@
    "id": "915ce795dffaf22a"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTVaSUpMWlQwSDVLcFhEY0Q2Zi1vS0VGUFJ0OTRic3dUSWVmczNYbXFwWklmVkJ5U0dmNldDYW9MMFpoNEZmZ2dKT3dqc014WUV0SmJPVjk0cUZoMHlxMW9lVVlkaG5DdDFSOTVSdlJiaFNSWl90Tkt2WjlUOFpJUDVyRDNZQWRrbzY4ZA?oc=5",
-   "published_utc": "2026-12-11T12:56:46+00:00",
-   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a7fb90fad57cb734"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi",
@@ -7911,6 +7893,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f5b2b783964b5f66"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网财经",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
+   "published_utc": "2026-12-11T11:33:14+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "52b404f1c1503ea6"
   },
   {
    "source_id": "gn_cn_nbs",
