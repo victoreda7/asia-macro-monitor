@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T04:32:47.412652+00:00",
- "collected_at_utc": "2026-12-15T04:32:47.412652+00:00",
+ "generated_at_utc": "2026-12-15T04:42:42.788831+00:00",
+ "collected_at_utc": "2026-12-15T04:42:42.788831+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 949,
-  "china": 936,
-  "taiwan": 301,
-  "korea": 814
+  "japan": 950,
+  "china": 938,
+  "taiwan": 300,
+  "korea": 812
  },
- "elapsed_s": 35.7,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T03:08:10+00:00"
+   "newest": "2026-12-15T03:06:19+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T04:24:56+00:00"
+   "newest": "2026-12-15T04:31:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T04:00:23+00:00"
+   "newest": "2026-12-15T04:24:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:45:02+00:00"
+   "newest": "2026-12-15T04:28:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T04:32:15+00:00"
+   "newest": "2026-12-15T04:42:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,8 +345,76 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "President of chipmaker Hygon warns of shortage of computing capacity in China in the next 3 to 5 years",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q03U:0/",
+   "published_utc": "2026-12-15T04:35:48+00:00",
+   "title_original": "Presidente da fabricante de chips Hygon alerta para escassez de capacidade computacional na China nos próximos 3 a 5 anos",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "a28521a8603b1731"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q08H:0-chipmaker-hygon-s-chair-warns-of-china-s-computing-power-crunch-over-next-3-to-5-years/",
+   "published_utc": "2026-12-15T04:35:25+00:00",
+   "title_original": "Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ae1e89076f746eb9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Edges Higher Against Dollar as Intervention Risks Loom — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009272:0-yen-edges-higher-against-dollar-as-intervention-risks-loom-market-talk/",
+   "published_utc": "2026-12-15T04:33:00+00:00",
+   "title_original": "Yen Edges Higher Against Dollar as Intervention Risks Loom — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c3a945a1e980b8b8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社",
+   "title_en": "The 14-day reverse repurchase is restarted, and the first price of New Year’s funds, DR001 has dropped below 1.25%",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pdWlxcUZ1UE5XRXBWbTU5Sml3WkVKRDRrZ0ZJS3kyaXZXcjYzMndreUJkTXNVN0hHYVQ3bWYtSEVMYUN0d2t3Qg?oc=5",
+   "published_utc": "2026-12-15T04:28:00+00:00",
+   "title_original": "14天逆回购重启，跨年资金第一口价，DR001已降至1.25%以下",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fbd78827d4d1ec3c"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -359,7 +427,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "nikkei_asia",
@@ -428,23 +496,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0ed5f02a38e210a6"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China’s home prices slide again despite big-city gains",
-   "url": "https://www.investing.com/news/economic-indicators/chinas-new-home-prices-fall-again-in-november-5086100",
-   "published_utc": "2026-12-15T03:54:34+00:00",
-   "title_original": "China’s home prices slide again despite big-city gains",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "707da5b8b072d019"
   },
   {
    "source_id": "nikkei_asia",
@@ -669,6 +720,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a65e0a78ad470d66"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's home prices slide again despite big-city gains",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q016:0-china-s-home-prices-slide-again-despite-big-city-gains/",
+   "published_utc": "2026-12-15T02:35:52+00:00",
+   "title_original": "China's home prices slide again despite big-city gains",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3a6add38bc285725"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1845,8 +1913,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1860,7 +1928,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1878,6 +1946,23 @@
    "live_wire": true,
    "manual": false,
    "id": "419ff7c08b1be874"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Trump Eyes US Oil Exports to China for First Time in Two Years",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekdoZ0s0MVJjNjJoYzd1cF9SeTl3aWhJd1VhQjBXenJCQlhlVTlCaUVOS1VpbjlHU1BMTWkxM1Etbk9abGlLOVB3TGlLTVRTWnNfZmM2cXZMdUVYdlhDNVJ1ckROMkpyT3lUdWx3a3dWaGxGRzV2SmRzZEdFUEh3S2I3S0lwRS1jZTdnNDR2U2FGb1lKcHdLdmxickJERmp3Y0NGaHZCNzNoWWktWEh2aUpjV05zWXhPbHdKd0ZJaw?oc=5",
+   "published_utc": "2026-12-14T19:31:56+00:00",
+   "title_original": "Trump Eyes US Oil Exports to China for First Time in Two Years",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0c73db61cbc8c1e4"
   },
   {
    "source_id": "nikkei_asia",
@@ -2139,8 +2224,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -2154,7 +2239,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -2472,8 +2557,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -2487,11 +2572,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -2504,7 +2589,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5779,8 +5864,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5794,7 +5879,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -51851,92 +51936,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e2f9df90e317f7a9"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "No new curbs on Nvidia chips",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLaUdtU1FXZ3owMFN1WjMzNjhkNWFOeU51c3BpMV8xY1FnY0puUEZoaUVLUzVyeW1mZ0g3OVFWS1RuTF9Ia2l2eGNYc1NNRTJ1NDVVSkg3SFg1Y2VMbnRVMS1tR002NUg0bnJKbUp1NENFQkJic1E?oc=5",
-   "published_utc": "2026-11-22T16:00:00+00:00",
-   "title_original": "No new curbs on Nvidia chips",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "60f52f7da5db9caa"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "조선일보",
-   "title_en": "The last Monetary Policy Committee meeting of the year on the 26th... Interest rate expected to rise to 3.25%",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeTJQOHZJQm1tRWtHYndHZGcxN29fTnlyYkRqMk04Y2VaRV9Tb1ZXNGplOHNrSEppb1dpTV9QSXFfM09XeFd0NmZ6WW5tNmRzUlFnb01udUhTX0NUalRZdjVlcnNrOThvcXJGTVgya3RHSVZVZUtRMkhqeTVMYXVtMFRVdlIyTUZmeUZaM0dB?oc=5",
-   "published_utc": "2026-11-22T15:31:00+00:00",
-   "title_original": "26일 올해 마지막 금통위… 금리 ‘3.25%’로 인상 전망",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "addf406b8bd39df6"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "One Stanley developer reports alleged extortion bid involving ‘tens of millions’",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONUNTMjNTOFNwcHNYTUFNakh5bXZ2M0ZYQTdqUzBOa0pCUFhQeENvUU9LSEp6b1F0R0lQYTBqWm9OY3p5TGRQcUFUVlNvM3RLbHBDZ3FoM0VhLXdJSVlpSV9EUnotTkhwcXhLWWdWalM3VzAzOHUyUHlCc1BraVdXZ01qZ09LVURLajZDUDREb3lrQ1NDeEc3MVhxbDJWQW1hSnN5R05WdkhPbm5zWWx0Qko4Q0VfMTVpaW9NQXo0am1CWmMxNjF6LXFyaDExY2FBVEw3TGFxMDfSAdgBQVVfeXFMTkRYU2RiSFRFa1k0V2Q5UEJhRE44c0JFWmgxWXNPMkU0cnVlajlmNnI0MlZNZ1pHSzZyRGFUZ0dGYWdQT0xnVFRlRkZ1cm9vNXZTLXo4TlVSR1BSVjR1XzloUElvZ1pJZll0NlloVXZfd3lLTUhhVWFpYlRxWHl4cGlIbF9rOUdNVUZXdTV2QlF0SEZlZXNJbDFaRkkyODNlRDVlbm15OWhFYW1pTEpES0R3SkdPUFJoU0VqbWtWUnhhN3pDY2dxN0ZjOGJIMTVKU3VTRXhob1Ff?oc=5",
-   "published_utc": "2026-11-22T14:42:55+00:00",
-   "title_original": "One Stanley developer reports alleged extortion bid involving ‘tens of millions’",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d8b54692bc589779"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "The associate of Alice Huang who funneled Nvidia chips to China - WSJ",
-   "url": "https://www.tradingview.com/news/seekingalpha:77f8f0931094b:0-the-associate-of-alice-huang-who-funneled-nvidia-chips-to-china-wsj/",
-   "published_utc": "2026-11-22T12:04:09+00:00",
-   "title_original": "The associate of Alice Huang who funneled Nvidia chips to China - WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "40408761d8745d7d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "국제신문",
-   "title_en": "The Bank of Korea is likely to raise interest rates this week... tighten the reins",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONC1QVEVRNmNzZlIxbzV5a0RndUttOGZBbjQ1YkY5Wmk3RGhuN09tT01kbVh3aGhUeFh6bHdsZmw4ekE4NDRqcE9RYkoxMWNaT0xlLWcyY0lMc1BieUxhZUQxcEh0bkZ0ZDhtSElFYV9zdlN5ZjdIRmRLY25LdVdCLTNqUms0dzlWRU5WcjFR?oc=5",
-   "published_utc": "2026-11-22T10:23:00+00:00",
-   "title_original": "한은 금주 금리인상 유력…긴축 고삐 죈다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "df2d65973f8201fc"
   },
   {
    "source_id": "manual_ia",
