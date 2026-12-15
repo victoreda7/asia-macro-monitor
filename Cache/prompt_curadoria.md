@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T06:32:43.655242+00:00
+Última coleta: 2026-12-15T06:42:45.377825+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          945
-  🇨🇳 China          943
-  🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  812
+  🇯🇵 Japão          947
+  🇨🇳 China          940
+  🇹🇼 Taiwan         299
+  🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung restricts smart glasses at chip facilities days after launching its own
+  - [korea] Kospi Falls on Heavy Foreign Selling; Bank, Chip Stocks Retreat
+  - [japan] JGB yields bounce from 7-month lows, curve flattens ahead of BOJ meeting
+  - [japan] ``No breaking news'' after historic vote for the first time in 47 years, consumption tax cut ``reversal'' reve
   - [japan] Real estate brokerage company asks new graduates to discuss cancellation of contract, citing ``stagnation in m
+  - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
   - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
   - [korea] Inflationary pressure to persist in 2027, but at a slower pace: BOK
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] The 14-day reverse repurchase is restarted, and the first price of New Year’s funds, DR001 has dropped below 1
   - [japan] The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, inclu
   - [japan] Intel works with Japan's Toray to solve chip-packaging bottleneck
-  - [china] China's Economy Sputters Further, Leaving Exports as the Only Plus — WSJ
-  - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
-  - [taiwan] Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk
-  - [korea] LS Automotive Technologies Wins $200 Million Export Tower After Three Years of Growth
-  - [china] China's economy falters as consumption and investment weaken
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T06:32:43+00:00",
+      "published_utc": "2026-12-15T06:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
