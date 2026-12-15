@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T08:32:40.661228+00:00
+Última coleta: 2026-12-15T08:42:52.695967+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          951
-  🇨🇳 China          941
+  🇨🇳 China          942
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  812
+  🇰🇷 Coreia do Sul  811
 
 ## O que já está no feed (não repita)
 
+  - [china] Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk
+  - [china] DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
   - [china] China Industrial Output Growth Decelerates; Retail Sales Remain Weak
   - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters
   - [korea] BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target
   - [china] China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%
-  - [korea] BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures
-  - [china] Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T08:32:40+00:00",
+      "published_utc": "2026-12-15T08:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-15T08:32:40.661228+00:00",
- "collected_at_utc": "2026-12-15T08:32:40.661228+00:00",
+ "generated_at_utc": "2026-12-15T08:42:52.695967+00:00",
+ "collected_at_utc": "2026-12-15T08:42:52.695967+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 951,
-  "china": 941,
+  "china": 942,
   "taiwan": 296,
-  "korea": 812
+  "korea": 811
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 33.6,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -57,7 +73,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "error": "",
    "newest": "2026-12-15T08:04:00+00:00"
   },
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T08:18:17+00:00"
+   "newest": "2026-12-15T08:40:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T14:30:00+00:00"
+   "newest": "2026-12-15T04:13:42+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-15T07:50:58+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-15T17:24:34+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-15T17:28:28+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T06:43:35+00:00"
+   "newest": "2026-12-15T07:28:39+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T08:21:00+00:00"
+   "newest": "2026-12-15T08:41:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:02:53+00:00"
+   "newest": "2026-12-15T04:02:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-15T07:59:15+00:00"
+   "newest": "2026-12-15T08:33:25+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -342,8 +342,45 @@
    "newest": "2026-12-15T07:57:14+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215001074:0-chip-curbs-could-make-2027-tough-year-for-china-s-ai-industry-market-talk/",
+   "published_utc": "2026-12-15T08:34:00+00:00",
+   "title_original": "Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9fc0fa07d1bb28a8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215000982:0-deepseek-s-new-model-may-encourage-chinese-ai-labs-to-use-domestic-chips-market-talk/",
+   "published_utc": "2026-12-15T08:23:00+00:00",
+   "title_original": "DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "74c315e3f264d5b1"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1599,23 +1636,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8545dccdcb468b4d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's new home prices fall again in November despite big-city gains",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q016:0-china-s-new-home-prices-fall-again-in-november-despite-big-city-gains/",
-   "published_utc": "2026-12-15T02:35:52+00:00",
-   "title_original": "China's new home prices fall again in November despite big-city gains",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a65e0a78ad470d66"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3580,7 +3600,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fa3g0UXB2dmdwSTNMWHcwamJVV0hOYXczelVPdDliVFpoUk84M2NteTJOLWwxUjR2WVZlcEsxUXBpMk9CSi1mZTh2VE5tUElWSjRBYUlueXo3Z3ZhanlfYUdrdjRkMXVTYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiN3VPaU5pVDVKeks0UzNuSm01S0lRYUJVd0ZhY3ZMZTV4Z3R6UDFaR1o4QmxtUHBhUE96bU1yQUo4WXpCWHhxRzdOVk0zblFyZUE?oc=5",
    "published_utc": "2026-12-14T09:11:48+00:00",
    "title_original": "央行明日开展9000亿元逆回购操作",
    "region": "china",
@@ -3592,7 +3612,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "eb7f97e1f175f7af"
+   "id": "f0b3f1131c58f504"
   },
   {
    "source_id": "nhk_economy",
@@ -51939,23 +51959,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8ca9049b4e498cda"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Finance minister says gov't has contingency plan beyond stock market fund",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JVGMtSzQ1dnNxbVJMR0haemo2Slg5aXRQRzdRYzFQZkdYem96SVFJRDlwOTdyNjFEWUVaWnhaY250SDNkRzFBOWJRTWJqMHRoalRjRGkwV0E5UQ?oc=5",
-   "published_utc": "2026-11-23T02:53:08+00:00",
-   "title_original": "Finance minister says gov't has contingency plan beyond stock market fund",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a239150f6b0c516"
   },
   {
    "source_id": "manual_ia",
