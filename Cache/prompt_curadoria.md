@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-14T23:52:41.613020+00:00
+Última coleta: 2026-12-15T00:02:43.840965+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          943
-  🇨🇳 China          915
+  🇯🇵 Japão          942
+  🇨🇳 China          916
   🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  843
 
@@ -42,6 +42,7 @@ Total: 3000 manchetes
   - [japan] Yen's 160 Level May No Longer Be Line in the Sand for Intervention — Market Talk
   - [japan] How Japan's Takaichi outmaneuvered opposition to win key tax cut
   - [korea] SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory
+  - [china] 500 billion yuan + 400 billion yuan! The central bank announced that it will launch reverse repurchase operati
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Notice of Adjourned Meeting - 3x SK Hyni
   - [china] Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally
   - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%
   - [china] Update: China's yuan loans post reasonable growth in first 11 months
   - [japan] Japan manufacturers' business confidence hits highest level since 1991
-  - [japan] Top German arms maker Rheinmetall eyes Japan as export hub: CEO
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-14T23:52:41+00:00",
+      "published_utc": "2026-12-15T00:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
