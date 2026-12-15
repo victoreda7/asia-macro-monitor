@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T03:42:43.319279+00:00",
- "collected_at_utc": "2026-12-15T03:42:43.319279+00:00",
+ "generated_at_utc": "2026-12-15T03:52:47.465802+00:00",
+ "collected_at_utc": "2026-12-15T03:52:47.465802+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 949,
-  "china": 935,
+  "japan": 948,
+  "china": 936,
   "taiwan": 300,
   "korea": 816
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T02:58:57+00:00"
+   "newest": "2026-12-14T22:43:47+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:47:46+00:00"
+   "newest": "2026-12-14T12:51:48+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 22,
    "error": "",
    "newest": "2026-12-15T02:00:00+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T12:17:00+09:00"
+   "newest": "2026-12-15T12:45:25+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T02:37:22+00:00"
+   "newest": "2026-12-15T03:15:44+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T14:00:10+00:00"
+   "newest": "2026-12-14T19:21:17+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T03:39:41+00:00"
+   "newest": "2026-12-15T03:51:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:01:09+00:00"
+   "newest": "2026-12-15T01:02:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China's economy falters as consumption and investment weaken",
+   "url": "https://asia.nikkei.com/economy/china-s-economy-falters-as-consumption-and-investment-weaken",
+   "published_utc": "2026-12-15T03:52:46.773304+00:00",
+   "title_original": "China's economy falters as consumption and investment weaken",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2643f2dd530826cc"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan slips to two-month low, breaches key threshold",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q07X:0-china-s-yuan-slips-to-two-month-low-breaches-key-threshold/",
+   "published_utc": "2026-12-15T03:51:42+00:00",
+   "title_original": "China's yuan slips to two-month low, breaches key threshold",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ebff7b934591543b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -533,6 +567,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a65e0a78ad470d66"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's home prices slide again despite big-city gains",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q016:0-china-s-home-prices-slide-again-despite-big-city-gains/",
+   "published_utc": "2026-12-15T02:35:52+00:00",
+   "title_original": "China's home prices slide again despite big-city gains",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3a6add38bc285725"
   },
   {
    "source_id": "nikkei_asia",
@@ -1692,8 +1743,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1707,7 +1758,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1797,7 +1848,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
    "published_utc": "2026-12-14T16:31:07+00:00",
@@ -1986,8 +2037,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -2001,7 +2052,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -2337,8 +2388,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -2352,11 +2403,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -2369,7 +2420,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5626,8 +5677,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5641,7 +5692,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -13606,24 +13657,6 @@
    "id": "9816fcdc2faaf931"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버페이 머니스토리",
-   "title_en": "Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PUHJoTkg2RHFNNnZJVUpseGkxZmVmbmg0b2RCeW1LUGVwQnNxMWRhOU91TkRCX0lnempIQWUzMkEtdjV6Qk5hUWMwN0lacG94eVBGRVVPSjQ?oc=5",
-   "published_utc": "2026-12-09T01:47:00+00:00",
-   "title_original": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "038ce44f5d7458ab"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -14114,6 +14147,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c22324e01ee280e4"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "네이버페이 머니스토리",
+   "title_en": "Base interest rate increased to 3.25%, mortgage interest rate exceeded 6.5%",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00cEU5WWtWTFV2aU5ZUlFXOTQ4SlpwMmYtNzljRXdWR3NGdm55TWdWMUZyMkc2OThfOW5UTVdPY0dCbnowRUFpLThNTUtLQ3hjMFE?oc=5",
+   "published_utc": "2026-12-08T23:48:32+00:00",
+   "title_original": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b64aa35d730d117a"
   },
   {
    "source_id": "investing_live",
@@ -51887,58 +51938,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ae43ab144f248840"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "EXCLUSIVE Beijing to bar young 'red-chip' firms from listing outside mainland China, sources say",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTdaaUUyWTJoNmxNSkszY3U3di1OSlJoOE5Qb2dKRHFyX1FjNDM1XzdjZDV0NXBja2Voem1nYlpRUjdYZXNsM05fenltM0ZpQVE0MEJ2WVJDV0NSU1NBYi1XVDZpRm9LS0JnRTRGSHBpQzg4ZVUxMXV1azA2eU14b2IyLXBkMzE2ZW9OeGF4eEUxcHBQdHJucXlUTElVRi1zRVcwd0d1MlhJZEwtRE54cUxfM2l2Q1Bu?oc=5",
-   "published_utc": "2026-11-22T08:00:00+00:00",
-   "title_original": "EXCLUSIVE Beijing to bar young 'red-chip' firms from listing outside mainland China, sources say",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dccfe61c0fe2e6a6"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Chinese-made cars take 34% of S.Korea's EV market, driving record auto trade deficit",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10OXA2Z1o3eTlFZVRkLTNWdF9TcUp4UHZLVjdtd2JGdkRwdGxyZlVUNEp5UzRjOTRwbzFJc1lDVkJlVTMzeTdXbzlBYVBsd3drSTdaTUVseG1feDJ0NjBEdHRJWGZBWEJuSjBEUzlYcWM1RWZ5T2Jr?oc=5",
-   "published_utc": "2026-11-22T08:00:00+00:00",
-   "title_original": "Chinese-made cars take 34% of S.Korea's EV market, driving record auto trade deficit",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "724d506e617f52fe"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "FOCUS: AI boom fuels corporate investment as Japan consumers tighten purse strings",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRkpDNVVJRzA0SEZsRU0yOS0tWGJXc3RRYmY3eU5QUnVGTmlDUk5aUGFLUjcyLTZhQjdtRWJSSkc5NmFfTlRMb1hyY2V5Smw4a0JzblZia3NXZw?oc=5",
-   "published_utc": "2026-11-22T08:00:00+00:00",
-   "title_original": "FOCUS: AI boom fuels corporate investment as Japan consumers tighten purse strings",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6873f8dd0311ea79"
   },
   {
    "source_id": "manual_ia",
