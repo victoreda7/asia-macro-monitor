@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T05:02:39.776814+00:00
+Última coleta: 2026-12-15T05:12:48.172839+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          949
-  🇨🇳 China          936
+  🇯🇵 Japão          947
+  🇨🇳 China          939
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  814
+  🇰🇷 Coreia do Sul  813
 
 ## O que já está no feed (não repita)
 
+  - [china] The United States expands export controls to include quantum computing and other technologies, and China threa
+  - [china] China Retail Sales Growth Edges Up but Misses Forecasts
   - [korea] BOK sees inflation staying above target for considerable period
   - [korea] Bank of Korea sees inflation staying above target before easing next year
   - [china] Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high
   - [china] President of chipmaker Hygon warns of shortage of computing capacity in China in the next 3 to 5 years
   - [china] Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years
   - [japan] Yen Edges Higher Against Dollar as Intervention Risks Loom — Market Talk
+  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] The 14-day reverse repurchase is restarted, and the first price of New Year’s funds, DR001 has dropped below 1
   - [japan] The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, inclu
   - [japan] Intel works with Japan's Toray to solve chip-packaging bottleneck
@@ -39,7 +42,6 @@ Total: 3000 manchetes
   - [china] China Industrial Output Climbs 4.6% On Year In November
   - [japan] Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike
   - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
-  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
   - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
   - [china] China's new home prices fall again in November despite big-city gains
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China’s factory output slows in November, retail sales pick up slightly
   - [japan] Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk
   - [korea] South Korean won slips, while Thai baht edges higher
-  - [china] China's Residential Property Market Remains Under Pressure
-  - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T05:02:39+00:00",
+      "published_utc": "2026-12-15T05:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
