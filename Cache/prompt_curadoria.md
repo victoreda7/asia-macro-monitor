@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T21:02:50.264101+00:00
+Última coleta: 2026-12-15T21:12:51.365236+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          962
-  🇨🇳 China          949
+  🇨🇳 China          950
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  794
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call
+  - [china] G20閉幕 このあと議長国会見と米中首脳会談へ
   - [japan] Will the "bad price rise" caused by the supply shock be resolved after the spring of 2027 after the last-minut
   - [japan] Unprecedented political intervention in Suruga Bank's fraudulent loan issue, behind-the-scenes details behind 
   - [japan] FX options: Key expiry levels for EUR, JPY, AUD and more
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] EHang raises RMB1.17 billion for its China operating subsidiary
   - [china] Lutnick blames Biden as US senators scrutinize his China chip record
   - [korea] DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness
-  - [japan] U.S. Treasury Department Extension of Japan's import license for Sakhalin 2
-  - [japan] Global market outlook for semiconductors, etc. Will be 1.6 times that of this year in 2030 due to the spread o
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T21:02:50+00:00",
+      "published_utc": "2026-12-15T21:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

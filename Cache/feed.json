@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T21:02:50.264101+00:00",
- "collected_at_utc": "2026-12-15T21:02:50.264101+00:00",
+ "generated_at_utc": "2026-12-15T21:12:51.365236+00:00",
+ "collected_at_utc": "2026-12-15T21:12:51.365236+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 962,
-  "china": 949,
+  "china": 950,
   "taiwan": 295,
-  "korea": 794
+  "korea": 793
  },
- "elapsed_s": 30.2,
+ "elapsed_s": 29.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T21:01:02+00:00"
+   "newest": "2026-12-15T21:07:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T20:42:22+00:00"
+   "newest": "2026-12-15T21:00:09+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T18:53:41+00:00"
+   "newest": "2026-12-15T20:45:00+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T17:41:04+00:00"
+   "newest": "2026-12-15T10:55:12+00:00"
   },
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T05:24:29+09:00"
+   "newest": "2026-12-16T06:01:13+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T19:32:09+00:00"
+   "newest": "2026-12-15T21:04:11+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T21:02:23+00:00"
+   "newest": "2026-12-15T21:11:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:21:08+00:00"
+   "newest": "2026-12-15T11:48:15+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "ACCESS Newswire",
+   "title_en": "BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call",
+   "url": "https://www.tradingview.com/news/acceswire:f898597d1094b:0-bok-financial-corporation-announces-fourth-quarter-and-full-year-2026-earnings-conference-call/",
+   "published_utc": "2026-12-15T21:05:00+00:00",
+   "title_original": "BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "012a11683011ccb1"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "G20閉幕 このあと議長国会見と米中首脳会談へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
+   "published_utc": "2026-12-15T21:01:13+00:00",
+   "title_original": "G20閉幕 このあと議長国会見と米中首脳会談へ",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9879658c97a6c1be"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -1768,23 +1802,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f8f3507bff659be8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Kospi Falls on Heavy Foreign Selling; Bank, Chip Stocks Retreat",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215000365_20261215000382:0-kospi-falls-on-heavy-foreign-selling-bank-chip-stocks-retreat/",
-   "published_utc": "2026-12-15T06:35:00+00:00",
-   "title_original": "Kospi Falls on Heavy Foreign Selling; Bank, Chip Stocks Retreat",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3a47ce2deedca412"
   },
   {
    "source_id": "toyo_keizai",
@@ -4397,7 +4414,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank will launch a 900 billion yuan reverse repurchase operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiN3VPaU5pVDVKeks0UzNuSm01S0lRYUJVd0ZhY3ZMZTV4Z3R6UDFaR1o4QmxtUHBhUE96bU1yQUo4WXpCWHhxRzdOVk0zblFyZUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fa3g0UXB2dmdwSTNMWHcwamJVV0hOYXczelVPdDliVFpoUk84M2NteTJOLWwxUjR2WVZlcEsxUXBpMk9CSi1mZTh2VE5tUElWSjRBYUlueXo3Z3ZhanlfYUdrdjRkMXVTYnc?oc=5",
    "published_utc": "2026-12-14T09:11:48+00:00",
    "title_original": "央行明日开展9000亿元逆回购操作",
    "region": "china",
@@ -4409,7 +4426,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "f0b3f1131c58f504"
+   "id": "eb7f97e1f175f7af"
   },
   {
    "source_id": "nhk_economy",
@@ -7493,24 +7510,6 @@
    "id": "915ce795dffaf22a"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTVaSUpMWlQwSDVLcFhEY0Q2Zi1vS0VGUFJ0OTRic3dUSWVmczNYbXFwWklmVkJ5U0dmNldDYW9MMFpoNEZmZ2dKT3dqc014WUV0SmJPVjk0cUZoMHlxMW9lVVlkaG5DdDFSOTVSdlJiaFNSWl90Tkt2WjlUOFpJUDVyRDNZQWRrbzY4ZA?oc=5",
-   "published_utc": "2026-12-11T12:56:46+00:00",
-   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a7fb90fad57cb734"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi",
@@ -7772,6 +7771,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f5b2b783964b5f66"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网财经",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
+   "published_utc": "2026-12-11T11:33:14+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "52b404f1c1503ea6"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -11012,23 +11029,6 @@
    "id": "09c839c7056c43a3"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42Q3RtMmc3cVNrUDdTZDdvdHBXUFFVNzM0MlNoeE5FWXlHZ3NZNmFmQWU4S0w2SlhYdDhUSFVyZTVXX1NZYXhyMV83ZXdJMmhtRmlkNHJIVE9wbEJNUkFOTmE2YVFFNzBlWE5qY1VwU1dhNWJLUnl6Q2dVcw?oc=5",
-   "published_utc": "2026-12-10T09:48:30+00:00",
-   "title_original": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "522c25d247b388e3"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation | International",
@@ -11358,6 +11358,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3500ab945a42502c"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkLVB3WXhweS1IMUdhN0EwbTlIVzdOMFUzcDVLN0diTlZpZDZVVlBSck9mT2lXVGs5dE8wRl8wNmxDS2xsdXB4d1dkWENyRGppZ2FBWGNNWG1rbUlPOUZHbEE0aFBVYmlsOFY5bFQzRUpHeXBrRk9NZlpkSjI?oc=5",
+   "published_utc": "2026-12-10T07:54:30+00:00",
+   "title_original": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "edb9e53ab52be2c2"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51953,23 +51970,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e2509c0aa7759698"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Samsung, SK Hynix’s long-term supply deals with Big Tech hold firm despite market peak fears",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01SUdGekxFZW5xYnB4Z2xwWDVNeTNoTDNLY3E1VnE3UXNEc3VvajJ1MVFnV1BjVXczVnNycnV6QTVobjNLSTNTTkhERkM3aE95ZmdmV2lldnBYd25hMFRwRWFFYkFSSjktMEs5X2dESGRQS0xpRXBj?oc=5",
-   "published_utc": "2026-11-23T11:18:00+00:00",
-   "title_original": "Samsung, SK Hynix’s long-term supply deals with Big Tech hold firm despite market peak fears",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d9bd1c46e472f28"
   },
   {
    "source_id": "manual_ia",
