@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T08:12:41.925042+00:00",
- "collected_at_utc": "2026-12-15T08:12:41.925042+00:00",
+ "generated_at_utc": "2026-12-15T08:22:41.540356+00:00",
+ "collected_at_utc": "2026-12-15T08:22:41.540356+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 951,
-  "china": 941,
+  "china": 940,
   "taiwan": 296,
-  "korea": 812
+  "korea": 813
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -57,7 +57,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "error": "",
    "newest": "2026-12-15T08:04:00+00:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-15T07:54:49+00:00"
+   "newest": "2026-12-15T08:18:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T04:13:42+00:00"
+   "newest": "2026-12-14T12:51:48+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T16:12:00+09:00"
+   "newest": "2026-12-15T17:16:42+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T08:01:00+00:00"
+   "newest": "2026-12-15T08:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T04:02:33+00:00"
+   "newest": "2026-12-15T01:02:51+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -348,8 +348,8 @@
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215000874:0-china-s-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-update/",
-   "published_utc": "2026-12-15T08:00:00+00:00",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215000946:0-china-s-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-update/",
+   "published_utc": "2026-12-15T08:15:00+00:00",
    "title_original": "China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update",
    "region": "china",
    "topics": [
@@ -359,7 +359,58 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "e38a83d3aab45da6"
+   "id": "14feb560c3cd0d8a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "China Industrial Output Growth Decelerates; Retail Sales Remain Weak",
+   "url": "https://www.tradingview.com/news/dpa_afx:1a7456df3ea77:0-china-industrial-output-growth-decelerates-retail-sales-remain-weak/",
+   "published_utc": "2026-12-15T08:06:57+00:00",
+   "title_original": "China Industrial Output Growth Decelerates; Retail Sales Remain Weak",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "18504c1875243743"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products",
+   "url": "https://www.tradingview.com/news/tradingview:67968aec4f4ba:0-key-facts-nvidia-disclosed-probes-71-72-margin-forecast-china-shipments-halted-for-four-products/",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "627b69c6f48f98e4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea's LG Innotek announces investments in chip packaging component",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P22F:0-south-korea-s-lg-innotek-announces-investments-in-chip-packaging-component/",
+   "published_utc": "2026-12-15T07:57:26+00:00",
+   "title_original": "South Korea's LG Innotek announces investments in chip packaging component",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6832f4b4304949b1"
   },
   {
    "source_id": "investing_live",
@@ -698,20 +749,21 @@
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
-   "title_en": "Inflationary pressure to persist in 2027, but at a slower pace: BOK",
+   "title_en": "Chip boom-driven inflationary pressures to intensify next year: BOK",
    "url": "https://www.koreaherald.com/article/10970123",
    "published_utc": "2026-12-15T05:57:36+00:00",
-   "title_original": "Inflationary pressure to persist in 2027, but at a slower pace: BOK",
+   "title_original": "Chip boom-driven inflationary pressures to intensify next year: BOK",
    "region": "korea",
    "topics": [
     "monetary",
-    "inflation"
+    "inflation",
+    "industrial"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "bd400eb275cca995"
+   "id": "de04291fa612be61"
   },
   {
    "source_id": "tradingview_live",
@@ -1258,8 +1310,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -1272,7 +1324,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "nikkei_asia",
@@ -1549,23 +1601,6 @@
    "id": "a65e0a78ad470d66"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's home prices slide again despite big-city gains",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q016:0-china-s-home-prices-slide-again-despite-big-city-gains/",
-   "published_utc": "2026-12-15T02:35:52+00:00",
-   "title_original": "China's home prices slide again despite big-city gains",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3a6add38bc285725"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD",
@@ -1632,40 +1667,6 @@
    "live_wire": false,
    "manual": false,
    "id": "876242095f2b63af"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Residential Property Market Remains Under Pressure — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261214009114:0-china-s-residential-property-market-remains-under-pressure-update/",
-   "published_utc": "2026-12-15T02:21:00+00:00",
-   "title_original": "China's Residential Property Market Remains Under Pressure — Update",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "90c4c8f609749246"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261214009109:0-china-economic-momentum-stays-soft-but-not-enough-to-spur-stimulus-market-talk/",
-   "published_utc": "2026-12-15T02:18:00+00:00",
-   "title_original": "China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a3178d879ad34ef2"
   },
   {
    "source_id": "investing_live",
@@ -2535,8 +2536,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -2550,7 +2551,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -2863,8 +2864,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -2878,7 +2879,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -3214,8 +3215,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -3229,11 +3230,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -3246,7 +3247,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -6538,8 +6539,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -6553,7 +6554,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -7733,7 +7734,7 @@
    "id": "2772b77ed299fbce"
   },
   {
-   "source_id": "gn_tw_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5",
@@ -7747,7 +7748,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f4401358546f4794"
+   "id": "12957eeb50de0fa5"
   },
   {
    "source_id": "gn_jp_nhkworld",

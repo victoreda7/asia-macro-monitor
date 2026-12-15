@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T08:12:41.925042+00:00
+Última coleta: 2026-12-15T08:22:41.540356+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          951
-  🇨🇳 China          941
+  🇨🇳 China          940
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  812
+  🇰🇷 Coreia do Sul  813
 
 ## O que já está no feed (não repita)
 
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
+  - [china] China Industrial Output Growth Decelerates; Retail Sales Remain Weak
+  - [china] Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
+  - [korea] South Korea's LG Innotek announces investments in chip packaging component
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [korea] “Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November,
   - [china] The central bank launched a 500 billion yuan buyout reverse repurchase operation today
@@ -37,7 +40,7 @@ Total: 3000 manchetes
   - [japan] [Topical topic on Yahoo!com] "Compared to other countries, wages in Japan cannot keep up with price increases"
   - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
-  - [korea] Inflationary pressure to persist in 2027, but at a slower pace: BOK
+  - [korea] Chip boom-driven inflationary pressures to intensify next year: BOK
   - [china] Asia stocks slip as China macro data disappoints; markets eye G20 summit and major rate decisions
   - [china] Property Sector May Become More Resilient in China's Top-Tier Cities — Market Talk
   - [china] China’s Industrial Output Growth Slows, Missing Forecasts
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%
   - [korea] BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures
   - [china] Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters
-  - [korea] BOK Gov: Inflation Expected to Remain Above Target as Demand-Side Pressures Intensify
-  - [korea] Bank of Korea Gov: Inflation Target to Continue to Remain at 2%
-  - [korea] [Breaking] BOK Governor: “Decision Made to Maintain the 2% Consumer Price Inflation Targeting Regime”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T08:12:42+00:00",
+      "published_utc": "2026-12-15T08:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
