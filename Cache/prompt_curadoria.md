@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T05:22:40.748220+00:00
+Última coleta: 2026-12-15T05:32:43.539342+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          946
-  🇨🇳 China          938
+  🇯🇵 Japão          943
+  🇨🇳 China          941
   🇹🇼 Taiwan         301
   🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix eyes Japan expansion as AI memory race intensifies
+  - [china] Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters
+  - [korea] BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target
+  - [china] China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%
   - [korea] BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures
   - [china] Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters
   - [korea] BOK Gov: Inflation Expected to Remain Above Target as Demand-Side Pressures Intensify
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China's home prices slide again despite big-city gains
   - [korea] Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD
   - [taiwan] TSMC's $265bn bet on America
-  - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
-  - [china] China's Residential Property Market Remains Under Pressure — Update
-  - [china] China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk
-  - [china] CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T05:22:40+00:00",
+      "published_utc": "2026-12-15T05:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

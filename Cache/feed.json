@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T05:22:40.748220+00:00",
- "collected_at_utc": "2026-12-15T05:22:40.748220+00:00",
+ "generated_at_utc": "2026-12-15T05:32:43.539342+00:00",
+ "collected_at_utc": "2026-12-15T05:32:43.539342+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 946,
-  "china": 938,
+  "japan": 943,
+  "china": 941,
   "taiwan": 301,
   "korea": 815
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T05:19:57+00:00"
+   "newest": "2026-12-15T05:23:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T05:01:24+00:00"
+   "newest": "2026-12-15T05:28:49+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": "",
    "newest": "2026-12-15T02:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T14:14:04+09:00"
+   "newest": "2026-12-15T14:27:25+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T14:06:00+09:00"
+   "newest": "2026-12-15T14:25:08+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T05:21:43+00:00"
+   "newest": "2026-12-15T05:30:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,76 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "SK hynix eyes Japan expansion as AI memory race intensifies",
+   "url": "https://www.koreaherald.com/article/10970081",
+   "published_utc": "2026-12-15T05:28:49+00:00",
+   "title_original": "SK hynix eyes Japan expansion as AI memory race intensifies",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5f85bd44b8b9e4b5"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-rules-reuters-5086417",
+   "published_utc": "2026-12-15T05:23:04+00:00",
+   "title_original": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6e5251925ab4efa0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215000032_20261215000041:0-bok-gov-policy-action-to-continue-until-inflation-converges-toward-target/",
+   "published_utc": "2026-12-15T05:22:00+00:00",
+   "title_original": "BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8cae858ecc7a6820"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%",
+   "url": "https://www.tradingview.com/news/seekingalpha:a4e85c4e9094b:0-china-s-nov-retail-sales-and-industrial-production-miss-estimates-fixed-asset-investment-drops-8-9/",
+   "published_utc": "2026-12-15T05:21:51+00:00",
+   "title_original": "China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c6402eb2f9eab1ba"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1226,6 +1296,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Basic situation of national fixed asset investment from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国固定资产投资基本情况",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of the national real estate market from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83ekl0cTd4bjJ3WVhIclNmRVNyNXJuMVpjZEh1d0x4cHAwTFZ3M1BfSGdJdEZGckNyYktOUEdUbG1LVlJpRFM2UlNpQ0JmTXo2SUR5Z2gzb3o3MDdZS0hqakZKdHFHcnc0SDQ1TTdJWQ?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -1553,40 +1640,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dc79bb0f7f742421"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "bne Intellinews",
-   "title_en": "Japan Christmas spending rises 9.9% amid inflation pressures",
-   "url": "https://www.tradingview.com/news/moodys:b7f585072006e:0-japan-christmas-spending-rises-9-9-amid-inflation-pressures/",
-   "published_utc": "2026-12-15T00:54:15+00:00",
-   "title_original": "Japan Christmas spending rises 9.9% amid inflation pressures",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9c406fa22804d918"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "bne Intellinews",
-   "title_en": "Japan large manufacturers' confidence rises for seventh quarter",
-   "url": "https://www.tradingview.com/news/moodys:8e56b15038a2a:0-japan-large-manufacturers-confidence-rises-for-seventh-quarter/",
-   "published_utc": "2026-12-15T00:44:11+00:00",
-   "title_original": "Japan large manufacturers' confidence rises for seventh quarter",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b87b36595e3ccf8a"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2976,24 +3029,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -3008,6 +3043,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51890,57 +51943,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f989fd77d5b5e693"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar edges off 19-month high after market rout; yen softens",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVA0aUFSMnFob3ZJdVFvbmlpN0JDRWFRNUJwZ1BIY19KU3RXZjJTRGdLaU00NGJ6dDRvX3VBUDdtcG9XQWRiRFhuUzhMZTNsN2lDSWVKMmI2Vi1EQ3dFUE5mM3dwZGNQWC1zZXhnZTJfVEVuYzVETlV1enJTN0dPZlQ3SlozeklDTzkwck16LW42eWt5aDJEY0w4M0Ytd0ZlRnBSZmZpN0Z5bkxTLXNXcWdtSW0?oc=5",
-   "published_utc": "2026-11-22T23:43:00+00:00",
-   "title_original": "Dollar edges off 19-month high after market rout; yen softens",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9c8b676e24a5d1f5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "PRESS9",
-   "title_en": "Bank of Korea counts down interest rate hike on the 26th... 3.25% likely",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OeWI1cGlUQlZ4cm5mSGNRWFdmalFrOF9uZjZFeW1Ja1dkZzIwcklpUURJMXhuUVJpYWNMQlhyZ016UEh4V3VxSHdfaXQyM0RnYUZwV2NmUU1CeWw5SE5mMW5ocWQ?oc=5",
-   "published_utc": "2026-11-22T23:33:16+00:00",
-   "title_original": "한은, 26일 금리 인상 초읽기…3.25% 유력",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "427d7ed4feacb864"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Park Jong-bok, former president of SC First Bank, has been appointed as the next chairman of the Kor..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JMVdUUFJQQi1RTGlKc0UwR0FRdnFZS1E0QmxTeUEzY0tIT2N1TWRmQThXdDZMaGlFN3lFUGk0VkhTd3ZNOWZJR21kZ2thdVgybWc?oc=5",
-   "published_utc": "2026-11-22T23:27:03+00:00",
-   "title_original": "Park Jong-bok, former president of SC First Bank, has been appointed as the next chairman of the Kor..",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "51c7fe52605e2aa7"
   },
   {
    "source_id": "manual_ia",
