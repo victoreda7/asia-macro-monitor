@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T15:42:43.980851+00:00
+Última coleta: 2026-12-15T15:52:42.848176+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          959
@@ -53,10 +53,10 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill
   - [china] Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan
   - [japan] [What will happen to the budget in 2027? ] Are interest rate hikes and active fiscal policy a contradiction? /
+  - [japan] Japan to help firms cope with consumption tax cut
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
   - [china] Chinese executive accused in Nvidia chip smuggling case resigns
   - [korea] The base interest rate was raised due to the semiconductor boom... ‘Speed ​​control theory’ at the Monetary Po
-  - [japan] Yomiuri: Nidec Founder Nagamori, 2 Other Ex-Board Members Sued by Activist Fund for 441.6 Billion Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T15:42:44+00:00",
+      "published_utc": "2026-12-15T15:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
