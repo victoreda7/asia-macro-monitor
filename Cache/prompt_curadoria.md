@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T07:12:41.704126+00:00
+Última coleta: 2026-12-15T07:22:43.848738+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          949
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea Expects Inflation to Remain Elevated Through 2027
   - [korea] (LEAD) BOK sees inflation staying above target for considerable period
   - [china] After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position
   - [korea] Samsung restricts smart glasses at chip facilities days after launching its own
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data
   - [china] President of chipmaker Hygon warns of shortage of computing capacity in China in the next 3 to 5 years
   - [china] Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years
-  - [japan] Yen Edges Higher Against Dollar as Intervention Risks Loom — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T07:12:41+00:00",
+      "published_utc": "2026-12-15T07:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
