@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T12:12:50.744713+00:00
+Última coleta: 2026-12-15T12:22:46.744754+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          956
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] GI Innovation Unveils GI-730, a PD-L1/VEGF/EGFR Trispecific Fusion Antibody Targeting a USD 35.7 Billion (KRW 
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [taiwan] Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%
   - [japan] The yen: if not now, when?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea maintains 2% inflation target for two more years, Governor Shin Hyun-song "We will respond until
   - [taiwan] AI pushing materials suppliers into earlier stages of chip development: SEMI
   - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
-  - [china] Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T12:12:50+00:00",
+      "published_utc": "2026-12-15T12:22:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
