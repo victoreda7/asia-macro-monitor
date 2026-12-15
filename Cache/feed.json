@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T00:22:42.891660+00:00",
- "collected_at_utc": "2026-12-15T00:22:42.891660+00:00",
+ "generated_at_utc": "2026-12-15T00:32:41.033061+00:00",
+ "collected_at_utc": "2026-12-15T00:32:41.033061+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 941,
+  "japan": 940,
   "china": 916,
   "taiwan": 300,
-  "korea": 843
+  "korea": 844
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:29:44+00:00"
+   "newest": "2026-12-14T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T00:08:03+00:00"
+   "newest": "2026-12-15T00:29:57+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-14T09:30:00+09:00"
+   "newest": "2026-12-15T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T07:54:54+09:00"
+   "newest": "2026-12-15T09:23:05+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T22:29:34+00:00"
+   "newest": "2026-12-15T00:21:57+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:57:49+00:00"
+   "newest": "2026-12-14T05:58:45+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 14 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-15T00:30:00+00:00",
+   "title_original": "Interest Rate (December 14 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1d420b75cedce638"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Recreational Sports Funding Rises 83.8%... KSOC Approves 452.8 Billion Won Budget for Next Year",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByUEtnQTJzcVMxVTlZYUlEcjRHWk8wV2MzT05Oa1IwOUtaZjRNQUNlSTBCeHowQ0FVS084blB3YXRIWXJNa2QtV1hiUDJvZ1dw?oc=5",
+   "published_utc": "2026-12-15T00:21:57+00:00",
+   "title_original": "Recreational Sports Funding Rises 83.8%... KSOC Approves 452.8 Billion Won Budget for Next Year",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c550e2387079ad7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -761,8 +795,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -776,7 +810,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1037,8 +1071,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1052,7 +1086,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1388,8 +1422,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1403,11 +1437,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1420,7 +1454,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2121,7 +2155,7 @@
    "source_name": "Financial Times",
    "title_en": "Key Nvidia China partner cuts financing for chip purchases",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYm5idEF6b2NzY0txMlVpVmpYTDlURnFkQ1NKZUJuUERDbGpmRTJhQm4za1JjN2hXMGhEU3hmZE50c3ZnQzVFTC1GX1hIeDV1amRfTHRNOTdkSDVEb0FYeEZXY0FaREdpZXFfa3I4UnNJc245eFRadml4dklRekNtbWdmWDQ?oc=5",
-   "published_utc": "2026-12-14T06:29:44+00:00",
+   "published_utc": "2026-12-14T06:28:40+00:00",
    "title_original": "Key Nvidia China partner cuts financing for chip purchases",
    "region": "china",
    "topics": [
@@ -2167,6 +2201,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2669,23 +2721,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c267d5fbf07964f6"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 11 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-14T00:30:00+00:00",
-   "title_original": "Interest Rate (December 11 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f351dad84078faa3"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3843,24 +3878,6 @@
    "id": "ad51ec561f5fbf36"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-12T05:25:43+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券时报",
    "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
@@ -4626,8 +4643,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -4641,7 +4658,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -51937,23 +51954,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f130ae3a11ecc9f0"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "AI Selloff Boosts Haven Demand for Yen, Franc as Dollar Slips",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGVIODlldlpGNjhfeGJZQk1jNjEtN0dINDFYNTREQ2hkNmJ2eDd5YmxoTmZsakdfUnhJRnhVUDRYbjF2YmdiZllpTUUwZUUyendZOG5HZFVtQXR1RlRZeFRPeTZfTHJHNjBvWXZHaUszbndhcmNydlBERVdneEdFS1NMa0wxbkVSbWJCTk5fQzBJVnVUaDVrandpek53V3VYWEFwSXpBdkRyRE1PSXNWcA?oc=5",
-   "published_utc": "2026-11-20T21:40:24+00:00",
-   "title_original": "AI Selloff Boosts Haven Demand for Yen, Franc as Dollar Slips",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4974399ad22779d"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T00:22:42.891660+00:00
+Última coleta: 2026-12-15T00:32:41.033061+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          941
+  🇯🇵 Japão          940
   🇨🇳 China          916
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  843
+  🇰🇷 Coreia do Sul  844
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (December 14 2026)
+  - [korea] Recreational Sports Funding Rises 83.8%... KSOC Approves 452.8 Billion Won Budget for Next Year
   - [korea] Samsung E&A Co Wins 2.57 Trillion Won Construction Contract From Samsung Electronics For Pyeongtaek Chip Plant
   - [korea] Import prices fall sharply in Nov. on lower oil prices
   - [china] Sumitomo Metal to Form Chip-Making Materials JV With Chinese Companies
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth
   - [china] China Wan Tong Yuan (Holdings) Says No Progress In JV Company's Application For Cemetery JV Project Approvals
   - [china] 500 billion yuan + 400 billion yuan, the central bank announced that it will operate tomorrow!
-  - [china] China’s new yuan loans rebound more than expected on policy support
-  - [china] China could restrict rare earth exports if US passes new chip controls: analyst
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T00:22:43+00:00",
+      "published_utc": "2026-12-15T00:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
