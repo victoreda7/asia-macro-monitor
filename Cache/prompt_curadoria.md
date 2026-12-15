@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T08:42:52.695967+00:00
+Última coleta: 2026-12-15T08:52:42.860443+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          951
-  🇨🇳 China          942
-  🇹🇼 Taiwan         296
+  🇨🇳 China          941
+  🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  811
 
 ## O que já está no feed (não repita)
 
+  - [korea] Kye-Ryong Construction Industrial Co Ltd To Acquire 24.7 Billion Won Worth Of Shares In Subsidiary Kr D&D Co
+  - [taiwan] Cathay Gold revised up Taiwan's economic growth forecast to 13.1% and estimated that the central bank may rais
   - [china] Chip Curbs Could Make 2027 Tough Year for China's AI Industry — Market Talk
   - [china] DeepSeek's New Model May Encourage Chinese AI Labs to Use Domestic Chips — Market Talk
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips — Update
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of the meeting [Sumitomo Mitsui
   - [korea] SK hynix eyes Japan expansion as AI memory race intensifies
   - [china] Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters
-  - [korea] BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target
-  - [china] China's Nov. retail sales, and industrial production miss estimates; fixed-asset investment drops 8.9%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T08:42:52+00:00",
+      "published_utc": "2026-12-15T08:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
