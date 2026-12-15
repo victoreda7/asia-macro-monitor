@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T09:46:46.639673+00:00
+Última coleta: 2026-12-15T09:52:40.215561+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          952
+  🇯🇵 Japão          951
   🇨🇳 China          941
-  🇹🇼 Taiwan         298
+  🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  809
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
+  - [china] Chinese executive accused in Nvidia chip smuggling case resigns
   - [japan] Yomiuri: Nidec Founder Nagamori, 2 Other Ex-Board Members Sued by Activist Fund for 441.6 Billion Yen
   - [japan] Singapore's Bridge Data Centres enters Japan amid US chip curbs
   - [korea] LG Innotek to invest W3tr in chip substrates in AI push
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Industrial Output Growth Slows, Missing Forecasts
   - [korea] BOK sees inflation staying above target for considerable period
   - [korea] S. Korea becomes 2nd largest exporter of cosmetics in 2025
-  - [japan] [October retail prices] One day medical checkup is the highest in the wards of Tokyo at 61,600 yen. 14,300 yen
-  - [japan] Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 B
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T09:46:46+00:00",
+      "published_utc": "2026-12-15T09:52:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
