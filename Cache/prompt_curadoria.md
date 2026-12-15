@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T11:52:41.839090+00:00
+Última coleta: 2026-12-15T12:04:00.718061+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          956
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [taiwan] Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%
   - [japan] The yen: if not now, when?
   - [korea] LG Innotek to invest record $2.2 bn to ramp up chip substrate output
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] AI pushing materials suppliers into earlier stages of chip development: SEMI
   - [korea] Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show
   - [china] Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
-  - [korea] South Korea's LG Innotek announces investments in chip packaging component
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T11:52:42+00:00",
+      "published_utc": "2026-12-15T12:04:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-15T11:52:41.839090+00:00",
- "collected_at_utc": "2026-12-15T11:52:41.839090+00:00",
+ "generated_at_utc": "2026-12-15T12:04:00.718061+00:00",
+ "collected_at_utc": "2026-12-15T12:04:00.718061+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 297,
   "korea": 806
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 101.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T11:42:49+00:00"
+   "newest": "2026-12-15T11:59:54+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T04:30:20+00:00"
+   "newest": "2026-12-15T02:00:16+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T11:52:24+00:00"
+   "newest": "2026-12-15T12:03:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T08:05:59+00:00"
+   "newest": "2026-12-15T09:42:17+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+   "published_utc": "2026-12-15T11:55:08+00:00",
+   "title_original": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e3ad327b5c8236be"
+  },
   {
    "source_id": "gn_tw_focus",
    "source_name": "Focus Taiwan",
@@ -587,10 +605,10 @@
   },
   {
    "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
+   "source_name": "Investing.com South Africa",
    "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3lVWjBXZW56TU45MFNjeDNaMUtUU1ZOM1BEdVQ3ZE1vMno5b19EU1drdjNTb0pmSXFRM1pCNDRKY1N6WHc3LW8tcXIydG9NNXdDdUV4QmpUd0stOVNORjJwdkRrc0t1ZVJFaklEd3ZKdXQzU0pyVklRWjloUjlRbkRmMTk0RzR0MnM2a2tkajFjaUZLUUJJaDZkeXU4TnZoRTRnaFA3Z2UzaUx6SDFtZS1jUHE4TUVJWHdsWEtB?oc=5",
-   "published_utc": "2026-12-15T10:20:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXlQTnNBUlgzdTYwblhrSFRaTHRqbzRjd01Fa0djaXNBNWpQTVlwR2hkMzhwY3BRWmppVlVrSDdRWmpwMjZWc0RkZUdudE9wZXVCaHA4RjBhSGJaemFaT1MtZE85c0VxbWJOWjk5aEh6bEV3a3ZZOHVYcFI3enZDMmpVOXNHQ0pYRXNiYVNuZXVCVzVqWFczZUx2MGphcml0WFlaUGd1RWRoQWgtOE1KaGdUbGRJdkctYXhvQ2xB?oc=5",
+   "published_utc": "2026-12-15T10:22:39+00:00",
    "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
    "region": "japan",
    "topics": [
@@ -600,7 +618,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "68c922d522f9e94a"
+   "id": "a688af767b47b736"
   },
   {
    "source_id": "investing_fx",
@@ -637,8 +655,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -651,7 +669,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -1039,24 +1057,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6832f4b4304949b1"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-   "published_utc": "2026-12-15T07:54:24+00:00",
-   "title_original": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e3ad327b5c8236be"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1817,8 +1817,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -1831,7 +1831,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "nikkei_asia",
@@ -2959,8 +2959,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -2974,7 +2974,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -3287,8 +3287,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3302,7 +3302,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -3620,8 +3620,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -3635,11 +3635,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -3652,7 +3652,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
