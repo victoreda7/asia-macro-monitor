@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T19:42:44.268964+00:00
+Última coleta: 2026-12-15T19:52:51.175178+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          961
-  🇨🇳 China          949
+  🇯🇵 Japão          960
+  🇨🇳 China          950
   🇹🇼 Taiwan         295
   🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [china] Volvo explores new manufacturing arrangements with Geely in Belgium, China
   - [japan] G20 Leaders Declaration Adjusts “avoidance of export restrictions on important minerals, etc.” based on Japan’
+  - [china] US trade chief eyes short term China truce extension ahead of Trump-Xi meeting
   - [japan] Japan regional banks' bond issuance soars sevenfold in funding race
   - [china] Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance
+  - [china] China’s First-Tier Home Prices Return to Annual Growth, but Recovery Remains Fragile
   - [japan] Fed tightening dims outlook for another US-Japan yen intervention
   - [japan] Japan bond yields fall as foreign investors reassess fiscal risks
   - [china] Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Background of national sports and AI-related demand Bank of Japan Tankan Business conditions at highest level 
   - [china] Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment
   - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
-  - [china] China Properties Investment Enters Framework Agreement With Suzhou Sanji Foundry Equipment
-  - [japan] Citi sees further yen strength against the Australian dollar By Investing.com
-  - [japan] Citi sees further yen strength against the Australian dollar
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T19:42:44+00:00",
+      "published_utc": "2026-12-15T19:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
