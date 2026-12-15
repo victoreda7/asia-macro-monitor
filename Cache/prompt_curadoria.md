@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T23:32:42.250207+00:00
+Última coleta: 2026-12-15T23:42:40.243898+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          964
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
   - [korea] Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Sele
   - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
   - [japan] [Live streaming schedule] Prime Minister Takaichi press conference
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Special tax measures for small and medium-sized enterprises continue with stricter requirements, LDP Tax Commi
   - [china] China’s Record Dollar Receipts Signal Source of Yuan Support
   - [china] Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
-  - [china] Huaqin's Singapore Unit To Invest 543.7 Million Yuan For 35% Stake In DBG Technology Unit
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T23:32:42+00:00",
+      "published_utc": "2026-12-15T23:42:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
