@@ -7,22 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T02:02:42.771459+00:00
+Última coleta: 2026-12-15T02:12:39.979200+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          945
   🇨🇳 China          924
-  🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  832
+  🇹🇼 Taiwan         298
+  🇰🇷 Coreia do Sul  833
 
 ## O que já está no feed (não repita)
 
-  - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
+  - [japan] Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk
+  - [korea] South Korean won slips, while Thai baht edges higher
   - [china] China's Residential Property Market Remains Under Pressure
+  - [china] China's factory output slows in November, retail sales pick up slightly
+  - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
+  - [china] China Nov Industrial Output +0.31% On Month
+  - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
   - [china] China’s new home prices fall again in November
   - [japan] FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
   - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
+  - [china] On December 15, the central bank launched a 181.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057
   - [china] Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
   - [taiwan] Analysis: Taiwan's AI supply chain faces a delayed reckoning as US chip controls test demand resilience
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
-  - [korea] South Korea's November Import Prices Fall 4.1% for Second Month as Oil Plunges
-  - [korea] SK Hynix to build semiconductor facility in Japan, Nikkei reports
-  - [korea] South Korea's SK Hynix to build first-ever Japan chip fab
-  - [japan] Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?
-  - [japan] Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions
-  - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T02:02:43+00:00",
+      "published_utc": "2026-12-15T02:12:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

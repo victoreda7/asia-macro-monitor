@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-15T02:02:42.771459+00:00",
- "collected_at_utc": "2026-12-15T02:02:42.771459+00:00",
+ "generated_at_utc": "2026-12-15T02:12:39.979200+00:00",
+ "collected_at_utc": "2026-12-15T02:12:39.979200+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 945,
   "china": 924,
-  "taiwan": 299,
-  "korea": 832
+  "taiwan": 298,
+  "korea": 833
  },
- "elapsed_s": 31.1,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T23:35:41+00:00"
+   "newest": "2026-12-15T01:06:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:00:10+00:00"
+   "newest": "2026-12-14T04:16:25+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T02:00:56+00:00"
+   "newest": "2026-12-15T02:03:46+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,9 +161,9 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
-   "newest": "2026-12-15T01:30:00+00:00"
+   "newest": "2026-12-15T02:00:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T10:55:52+09:00"
+   "newest": "2026-12-15T11:08:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T10:34:00+09:00"
+   "newest": "2026-12-15T11:09:47+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T01:49:11+00:00"
+   "newest": "2026-12-15T02:11:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-15T10:00:00+09:00"
+   "newest": "2026-12-15T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -345,6 +345,109 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009087:0-bank-of-japan-likely-to-set-policy-rate-flexibly-market-talk/",
+   "published_utc": "2026-12-15T02:10:00+00:00",
+   "title_original": "Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fedf86b95a3248a3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korean won slips, while Thai baht edges higher",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q01J:0-south-korean-won-slips-while-thai-baht-edges-higher/",
+   "published_utc": "2026-12-15T02:08:23+00:00",
+   "title_original": "South Korean won slips, while Thai baht edges higher",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ede1e4e6001c8836"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Residential Property Market Remains Under Pressure",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009058:0-china-s-residential-property-market-remains-under-pressure/",
+   "published_utc": "2026-12-15T02:04:00+00:00",
+   "title_original": "China's Residential Property Market Remains Under Pressure",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "12a76f730d357546"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's factory output slows in November, retail sales pick up slightly",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46F04T:0-china-s-factory-output-slows-in-november-retail-sales-pick-up-slightly/",
+   "published_utc": "2026-12-15T02:00:07+00:00",
+   "title_original": "China's factory output slows in November, retail sales pick up slightly",
+   "region": "china",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e268ea14181c507"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Industrial Output +4.6% On Year; Market Expected +5.0%",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009036_20261214009036:0-china-nov-industrial-output-4-6-on-year-market-expected-5-0/",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "China Nov Industrial Output +4.6% On Year; Market Expected +5.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "90c2396b0a661d77"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Nov Industrial Output +0.31% On Month",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009036_20261214009038:0-china-nov-industrial-output-0-31-on-month/",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "China Nov Industrial Output +0.31% On Month",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6d695c8686b9df27"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual recovery despite the situation in the Middle East and natural disasters (Ishikawa TV)",
@@ -360,23 +463,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b9b36f3bed32bb7e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Residential Property Market Remains Under Pressure",
-   "url": "https://www.tradingview.com/news/DJN_DN20261214008954:0-china-s-residential-property-market-remains-under-pressure/",
-   "published_utc": "2026-12-15T01:49:00+00:00",
-   "title_original": "China's Residential Property Market Remains Under Pressure",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "589048f83054e1dd"
   },
   {
    "source_id": "investing_live",
@@ -446,6 +532,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0c18c32b5a5f3c87"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 15, the central bank launched a 181.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1raTRPYVhpN213YWU0SmJwVWpTUllYTURDZ1BzVWFvenFNSHo4UGdUNTAzVGgycXZFVXZqRVFmcnAtQTJDOElxQkMyY3BtbVVHallZa3F6WnRMbFJLMlNBMnJRS3VTeU1i?oc=5",
+   "published_utc": "2026-12-15T01:39:37+00:00",
+   "title_original": "12月15日央行开展1815亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da7c8b2ada064772"
   },
   {
    "source_id": "tradingview_live",
@@ -1158,8 +1262,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1173,7 +1277,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -1434,8 +1538,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1449,7 +1553,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1785,8 +1889,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1800,11 +1904,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1817,7 +1921,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2044,24 +2148,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -2076,6 +2162,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5076,8 +5180,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5091,7 +5195,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -6252,6 +6356,23 @@
    "live_wire": false,
    "manual": false,
    "id": "56705f91230b4bbc"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "From AI shortage to glut: NAND's high-stakes road to 2030",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YOWozeWRaM292Ym9VSHRaeW5wSEZQZGNSZW9nWDNlbkQ1RXJLbzJKZ2t5YkxRSG1DSnl2T0N0OG9kOTMwb3p6VFptNGFrMHRMaGVuVHQ3MUlrdlhLU3cxZ2dTTTdRaDJpUWww?oc=5",
+   "published_utc": "2026-12-11T06:43:44+00:00",
+   "title_original": "From AI shortage to glut: NAND's high-stakes road to 2030",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2772b77ed299fbce"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -51833,126 +51954,6 @@
    "live_wire": false,
    "manual": false,
    "id": "170e187a8e4dfa30"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Treasury secretary rules out further restrictions on Nvidia chip sales to China",
-   "url": "https://www.tradingview.com/news/seekingalpha:773ff779f094b:0-treasury-secretary-rules-out-further-restrictions-on-nvidia-chip-sales-to-china/",
-   "published_utc": "2026-11-21T16:21:08+00:00",
-   "title_original": "Treasury secretary rules out further restrictions on Nvidia chip sales to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b0e3e54a2b00e8ea"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Treasury secretary rules out further curbs on Nvidia chip sales to China",
-   "url": "https://www.tradingview.com/news/seekingalpha:773ff779f094b:0-treasury-secretary-rules-out-further-curbs-on-nvidia-chip-sales-to-china/",
-   "published_utc": "2026-11-21T16:21:08+00:00",
-   "title_original": "Treasury secretary rules out further curbs on Nvidia chip sales to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "44ccf56ef78d7da8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Elon Musk revisits Tesla Shanghai factory after 3 years, praises China manufacturing",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZElpVVloWlkyaGUtTGVyZ0FveFpqVEZ3V0F2YlNUMDNNMk93WHdKMFA0VnNXdk1BWHFobXhHaVc4NFdVMlAxdnByU2t3ajRGNXYtbUtvSUlWRndnOEMzWEp3V2UtMnhNcWpwRzBRSU5zUmhkN2RIZzBxZmZkZzV0NHdFemtKQ1QyM3h6LXpPNG1kU0c5NVBPRg?oc=5",
-   "published_utc": "2026-11-21T14:14:51+00:00",
-   "title_original": "Elon Musk revisits Tesla Shanghai factory after 3 years, praises China manufacturing",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa5bae2b67a3950c"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Goldman upgrades China H-shares on faster earnings growth outlook",
-   "url": "https://www.investing.com/news/economy-news/goldman-upgrades-china-hshares-on-faster-earnings-growth-outlook-5043437",
-   "published_utc": "2026-11-21T12:54:24+00:00",
-   "title_original": "Goldman upgrades China H-shares on faster earnings growth outlook",
-   "region": "china",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8cc599bf4245c26d"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Charting the Global Economy: GDP Slips in Japan on Weak Consumer",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZFpLRklubVpoUExoM0FURUhBQ0F0R0dsNGZCMXAtR25rZUxIN0M0UU1zcTZqbnd5bVJ0X2FUYjh2ZHlMU0Q3UGVVcUFRc1UzcDNhSWI5djdhdjZNZm05S3htdlpuSWNfTzN1a0dtZzFEYW9WTnNEd0hYcHZVaVZVaGRFYUcyN2xfNk5IVl9OQ19Vdnk3SHVIVElHdkJ6X3d2aUFvX1FNdzBHV2xFeWlEQ0VNUElqWm5zcVZB?oc=5",
-   "published_utc": "2026-11-21T10:00:00+00:00",
-   "title_original": "Charting the Global Economy: GDP Slips in Japan on Weak Consumer",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "302bfcd2a152c670"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan further tightens short-selling amid stock market volatility",
-   "url": "https://focustaiwan.tw/business/202611210013",
-   "published_utc": "2026-11-21T09:48:13+00:00",
-   "title_original": "Taiwan further tightens short-selling amid stock market volatility",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "721321c027914ce1"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Ministry of Economic Affairs: The electronics industry is still confident about its prospects and exports are expected to exceed US$1 trillion next year | Industry and Economics",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tODZWbTlValpCZHVleF9LX19od0ZMeHBkcElRaExrUnpzZE54X3QzYk1MUU9RNUJyckJQM0w0clp2cTk1VXNPcUZGOFF0WVY1dk15RUZ5ejNmbDQ2YVE?oc=5",
-   "published_utc": "2026-11-21T08:50:00+00:00",
-   "title_original": "經濟部：電子業對前景仍具信心明年出口有望破兆美元| 產經",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6a2c24a9fb6f80ab"
   },
   {
    "source_id": "manual_ia",
