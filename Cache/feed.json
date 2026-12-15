@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T01:32:42.690428+00:00",
- "collected_at_utc": "2026-12-15T01:32:42.690428+00:00",
+ "generated_at_utc": "2026-12-15T01:42:42.738015+00:00",
+ "collected_at_utc": "2026-12-15T01:42:42.738015+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 942,
-  "china": 919,
-  "taiwan": 301,
-  "korea": 838
+  "china": 921,
+  "taiwan": 300,
+  "korea": 837
  },
- "elapsed_s": 30.1,
+ "elapsed_s": 29.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:00:10+00:00"
+   "newest": "2026-12-14T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T01:14:41+00:00"
+   "newest": "2026-12-15T01:36:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T00:42:21+00:00"
+   "newest": "2026-12-15T01:30:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T09:23:05+09:00"
+   "newest": "2026-12-15T10:39:45+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T04:59:35+09:00"
+   "newest": "2026-12-15T10:34:31+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T01:29:13+00:00"
+   "newest": "2026-12-15T01:42:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T00:29:04+00:00"
+   "newest": "2026-12-15T01:13:45+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:57:49+00:00"
+   "newest": "2026-12-14T05:58:45+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES",
+   "url": "https://www.tradingview.com/news/dpa_afx:45d804a3db270:0-china-pboc-conducts-cny181-5-bln-via-o-n-reverse-repo-tues/",
+   "published_utc": "2026-12-15T01:38:59+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "69e0b2d66963a867"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057",
+   "url": "https://www.tradingview.com/news/dpa_afx:3a2e522eef54b:0-china-sets-yuan-central-parity-at-6-7066-tues-vs-6-7057/",
+   "published_utc": "2026-12-15T01:37:33+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3787a8b2fc60ce98"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -396,6 +430,23 @@
    "live_wire": false,
    "manual": false,
    "id": "08144ec3b9bc06ef"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Will Homes Worth Over 2.5 Billion Won Feel Even More Pain?” Experts Say “Not So Sure” as Regulators Tighten Their Grip on High-Risk Loans",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OakNmekE0V212aUZzLVM5MkdsSWw5aDdDTzVnelZIQ2xpUnZ6eTBJSU15TVhiaVM2Wm41dGJqV0JzQXdraVhmcTNjUjFGa1FsM0E?oc=5",
+   "published_utc": "2026-12-15T01:13:45+00:00",
+   "title_original": "“Will Homes Worth Over 2.5 Billion Won Feel Even More Pain?” Experts Say “Not So Sure” as Regulators Tighten Their Grip on High-Risk Loans",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fa517932b926258b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -970,8 +1021,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -985,7 +1036,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -1246,8 +1297,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1261,7 +1312,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1422,6 +1473,24 @@
    "id": "73fd4799be8bb2ab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "金股讯",
+   "title_en": "The central bank launched a 500 billion yuan six-month buyout reverse repurchase operation on December 15 - 7×24 News",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NT0FodXJvTnJsTTBBNzIzZnpPV0pUTUwtSGxCT3lFdjZfQ01hVTN3bjVscmYwVFBRUkFGNkRXbm01WXliTHRuRXpTa195QQ?oc=5",
+   "published_utc": "2026-12-14T12:38:20+00:00",
+   "title_original": "央行12月15日开展5000亿元6个月期买断式逆回购操作- 7×24 快讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "217af7c698a7b259"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
@@ -1579,8 +1648,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1594,11 +1663,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1611,7 +1680,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4853,8 +4922,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -4868,7 +4937,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -51883,74 +51952,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8127875fa4f4bdd5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸셜뉴스",
-   "title_en": "Is the Bank of Korea inclined to raise interest rates? Hot economic issues next week, including whether KOSPI will recover to the 5,000 mark",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VMDZ6RnhOUnFiNnhvdXdVZk9keWg1VmU2eDY2T0JXaV9KV3FVLUZ4cjJUUnNhLVhyY09wU29BczQtdVgtM25YY0l2ekhBOE16YkVTdDBtM0Y1Zw?oc=5",
-   "published_utc": "2026-11-21T04:15:09+00:00",
-   "title_original": "한은, 금리 인상으로 기울었나...코스피 5천선 회복 여부 등 내주 경제 핫이슈",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9136a692de315906"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SolidWizard sees AI, semiconductor orders through 2027",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdzlqZzNSaGhSSVE2azNCWkVfVlFlMVg5cVN5bmFHRGtqcG9ZRWlnZS1CMm1SZHFfaUNWV0lFNmthZXFkeU1haFRncXJ2dTByeHd0NGltV1FmSkJ6ODcwSmpGZHZLQnNlV0FrTERpdm9VX0xsT0VWYWhMd3p0SG1xclZiYmw4RFFTYklIcUlPWDJSdUQ1MUZJRzBKOHFLdw?oc=5",
-   "published_utc": "2026-11-21T04:04:46+00:00",
-   "title_original": "SolidWizard sees AI, semiconductor orders through 2027",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "28c88294fce19bac"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Offshore Tax Clampdown Pushes Budget Into Rare Surplus",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWJDTWlvbmxiTDJMX0QwZ3R2SmNiTTMtVnpzb1ZMVW9aWjJBUWdaeU9qZmVKUWFXLXE5anVxdXh0WVhWZnZlQjVFWlg3Z1RUaGVCbjRnYWZTUVdKbU1tNGczUUtlcklmUDAyejg2NXQ5TE9Fd0t3RXQ5QnBOSnpfV1k2MFptdWZ5TFJjcUhsRUdOTTlpTTVvdS1vYTNKSmJkUFBab1RXZTZqQldxQnF1M0lYSQ?oc=5",
-   "published_utc": "2026-11-21T03:37:00+00:00",
-   "title_original": "China’s Offshore Tax Clampdown Pushes Budget Into Rare Surplus",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "454c94e3a0deb66a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SoftBank’S Masayoshi Son Explored $1 Trillion Moonshot Buyout Of SK Hynix - The Information",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47116F:0-softbank-s-masayoshi-son-explored-1-trillion-moonshot-buyout-of-sk-hynix-the-information/",
-   "published_utc": "2026-11-21T02:30:28+00:00",
-   "title_original": "SoftBank’S Masayoshi Son Explored $1 Trillion Moonshot Buyout Of SK Hynix - The Information",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dfe6be3acc72fce2"
   },
   {
    "source_id": "manual_ia",

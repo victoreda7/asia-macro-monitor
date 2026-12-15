@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T01:32:42.690428+00:00
+Última coleta: 2026-12-15T01:42:42.738015+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          942
-  🇨🇳 China          919
-  🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  838
+  🇨🇳 China          921
+  🇹🇼 Taiwan         300
+  🇰🇷 Coreia do Sul  837
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
   - [china] Central Bank: On December 15, it launched an overnight reverse repurchase operation of 181.5 billion yuan_Stoc
   - [china] The central bank launches 181.5 billion yuan overnight reverse repurchase operation
+  - [korea] “Will Homes Worth Over 2.5 Billion Won Feel Even More Pain?” Experts Say “Not So Sure” as Regulators Tighten T
   - [japan] Bank of Japan Tankan, large company manufacturing DI improves for 7 consecutive quarters (Hiroyuki Kubota) - E
   - [china] A-share pre-market report | U.S. stocks fell more than 1%, the central bank's 900 billion reverse repurchase c
   - [korea] South Korea's SK Hynix To Build First-Ever Japan Chip Fab, Nikkei Reports
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] 66% of children's SNS use should be regulated based on age, NHK poll
   - [japan] Consumption tax cut: Opportunity to switch to price tags: Office furniture majors take advantage of electronic
   - [japan] Food consumption tax reduction: focus on smooth implementation and policy effects
-  - [japan] Yen's 160 Level May No Longer Be Line in the Sand for Intervention — Market Talk
-  - [japan] How Japan's Takaichi outmaneuvered opposition to win key tax cut
-  - [korea] SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T01:32:42+00:00",
+      "published_utc": "2026-12-15T01:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
