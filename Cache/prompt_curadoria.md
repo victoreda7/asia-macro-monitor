@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T11:02:42.123538+00:00
+Última coleta: 2026-12-15T11:12:41.173321+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          955
-  🇨🇳 China          943
+  🇨🇳 China          942
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  805
+  🇰🇷 Coreia do Sul  806
 
 ## O que já está no feed (não repita)
 
+  - [china] EHang raises RMB1.17 billion for its China operating subsidiary
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
+  - [china] Lutnick blames Biden as US senators scrutinize his China chip record
+  - [korea] DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness
   - [japan] U.S. Treasury Department Extension of Japan's import license for Sakhalin 2
   - [japan] Global market outlook for semiconductors, etc. Will be 1.6 times that of this year in 2030 due to the spread o
   - [china] Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment
+  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] China Properties Investment Enters Framework Agreement With Suzhou Sanji Foundry Equipment
   - [japan] Citi sees further yen strength against the Australian dollar By Investing.com
   - [japan] Citi sees further yen strength against the Australian dollar
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] The ins and outs of Japan's food tax cut
   - [china] Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Cu
   - [korea] Bank of Korea Expects Inflation to Remain Elevated Through 2027
-  - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
-  - [korea] (LEAD) BOK sees inflation staying above target for considerable period
-  - [china] After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position
-  - [korea] Samsung restricts smart glasses at chip facilities days after launching its own
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T11:02:42+00:00",
+      "published_utc": "2026-12-15T11:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

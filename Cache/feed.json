@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T11:02:42.123538+00:00",
- "collected_at_utc": "2026-12-15T11:02:42.123538+00:00",
+ "generated_at_utc": "2026-12-15T11:12:41.173321+00:00",
+ "collected_at_utc": "2026-12-15T11:12:41.173321+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 955,
-  "china": 943,
+  "china": 942,
   "taiwan": 297,
-  "korea": 805
+  "korea": 806
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T08:05:33+00:00"
+   "newest": "2026-12-15T10:26:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:06:43+00:00"
+   "newest": "2026-12-15T07:08:34+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T10:57:02+00:00"
+   "newest": "2026-12-15T11:04:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T10:13:09+00:00"
+   "newest": "2026-12-15T10:48:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T10:19:48+00:00"
+   "newest": "2026-12-15T10:44:48+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T11:01:10+00:00"
+   "newest": "2026-12-15T11:01:08+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-15T09:00:00+09:00"
+   "newest": "2026-12-15T16:30:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T19:39:46+09:00"
+   "newest": "2026-12-15T20:07:49+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:51:03+00:00"
+   "newest": "2026-12-15T10:44:29+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T10:52:00+00:00"
+   "newest": "2026-12-15T11:11:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:02:53+00:00"
+   "newest": "2026-12-15T04:02:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "EHang raises RMB1.17 billion for its China operating subsidiary",
+   "url": "https://www.investing.com/news/assorted/ehang-raises-rmb117-billion-for-its-china-operating-subsidiary-432SI-5086968",
+   "published_utc": "2026-12-15T11:04:05+00:00",
+   "title_original": "EHang raises RMB1.17 billion for its China operating subsidiary",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a5ed1491b3fdafd8"
+  },
+  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
@@ -360,6 +377,40 @@
    "live_wire": false,
    "manual": false,
    "id": "87d3eab76ef023e8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Lutnick blames Biden as US senators scrutinize his China chip record",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M0TV:0-lutnick-blames-biden-as-us-senators-scrutinize-his-china-chip-record/",
+   "published_utc": "2026-12-15T11:00:00+00:00",
+   "title_original": "Lutnick blames Biden as US senators scrutinize his China chip record",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bb341b539784bee9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
+   "url": "https://www.tradingview.com/news/stocktwits:7d106b2af094b:0-dram-prices-could-fall-from-2028-omdia-forecasts-samsung-sk-hynix-see-longer-supply-tightness/",
+   "published_utc": "2026-12-15T10:54:10+00:00",
+   "title_original": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3ebc1881ef5a472"
   },
   {
    "source_id": "nhk_economy",
@@ -412,6 +463,23 @@
    "live_wire": true,
    "manual": false,
    "id": "73f44235cb05de32"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
+   "published_utc": "2026-12-15T10:26:00+00:00",
+   "title_original": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5bea6974f5d0ff9"
   },
   {
    "source_id": "tradingview_live",
@@ -482,8 +550,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -496,7 +564,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -1626,40 +1694,6 @@
    "id": "a28521a8603b1731"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q08H:0-chipmaker-hygon-s-chair-warns-of-china-s-computing-power-crunch-over-next-3-to-5-years/",
-   "published_utc": "2026-12-15T04:35:25+00:00",
-   "title_original": "Chipmaker Hygon's chair warns of China's computing-power crunch over next 3 to 5 years",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ae1e89076f746eb9"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
-   "published_utc": "2026-12-15T04:30:00+00:00",
-   "title_original": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5bea6974f5d0ff9"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "财联社",
    "title_en": "The 14-day reverse repurchase is restarted, and the first price of New Year’s funds, DR001 has dropped below 1.25%",
@@ -1694,8 +1728,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -1708,7 +1742,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "nikkei_asia",
@@ -2836,8 +2870,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -2851,7 +2885,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -3164,8 +3198,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3179,7 +3213,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -3497,8 +3531,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -3512,11 +3546,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -3529,7 +3563,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51930,41 +51964,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b91dd74160ed5867"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Jiemian.com",
-   "title_en": "The central bank launched a 499.5 billion yuan overnight reverse repurchase operation today. Liquidity is stable and can be expected across the month. China Development Bank Bond ETF Boshi (159650) has \"attracted a total of 132 million yuan in gold\" for 7 consecutive days.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IUDFpQzBZS2NjZERBcWZPMW1CRGpRVHpsOFRrZ19qSUFlQUlhYjJ3bXlXSTlhaHhUcnZhbTlRaXluemZRcFdxOFY4WU5vSjVra2NDV0NR?oc=5",
-   "published_utc": "2026-11-23T05:38:17+00:00",
-   "title_original": "央行今日开展4995亿元隔夜逆回购操作，流动性平稳跨月可期，国开债ETF博时(159650)连续7天合计“吸金”1.32亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "943f04f2e09b1845"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China’s Fiscal Revenue Returns to Growth, but Spending Remains Weak",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlRPNmFPWUxpLS1WWWZZbV9BcnNMQ3ozVklpVEZ4QkE3emhNNUNnXzN1Q01jN1I0bEJBZWlPekpYV0NxYmE1LS1TWkl2SFR6X3hfQ3k1LTIyeDJpc0o0RTZNNDRxcWdqZmdFNkl0V3hFZ0FDY0tYZHFUVlFuTkFCaEtkUHcxdlB6Rm9rd1lPVzhBRC1XWEl1ZlJxZFkya0dYVFE2ZDdmV3AwQmcxY0JDXzB1ZkdQRFZvWXdJYw?oc=5",
-   "published_utc": "2026-11-23T05:37:00+00:00",
-   "title_original": "China’s Fiscal Revenue Returns to Growth, but Spending Remains Weak",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a356377b17f9d644"
   },
   {
    "source_id": "manual_ia",
