@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T23:02:42.729411+00:00",
- "collected_at_utc": "2026-12-15T23:02:42.729411+00:00",
+ "generated_at_utc": "2026-12-15T23:12:43.282521+00:00",
+ "collected_at_utc": "2026-12-15T23:12:43.282521+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 963,
-  "china": 947,
+  "japan": 964,
+  "china": 946,
   "taiwan": 294,
   "korea": 796
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-15T22:42:52+00:00"
+   "newest": "2026-12-15T23:04:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T22:36:26+00:00"
+   "newest": "2026-12-15T22:55:04+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T07:51:15+09:00"
+   "newest": "2026-12-16T08:09:28+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T23:01:54+00:00"
+   "newest": "2026-12-15T23:11:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:42:17+00:00"
+   "newest": "2026-12-15T23:02:01+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215008851_20261215008852:0-lg-innotek-to-invest-krw1-049t-to-expand-flip-chip-ball-grid-array-substrate-production-in-korea/",
+   "published_utc": "2026-12-15T23:11:00+00:00",
+   "title_original": "LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "99e25a54318dd1e0"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "[Live streaming schedule] Prime Minister Takaichi press conference",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+   "published_utc": "2026-12-15T23:09:28+00:00",
+   "title_original": "【ライブ配信予定】高市首相 記者会見",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "65e91c82c3b8d472"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -1713,23 +1747,6 @@
    "live_wire": true,
    "manual": false,
    "id": "627b69c6f48f98e4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea's LG Innotek announces investments in chip packaging component",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P22F:0-south-korea-s-lg-innotek-announces-investments-in-chip-packaging-component/",
-   "published_utc": "2026-12-15T07:57:26+00:00",
-   "title_original": "South Korea's LG Innotek announces investments in chip packaging component",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6832f4b4304949b1"
   },
   {
    "source_id": "gn_kr_bok",
@@ -4481,24 +4498,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -4513,6 +4512,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -5502,7 +5519,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "观点网",
    "title_en": "The People's Bank of China launched 319 billion yuan of overnight reverse repos with an interest rate of 1.25% and a net investment of 63 billion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ieFBtSXJmZF9GWUppamZQcjg3ZTd3d3VTdGgtQ0g5cy1GVlZzT25WZXpOT2NTclpVVF9hM0dObEpfR3Z1TmdDcHlvMWFaWDNxVUhHb083a3BqR3FLYmdLaTVB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYWE0WlJhNG5EQXUyU3h6S1VNTW5qOTdROHlfRUZkQXY0SVI4OUhoQi1TV182OXdaRnQ4TGQtZV9zOVZ3UDVEVkwxVUVGUQ?oc=5",
    "published_utc": "2026-12-14T01:25:55+00:00",
    "title_original": "中国央行开展3190亿元隔夜逆回购 利率1.25% 净投放630亿元",
    "region": "china",
@@ -5514,7 +5531,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "96e2568dcd5cb6a8"
+   "id": "62cd3d18fec4fc74"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51954,23 +51971,6 @@
    "live_wire": true,
    "manual": false,
    "id": "105b598d499edd4c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GlobeNewswire",
-   "title_en": "CBAK Energy Rises to Fourth in China for Large Cylindrical Battery Shipments Through September 2026",
-   "url": "https://www.tradingview.com/news/globenewswire:e9bc39041094b:0-cbak-energy-rises-to-fourth-in-china-for-large-cylindrical-battery-shipments-through-september-2026/",
-   "published_utc": "2026-11-23T14:00:00+00:00",
-   "title_original": "CBAK Energy Rises to Fourth in China for Large Cylindrical Battery Shipments Through September 2026",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f0b0e199b1d6cbe0"
   },
   {
    "source_id": "manual_ia",

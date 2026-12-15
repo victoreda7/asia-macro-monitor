@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T23:02:42.729411+00:00
+Última coleta: 2026-12-15T23:12:43.282521+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          963
-  🇨🇳 China          947
+  🇯🇵 Japão          964
+  🇨🇳 China          946
   🇹🇼 Taiwan         294
   🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
+  - [japan] [Live streaming schedule] Prime Minister Takaichi press conference
   - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
   - [china] [Updated from time to time] G20 concludes, followed by US-China summit meeting
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
   - [china] Huaqin's Singapore Unit To Invest 543.7 Million Yuan For 35% Stake In DBG Technology Unit
   - [korea] AP Systems to acquire Samsung chip supplier Wooik with S.Korean buyout firm for $97 mn
-  - [japan] Hokuriku Shinkansen extension, the government will adjust by including construction start adjustment costs in 
-  - [korea] GI Innovation Unveils GI-730, a PD-L1/VEGF/EGFR Trispecific Fusion Antibody Targeting a USD 35.7 Billion (KRW 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T23:02:42+00:00",
+      "published_utc": "2026-12-15T23:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
