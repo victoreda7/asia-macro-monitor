@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T14:52:53.359519+00:00
+Última coleta: 2026-12-15T15:03:09.934633+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          959
-  🇨🇳 China          943
-  🇹🇼 Taiwan         297
+  🇨🇳 China          944
+  🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  801
 
 ## O que já está no feed (não repita)
 
+  - [korea] Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026
   - [japan] Retail price of eggs hits record high as year-end demand overlaps with supply shortage
   - [japan] BOJ Looks Unlikely to Intervene to Support Yen — Market Talk
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
+  - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
   - [korea] Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS
   - [china] China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Nidec Founder Nagamori, 2 Other Ex-Board Members Sued by Activist Fund for 441.6 Billion Yen
   - [japan] Singapore's Bridge Data Centres enters Japan amid US chip curbs
   - [korea] LG Innotek to invest W3tr in chip substrates in AI push
-  - [china] Nvidia Halts China Chip Shipments: The Revenue Risk Beyond Export Controls
-  - [china] When the "AI central bank" starts to "cut reserve requirements and interest rates"
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T14:52:53+00:00",
+      "published_utc": "2026-12-15T15:03:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

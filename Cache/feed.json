@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T14:52:53.359519+00:00",
- "collected_at_utc": "2026-12-15T14:52:53.359519+00:00",
+ "generated_at_utc": "2026-12-15T15:03:09.934633+00:00",
+ "collected_at_utc": "2026-12-15T15:03:09.934633+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 959,
-  "china": 943,
-  "taiwan": 297,
+  "china": 944,
+  "taiwan": 296,
   "korea": 801
  },
- "elapsed_s": 29.8,
+ "elapsed_s": 53.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T12:45:53+00:00"
+   "newest": "2026-12-15T13:51:38+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T14:50:01+00:00"
+   "newest": "2026-12-15T14:56:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T13:50:00+00:00"
+   "newest": "2026-12-15T10:15:12+00:00"
   },
   {
    "source_id": "ked_global",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T02:37:29+00:00"
+   "newest": "2026-12-15T05:08:47+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 27,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T14:51:36+00:00"
+   "newest": "2026-12-15T15:02:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-15T14:45:46+00:00"
+   "newest": "2026-12-15T14:57:19+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T08:00:01+00:00"
+   "newest": "2026-12-15T07:04:12+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CoinMarketCal",
+   "title_en": "Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026",
+   "url": "https://www.tradingview.com/news/coinmarketcal:361f68cf5094b:0-memecoin-bithumb-opens-meme-spot-trading-against-korean-won-15-dec-2026/",
+   "published_utc": "2026-12-15T15:00:17+00:00",
+   "title_original": "Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b28416126c9078fd"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -396,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e3ad327b5c8236be"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "US Trade Chief Greer Says China Trade Truce Headed for Extension",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
+   "published_utc": "2026-12-15T13:51:38+00:00",
+   "title_original": "US Trade Chief Greer Says China Trade Truce Headed for Extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e429f8bd027c9398"
   },
   {
    "source_id": "gn_kr_ked",
@@ -1810,24 +1844,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6e5251925ab4efa0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215000032_20261215000041:0-bok-gov-policy-action-to-continue-until-inflation-converges-toward-target/",
-   "published_utc": "2026-12-15T05:22:00+00:00",
-   "title_original": "BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8cae858ecc7a6820"
   },
   {
    "source_id": "investing_live",
@@ -4066,24 +4082,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -4098,6 +4096,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51949,23 +51965,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6dde0d5e0a9b0b8d"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "SinoPac predicts that the central bank will rise by half a yard each by the end of this year and the beginning of next year. Citing \"Mr. Market\" to view the stock market | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CekFGdTVvcFdfMTczRVVsU3pXWl81V0JTeWxEd3dSRkJWLXhmQ3VtNENJeXVqLW93MUJLVTRPZnFCdy1SNS1XSnVTcVJEUUVndTBBaURGYjhiZE16LWc?oc=5",
-   "published_utc": "2026-11-23T08:38:00+00:00",
-   "title_original": "永豐金估央行今年底明年初各升半碼引用「市場先生」看股市| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2b0dd4f294db97d3"
   },
   {
    "source_id": "manual_ia",
