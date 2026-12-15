@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T06:42:45.377825+00:00
+Última coleta: 2026-12-15T06:52:44.468376+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          947
-  🇨🇳 China          940
-  🇹🇼 Taiwan         299
+  🇯🇵 Japão          949
+  🇨🇳 China          939
+  🇹🇼 Taiwan         298
   🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [japan] ``No breaking news'' after historic vote for the first time in 47 years, consumption tax cut ``reversal'' reve
   - [japan] Real estate brokerage company asks new graduates to discuss cancellation of contract, citing ``stagnation in m
   - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
+  - [japan] [Topical topic on Yahoo!com] "Compared to other countries, wages in Japan cannot keep up with price increases"
   - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
   - [korea] Inflationary pressure to persist in 2027, but at a slower pace: BOK
@@ -35,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 B
   - [china] Nvidia Halts China Shipments of U.S.-Compliant AI Chips, Sources Say
   - [japan] December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of this meeting [Sumitomo Mitsu
+  - [japan] December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of the meeting [Sumitomo Mitsui
   - [korea] SK hynix eyes Japan expansion as AI memory race intensifies
   - [china] Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters
   - [korea] BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Edges Higher Against Dollar as Intervention Risks Loom — Market Talk
   - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] The 14-day reverse repurchase is restarted, and the first price of New Year’s funds, DR001 has dropped below 1
-  - [japan] The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, inclu
-  - [japan] Intel works with Japan's Toray to solve chip-packaging bottleneck
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T06:42:45+00:00",
+      "published_utc": "2026-12-15T06:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
