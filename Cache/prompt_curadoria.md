@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T02:52:42.122409+00:00
+Última coleta: 2026-12-15T03:02:48.356973+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          945
-  🇨🇳 China          931
+  🇨🇳 China          934
   🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  825
+  🇰🇷 Coreia do Sul  822
 
 ## O que já está no feed (não repita)
 
+  - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
   - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
-  - [china] China's new home prices fall again in November despite big-city gains
+  - [china] China’s new home prices fall again in November despite big-city gains
   - [taiwan] TSMC's $265bn bet on America
   - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
   - [china] China's Residential Property Market Remains Under Pressure — Update
@@ -33,10 +34,13 @@ Total: 3000 manchetes
   - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
   - [china] China Nov Industrial Output +0.31% On Month
+  - [china] 2026年1—11月份社会消费品零售总额增长1.0%
+  - [china] 2026年11月份规模以上工业增加值增长4.6%
+  - [china] 2026年1—11月份全国房地产市场基本情况
   - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
-  - [china] China’s new home prices fall again in November
   - [japan] FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
+  - [china] China's new home prices fall again in November
   - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
   - [china] On December 15, the central bank launched a 181.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan large manufacturers' confidence rises for seventh quarter
   - [korea] Lee Yeon-bok, Michelin-Starred Chefs Join Culinary Class Wars 3 Restaurant Battle
   - [japan] Japan finance minister says new bond issuance can be kept under control
-  - [japan] Interest Rate (December 14 2026)
-  - [korea] Recreational Sports Funding Rises 83.8%... KSOC Approves 452.8 Billion Won Budget for Next Year
-  - [korea] Samsung E&A Co Wins 2.57 Trillion Won Construction Contract From Samsung Electronics For Pyeongtaek Chip Plant
-  - [korea] Import prices fall sharply in Nov. on lower oil prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T02:52:42+00:00",
+      "published_utc": "2026-12-15T03:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
