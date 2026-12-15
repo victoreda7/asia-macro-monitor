@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T01:12:43.759654+00:00
+Última coleta: 2026-12-15T01:22:43.391992+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          943
-  🇨🇳 China          915
+  🇨🇳 China          916
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  841
+  🇰🇷 Coreia do Sul  840
 
 ## O que já está no feed (não repita)
 
   - [japan] Bank of Japan Tankan, large company manufacturing DI improves for 7 consecutive quarters (Hiroyuki Kubota) - E
+  - [china] A-share pre-market report | U.S. stocks fell more than 1%, the central bank's 900 billion reverse repurchase c
   - [korea] South Korea's SK Hynix To Build First-Ever Japan Chip Fab, Nikkei Reports
   - [japan] Japan Christmas spending rises 9.9% amid inflation pressures
   - [japan] Japan large manufacturers' confidence rises for seventh quarter
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] 500 billion yuan + 400 billion yuan! The central bank announced that it will launch reverse repurchase operati
   - [korea] REG - Leverage Shares PLC Leverage - 3x HNX3 $ Leverage - 3x HNX3 £ - Notice of Adjourned Meeting - 3x SK Hyni
   - [china] Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally
-  - [korea] Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T01:12:44+00:00",
+      "published_utc": "2026-12-15T01:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
