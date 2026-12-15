@@ -7,23 +7,28 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T10:22:48.537057+00:00
+Última coleta: 2026-12-15T10:32:47.234861+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          953
+  🇯🇵 Japão          954
   🇨🇳 China          942
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  808
+  🇰🇷 Coreia do Sul  807
 
 ## O que já está no feed (não repita)
 
+  - [china] China Properties Investment Enters Framework Agreement With Suzhou Sanji Foundry Equipment
+  - [japan] Citi sees further yen strength against the Australian dollar By Investing.com
   - [china] Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment
+  - [japan] Citi sees further yen strength against the Australian dollar
   - [japan] National Governors Association: Many say the financial burden on local governments of support funds is ``unavo
   - [japan] Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill
   - [china] Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan
+  - [japan] [What will happen to the budget in 2027? ] Are interest rate hikes and active fiscal policy a contradiction? /
   - [japan] Japan to help firms cope with consumption tax cut
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
   - [china] Chinese executive accused in Nvidia chip smuggling case resigns
+  - [korea] The base interest rate was raised due to the semiconductor boom... ‘Speed ​​control theory’ at the Monetary Po
   - [japan] Yomiuri: Nidec Founder Nagamori, 2 Other Ex-Board Members Sued by Activist Fund for 441.6 Billion Yen
   - [japan] Singapore's Bridge Data Centres enters Japan amid US chip curbs
   - [korea] LG Innotek to invest W3tr in chip substrates in AI push
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung restricts smart glasses at chip facilities days after launching its own
   - [korea] Kospi Falls on Heavy Foreign Selling; Bank, Chip Stocks Retreat
   - [japan] JGB yields bounce from 7-month lows, curve flattens ahead of BOJ meeting
-  - [japan] ``No breaking news'' after historic vote for the first time in 47 years, consumption tax cut ``reversal'' reve
-  - [japan] Real estate brokerage company asks new graduates to discuss cancellation of contract, citing ``stagnation in m
-  - [japan] [Topical topic on Yahoo!com] "Compared to other countries, wages in Japan cannot keep up with price increases"
-  - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
-  - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T10:22:48+00:00",
+      "published_utc": "2026-12-15T10:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
