@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T16:52:42.723798+00:00
+Última coleta: 2026-12-15T17:02:51.512162+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          958
-  🇨🇳 China          946
+  🇯🇵 Japão          959
+  🇨🇳 China          947
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  800
+  🇰🇷 Coreia do Sul  798
 
 ## O que já está no feed (não repita)
 
+  - [japan] Fed tightening dims outlook for another US-Japan yen intervention
+  - [japan] Japan bond yields fall as foreign investors reassess fiscal risks
   - [china] Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips
+  - [china] Trump-Xi bonhomie conceals deep US-China tensions
   - [china] PRES TRUMP Q&A/G20: AT DINNER WITH CHINA'S XI, TO DISCUSS SEVERAL IMPORTANT ISSUES, LIKE TRADE; G20 PLENARY SE
   - [china] Xin Yuan Enterprises Says Ocean Vivo Buys 21.94% Stake In Co
   - [china] EH: Revenue contracted sharply amid regulatory delays; a CNY 1.17 billion injection backs commercialization an
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] National Governors Association: Many say the financial burden on local governments of support funds is ``unavo
   - [japan] Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill
   - [china] Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan
-  - [japan] [What will happen to the budget in 2027? ] Are interest rate hikes and active fiscal policy a contradiction? /
-  - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary obtaining Shares
-  - [china] Chinese executive accused in Nvidia chip smuggling case resigns
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T16:52:42+00:00",
+      "published_utc": "2026-12-15T17:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
