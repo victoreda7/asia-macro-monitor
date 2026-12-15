@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T03:22:42.695292+00:00",
- "collected_at_utc": "2026-12-15T03:22:42.695292+00:00",
+ "generated_at_utc": "2026-12-15T03:32:41.443748+00:00",
+ "collected_at_utc": "2026-12-15T03:32:41.443748+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 946,
-  "china": 935,
+  "japan": 947,
+  "china": 936,
   "taiwan": 300,
-  "korea": 819
+  "korea": 817
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:00:10+00:00"
+   "newest": "2026-12-14T06:28:40+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 35,
+   "count": 38,
    "error": "",
-   "newest": "2026-12-15T09:06:02+08:00"
+   "newest": "2026-12-15T10:33:09+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T03:15:02+00:00"
+   "newest": "2026-12-15T03:27:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T02:32:25+00:00"
+   "newest": "2026-12-15T03:25:32+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T12:10:42+09:00"
+   "newest": "2026-12-15T12:28:44+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T12:17:02+09:00"
+   "newest": "2026-12-15T12:17:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:13:45+00:00"
+   "newest": "2026-12-15T02:31:28+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T03:21:23+00:00"
+   "newest": "2026-12-15T03:31:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T02:50:53+00:00"
+   "newest": "2026-12-15T03:20:47+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T02:42:39+00:00"
+   "newest": "2026-12-15T03:01:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,17 +339,51 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:58:45+00:00"
+   "newest": "2026-12-14T09:04:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "China Industrial Output Climbs 4.6% On Year In November",
+   "url": "https://www.tradingview.com/news/dpa_afx:8d58a71dcbd26:0-china-industrial-output-climbs-4-6-on-year-in-november/",
+   "published_utc": "2026-12-15T03:23:46+00:00",
+   "title_original": "China Industrial Output Climbs 4.6% On Year In November",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6c2ae2a13220eaff"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214009170:0-japan-s-food-tax-cut-puts-fiscal-discipline-jgb-outlook-in-focus/",
+   "published_utc": "2026-12-15T03:22:00+00:00",
+   "title_original": "Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4c1b562b3d58d461"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91727",
-   "published_utc": "2026-12-15T03:17:02+00:00",
+   "published_utc": "2026-12-15T03:17:00+00:00",
    "title_original": "円相場 一時1ドル＝162円に迫る 米の追加利上げ観測で",
    "region": "japan",
    "topics": [
@@ -1605,8 +1639,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1620,7 +1654,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1899,8 +1933,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1914,7 +1948,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -2250,8 +2284,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -2265,11 +2299,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -2282,7 +2316,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5557,8 +5591,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5572,7 +5606,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -45832,6 +45866,23 @@
    "id": "5b0645ea51a03c55"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to draft 2nd supplementary budget for urgent needs",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02OUtDNjBXbVJETHJUaVNLU3RjMldJQ1VHMW5ORjF6LS10Sm8tRWdMZXBVTDlWRGJoNlY1U0VPa0k5cjZKU3RpaVZYUTVnZ2VZcGNIVjhORXJURlo3UzJaQUhITQ?oc=5",
+   "published_utc": "2026-11-25T08:00:00+00:00",
+   "title_original": "Japan to draft 2nd supplementary budget for urgent needs",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "221aa33c7968f5e0"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Dismisses US Tariff Prospect as ‘Political Maneuvering’",
@@ -47399,23 +47450,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9a143e615969f0e7"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to draft 2nd supplementary budget for urgent needs",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02OUtDNjBXbVJETHJUaVNLU3RjMldJQ1VHMW5ORjF6LS10Sm8tRWdMZXBVTDlWRGJoNlY1U0VPa0k5cjZKU3RpaVZYUTVnZ2VZcGNIVjhORXJURlo3UzJaQUhITQ?oc=5",
-   "published_utc": "2026-11-24T19:03:00+00:00",
-   "title_original": "Japan to draft 2nd supplementary budget for urgent needs",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "221aa33c7968f5e0"
   },
   {
    "source_id": "tradingview_live",
@@ -51905,43 +51939,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8433c1b394fff951"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "세계일보",
-   "title_en": "Inflation and growth rate upward adjustment... Will the Bank of Korea raise the base interest rate to 3.25%?",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zdV9FTUpHNzA1dDhfQ2ZXNnJrWW5SY3dhV1I1QUtPdkJMX3VSLWJjdjFCYkVjb1lvRWgtOUFkWm9QaUNNZ3NYZ3dwTnVzcjlQRWIwNC02UTHSAVRBVV95cUxPcXRqajZtdlJpanBRY3V3M1ZDTmlfQjV2M1h3UW5TeGtFeVU4LVEwUFppVkFKMXFNand3YVB0WEM3ZDdzRVRlSDVxV1lOZ0ZNUDFCcGM?oc=5",
-   "published_utc": "2026-11-22T06:27:37+00:00",
-   "title_original": "물가 상승·성장률 상향 조정… 한은, 기준금리 3.25%로 올리나",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0e60213e5c62dff3"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "BOK likely to hike interest rate on resilient growth, inflation",
-   "url": "https://www.koreaherald.com/article/10945119",
-   "published_utc": "2026-11-22T05:46:28+00:00",
-   "title_original": "BOK likely to hike interest rate on resilient growth, inflation",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bb707f4b5d1377b4"
   },
   {
    "source_id": "manual_ia",
