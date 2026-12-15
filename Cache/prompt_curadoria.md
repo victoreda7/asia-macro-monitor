@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T05:12:48.172839+00:00
+Última coleta: 2026-12-15T05:22:40.748220+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          947
-  🇨🇳 China          939
+  🇯🇵 Japão          946
+  🇨🇳 China          938
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  813
+  🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK Gov: Core Inflation Accelerating on Pass-Through of Cost Pressures
+  - [china] Nvidia Halts China Shipments Of AI Chips That Comply With Us Export Rules- Reuters
+  - [korea] BOK Gov: Inflation Expected to Remain Above Target as Demand-Side Pressures Intensify
+  - [korea] Bank of Korea Gov: Inflation Target to Continue to Remain at 2%
+  - [china] Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say
   - [china] The United States expands export controls to include quantum computing and other technologies, and China threa
   - [china] China Retail Sales Growth Edges Up but Misses Forecasts
   - [korea] BOK sees inflation staying above target for considerable period
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China's Residential Property Market Remains Under Pressure — Update
   - [china] China Economic Momentum Stays Soft, But Not Enough to Spur Stimulus — Market Talk
   - [china] CHINA YTD INDUSTRIAL OUTPUT +5.2% Y/Y VS JAN-OCT +5.3% Y/Y
-  - [china] CHINA YTD RETAIL SALES +1.0% Y/Y VS JAN-OCT +1.0% Y/Y
-  - [china] Chinese industrial production grows less than expected in Nov, retail sales lag
-  - [china] China’s factory output slows in November, retail sales pick up slightly
-  - [japan] Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk
-  - [korea] South Korean won slips, while Thai baht edges higher
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T05:12:48+00:00",
+      "published_utc": "2026-12-15T05:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
