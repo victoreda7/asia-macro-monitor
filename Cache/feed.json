@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-15T00:42:40.653480+00:00",
- "collected_at_utc": "2026-12-15T00:42:40.653480+00:00",
+ "generated_at_utc": "2026-12-15T00:52:40.842001+00:00",
+ "collected_at_utc": "2026-12-15T00:52:40.842001+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 939,
-  "china": 916,
+  "japan": 940,
+  "china": 915,
   "taiwan": 301,
   "korea": 844
  },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T00:30:55+00:00"
+   "newest": "2026-12-15T00:42:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T13:06:00+00:00"
+   "newest": "2026-12-14T11:48:59+00:00"
   },
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T00:41:21+00:00"
+   "newest": "2026-12-15T00:51:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T00:29:04+00:00"
+   "newest": "2026-12-15T00:38:56+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:58:45+00:00"
+   "newest": "2026-12-14T06:57:49+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "Japan large manufacturers' confidence rises for seventh quarter",
+   "url": "https://www.tradingview.com/news/moodys:8e56b15038a2a:0-japan-large-manufacturers-confidence-rises-for-seventh-quarter/",
+   "published_utc": "2026-12-15T00:44:11+00:00",
+   "title_original": "Japan large manufacturers' confidence rises for seventh quarter",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b87b36595e3ccf8a"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Lee Yeon-bok, Michelin-Starred Chefs Join Culinary Class Wars 3 Restaurant Battle",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5VTVYYjFBaDdhYVNCTmVDWWNISE5NM3V6NnJ1Mk1UamI5ZC1POWxQZWR1Z2RONlgzNTl1MXdOWm5zczRhUlMtc2pJbTJnSnZRXzdyUjZR?oc=5",
+   "published_utc": "2026-12-15T00:38:56+00:00",
+   "title_original": "Lee Yeon-bok, Michelin-Starred Chefs Join Culinary Class Wars 3 Restaurant Battle",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "05e83678de0b4541"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -605,6 +639,24 @@
    "id": "34db09f08cb2c590"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary capital is essential for returning to normal monetary policy.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGROZjZXOG1kaWhNLXBKU0NmbEFVeWV3aWFJV0xGa2tYV2VPY0pPTktxSnFacmtXeDlkemhVbnI0Z3hOdW1tZ3NsTE1XZjkyT01kRjFEQy1xQkN2QUJoUEhJSUVqcF9vNXM1aFdfM1Z1NFRaSGJBeldqVjVBdWluUXJzdUthRE4z?oc=5",
+   "published_utc": "2026-12-14T22:14:43+00:00",
+   "title_original": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "84fc5f74a5c3633b"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "South Korea's SK Hynix to build first-ever Japan chip fab",
@@ -654,24 +706,6 @@
    "live_wire": false,
    "manual": false,
    "id": "22d4079744922e2b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary capital is essential for returning to normal monetary policy.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3RudTg1bjFORGlOdnVGQlNKV0NqVERIR3pkTmcxMloydE4yNVpUWGZqeDFfdTdhdi1INzUwMVVJa2R5dkRMUVlPR1FnSDBhMUxRSjBMM1llQlR1blVTWkJKSjI1R1BqRTgtZHgwekszNVVoU3I0RFZ5dlNodC04YmVvQ3JMR3huYkpCTUJ3?oc=5",
-   "published_utc": "2026-12-14T21:14:18+00:00",
-   "title_original": "日銀は「利上げも利下げもできる」中央銀行になれるか、普通の金融政策への復帰に欠かせない“信認資本”への投資",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d684f19bf681208b"
   },
   {
    "source_id": "toyo_keizai",
@@ -900,7 +934,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
    "published_utc": "2026-12-14T16:31:07+00:00",
@@ -1492,7 +1526,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Lifts Sanctions on German Company in ASML Supply Chain",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
    "published_utc": "2026-12-14T10:22:18+00:00",
@@ -1894,7 +1928,7 @@
    "source_name": "NHK 経済",
    "title_en": "Bank of Japan Tankan Manufacturing of large companies improved for 7th consecutive quarter",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
-   "published_utc": "2026-12-14T08:48:29+00:00",
+   "published_utc": "2026-12-14T08:48:00+00:00",
    "title_original": "日銀短観 大企業の製造業は7期連続の改善",
    "region": "japan",
    "topics": [
@@ -6482,24 +6516,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "https://m.capwhale.com/",
-   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjNmbHdFS2liVGk4bTlMNmFjS3UyUmZLdTA2cWc2NzNWa2VVZGV3RHpwclBMakJNNUxLZ0dzSExJWnhoQU1QSEdJYWtTSTNab1pQN09hVW8wa2ctWnlNcmVCbWIxeURVUGdSV0kzYUNvVzVYNHphZmkzSHJnR0lEUmdOZFY3SkZYWXE0SHJMWlZWZw?oc=5",
-   "published_utc": "2026-12-11T01:35:27+00:00",
-   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "45fec0faec5f7ecd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "www.caiwennews.com",
    "title_en": "Central Bank: Launches 256 billion yuan overnight reverse repurchase operation",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTmNpRHpzV0NNM0ZGbWQtNTJxMktKdU1oVVl6SXpYenhrYWVNd1dQNTl4d25uc2hXdXFRMHZud3lqdUZXR1l2a3drUzZ3a3ZCQWV2RzIzd3cyR0cz?oc=5",
@@ -6515,6 +6531,24 @@
    "live_wire": false,
    "manual": false,
    "id": "83566cdc9e797a07"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 256 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nNWlORTE2cEhySDJndU9Zb21fNjJQSGJqakZPaUVIWnlQekhJSlFUVjdjRDhhNDUyRTlNdmhFb2VMZ3AzMnh1OGNpN29BRHNfeEJWclpqN29nXzBHRXBFTzlR?oc=5",
+   "published_utc": "2026-12-11T01:24:47+00:00",
+   "title_original": "央行今日开展2560亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae32a4ce682d0355"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -33427,6 +33461,23 @@
    "id": "822f1e130b33db71"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Financial conditions in Japan remain accommodative: BOJ chief Ueda",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcHd5azRmRlBjMloyUFUyT0hhVHNKZWZ4c21qUElJMEEwSDFJaGpKSGh4aWp1bUJyOGRnQmZqVE9uaG1ySFM1X3ktUnF6SGRpVmhTYjQ5VTRfZw?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "BREAKING NEWS: Financial conditions in Japan remain accommodative: BOJ chief Ueda",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "abc5799047917a7b"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
@@ -35019,23 +35070,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e752793b4760b8d9"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Financial conditions in Japan remain accommodative: BOJ chief Ueda",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcHd5azRmRlBjMloyUFUyT0hhVHNKZWZ4c21qUElJMEEwSDFJaGpKSGh4aWp1bUJyOGRnQmZqVE9uaG1ySFM1X3ktUnF6SGRpVmhTYjQ5VTRfZw?oc=5",
-   "published_utc": "2026-11-30T01:16:00+00:00",
-   "title_original": "BREAKING NEWS: Financial conditions in Japan remain accommodative: BOJ chief Ueda",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "abc5799047917a7b"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -51916,43 +51950,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ed30924bd8578f8e"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스웍스",
-   "title_en": "Exports reach $1 trillion and growth forecast is ‘worsening’… Additional interest rate hike by the Bank of Korea is certain",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NS1pjNXZucHdxWE1wMnlJcnVjbVBpWnlIeGFCMXhuSjhwRE9jeExBY2JndXMxOGtweFRjMmgzRUtoOWN3YjZRZVpva0dYLWJPUjhrZkxDa19pZ2tod2M3aWFHSExRbzNyUVl5cl9MUdIBc0FVX3lxTE5MNldnWVNNQVpVMjNTajN2QXVZSWJxT3otMUxwUlVLWUtFaEcxZjVWV3EySGJSMm9BbjBZNEJQRllXOFplZW5Xb3NDcWMwcDBNeTgxNHNJcHRCd3NFaGdUbm1La3RrcDF4cGhzbmFfNDZzb00?oc=5",
-   "published_utc": "2026-11-20T23:00:00+00:00",
-   "title_original": "수출 1조달러에 성장률 전망 '쑥'…한은 기준금리 추가 인상 확실시",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity",
-    "trade",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7307e7a4f1c2ccbd"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Tongda International Group Operating Subsidiaries Provides E-Commerce Services in China",
-   "url": "https://www.tradingview.com/news/DJN_DN20261120008853_20261120008911:0-tongda-international-group-operating-subsidiaries-provides-e-commerce-services-in-china/",
-   "published_utc": "2026-11-20T22:15:00+00:00",
-   "title_original": "Tongda International Group Operating Subsidiaries Provides E-Commerce Services in China",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2882917b5e3206c8"
   },
   {
    "source_id": "manual_ia",
