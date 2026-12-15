@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T16:42:42.435532+00:00
+Última coleta: 2026-12-15T16:52:42.723798+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          958
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips
   - [china] PRES TRUMP Q&A/G20: AT DINNER WITH CHINA'S XI, TO DISCUSS SEVERAL IMPORTANT ISSUES, LIKE TRADE; G20 PLENARY SE
   - [china] Xin Yuan Enterprises Says Ocean Vivo Buys 21.94% Stake In Co
   - [china] EH: Revenue contracted sharply amid regulatory delays; a CNY 1.17 billion injection backs commercialization an
@@ -39,7 +40,6 @@ Total: 3000 manchetes
   - [japan] The yen: if not now, when?
   - [korea] LG Innotek to invest record $2.2 bn to ramp up chip substrate output
   - [taiwan] Taiwan reports imported chikungunya case from Philippines
-  - [china] Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips
   - [china] EHang raises RMB1.17 billion for its China operating subsidiary
   - [china] Lutnick blames Biden as US senators scrutinize his China chip record
   - [korea] DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T16:42:42+00:00",
+      "published_utc": "2026-12-15T16:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
