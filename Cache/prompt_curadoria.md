@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T03:02:48.356973+00:00
+Última coleta: 2026-12-15T03:12:43.503467+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          945
   🇨🇳 China          934
-  🇹🇼 Taiwan         299
-  🇰🇷 Coreia do Sul  822
+  🇹🇼 Taiwan         300
+  🇰🇷 Coreia do Sul  821
 
 ## O que já está no feed (não repita)
 
   - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
+  - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
   - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
   - [china] China’s new home prices fall again in November despite big-city gains
+  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [taiwan] TSMC's $265bn bet on America
   - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
   - [china] China's Residential Property Market Remains Under Pressure — Update
@@ -31,12 +33,11 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Likely to Set Policy Rate Flexibly — Market Talk
   - [korea] South Korean won slips, while Thai baht edges higher
   - [china] China's Residential Property Market Remains Under Pressure
-  - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] China Nov Industrial Output +4.6% On Year; Market Expected +5.0%
   - [china] China Nov Industrial Output +0.31% On Month
-  - [china] 2026年1—11月份社会消费品零售总额增长1.0%
-  - [china] 2026年11月份规模以上工业增加值增长4.6%
-  - [china] 2026年1—11月份全国房地产市场基本情况
+  - [china] The added value of industries above designated size increased by 4.6% in November 2026
+  - [china] Total retail sales of consumer goods increased by 1.0% from January to November 2026
+  - [china] Basic situation of the national real estate market from January to November 2026
   - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
   - [japan] FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
@@ -48,6 +49,7 @@ Total: 3000 manchetes
   - [china] Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
   - [china] Central Bank: On December 15, it launched an overnight reverse repurchase operation of 181.5 billion yuan_Stoc
+  - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation in the open market on De
   - [china] The central bank launches 181.5 billion yuan overnight reverse repurchase operation
   - [korea] “Will Homes Worth Over 2.5 Billion Won Feel Even More Pain?” Experts Say “Not So Sure” as Regulators Tighten T
   - [japan] Bank of Japan Tankan, large company manufacturing DI improves for 7 consecutive quarters (Hiroyuki Kubota) - E
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's SK Hynix To Build First-Ever Japan Chip Fab, Nikkei Reports
   - [japan] Japan Christmas spending rises 9.9% amid inflation pressures
   - [japan] Japan large manufacturers' confidence rises for seventh quarter
-  - [korea] Lee Yeon-bok, Michelin-Starred Chefs Join Culinary Class Wars 3 Restaurant Battle
-  - [japan] Japan finance minister says new bond issuance can be kept under control
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T03:02:48+00:00",
+      "published_utc": "2026-12-15T03:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
