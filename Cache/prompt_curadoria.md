@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T04:12:42.688754+00:00
+Última coleta: 2026-12-15T04:26:49.256677+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          949
-  🇨🇳 China          935
+  🇨🇳 China          936
   🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  815
+  🇰🇷 Coreia do Sul  814
 
 ## O que já está no feed (não repita)
 
   - [japan] Intel works with Japan's Toray to solve chip-packaging bottleneck
+  - [china] China's Economy Sputters Further, Leaving Exports as the Only Plus — WSJ
   - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
   - [taiwan] Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk
   - [china] China's economy falters as consumption and investment weaken
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
   - [china] China's new home prices fall again in November
   - [china] On December 15, the central bank launched a 181.5 billion yuan overnight reverse repurchase operation.
-  - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T04:12:42+00:00",
+      "published_utc": "2026-12-15T04:26:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
