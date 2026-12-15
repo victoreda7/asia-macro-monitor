@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T21:32:41.431923+00:00
+Última coleta: 2026-12-15T21:42:43.826101+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          962
-  🇨🇳 China          950
+  🇨🇳 China          947
   🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
   - [china] US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner
   - [china] Brazil's Suzano open to more debt issuance in China, seeks longer-term financing
   - [korea] BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call
+  - [korea] “60 Billion Won Lent, Yet the Principal May Not Be Recovered”... No Exit in Sight for Regional Real Estate
   - [china] G20 closes, followed by Chairman's meeting and US-China summit meeting
   - [japan] Will the "bad price rise" caused by the supply shock be resolved after the spring of 2027 after the last-minut
   - [japan] Unprecedented political intervention in Suruga Bank's fraudulent loan issue, behind-the-scenes details behind 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] GI Innovation Unveils GI-730, a PD-L1/VEGF/EGFR Trispecific Fusion Antibody Targeting a USD 35.7 Billion (KRW 
   - [taiwan] Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%
   - [japan] The yen: if not now, when?
-  - [korea] LG Innotek to invest record $2.2 bn to ramp up chip substrate output
-  - [taiwan] Taiwan reports imported chikungunya case from Philippines
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T21:32:41+00:00",
+      "published_utc": "2026-12-15T21:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
