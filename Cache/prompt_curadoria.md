@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T04:26:49.256677+00:00
+Última coleta: 2026-12-15T04:32:47.412652+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          949
@@ -17,10 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, inclu
   - [japan] Intel works with Japan's Toray to solve chip-packaging bottleneck
   - [china] China's Economy Sputters Further, Leaving Exports as the Only Plus — WSJ
   - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
   - [taiwan] Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk
+  - [china] China’s home prices slide again despite big-city gains
   - [china] China's economy falters as consumption and investment weaken
   - [china] China's yuan slips to two-month low, breaches key threshold
   - [japan] Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus
@@ -34,7 +36,7 @@ Total: 3000 manchetes
   - [taiwan] G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
   - [japan] Japan to delay Aegis destroyer upgrades amid budget pressure- Reuters
   - [china] China's new home prices fall again in November despite big-city gains
-  - [china] China's home prices slide again despite big-city gains
+  - [korea] Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD
   - [taiwan] TSMC's $265bn bet on America
   - [korea] ENCLU Wins $5 Million Export Tower at South Korea's 63rd Trade Day
   - [china] China's Residential Property Market Remains Under Pressure — Update
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures
   - [china] China’s Home Price Slump Persists Despite Support Pledge
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
-  - [china] China's new home prices fall again in November
-  - [china] On December 15, the central bank launched a 181.5 billion yuan overnight reverse repurchase operation.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T04:26:49+00:00",
+      "published_utc": "2026-12-15T04:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
