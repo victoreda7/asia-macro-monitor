@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-15T14:42:55.515389+00:00",
- "collected_at_utc": "2026-12-15T14:42:55.515389+00:00",
+ "generated_at_utc": "2026-12-15T14:52:53.359519+00:00",
+ "collected_at_utc": "2026-12-15T14:52:53.359519+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 959,
-  "china": 942,
+  "china": 943,
   "taiwan": 297,
-  "korea": 802
+  "korea": 801
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 29.8,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T14:31:02+00:00"
+   "newest": "2026-12-15T14:50:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T10:15:12+00:00"
+   "newest": "2026-12-15T13:50:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -163,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T11:34:38+00:00"
+   "newest": "2026-12-15T04:13:42+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -177,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-15T07:50:58+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-15T22:15:57+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-15T23:47:36+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T14:42:16+00:00"
+   "newest": "2026-12-15T14:51:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-15T13:14:55+00:00"
+   "newest": "2026-12-15T14:45:46+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:04:12+00:00"
+   "newest": "2026-12-15T08:00:01+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -342,11 +342,25 @@
    "newest": "2026-12-15T09:42:17+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Retail price of eggs hits record high as year-end demand overlaps with supply shortage",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de92164",
+   "published_utc": "2026-12-15T14:47:36+00:00",
+   "title_original": "卵の小売価格が過去最高に 供給不足に年末需要重なる",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7367678f33f3ce05"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -830,8 +844,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -844,7 +858,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -1955,8 +1969,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -1969,7 +1983,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "nikkei_asia",
@@ -2735,7 +2749,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Moves to Spur Consumption With Major Tax Overhaul Plan",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk12Uy1kSnB6Z3BPMm1PVnVMbDlKbDRJdnFUZlFrdUxKY21TVHgxV1FEWjM1cWtXNVFKQlNvQ0hLZnpPXzZ6RkFhUVNhcDFkbTJveDdqY0NDS2l0WVNXdGJJVFpZMkZneFIySHY3aXdXT1g0TzF4SkNZQzdibnZQeVRaNXRSbDJ2SEg0cnhrS1ZmcEpDMGVjLTRHOUFpRl91WkpGWkpMMlV0Z21FTVByWDdTTFE?oc=5",
    "published_utc": "2026-12-14T23:35:41+00:00",
@@ -3097,8 +3111,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -3112,7 +3126,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -3425,8 +3439,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -3440,7 +3454,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -3776,8 +3790,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -3791,11 +3805,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -3808,7 +3822,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4052,24 +4066,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -4084,6 +4080,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -15278,7 +15292,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
    "title_en": "The central bank launched a 242.5 billion yuan overnight reverse repurchase operation, with a net investment of 57 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3VkJHTHVNS0hLZk44V2M3alhKb3M0b25kVEV5dkVWRHNJUlFrODNmSHlGbWd1c0c1N3QxM1hiQWswY0pWWHViQ0YtRnAxWGNJd2Zn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mMnZoMlpocjJQTmNFWl9VU2lMZUVWNTl4OXFZNndKeWdoajdpb25peWd3bzJtel91QWZpZzdqbEJhS1pSM1d1UDRJQ3VZUQ?oc=5",
    "published_utc": "2026-12-09T01:21:22+00:00",
    "title_original": "央行开展2425亿元隔夜逆回购操作，净投放570亿元",
    "region": "china",
@@ -15290,7 +15304,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f9c40811899665"
+   "id": "3709e709093a6e36"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -17291,6 +17305,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f991bb91062fc278"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Commentary: Key Takeaways From China’s Politburo Meeting on the Economy",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEJhSm1QbDg2NVhQaThiVGxqWkVlWU5lMnlUSWpLSnBibHRoQzAyN0s5SDFwNjRTRXpCMExHQUxfX0I5SEpPWG1WdzIyUXJXbFk1bHM4eUdFaGpYeVZVekItUUJoT1FJdlFOOEl0dUJXaXgzd1E1bVJ6T2dSYmhBT0dXVUxqckloWXVyTjVOdGI5NVNpVTUxOEkxSmhNb1pIclFwNmtsbm5aSE5UeW1uR0RWd1VDbnk3Q0c0dkcwMzZhZw?oc=5",
+   "published_utc": "2026-12-08T06:15:00+00:00",
+   "title_original": "Commentary: Key Takeaways From China’s Politburo Meeting on the Economy",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eba668904212393c"
   },
   {
    "source_id": "nikkei_asia",
@@ -51935,40 +51966,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2b0dd4f294db97d3"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "반론보도닷컴",
-   "title_en": "How long will the interest rate rise... Asset markets 'stumble' due to additional hikes in Korea and the US?",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZHdHRHZ0MjlTUFVqb25aaVN4bG56bVhWNlA5djhEX2pJTUFFZmQtZzJFZkEwVWJvSTNaRjdwSGY0U2hEZkdTdUhnRXlILU5NTnpIS2REb1k3TGhsa0lEa3h4ZFQtZU10LUFhc9IBcEFVX3lxTE1sc3FJcVVGdzAyUkhsUUlMaTMyalNzME5CR21la0VNazdOM0ZuX1BMaVV2OGFvTzUyUzJ4ZTBuS1FLU3FMX3pSZ0dnUVVEa05uN2s4bXlyVW1iQ2wyaldkemNUN3Jwdlc1TG1acU9SWnk?oc=5",
-   "published_utc": "2026-11-23T08:25:00+00:00",
-   "title_original": "금리 상승 언제까지 가나...한·미 추가 인상 예고에 자산시장 '휘청'",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7ba5e17371f645b9"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar edges off 19-month high after stocks rout; yen softens",
-   "url": "https://www.investing.com/news/economy-news/dollar-edges-off-19month-high-after-market-rout-yen-softens-5044182",
-   "published_utc": "2026-11-23T08:24:30+00:00",
-   "title_original": "Dollar edges off 19-month high after stocks rout; yen softens",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9811ef85a9c1675d"
   },
   {
    "source_id": "manual_ia",

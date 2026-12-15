@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T14:42:55.515389+00:00
+Última coleta: 2026-12-15T14:52:53.359519+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          959
-  🇨🇳 China          942
+  🇨🇳 China          943
   🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  802
+  🇰🇷 Coreia do Sul  801
 
 ## O que já está no feed (não repita)
 
+  - [japan] Retail price of eggs hits record high as year-end demand overlaps with supply shortage
   - [japan] BOJ Looks Unlikely to Intervene to Support Yen — Market Talk
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] LG Innotek to invest W3tr in chip substrates in AI push
   - [china] Nvidia Halts China Chip Shipments: The Revenue Risk Beyond Export Controls
   - [china] When the "AI central bank" starts to "cut reserve requirements and interest rates"
-  - [korea] Kye-Ryong Construction Industrial Co Ltd To Acquire 24.7 Billion Won Worth Of Shares In Subsidiary Kr D&D Co
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T14:42:55+00:00",
+      "published_utc": "2026-12-15T14:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
