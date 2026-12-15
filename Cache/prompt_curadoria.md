@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T14:03:01.666850+00:00
+Última coleta: 2026-12-15T14:12:42.908984+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          958
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
   - [korea] Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS
   - [china] China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical
@@ -25,7 +26,6 @@ Total: 3000 manchetes
   - [china] Huaqin's Singapore Unit To Invest 543.7 Million Yuan For 35% Stake In DBG Technology Unit
   - [japan] Hokuriku Shinkansen extension, the government will adjust by including construction start adjustment costs in 
   - [korea] GI Innovation Unveils GI-730, a PD-L1/VEGF/EGFR Trispecific Fusion Antibody Targeting a USD 35.7 Billion (KRW 
-  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [taiwan] Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%
   - [japan] The yen: if not now, when?
   - [korea] LG Innotek to invest record $2.2 bn to ramp up chip substrate output
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T14:03:01+00:00",
+      "published_utc": "2026-12-15T14:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
