@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T22:52:43.769218+00:00
+Última coleta: 2026-12-15T23:02:42.729411+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          963
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
   - [china] [Updated from time to time] G20 concludes, followed by US-China summit meeting
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
   - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] AP Systems to acquire Samsung chip supplier Wooik with S.Korean buyout firm for $97 mn
   - [japan] Hokuriku Shinkansen extension, the government will adjust by including construction start adjustment costs in 
   - [korea] GI Innovation Unveils GI-730, a PD-L1/VEGF/EGFR Trispecific Fusion Antibody Targeting a USD 35.7 Billion (KRW 
-  - [taiwan] Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T22:52:44+00:00",
+      "published_utc": "2026-12-15T23:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
