@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T01:42:42.738015+00:00",
- "collected_at_utc": "2026-12-15T01:42:42.738015+00:00",
+ "generated_at_utc": "2026-12-15T01:52:43.752648+00:00",
+ "collected_at_utc": "2026-12-15T01:52:43.752648+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 942,
-  "china": 921,
+  "china": 924,
   "taiwan": 300,
-  "korea": 837
+  "korea": 834
  },
- "elapsed_s": 29.7,
+ "elapsed_s": 30.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T10:34:31+09:00"
+   "newest": "2026-12-15T10:34:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:26:33+00:00"
+   "newest": "2026-12-15T01:45:02+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T01:42:14+00:00"
+   "newest": "2026-12-15T01:49:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-15T01:04:07+00:00"
+   "newest": "2026-12-15T01:51:16+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T23:31:00+00:00"
+   "newest": "2026-12-15T01:48:21+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T05:58:45+00:00"
+   "newest": "2026-12-14T06:57:49+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China's Residential Property Market Remains Under Pressure",
+   "url": "https://www.tradingview.com/news/DJN_DN20261214008954:0-china-s-residential-property-market-remains-under-pressure/",
+   "published_utc": "2026-12-15T01:49:00+00:00",
+   "title_original": "China's Residential Property Market Remains Under Pressure",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "589048f83054e1dd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36kr.com",
+   "title_en": "The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Zd0hzR3BLMXUwamI3N2UtY0Z0YVpVVWlWakV3eDlUVDZKTE1kc0VqX2szMDRSS3hBYWR3dTVZeExhWWZCdE4yZ0loNjFjTjZObFpPWVpTcXBRMS02el9ZUA?oc=5",
+   "published_utc": "2026-12-15T01:45:02+00:00",
+   "title_original": "央行今日开展1815亿元隔夜逆回购操作-36氪",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "420e38968a9c2037"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's new home prices fall again in November",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4U054P:0-china-s-new-home-prices-fall-again-in-november/",
+   "published_utc": "2026-12-15T01:44:41+00:00",
+   "title_original": "China's new home prices fall again in November",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2f231361a566fe79"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -692,7 +744,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Unveils Major Tax Reform Plan in Move to Spur Consumption",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk12Uy1kSnB6Z3BPMm1PVnVMbDlKbDRJdnFUZlFrdUxKY21TVHgxV1FEWjM1cWtXNVFKQlNvQ0hLZnpPXzZ6RkFhUVNhcDFkbTJveDdqY0NDS2l0WVNXdGJJVFpZMkZneFIySHY3aXdXT1g0TzF4SkNZQzdibnZQeVRaNXRSbDJ2SEg0cnhrS1ZmcEpDMGVjLTRHOUFpRl91WkpGWkpMMlV0Z21FTVByWDdTTFE?oc=5",
    "published_utc": "2026-12-14T23:35:41+00:00",
@@ -1021,8 +1073,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1036,7 +1088,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -1297,8 +1349,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1312,7 +1364,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1648,8 +1700,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -1663,11 +1715,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "22d5849b76051755"
+   "id": "45bfaf3e98bdb5bc"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -1680,7 +1732,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2745,6 +2797,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5cf3f557ff717e29"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TEL sees strong semiconductor equipment demand through 2028",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazFNeS1iQ1pCbFJ0Nlppa2VRSjBuU2xvQnpMaUMxbm1yMENKSmlWbHMzcjJoZ3VwQUkzekFXQlpFWk1WWXRyXzNzNUdZckN6dFhhcDVUcTlMbjJKU2VGUWRlQnI5dFVMaURQU1NoZ0VsdWpkX1lzWlhxckJjczIxcWtreEVXUVRUS3ZnSE4zSlN4ZzZkV2YyaDJR?oc=5",
+   "published_utc": "2026-12-14T02:12:16+00:00",
+   "title_original": "TEL sees strong semiconductor equipment demand through 2028",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31fc7ebe137a161c"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4211,10 +4280,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "手机网易网",
+   "source_name": "网易新闻客户端",
    "title_en": "Central Bank: Strengthen financial support for the real economy! Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqTzZyZ3pta0R3NEZ1TVNrOExfYWtKZ0x1N0lOVVdVZExJWDhpTjBTWUhOUk1qaEs5Q25FOXlHZ1VDQV9mOHJuWndNVUxkMVhCb1hKdmprd3l5Nk5lRnJRNEhn?oc=5",
-   "published_utc": "2026-12-12T04:07:18+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0Y3eE1NNFZfTXdmZi1BOEViWUZ5ZnRHT2pyUGs3aUYzX3duUUlsY3pmYnVobUhpSTR2U1hyNjUyUUZma1hwcTlaSE5SdUtRb3VFZU42YUt2XzJFbS1ia1BlN1hWcEY1SVJRMmlsNlZnSm5uMi05QzJ3dm91dHU4X0dR?oc=5",
+   "published_utc": "2026-12-12T04:07:00+00:00",
    "title_original": "央行：加强对实体经济的金融支持！综合运用降准降息等多种货币政策工具，保持流动性充裕",
    "region": "china",
    "topics": [
@@ -4225,7 +4294,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "344f038fcc3d784c"
+   "id": "a58008e5b30b39e1"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4922,8 +4991,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -4937,7 +5006,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5f79934524d1e116"
+   "id": "ce28a3192afe003e"
   },
   {
    "source_id": "nikkei_asia",
@@ -51884,74 +51953,6 @@
    "live_wire": true,
    "manual": false,
    "id": "375daff656d1fe58"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SoftBank’s Son explored $1 trillion buyout of SK Hynix, the Information reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47201G:0-softbank-s-son-explored-1-trillion-buyout-of-sk-hynix-the-information-reports/",
-   "published_utc": "2026-11-21T05:48:25+00:00",
-   "title_original": "SoftBank’s Son explored $1 trillion buyout of SK Hynix, the Information reports",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f35071d5fb86f1fc"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "“Masayoshi Son Mulls Acquiring SK hynix for 1,346 Trillion Won...Asks Wall Street About Financing Plan”",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GbWpreG1jdlZicmJXYnl4clJSeTBCM1ppaE9IblowdUpraUZyX2VJRkl1WVRyZGNaQlZuZzNtbTFKU21vY3JNZ3VqQy05XzRzRHNN?oc=5",
-   "published_utc": "2026-11-21T05:23:59+00:00",
-   "title_original": "“Masayoshi Son Mulls Acquiring SK hynix for 1,346 Trillion Won...Asks Wall Street About Financing Plan”",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6874c3595378ddcc"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Retail investors snatch up odd lot shares amid TSMC's plunge",
-   "url": "https://focustaiwan.tw/business/202611210005",
-   "published_utc": "2026-11-21T04:57:50+00:00",
-   "title_original": "Retail investors snatch up odd lot shares amid TSMC's plunge",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "efa86d97654d9a71"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "파이낸셜뉴스",
-   "title_en": "Is the Bank of Korea inclined to raise interest rates? Next week's economic hot issues, including the stock market's collapse of the 5,000 mark",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VMDZ6RnhOUnFiNnhvdXdVZk9keWg1VmU2eDY2T0JXaV9KV3FVLUZ4cjJUUnNhLVhyY09wU29BczQtdVgtM25YY0l2ekhBOE16YkVTdDBtM0Y1Zw?oc=5",
-   "published_utc": "2026-11-21T04:15:09+00:00",
-   "title_original": "한은, 금리 인상으로 기울었나...'5천선 붕괴' 증시 향배 등 내주 경제 핫이슈",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8127875fa4f4bdd5"
   },
   {
    "source_id": "manual_ia",

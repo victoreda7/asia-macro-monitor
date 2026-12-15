@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T01:42:42.738015+00:00
+Última coleta: 2026-12-15T01:52:43.752648+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          942
-  🇨🇳 China          921
+  🇨🇳 China          924
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  837
+  🇰🇷 Coreia do Sul  834
 
 ## O que já está no feed (não repita)
 
+  - [china] China's Residential Property Market Remains Under Pressure
+  - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
+  - [china] China's new home prices fall again in November
   - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] How will the market move in 2027? Six experts make bold predictions for the Nikkei average stock price and exc
   - [korea] SK Hynix Plans To Build Its First Japan Chip Plant - Nikkei
   - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
-  - [japan] 66% of children's SNS use should be regulated based on age, NHK poll
-  - [japan] Consumption tax cut: Opportunity to switch to price tags: Office furniture majors take advantage of electronic
-  - [japan] Food consumption tax reduction: focus on smooth implementation and policy effects
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T01:42:43+00:00",
+      "published_utc": "2026-12-15T01:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
