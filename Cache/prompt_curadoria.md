@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T06:22:48.023567+00:00
+Última coleta: 2026-12-15T06:32:43.655242+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          944
-  🇨🇳 China          944
+  🇯🇵 Japão          945
+  🇨🇳 China          943
   🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  812
 
 ## O que já está no feed (não repita)
 
+  - [japan] Real estate brokerage company asks new graduates to discuss cancellation of contract, citing ``stagnation in m
   - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
   - [korea] Inflationary pressure to persist in 2027, but at a slower pace: BOK
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk
   - [korea] LS Automotive Technologies Wins $200 Million Export Tower After Three Years of Growth
   - [china] China's economy falters as consumption and investment weaken
-  - [china] China's yuan slips to two-month low, breaches key threshold
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T06:22:48+00:00",
+      "published_utc": "2026-12-15T06:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
