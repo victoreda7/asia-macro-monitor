@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T01:52:43.752648+00:00",
- "collected_at_utc": "2026-12-15T01:52:43.752648+00:00",
+ "generated_at_utc": "2026-12-15T02:02:42.771459+00:00",
+ "collected_at_utc": "2026-12-15T02:02:42.771459+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 942,
+  "japan": 945,
   "china": 924,
-  "taiwan": 300,
-  "korea": 834
+  "taiwan": 299,
+  "korea": 832
  },
- "elapsed_s": 30.3,
+ "elapsed_s": 31.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T21:00:07+00:00"
+   "newest": "2026-12-14T05:00:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T01:36:19+00:00"
+   "newest": "2026-12-15T01:54:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T01:09:36+00:00"
+   "newest": "2026-12-15T02:00:56+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T12:21:45+00:00"
+   "newest": "2026-12-15T01:47:46+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,9 +161,9 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": "",
-   "newest": "2026-12-14T01:30:00+00:00"
+   "newest": "2026-12-15T01:30:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T10:39:45+09:00"
+   "newest": "2026-12-15T10:55:52+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:08:33+00:00"
+   "newest": "2026-12-15T01:54:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual recovery despite the situation in the Middle East and natural disasters (Ishikawa TV)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uX2hiSFpCcXpkc09QNkNSVThVZVk2cmJFZWtEYmROMk1jcW1ObHRhMGZnSS1QQmN4UGF6TEtKeWdNZHpIZnBLclMxSEEySG1JZ193OVA2Z2NLTTFGei1nWVowLUhmR1U1aDZCVElSVDlSejlobE82ZzBJd3lsbDQ?oc=5",
+   "published_utc": "2026-12-15T01:54:02+00:00",
+   "title_original": "日銀金沢支店長「足腰の強さを発揮」 北陸経済は中東情勢や自然災害でも緩やかな回復から外れず（石川テレビ）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b9b36f3bed32bb7e"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China's Residential Property Market Remains Under Pressure",
@@ -360,6 +377,40 @@
    "live_wire": true,
    "manual": false,
    "id": "589048f83054e1dd"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China’s new home prices fall again in November",
+   "url": "https://www.investing.com/news/economic-indicators/chinas-new-home-prices-fall-again-in-november-5086100",
+   "published_utc": "2026-12-15T01:48:23+00:00",
+   "title_original": "China’s new home prices fall again in November",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cd2b5086f50a9854"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVEJPR3VSR2ZWTkRWSHpSZWJRWWxOdnlfNUF2ZTRodXg2Y3lsblZ0TW95OGlLTHdReWREQ1NTalQyWVpadWVlanRYZWdfTEdqSzM4VFNWXzRXUQ?oc=5",
+   "published_utc": "2026-12-15T01:47:46+00:00",
+   "title_original": "FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "904acc56ce701583"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -380,21 +431,21 @@
    "id": "420e38968a9c2037"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's new home prices fall again in November",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4U054P:0-china-s-new-home-prices-fall-again-in-november/",
-   "published_utc": "2026-12-15T01:44:41+00:00",
-   "title_original": "China's new home prices fall again in November",
-   "region": "china",
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivejapan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say-5086098",
+   "published_utc": "2026-12-15T01:42:17+00:00",
+   "title_original": "Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
+   "region": "japan",
    "topics": [
-    "property"
+    "fiscal"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "2f231361a566fe79"
+   "id": "0c18c32b5a5f3c87"
   },
   {
    "source_id": "tradingview_live",
@@ -429,6 +480,23 @@
    "live_wire": true,
    "manual": false,
    "id": "3787a8b2fc60ce98"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NNkhXeHF1dFVKS1dCR1dGdnBXdHotQVpLdmZVYm5sWFpjUURZbWppV21oNXdFc09EQWJZT0NOOEFTVzMxQ2dsa0c4QzE4X215NFRvaTFPYlRYWjRObE9TVUU1Z1MtZ2FSQk5jRDBkZHR1MW8?oc=5",
+   "published_utc": "2026-12-15T01:30:00+00:00",
+   "title_original": "2026年11月份70个大中城市商品住宅销售价格变动情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "16fd6cc639b2c551"
   },
   {
    "source_id": "gn_kr_ked",
@@ -811,6 +879,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ae4ea7722928143f"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQko3d29QYmdoU2NBVEVrZjFHZGs1SWY2cThEaUlEdXZRM3RyOE1iLXVzUmRKbjFweW9KamFXTzVrWWRQcHNpOWlBZkc0U0tvTnp2bWxBSXFVai1pc0JCa3pYV3ZvUnBVdFZ4WnVBc0dSMHRFekxmVV9uQ0FaRC1SeGhaR2prNHZsX1RxMA?oc=5",
+   "published_utc": "2026-12-14T22:45:14+00:00",
+   "title_original": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "753e690e53be2442"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -29805,23 +29890,6 @@
    "id": "7f01284e1e0f86e9"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-12-01T11:48:31+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
@@ -33860,6 +33928,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bc878dad82f35759"
+  },
+  {
+   "source_id": "gn_asia_ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
+   "published_utc": "2026-11-30T08:00:00+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51868,91 +51953,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6a2c24a9fb6f80ab"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Taiwan further tightens short-selling rules after market rout",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47202F:0-taiwan-further-tightens-short-selling-rules-after-market-rout/",
-   "published_utc": "2026-11-21T08:04:28+00:00",
-   "title_original": "Taiwan further tightens short-selling rules after market rout",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "832174f08ac07aad"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Samsung, SK hynix tumble as analysts split on chip outlook",
-   "url": "https://www.koreaherald.com/article/10944729",
-   "published_utc": "2026-11-21T07:48:43+00:00",
-   "title_original": "Samsung, SK hynix tumble as analysts split on chip outlook",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c5ed6f574dc83d56"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Chuck Schumer Says Trump, Lutnick ‘Sold Out America’ by Approving Nvidia, AMD AI Chip Sales to China: ‘They Get Rich and America Gets Screwed’",
-   "url": "https://www.tradingview.com/news/benzinga:46f04dc0d094b:0-chuck-schumer-says-trump-lutnick-sold-out-america-by-approving-nvidia-amd-ai-chip-sales-to-china-they-get-rich-and-america-gets-screwed/",
-   "published_utc": "2026-11-21T07:25:58+00:00",
-   "title_original": "Chuck Schumer Says Trump, Lutnick ‘Sold Out America’ by Approving Nvidia, AMD AI Chip Sales to China: ‘They Get Rich and America Gets Screwed’",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f94719ae9ceaff7d"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan's Q3 current account surplus hits 2nd highest due to global AI demand",
-   "url": "https://focustaiwan.tw/business/202611210007",
-   "published_utc": "2026-11-21T06:15:56+00:00",
-   "title_original": "Taiwan's Q3 current account surplus hits 2nd highest due to global AI demand",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "36f36e56d80dd6fc"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SoftBank's Son studied the possibility of a $1 trillion acquisition of SK Hynix, according to The Information",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47201W:0/",
-   "published_utc": "2026-11-21T05:49:04+00:00",
-   "title_original": "Son, da SoftBank, estudou a possibilidade de uma aquisição de US$ 1 trilhão da SK Hynix, segundo o jornal The Information",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "375daff656d1fe58"
   },
   {
    "source_id": "manual_ia",

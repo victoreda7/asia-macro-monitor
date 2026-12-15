@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T01:52:43.752648+00:00
+Última coleta: 2026-12-15T02:02:42.771459+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          942
+  🇯🇵 Japão          945
   🇨🇳 China          924
-  🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  834
+  🇹🇼 Taiwan         299
+  🇰🇷 Coreia do Sul  832
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Kanazawa Branch Manager ``Demonstrates strength'' The Hokuriku economy remains on a gradual reco
   - [china] China's Residential Property Market Remains Under Pressure
+  - [china] China’s new home prices fall again in November
+  - [japan] FOCUS: Japan faces major fiscal challenge as tax cuts add to budget pressures
   - [china] The central bank launched a 181.5 billion yuan overnight reverse repurchase operation today - 36 Krypton
-  - [china] China's new home prices fall again in November
+  - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
   - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057
+  - [china] Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026
   - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
   - [china] Central Bank: On December 15, it launched an overnight reverse repurchase operation of 181.5 billion yuan_Stoc
   - [china] The central bank launches 181.5 billion yuan overnight reverse repurchase operation
@@ -44,6 +48,7 @@ Total: 3000 manchetes
   - [china] Turk Telekom expands club loan with yuan tranche
   - [china] China-Based JV Company to Manufacture Bonded SiC Substrates, Primarily for Chinese Market
   - [taiwan] Good Morning World》The world welcomes super central banks at the end of the year, Zhou Ying, Europe and Japan 
+  - [taiwan] TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
   - [taiwan] Analysis: Taiwan's AI supply chain faces a delayed reckoning as US chip controls test demand resilience
   - [china] The central bank will launch a 500 billion yuan buyout reverse repurchase operation
   - [korea] South Korea's November Import Prices Fall 4.1% for Second Month as Oil Plunges
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan-Italy Summit: Strong concerns expressed regarding preferential treatment for EVs?
   - [japan] Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions
   - [china] Why "nuclear" and "America" ​​were not mentioned at the China-North Korea summit meeting, and the contents of 
-  - [japan] Nomura HD President ``Rising interest rates give opportunities to bonds'', focusing on workplaces such as empl
-  - [japan] How will the market move in 2027? Is the long-term interest rate of 3% predicted by three experts the new norm
-  - [japan] How will the market move in 2027? Six experts make bold predictions for the Nikkei average stock price and exc
-  - [korea] SK Hynix Plans To Build Its First Japan Chip Plant - Nikkei
-  - [japan] Will the Bank of Japan become a central bank that can raise or lower interest rates? Investment in fiduciary c
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T01:52:43+00:00",
+      "published_utc": "2026-12-15T02:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
