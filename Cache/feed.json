@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-15T10:02:44.185732+00:00",
- "collected_at_utc": "2026-12-15T10:02:44.185732+00:00",
+ "generated_at_utc": "2026-12-15T10:12:44.427419+00:00",
+ "collected_at_utc": "2026-12-15T10:12:44.427419+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 951,
-  "china": 941,
-  "taiwan": 299,
-  "korea": 809
+  "china": 943,
+  "taiwan": 298,
+  "korea": 808
  },
  "elapsed_s": 28.9,
  "sources": [
@@ -51,13 +51,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:08:34+00:00"
+   "newest": "2026-12-15T07:06:43+00:00"
   },
   {
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "error": "",
    "newest": "2026-12-15T08:04:00+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T09:55:16+00:00"
+   "newest": "2026-12-15T10:06:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T09:30:57+00:00"
+   "newest": "2026-12-15T09:54:51+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T04:13:42+00:00"
+   "newest": "2026-12-14T12:51:48+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T18:59:10+09:00"
+   "newest": "2026-12-15T19:10:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:55:59+00:00"
+   "newest": "2026-12-15T10:01:29+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:28:39+00:00"
+   "newest": "2026-12-15T10:01:29+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T10:02:00+00:00"
+   "newest": "2026-12-15T10:12:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T09:48:00+00:00"
+   "newest": "2026-12-15T10:02:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T07:57:14+00:00"
+   "newest": "2026-12-15T07:52:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q0TY:0-metallurgical-corporation-of-china-says-january-november-new-contracts-totalled-582-8-billion-yuan/",
+   "published_utc": "2026-12-15T10:07:25+00:00",
+   "title_original": "Metallurgical Corporation Of China Says January-November New Contracts Totalled 582.8 Billion Yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "02c053003b224959"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "London Stock Exchange",
@@ -428,6 +445,24 @@
    "live_wire": false,
    "manual": false,
    "id": "c55b1fc869769f2a"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia Halts China Chip Shipments: The Revenue Risk Beyond Export Controls",
+   "url": "https://www.investing.com/analysis/nvidia-halts-china-chip-shipments-the-revenue-risk-beyond-export-controls-200693590",
+   "published_utc": "2026-12-15T09:02:43+00:00",
+   "title_original": "Nvidia Halts China Chip Shipments: The Revenue Risk Beyond Export Controls",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5ff0c2ff99866949"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1567,23 +1602,6 @@
    "id": "9d949e661b22cf5e"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261214009197:0-taiwan-likely-to-deliver-first-rate-hike-in-over-two-years-wsj-poll-shows-market-talk/",
-   "published_utc": "2026-12-15T03:56:00+00:00",
-   "title_original": "Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0ed5f02a38e210a6"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "LS Automotive Technologies Wins $200 Million Export Tower After Three Years of Growth",
@@ -1723,7 +1741,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHlJYmZmeUhJMFRhS1AwQ01yNUpBelhZazg4dG9LZDh3N19uVzdic0hjdmxUOGNqTlBPV2V3MkJpZ21Xa2JvMG5QbE1TRzc2VnVMZG4wRDF1Qi1aQnZ0ekgzMUZGZTZnMUlvMWw1ODNfa0k5cV9LZ2tVN2N6aWdoSWxSNHNyaHFUV08xdnhvRHBJUkpucTUwbUI2V2paeEJjb0d0V24xOGZZdGQzX3g3MHhMeEY?oc=5",
    "published_utc": "2026-12-15T02:34:00+00:00",
@@ -3630,24 +3648,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -3662,6 +3662,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51940,23 +51958,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5a3c3e3d5866b94"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Bank of Korea Expected to Hike This Week in Unanimous Decision — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261122002068:0-bank-of-korea-expected-to-hike-this-week-in-unanimous-decision-market-talk/",
-   "published_utc": "2026-11-23T04:08:00+00:00",
-   "title_original": "Bank of Korea Expected to Hike This Week in Unanimous Decision — Market Talk",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e53f76587c2155fe"
   },
   {
    "source_id": "manual_ia",
