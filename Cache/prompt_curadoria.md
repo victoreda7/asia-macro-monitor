@@ -7,21 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T05:52:42.694319+00:00
+Última coleta: 2026-12-15T06:02:42.652500+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          943
+  🇯🇵 Japão          944
   🇨🇳 China          943
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  814
+  🇰🇷 Coreia do Sul  813
 
 ## O que já está no feed (não repita)
 
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
+  - [korea] Inflationary pressure to persist in 2027, but at a slower pace: BOK
+  - [china] Asia stocks slip as China macro data disappoints; markets eye G20 summit and major rate decisions
+  - [china] Property Sector May Become More Resilient in China's Top-Tier Cities — Market Talk
   - [korea] BOK sees inflation staying above target for considerable period
   - [korea] S. Korea becomes 2nd largest exporter of cosmetics in 2025
+  - [japan] [October retail prices] One day medical checkup is the highest in the wards of Tokyo at 61,600 yen. 14,300 yen
   - [japan] Ishihara Chemical Co Ltd - To Expand Buy Back Limit To Up To 10.72%, 4.35 Billion Yen From Previous 2.20%, 1 B
   - [china] Nvidia Halts China Shipments of U.S.-Compliant AI Chips, Sources Say
+  - [japan] December 2026 Bank of Japan Policy Meeting Preview - Organizing the highlights of this meeting [Sumitomo Mitsu
   - [korea] SK hynix eyes Japan expansion as AI memory race intensifies
   - [china] Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters
   - [korea] BOK Gov: Policy Action to Continue Until Inflation Converges Toward Target
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Woman, 2 children die after residential fire in Taoyuan
   - [japan] Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus
   - [japan] Result of Liquidity Enhancement Auction on December 15, 2026(For JGB Market Special Participants)
-  - [japan] Japan to help firms cope with consumption tax cut
-  - [japan] Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say
-  - [china] China Industrial Output Climbs 4.6% On Year In November
-  - [japan] Yen price temporarily approaches 162 yen to $1 due to expectations of further US interest rate hike
-  - [korea] BNB: Upbit opens spot trading with KRW, BTC and USDT pairs - 15 Dec 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T05:52:42+00:00",
+      "published_utc": "2026-12-15T06:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
