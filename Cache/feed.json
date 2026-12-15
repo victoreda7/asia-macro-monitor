@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T02:32:41.346908+00:00",
- "collected_at_utc": "2026-12-15T02:32:41.346908+00:00",
+ "generated_at_utc": "2026-12-15T02:42:41.629930+00:00",
+ "collected_at_utc": "2026-12-15T02:42:41.629930+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 946,
-  "china": 927,
+  "china": 928,
   "taiwan": 299,
-  "korea": 828
+  "korea": 827
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T02:13:23+00:00"
+   "newest": "2026-12-15T02:31:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-15T02:12:44+00:00"
+   "newest": "2026-12-15T02:30:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-15T02:22:42+00:00"
+   "newest": "2026-12-15T02:32:25+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
    "newest": "2026-12-15T02:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T11:20:19+09:00"
+   "newest": "2026-12-15T11:33:23+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T02:31:56+00:00"
+   "newest": "2026-12-15T02:39:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-15T11:00:00+09:00"
+   "newest": "2026-12-15T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T01:13:45+00:00"
+   "newest": "2026-12-15T02:07:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T06:57:49+00:00"
+   "newest": "2026-12-14T04:37:55+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's new home prices fall again in November despite big-city gains",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q016:0-china-s-new-home-prices-fall-again-in-november-despite-big-city-gains/",
+   "published_utc": "2026-12-15T02:35:52+00:00",
+   "title_original": "China's new home prices fall again in November despite big-city gains",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a65e0a78ad470d66"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -1381,8 +1398,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -1396,7 +1413,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -1517,6 +1534,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8df96887641163fb"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPUmxVeFFab0psSXpSMG9tM1BXeDRFRjJMNDN4eUNxR1FfbXh6NnMyekZBOUZtWDJmU1Ryc0hyODA0Yy1SVTRmWXh4amMtNEpPS1dpNWdnTGQ?oc=5",
+   "published_utc": "2026-12-14T15:35:55+00:00",
+   "title_original": "央行出手！5000亿元买断式逆回购操作来了",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce5cafb5f1b124b8"
   },
   {
    "source_id": "tradingview_live",
@@ -1657,8 +1692,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -1672,7 +1707,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -1868,24 +1903,6 @@
    "id": "a5b72e6f29415f31"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Jiemian.com",
-   "title_en": "The central bank takes action! The 500 billion yuan buyout reverse repurchase operation is here",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPUmxVeFFab0psSXpSMG9tM1BXeDRFRjJMNDN4eUNxR1FfbXh6NnMyekZBOUZtWDJmU1Ryc0hyODA0Yy1SVTRmWXh4amMtNEpPS1dpNWdnTGQ?oc=5",
-   "published_utc": "2026-12-14T12:20:21+00:00",
-   "title_original": "央行出手！5000亿元买断式逆回购操作来了",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce5cafb5f1b124b8"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "High-priced Christmas “pure white cake”",
@@ -2008,8 +2025,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -2023,11 +2040,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -2040,7 +2057,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4af11a817ab43615"
+   "id": "1ae5b734249ce9af"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5299,8 +5316,8 @@
    "id": "eabf726815c4c4d7"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "House of Councilors special committee rejects bill related to consumption tax reduction for food products What is the future of the bill?",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
    "published_utc": "2026-12-11T14:02:32+00:00",
@@ -5314,7 +5331,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ce28a3192afe003e"
+   "id": "5f79934524d1e116"
   },
   {
    "source_id": "nikkei_asia",
@@ -51931,23 +51948,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0915e2a59d51f929"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "서울경제",
-   "title_en": "Pay attention to PCE in October in the US... Korean bank reveals revised growth rate for this year [Han Dong-hoon's Weekly Observatory]",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTG92WUFYMkx2RnBSMnRFcGdFcW5RM2ROZUtuUHl5OTR5QzVVYlJOZS1ZVXY1UFptNDk0Y2J5X2JDZlBoWVp4eHpJdFMwWXowbWfSAVNBVV95cUxPUk01TFpLWFh3bU5WLUtNcHlrdzNzdXlRSFFRMl85UG84S0UyaHpZZHRMWGc1anRvUGI0U2h4Y1d2VVN6a0J5czhETms2NjByaG1LNA?oc=5",
-   "published_utc": "2026-11-21T21:00:00+00:00",
-   "title_original": "美 10월 PCE 주목… 韓銀은 올 성장률 수정치 공개 [한동훈의 위클리전망대]",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b20af3afc24a997d"
   },
   {
    "source_id": "manual_ia",
