@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T11:32:51.782144+00:00
+Última coleta: 2026-12-15T11:42:44.261397+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          955
+  🇯🇵 Japão          956
   🇨🇳 China          941
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  808
+  🇰🇷 Coreia do Sul  807
 
 ## O que já está no feed (não repita)
 
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [korea] DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness
   - [japan] U.S. Treasury Department Extension of Japan's import license for Sakhalin 2
   - [japan] Global market outlook for semiconductors, etc. Will be 1.6 times that of this year in 2030 due to the spread o
+  - [japan] Background of national sports and AI-related demand Bank of Japan Tankan Business conditions at highest level 
   - [china] Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment
   - [china] China’s Industrial Output Unexpectedly Slows as Growth Woes Bite
   - [china] China Properties Investment Enters Framework Agreement With Suzhou Sanji Foundry Equipment
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
   - [korea] South Korea's LG Innotek announces investments in chip packaging component
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
-  - [korea] “Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November,
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T11:32:51+00:00",
+      "published_utc": "2026-12-15T11:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
