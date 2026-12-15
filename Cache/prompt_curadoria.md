@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T06:02:42.652500+00:00
+Última coleta: 2026-12-15T06:12:42.796266+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          944
-  🇨🇳 China          943
+  🇨🇳 China          944
   🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  813
+  🇰🇷 Coreia do Sul  812
 
 ## O que já está no feed (não repita)
 
+  - [japan] “How do companies decide prices?” Thoughts from Nobel Prize research that had a great influence on the Bank of
   - [china] China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips
   - [korea] Inflationary pressure to persist in 2027, but at a slower pace: BOK
   - [china] Asia stocks slip as China macro data disappoints; markets eye G20 summit and major rate decisions
   - [china] Property Sector May Become More Resilient in China's Top-Tier Cities — Market Talk
+  - [china] China’s Industrial Output Growth Slows, Missing Forecasts
   - [korea] BOK sees inflation staying above target for considerable period
   - [korea] S. Korea becomes 2nd largest exporter of cosmetics in 2025
   - [japan] [October retail prices] One day medical checkup is the highest in the wards of Tokyo at 61,600 yen. 14,300 yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's economy falters as consumption and investment weaken
   - [china] China's yuan slips to two-month low, breaches key threshold
   - [taiwan] Woman, 2 children die after residential fire in Taoyuan
-  - [japan] Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus
-  - [japan] Result of Liquidity Enhancement Auction on December 15, 2026(For JGB Market Special Participants)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T06:02:42+00:00",
+      "published_utc": "2026-12-15T06:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
