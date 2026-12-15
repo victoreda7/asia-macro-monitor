@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T03:52:47.465802+00:00
+Última coleta: 2026-12-15T04:02:49.174057+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          948
   🇨🇳 China          936
-  🇹🇼 Taiwan         300
-  🇰🇷 Coreia do Sul  816
+  🇹🇼 Taiwan         301
+  🇰🇷 Coreia do Sul  815
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan Likely to Deliver First Rate Hike in Over Two Years, WSJ Poll Shows — Market Talk
   - [china] China's economy falters as consumption and investment weaken
   - [china] China's yuan slips to two-month low, breaches key threshold
   - [japan] Japan's Food-Tax Cut Puts Fiscal Discipline, JGB Outlook in Focus
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY181.5 BLN VIA O/N REVERSE REPO TUES
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7066 TUES VS 6.7057
   - [china] Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026
-  - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T03:52:47+00:00",
+      "published_utc": "2026-12-15T04:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
