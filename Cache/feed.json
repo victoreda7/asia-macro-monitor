@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-15T21:12:51.365236+00:00",
- "collected_at_utc": "2026-12-15T21:12:51.365236+00:00",
+ "generated_at_utc": "2026-12-15T21:22:42.468018+00:00",
+ "collected_at_utc": "2026-12-15T21:22:42.468018+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 962,
-  "china": 950,
+  "china": 951,
   "taiwan": 295,
-  "korea": 793
+  "korea": 792
  },
- "elapsed_s": 29.8,
+ "elapsed_s": 30.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-15T21:07:04+00:00"
+   "newest": "2026-12-15T21:22:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T10:55:12+00:00"
+   "newest": "2026-12-15T17:41:04+00:00"
   },
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T17:14:50+00:00"
+   "newest": "2026-12-15T13:29:05+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T06:01:13+09:00"
+   "newest": "2026-12-16T06:01:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-15T23:47:36+09:00"
+   "newest": "2026-12-16T06:16:56+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-15T21:11:01+00:00"
+   "newest": "2026-12-15T21:21:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T16:07:54+00:00"
+   "newest": "2026-12-15T19:10:29+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-16T06:00:00+09:00"
+   "newest": "2026-12-16T06:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -346,6 +346,40 @@
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q0YS:0-us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/",
+   "published_utc": "2026-12-15T21:21:55+00:00",
+   "title_original": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "20d5c6135b875aee"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Brazil's Suzano open to more debt issuance in China, seeks longer-term financing",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q106:0-brazil-s-suzano-open-to-more-debt-issuance-in-china-seeks-longer-term-financing/",
+   "published_utc": "2026-12-15T21:15:57+00:00",
+   "title_original": "Brazil's Suzano open to more debt issuance in China, seeks longer-term financing",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dd757b2af0b7b201"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "ACCESS Newswire",
    "title_en": "BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call",
    "url": "https://www.tradingview.com/news/acceswire:f898597d1094b:0-bok-financial-corporation-announces-fourth-quarter-and-full-year-2026-earnings-conference-call/",
@@ -364,16 +398,17 @@
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
-   "title_en": "G20閉幕 このあと議長国会見と米中首脳会談へ",
+   "title_en": "G20 closes, followed by Chairman's meeting and US-China summit meeting",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
-   "published_utc": "2026-12-15T21:01:13+00:00",
+   "published_utc": "2026-12-15T21:01:00+00:00",
    "title_original": "G20閉幕 このあと議長国会見と米中首脳会談へ",
    "region": "china",
    "topics": [
+    "trade",
     "signaling"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "9879658c97a6c1be"
@@ -1645,41 +1680,6 @@
    "live_wire": false,
    "manual": false,
    "id": "17815d2ec0cf9c26"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
-   "url": "https://www.tradingview.com/news/stocktwits:76de40d54094b:0-nvidia-reportedly-extends-ai-chip-payment-terms-for-top-customers-stops-sale-of-approved-chips-to-chinese-customers/",
-   "published_utc": "2026-12-15T07:42:00+00:00",
-   "title_original": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2c7f60f9bd5160e5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Bank of Korea Expects Inflation to Remain Elevated Through 2027",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215000800:0-bank-of-korea-expects-inflation-to-remain-elevated-through-2027/",
-   "published_utc": "2026-12-15T07:36:00+00:00",
-   "title_original": "Bank of Korea Expects Inflation to Remain Elevated Through 2027",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c2a9a05b8d36a074"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -7510,6 +7510,24 @@
    "id": "915ce795dffaf22a"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTVaSUpMWlQwSDVLcFhEY0Q2Zi1vS0VGUFJ0OTRic3dUSWVmczNYbXFwWklmVkJ5U0dmNldDYW9MMFpoNEZmZ2dKT3dqc014WUV0SmJPVjk0cUZoMHlxMW9lVVlkaG5DdDFSOTVSdlJiaFNSWl90Tkt2WjlUOFpJUDVyRDNZQWRrbzY4ZA?oc=5",
+   "published_utc": "2026-12-11T12:56:46+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a7fb90fad57cb734"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi",
@@ -7771,24 +7789,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f5b2b783964b5f66"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
-   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
-   "published_utc": "2026-12-11T11:33:14+00:00",
-   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "52b404f1c1503ea6"
   },
   {
    "source_id": "gn_cn_nbs",
