@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T15:12:42.776302+00:00
+Última coleta: 2026-12-15T15:22:43.933519+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          959
-  🇨🇳 China          944
+  🇨🇳 China          945
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  801
+  🇰🇷 Coreia do Sul  800
 
 ## O que já está no feed (não repita)
 
+  - [china] EH: Revenue contracted sharply amid regulatory delays; a CNY 1.17 billion injection backs commercialization an
+  - [china] China Removes German Supplier to ASML From Export Control List
   - [korea] Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026
   - [japan] Retail price of eggs hits record high as year-end demand overlaps with supply shortage
   - [japan] BOJ Looks Unlikely to Intervene to Support Yen — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese executive accused in Nvidia chip smuggling case resigns
   - [korea] The base interest rate was raised due to the semiconductor boom... ‘Speed ​​control theory’ at the Monetary Po
   - [japan] Yomiuri: Nidec Founder Nagamori, 2 Other Ex-Board Members Sued by Activist Fund for 441.6 Billion Yen
-  - [japan] Singapore's Bridge Data Centres enters Japan amid US chip curbs
-  - [korea] LG Innotek to invest W3tr in chip substrates in AI push
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T15:12:43+00:00",
+      "published_utc": "2026-12-15T15:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
