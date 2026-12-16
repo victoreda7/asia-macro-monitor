@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T01:52:40.255600+00:00
+Última coleta: 2026-12-16T02:02:41.667330+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          942
-  🇹🇼 Taiwan         292
+  🇯🇵 Japão          984
+  🇨🇳 China          941
+  🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  784
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
+  - [japan] Japan's exports increased by 11.5% year-on-year in November, the lowest growth rate since February | Internati
   - [china] On December 16, the central bank launched a 53.5 billion yuan overnight reverse repurchase operation.
   - [korea] HD Hyundai Electric to Invest KRW111.70B to Build New Power Equipment Manufacturing Facilities in U.S.
   - [china] Central Bank: Launched 53.5 billion yuan overnight reverse repurchase operation on December 16_Stock Market Di
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV EXPORTS POST 10TH DOUBLE-DIGIT PCT GAIN THIS YEAR IN BOUNCEBACK FROM SLUGGISH EXPORTS CAUSED BY HIGH
   - [japan] JAPAN NOV IMPORTS MARK 9TH DOUBLE-DIGIT PCT RISE THIS YEAR AS IRAN WAR, WEAK YEN HAVE PUSHED UP CRUDE OIL PRIC
   - [japan] JAPAN NOV TRADE DEFICIT ¥1.22 TRLN (OCT REVISED ¥480.72 BLN DEFICIT); 7TH STRAIGHT DEFICIT; MEDIAN FORECAST ¥5
-  - [japan] JAPAN NOV IMPORTS +27.5 Y/Y (OCT +21.6%), 10TH STRAIGHT RISE; MEDIAN FORECAST +25.0%
-  - [japan] JAPAN NOV EXPORTS +11.5% Y/Y (OCT +20.5%), 15TH STRAIGHT RISE; MEDIAN FORECAST +15.4%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T01:52:40+00:00",
+      "published_utc": "2026-12-16T02:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
