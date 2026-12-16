@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T02:02:41.667330+00:00
+Última coleta: 2026-12-16T02:12:42.524037+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
+  🇯🇵 Japão          983
   🇨🇳 China          941
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  784
+  🇰🇷 Coreia do Sul  785
 
 ## O que já está no feed (não repita)
 
+  - [japan] “Supporting personal consumption by raising interest rates” – Is the Bank of Japan’s logic valid? (NRI researc
+  - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
+  - [japan] Japan’s November export growth misses forecasts, energy costs widen trade deficit
   - [japan] Japan's exports increased by 11.5% year-on-year in November, the lowest growth rate since February | Internati
   - [china] On December 16, the central bank launched a 53.5 billion yuan overnight reverse repurchase operation.
   - [korea] HD Hyundai Electric to Invest KRW111.70B to Build New Power Equipment Manufacturing Facilities in U.S.
@@ -37,10 +40,8 @@ Total: 3000 manchetes
   - [japan] Japan Dec manufacturing activity hits four-month high, PMI shows
   - [japan] Interest Rate (December 15 2026)
   - [japan] JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER 
-  - [japan] Japan’s exports rise in November, but surging imports weigh on trade balance
   - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows By Investing.com
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
-  - [japan] Japan's November export growth misses forecasts, energy costs widen trade deficit
   - [japan] JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COM
   - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows
   - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
@@ -53,10 +54,9 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV IMPORT Y/Y RISE LED BY CRUDE OIL, LIQUEFIED NATURAL GAS, COMPUTER CHIPS
   - [japan] Japan records trade deficit for 7th month in a row in November
   - [japan] JAPAN NOV EXPORT Y/Y RISE LED BY COMPUTER CHIPS, MINERAL FUELS, CHIPMAKING EQUIPMENT
+  - [korea] (URGENT) Seoul shares open sharply lower amid renewed AI, inflation woes
   - [china] China Qinfa Group Gives Update on Coal-Mining Subsidiary in Indonesia
   - [japan] JAPAN NOV EXPORTS POST 10TH DOUBLE-DIGIT PCT GAIN THIS YEAR IN BOUNCEBACK FROM SLUGGISH EXPORTS CAUSED BY HIGH
-  - [japan] JAPAN NOV IMPORTS MARK 9TH DOUBLE-DIGIT PCT RISE THIS YEAR AS IRAN WAR, WEAK YEN HAVE PUSHED UP CRUDE OIL PRIC
-  - [japan] JAPAN NOV TRADE DEFICIT ¥1.22 TRLN (OCT REVISED ¥480.72 BLN DEFICIT); 7TH STRAIGHT DEFICIT; MEDIAN FORECAST ¥5
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T02:02:41+00:00",
+      "published_utc": "2026-12-16T02:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
