@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T10:42:41.443423+00:00
+Última coleta: 2026-12-16T10:52:43.629684+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
-  🇨🇳 China          935
-  🇹🇼 Taiwan         296
+  🇯🇵 Japão          978
+  🇨🇳 China          937
+  🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
+  - [china] The 10-Point: China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans — WSJ Newsletter
+  - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus — Update
+  - [china] AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more
+  - [japan] Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm
   - [japan] Citi sees NZD/JPY falling below ¥80 in coming months
+  - [china] Volkswagen is considering adapting software made in China for the European market, says source
   - [china] China Longyuan Power Approves Capital Increase To Jiangmen Wind Power
   - [japan] JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering inc
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip
@@ -33,6 +38,7 @@ Total: 3000 manchetes
   - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
+  - [china] Trump Says U.S. Is Willing to Export More Semiconductors to China
   - [korea] South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion
   - [korea] [MK Economist] Who Reaps the Rewards of South Korea's 4.1% Growth Forecast?
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate busines
   - [taiwan] TSMC expands U.S. footprint with $22.6B Texas manufacturing campus
   - [korea] South Korea to Raise Small-Business Restart Budget to 315.3 Billion Won Next Year
-  - [korea] BOK governor opposes reported plan to relocate central bank from Seoul
-  - [japan] 10-Year JGB Yield to Recover as AI Jitters Ease, Rate Hikes Loom — Market Talk
-  - [japan] U.S.-Japan Rate-Hike Gap Likely to Keep Yen Weak — Market Talk
-  - [korea] Ahn Cheol-soo: Unauthorized Export of GPUs Worth 29.2 Billion Won Uncovered; Calls for Stronger International 
-  - [korea] Hyun Song Shin: BOK Relocation Outside Seoul Would Undermine Domestic and International Confidence; Union Also
-  - [taiwan] TSMC's most advanced processes to remain in Taiwan: Minister
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T10:42:41+00:00",
+      "published_utc": "2026-12-16T10:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
