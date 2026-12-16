@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T03:12:54.976978+00:00",
- "collected_at_utc": "2026-12-16T03:12:54.976978+00:00",
+ "generated_at_utc": "2026-12-16T03:22:57.333679+00:00",
+ "collected_at_utc": "2026-12-16T03:22:57.333679+00:00",
  "degraded": false,
  "sources_ok": 39,
  "sources_total": 41,
@@ -8,25 +8,25 @@
  "by_region": {
   "japan": 988,
   "china": 940,
-  "taiwan": 292,
-  "korea": 780
+  "taiwan": 294,
+  "korea": 778
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "nhk_politics",
    "name": "NHK 政治",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "sem resposta",
    "newest": ""
   },
   {
    "source_id": "nhk_economy",
    "name": "NHK 経済",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T11:34:38+00:00"
+   "newest": "2026-12-14T15:00:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -177,7 +177,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T03:05:47+00:00"
+   "newest": "2026-12-16T03:13:54+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T02:21:48+00:00"
+   "newest": "2026-12-16T03:21:26+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T03:10:02+00:00"
+   "newest": "2026-12-16T03:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T14:33:30+00:00"
+   "newest": "2026-12-16T02:53:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T02:52:00+00:00"
+   "newest": "2026-12-16T03:00:32+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-16T02:50:02+00:00"
+   "newest": "2026-12-16T03:19:58+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,10 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "nhk_politics": 2,
+  "nhk_economy": 2
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R02X:0/",
+   "published_utc": "2026-12-16T03:21:25+00:00",
+   "title_original": "TSMC escolhe o Texas para seu novo campus de fabricação de chips de US$ 22,6 bilhões, diz governador",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d308fffc9ca775b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R04R:0-tsmc-picks-texas-for-new-22-6-billion-chip-campus-governor-says/",
+   "published_utc": "2026-12-16T03:21:02+00:00",
+   "title_original": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "da4b12141bdcd2cf"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "TSMC Up 1.25%; Foxconn Rises 1.7%",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215009592_20261215009594:0-tsmc-up-1-25-foxconn-rises-1-7/",
+   "published_utc": "2026-12-16T03:16:00+00:00",
+   "title_original": "TSMC Up 1.25%; Foxconn Rises 1.7%",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d9b56d1d837f622"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -416,6 +467,23 @@
    "id": "ea56283c412f4036"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmFUQV85Q2I1am1RRnQ2WThYV1MteDlwaGFTOWdMQVc0cmNLdHVzdWdKMDc3cVIxMm0zOVZtSldmSm1kdHl5bE5PdGJSQkZlQ0U4eF9YWVpxWDV3ZVY2WkxJdUdwNHVCY0R4ZjZFVDJFcFdseE5KUm1yNWRnX0pJaUIwcmRLalNRSnpkMDd0S3ZCMjNNVTNFa2Z4TlVzT3dfckFBQ2h2R3hxU0tzQjByZHhEQQ?oc=5",
+   "published_utc": "2026-12-16T02:37:00+00:00",
+   "title_original": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c06fe179801a90d8"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
@@ -482,6 +550,23 @@
    "live_wire": true,
    "manual": false,
    "id": "08249be061d5e69e"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVNvQmZMMkpUdjg0Y2xCVFM5U013enpQN05jM095QU1keWV1cGszVkNKcHVLbGxDUHZTa0Y4RTdvaGpkQy1iNWVkSWFfX0ZzYm5mMU5IWHZqR1BqMFdaMGs0bGYtVDhudC1VekVPZldLUWN6eWd5UGN3b2ZXMGRMdWpidUk4bENKOGtrQUhmekctR3BWT096Wjh0N21XaE1qeE00emc3T0hnNlUybVRZaTYyaw?oc=5",
+   "published_utc": "2026-12-16T02:19:00+00:00",
+   "title_original": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "95e3a4bb0386df17"
   },
   {
    "source_id": "nhk_economy",
@@ -1323,23 +1408,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ec3ba6d884982297"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmFUQV85Q2I1am1RRnQ2WThYV1MteDlwaGFTOWdMQVc0cmNLdHVzdWdKMDc3cVIxMm0zOVZtSldmSm1kdHl5bE5PdGJSQkZlQ0U4eF9YWVpxWDV3ZVY2WkxJdUdwNHVCY0R4ZjZFVDJFcFdseE5KUm1yNWRnX0pJaUIwcmRLalNRSnpkMDd0S3ZCMjNNVTNFa2Z4TlVzT3dfckFBQ2h2R3hxU0tzQjByZHhEQQ?oc=5",
-   "published_utc": "2026-12-15T23:50:10+00:00",
-   "title_original": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c06fe179801a90d8"
   },
   {
    "source_id": "mof_jp",
@@ -31282,6 +31350,23 @@
    "id": "51dd5ca5fd99658b"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "US expects Japan to increase defense spending",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
+   "published_utc": "2026-12-02T08:00:00+00:00",
+   "title_original": "US expects Japan to increase defense spending",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d9fc274552a8c3c"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
@@ -31457,23 +31542,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3d14a1335cd44109"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US expects Japan to increase defense spending",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
-   "published_utc": "2026-12-02T06:34:00+00:00",
-   "title_original": "US expects Japan to increase defense spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5d9fc274552a8c3c"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51918,74 +51986,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8624d73ed7edf5c6"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Economic Watch: China's emerging sectors unleash fresh employment opportunities",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IbnNzS2hmenY2Z0NuMlljSDRIeXZMLTQyRXVnMG5ldlhpWFQ4cTNaV1hCMlEzbkhzcm5VeUtCa2tSNm9zUC1rRlRBYzJ5VW5yMXA1NFotQ2Mtd2dxZXJURlpwdkQ3c05kYzNOcWdsNjFmdURpSHFoNnRzZjk?oc=5",
-   "published_utc": "2026-11-24T07:05:16+00:00",
-   "title_original": "Economic Watch: China's emerging sectors unleash fresh employment opportunities",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1515695e86f0c737"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Infineon adapts automotive and industrial chip technologies to advance the development of humanoid robots",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVpQUUtKUld2cURVM3BhZ0NrSnIzdnZxWkFwdnkwY3Nxa1VUUHdsd2NXOFlhb1BPcTNfQ1BFX05SYjRKOU8ya2tXMTFiWlkzMV9aMmhBQlc5Nk11ZkxORzI3d3RwcENQbFJnVDFOYTRQSTc1empRMjFSMzdjM1ZETEN0Tmp0cGZhWnlSVDg5QXhUMDBwcUVIeG1yMGJ1UV9RUTl6Qm9DUElaZ3RPVklzSUln?oc=5",
-   "published_utc": "2026-11-24T07:03:58+00:00",
-   "title_original": "Infineon adapts automotive and industrial chip technologies to advance the development of humanoid robots",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "32c92aec4157f70f"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The KOSPI jumped more than 6% on the 24th, recovering to the 5,000-point level. Samsung Electronics",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4NEEyRGNIVjZHLVFuVlZnZTdOS0RVQ0FhbzA3M0ZuaENxR2Y5T0U1MkFTeGtHNmc0TWlsQTJTaXA5QVRINF9rVUFGeUl1OXM?oc=5",
-   "published_utc": "2026-11-24T06:53:12+00:00",
-   "title_original": "The KOSPI jumped more than 6% on the 24th, recovering to the 5,000-point level. Samsung Electronics",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c074cd5e0f7a734"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Micron recruits Korean chip engineers for Asian operations",
-   "url": "https://www.koreaherald.com/article/10947716",
-   "published_utc": "2026-11-24T06:42:34+00:00",
-   "title_original": "Micron recruits Korean chip engineers for Asian operations",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "14e4a985a99b7112"
   },
   {
    "source_id": "manual_ia",
