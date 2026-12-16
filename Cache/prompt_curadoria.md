@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T05:12:40.329202+00:00
+Última coleta: 2026-12-16T05:23:08.112163+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
-  🇨🇳 China          945
+  🇯🇵 Japão          984
+  🇨🇳 China          946
   🇹🇼 Taiwan         292
   🇰🇷 Coreia do Sul  778
 
 ## O que já está no feed (não repita)
 
+  - [china] China, U.S. Agree to Cooperate on Semiconductors, State Media Says
   - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] On December 16, the central bank launched a 53.5 billion yuan overnight reverse repurchase operation.
   - [korea] HD Hyundai Electric to Invest KRW111.70B to Build New Power Equipment Manufacturing Facilities in U.S.
   - [china] Central Bank: Launched 53.5 billion yuan overnight reverse repurchase operation on December 16_Stock Market Di
-  - [japan] Commonwealth Bank Of Australia Announces Issue Of JPY 12 Bln Worth Of Subordinated Notes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T05:12:40+00:00",
+      "published_utc": "2026-12-16T05:23:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
