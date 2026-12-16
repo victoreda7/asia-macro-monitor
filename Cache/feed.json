@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T06:52:40.012638+00:00",
- "collected_at_utc": "2026-12-16T06:52:40.012638+00:00",
+ "generated_at_utc": "2026-12-16T07:02:45.987072+00:00",
+ "collected_at_utc": "2026-12-16T07:02:45.987072+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 984,
-  "china": 945,
+  "japan": 982,
+  "china": 946,
   "taiwan": 291,
-  "korea": 780
+  "korea": 781
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T06:42:56+00:00"
+   "newest": "2026-12-16T07:01:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T06:38:35+00:00"
+   "newest": "2026-12-16T06:52:32+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,9 +161,9 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 26,
    "error": "",
-   "newest": "2026-12-15T22:44:20+00:00"
+   "newest": "2026-12-15T09:38:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T15:36:35+09:00"
+   "newest": "2026-12-16T15:57:48+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:21:07+00:00"
+   "newest": "2026-12-16T05:50:35+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T06:41:39+00:00"
+   "newest": "2026-12-16T07:01:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,94 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216000871:0-boj-poised-to-deliver-third-rate-hike-of-year-as-focus-turns-to-2027-path/",
+   "published_utc": "2026-12-16T06:59:00+00:00",
+   "title_original": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1de96a4076448bad"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Sebo Manufacturing Engineering Corp To Cancel 2 Billion Won Worth Of Own Shares",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1ND:0-sebo-manufacturing-engineering-corp-to-cancel-2-billion-won-worth-of-own-shares/",
+   "published_utc": "2026-12-16T06:58:17+00:00",
+   "title_original": "Sebo Manufacturing Engineering Corp To Cancel 2 Billion Won Worth Of Own Shares",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0055da85a48d5d9a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Weak Yen, High Procurement Costs to Prolong Japan's Trade Deficit — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216000850:0-weak-yen-high-procurement-costs-to-prolong-japan-s-trade-deficit-market-talk/",
+   "published_utc": "2026-12-16T06:54:00+00:00",
+   "title_original": "Weak Yen, High Procurement Costs to Prolong Japan's Trade Deficit — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3414e1d58eeaa6d0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Dollar advances against yen and Aussie as rate hikes loom",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R0A5:0-dollar-advances-against-yen-and-aussie-as-rate-hikes-loom/",
+   "published_utc": "2026-12-16T06:47:31+00:00",
+   "title_original": "Dollar advances against yen and Aussie as rate hikes loom",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "90949105726be7c7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's IHI Halted Production And Shipments Of Some Products At Fukushima Plant Over Quality Misconduct Related To Aircraft Engine Parts, Kyodo Reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E03B:0-japan-s-ihi-halted-production-and-shipments-of-some-products-at-fukushima-plant-over-quality-misconduct-related-to-aircraft-engine-parts-kyodo-reports/",
+   "published_utc": "2026-12-16T06:43:13+00:00",
+   "title_original": "Japan's IHI Halted Production And Shipments Of Some Products At Fukushima Plant Over Quality Misconduct Related To Aircraft Engine Parts, Kyodo Reports",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c77166a0f2be9f2b"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -429,6 +517,23 @@
    "live_wire": false,
    "manual": false,
    "id": "af32ed64a08484ff"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+   "published_utc": "2026-12-16T05:59:00+00:00",
+   "title_original": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e71b0e01dba8080"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1488,25 +1593,6 @@
    "id": "8f5bd7d784c6d22e"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215009246:0-yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-market-talk/",
-   "published_utc": "2026-12-16T00:41:00+00:00",
-   "title_original": "Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "66c45f9ed032fe1f"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "S. Korean industry minister visits US for talks on investment, trade issues",
@@ -1541,24 +1627,6 @@
    "id": "79e84f099491ad1c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan Dec manufacturing activity hits four-month high, PMI shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00F056:0-japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows/",
-   "published_utc": "2026-12-16T00:30:19+00:00",
-   "title_original": "Japan Dec manufacturing activity hits four-month high, PMI shows",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "304153c66c243805"
-  },
-  {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
    "title_en": "Interest Rate (December 15 2026)",
@@ -1574,23 +1642,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b98529c0672c54e6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER +0.3% IN SEPT",
-   "url": "https://www.tradingview.com/news/macenews:4ce2a244f094b:0-japan-oct-machinery-orders-cabinet-office-notes-3-month-moving-average-1-7-for-3rd-straight-m-m-rise-after-0-3-in-sept/",
-   "published_utc": "2026-12-16T00:25:00+00:00",
-   "title_original": "JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER +0.3% IN SEPT",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bb5d2b2396268668"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1610,24 +1661,6 @@
    "id": "5c71da97a36b2394"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COMPOUNDS, NON-FERROUS METALS",
-   "url": "https://www.tradingview.com/news/macenews:6ada3b9ac094b:0-japan-nov-exports-to-china-8-8-y-y-9th-straight-rise-oct-13-3-led-by-chip-making-equipment-organic-compounds-non-ferrous-metals/",
-   "published_utc": "2026-12-16T00:12:00+00:00",
-   "title_original": "JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COMPOUNDS, NON-FERROUS METALS",
-   "region": "japan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4ca0e06f0749e49a"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Japan trade balance shrinks more than expected in Nov as export growth slows",
@@ -1643,23 +1676,6 @@
    "live_wire": true,
    "manual": false,
    "id": "99604ead992c3059"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS",
-   "url": "https://www.tradingview.com/news/macenews:1ff9159e9094b:0-japan-nov-exports-to-eu-8-9-16th-straight-rise-oct-22-1-led-by-ships-chipmaking-equipment-autos/",
-   "published_utc": "2026-12-16T00:10:00+00:00",
-   "title_original": "JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6c400f214c193990"
   },
   {
    "source_id": "investing_econ",
@@ -9338,7 +9354,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "凤凰网财经",
    "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
    "published_utc": "2026-12-11T11:33:14+00:00",
@@ -51959,24 +51975,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c782e2415c5f4b36"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan vows sustainable finances and BOJ independence in budget guideline",
-   "url": "https://www.investing.com/news/economy-news/japan-vows-sustainable-finances-and-boj-independence-in-budget-guideline-5047399",
-   "published_utc": "2026-11-24T09:12:22+00:00",
-   "title_original": "Japan vows sustainable finances and BOJ independence in budget guideline",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "124f6c042fd21ed6"
   },
   {
    "source_id": "manual_ia",

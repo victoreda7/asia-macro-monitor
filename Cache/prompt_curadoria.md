@@ -7,21 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T06:52:40.012638+00:00
+Última coleta: 2026-12-16T07:02:45.987072+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
-  🇨🇳 China          945
+  🇯🇵 Japão          982
+  🇨🇳 China          946
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  780
+  🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path
+  - [korea] Sebo Manufacturing Engineering Corp To Cancel 2 Billion Won Worth Of Own Shares
+  - [japan] Weak Yen, High Procurement Costs to Prolong Japan's Trade Deficit — Market Talk
+  - [japan] Dollar advances against yen and Aussie as rate hikes loom
+  - [japan] Japan's IHI Halted Production And Shipments Of Some Products At Fukushima Plant Over Quality Misconduct Relate
   - [china] Analysis-China enters 2027 with upper hand as US trade tensions rumble on
   - [japan] Names of top 10 companies subject to special tax measures to be announced
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner
   - [korea] South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix
   - [china] ‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade
   - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC picks Texas site for $22.6 bln chip plant in Brazos County
   - [japan] Lucky bag sales in 2027 will change due to rising prices
   - [japan] Japanese futures rangebound as stock losses counter yen, oil support
-  - [china] China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs
-  - [japan] Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update
-  - [taiwan] Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing
-  - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
-  - [china] China's 10-Year Bond Yield Falls Below 1.5% as PBOC Easing Bets Rise
-  - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T06:52:40+00:00",
+      "published_utc": "2026-12-16T07:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
