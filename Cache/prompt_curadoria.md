@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T08:22:40.503537+00:00
+Última coleta: 2026-12-16T08:32:46.198688+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          981
-  🇨🇳 China          942
+  🇨🇳 China          943
   🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  784
+  🇰🇷 Coreia do Sul  783
 
 ## O que já está no feed (não repita)
 
+  - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
+  - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
   - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
   - [china] China's May Face Subdued Consumption in Near Term — Market Talk
   - [china] China May Face Subdued Consumption in Near Term — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] “Home Prices Run to Tens of Billions of Won, but Generosity Is Cheap” ... “Emotional Feud” Over Playgrounds Be
   - [japan] Japan’s trade gap widens as imports outpace exports
   - [china] China, U.S. Agree to Cooperate on Semiconductors, State Media Says
-  - [china] Trump and Xi pledge chip cooperation at final summit of year, China says
-  - [taiwan] The central bank's Board of Supervisors will hold a meeting tomorrow. Lin Bofeng advocates that interest rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T08:22:40+00:00",
+      "published_utc": "2026-12-16T08:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
