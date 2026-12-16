@@ -7,16 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-15T23:52:43.266290+00:00
+Última coleta: 2026-12-16T00:03:39.275102+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          965
-  🇨🇳 China          944
-  🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  795
+  🇯🇵 Japão          971
+  🇨🇳 China          940
+  🇹🇼 Taiwan         295
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan records trade deficit for 7th month in a row in November
+  - [japan] Japan exports rise 11.5% year/year in November
+  - [china] China Qinfa Group Gives Update on Coal-Mining Subsidiary in Indonesia
+  - [japan] JAPAN NOV EXPORTS POST 10TH DOUBLE-DIGIT PCT GAIN THIS YEAR IN BOUNCEBACK FROM SLUGGISH EXPORTS CAUSED BY HIGH
+  - [japan] JAPAN NOV IMPORTS MARK 9TH DOUBLE-DIGIT PCT RISE THIS YEAR AS IRAN WAR, WEAK YEN HAVE PUSHED UP CRUDE OIL PRIC
+  - [japan] JAPAN NOV TRADE DEFICIT ¥1.22 TRLN (OCT REVISED ¥480.72 BLN DEFICIT); 7TH STRAIGHT DEFICIT; MEDIAN FORECAST ¥5
+  - [japan] JAPAN NOV IMPORTS +27.5 Y/Y (OCT +21.6%), 10TH STRAIGHT RISE; MEDIAN FORECAST +25.0%
+  - [japan] JAPAN NOV EXPORTS +11.5% Y/Y (OCT +20.5%), 15TH STRAIGHT RISE; MEDIAN FORECAST +15.4%
   - [japan] Trade Statistics (November 2026[Provisional])
   - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
   - [taiwan] Taiwan-based Contrel reshuffles management, invests in Deuvtek to deepen semiconductor, laser equipment push
@@ -49,14 +57,6 @@ Total: 3000 manchetes
   - [china] EH: Revenue contracted sharply amid regulatory delays; a CNY 1.17 billion injection backs commercialization an
   - [china] China Removes German Supplier to ASML From Export Control List
   - [korea] Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026
-  - [japan] Retail price of eggs hits record high as year-end demand overlaps with supply shortage
-  - [japan] BOJ Looks Unlikely to Intervene to Support Yen — Market Talk
-  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
-  - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
-  - [korea] Bank of Korea returns to physical gold purchases after 13-year hiatus
-  - [korea] Marwynn unit signs scrap metal trade deal with South Korea’s HYNOS
-  - [china] China Meheco Group And Subsidiary To Sell Stakes In 3 Units To C.Q. Pharmaceutical
-  - [japan] Special tax measures for small and medium-sized enterprises continue with stricter requirements, LDP Tax Commi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-15T23:52:43+00:00",
+      "published_utc": "2026-12-16T00:03:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
