@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T01:02:42.654121+00:00
+Última coleta: 2026-12-16T01:12:40.727587+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          980
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision
   - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [taiwan] Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%
   - [japan] Benchmark Japanese bonds rise as shares sell off globally before BOJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
   - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
-  - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T01:02:42+00:00",
+      "published_utc": "2026-12-16T01:12:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
