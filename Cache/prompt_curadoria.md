@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T09:02:43.490210+00:00
+Última coleta: 2026-12-16T09:12:41.197906+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
-  🇨🇳 China          943
+  🇯🇵 Japão          978
+  🇨🇳 China          944
   🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  785
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus
+  - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
   - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] ‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade
   - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
   - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
-  - [korea] “Home Prices Run to Tens of Billions of Won, but Generosity Is Cheap” ... “Emotional Feud” Over Playgrounds Be
-  - [japan] Japan’s trade gap widens as imports outpace exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T09:02:43+00:00",
+      "published_utc": "2026-12-16T09:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
