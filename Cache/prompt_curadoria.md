@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T18:32:44.517192+00:00
+Última coleta: 2026-12-16T18:42:43.707462+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's JX Advanced Metals wants to escape copper price trap with chip investment
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
   - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] How Nvidia Chief Executive Jensen Huang Got Involved in China's Chip and Espionage Scandal
   - [taiwan] TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon
   - [taiwan] TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan
-  - [japan] Ahead of the Bank of Japan meeting on December 17-18, Japan Post Bank's regular savings will drop to 0.500% pe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T18:32:44+00:00",
+      "published_utc": "2026-12-16T18:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
