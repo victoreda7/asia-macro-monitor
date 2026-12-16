@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T13:33:32.247278+00:00
+Última coleta: 2026-12-16T13:38:14.872114+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
   - [china] Chinese electronics chairman quits after US Nvidia chip indictment
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
   - [china] Trump Says U.S. Is Willing to Export More Semiconductors to China
   - [korea] South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion
-  - [korea] [MK Economist] Who Reaps the Rewards of South Korea's 4.1% Growth Forecast?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T13:33:32+00:00",
+      "published_utc": "2026-12-16T13:38:15+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
