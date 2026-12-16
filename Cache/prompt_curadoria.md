@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T14:22:41.823317+00:00
+Última coleta: 2026-12-16T14:32:42.885101+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
   🇨🇳 China          931
-  🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  789
+  🇹🇼 Taiwan         301
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
-  - [china] Trump Says U.S. Is Willing to Export More Semiconductors to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T14:22:42+00:00",
+      "published_utc": "2026-12-16T14:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
