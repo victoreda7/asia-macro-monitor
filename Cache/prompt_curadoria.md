@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T16:32:44.547998+00:00
+Última coleta: 2026-12-16T16:42:49.559891+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
+  🇯🇵 Japão          978
   🇨🇳 China          926
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  793
+  🇹🇼 Taiwan         302
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung aumentará investimento em chips no Texas para US$ 133 bilhões
+  - [japan] Preview: Forecasters See Japan CPI Continuing to Heat Up in November Report
   - [korea] Samsung lifts Texas chip investment to $133 billion, plans three new fabs
   - [korea] Samsung to increase chips investment in Texas to $133 billion
   - [korea] Samsung aumentará investimento em chips no Texas para até US$ 133 bilhões
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip
   - [japan] [The editor-in-chief explains the New Year issue of the quarterly report] Accelerating polarization of busines
-  - [china] China Vanke proposes 5% upfront payment, 3-year extension for yuan bond due December 28
-  - [japan] BOJ Meet, Holiday Season Offer Yen Intervention Windows — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T16:32:44+00:00",
+      "published_utc": "2026-12-16T16:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
