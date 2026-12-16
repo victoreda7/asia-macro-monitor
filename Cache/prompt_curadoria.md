@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T00:42:42.281445+00:00
+Última coleta: 2026-12-16T00:52:45.363072+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          940
+  🇯🇵 Japão          978
+  🇨🇳 China          939
   🇹🇼 Taiwan         292
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan PMI Shows Business Upturn But Angst About Rates, Inflation — Market Talk
   - [japan] Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk
   - [korea] S. Korean industry minister visits US for talks on investment, trade issues
   - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner
   - [china] Brazil's Suzano open to more debt issuance in China, seeks longer-term financing
   - [korea] BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call
-  - [korea] “60 Billion Won Lent, Yet the Principal May Not Be Recovered”... No Exit in Sight for Regional Real Estate
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T00:42:42+00:00",
+      "published_utc": "2026-12-16T00:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
