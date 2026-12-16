@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T11:52:44.338834+00:00
+Última coleta: 2026-12-16T12:02:44.794568+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
+  🇯🇵 Japão          978
   🇨🇳 China          935
-  🇹🇼 Taiwan         299
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
   - [china] BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report
   - [china] How Nvidia Chief Executive Jensen Huang Got Involved in China's Chip and Espionage Scandal
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Dollar advances against yen and Aussie as rate hikes loom By Reuters
   - [china] China's May Face Subdued Consumption in Near Term — Market Talk
   - [china] China May Face Subdued Consumption in Near Term — Market Talk
-  - [korea] South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T11:52:44+00:00",
+      "published_utc": "2026-12-16T12:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
