@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T19:02:40.843899+00:00",
- "collected_at_utc": "2026-12-16T19:02:40.843899+00:00",
+ "generated_at_utc": "2026-12-16T19:12:45.756571+00:00",
+ "collected_at_utc": "2026-12-16T19:12:45.756571+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 980,
-  "china": 925,
-  "taiwan": 301,
+  "japan": 981,
+  "china": 923,
+  "taiwan": 302,
   "korea": 794
  },
- "elapsed_s": 28.0,
+ "elapsed_s": 27.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T18:59:02+00:00"
+   "newest": "2026-12-16T19:04:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:51:00+00:00"
+   "newest": "2026-12-16T02:57:13+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T03:57:26+09:00"
+   "newest": "2026-12-17T04:09:07+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T11:38:08+00:00"
+   "newest": "2026-12-16T13:19:53+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T19:01:37+00:00"
+   "newest": "2026-12-16T19:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Bank of Japan holds monetary policy meeting, final decision on interest rate hike expected",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+   "published_utc": "2026-12-16T19:09:07+00:00",
+   "title_original": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "54b294c27bb9c9b5"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
@@ -360,6 +378,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e1da9c45e2ef28da"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+   "url": "https://www.investing.com/news/stock-market-news/jpmorgan-bank-of-america-to-help-finance-us-chip-plants-nikkei-reports-5090668",
+   "published_utc": "2026-12-16T19:00:36+00:00",
+   "title_original": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8a89c5dd1bc4ab16"
   },
   {
    "source_id": "tradingview_live",
@@ -463,23 +498,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a51d2a92f258132f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R1L1:0-jpmorgan-bank-of-america-to-help-finance-us-chip-plants-nikkei-reports/",
-   "published_utc": "2026-12-16T17:49:38+00:00",
-   "title_original": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b956dd852e365bfd"
   },
   {
    "source_id": "tradingview_live",
@@ -1991,6 +2009,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7f6d5f56df7eee5c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R02X:0/",
+   "published_utc": "2026-12-16T03:21:25+00:00",
+   "title_original": "TSMC escolhe o Texas para seu novo campus de fabricação de chips de US$ 22,6 bilhões, diz governador",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d308fffc9ca775b"
   },
   {
    "source_id": "investing_live",
@@ -51946,40 +51981,6 @@
    "live_wire": false,
    "manual": false,
    "id": "836fabe35e60e976"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "EU restricts Chinese-made hybrid cars due to rapid imports, including Japanese-made cars",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261125de80923",
-   "published_utc": "2026-11-24T21:41:28+00:00",
-   "title_original": "EU 中国製ハイブリッド車 輸入急増で制限へ 日本製も対象に",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8c0a5c938bb1ca18"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US Said to Plan New Round of Tariffs on China, EU",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGczT294YWtfNjUtQUppUFVNMHhmcWRUaHRhWTBCS00yLVhNQjJWXzVMSWZ0ZXl3aGl1Uk1NdFlYMUdmX1RDRUNqWXU2R1BWSFFGd1ltd1BmMUtiVEFoUXQtZno2MEgyOEl1bHYzTmdpNEtibFdKTDdvaUhQNk5rcTlLemplZ0RvQmJITU5pWmdjU2l4LUtsdVpOVS1kYklseWlPaQ?oc=5",
-   "published_utc": "2026-11-24T21:39:50+00:00",
-   "title_original": "US Said to Plan New Round of Tariffs on China, EU",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fe74ea99ed2db787"
   },
   {
    "source_id": "manual_ia",
