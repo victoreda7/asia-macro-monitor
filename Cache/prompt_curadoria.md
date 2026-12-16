@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T07:22:40.837848+00:00
+Última coleta: 2026-12-16T07:32:47.116190+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
-  🇨🇳 China          943
-  🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  781
+  🇯🇵 Japão          983
+  🇨🇳 China          942
+  🇹🇼 Taiwan         293
+  🇰🇷 Coreia do Sul  782
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC expands U.S. footprint with $22.6B Texas manufacturing campus
+  - [korea] BOK governor opposes reported plan to relocate central bank from Seoul
+  - [japan] 10-Year JGB Yield to Recover as AI Jitters Ease, Rate Hikes Loom — Market Talk
+  - [japan] U.S.-Japan Rate-Hike Gap Likely to Keep Yen Weak — Market Talk
+  - [taiwan] TSMC's most advanced processes to remain in Taiwan: Minister
   - [japan] BOJ Governor Could Strike Hawkish Tone After Friday's Meeting — Market Talk
   - [japan] [Editorial] “Fiscal policy is temporary and selective” The Bank of Korea Governor is correct (JoongAng Ilbo Ja
   - [japan] BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Reiwa Lucky bags that change due to rising prices
   - [korea] South Korea shares edge up after losses on Fed tightening prospects
   - [china] Copper Climbs From One-Year Low Amid Risks to Chinese Imports
-  - [taiwan] TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says
-  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
-  - [taiwan] TSMC Up 1.25%; Foxconn Rises 1.7%
-  - [japan] Nikkei Stock Average declines as expectations grow that the US Federal Reserve will continue raising interest 
-  - [taiwan] TSMC picks Texas site for $22.6 bln chip plant in Brazos County
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T07:22:41+00:00",
+      "published_utc": "2026-12-16T07:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
