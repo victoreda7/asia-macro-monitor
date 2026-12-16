@@ -7,24 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T10:52:43.629684+00:00
+Última coleta: 2026-12-16T11:02:42.232440+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          937
+  🇯🇵 Japão          979
+  🇨🇳 China          936
   🇹🇼 Taiwan         297
   🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
-  - [china] The 10-Point: China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans — WSJ Newsletter
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus — Update
+  - [china] The 10-Point: China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans — WSJ Newsletter
   - [china] AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more
   - [japan] Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm
   - [japan] Citi sees NZD/JPY falling below ¥80 in coming months
   - [china] Volkswagen is considering adapting software made in China for the European market, says source
   - [china] China Longyuan Power Approves Capital Increase To Jiangmen Wind Power
+  - [japan] Yen Has Scope to Recover in 2027, But Patience is Key — Market Talk
   - [japan] JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering inc
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip
   - [japan] [The editor-in-chief explains the New Year issue of the quarterly report] Accelerating polarization of busines
   - [china] China Vanke proposes 5% upfront payment, 3-year extension for yuan bond due December 28
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Copper rebounds from one-year low on risks to Chinese imports
   - [china] NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses B
   - [japan] Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate busines
-  - [taiwan] TSMC expands U.S. footprint with $22.6B Texas manufacturing campus
-  - [korea] South Korea to Raise Small-Business Restart Budget to 315.3 Billion Won Next Year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T10:52:43+00:00",
+      "published_utc": "2026-12-16T11:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
