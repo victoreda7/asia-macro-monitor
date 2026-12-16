@@ -7,21 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T03:32:42.288231+00:00
+Última coleta: 2026-12-16T03:42:40.228275+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          989
-  🇨🇳 China          940
-  🇹🇼 Taiwan         294
+  🇨🇳 China          941
+  🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  777
 
 ## O que já está no feed (não repita)
 
+  - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
+  - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
   - [china] China's yuan hits more than 2-month low as softer macro data weighs
   - [japan] Reiwa Lucky bags that change due to rising prices
   - [korea] South Korea shares edge up after losses on Fed tightening prospects
   - [taiwan] TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says
-  - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [taiwan] TSMC Up 1.25%; Foxconn Rises 1.7%
   - [japan] Nikkei Stock Average declines as expectations grow that the US Federal Reserve will continue raising interest 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Benchmark Japanese bonds rise as shares sell off globally before BOJ
   - [japan] Japan Manufacturing Sector Accelerates In December - S&P Global
   - [japan] Japan PMI Shows Business Upturn But Angst About Rates, Inflation — Market Talk
-  - [korea] South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T03:32:42+00:00",
+      "published_utc": "2026-12-16T03:42:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
