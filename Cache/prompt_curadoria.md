@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T10:03:34.089079+00:00
+Última coleta: 2026-12-16T10:12:39.951062+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          980
-  🇨🇳 China          936
+  🇨🇳 China          935
   🇹🇼 Taiwan         296
-  🇰🇷 Coreia do Sul  788
+  🇰🇷 Coreia do Sul  789
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
+  - [korea] South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion
   - [korea] [MK Economist] Who Reaps the Rewards of South Korea's 4.1% Growth Forecast?
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
   - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Sebo Manufacturing Engineering Corp To Cancel 2 Billion Won Worth Of Own Shares
   - [japan] Weak Yen, High Procurement Costs to Prolong Japan's Trade Deficit — Market Talk
   - [japan] Dollar advances against yen and Aussie as rate hikes loom
-  - [japan] Japan's IHI Halted Production And Shipments Of Some Products At Fukushima Plant Over Quality Misconduct Relate
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T10:03:34+00:00",
+      "published_utc": "2026-12-16T10:12:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
