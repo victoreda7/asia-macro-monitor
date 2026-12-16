@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T00:23:02.116271+00:00",
- "collected_at_utc": "2026-12-16T00:23:02.116271+00:00",
+ "generated_at_utc": "2026-12-16T00:32:41.766808+00:00",
+ "collected_at_utc": "2026-12-16T00:32:41.766808+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 292,
   "korea": 792
  },
- "elapsed_s": 50.4,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-16T00:15:46+00:00"
+   "newest": "2026-12-16T00:25:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T00:01:13+00:00"
+   "newest": "2026-12-16T00:24:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T08:50:00+09:00"
+   "newest": "2026-12-16T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T00:20:56+00:00"
+   "newest": "2026-12-16T00:30:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,75 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan Dec manufacturing activity hits four-month high, PMI shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00F056:0-japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows/",
+   "published_utc": "2026-12-16T00:30:19+00:00",
+   "title_original": "Japan Dec manufacturing activity hits four-month high, PMI shows",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "304153c66c243805"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 15 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-16T00:30:00+00:00",
+   "title_original": "Interest Rate (December 15 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b98529c0672c54e6"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER +0.3% IN SEPT",
+   "url": "https://www.tradingview.com/news/macenews:4ce2a244f094b:0-japan-oct-machinery-orders-cabinet-office-notes-3-month-moving-average-1-7-for-3rd-straight-m-m-rise-after-0-3-in-sept/",
+   "published_utc": "2026-12-16T00:25:00+00:00",
+   "title_original": "JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER +0.3% IN SEPT",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bb5d2b2396268668"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan’s exports rise in November, but surging imports weigh on trade balance",
+   "url": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
+   "published_utc": "2026-12-16T00:24:45+00:00",
+   "title_original": "Japan’s exports rise in November, but surging imports weigh on trade balance",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f085aa40aa0f340d"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit",
@@ -362,23 +431,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7f0c489a2aacadfe"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's exports rise in November, but surging imports weigh on trade balance",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q072:0-japan-s-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance/",
-   "published_utc": "2026-12-16T00:16:19+00:00",
-   "title_original": "Japan's exports rise in November, but surging imports weigh on trade balance",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ca08ad96f4b6b40f"
   },
   {
    "source_id": "tradingview_live",
@@ -482,6 +534,23 @@
    "live_wire": true,
    "manual": false,
    "id": "0d63ccd994b347db"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan exports rise 11.5% year/year in November",
+   "url": "https://www.investing.com/news/economy-news/japan-exports-rise-115-yearyear-in-november-5088613",
+   "published_utc": "2026-12-16T00:07:13+00:00",
+   "title_original": "Japan exports rise 11.5% year/year in November",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ee562a70c00b73b0"
   },
   {
    "source_id": "nhk_politics",
@@ -605,23 +674,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6d339d1b4613f732"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan exports rise 11.5% year/year in November",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4U0A8S:0-japan-exports-rise-11-5-year-year-in-november/",
-   "published_utc": "2026-12-15T23:58:57+00:00",
-   "title_original": "Japan exports rise 11.5% year/year in November",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "38fa1bf7f695cc0a"
   },
   {
    "source_id": "tradingview_live",
@@ -3320,23 +3372,6 @@
    "live_wire": false,
    "manual": false,
    "id": "05e83678de0b4541"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 14 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-15T00:30:00+00:00",
-   "title_original": "Interest Rate (December 14 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1d420b75cedce638"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51943,40 +51978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "19ad2cebdc5ef0a5"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan's factory activity expands in November, PMI shows",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcEkxVkdVSHNaOWJkdmd2UjVQQUk3QjVHbkVSZTNUU25ieGJHUWIweUM3MTlRbnlpSzg5V2pPOE9LN29rWl9ONUFlWHBZMV92dzNHSWFEbkZQb3EwUVZiQjctZ2dzQkpSbkR1UklOZGx4MXVzRW9DeXB0N08ybmNMTWtWYXhTWjdQNE5iNGlBZ3ZQbU5LbEdkUF9Wdw?oc=5",
-   "published_utc": "2026-11-24T00:35:00+00:00",
-   "title_original": "Japan's factory activity expands in November, PMI shows",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b43081a538c5be29"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Nikkei Asia webinar 'The Global Chip Game: Our predictions for 2027'",
-   "url": "https://asia.nikkei.com/business/technology/nikkei-asia-webinar-the-global-chip-game-our-predictions-for-2027",
-   "published_utc": "2026-11-24T00:12:40.787891+00:00",
-   "title_original": "Nikkei Asia webinar 'The Global Chip Game: Our predictions for 2027'",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "261d1fdf239d9a76"
   },
   {
    "source_id": "manual_ia",

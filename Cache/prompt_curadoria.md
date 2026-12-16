@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T00:23:02.116271+00:00
+Última coleta: 2026-12-16T00:32:41.766808+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          976
@@ -17,14 +17,18 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Dec manufacturing activity hits four-month high, PMI shows
+  - [japan] Interest Rate (December 15 2026)
+  - [japan] JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER 
+  - [japan] Japan’s exports rise in November, but surging imports weigh on trade balance
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
-  - [japan] Japan's exports rise in November, but surging imports weigh on trade balance
   - [japan] JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COM
   - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows
   - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
   - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
   - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [japan] JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICA
+  - [japan] Japan exports rise 11.5% year/year in November
   - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
   - [japan] JAPAN NOV EXPORTS POST 15TH STRAIGHT Y/Y RISE
   - [japan] MNI: JAPAN NOV EXPORTS +11.5% Y/Y; OCT +20.5%
@@ -32,7 +36,6 @@ Total: 3000 manchetes
   - [japan] Japan records trade deficit for 7th month in a row in November
   - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
   - [japan] JAPAN NOV EXPORT Y/Y RISE LED BY COMPUTER CHIPS, MINERAL FUELS, CHIPMAKING EQUIPMENT
-  - [japan] Japan exports rise 11.5% year/year in November
   - [china] China Qinfa Group Gives Update on Coal-Mining Subsidiary in Indonesia
   - [japan] JAPAN NOV EXPORTS POST 10TH DOUBLE-DIGIT PCT GAIN THIS YEAR IN BOUNCEBACK FROM SLUGGISH EXPORTS CAUSED BY HIGH
   - [japan] JAPAN NOV IMPORTS MARK 9TH DOUBLE-DIGIT PCT RISE THIS YEAR AS IRAN WAR, WEAK YEN HAVE PUSHED UP CRUDE OIL PRIC
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Will the "bad price rise" caused by the supply shock be resolved after the spring of 2027 after the last-minut
   - [japan] Unprecedented political intervention in Suruga Bank's fraudulent loan issue, behind-the-scenes details behind 
   - [japan] FX options: Key expiry levels for EUR, JPY, AUD and more
-  - [china] Volvo explores new manufacturing arrangements with Geely in Belgium, China
-  - [japan] G20 Leaders Declaration Adjusts “avoidance of export restrictions on important minerals, etc.” based on Japan’
-  - [china] US trade chief eyes short term China truce extension ahead of Trump-Xi meeting
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T00:23:02+00:00",
+      "published_utc": "2026-12-16T00:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
