@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T02:32:48.872025+00:00
+Última coleta: 2026-12-16T02:42:42.741689+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          940
+  🇨🇳 China          941
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  785
+  🇰🇷 Coreia do Sul  784
 
 ## O que já está no feed (não repita)
 
@@ -35,7 +35,7 @@ Total: 3000 manchetes
   - [china] The central bank launches 53.5 billion yuan overnight reverse repurchase operation
   - [china] Trump Warns Against Pushing Jensen Huang’s Chip Genius to China
   - [japan] Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision
-  - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
+  - [japan] Prime Minister Takaichi announces “soon announcement of national security strategy” at Japan-U.S. summit meeti
   - [taiwan] Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%
   - [japan] Benchmark Japanese bonds rise as shares sell off globally before BOJ
   - [japan] Japan Manufacturing Sector Accelerates In December - S&P Global
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T02:32:49+00:00",
+      "published_utc": "2026-12-16T02:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
