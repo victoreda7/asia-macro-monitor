@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T07:52:40.757565+00:00
+Última coleta: 2026-12-16T08:02:42.254032+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          981
@@ -17,6 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters
+  - [japan] Meiwa Corporation - To Buy Back Up To 12.3% Own Shares Worth 3.5 Billion Yen
+  - [japan] BOJ Current Account Balances by Sector (Nov.)
   - [china] Copper rebounds from one-year low on risks to Chinese imports
   - [china] NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses B
   - [japan] Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate busines
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] How Smuggling Nvidia Chips Into China Actually Works
   - [korea] Labor unions protest against the Bank of Korea's relocation to Sejong... “Undermining monetary policy stabilit
   - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
-  - [japan] Japan's November oil import price in yen hits record as Iran war drags on
-  - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
-  - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T07:52:40+00:00",
+      "published_utc": "2026-12-16T08:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
