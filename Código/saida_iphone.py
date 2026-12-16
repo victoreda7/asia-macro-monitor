@@ -4,6 +4,7 @@ Saídas para o iPhone — roda logo depois de fetch_asia_news.py na coleta.
 
     python3 saida_iphone.py            gera Cache/widget.json e manda o aviso
     python3 saida_iphone.py --teste    mostra o aviso que sairia, sem enviar
+    python3 saida_iphone.py --enviar-teste    manda um aviso de teste ao canal
 
 1. Cache/widget.json: versão leve do feed (o widget do iPhone lê no máximo
    512 KB e o feed.json passa de 2 MB).
@@ -165,6 +166,11 @@ def enviar(topico: str, aviso: dict) -> bool:
 
 
 def main() -> int:
+    if "--enviar-teste" in sys.argv:
+        ok = enviar(os.environ.get("NTFY_TOPICO", "").strip(), {
+            "title": "Teste · Ásia Macro", "message": "O pop-up do monitor está funcionando."})
+        print("→ teste: " + ("enviado" if ok else "falhou"), flush=True)
+        return 0 if ok else 1
     teste = "--teste" in sys.argv
     agora = datetime.now(timezone.utc)
     feed = json.loads(FEED_PATH.read_text("utf-8"))

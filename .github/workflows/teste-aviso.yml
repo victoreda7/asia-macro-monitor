@@ -1,0 +1,19 @@
+name: Testar aviso no iPhone
+
+# Só manual: manda um aviso de teste ao canal do ntfy. Não coleta nem commita.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar aviso de teste
+        env:
+          NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
+        run: python3 "Código/saida_iphone.py" --enviar-teste
