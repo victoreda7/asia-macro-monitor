@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T03:56:33.661952+00:00
+Última coleta: 2026-12-16T04:02:42.405404+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
-  🇨🇳 China          941
-  🇹🇼 Taiwan         292
+  🇯🇵 Japão          987
+  🇨🇳 China          943
+  🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  777
 
 ## O que já está no feed (não repita)
 
   - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
   - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
+  - [taiwan] Wei Zhejia announced that TSMC will settle in Texas. Economics Minister: The most advanced manufacturing proce
   - [japan] Japan November crude import volume up 1%
   - [china] China's yuan hits more than 2-month low as softer macro data weighs
   - [japan] Reiwa Lucky bags that change due to rising prices
   - [korea] South Korea shares edge up after losses on Fed tightening prospects
+  - [china] Copper Climbs From One-Year Low Amid Risks to Chinese Imports
   - [taiwan] TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says
   - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [taiwan] TSMC Up 1.25%; Foxconn Rises 1.7%
@@ -35,13 +37,16 @@ Total: 3000 manchetes
   - [japan] Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update
   - [taiwan] Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing
   - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
+  - [china] China's 10-Year Bond Yield Falls Below 1.5% as PBOC Easing Bets Rise
   - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
   - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
   - [korea] South Korean won tumbles over 1%, other Asian currencies muted
   - [japan] Retail companies accelerate preparations for food tax cuts
+  - [china] China Telecom-Backed DITO Subsidiary Misses Senior Debt Interest Payment
   - [japan] “Supporting personal consumption by raising interest rates” – Is the Bank of Japan’s logic valid? (NRI researc
   - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
+  - [china] Shanghai Futures Exchange Acts Again to Ease Copper Squeeze as Fog Disrupts Imports
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
   - [japan] Japan’s November export growth misses forecasts, energy costs widen trade deficit
   - [japan] Japan's exports increased by 11.5% year-on-year in November, the lowest growth rate since February | Internati
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows
   - [china] The central bank launches 53.5 billion yuan overnight reverse repurchase operation
   - [china] Trump Warns Against Pushing Jensen Huang’s Chip Genius to China
-  - [japan] Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision
-  - [japan] Prime Minister Takaichi announces “soon announcement of national security strategy” at Japan-U.S. summit meeti
-  - [taiwan] Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%
-  - [japan] Benchmark Japanese bonds rise as shares sell off globally before BOJ
-  - [japan] Japan Manufacturing Sector Accelerates In December - S&P Global
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T03:56:33+00:00",
+      "published_utc": "2026-12-16T04:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
