@@ -7,23 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T18:02:55.501787+00:00
+Última coleta: 2026-12-16T18:12:39.267924+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
-  🇨🇳 China          928
-  🇹🇼 Taiwan         299
+  🇯🇵 Japão          978
+  🇨🇳 China          927
+  🇹🇼 Taiwan         301
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
+  - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
   - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
   - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
-  - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133B
   - [japan] JPMorgan e BofA financiarão fábricas de chips em Nova York, apoiadas pelo Japão, no valor de US$ 21 bilhões, i
   - [japan] JPMorgan, BofA to finance $21 billion Japan-backed chip fabs in New York, Nikkei reports
+  - [taiwan] TSMC raises 2nm SRAM cell current by 7% as A14 advances
   - [japan] JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York
   - [china] Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips
   - [china] AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports
@@ -40,7 +42,6 @@ Total: 3000 manchetes
   - [china] ByteDance Prioritizes AI Training as Computing Capacity Tightens
   - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
-  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
   - [china] Chinese electronics chairman quits after US Nvidia chip indictment
   - [taiwan] Think tank forecasts Taiwan's GDP to grow 6.25% in 2027
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon
   - [taiwan] TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan
   - [japan] Ahead of the Bank of Japan meeting on December 17-18, Japan Post Bank's regular savings will drop to 0.500% pe
-  - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T18:02:55+00:00",
+      "published_utc": "2026-12-16T18:12:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
