@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T12:02:44.794568+00:00
+Última coleta: 2026-12-16T12:12:42.762817+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          935
-  🇹🇼 Taiwan         300
+  🇨🇳 China          934
+  🇹🇼 Taiwan         301
   🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
+  - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
   - [china] BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report
   - [china] How Nvidia Chief Executive Jensen Huang Got Involved in China's Chip and Espionage Scandal
   - [taiwan] TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
   - [korea] U.S. Congress Seeks AI Chip Export Records for 10 Countries, Including South Korea
   - [japan] Dollar advances against yen and Aussie as rate hikes loom By Reuters
-  - [china] China's May Face Subdued Consumption in Near Term — Market Talk
-  - [china] China May Face Subdued Consumption in Near Term — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T12:02:45+00:00",
+      "published_utc": "2026-12-16T12:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
