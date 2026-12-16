@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T09:22:42.150500+00:00",
- "collected_at_utc": "2026-12-16T09:22:42.150500+00:00",
+ "generated_at_utc": "2026-12-16T09:35:04.467711+00:00",
+ "collected_at_utc": "2026-12-16T09:35:04.467711+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 943,
-  "taiwan": 294,
+  "japan": 980,
+  "china": 942,
+  "taiwan": 293,
   "korea": 785
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 171.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T02:29:20+00:00"
+   "newest": "2026-12-16T00:32:11+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T06:01:10+00:00"
+   "newest": "2026-12-16T04:54:18+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T09:19:47+00:00"
+   "newest": "2026-12-16T09:28:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T08:48:18+00:00"
+   "newest": "2026-12-16T09:24:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -161,9 +161,9 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 27,
    "error": "",
-   "newest": "2026-12-15T22:44:20+00:00"
+   "newest": "2026-12-15T09:38:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T18:01:40+09:00"
+   "newest": "2026-12-16T18:27:48+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T18:07:23+09:00"
+   "newest": "2026-12-16T18:31:09+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:44:19+00:00"
+   "newest": "2026-12-16T07:51:45+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T09:21:34+00:00"
+   "newest": "2026-12-16T09:33:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T04:12:52+00:00"
+   "newest": "2026-12-16T07:12:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:37:51+00:00"
+   "newest": "2026-12-16T08:44:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216001982:0-yen-weakens-further-in-face-of-relentless-dollar-strength-market-talk/",
+   "published_utc": "2026-12-16T09:33:00+00:00",
+   "title_original": "Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6fc43cf68eec939b"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "The yen price has fallen slightly, with the US expected to continue raising interest rates from next year onward.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+   "published_utc": "2026-12-16T09:31:09+00:00",
+   "title_original": "円相場 小幅に値下がり 米が来年以降も利上げ続ける見方で",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "79fe349452963626"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -954,10 +989,10 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
-   "title_en": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
+   "title_en": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
    "published_utc": "2026-12-16T05:59:00+00:00",
-   "title_original": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
+   "title_original": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
    "region": "china",
    "topics": [
     "industrial"
@@ -966,7 +1001,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3e71b0e01dba8080"
+   "id": "cbbd32ae0b3f5582"
   },
   {
    "source_id": "gn_kr_mk",
@@ -1364,23 +1399,6 @@
    "live_wire": true,
    "manual": false,
    "id": "85071199e023996d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R02X:0/",
-   "published_utc": "2026-12-16T03:21:25+00:00",
-   "title_original": "TSMC escolhe o Texas para seu novo campus de fabricação de chips de US$ 22,6 bilhões, diz governador",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "0d308fffc9ca775b"
   },
   {
    "source_id": "investing_live",
@@ -51957,23 +51975,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d6f3bb06b857dd91"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Vanke To Hold Bondholder Meeting On December 8 For Yuan Notes Due December 15",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45L052:0-china-vanke-to-hold-bondholder-meeting-on-december-8-for-yuan-notes-due-december-15/",
-   "published_utc": "2026-11-24T09:55:15+00:00",
-   "title_original": "China Vanke To Hold Bondholder Meeting On December 8 For Yuan Notes Due December 15",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a4be1399df0c5d20"
   },
   {
    "source_id": "manual_ia",

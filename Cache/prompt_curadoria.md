@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T09:22:42.150500+00:00
+Última coleta: 2026-12-16T09:35:04.467711+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          943
-  🇹🇼 Taiwan         294
+  🇯🇵 Japão          980
+  🇨🇳 China          942
+  🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  785
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk
+  - [japan] The yen price has fallen slightly, with the US expected to continue raising interest rates from next year onwa
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
@@ -52,11 +54,9 @@ Total: 3000 manchetes
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
-  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [korea] South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix
   - [china] ‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade
-  - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
-  - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T09:22:42+00:00",
+      "published_utc": "2026-12-16T09:35:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
