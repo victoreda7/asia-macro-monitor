@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T00:12:50.023544+00:00
+Última coleta: 2026-12-16T00:23:02.116271+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          975
+  🇯🇵 Japão          976
   🇨🇳 China          940
   🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
+  - [japan] Japan's exports rise in November, but surging imports weigh on trade balance
+  - [japan] JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COM
+  - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows
   - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
   - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
   - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Volvo explores new manufacturing arrangements with Geely in Belgium, China
   - [japan] G20 Leaders Declaration Adjusts “avoidance of export restrictions on important minerals, etc.” based on Japan’
   - [china] US trade chief eyes short term China truce extension ahead of Trump-Xi meeting
-  - [japan] Japan regional banks' bond issuance soars sevenfold in funding race
-  - [china] Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance
-  - [china] China’s First-Tier Home Prices Return to Annual Growth, but Recovery Remains Fragile
-  - [japan] Fed tightening dims outlook for another US-Japan yen intervention
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T00:12:50+00:00",
+      "published_utc": "2026-12-16T00:23:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
