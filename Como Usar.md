@@ -300,5 +300,6 @@ um aviso só por coleta. Países e temas ficam no topo do arquivo.
 
 O aviso só liga com o secret `NTFY_TOPICO` no GitHub (Settings → Secrets and
 variables → Actions), com o mesmo nome do canal assinado no app. Apagar o secret
-desliga. A variável `PAINEL_URL`, opcional, faz o toque em um aviso com várias
-notícias abrir o painel.
+desliga. Tocar em um aviso com várias notícias abre o painel no Cloudflare; a
+variável `PAINEL_URL`, opcional, troca esse endereço. O app de avisos com o ícone
+do Fuji fica no branch `app-iphone`.

@@ -44,7 +44,7 @@ jobs:
         continue-on-error: true
         env:
           NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
-          PAINEL_URL: ${{ vars.PAINEL_URL }}
+          PAINEL_URL: ${{ vars.PAINEL_URL || 'https://asia-macro-monitor.pages.dev/' }}
         run: python3 "Código/saida_iphone.py"
 
       # Prompt de curadoria na versão do painel web (a IA devolve o JSON no
