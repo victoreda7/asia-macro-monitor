@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T10:32:43.370322+00:00
+Última coleta: 2026-12-16T10:42:41.443423+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          981
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Citi sees NZD/JPY falling below ¥80 in coming months
   - [china] China Longyuan Power Approves Capital Increase To Jiangmen Wind Power
   - [japan] JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering inc
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Ahn Cheol-soo: Unauthorized Export of GPUs Worth 29.2 Billion Won Uncovered; Calls for Stronger International 
   - [korea] Hyun Song Shin: BOK Relocation Outside Seoul Would Undermine Domestic and International Confidence; Union Also
   - [taiwan] TSMC's most advanced processes to remain in Taiwan: Minister
-  - [japan] BOJ Governor Could Strike Hawkish Tone After Friday's Meeting — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T10:32:43+00:00",
+      "published_utc": "2026-12-16T10:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
