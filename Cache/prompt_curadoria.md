@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T17:42:42.106085+00:00
+Última coleta: 2026-12-16T17:46:39.188771+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          924
-  🇹🇼 Taiwan         301
-  🇰🇷 Coreia do Sul  795
+  🇯🇵 Japão          977
+  🇨🇳 China          929
+  🇹🇼 Taiwan         300
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
@@ -45,6 +45,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
   - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
+  - [china] The world should tell China to strengthen its currency
   - [china] BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report
   - [japan] [Illustrated] Governor Ueda to raise interest rates for the seventh time, the most in the post-war period = Ba
   - [japan] Governor Ueda plans to raise interest rates for the seventh time, the most since the war, at Bank of Japan dec
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The 10-Point: China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans — WSJ Newsletter
   - [china] AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more
   - [japan] Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm
-  - [japan] Citi sees NZD/JPY falling below ¥80 in coming months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T17:42:42+00:00",
+      "published_utc": "2026-12-16T17:46:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

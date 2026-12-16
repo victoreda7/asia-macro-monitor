@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T17:42:42.106085+00:00",
- "collected_at_utc": "2026-12-16T17:42:42.106085+00:00",
+ "generated_at_utc": "2026-12-16T17:46:39.188771+00:00",
+ "collected_at_utc": "2026-12-16T17:46:39.188771+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 980,
-  "china": 924,
-  "taiwan": 301,
-  "korea": 795
+  "japan": 977,
+  "china": 929,
+  "taiwan": 300,
+  "korea": 794
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 41.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -46,12 +46,12 @@
    "newest": "2026-12-16T16:36:00+00:00"
   },
   {
-   "source_id": "gn_asia_ft",
-   "name": "FT Asia",
+   "source_id": "ft",
+   "name": "Financial Times",
    "ok": true,
-   "count": 30,
+   "count": 215,
    "error": "",
-   "newest": "2026-12-16T05:20:49+00:00"
+   "newest": "2026-12-16T17:12:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-16T17:24:38+00:00"
+   "newest": "2026-12-16T17:42:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T17:41:54+00:00"
+   "newest": "2026-12-16T17:45:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -826,6 +826,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a02fd75e5b0b01b7"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "The world should tell China to strengthen its currency",
+   "url": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
+   "published_utc": "2026-12-16T11:44:07+00:00",
+   "title_original": "The world should tell China to strengthen its currency",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0e151fb5728bc39a"
   },
   {
    "source_id": "tradingview_live",
@@ -1388,7 +1405,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-12-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Nov.)",
    "region": "japan",
@@ -1400,7 +1417,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2c2af84d181803d1"
+   "id": "16a7aad3707170f4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -1522,6 +1539,24 @@
    "live_wire": false,
    "manual": false,
    "id": "83ed4eb012afa2d3"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+   "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536",
+   "published_utc": "2026-12-16T07:12:40+00:00",
+   "title_original": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5043c9c3f8edd715"
   },
   {
    "source_id": "focus_taiwan",
@@ -2658,6 +2693,23 @@
    "id": "453438134be73632"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Trump-Xi bonhomie conceals deep US-China tensions",
+   "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972",
+   "published_utc": "2026-12-15T23:49:03+00:00",
+   "title_original": "Trump-Xi bonhomie conceals deep US-China tensions",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8aafa6a20695249a"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "네이버페이 머니스토리",
    "title_en": "They say the economic growth rate will exceed 4% next year, but why can’t I feel it?",
@@ -3054,23 +3106,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d8079fa9797bf734"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Trump-Xi bonhomie conceals deep US-China tensions",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXdjN0hNSG5wOTFuSzZDMWdVRXd6TU5sSmwweDFoOUwwSmtmZDFGb1hLWmJ2anZLU1F1UFBkX28xa3A3dV9CT2FQc2xiZkE3QWlNaFpyQ1dMeHQzNEFXOG5uZHlDS3ZSSi00WEhEVDlzZ05mc2xXbHYwWk56RFd3OWwtM3M?oc=5",
-   "published_utc": "2026-12-15T16:04:23+00:00",
-   "title_original": "Trump-Xi bonhomie conceals deep US-China tensions",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "42ab7297da8cc2f9"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -3656,8 +3691,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -3670,7 +3705,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -4064,6 +4099,24 @@
    "live_wire": false,
    "manual": false,
    "id": "17815d2ec0cf9c26"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s investment on course for biggest annual drop",
+   "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d",
+   "published_utc": "2026-12-15T07:36:29+00:00",
+   "title_original": "China’s investment on course for biggest annual drop",
+   "region": "china",
+   "topics": [
+    "activity",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01a43df7b560c181"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -4561,6 +4614,23 @@
    "id": "cd291420a631e565"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+   "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df",
+   "published_utc": "2026-12-15T05:00:17+00:00",
+   "title_original": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "be7152c2adca554a"
+  },
+  {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
    "title_en": "Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
@@ -4612,8 +4682,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -4626,7 +4696,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5412,7 +5482,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Comprehensive Data Set",
-   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
    "published_utc": "2026-12-14T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Comprehensive Data Set",
    "region": "japan",
@@ -5423,7 +5493,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "468a4c720e2b3a84"
+   "id": "31793e3ca183cdaf"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5668,10 +5738,10 @@
    "id": "22d4079744922e2b"
   },
   {
-   "source_id": "gn_asia_ft",
+   "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Has Japan missed a chance to create a chip industry champion?",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1hyQWFJbDNBY3VXbjRiUXVkTGdtZ281cV9PeU0wZGxUUnlveDRWN0ZnSGdRcEkwOFpVc0VaSlJ5SWwtYi13ZV9xYVdkR3FfY0ZQOXZhbS1sVWlwYTFzUmNJcGFxaExWcEhIUEhxRlFzRFRSTmZKbHNUMlBqUUNsUWtLY08?oc=5",
+   "url": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a",
    "published_utc": "2026-12-14T21:00:07+00:00",
    "title_original": "Has Japan missed a chance to create a chip industry champion?",
    "region": "japan",
@@ -5682,7 +5752,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4fff31e6286c06d1"
+   "id": "1baf2b47744820e2"
   },
   {
    "source_id": "toyo_keizai",
@@ -5824,8 +5894,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -5839,7 +5909,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -6169,8 +6239,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -6184,7 +6254,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -6606,6 +6676,23 @@
    "id": "89c4e7da94464913"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+   "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+   "published_utc": "2026-12-14T10:32:32+00:00",
+   "title_original": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9f7f56b9e492e531"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "China Lifts Sanctions on German Company in ASML Supply Chain",
@@ -7006,6 +7093,24 @@
    "id": "28e2d0f7f6a585ef"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Japan’s Takaichi pushes through controversial food tax cut",
+   "url": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d",
+   "published_utc": "2026-12-14T08:59:00+00:00",
+   "title_original": "Japan’s Takaichi pushes through controversial food tax cut",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a3dc6fd017ae6f97"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "The Oita Branch of the Bank of Japan raises its assessment of the prefecture's economy as \"moderately recovering\" for the first time in 1 year and 2 months, and the business conditions index reaches its lowest level since March of last year.",
@@ -7184,7 +7289,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
    "published_utc": "2026-12-14T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -7195,7 +7300,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7697eea28acb163f"
+   "id": "f2c08f76f7609a1f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -7336,21 +7441,22 @@
    "id": "c667194809e1cf1b"
   },
   {
-   "source_id": "gn_asia_ft",
+   "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Key Nvidia China partner cuts financing for chip purchases",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYm5idEF6b2NzY0txMlVpVmpYTDlURnFkQ1NKZUJuUERDbGpmRTJhQm4za1JjN2hXMGhEU3hmZE50c3ZnQzVFTC1GX1hIeDV1amRfTHRNOTdkSDVEb0FYeEZXY0FaREdpZXFfa3I4UnNJc245eFRadml4dklRekNtbWdmWDQ?oc=5",
-   "published_utc": "2026-12-14T06:29:43+00:00",
+   "url": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
+   "published_utc": "2026-12-14T06:28:40+00:00",
    "title_original": "Key Nvidia China partner cuts financing for chip purchases",
    "region": "china",
    "topics": [
+    "fiscal",
     "industrial"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "a755e8daaf531872"
+   "id": "02880b35db492952"
   },
   {
    "source_id": "gn_jp_investing",
@@ -7579,6 +7685,24 @@
    "live_wire": false,
    "manual": false,
    "id": "858644003cd412d2"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Japan Inc reports most bullish sentiment in three decades",
+   "url": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0",
+   "published_utc": "2026-12-14T02:50:56+00:00",
+   "title_original": "Japan Inc reports most bullish sentiment in three decades",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01913946de20f9a2"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7853,7 +7977,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 10)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
    "published_utc": "2026-12-14T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 10)",
    "region": "japan",
@@ -7864,7 +7988,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4ae06e203f95ce1d"
+   "id": "a78a829464870897"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -8058,7 +8182,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Summary and Outline",
-   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
    "published_utc": "2026-12-13T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Summary and Outline",
    "region": "japan",
@@ -8069,7 +8193,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "bba396f21d11150e"
+   "id": "8c583bc6b851ece1"
   },
   {
    "source_id": "nikkei_asia",
@@ -8975,10 +9099,10 @@
    "id": "3f8a9f4b32eeb509"
   },
   {
-   "source_id": "gn_asia_ft",
+   "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenYtN1F1SVdYc0d0ak0zWEcxY2RYUEZCbjA1UWg0czhGZkFEazVPZ0hqUm1oYU5ERFBKaWcwNS1ra1NFbXJCNXRodkhsZ2dNRHN0a29HWGdQdVhNUzRyVWNmb0pibzFKdEVuZUNNbGllMzgxbVZYYk1kdUxtdjJuQUZfOVg?oc=5",
+   "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996",
    "published_utc": "2026-12-12T10:30:06+00:00",
    "title_original": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
    "region": "korea",
@@ -8989,7 +9113,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f4470dcfc3e2ed47"
+   "id": "23585651382c0f53"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -9655,6 +9779,23 @@
    "live_wire": true,
    "manual": false,
    "id": "c547d6830382db55"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+   "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65",
+   "published_utc": "2026-12-11T16:58:04+00:00",
+   "title_original": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "acb4af9c3668a3f4"
   },
   {
    "source_id": "nikkei_asia",
@@ -11125,10 +11266,27 @@
    "id": "38433a0b86704f74"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "UK to agree increased tariffs on Chinese EVs",
+   "url": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa",
+   "published_utc": "2026-12-11T05:00:30+00:00",
+   "title_original": "UK to agree increased tariffs on Chinese EVs",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "435b50210a9867e4"
+  },
+  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Semiannual Report on Currency and Monetary Control (Summary)",
-   "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
    "published_utc": "2026-12-11T05:00:00+00:00",
    "title_original": "Semiannual Report on Currency and Monetary Control (Summary)",
    "region": "japan",
@@ -11139,7 +11297,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "656ef6e8214e62f2"
+   "id": "0b3ab9fbe4ba61a9"
   },
   {
    "source_id": "nikkei_asia",
@@ -12587,6 +12745,23 @@
    "id": "a2d9a98765ffa224"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+   "url": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b",
+   "published_utc": "2026-12-10T16:23:50+00:00",
+   "title_original": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5e201930b86ec09"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
@@ -12740,6 +12915,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f2b4c65ee6248fb5"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Trump says US and China will extend trade truce",
+   "url": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6",
+   "published_utc": "2026-12-10T14:36:18+00:00",
+   "title_original": "Trump says US and China will extend trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "462b481ebae79731"
   },
   {
    "source_id": "investing_live",
@@ -13797,6 +13989,23 @@
    "id": "0eb90a81f764da50"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China's economy expands over 11 times since WTO accession",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qR1ZTSk1kRzgtZzdkT3NWSHowSTBEdEZ1cEFlM2V1d0VEWlVwMU5leXJEdDhpUEhQMEx3M29kNHRwVkVmTFI5ekRlNVJIcTlCdUNPZENSS2Z0OC1zWDdtMFlWMV9qTlhzdDlxcW5SdUtTaFpDb2pOMHZ6em8?oc=5",
+   "published_utc": "2026-12-10T08:06:15+00:00",
+   "title_original": "China's economy expands over 11 times since WTO accession",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3f9528c84c9f98c9"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Yoshiko Sakurai makes an urgent proposal for the defense budget bill, saying, ``It has the same meaning as surrendering to China.'' ``The Prime Minister's explanation is hard to believe.'' (Daily Shincho)",
@@ -14817,6 +15026,23 @@
    "id": "f4a8d841f0663741"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+   "url": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f",
+   "published_utc": "2026-12-10T02:28:17+00:00",
+   "title_original": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "22e57186353ba565"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "논객닷컴",
    "title_en": "[Knock Knock One Spoon] The interest rate gap between Korea and the United States has widened again... Where will the base interest rate be at the top next year?",
@@ -14924,7 +15150,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
    "published_utc": "2026-12-10T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
    "region": "japan",
@@ -14935,7 +15161,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9e4fd62dae6ed6e2"
+   "id": "290f5bae017d8059"
   },
   {
    "source_id": "gn_kr_bok",
@@ -15655,7 +15881,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Corporate Goods Price Index (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
    "published_utc": "2026-12-09T23:50:00+00:00",
    "title_original": "Corporate Goods Price Index (Nov.)",
    "region": "japan",
@@ -15666,7 +15892,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "1ce2685f18259546"
+   "id": "5ec7034e957d030d"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -17497,6 +17723,23 @@
    "id": "eeb1d0d69dda215a"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Japan protests to Lutnick as row over $550bn funding escalates",
+   "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0",
+   "published_utc": "2026-12-09T05:00:23+00:00",
+   "title_original": "Japan protests to Lutnick as row over $550bn funding escalates",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "672ed0c5204096b5"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Five opposition parties in the House of Councilors: Consumption tax reduction bill: “Debate has not deepened, further deliberation”",
@@ -18306,6 +18549,7 @@
    "region": "korea",
    "topics": [
     "monetary",
+    "activity",
     "trade"
    ],
    "lang_original": "en",
@@ -19276,6 +19520,24 @@
    "id": "33162be8edcc7d59"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Korea head defends raising rates in face of AI boom",
+   "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f",
+   "published_utc": "2026-12-08T12:42:10+00:00",
+   "title_original": "Bank of Korea head defends raising rates in face of AI boom",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c99dda7f651ebdb4"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Como o presidente-executivo da Nvidia, Jensen Huang, se viu envolvido em um escândalo envolvendo chips e espionagem na China",
@@ -19535,23 +19797,6 @@
    "live_wire": false,
    "manual": false,
    "id": "78369371a58c1b40"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Bank of Korea head defends raising rates in face of AI boom",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWM3UVNHSkZvenJkcWw1TEN2UFY4ajNGS01lTng2bzUwbnJRVE10VEkwbHFuWjgxTDlkbVcycFdXY1Q3SmxPbWJnWVJMT0dTOW41S0ktT2RzSnpYU0ZqdDdiZzlkdTJoV1c0TFRRaUFGUWh3UHBMWkhKOGxpZ2VzWEMycDI?oc=5",
-   "published_utc": "2026-12-08T10:05:45+00:00",
-   "title_original": "Bank of Korea head defends raising rates in face of AI boom",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "60825d6959359991"
   },
   {
    "source_id": "gn_asia_ft",
@@ -20193,11 +20438,11 @@
    "id": "3be8a31f56f0770f"
   },
   {
-   "source_id": "gn_asia_ft",
+   "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "url": "https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231",
+   "published_utc": "2026-12-08T05:00:37+00:00",
    "title_original": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
    "region": "china",
    "topics": [
@@ -20207,31 +20452,14 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "49d4976362158a80"
+   "id": "a135b96c5568f8ad"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "South Korea holds opportunities beyond the chipmakers",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaV9fR0h3VzJPZkR3bW9rSHpyaE9EMERHdXR6VVYxdVhtMXRFU2RHYlE3RDB5b3htSUtxUlFnVGVMcUItMmZadmpnZWVIQkUyQ0tCUVZsaHJPYk5NMzRWMUhIYnRBM3FkYW1FODRIZGV0RDN0dENwODh2ZUJsYXljNDdReUc?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
-   "title_original": "South Korea holds opportunities beyond the chipmakers",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20fe8beba6cda08c"
-  },
-  {
-   "source_id": "gn_asia_ft",
+   "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Chinese smugglers reroute AI chips through Europe",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
-   "published_utc": "2026-12-08T05:01:05+00:00",
+   "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+   "published_utc": "2026-12-08T05:00:29+00:00",
    "title_original": "Chinese smugglers reroute AI chips through Europe",
    "region": "china",
    "topics": [
@@ -20241,7 +20469,24 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8530f624bf232c94"
+   "id": "ab3108c96a4a3af2"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "South Korea holds opportunities beyond the chipmakers",
+   "url": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590",
+   "published_utc": "2026-12-08T05:00:28+00:00",
+   "title_original": "South Korea holds opportunities beyond the chipmakers",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "61faf2dd61d7f23c"
   },
   {
    "source_id": "yahoo_business",
@@ -20435,23 +20680,6 @@
    "id": "ba15bb17d03edd73"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China’s exports jump by a third despite pushback from EU and US",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdLLTZGLUtsWllLOGVQb1lwWlBrYmktMGF4RGdzVHBlMWFXekdoTVZZQXlzLXdsaWhMdHF6R1JaazBJeTEtZDdVMVNpMUl2U0ZISVliQzFNX3BlT21RT291X2xtWXctSzdhRV8tSUl1X1Nfb0VsT2lhRS1WNEpiY2dnRUk?oc=5",
-   "published_utc": "2026-12-08T03:33:20+00:00",
-   "title_original": "China’s exports jump by a third despite pushback from EU and US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a60a7346957ac258"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
    "title_en": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
@@ -20535,6 +20763,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d68eaa516d5fd4a8"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China’s exports jump by a third despite pushback from EU and US",
+   "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce",
+   "published_utc": "2026-12-08T03:14:05+00:00",
+   "title_original": "China’s exports jump by a third despite pushback from EU and US",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5fee420ef0226de3"
   },
   {
    "source_id": "nhk_economy",
@@ -20940,7 +21185,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Warning against Scams Using the Bank of Japan's Name",
-   "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+   "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
    "published_utc": "2026-12-08T01:00:00+00:00",
    "title_original": "Warning against Scams Using the Bank of Japan's Name",
    "region": "japan",
@@ -20951,7 +21196,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "1ef64f3dd7ea36ab"
+   "id": "5b530d13999f4990"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -22074,6 +22319,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5c0c33b92f4c5c72"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China signals loose fiscal policy for 2027",
+   "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4",
+   "published_utc": "2026-12-07T11:12:21+00:00",
+   "title_original": "China signals loose fiscal policy for 2027",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e2ebf82414a698f7"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -23373,7 +23636,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Consumption Activity Index",
-   "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
    "published_utc": "2026-12-07T05:00:00+00:00",
    "title_original": "Consumption Activity Index",
    "region": "japan",
@@ -23384,7 +23647,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "d3d9f294ad8ba496"
+   "id": "59b2bbbcbbf50853"
   },
   {
    "source_id": "gn_tw_cna",
@@ -24010,7 +24273,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
    "region": "japan",
@@ -24021,13 +24284,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ffe5678bcf0bef09"
+   "id": "ecc0af743ea26243"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan's Transactions with the Government (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Bank of Japan's Transactions with the Government (Nov.)",
    "region": "japan",
@@ -24038,13 +24301,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "95ebbd4b4b90db14"
+   "id": "cb5d5cef445f9fed"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Market Operations by the Bank of Japan (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Market Operations by the Bank of Japan (Nov.)",
    "region": "japan",
@@ -24055,7 +24318,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "15e8c4fb1cbb8884"
+   "id": "3a96331d55ef0236"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -27238,7 +27501,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
    "published_utc": "2026-12-04T07:00:00+00:00",
    "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
    "region": "japan",
@@ -27249,7 +27512,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "891f3faf115bfb87"
+   "id": "bf3cbe24b3fa66ec"
   },
   {
    "source_id": "investing_econ",
@@ -28311,6 +28574,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ecf41cab08a45a25"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
+   "url": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4",
+   "published_utc": "2026-12-03T21:00:10+00:00",
+   "title_original": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "00b9d5152a0e1f34"
   },
   {
    "source_id": "gn_kr_mk",
@@ -31239,7 +31519,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
    "published_utc": "2026-12-02T23:50:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances (Projections for Dec.)",
    "region": "japan",
@@ -31250,7 +31530,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "2d6a36a576dae9fd"
+   "id": "ef17abf01ded5d86"
   },
   {
    "source_id": "tradingview_live",
@@ -32619,7 +32899,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
    "published_utc": "2026-12-02T08:00:00+00:00",
    "title_original": "Collateral Accepted by the Bank of Japan (End of Nov.)",
    "region": "japan",
@@ -32630,7 +32910,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3b83ccc879766efb"
+   "id": "0b30c8da39bdaaa3"
   },
   {
    "source_id": "mof_jp",
@@ -32945,6 +33225,23 @@
    "live_wire": true,
    "manual": false,
    "id": "ee3fa8ba511d467e"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China hits back at US over business ‘risk’ warning",
+   "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb",
+   "published_utc": "2026-12-02T05:57:52+00:00",
+   "title_original": "China hits back at US over business ‘risk’ warning",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9b3b3d3dd3067bf4"
   },
   {
    "source_id": "gn_asia_ft",
@@ -33856,7 +34153,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 30)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
    "published_utc": "2026-12-02T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 30)",
    "region": "japan",
@@ -33867,7 +34164,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ccd57842c7edaed4"
+   "id": "428f5ecfd7f55152"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -33976,7 +34273,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
    "published_utc": "2026-12-01T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
    "region": "japan",
@@ -33987,7 +34284,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "600f2ebefec78cb0"
+   "id": "6afed31cf727034a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -35697,7 +35994,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bond Market Survey (November 2026)",
-   "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+   "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
    "published_utc": "2026-12-01T07:00:00+00:00",
    "title_original": "Bond Market Survey (November 2026)",
    "region": "japan",
@@ -35708,7 +36005,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c7e460937de937e8"
+   "id": "34084cf2cb73b5e2"
   },
   {
    "source_id": "tradingview_live",
@@ -36214,7 +36511,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
    "published_utc": "2026-12-01T04:00:00+00:00",
    "title_original": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
    "region": "japan",
@@ -36226,7 +36523,25 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "c53a171db52e861e"
+   "id": "2bdb65a28ef032cb"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+   "published_utc": "2026-12-01T03:42:20+00:00",
+   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9213d7f5c59ed51a"
   },
   {
    "source_id": "investing_live",
@@ -37249,6 +37564,23 @@
    "id": "8fa4d27e206c46e7"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "US warns American companies of ‘heightened’ business risks in China",
+   "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64",
+   "published_utc": "2026-11-30T22:21:54+00:00",
+   "title_original": "US warns American companies of ‘heightened’ business risks in China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "26d1bb72633fb774"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at a critical moment to rebuild its independence...Direct interview with Chairman Shigeru Kane, a native of Japan | Business | Toyo Keizai Online",
@@ -37367,6 +37699,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8a8d055389da8747"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China controls export of ‘legged’ robots with possible military use",
+   "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19",
+   "published_utc": "2026-11-30T18:06:24+00:00",
+   "title_original": "China controls export of ‘legged’ robots with possible military use",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b677afef11955069"
   },
   {
    "source_id": "tradingview_live",
@@ -38800,23 +39149,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bc878dad82f35759"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04de15999b59cc"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -42661,10 +42993,10 @@
    "id": "a2d15bde5bd5effb"
   },
   {
-   "source_id": "gn_asia_ft",
+   "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "EU weighs tighter export controls to prevent battery waste going to China",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpuc0FCRzZjNXFLRFJWSk02YlZ2SkVlV1ZsWTd0ck9Vdnh5bjFuMGc3UHBSdWlFSFpqbkU5dWNjUFV3dWFoTFJLdWZ5RVBWUzUwNWxxQnlIQV95aVhMQnFZSzk5dWpXV1NjTWVSem04ZmsyakVFczBxcUhUdTByTEpDblI?oc=5",
+   "url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65",
    "published_utc": "2026-11-27T13:26:26+00:00",
    "title_original": "EU weighs tighter export controls to prevent battery waste going to China",
    "region": "china",
@@ -42675,7 +43007,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "a156026cc33d457c"
+   "id": "8ac8981dd67aa514"
   },
   {
    "source_id": "tradingview_live",
@@ -44086,7 +44418,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-   "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+   "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
    "published_utc": "2026-11-27T05:00:00+00:00",
    "title_original": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
    "region": "japan",
@@ -44098,7 +44430,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5066ceb34605b10f"
+   "id": "411b2010d021c418"
   },
   {
    "source_id": "gn_kr_bok",
@@ -46842,6 +47174,24 @@
    "id": "b65a43eca42dac79"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China hits back at Trump tariff threat",
+   "url": "https://www.ft.com/content/31ae0162-f946-4e2c-b656-1930baea19d0",
+   "published_utc": "2026-11-26T08:02:13+00:00",
+   "title_original": "China hits back at Trump tariff threat",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1d2d0c89b8a04a18"
+  },
+  {
    "source_id": "gn_asia_ft",
    "source_name": "Financial Times",
    "title_en": "China hits back at Donald Trump’s tariff threat",
@@ -46857,23 +47207,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5878135afccd1f90"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China hits back at Trump tariff threat",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXdLemg3R0M0SkVKVUhMZHdsQmN0X2t0Tk9lYWY4RzFuYzhWUFFxVHQ0WUxkMDhnQTB4dEhoZDJvQ0gzUmhmelROQmRlS2kxdUpXTkI0TkxFM0pVMElQWlE4RmY2UE1UZjQyLUNtdmVJT3k5OE1xOXJvaURWU1hjZmN5anY?oc=5",
-   "published_utc": "2026-11-26T08:02:13+00:00",
-   "title_original": "China hits back at Trump tariff threat",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "67fe07b53b7e93ab"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -47174,24 +47507,6 @@
    "id": "f6e0b890e2b90f3a"
   },
   {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "Bank of Korea raises interest rates amid AI chip boom",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzk0Y3oyNzJsNkNEUm5la3lKMXY0SmhIVVVoU2stSWJvbjdzWVdWWXlBY2VVUHRFSVdlMkdsTEZDRnY4WHlfOF92dDlaVzlWVnpaR2R3V1o4cUYzbWd5TzA4LWc5RG5yOFRJNWRtZm9LVkk2Q21Rd21BS3lhNjg0c3RmdDg?oc=5",
-   "published_utc": "2026-11-26T07:00:55+00:00",
-   "title_original": "Bank of Korea raises interest rates amid AI chip boom",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "91a5d26500ca1dcd"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Korea stands by industrial policy after US tariff proposal",
@@ -47207,6 +47522,24 @@
    "live_wire": false,
    "manual": false,
    "id": "86013b7d46280e9d"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Korea raises interest rates amid AI chip boom",
+   "url": "https://www.ft.com/content/823af978-e22b-49a4-a2a1-52867a6520fa",
+   "published_utc": "2026-11-26T06:59:54+00:00",
+   "title_original": "Bank of Korea raises interest rates amid AI chip boom",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a876434b8374ef4"
   },
   {
    "source_id": "nhk_economy",
@@ -49215,6 +49548,23 @@
    "id": "138c5e69b2309fc8"
   },
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "North Korea closes Swiss diplomatic office in row over children’s camp",
+   "url": "https://www.ft.com/content/5b320dc9-ff58-4036-9f84-b4cb66cf9556",
+   "published_utc": "2026-11-25T16:02:06+00:00",
+   "title_original": "North Korea closes Swiss diplomatic office in row over children’s camp",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff9822c0d2174377"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "KBS 뉴스",
    "title_en": "The Bank of Korea decides the base interest rate today (26th)... Should I raise it to 3.25% per year?",
@@ -50554,7 +50904,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-11-25T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -50565,7 +50915,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "9774b75f82219d2f"
+   "id": "549870a4319d8a4a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51128,7 +51478,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (November 20)",
-   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
    "published_utc": "2026-11-25T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (November 20)",
    "region": "japan",
@@ -51139,7 +51489,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "b60553de54255b1d"
+   "id": "be444052708be6fb"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51303,7 +51653,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
-   "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
    "region": "japan",
@@ -51314,13 +51664,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7938c77a2dbbd364"
+   "id": "b4f8915b3b052508"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Oct.)",
-   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
    "published_utc": "2026-11-24T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Oct.)",
    "region": "japan",
@@ -51331,7 +51681,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "7a678b389c279217"
+   "id": "64a6caaf258be850"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51630,356 +51980,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2fabf54975ecc4c7"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "US government restricts AI semiconductor exports to Southeast Asia and Brazil due to suspicions of Nvidia Huang Tightening restrictions on China | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965571?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-24T21:00:00+00:00",
-   "title_original": "エヌビディア･フアン氏の疑惑でアメリカ政府が東南アジアやブラジル向けAI半導体輸出を規制 中国への締め付け強化 | ビジネス | 東洋経済オンライン",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0c6f889beff52697"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Bank of Korea Seen Resuming Rate Hikes as AI Boom Stokes Growth",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhjMEI0ZTFqMlludWdDOUltWFhuM3U3SDJSeVZ0TGxTenc3VzRNTm9DNVp1ald2LU1fbmJJaUpmSE1mRzVaR2YzVkRaalZqU2RucjdTalhkeFNqYlJRbm9fX1cwYTBUWEFHOWR5c2VaMUhUWU9xV0h5dkhMSlJ5ZVRQNTJYMkRXOTNIakZCUm81RGJiVDhWSC1qLWRQX2hubXB0Ym5WY25FQ01NZk1JWlRzWFQ?oc=5",
-   "published_utc": "2026-11-24T21:00:00+00:00",
-   "title_original": "Bank of Korea Seen Resuming Rate Hikes as AI Boom Stokes Growth",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "33c01074db9f7351"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Prime Minister Takaichi instructs the formulation of the second supplementary budget bill, including disaster response costs (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vSnFEZE5vU2hWaEY4VjhSbTVyQ3c4Q2JsRm1ieVhDSFluUWdJQ1VObkt0ZUhPUzdhQnNoQ09NY0lzd0NwS1k2NzhIWHdueHJGYklTeUxuN2hlR09JRzNGM0p3bkFHdmpqUHlwaENPazFQd3FSUWI3NjB2NlN4aFE?oc=5",
-   "published_utc": "2026-11-24T20:53:16+00:00",
-   "title_original": "高市総理 第2次補正予算案の編成指示 災害対応の費用など盛り込む（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e52c716ef1265bf1"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Corporate Japan logs record first-half profit on AI demand, soft yen",
-   "url": "https://asia.nikkei.com/business/companies/corporate-japan-logs-record-first-half-profit-on-ai-demand-soft-yen",
-   "published_utc": "2026-11-24T20:52:41.305436+00:00",
-   "title_original": "Corporate Japan logs record first-half profit on AI demand, soft yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "976344bdc10dbb61"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Prime Minister Takaichi intends to support Japan's future finances with the huge proceeds from the sale of Bank of Japan ETFs, indicating that he will position them as a source of funds for new special accounts in important areas | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965681?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-24T20:50:00+00:00",
-   "title_original": "日銀ETFの巨額売却益で将来の日本財政をサポート､高市首相は重要分野での新たな特別会計の財源に位置付ける考え示す | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "87038f08758aee6a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "Investing.com 한국어",
-   "title_en": "Will Korea tighten its belt again? 54% of bond market experts say “base rate hike in November” By EBN",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41aUU1NVItRTNmVUlPazJScjQ3TzY4V3hmWko5X3pYZUg2QWZTdXBhdTNSLUlRaWNvWEMtZThoTTNSM1JRZ2JxbEtoaXJlX0NNV3FZbTJ3R2ExT29XWkVVVW9fYk5XZFUtTDN4bkQ0eDQ?oc=5",
-   "published_utc": "2026-11-24T20:42:20+00:00",
-   "title_original": "한은 다시 긴축 나서나…채권시장 전문가 54% \"11월 기준금리 인상\" By EBN",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "30bc1e8f69757367"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Formulation of second supplementary budget plan expected to be limited to Kumamoto earthquake recovery, etc.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261125de80904",
-   "published_utc": "2026-11-24T20:38:00+00:00",
-   "title_original": "第2次補正予算案編成へ 熊本地震復旧などに限定の見通し",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "47d0ded3307f0151"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "NEWS TAGGED TAIWAN SEMICONDUCTOR SUPPLY CHAIN",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmUwN2kxMkdVaFE5RHRreXhrNWYzdjRhZ0JPNE54czlqWW8yclZEV2NTUncwSVZFSWs5cXB5QVBoT1NxMXp2OU5hdW1PaGZjSUg4LXBCbllzeHEzVGxfS3k1YU9LUEJVUm5hXzJJaGdvT2o4ZEhLWEtmYnpsWGh0aFkxdw?oc=5",
-   "published_utc": "2026-11-24T20:15:51+00:00",
-   "title_original": "NEWS TAGGED TAIWAN SEMICONDUCTOR SUPPLY CHAIN",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e3b832537db0719f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stock Story",
-   "title_en": "Credo Technology Group Holding, Navitas Semiconductor, SiTime, Rambus, and SK hynix stocks trade down, what you need to know",
-   "url": "https://www.tradingview.com/news/stockstory:e67ff7bd6094b:0-credo-technology-group-holding-navitas-semiconductor-sitime-rambus-and-sk-hynix-stocks-trade-down-what-you-need-to-know/",
-   "published_utc": "2026-11-24T20:00:49+00:00",
-   "title_original": "Credo Technology Group Holding, Navitas Semiconductor, SiTime, Rambus, and SK hynix stocks trade down, what you need to know",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9a143e615969f0e7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Ibiden Stocks Soar 14.98% as AI Substrate Maker Leads Tokyo's Chip Rebound",
-   "url": "https://www.tradingview.com/news/gurufocus:079277572094b:0-ibiden-stocks-soar-14-98-as-ai-substrate-maker-leads-tokyo-s-chip-rebound/",
-   "published_utc": "2026-11-24T17:59:08+00:00",
-   "title_original": "Ibiden Stocks Soar 14.98% as AI Substrate Maker Leads Tokyo's Chip Rebound",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a8cb6b73ac3a2fb1"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社电报",
-   "title_en": "To prevent fluctuations and guarantee the monthly extension, the central bank will carry out a 7-day reverse repurchase operation of 500 billion yuan. The MLF volume reduction in November will be extended to 200 billion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9OOHpqUVJ3TWhKUGdJR2hqbnljeDIwb1J4RnpUS0dlUTFFcW1mdjl1X0g0Q2lFcWhudmhjRzcyTVpYbjUyWFE?oc=5",
-   "published_utc": "2026-11-24T17:52:19+00:00",
-   "title_original": "防波动、保跨月 央行将开展5000亿元7天期逆回购操作 11月MLF缩量续作2000亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3188654da296a7c9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Advantest Stocks Jump 12.45% as Tokyo Chip Testers Lead Huang Rebound",
-   "url": "https://www.tradingview.com/news/gurufocus:8e3f8407c094b:0-advantest-stocks-jump-12-45-as-tokyo-chip-testers-lead-huang-rebound/",
-   "published_utc": "2026-11-24T17:36:30+00:00",
-   "title_original": "Advantest Stocks Jump 12.45% as Tokyo Chip Testers Lead Huang Rebound",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "db576e554fb5eefa"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia Faces Fresh China Chip Restrictions Despite Huang's Return",
-   "url": "https://www.tradingview.com/news/gurufocus:1981d3afa094b:0-nvidia-faces-fresh-china-chip-restrictions-despite-huang-s-return/",
-   "published_utc": "2026-11-24T16:58:36+00:00",
-   "title_original": "Nvidia Faces Fresh China Chip Restrictions Despite Huang's Return",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "804089c1dfe1a892"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US Readies Tariff Hike on China, EU Goods as Soon as Tuesday",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3RsSGwydkRvZkItUUlRQUxrS1RfZ3dJNV85NnJIYl9yclIxQXdxMElGNmQwVW56TENkU3duY3lnaXAyV0Q0elhEZXdVQlJsZTg0czUyM0Q3RHJUbjdyUjhBcmNyRW1La1RPVU1PemkzNFh0X1FrTC05M1RPRk1lWm9ja3ZiaUFQVUV5MmwzOHRGenNDNjdHUmtiMFlfNUZIOEM0OE05V0V4aDRKZGdZ?oc=5",
-   "published_utc": "2026-11-24T16:16:51+00:00",
-   "title_original": "US Readies Tariff Hike on China, EU Goods as Soon as Tuesday",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0492a8f453cf6759"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "800 billion yuan MLF + 500 billion yuan reverse repurchase, the central bank’s long-term “combination punch” was launched on November 25",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tRlpEWWdVcWhxTm5tdmJlTk1JaHdYVmUxMDZNMFl4bjlJX0hXcjA0SGxXRGctQ0VRRUREZmJYQWUtcFotYmxqSndCaGNpTlByUExEeWRURXlMdHhVWWM5UDMxbWU1ak53cy13cjMtanVYRjRmenBzQw?oc=5",
-   "published_utc": "2026-11-24T15:59:48+00:00",
-   "title_original": "8000亿元MLF+5000亿元逆回购，央行长短“组合拳”11月25日落地",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "389a67f730613382"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China probes Shanghai party boss Chen Jining, marking fourth Politburo member to fall since 2025",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWENXdFJEUVN5WUF1ODgwSWdpRUZiSWk0UVFoX3QzbVF4N19LRDJmaUdpTm1ZVlU2Rmx2Zm5hX1RleFg2aDRjWlN6QTBCM1JNc0VOZ2FRbEFvVUYyNF96REhoU0RsUTVyVkYzUXVfdmFHaTQxMnk2WVZQWU1XR25NaGV0TERXS2RtVmR6bVBCZ1loZHRzZzlQajlZdjkySHhpdDJV?oc=5",
-   "published_utc": "2026-11-24T14:56:18+00:00",
-   "title_original": "China probes Shanghai party boss Chen Jining, marking fourth Politburo member to fall since 2025",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6ab9b3e8d2edbe14"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China extends suspension of ban on US-bound gallium, germanium, antimony exports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N4750F2:0-china-extends-suspension-of-ban-on-us-bound-gallium-germanium-antimony-exports/",
-   "published_utc": "2026-11-24T14:38:40+00:00",
-   "title_original": "China extends suspension of ban on US-bound gallium, germanium, antimony exports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "36b58e2fb254b847"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "https://www.mrjjxw.com/",
-   "title_en": "U.S. technology stocks have collectively pulled back; the central bank will launch an 800 billion yuan MLF operation; 86 mobile applications that illegally collect and use personal information have been exposed; the Shenzhou 24 manned spacecraft will be launched tomorrow | Every evening participation",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkQm5HamhudkdLaWNqZVBvUTFxVEk5anl0TTdHRnIzWHJibWJVaVN4cHF6UXo0RXAtejZVRVFKZFVOSjJBUnF5WXo4clBKT0kyU1VMdm9iQnZtY2NOeFpBc1V4anlEQQ?oc=5",
-   "published_utc": "2026-11-24T14:38:32+00:00",
-   "title_original": "美股科技股集体回调；央行将开展8000亿元MLF操作；86款违规收集使用个人信息的移动应用被曝光；神舟二十四号载人飞船明日发射丨每经晚参",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7470c9e212563365"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Government Keeps Gradual Economic Recovery Outlook;Notes Sluggish Consumer Spending amid Rising Costs, Warns of Inflationary Impact of Iran War",
-   "url": "https://www.tradingview.com/news/macenews:61a73e702094b:0-japan-government-keeps-gradual-economic-recovery-outlook-notes-sluggish-consumer-spending-amid-rising-costs-warns-of-inflationary-impact-of-iran-war/",
-   "published_utc": "2026-11-24T14:07:00+00:00",
-   "title_original": "Japan Government Keeps Gradual Economic Recovery Outlook;Notes Sluggish Consumer Spending amid Rising Costs, Warns of Inflationary Impact of Iran War",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b5b7f2c2f2e93349"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Japan PM Takaichi orders officials to compile 2nd extra budget for FY 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMU1QYTRGUHdGSWk2V3hVSHdVV1V6U01WN3pKNXUzdnRFczR2VUR3OTVoNmg3TXM4WXdrRmdWazAwdVVCLU4yaXQ4VzBkbE1BLXVSUkJmSkluUQ?oc=5",
-   "published_utc": "2026-11-24T08:00:00+00:00",
-   "title_original": "BREAKING NEWS: Japan PM Takaichi orders officials to compile 2nd extra budget for FY 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eb0fdfba2f3eef04"
   },
   {
    "source_id": "manual_ia",
