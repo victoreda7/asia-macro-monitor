@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T12:52:41.658204+00:00
+Última coleta: 2026-12-16T13:02:43.268598+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          977
-  🇨🇳 China          935
-  🇹🇼 Taiwan         301
+  🇨🇳 China          934
+  🇹🇼 Taiwan         302
   🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
   - [china] Chinese electronics chairman quits after US Nvidia chip indictment
   - [taiwan] Think tank forecasts Taiwan's GDP to grow 6.25% in 2027
-  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
+  - [taiwan] KMT Taipei councilor detained over alleged NT$11 million subsidy fraud
   - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
   - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion
   - [korea] [MK Economist] Who Reaps the Rewards of South Korea's 4.1% Growth Forecast?
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
-  - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T12:52:41+00:00",
+      "published_utc": "2026-12-16T13:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
