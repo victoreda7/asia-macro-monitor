@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T05:32:40.823605+00:00",
- "collected_at_utc": "2026-12-16T05:32:40.823605+00:00",
+ "generated_at_utc": "2026-12-16T05:42:51.689792+00:00",
+ "collected_at_utc": "2026-12-16T05:42:51.689792+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 983,
   "china": 948,
-  "taiwan": 291,
-  "korea": 778
+  "taiwan": 292,
+  "korea": 777
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 29.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T05:26:06+00:00"
+   "newest": "2026-12-16T05:36:53+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": "",
    "newest": "2026-12-15T09:38:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T14:12:13+09:00"
+   "newest": "2026-12-16T14:12:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:17:22+00:00"
+   "newest": "2026-12-16T05:17:52+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T04:34:14+00:00"
+   "newest": "2026-12-16T05:17:52+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T05:21:23+00:00"
+   "newest": "2026-12-16T05:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T02:00:00+00:00"
+   "newest": "2026-12-16T05:26:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan’s trade gap widens as imports outpace exports",
+   "url": "https://www.tradingview.com/news/seekingalpha:d6f87e04b094b:0-japan-s-trade-gap-widens-as-imports-outpace-exports/",
+   "published_utc": "2026-12-16T05:37:25+00:00",
+   "title_original": "Japan’s trade gap widens as imports outpace exports",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3790e863d08f585"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China, U.S. Agree to Cooperate on Semiconductors, State Media Says",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216000048:0-china-u-s-agree-to-cooperate-on-semiconductors-state-media-says/",
+   "published_utc": "2026-12-16T05:33:00+00:00",
+   "title_original": "China, U.S. Agree to Cooperate on Semiconductors, State Media Says",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "17945aef8d6cc61b"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Trump and Xi pledge chip cooperation at final summit of year, China says",
@@ -362,21 +396,21 @@
    "id": "336981a03a81be4b"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China, U.S. Agree to Cooperate on Semiconductors, State Media Says",
-   "url": "https://www.tradingview.com/news/DJN_DN20261216000028:0-china-u-s-agree-to-cooperate-on-semiconductors-state-media-says/",
-   "published_utc": "2026-12-16T05:18:00+00:00",
-   "title_original": "China, U.S. Agree to Cooperate on Semiconductors, State Media Says",
-   "region": "china",
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank's Board of Supervisors will hold a meeting tomorrow. Lin Bofeng advocates that interest rates should not be raised | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TU0N3bVFSY1Z1RlpBb1Y5czl5VjFMcThSVkhsMFZZcTgycUFrSFo5X3U2MlpnM0N6a0NtekhFdUlseHVrUDE4LTlaUkhsNGZUeWZxd1Q4SWxKTjZoeEE?oc=5",
+   "published_utc": "2026-12-16T05:26:00+00:00",
+   "title_original": "央行理監事會明舉行林伯豐主張不應升息| 產經",
+   "region": "taiwan",
    "topics": [
-    "industrial"
+    "monetary"
    ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
    "manual": false,
-   "id": "db76f97e9b463e9f"
+   "id": "12c2bdaab08d6d6a"
   },
   {
    "source_id": "investing_live",
@@ -675,7 +709,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the backdrop of labor shortages and wage increases, the Japanese economy enters a new phase [#Opportunity explanation]",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tUTBlN3JFaFE3enhYT2ZIa0drVW44QkRyVncwd3hMSUpUWWptc2NqS2NrTzdsbUZrclMwcHZ5bkMtN256aDc3bnFYaTY5bWhuOW9zWkM2c3djV0lzdTUwZlZTWWZaSWhXNjYzVUMtQ3hMZmYxVXh0QkRJay0tbEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaEhnbHBaWjM4c3lRQ3A5Y0VUaTVEbmpQMWpERldaa1ZkY0k4YUlmY0I2Qi15Vy0tdVVFeE5mTVdycnB4b2lzUWJHQmNmREVjMzJmMkFCSzBhZmU2QU5rang1REdxaC1xb3pCc1JvMTFtQjlGbmxSZ0ludHBMMlh5X2Y2QWFLa2l2?oc=5",
    "published_utc": "2026-12-16T02:52:00+00:00",
    "title_original": "日銀、今年3度目の利上げへ…なぜペースアップ？ 人手不足・賃上げ背景に 日本経済は新たな局面へ【 #きっかけ解説",
    "region": "japan",
@@ -686,7 +720,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4c3f507f0687028c"
+   "id": "37ebc025f5814bbb"
   },
   {
    "source_id": "yahoo_business",
@@ -1471,23 +1505,6 @@
    "live_wire": true,
    "manual": false,
    "id": "028b784ac62f496a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICAL EQUIPMENT",
-   "url": "https://www.tradingview.com/news/macenews:3ed33e007094b:0-japan-nov-exports-to-us-6-6-y-y-9th-straight-rise-oct-23-9-led-by-autos-engines-industrial-electrical-equipment/",
-   "published_utc": "2026-12-16T00:08:00+00:00",
-   "title_original": "JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICAL EQUIPMENT",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0d63ccd994b347db"
   },
   {
    "source_id": "investing_econ",
@@ -9147,7 +9164,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
+   "source_name": "凤凰网",
    "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
    "published_utc": "2026-12-11T11:33:14+00:00",
@@ -51961,23 +51978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "51892151ad6746ed"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "a trillion dollars in exports. I wrote another miracle. It has increased 10,000 times in 62 years si..",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xUmlkVUJmQ2tESWx1dF9uaU9mMVIzZjZKYW5Vd1ZkdnlBYk1PV1JqQ1RpemE1c2REc0dCb2N3Q2VtYzBwcHhCOURNVlJfLVNnc0VZdUJ3?oc=5",
-   "published_utc": "2026-11-24T08:32:24+00:00",
-   "title_original": "a trillion dollars in exports. I wrote another miracle. It has increased 10,000 times in 62 years si..",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b267e48f9588ae23"
   },
   {
    "source_id": "manual_ia",
