@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T12:32:43.284392+00:00
+Última coleta: 2026-12-16T12:42:43.270717+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          977
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
   - [china] Chinese electronics chairman quits after US Nvidia chip indictment
   - [taiwan] Think tank forecasts Taiwan's GDP to grow 6.25% in 2027
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] [MK Economist] Who Reaps the Rewards of South Korea's 4.1% Growth Forecast?
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
   - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
-  - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T12:32:43+00:00",
+      "published_utc": "2026-12-16T12:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
