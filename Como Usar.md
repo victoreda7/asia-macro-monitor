@@ -289,3 +289,15 @@ Existia um `test_filters.py` com 74 casos do núcleo. Foi removido porque não �
 necessário para rodar, mas ele pegou cinco bugs antes da primeira coleta — vale
 regerar antes de qualquer mexida grande no `asia_config.py`. Peça e ele volta
 em segundos.
+
+## Widget e aviso no iPhone
+
+Depois de cada coleta, `Código/saida_iphone.py` gera `Cache/widget.json` (as 30
+manchetes mais novas, que o widget do Claude lê) e manda um aviso pelo app ntfy
+com o que entrou de novo: Japão e China, temas Monetária, Inflação e Atividade,
+um aviso só por coleta. Países e temas ficam no topo do arquivo.
+
+O aviso só liga com o secret `NTFY_TOPICO` no GitHub (Settings → Secrets and
+variables → Actions), com o mesmo nome do canal assinado no app. Apagar o secret
+desliga. A variável `PAINEL_URL`, opcional, faz o toque em um aviso com várias
+notícias abrir o painel.

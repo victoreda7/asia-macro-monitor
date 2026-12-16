@@ -37,6 +37,16 @@ jobs:
       - name: Coletar notícias
         run: python3 "Código/fetch_asia_news.py"
 
+      # Versão leve do feed para o widget do iPhone e aviso (pop-up) pelo ntfy.
+      # Sem o secret NTFY_TOPICO o aviso fica desligado. Falha aqui não pode
+      # derrubar a coleta.
+      - name: Widget e aviso no iPhone
+        continue-on-error: true
+        env:
+          NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
+          PAINEL_URL: ${{ vars.PAINEL_URL }}
+        run: python3 "Código/saida_iphone.py"
+
       # Prompt de curadoria na versão do painel web (a IA devolve o JSON no
       # chat, a pessoa cola no painel). Sai com as estatísticas desta coleta.
       - name: Gerar prompt de curadoria
@@ -47,6 +57,9 @@ jobs:
           git config user.name "asia-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
           git add "Cache/feed.json" "Cache/translation_cache.json" "Cache/first_seen_cache.json" "Cache/prompt_curadoria.md" "Monitor de Notícias Macro.html"
+          for f in "Cache/widget.json" "Cache/avisos_enviados.json"; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "sem mudanças desde a última coleta"
           else
