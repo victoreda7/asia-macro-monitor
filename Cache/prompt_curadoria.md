@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T14:52:44.503236+00:00
+Última coleta: 2026-12-16T15:02:44.215456+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -30,6 +30,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
   - [china] BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report
   - [japan] [Illustrated] Governor Ueda to raise interest rates for the seventh time, the most in the post-war period = Ba
+  - [japan] Governor Ueda plans to raise interest rates for the seventh time, the most since the war, at Bank of Japan dec
   - [china] How Nvidia Chief Executive Jensen Huang Got Involved in China's Chip and Espionage Scandal
   - [taiwan] TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon
   - [taiwan] TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] UK CPI annual growth rate remained at 3.6% in November and the central bank is expected to raise interest rate
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus
   - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
-  - [china] China stocks wobble, HK dips as investors focus on US-China talks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T14:52:44+00:00",
+      "published_utc": "2026-12-16T15:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
