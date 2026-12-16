@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T10:22:42.286642+00:00
+Última coleta: 2026-12-16T10:32:43.370322+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          934
+  🇯🇵 Japão          981
+  🇨🇳 China          935
   🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
+  - [china] China Longyuan Power Approves Capital Increase To Jiangmen Wind Power
   - [japan] JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering inc
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip
   - [japan] [The editor-in-chief explains the New Year issue of the quarterly report] Accelerating polarization of busines
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Hyun Song Shin: BOK Relocation Outside Seoul Would Undermine Domestic and International Confidence; Union Also
   - [taiwan] TSMC's most advanced processes to remain in Taiwan: Minister
   - [japan] BOJ Governor Could Strike Hawkish Tone After Friday's Meeting — Market Talk
-  - [japan] [Editorial] “Fiscal policy is temporary and selective” The Bank of Korea Governor is correct (JoongAng Ilbo Ja
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T10:22:42+00:00",
+      "published_utc": "2026-12-16T10:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
