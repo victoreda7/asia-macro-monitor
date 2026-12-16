@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T13:52:44.632049+00:00
+Última coleta: 2026-12-16T14:02:45.801928+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          933
+  🇨🇳 China          932
   🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  787
+  🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
@@ -41,13 +41,14 @@ Total: 3000 manchetes
   - [china] China Longyuan Power Approves Capital Increase To Jiangmen Wind Power
   - [japan] Yen Has Scope to Recover in 2027, But Patience is Key — Market Talk
   - [japan] JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering inc
-  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip
   - [japan] [The editor-in-chief explains the New Year issue of the quarterly report] Accelerating polarization of busines
   - [china] China Vanke proposes 5% upfront payment, 3-year extension for yuan bond due December 28
   - [japan] BOJ Meet, Holiday Season Offer Yen Intervention Windows — Market Talk
   - [taiwan] TSMC picks Texas for $22.6B chipmaking campus
   - [taiwan] Taiwan stocks rebounded strongly on the eve of the central bank's decision, with the New Taiwan dollar rising 
+  - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
   - [japan] Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk
   - [japan] The yen price has fallen slightly due to expectations that the US will continue to raise interest rates from n
   - [taiwan] UK CPI annual growth rate remained at 3.6% in November and the central bank is expected to raise interest rate
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
   - [china] Trump Says U.S. Is Willing to Export More Semiconductors to China
-  - [korea] South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T13:52:44+00:00",
+      "published_utc": "2026-12-16T14:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
