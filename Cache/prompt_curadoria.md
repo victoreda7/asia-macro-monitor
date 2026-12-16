@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T17:46:39.188771+00:00
+Última coleta: 2026-12-16T17:52:44.767141+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          977
-  🇨🇳 China          929
-  🇹🇼 Taiwan         300
+  🇯🇵 Japão          979
+  🇨🇳 China          928
+  🇹🇼 Taiwan         299
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
+  - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
+  - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133B
   - [japan] JPMorgan e BofA financiarão fábricas de chips em Nova York, apoiadas pelo Japão, no valor de US$ 21 bilhões, i
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan
   - [japan] Ahead of the Bank of Japan meeting on December 17-18, Japan Post Bank's regular savings will drop to 0.500% pe
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus — Update
-  - [china] The 10-Point: China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans — WSJ Newsletter
-  - [china] AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more
-  - [japan] Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T17:46:39+00:00",
+      "published_utc": "2026-12-16T17:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
