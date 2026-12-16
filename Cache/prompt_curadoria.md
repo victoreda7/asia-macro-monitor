@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T06:42:45.621814+00:00
+Última coleta: 2026-12-16T06:52:40.012638+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          984
-  🇨🇳 China          946
+  🇨🇳 China          945
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  779
+  🇰🇷 Coreia do Sul  780
 
 ## O que já está no feed (não repita)
 
+  - [china] Analysis-China enters 2027 with upper hand as US trade tensions rumble on
   - [japan] Names of top 10 companies subject to special tax measures to be announced
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
@@ -32,6 +33,7 @@ Total: 3000 manchetes
   - [taiwan] The central bank's Board of Supervisors will hold a meeting tomorrow. Lin Bofeng advocates that interest rates
   - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
   - [china] How Smuggling Nvidia Chips Into China Actually Works
+  - [korea] Labor unions protest against the Bank of Korea's relocation to Sejong... “Undermining monetary policy stabilit
   - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
   - [china] China's 10-Year Bond Yield Falls Below 1.5% as PBOC Easing Bets Rise
   - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
-  - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
-  - [korea] South Korean won tumbles over 1%, other Asian currencies muted
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T06:42:45+00:00",
+      "published_utc": "2026-12-16T06:52:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
