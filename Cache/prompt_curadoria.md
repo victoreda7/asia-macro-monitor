@@ -7,17 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T00:03:39.275102+00:00
+Última coleta: 2026-12-16T00:12:50.023544+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          971
+  🇯🇵 Japão          975
   🇨🇳 China          940
-  🇹🇼 Taiwan         295
-  🇰🇷 Coreia do Sul  794
+  🇹🇼 Taiwan         292
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
+  - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
+  - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
+  - [japan] JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICA
+  - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
+  - [japan] JAPAN NOV EXPORTS POST 15TH STRAIGHT Y/Y RISE
+  - [japan] MNI: JAPAN NOV EXPORTS +11.5% Y/Y; OCT +20.5%
+  - [japan] JAPAN NOV IMPORT Y/Y RISE LED BY CRUDE OIL, LIQUEFIED NATURAL GAS, COMPUTER CHIPS
   - [japan] Japan records trade deficit for 7th month in a row in November
+  - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
+  - [japan] JAPAN NOV EXPORT Y/Y RISE LED BY COMPUTER CHIPS, MINERAL FUELS, CHIPMAKING EQUIPMENT
   - [japan] Japan exports rise 11.5% year/year in November
   - [china] China Qinfa Group Gives Update on Coal-Mining Subsidiary in Indonesia
   - [japan] JAPAN NOV EXPORTS POST 10TH DOUBLE-DIGIT PCT GAIN THIS YEAR IN BOUNCEBACK FROM SLUGGISH EXPORTS CAUSED BY HIGH
@@ -30,9 +40,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan-based Contrel reshuffles management, invests in Deuvtek to deepen semiconductor, laser equipment push
   - [korea] Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Sele
   - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
-  - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
-  - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
   - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
   - [china] US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner
@@ -49,14 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance
   - [china] China’s First-Tier Home Prices Return to Annual Growth, but Recovery Remains Fragile
   - [japan] Fed tightening dims outlook for another US-Japan yen intervention
-  - [japan] Japan bond yields fall as foreign investors reassess fiscal risks
-  - [china] Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips
-  - [china] Trump-Xi bonhomie conceals deep US-China tensions
-  - [china] PRES TRUMP Q&A/G20: AT DINNER WITH CHINA'S XI, TO DISCUSS SEVERAL IMPORTANT ISSUES, LIKE TRADE; G20 PLENARY SE
-  - [china] Xin Yuan Enterprises Says Ocean Vivo Buys 21.94% Stake In Co
-  - [china] EH: Revenue contracted sharply amid regulatory delays; a CNY 1.17 billion injection backs commercialization an
-  - [china] China Removes German Supplier to ASML From Export Control List
-  - [korea] Memecoin: Bithumb opens MEME spot trading against Korean won - 15 Dec 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T00:03:39+00:00",
+      "published_utc": "2026-12-16T00:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
