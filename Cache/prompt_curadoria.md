@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T02:22:42.173732+00:00
+Última coleta: 2026-12-16T02:32:48.872025+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
+  🇯🇵 Japão          985
   🇨🇳 China          940
-  🇹🇼 Taiwan         291
+  🇹🇼 Taiwan         290
   🇰🇷 Coreia do Sul  785
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
+  - [japan] Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
+  - [korea] South Korean won tumbles over 1%, other Asian currencies muted
   - [japan] Retail companies accelerate preparations for food tax cuts
   - [japan] “Supporting personal consumption by raising interest rates” – Is the Bank of Japan’s logic valid? (NRI researc
   - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
@@ -30,12 +33,14 @@ Total: 3000 manchetes
   - [japan] Commonwealth Bank Of Australia Announces Issue Of JPY 12 Bln Worth Of Subordinated Notes
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows
   - [china] The central bank launches 53.5 billion yuan overnight reverse repurchase operation
+  - [china] Trump Warns Against Pushing Jensen Huang’s Chip Genius to China
   - [japan] Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision
   - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [taiwan] Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%
   - [japan] Benchmark Japanese bonds rise as shares sell off globally before BOJ
   - [japan] Japan Manufacturing Sector Accelerates In December - S&P Global
   - [japan] Japan PMI Shows Business Upturn But Angst About Rates, Inflation — Market Talk
+  - [korea] South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks
   - [japan] Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk
   - [korea] S. Korean industry minister visits US for talks on investment, trade issues
   - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
   - [japan] JAPAN NOV EXPORTS POST 15TH STRAIGHT Y/Y RISE
   - [japan] MNI: JAPAN NOV EXPORTS +11.5% Y/Y; OCT +20.5%
-  - [japan] JAPAN NOV IMPORT Y/Y RISE LED BY CRUDE OIL, LIQUEFIED NATURAL GAS, COMPUTER CHIPS
-  - [japan] Japan records trade deficit for 7th month in a row in November
-  - [japan] JAPAN NOV EXPORT Y/Y RISE LED BY COMPUTER CHIPS, MINERAL FUELS, CHIPMAKING EQUIPMENT
-  - [korea] (URGENT) Seoul shares open sharply lower amid renewed AI, inflation woes
-  - [china] China Qinfa Group Gives Update on Coal-Mining Subsidiary in Indonesia
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T02:22:42+00:00",
+      "published_utc": "2026-12-16T02:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
