@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T12:12:42.762817+00:00
+Última coleta: 2026-12-16T12:22:49.513715+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          934
-  🇹🇼 Taiwan         301
+  🇨🇳 China          935
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese electronics chairman quits after US Nvidia chip indictment
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
   - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
   - [korea] U.S. Congress Seeks AI Chip Export Records for 10 Countries, Including South Korea
-  - [japan] Dollar advances against yen and Aussie as rate hikes loom By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T12:12:43+00:00",
+      "published_utc": "2026-12-16T12:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
