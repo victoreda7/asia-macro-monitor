@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T04:22:42.035061+00:00
+Última coleta: 2026-12-16T04:32:40.829848+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          986
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
   - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
   - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Launched 53.5 billion yuan overnight reverse repurchase operation on December 16_Stock Market Di
   - [japan] Commonwealth Bank Of Australia Announces Issue Of JPY 12 Bln Worth Of Subordinated Notes
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows
-  - [china] The central bank launches 53.5 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T04:22:42+00:00",
+      "published_utc": "2026-12-16T04:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
