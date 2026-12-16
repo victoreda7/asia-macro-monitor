@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T09:42:42.088397+00:00
+Última coleta: 2026-12-16T09:52:42.300920+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          940
-  🇹🇼 Taiwan         294
+  🇨🇳 China          938
+  🇹🇼 Taiwan         296
   🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC picks Texas for $22.6B chipmaking campus
+  - [taiwan] Taiwan stocks rebounded strongly on the eve of the central bank's decision, with the New Taiwan dollar rising 
   - [japan] Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk
   - [japan] The yen price has fallen slightly due to expectations that the US will continue to raise interest rates from n
   - [taiwan] UK CPI annual growth rate remained at 3.6% in November and the central bank is expected to raise interest rate
@@ -28,6 +30,7 @@ Total: 3000 manchetes
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
   - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
   - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
+  - [korea] U.S. Congress Seeks AI Chip Export Records for 10 Countries, Including South Korea
   - [china] China's May Face Subdued Consumption in Near Term — Market Talk
   - [china] China May Face Subdued Consumption in Near Term — Market Talk
   - [korea] South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's IHI Halted Production And Shipments Of Some Products At Fukushima Plant Over Quality Misconduct Relate
   - [china] Analysis-China enters 2027 with upper hand as US trade tensions rumble on
   - [japan] Names of top 10 companies subject to special tax measures to be announced
-  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
-  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
-  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T09:42:42+00:00",
+      "published_utc": "2026-12-16T09:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
