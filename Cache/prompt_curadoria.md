@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T08:12:43.383349+00:00
+Última coleta: 2026-12-16T08:22:40.503537+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          981
   🇨🇳 China          942
-  🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  785
+  🇹🇼 Taiwan         293
+  🇰🇷 Coreia do Sul  784
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
   - [china] China's May Face Subdued Consumption in Near Term — Market Talk
+  - [china] China May Face Subdued Consumption in Near Term — Market Talk
   - [korea] South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters
   - [japan] Meiwa Corporation - To Buy Back Up To 12.3% Own Shares Worth 3.5 Billion Yen
   - [japan] BOJ Current Account Balances by Sector (Nov.)
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China, U.S. Agree to Cooperate on Semiconductors, State Media Says
   - [china] Trump and Xi pledge chip cooperation at final summit of year, China says
   - [taiwan] The central bank's Board of Supervisors will hold a meeting tomorrow. Lin Bofeng advocates that interest rates
-  - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
-  - [china] How Smuggling Nvidia Chips Into China Actually Works
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T08:12:43+00:00",
+      "published_utc": "2026-12-16T08:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
