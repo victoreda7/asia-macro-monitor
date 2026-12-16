@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T01:22:43.338453+00:00
+Última coleta: 2026-12-16T01:32:44.254650+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          938
+  🇯🇵 Japão          982
+  🇨🇳 China          940
   🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  790
+  🇰🇷 Coreia do Sul  786
 
 ## O que já está no feed (não repita)
 
+  - [korea] HD Hyundai Electric to Invest KRW111.70B to Build New Power Equipment Manufacturing Facilities in U.S.
+  - [china] Central Bank: Launched 53.5 billion yuan overnight reverse repurchase operation on December 16_Stock Market Di
+  - [japan] Commonwealth Bank Of Australia Announces Issue Of JPY 12 Bln Worth Of Subordinated Notes
+  - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows
+  - [china] The central bank launches 53.5 billion yuan overnight reverse repurchase operation
   - [japan] Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision
   - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [taiwan] Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV EXPORTS +11.5% Y/Y (OCT +20.5%), 15TH STRAIGHT RISE; MEDIAN FORECAST +15.4%
   - [japan] Trade Statistics (November 2026[Provisional])
   - [korea] They say the economic growth rate will exceed 4% next year, but why can’t I feel it?
-  - [taiwan] Taiwan-based Contrel reshuffles management, invests in Deuvtek to deepen semiconductor, laser equipment push
-  - [korea] Samsung Electronics Co Ltd Samsung And Meritage Homes Partner To Bring Samsung Appliances To New Homes In Sele
-  - [korea] LG Innotek to Invest KRW1.049T to Expand Flip-Chip Ball Grid Array Substrate Production in Korea
-  - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
-  - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T01:22:43+00:00",
+      "published_utc": "2026-12-16T01:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
