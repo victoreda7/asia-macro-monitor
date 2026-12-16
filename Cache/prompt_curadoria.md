@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T21:12:41.993385+00:00
+Última coleta: 2026-12-16T21:22:45.165168+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
+  🇯🇵 Japão          983
   🇨🇳 China          922
   🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] Well, the Financial Services Agency will also see it as a problem... If the interest rate is 4%, the interest 
   - [japan] Kyocera President Sakushima talks about the path to doubling profit margins and improving ROE, and rebuilding 
   - [japan] The "28-year cliff" approaching, with daily sales on a "shrinking balance" and Tohan on an "expansion path", t
   - [korea] Samsung Stocks Rise 1.34% in Seoul as Chip Export Hopes Offset Heavy Foreign Selling
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Eases Property Developers’ Bond Financing Rules as Debt Issuance Shrinks
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
   - [china] Chinese electronics chairman quits after US Nvidia chip indictment
-  - [taiwan] Think tank forecasts Taiwan's GDP to grow 6.25% in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T21:12:42+00:00",
+      "published_utc": "2026-12-16T21:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
