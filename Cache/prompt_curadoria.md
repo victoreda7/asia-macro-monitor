@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T09:35:04.467711+00:00
+Última coleta: 2026-12-16T09:42:42.088397+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          942
-  🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  785
+  🇯🇵 Japão          978
+  🇨🇳 China          940
+  🇹🇼 Taiwan         294
+  🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
   - [japan] Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk
-  - [japan] The yen price has fallen slightly, with the US expected to continue raising interest rates from next year onwa
+  - [japan] The yen price has fallen slightly due to expectations that the US will continue to raise interest rates from n
+  - [taiwan] UK CPI annual growth rate remained at 3.6% in November and the central bank is expected to raise interest rate
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus
+  - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
   - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
+  - [korea] [MK Economist] Who Reaps the Rewards of South Korea's 4.1% Growth Forecast?
   - [china] Gd Power Development And Unit Plan To Acquire Some Assets From Controlling Shareholder For 2.5 Billion Yuan
   - [china] King Yuan Electronics Plans To Sell 150 Million New Shares Via Rights Issue
   - [taiwan] TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes
@@ -52,11 +55,8 @@ Total: 3000 manchetes
   - [china] Analysis-China enters 2027 with upper hand as US trade tensions rumble on
   - [japan] Names of top 10 companies subject to special tax measures to be announced
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
-  - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
-  - [korea] South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix
-  - [china] ‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T09:35:04+00:00",
+      "published_utc": "2026-12-16T09:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
