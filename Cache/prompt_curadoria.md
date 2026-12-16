@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T20:02:41.741590+00:00
+Última coleta: 2026-12-16T20:12:47.428549+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          922
+  🇯🇵 Japão          983
+  🇨🇳 China          921
   🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  793
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [japan] SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares
   - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
   - [japan] JPMorgan, BofA to lend to NY semiconductor plants covered under U.S.-Japan deal - Nikkei
+  - [japan] JPMorgan, BofA to lend to NY semiconductor plants covered under US-Japan deal - Nikkei
   - [taiwan] TSMC Stocks Climb 3.79% After Texas Confirms $22.6 Billion Brazos County Chip Campus
   - [japan] Japan's JX Advanced Metals wants to escape copper price trap with chip investment
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] KMT Taipei councilor detained over alleged NT$11 million subsidy fraud
   - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
-  - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T20:02:42+00:00",
+      "published_utc": "2026-12-16T20:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
