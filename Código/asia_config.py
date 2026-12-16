@@ -280,9 +280,28 @@ GOOGLE_NEWS_QUERIES = [
     # ---- Pan-Ásia ----
     {"id": "gn_asia_bloomberg", "name": "Bloomberg Asia", "region": None,
      "q": "site:bloomberg.com (Japan OR China OR Taiwan OR Korea OR yuan OR yen OR won)"},
-    {"id": "gn_asia_ft",    "name": "FT Asia",         "region": None,
-     "q": "site:ft.com (China OR Japan OR Taiwan OR South Korea economy)"},
 ]
+
+# ---------------------------------------------------------------------------
+# Financial Times — RSS oficial por seção (https://www.ft.com/<seção>?format=rss)
+#
+# Substitui a query gn_asia_ft do Google News (16/12/2026): as seções trazem
+# as mesmas matérias, com link direto do ft.com (abre com o login do
+# assinante) e com o subtítulo, que é o que revela o assunto quando o título
+# é editorial — "Japan Inc reports most bullish sentiment in three decades"
+# é o Tankan. São públicas: nenhum login ou cookie entra aqui.
+#
+# Todas viram UMA fonte só ("ft"): a mesma matéria sai em até 8 seções, e
+# fontes separadas fariam o id dela variar de uma coleta para outra, o que
+# repetiria o pop-up no iPhone.
+# ---------------------------------------------------------------------------
+
+FT_URL = "https://www.ft.com/{secao}?format=rss"
+FT_SECOES = (
+    "chinese-economy", "china", "chinese-politics-policy", "chinese-trade",
+    "japanese-economy", "japan", "south-korea", "taiwan",
+    "asia-pacific", "global-economy", "central-banks", "currencies",
+)
 
 # ---------------------------------------------------------------------------
 # Wires ao vivo
@@ -435,10 +454,10 @@ TOPIC_PATTERNS = {
     ),
     "activity": _rx(
         r"\b(economic growth|growth (forecasts?|outlook|targets?|rate)|"
-        r"industrial (production|output)|retail sales|fixed asset investment|"
+        r"industrial (production|output|growth)|retail sales|fixed asset investment|"
         r"investment in fixed assets|"
         r"unemployment|jobless|payrolls?|employment|consumption|"
-        r"econom(y|ies) (grew|expanded|contracted|slowed|shrank)|recession|"
+        r"econom(y|ies) (grew|grows|expand(s|ed)|contract(s|ed)|slow(s|ed)|shrank|shrinks)|recession|"
         r"business (sentiment|confidence)|tankan|"
         r"purchasing managers)\b"
         r"|\b(gdp|pmi)\b"

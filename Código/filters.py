@@ -65,6 +65,11 @@ class NewsItem:
         return asdict(self)
 
 
+def id_estavel(source_id: str, uid: str) -> str:
+    """Id que não depende do título, para fonte que reescreve a manchete."""
+    return hashlib.sha256(f"{source_id}|{uid}".encode("utf-8")).hexdigest()[:16]
+
+
 # ---------------------------------------------------------------------------
 # Motivos de descarte — expostos para diagnóstico, não só para o filtro
 # ---------------------------------------------------------------------------

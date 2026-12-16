@@ -100,7 +100,7 @@ def parse_rss(xml_text: str, limit: int, base: str = "") -> list[dict]:
         if _local(node.tag) not in ("item", "entry"):
             continue
 
-        title = link = pub = src_name = ""
+        title = link = pub = src_name = summary = ""
         for child in node:
             loc = _local(child.tag)
             if loc == "title" and child.text and not title:
@@ -112,10 +112,13 @@ def parse_rss(xml_text: str, limit: int, base: str = "") -> list[dict]:
                 pub = child.text.strip()
             elif loc == "source" and child.text and not src_name:
                 src_name = _clean(child.text)
+            elif loc == "description" and child.text and not summary:
+                summary = _clean(child.text)
 
         if title and link:
             items.append({"title": title, "url": normalize_url(link, base),
-                          "published": pub, "source_name": src_name})
+                          "published": pub, "source_name": src_name,
+                          "summary": summary})
         if len(items) >= limit:
             break
 
@@ -143,6 +146,41 @@ def fetch_rss(source: dict) -> tuple[list[dict], SourceStatus]:
     ok = bool(items)
     return items, SourceStatus(source["id"], source["name"], ok, len(items),
                                "" if ok else "feed vazio ou ilegível")
+
+
+# ---------------------------------------------------------------------------
+# Financial Times
+# ---------------------------------------------------------------------------
+
+def fetch_ft() -> tuple[list[dict], SourceStatus]:
+    """Junta as seções do FT numa fonte só, sem repetir matéria.
+
+    O subtítulo vai em `extra`: conta para o tópico, nunca para o país, e não
+    é gravado no feed. `uid` é o endereço da matéria sem querystring: o FT
+    troca o título ao longo do dia, e com o título no id cada troca viraria
+    notícia nova (e outro pop-up no iPhone).
+    """
+    por_url: dict[str, dict] = {}
+    falhas = seguidas = 0
+    for secao in cfg.FT_SECOES:
+        body = get_text(cfg.FT_URL.format(secao=secao))
+        itens = parse_rss(body or "", cfg.RSS_PER_SOURCE_LIMIT)
+        if not itens:
+            falhas += 1
+            seguidas += 1
+            if seguidas >= 2:   # site fora ou bloqueando: não gasta a coleta insistindo
+                break
+            continue
+        seguidas = 0
+        for it in itens:
+            url = it["url"].split("?", 1)[0]
+            por_url.setdefault(url, {
+                "title": it["title"], "url": url, "published": it["published"],
+                "source_name": "Financial Times", "extra": it["summary"], "uid": url})
+    items = list(por_url.values())
+    ok = bool(items)
+    erro = "" if not falhas else f"{falhas} seção(ões) sem resposta"
+    return items, SourceStatus("ft", "Financial Times", ok, len(items), erro)
 
 
 # ---------------------------------------------------------------------------
@@ -378,7 +416,7 @@ def meta_por_fonte() -> dict[str, dict]:
         meta[src["id"]] = {"scope": src.get("scope", "global"), "fixed_region": None}
     for q in cfg.GOOGLE_NEWS_QUERIES:
         meta[q["id"]] = {"scope": "global", "fixed_region": q.get("region")}
-    for sid in ("investing_live", "tradingview_live"):
+    for sid in ("ft", "investing_live", "tradingview_live"):
         meta[sid] = {"scope": "global", "fixed_region": None}
     return meta
 
@@ -406,6 +444,11 @@ def collect_all(include_live: bool = True) -> tuple[list[tuple[dict, dict]], lis
                 "scope": "global", "fixed_region": q.get("region"),
                 "domestic_jp": False, "live_wire": False}
         jobs.append((lambda x=q: fetch_google_news(x), meta))
+
+    jobs.append((fetch_ft, {
+        "source_id": "ft", "source_name": "Financial Times",
+        "scope": "global", "fixed_region": None,
+        "domestic_jp": False, "live_wire": False}))
 
     if include_live:
         jobs.append((fetch_investing, {

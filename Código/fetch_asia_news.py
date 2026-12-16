@@ -346,6 +346,8 @@ def run_once(include_live: bool = True, explain: bool = False, write: bool = Tru
             region=region,
             topics=topics,
             live_wire=meta["live_wire"],
+            # fonte que troca o título da mesma matéria (FT) manda um uid
+            id=filters.id_estavel(meta["source_id"], row["uid"]) if row.get("uid") else "",
         ))
 
     print(f"→ filtro: {len(kept)} passaram, {sum(rejected.values())} descartados",
