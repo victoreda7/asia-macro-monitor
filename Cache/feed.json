@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T07:32:47.116190+00:00",
- "collected_at_utc": "2026-12-16T07:32:47.116190+00:00",
+ "generated_at_utc": "2026-12-16T07:42:42.491334+00:00",
+ "collected_at_utc": "2026-12-16T07:42:42.491334+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 983,
-  "china": 942,
+  "japan": 984,
+  "china": 941,
   "taiwan": 293,
   "korea": 782
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:15:00+00:00"
+   "newest": "2026-12-15T21:56:51+00:00"
   },
   {
    "source_id": "ked_global",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": "",
    "newest": "2026-12-15T09:38:00+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T16:25:23+09:00"
+   "newest": "2026-12-16T16:33:14+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T06:36:58+00:00"
+   "newest": "2026-12-16T07:04:39+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:53:43+00:00"
+   "newest": "2026-12-16T07:05:30+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T05:01:15+00:00"
+   "newest": "2026-12-16T07:39:44+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T07:31:55+00:00"
+   "newest": "2026-12-16T07:42:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T01:12:59+00:00"
+   "newest": "2026-12-16T04:12:52+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:03:46+00:00"
+   "newest": "2026-12-16T07:37:51+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate business tax",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92481",
+   "published_utc": "2026-12-16T07:33:14+00:00",
+   "title_original": "自民 税制改正詰めの議論 法人事業税の地方再分配で意見交わす",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "23415d2b2045a16b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -3225,6 +3243,24 @@
    "id": "75e4d46109a5cc2d"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "Nvidia extended the account period, restored guarantees, Anthropic subsidized interest... AI central bank started to \"cut reserve requirements and interest rates\"?",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40SzZ6a1NPa0c1Q3RZVkRSX25FbGFqNVB6dzVxNzktT3ltQmxaNFFqNnZLel9yeTk5RElCS0xMRFVYZENuMWZiTkVuMzlMQQ?oc=5",
+   "published_utc": "2026-12-15T08:15:00+00:00",
+   "title_original": "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5337cdf7ecb28977"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "CEO스코어데일리",
    "title_en": "‘OK 4.3%’ Savings deposit interest rate on the rise… Banks also ‘fight back’ by launching 4.2% products",
@@ -3400,24 +3436,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0c18c32b5a5f3c87"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
-   "title_en": "Nvidia extended the account period, restored guarantees, Anthropic subsidized interest... AI central bank started to \"cut reserve requirements and interest rates\"?",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByY1huNDZHNVd2OTJKejBRSS05Wm1YSlRlRV93QVg2MW15T1Y1aFZMOVplWUxUUWpNSGpGY0lZeXowZnNhZjZLSHlJcVJmUW5v?oc=5",
-   "published_utc": "2026-12-15T07:11:51+00:00",
-   "title_original": "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0f7f273a2f91935"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51958,24 +51976,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7c8dca0001fef26c"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "ThePaper.cn",
-   "title_en": "Central Bank: Will launch 500 billion yuan 7-day reverse repurchase operation on November 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFN1U4VV9qTGIyd2FzZGhDYXZySU1pRE9ndlhvcWxTdnFGeWVuNlRiMWNKNDNkNDE0Yi0tYTRrVVNINXBBSm1lVldhcVViTDBEcWRHU2k0LXpVUEs4MmdpWA?oc=5",
-   "published_utc": "2026-11-24T09:34:34+00:00",
-   "title_original": "央行：11月25日将开展5000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1e76ede17ef3679"
   },
   {
    "source_id": "manual_ia",

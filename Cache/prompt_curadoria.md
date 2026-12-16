@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T07:32:47.116190+00:00
+Última coleta: 2026-12-16T07:42:42.491334+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          942
+  🇯🇵 Japão          984
+  🇨🇳 China          941
   🇹🇼 Taiwan         293
   🇰🇷 Coreia do Sul  782
 
 ## O que já está no feed (não repita)
 
+  - [japan] Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate busines
   - [taiwan] TSMC expands U.S. footprint with $22.6B Texas manufacturing campus
   - [korea] BOK governor opposes reported plan to relocate central bank from Seoul
   - [japan] 10-Year JGB Yield to Recover as AI Jitters Ease, Rate Hikes Loom — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China's yuan hits more than 2-month low as softer macro data weighs
   - [japan] Reiwa Lucky bags that change due to rising prices
   - [korea] South Korea shares edge up after losses on Fed tightening prospects
-  - [china] Copper Climbs From One-Year Low Amid Risks to Chinese Imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T07:32:47+00:00",
+      "published_utc": "2026-12-16T07:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
