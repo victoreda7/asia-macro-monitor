@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -62,6 +63,39 @@ def titulo(item: dict, maximo: int = 150) -> str:
     return t if len(t) <= maximo else t[:maximo].rsplit(" ", 1)[0].rstrip(" ,.;:-—") + "…"
 
 
+# Formas que o mercado usa, para a manchete caber inteira.
+ABREVIA = [(re.compile(a), b) for a, b in (
+    (r"\b([Tt]he )?Bank of Japan('s)?( \(BOJ\))?", r"BOJ\2"), (r"\b([Tt]he )?Bank of Korea('s)?( \(BOK\))?", r"BOK\2"),
+    (r"\b([Tt]he )?People[’']s Bank of China( \(PBOC\))?", "PBOC"), (r"\b([Tt]he )?Ministry of Finance\b", "MOF"),
+    (r"\bMinistry of Education, Culture, Sports, Science and Technology", "MEXT"),
+    (r"\b[Pp]rime [Mm]inister\b", "PM"), (r"\bUnited States\b|\bU\.S\.", "US"), (r"(?<=\d) ?percent\b", "%"),
+    (r"(?<=\d) [Bb]illion\b", "bn"), (r"(?<=\d) [Tt]rillion\b", "tn"), (r"(?<=\d) [Mm]illion\b", "mn"),
+    (r"\byear[- ]on[- ]year\b|\bfrom a year (earlier|ago)\b", "YoY"), (r"\bmonth[- ]on[- ]month\b", "MoM"),
+    (r"\binterest rate", "rate"), (r"\b[Ss]mall and medium-sized enterprises\b", "SMEs"), (r"\bfiscal year\b", "FY"),
+)]
+
+
+def titulo_curto(item: dict, maximo: int = 66) -> str:
+    """Manchete que cabe inteira no widget: tira rótulos entre colchetes, nome
+    da coluna ou agência no fim e, se ainda for longa, as frases seguintes."""
+    cheio = t = titulo(item, 600)
+    t = re.sub(r"^(\s*[\[【][^\]】]*[\]】]\s*)+", "", t)
+    t = re.sub(r"\s+[—–|]\s+(Market Talk|[A-Z][\w .]{2,24})$", "", t)
+    t = re.sub(r"\s*\([^()]{2,30}\)$", "", t)
+    if len(t) > maximo:
+        for padrao, forma in ABREVIA:
+            t = padrao.sub(forma, t)
+        for corte in (r"(?<=[a-z0-9%\"”])[.?!]\s+(?=[A-Z\"“])", r"\s+=\s+", r"\s+[—–|]\s+", r";\s+", r":\s+"):
+            frase = re.split(corte, t)[0].strip()
+            if 35 <= len(frase) < len(t):
+                t = frase
+            if len(t) <= maximo:
+                break
+    if len(t) < 15:
+        t = cheio
+    return titulo({"title_en": t.rstrip(" .")}, maximo)
+
+
 def gravar(path: Path, dados) -> None:
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(dados, ensure_ascii=False, separators=(",", ":")), "utf-8")
@@ -83,7 +117,7 @@ def gerar_widget(feed: dict, agora: datetime) -> dict:
         "dia": {r: por_pais.get(r, 0) for r in PAIS},
         "blocos": blocos,
         "itens": [{
-            "id": i["id"], "t": titulo(i), "f": i["source_name"],
+            "id": i["id"], "t": titulo_curto(i), "f": i["source_name"],
             "u": endereco(i), "p": int(d.timestamp() * 1000), "r": i["region"],
         } for d, i in datados[:WIDGET_ITENS]],
     }

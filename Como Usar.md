@@ -293,7 +293,8 @@ em segundos.
 ## Widget e aviso no iPhone
 
 Depois de cada coleta, `Código/saida_iphone.py` gera `Cache/widget.json` (as 30
-manchetes mais novas, que o widget do Claude lê) e manda um aviso pelo app ntfy
+manchetes mais novas, com título abreviado até 66 caracteres, que o widget do
+Claude lê) e manda um aviso pelo app ntfy
 com o que entrou de novo: Japão e China, temas Monetária, Inflação e Atividade,
 um aviso só por coleta. Países e temas ficam no topo do arquivo.
 
