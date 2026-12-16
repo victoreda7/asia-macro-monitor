@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T05:42:51.689792+00:00
+Última coleta: 2026-12-16T05:52:53.998247+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
-  🇨🇳 China          948
+  🇨🇳 China          949
   🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  777
+  🇰🇷 Coreia do Sul  776
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
   - [japan] Japan’s trade gap widens as imports outpace exports
   - [china] China, U.S. Agree to Cooperate on Semiconductors, State Media Says
   - [china] Trump and Xi pledge chip cooperation at final summit of year, China says
   - [taiwan] The central bank's Board of Supervisors will hold a meeting tomorrow. Lin Bofeng advocates that interest rates
   - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
+  - [china] How Smuggling Nvidia Chips Into China Actually Works
   - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
   - [taiwan] Wei Zhejia announced that TSMC will settle in Texas. Economics Minister: The most advanced manufacturing proce
   - [china] Shanghai Futures Exchange Acts Again to Ease Copper Squeeze as Fog Disrupts Imports
-  - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
-  - [japan] Japan’s November export growth misses forecasts, energy costs widen trade deficit
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T05:42:51+00:00",
+      "published_utc": "2026-12-16T05:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
