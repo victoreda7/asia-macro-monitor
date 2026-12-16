@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-16T13:38:14.872114+00:00",
- "collected_at_utc": "2026-12-16T13:38:14.872114+00:00",
+ "generated_at_utc": "2026-12-16T13:43:00.522689+00:00",
+ "collected_at_utc": "2026-12-16T13:43:00.522689+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 302,
   "korea": 787
  },
- "elapsed_s": 37.6,
+ "elapsed_s": 33.6,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -73,9 +89,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-16T13:37:07+00:00"
+   "newest": "2026-12-16T13:24:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T02:57:13+00:00"
+   "newest": "2026-12-16T07:51:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +177,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-15T11:11:31+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-16T22:33:13+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-16T22:03:50+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T13:01:43+00:00"
+   "newest": "2026-12-16T11:38:08+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T13:31:58+00:00"
+   "newest": "2026-12-16T13:42:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,10 +339,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:33:37+00:00"
+   "newest": "2026-12-15T23:33:49+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "nhk_politics",
