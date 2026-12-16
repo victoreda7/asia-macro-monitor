@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-16T03:02:42.776049+00:00",
- "collected_at_utc": "2026-12-16T03:02:42.776049+00:00",
+ "generated_at_utc": "2026-12-16T03:12:54.976978+00:00",
+ "collected_at_utc": "2026-12-16T03:12:54.976978+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 988,
   "china": 940,
-  "taiwan": 290,
-  "korea": 782
+  "taiwan": 292,
+  "korea": 780
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 33.3,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -27,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T02:27:00+00:00"
+   "newest": "2026-12-16T02:45:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T00:32:11+00:00"
+   "newest": "2026-12-16T02:29:20+00:00"
   },
   {
    "source_id": "gn_asia_ft",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-16T03:00:18+00:00"
+   "newest": "2026-12-16T03:02:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +155,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T02:32:28+00:00"
+   "newest": "2026-12-16T03:01:20+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T15:00:00+00:00"
+   "newest": "2026-12-15T11:34:38+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -174,22 +190,6 @@
    "newest": "2026-12-15T11:29:57+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-16T11:20:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-16T11:15:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T00:15:39+00:00"
+   "newest": "2026-12-16T03:05:47+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T03:00:00+00:00"
+   "newest": "2026-12-16T03:10:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-16T11:00:00+09:00"
+   "newest": "2026-12-16T12:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T01:48:17+00:00"
+   "newest": "2026-12-16T03:01:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,8 +342,28 @@
    "newest": "2026-12-15T23:33:49+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
+   "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790",
+   "published_utc": "2026-12-16T03:02:26+00:00",
+   "title_original": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a1c5735fae3a677d"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -411,6 +431,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a3de7fc06726c179"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMERRVkpHMzNoMEh4bHI4VTNIaVhhWElZSTRxczRJWG1fOHN1ZnJMa3BHZ2p4eW53OElqNGVEWUNpUlpGNDc0ejA5V0pFWjBMZ1FoV3VNb2NBRDVya1BzdUViLWR6T2x6RmRpeTVLUVVLOHlUU2VVSWMyZTA0SkpMNEVfWnBfTTBScFdsM2pCeUZSdjZhU3pQUjY4R29lZVdYZnQzOVRucDNMWl9VNTY0?oc=5",
+   "published_utc": "2026-12-16T02:29:20+00:00",
+   "title_original": "Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33ea06e0668459de"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5357,24 +5394,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -5389,6 +5408,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51949,41 +51986,6 @@
    "live_wire": false,
    "manual": false,
    "id": "14e4a985a99b7112"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Jensen Huang’s return eases HBM uncertainty for Samsung, SK hynix",
-   "url": "https://www.koreaherald.com/article/10947677",
-   "published_utc": "2026-11-24T06:24:17+00:00",
-   "title_original": "Jensen Huang’s return eases HBM uncertainty for Samsung, SK hynix",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5057e13070ef493e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Goldman Says Won Stability Beats Rate Hikes in Cooling Inflation",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTk9NV0NUWVpIdGVwOUNQcERHN0J6TC1pVXFfc2pCZ3pseFRGU1N1TDlTeFE1UHNibl9lSlBLSHV3aThsN1VBTDY3ZnF3M2poMDRVcEYwblFlUWFiSklsRURvU3ZFUG95TEhTS0w0OFZJalpUMHZISlVoZnphbWtKMHJqLXNSaUpqV3llQThNWV81dlhZemdUeUFiVlBnSm9IZEhvbi1HVTk1QkNETzRwMklGTlVQdw?oc=5",
-   "published_utc": "2026-11-24T06:05:00+00:00",
-   "title_original": "Goldman Says Won Stability Beats Rate Hikes in Cooling Inflation",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cb73507669d1a50d"
   },
   {
    "source_id": "manual_ia",

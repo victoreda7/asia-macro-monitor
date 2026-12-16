@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T03:02:42.776049+00:00
+Última coleta: 2026-12-16T03:12:54.976978+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          988
   🇨🇳 China          940
-  🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  782
+  🇹🇼 Taiwan         292
+  🇰🇷 Coreia do Sul  780
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC picks Texas site for $22.6 bln chip plant in Brazos County
   - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [japan] Lucky bag sales in 2027 will change due to rising prices
   - [japan] Japanese futures rangebound as stock losses counter yen, oil support
   - [japan] Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update
+  - [taiwan] Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing
   - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
   - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COM
   - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows
   - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
-  - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
-  - [japan] JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICA
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T03:02:42+00:00",
+      "published_utc": "2026-12-16T03:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
