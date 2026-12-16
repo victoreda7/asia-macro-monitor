@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T21:02:40.021809+00:00
+Última coleta: 2026-12-16T21:12:41.993385+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          921
+  🇯🇵 Japão          982
+  🇨🇳 China          922
   🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] Kyocera President Sakushima talks about the path to doubling profit margins and improving ROE, and rebuilding 
+  - [japan] The "28-year cliff" approaching, with daily sales on a "shrinking balance" and Tohan on an "expansion path", t
   - [korea] Samsung Stocks Rise 1.34% in Seoul as Chip Export Hopes Offset Heavy Foreign Selling
   - [japan] Bank of Japan holds monetary policy meeting, final decision on interest rate hike expected
   - [japan] SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares
@@ -51,12 +53,10 @@ Total: 3000 manchetes
   - [china] ByteDance Prioritizes AI Training as Computing Capacity Tightens
   - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
+  - [china] China Eases Property Developers’ Bond Financing Rules as Debt Issuance Shrinks
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
   - [china] Chinese electronics chairman quits after US Nvidia chip indictment
   - [taiwan] Think tank forecasts Taiwan's GDP to grow 6.25% in 2027
-  - [taiwan] KMT Taipei councilor detained over alleged NT$11 million subsidy fraud
-  - [taiwan] Taiwan secures EU approval for atemoya exports
-  - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T21:02:40+00:00",
+      "published_utc": "2026-12-16T21:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
