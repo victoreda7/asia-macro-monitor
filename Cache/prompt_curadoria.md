@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T00:32:41.766808+00:00
+Última coleta: 2026-12-16T00:42:42.281445+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          976
+  🇯🇵 Japão          977
   🇨🇳 China          940
   🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  792
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk
+  - [korea] S. Korean industry minister visits US for talks on investment, trade issues
+  - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
   - [japan] Japan Dec manufacturing activity hits four-month high, PMI shows
   - [japan] Interest Rate (December 15 2026)
   - [japan] JAPAN OCT MACHINERY ORDERS: CABINET OFFICE NOTES 3-MONTH MOVING AVERAGE +1.7% FOR 3RD STRAIGHT M/M RISE AFTER 
   - [japan] Japan’s exports rise in November, but surging imports weigh on trade balance
+  - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows By Investing.com
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
   - [japan] JAPAN NOV EXPORTS TO CHINA +8.8% Y/Y, 9TH STRAIGHT RISE (OCT +13.3%) LED BY CHIP-MAKING EQUIPMENT, ORGANIC COM
   - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows
@@ -34,7 +38,6 @@ Total: 3000 manchetes
   - [japan] MNI: JAPAN NOV EXPORTS +11.5% Y/Y; OCT +20.5%
   - [japan] JAPAN NOV IMPORT Y/Y RISE LED BY CRUDE OIL, LIQUEFIED NATURAL GAS, COMPUTER CHIPS
   - [japan] Japan records trade deficit for 7th month in a row in November
-  - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
   - [japan] JAPAN NOV EXPORT Y/Y RISE LED BY COMPUTER CHIPS, MINERAL FUELS, CHIPMAKING EQUIPMENT
   - [china] China Qinfa Group Gives Update on Coal-Mining Subsidiary in Indonesia
   - [japan] JAPAN NOV EXPORTS POST 10TH DOUBLE-DIGIT PCT GAIN THIS YEAR IN BOUNCEBACK FROM SLUGGISH EXPORTS CAUSED BY HIGH
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Brazil's Suzano open to more debt issuance in China, seeks longer-term financing
   - [korea] BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call
   - [korea] “60 Billion Won Lent, Yet the Principal May Not Be Recovered”... No Exit in Sight for Regional Real Estate
-  - [japan] Will the "bad price rise" caused by the supply shock be resolved after the spring of 2027 after the last-minut
-  - [japan] Unprecedented political intervention in Suruga Bank's fraudulent loan issue, behind-the-scenes details behind 
-  - [japan] FX options: Key expiry levels for EUR, JPY, AUD and more
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T00:32:42+00:00",
+      "published_utc": "2026-12-16T00:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
