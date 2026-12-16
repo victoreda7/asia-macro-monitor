@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T19:12:45.756571+00:00",
- "collected_at_utc": "2026-12-16T19:12:45.756571+00:00",
+ "generated_at_utc": "2026-12-16T19:23:03.762574+00:00",
+ "collected_at_utc": "2026-12-16T19:23:03.762574+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 981,
+  "japan": 982,
   "china": 923,
   "taiwan": 302,
-  "korea": 794
+  "korea": 793
  },
- "elapsed_s": 27.9,
+ "elapsed_s": 27.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-16T17:12:06+00:00"
+   "newest": "2026-12-16T18:10:07+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-16T19:04:30+00:00"
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T02:57:13+00:00"
+   "newest": "2026-12-16T07:51:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T22:33:13+09:00"
+   "newest": "2026-12-17T04:16:02+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T16:56:37+00:00"
+   "newest": "2026-12-16T19:08:45+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T19:11:00+00:00"
+   "newest": "2026-12-16T19:21:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -464,6 +464,23 @@
    "live_wire": false,
    "manual": false,
    "id": "43af03110ba6dc4d"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "MPR preview: Bank of Japan’s December meeting",
+   "url": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
+   "published_utc": "2026-12-16T18:10:07+00:00",
+   "title_original": "MPR preview: Bank of Japan’s December meeting",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1d505312169c6352"
   },
   {
    "source_id": "tradingview_live",
@@ -10244,6 +10261,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2c1c1ff23d4e6360"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ likely to raise key rate next week | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kM3JBUlFpQmstenBZZV9OVFR6cUpjcGFDYnBFYUdKU1MyUEN0Umk2djJxcVlqdGlJU0pzUHJyOGI4VUxkMERFRGVERUxHZFBlMmc3Q1MxWDVTTmg5RU5UMjBMNA?oc=5",
+   "published_utc": "2026-12-11T12:26:33+00:00",
+   "title_original": "BOJ likely to raise key rate next week | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e93721574eca4cca"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -51947,40 +51981,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1b0f8421842993dd"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "USD/JPY Rebound Tests Tokyo’s Resolve as 160 Caps the Upside",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU55aE5pdzRFYktGdU41UUNfZW9xQlZMOVp1dG8za2Q0MDVYcUd4ZHFITzNzNWJCakJDZW5IWkgxekJfUGZYU0xHejN6cG9MRlhsZWlzUXFnZzB0elV6am93TVlxTktUSldnTW1PMXk5bGM2ZHcxU0dmOG9idGlFLUdTRS1sQnhwYVNIbTlSSzgzUV96VnpEVEx1b2FZWTEtYXFyVg?oc=5",
-   "published_utc": "2026-11-24T21:58:00+00:00",
-   "title_original": "USD/JPY Rebound Tests Tokyo’s Resolve as 160 Caps the Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "45ca8e61f960f92d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스버스",
-   "title_en": "[Today’s economic news] Bank of Korea interest rate hike imminent… … Banking sector, non-performing loan management emergency",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHclZ6SnBLM3N6SnhFNnVWbC1Zc0xwMWtnMEtyMXNkWS1qYzlCay1FTUxTRmRDbW1jVy1hRFNoNDRXOGs4QW42X3VfTGw2cEROOG90WFZhRDBVQkpDdEFpR1VDd0JZWG1IQmc?oc=5",
-   "published_utc": "2026-11-24T21:48:42+00:00",
-   "title_original": "[오늘의 경제뉴스] 한은 금리 인상 임박……은행권, 부실채권 관리 비상",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "836fabe35e60e976"
   },
   {
    "source_id": "manual_ia",

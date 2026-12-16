@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T19:12:45.756571+00:00
+Última coleta: 2026-12-16T19:23:03.762574+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          981
+  🇯🇵 Japão          982
   🇨🇳 China          923
   🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  794
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC Stocks Climb 3.79% After Texas Confirms $22.6 Billion Brazos County Chip Campus
   - [japan] Japan's JX Advanced Metals wants to escape copper price trap with chip investment
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
+  - [japan] MPR preview: Bank of Japan’s December meeting
   - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
   - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
   - [china] The world should tell China to strengthen its currency
   - [china] BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report
-  - [japan] [Illustrated] Governor Ueda to raise interest rates for the seventh time, the most in the post-war period = Ba
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T19:12:46+00:00",
+      "published_utc": "2026-12-16T19:23:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
