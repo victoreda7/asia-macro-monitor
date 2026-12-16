@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T07:02:45.987072+00:00
+Última coleta: 2026-12-16T07:12:42.906994+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          946
+  🇯🇵 Japão          985
+  🇨🇳 China          943
   🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  781
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Governor Could Strike Hawkish Tone After Friday's Meeting — Market Talk
+  - [japan] [Editorial] “Fiscal policy is temporary and selective” The Bank of Korea Governor is correct (JoongAng Ilbo Ja
   - [japan] BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path
   - [korea] Sebo Manufacturing Engineering Corp To Cancel 2 Billion Won Worth Of Own Shares
   - [japan] Weak Yen, High Procurement Costs to Prolong Japan's Trade Deficit — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Up 1.25%; Foxconn Rises 1.7%
   - [japan] Nikkei Stock Average declines as expectations grow that the US Federal Reserve will continue raising interest 
   - [taiwan] TSMC picks Texas site for $22.6 bln chip plant in Brazos County
-  - [japan] Lucky bag sales in 2027 will change due to rising prices
-  - [japan] Japanese futures rangebound as stock losses counter yen, oil support
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T07:02:46+00:00",
+      "published_utc": "2026-12-16T07:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
