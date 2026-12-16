@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T14:43:13.097893+00:00
+Última coleta: 2026-12-16T14:52:44.503236+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] ByteDance Prioritizes AI Training as Computing Capacity Tightens
   - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus
   - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
   - [china] China stocks wobble, HK dips as investors focus on US-China talks
-  - [korea] Bank of Korea governor warns relocation from Seoul would undermine independence, credibility
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T14:43:13+00:00",
+      "published_utc": "2026-12-16T14:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
