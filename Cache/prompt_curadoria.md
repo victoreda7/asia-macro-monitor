@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T02:52:42.432217+00:00
+Última coleta: 2026-12-16T03:02:42.776049+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          987
+  🇯🇵 Japão          988
   🇨🇳 China          940
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  783
+  🇰🇷 Coreia do Sul  782
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [japan] Lucky bag sales in 2027 will change due to rising prices
   - [japan] Japanese futures rangebound as stock losses counter yen, oil support
   - [japan] Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
   - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
   - [japan] JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICA
-  - [japan] Japan exports rise 11.5% year/year in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T02:52:42+00:00",
+      "published_utc": "2026-12-16T03:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
