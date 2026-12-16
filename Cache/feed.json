@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T15:12:41.138630+00:00",
- "collected_at_utc": "2026-12-16T15:12:41.138630+00:00",
+ "generated_at_utc": "2026-12-16T15:22:43.432835+00:00",
+ "collected_at_utc": "2026-12-16T15:22:43.432835+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 978,
-  "china": 931,
-  "taiwan": 301,
+  "china": 930,
+  "taiwan": 302,
   "korea": 790
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-16T15:06:26+00:00"
+   "newest": "2026-12-16T15:21:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T11:12:46+00:00"
+   "newest": "2026-12-16T15:06:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T15:02:18+00:00"
+   "newest": "2026-12-16T15:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T10:30:08+00:00"
+   "newest": "2026-12-16T15:02:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "AMD climbs after Trump considers expanding chip exports to China",
+   "url": "https://www.tradingview.com/news/seekingalpha:7776ff4f4094b:0-amd-climbs-after-trump-considers-expanding-chip-exports-to-china/",
+   "published_utc": "2026-12-16T15:13:39+00:00",
+   "title_original": "AMD climbs after Trump considers expanding chip exports to China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "16d03ef244d8b2d4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "TSMC Plans $22.6 Billion Chipmaking Campus in Texas",
+   "url": "https://www.tradingview.com/news/gurufocus:9fb548528094b:0-tsmc-plans-22-6-billion-chipmaking-campus-in-texas/",
+   "published_utc": "2026-12-16T15:06:11+00:00",
+   "title_original": "TSMC Plans $22.6 Billion Chipmaking Campus in Texas",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f474bb3d94e84116"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally",
+   "url": "https://www.tradingview.com/news/seekingalpha:4ad5412c3094b:0-china-us-agree-to-cooperate-in-semiconductor-sector-xinhua-reports-chip-stocks-rally/",
+   "published_utc": "2026-12-16T15:02:55+00:00",
+   "title_original": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "14061046c62cc6bc"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -1316,23 +1368,6 @@
    "id": "16a7aad3707170f4"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: NKE targets 2031 earnings; 2027 sales expected lower; China sales fell 26% excluding currency effects",
-   "url": "https://www.tradingview.com/news/tradingview:7d469f35daeb0:0-key-facts-nke-targets-2031-earnings-2027-sales-expected-lower-china-sales-fell-26-excluding-currency-effects/",
-   "published_utc": "2026-12-16T08:00:00+00:00",
-   "title_original": "Key facts: NKE targets 2031 earnings; 2027 sales expected lower; China sales fell 26% excluding currency effects",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "479e0cb19830a133"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Xinhua Silk Road: Quanzhou strengthens real economy while driving manufacturing transformation",
@@ -1348,41 +1383,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aea4c073686ebfc1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Copper rebounds from one-year low on risks to Chinese imports",
-   "url": "https://www.tradingview.com/news/cnbctv:93ab7c9a7094b:0/",
-   "published_utc": "2026-12-16T07:46:20+00:00",
-   "title_original": "Copper rebounds from one-year low on risks to Chinese imports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3fd7526d6b259183"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-   "url": "https://www.tradingview.com/news/stocktwits:367f02cc9094b:0-nvda-avgo-mu-amd-jump-overnight-china-reportedly-says-trump-is-open-to-more-chip-exports-nvidia-misses-bofa-s-top-5-for-2027/",
-   "published_utc": "2026-12-16T07:44:36+00:00",
-   "title_original": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c4e48604371cbd7f"
   },
   {
    "source_id": "nhk_politics",
@@ -3603,8 +3603,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -3617,7 +3617,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -4559,8 +4559,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -4573,7 +4573,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5771,8 +5771,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -5786,7 +5786,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c6818b4db5388e8c"
+   "id": "53320dd9ce7a4458"
   },
   {
    "source_id": "tradingview_live",
@@ -6116,8 +6116,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -6131,7 +6131,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0c0fb755799aacc0"
+   "id": "40f8bd1797d5ff96"
   },
   {
    "source_id": "gn_cn_xinhua",

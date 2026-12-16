@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T15:12:41.138630+00:00
+Última coleta: 2026-12-16T15:22:43.432835+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          978
-  🇨🇳 China          931
-  🇹🇼 Taiwan         301
+  🇨🇳 China          930
+  🇹🇼 Taiwan         302
   🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [china] AMD climbs after Trump considers expanding chip exports to China
+  - [taiwan] TSMC Plans $22.6 Billion Chipmaking Campus in Texas
+  - [china] China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally
   - [china] ByteDance Prioritizes AI Training as Computing Capacity Tightens
   - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
   - [japan] Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk
   - [japan] The yen price has fallen slightly due to expectations that the US will continue to raise interest rates from n
-  - [taiwan] UK CPI annual growth rate remained at 3.6% in November and the central bank is expected to raise interest rate
-  - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus
-  - [korea] [Jungang-ro 365] Housing stability in the era of high interest rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T15:12:41+00:00",
+      "published_utc": "2026-12-16T15:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
