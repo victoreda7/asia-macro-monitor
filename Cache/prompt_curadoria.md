@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T23:03:29.459047+00:00
+Última coleta: 2026-12-16T23:12:47.371331+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          920
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  793
+  🇯🇵 Japão          982
+  🇨🇳 China          921
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
   - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
+  - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [japan] Neither fiscal collapse nor national debt collapse...The "real risks" that await Prime Minister Takaichi's "re
   - [japan] Well, the Financial Services Agency will also see it as a problem... If the interest rate is 4%, the interest 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Plans $22.6 Billion Chipmaking Campus in Texas
   - [china] China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally
   - [china] ByteDance Prioritizes AI Training as Computing Capacity Tightens
-  - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
-  - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T23:03:29+00:00",
+      "published_utc": "2026-12-16T23:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
