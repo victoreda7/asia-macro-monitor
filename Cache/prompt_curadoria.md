@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T05:52:53.998247+00:00
+Última coleta: 2026-12-16T06:02:44.829325+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
+  🇯🇵 Japão          982
   🇨🇳 China          949
-  🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  776
+  🇹🇼 Taiwan         291
+  🇰🇷 Coreia do Sul  778
 
 ## O que já está no feed (não repita)
 
+  - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
   - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
+  - [korea] “Home Prices Run to Tens of Billions of Won, but Generosity Is Cheap” ... “Emotional Feud” Over Playgrounds Be
   - [japan] Japan’s trade gap widens as imports outpace exports
   - [china] China, U.S. Agree to Cooperate on Semiconductors, State Media Says
   - [china] Trump and Xi pledge chip cooperation at final summit of year, China says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Telecom-Backed DITO Subsidiary Misses Senior Debt Interest Payment
   - [japan] “Supporting personal consumption by raising interest rates” – Is the Bank of Japan’s logic valid? (NRI researc
   - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
-  - [taiwan] Wei Zhejia announced that TSMC will settle in Texas. Economics Minister: The most advanced manufacturing proce
-  - [china] Shanghai Futures Exchange Acts Again to Ease Copper Squeeze as Fog Disrupts Imports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T05:52:54+00:00",
+      "published_utc": "2026-12-16T06:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

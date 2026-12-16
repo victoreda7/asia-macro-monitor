@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-16T05:52:53.998247+00:00",
- "collected_at_utc": "2026-12-16T05:52:53.998247+00:00",
+ "generated_at_utc": "2026-12-16T06:02:44.829325+00:00",
+ "collected_at_utc": "2026-12-16T06:02:44.829325+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 983,
+  "japan": 982,
   "china": 949,
-  "taiwan": 292,
-  "korea": 776
+  "taiwan": 291,
+  "korea": 778
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 28.9,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T05:43:02+00:00"
+   "newest": "2026-12-16T05:58:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-15T11:11:31+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-16T14:45:20+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-16T12:09:15+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T04:13:55+00:00"
+   "newest": "2026-12-16T01:30:46+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-16T04:57:34+00:00"
+   "newest": "2026-12-16T05:59:59+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:11:13+00:00"
+   "newest": "2026-12-16T05:49:45+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,11 +342,25 @@
    "newest": "2026-12-15T23:33:49+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lTzNiNVdEWkRzbXcwNDdnb2FYOFJSeDF5VG5EZEt0b3dLbWFNY2hDbWtKb2VRckQ1bmRXcGFGSTh3SXRwU3dSOHBuMmtjMllHS0o4?oc=5",
+   "published_utc": "2026-12-16T05:49:45+00:00",
+   "title_original": "“Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d3fc27651e2f18ae"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -363,6 +377,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2e42eda6ad0d1e98"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Home Prices Run to Tens of Billions of Won, but Generosity Is Cheap” ... “Emotional Feud” Over Playgrounds Between Banpo’s Top Apartment Complexes",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tM3dRbkpfM3phQ095VFgyUXFSRmZacTBqa1pRM2trMHhSREJ0YnBaUDdwTG5ycFZiWDNDRGY2TldqT0hkTlZmd2ZtbVpiUTZhTWU5ckln?oc=5",
+   "published_utc": "2026-12-16T05:45:03+00:00",
+   "title_original": "“Home Prices Run to Tens of Billions of Won, but Generosity Is Cheap” ... “Emotional Feud” Over Playgrounds Between Banpo’s Top Apartment Complexes",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "dca56ce7d7900274"
   },
   {
    "source_id": "tradingview_live",
@@ -9184,7 +9215,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网财经",
+   "source_name": "凤凰网",
    "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
    "published_utc": "2026-12-11T11:33:14+00:00",
@@ -51945,42 +51976,6 @@
    "live_wire": false,
    "manual": false,
    "id": "74b691821561a003"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan governor's remuneration: 39.06 million yen in FY2016 (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdnRyVlAwZmNhY0E5ajV5cEh3WHM2NnZlUmV5NXFaYXNubWtpTVE3REQzMDBLdTQzd193aTI4S3lNdDVjVUlrcmlaMGtLcUNIcGdoZmFiOTZiZklzdjZMWUhHS25wVk81Qnlqb3k1cHI0c3ZSWVpqRWhRcVBUdG8?oc=5",
-   "published_utc": "2026-11-24T08:44:04+00:00",
-   "title_original": "日銀総裁の報酬、3906万円 26年度（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7fd0659d11450174"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "AASTOCKS",
-   "title_en": "M Stanley: Greater CN Tech Hardware Fundamentals in 2027 Better Than Expected; Top AI Supply Chain Picks Include ZJ INNOLIGHT, LENOVO GROUP, Hon Hai",
-   "url": "https://www.tradingview.com/news/moodys:26a33c0a224f9:0-m-stanley-greater-cn-tech-hardware-fundamentals-in-2027-better-than-expected-top-ai-supply-chain-picks-include-zj-innolight-lenovo-group-hon-hai/",
-   "published_utc": "2026-11-24T08:43:46+00:00",
-   "title_original": "M Stanley: Greater CN Tech Hardware Fundamentals in 2027 Better Than Expected; Top AI Supply Chain Picks Include ZJ INNOLIGHT, LENOVO GROUP, Hon Hai",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7337f9c687b9ce3f"
   },
   {
    "source_id": "manual_ia",
