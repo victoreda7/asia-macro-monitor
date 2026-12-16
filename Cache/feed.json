@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T10:12:39.951062+00:00",
- "collected_at_utc": "2026-12-16T10:12:39.951062+00:00",
+ "generated_at_utc": "2026-12-16T10:22:42.286642+00:00",
+ "collected_at_utc": "2026-12-16T10:22:42.286642+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 980,
-  "china": 935,
+  "japan": 982,
+  "china": 934,
   "taiwan": 296,
-  "korea": 789
+  "korea": 788
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-16T10:06:00+00:00"
   },
@@ -161,9 +161,9 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "error": "",
-   "newest": "2026-12-15T09:38:00+00:00"
+   "newest": "2026-12-15T22:44:20+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T18:49:04+09:00"
+   "newest": "2026-12-16T19:20:14+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T10:02:34+00:00"
+   "newest": "2026-12-16T10:21:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T04:12:52+00:00"
+   "newest": "2026-12-16T07:12:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-16T15:40:00+09:00"
+   "newest": "2026-12-16T19:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,76 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering including abolition''",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92671",
+   "published_utc": "2026-12-16T10:15:41+00:00",
+   "title_original": "自維 中小企業の租税特別措置 縮小し継続も「廃止含め検討」",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "12b38bf078fd7e18"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "London Stock Exchange",
+   "title_en": "REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip",
+   "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5552Ha:0-reg-hon-hai-prec-ind-co-subsidiary-acquisition-of-ai-cluster-equip/",
+   "published_utc": "2026-12-16T10:04:42+00:00",
+   "title_original": "REG - Hon Hai Prec.Ind.Co - Subsidiary Acquisition of AI Cluster & Equip",
+   "region": "taiwan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "94fe322b23cd4343"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "[The editor-in-chief explains the New Year issue of the quarterly report] Accelerating polarization of business performance/Rising stocks that are performing well despite concerns about the AI ​​bubble/Are there AI-related highlights such as Advantest and IBIDEN? / Impact of rising interest rates and consumption tax cuts / Are Konami, NTT, etc.'s performance up or down? | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967811?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-16T10:00:00+00:00",
+   "title_original": "【四季報 新春号を編集長が解説】業績の二極化が加速／AIバブル懸念でも業績好調な注目株／アドバンテスト、イビデンほかAI関連注目は？／金利上昇・消費減税の影響／コナミやNTTなども業績明暗？ | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "198cb5c547e3cca4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China Vanke proposes 5% upfront payment, 3-year extension for yuan bond due December 28",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R0OH:0-china-vanke-proposes-5-upfront-payment-3-year-extension-for-yuan-bond-due-december-28/",
+   "published_utc": "2026-12-16T09:57:59+00:00",
+   "title_original": "China Vanke proposes 5% upfront payment, 3-year extension for yuan bond due December 28",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e33084b23d4b1d41"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1477,23 +1547,6 @@
    "id": "f02372b57c5f9692"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan hits more than 2-month low as softer macro data weighs",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R07X:0-china-s-yuan-hits-more-than-2-month-low-as-softer-macro-data-weighs/",
-   "published_utc": "2026-12-16T03:31:44+00:00",
-   "title_original": "China's yuan hits more than 2-month low as softer macro data weighs",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ec6d0d0cb46ded17"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Reiwa Lucky bags that change due to rising prices",
@@ -1509,23 +1562,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7f6d5f56df7eee5c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea shares edge up after losses on Fed tightening prospects",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R02Z:0-south-korea-shares-edge-up-after-losses-on-fed-tightening-prospects/",
-   "published_utc": "2026-12-16T03:26:59+00:00",
-   "title_original": "South Korea shares edge up after losses on Fed tightening prospects",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "10371503bc3bab62"
   },
   {
    "source_id": "investing_live",
@@ -13052,6 +13088,23 @@
    "id": "09c839c7056c43a3"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42Q3RtMmc3cVNrUDdTZDdvdHBXUFFVNzM0MlNoeE5FWXlHZ3NZNmFmQWU4S0w2SlhYdDhUSFVyZTVXX1NZYXhyMV83ZXdJMmhtRmlkNHJIVE9wbEJNUkFOTmE2YVFFNzBlWE5qY1VwU1dhNWJLUnl6Q2dVcw?oc=5",
+   "published_utc": "2026-12-10T09:48:30+00:00",
+   "title_original": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "522c25d247b388e3"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The Swiss National Bank keeps interest rates unchanged at 0% and closely monitors the risk of rising inflation | International",
@@ -13381,23 +13434,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3500ab945a42502c"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkLVB3WXhweS1IMUdhN0EwbTlIVzdOMFUzcDVLN0diTlZpZDZVVlBSck9mT2lXVGs5dE8wRl8wNmxDS2xsdXB4d1dkWENyRGppZ2FBWGNNWG1rbUlPOUZHbEE0aFBVYmlsOFY5bFQzRUpHeXBrRk9NZlpkSjI?oc=5",
-   "published_utc": "2026-12-10T07:54:30+00:00",
-   "title_original": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "edb9e53ab52be2c2"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51948,40 +51984,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0ec6b0c642933006"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China's Huawei says it has homegrown answer to US chip design tool curbs",
-   "url": "https://asia.nikkei.com/spotlight/huawei-crackdown/china-s-huawei-says-it-has-homegrown-answer-to-us-chip-design-tool-curbs",
-   "published_utc": "2026-11-24T11:12:52.959023+00:00",
-   "title_original": "China's Huawei says it has homegrown answer to US chip design tool curbs",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "768ce4803f67d4ea"
-  },
-  {
-   "source_id": "scmp_business",
-   "source_name": "SCMP Business",
-   "title_en": "Why Taiwan’s chip industry welcomes Jensen Huang’s Nvidia comeback",
-   "url": "https://www.scmp.com/tech/big-tech/article/3375627/why-taiwans-chip-industry-welcomes-jensen-huangs-nvidia-comeback",
-   "published_utc": "2026-11-24T11:00:11+00:00",
-   "title_original": "Why Taiwan’s chip industry welcomes Jensen Huang’s Nvidia comeback",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d33cbbb9c5f452f7"
   },
   {
    "source_id": "manual_ia",
