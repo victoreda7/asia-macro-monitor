@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T06:12:41.567753+00:00
+Última coleta: 2026-12-16T06:22:42.460381+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
+  - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [korea] South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix
   - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
   - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
@@ -44,7 +45,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Up 1.25%; Foxconn Rises 1.7%
   - [japan] Nikkei Stock Average declines as expectations grow that the US Federal Reserve will continue raising interest 
   - [taiwan] TSMC picks Texas site for $22.6 bln chip plant in Brazos County
-  - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [japan] Lucky bag sales in 2027 will change due to rising prices
   - [japan] Japanese futures rangebound as stock losses counter yen, oil support
   - [china] China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T06:12:41+00:00",
+      "published_utc": "2026-12-16T06:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
