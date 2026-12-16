@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T17:12:42.948561+00:00
+Última coleta: 2026-12-16T17:22:41.677438+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          980
-  🇨🇳 China          925
-  🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  793
+  🇯🇵 Japão          981
+  🇨🇳 China          924
+  🇹🇼 Taiwan         301
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133B
+  - [japan] JPMorgan e BofA financiarão fábricas de chips em Nova York, apoiadas pelo Japão, no valor de US$ 21 bilhões, i
+  - [japan] JPMorgan, BofA to finance $21 billion Japan-backed chip fabs in New York, Nikkei reports
   - [japan] JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York
   - [china] Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips
   - [china] AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm
   - [japan] Citi sees NZD/JPY falling below ¥80 in coming months
   - [china] Volkswagen is considering adapting software made in China for the European market, says source
-  - [china] China Longyuan Power Approves Capital Increase To Jiangmen Wind Power
-  - [japan] Yen Has Scope to Recover in 2027, But Patience is Key — Market Talk
-  - [japan] JI-I: Special tax measures for small and medium-sized enterprises reduced and continued, but ``considering inc
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T17:12:43+00:00",
+      "published_utc": "2026-12-16T17:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
