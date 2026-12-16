@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-16T03:22:57.333679+00:00",
- "collected_at_utc": "2026-12-16T03:22:57.333679+00:00",
+ "generated_at_utc": "2026-12-16T03:32:42.288231+00:00",
+ "collected_at_utc": "2026-12-16T03:32:42.288231+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 988,
+  "japan": 989,
   "china": 940,
   "taiwan": 294,
-  "korea": 778
+  "korea": 777
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 29.6,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": false,
-   "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": false,
-   "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-16T03:02:26+00:00"
+   "newest": "2026-12-16T03:18:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T02:36:20+00:00"
+   "newest": "2026-12-16T03:24:43+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T15:00:00+00:00"
+   "newest": "2026-12-15T11:34:38+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T09:30:00+09:00"
+   "newest": "2026-12-16T12:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 25,
+   "count": 27,
    "error": "",
    "newest": "2026-12-15T07:00:00+00:00"
   },
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-15T11:29:57+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-16T12:16:50+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-16T12:09:15+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T21:55:02+00:00"
+   "newest": "2026-12-16T00:32:48+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T03:21:26+00:00"
+   "newest": "2026-12-16T03:23:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T03:22:00+00:00"
+   "newest": "2026-12-16T03:31:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-16T03:19:58+00:00"
+   "newest": "2026-12-16T03:29:14+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -342,11 +342,59 @@
    "newest": "2026-12-15T23:33:49+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 2,
-  "nhk_economy": 2
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan hits more than 2-month low as softer macro data weighs",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R07X:0-china-s-yuan-hits-more-than-2-month-low-as-softer-macro-data-weighs/",
+   "published_utc": "2026-12-16T03:31:44+00:00",
+   "title_original": "China's yuan hits more than 2-month low as softer macro data weighs",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ec6d0d0cb46ded17"
+  },
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Reiwa Lucky bags that change due to rising prices",
+   "url": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
+   "published_utc": "2026-12-16T03:29:14+00:00",
+   "title_original": "元を取る令和 物価高で変わる福袋",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f6d5f56df7eee5c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea shares edge up after losses on Fed tightening prospects",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R02Z:0-south-korea-shares-edge-up-after-losses-on-fed-tightening-prospects/",
+   "published_utc": "2026-12-16T03:26:59+00:00",
+   "title_original": "South Korea shares edge up after losses on Fed tightening prospects",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "10371503bc3bab62"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -382,6 +430,24 @@
    "id": "da4b12141bdcd2cf"
   },
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+   "published_utc": "2026-12-16T03:18:34+00:00",
+   "title_original": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e3ad327b5c8236be"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "TSMC Up 1.25%; Foxconn Rises 1.7%",
@@ -397,6 +463,23 @@
    "live_wire": true,
    "manual": false,
    "id": "0d9b56d1d837f622"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Nikkei Stock Average declines as expectations grow that the US Federal Reserve will continue raising interest rates next year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92321",
+   "published_utc": "2026-12-16T03:09:15+00:00",
+   "title_original": "日経平均株価 値下がり 米FRBが来年も利上げ続ける見方広がる",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "32b1f2c15f6c5018"
   },
   {
    "source_id": "investing_live",
@@ -1977,24 +2060,6 @@
    "live_wire": true,
    "manual": false,
    "id": "cfb930cdd426e50f"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-   "published_utc": "2026-12-15T14:00:59+00:00",
-   "title_original": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e3ad327b5c8236be"
   },
   {
    "source_id": "gn_kr_ked",
@@ -5186,8 +5251,8 @@
    "id": "e66e4a1ed7979e5d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Details] Consumption tax reduction related law passed and enacted at the plenary session of the House of Councilors",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
    "published_utc": "2026-12-14T11:02:34+00:00",
@@ -5201,7 +5266,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "45bfaf3e98bdb5bc"
+   "id": "22d5849b76051755"
   },
   {
    "source_id": "nhk_politics",
@@ -51916,76 +51981,6 @@
    "live_wire": false,
    "manual": false,
    "id": "976b40d84ed0af0c"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Singapore, China Deepen Yuan Ties With Focus on Corporates",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVUxTklJQ3pjYVBIcmh6SVdMU1M1NkVOSnA5OFU4Z3FxRTNpRkVuMVlCNWZmbDgxSVc4M1pVLVBTNzByTU1pREFKVFUzT1NWblZQTi1uNmdFNHBHeUhiLUVIUzNyRHdVUnJaUTVwdnQtczdMY3Zqal9RTTNaSU0wazBRSUVpdXplbVhWXzVSVGFxbm41VVpkajhIRllGbEMzeExqSzJaci0tNG1YdHk2cw?oc=5",
-   "published_utc": "2026-11-24T07:16:00+00:00",
-   "title_original": "Singapore, China Deepen Yuan Ties With Focus on Corporates",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "281ce5cc96e1adc2"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "매일신문",
-   "title_en": "Bank of Korea, last Monetary Policy Committee meeting of the year on the 26th... Market weighs on ‘interest rate hike’",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13ZUJudWxiel9kTEUzUnBjc2ZWeVdLcnFHc3BwTGZfYklEU0xtNTNOZEwzZC15aGdJamhvbE1vbkU0a2d2enFkUW5ZUC1ocTMzM1gtX1ZsWnFQQm91Qm1zYzd3?oc=5",
-   "published_utc": "2026-11-24T07:10:10+00:00",
-   "title_original": "한은, 26일 올해 마지막 금통위…시장은 `금리 인상`에 무게",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "35a08d6d46c1ecbb"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "매일신문",
-   "title_en": "The last Monetary Policy Committee meeting of the year on the 26th... Market weighs on ‘interest rate hike’",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13ZUJudWxiel9kTEUzUnBjc2ZWeVdLcnFHc3BwTGZfYklEU0xtNTNOZEwzZC15aGdJamhvbE1vbkU0a2d2enFkUW5ZUC1ocTMzM1gtX1ZsWnFQQm91Qm1zYzd3?oc=5",
-   "published_utc": "2026-11-24T07:10:10+00:00",
-   "title_original": "26일 올해 마지막 금통위… 시장은 `금리 인상`에 무게",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d6a84e40753543a8"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Japan’s Fujitsu Woos Demand for Alternatives to US, China Chips",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2FodkUxLUp6dlZuQ0tyZkxEOEd3ZmhSZjlyTTNFWDNOTjk0SEF6aVV1aTI4QTJ2azJPVlloOFJQbUhyWk96RGJHYkU0a1FLQ1NIbkM3NzN1RVo2cWpyLUk0XzRxZVl0ekk5SEp3amhWRHN6RmtXWlRyeVlSbF81R19KQW9TZWtEVFNkcmx2MTNaX1hFM094NWVEdXBueExhQTZTclkxQVd3dVIxa3lWazZ2dw?oc=5",
-   "published_utc": "2026-11-24T07:06:22+00:00",
-   "title_original": "Japan’s Fujitsu Woos Demand for Alternatives to US, China Chips",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8624d73ed7edf5c6"
   },
   {
    "source_id": "manual_ia",

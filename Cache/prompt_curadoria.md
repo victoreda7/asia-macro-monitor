@@ -7,19 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T03:22:57.333679+00:00
+Última coleta: 2026-12-16T03:32:42.288231+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          988
+  🇯🇵 Japão          989
   🇨🇳 China          940
   🇹🇼 Taiwan         294
-  🇰🇷 Coreia do Sul  778
+  🇰🇷 Coreia do Sul  777
 
 ## O que já está no feed (não repita)
 
+  - [china] China's yuan hits more than 2-month low as softer macro data weighs
+  - [japan] Reiwa Lucky bags that change due to rising prices
+  - [korea] South Korea shares edge up after losses on Fed tightening prospects
   - [taiwan] TSMC chooses Texas for its new $22.6 billion chipmaking campus, governor says
   - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
+  - [china] Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say
   - [taiwan] TSMC Up 1.25%; Foxconn Rises 1.7%
+  - [japan] Nikkei Stock Average declines as expectations grow that the US Federal Reserve will continue raising interest 
   - [taiwan] TSMC picks Texas site for $22.6 bln chip plant in Brazos County
   - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
   - [japan] Lucky bag sales in 2027 will change due to rising prices
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Manufacturing Sector Accelerates In December - S&P Global
   - [japan] Japan PMI Shows Business Upturn But Angst About Rates, Inflation — Market Talk
   - [korea] South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks
-  - [japan] Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk
-  - [korea] S. Korean industry minister visits US for talks on investment, trade issues
-  - [korea] Seoul shares open sharply lower amid renewed AI, inflation woes
-  - [japan] Japan Dec manufacturing activity hits four-month high, PMI shows
-  - [japan] Interest Rate (December 15 2026)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T03:22:57+00:00",
+      "published_utc": "2026-12-16T03:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
