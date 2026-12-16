@@ -7,21 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T17:02:52.684540+00:00
+Última coleta: 2026-12-16T17:12:42.948561+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          979
+  🇯🇵 Japão          980
   🇨🇳 China          925
   🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  794
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
   - [japan] JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York
   - [china] Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips
   - [china] AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports
-  - [korea] Samsung to increase chips investment in Texas to $133 billion
   - [korea] Samsung aumentará investimento em chips no Texas para US$ 133 bilhões
+  - [korea] Samsung to increase chips investment in Texas to $133 billion
   - [japan] Preview: Forecasters See Japan CPI Continuing to Heat Up in November Report
   - [korea] Samsung lifts Texas chip investment to $133 billion, plans three new fabs
   - [korea] Samsung aumentará investimento em chips no Texas para até US$ 133 bilhões
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T17:02:52+00:00",
+      "published_utc": "2026-12-16T17:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
