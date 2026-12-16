@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T06:22:42.460381+00:00
+Última coleta: 2026-12-16T06:32:43.118798+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] Bank of Japan to raise interest rates for the third time this year...Why is the pace increasing? Against the b
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
   - [korea] South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix
   - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
   - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
@@ -30,7 +31,6 @@ Total: 3000 manchetes
   - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
   - [china] How Smuggling Nvidia Chips Into China Actually Works
   - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
-  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
   - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T06:22:42+00:00",
+      "published_utc": "2026-12-16T06:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
