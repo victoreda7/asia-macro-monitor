@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T19:52:43.909046+00:00
+Última coleta: 2026-12-16T20:02:41.741590+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          982
-  🇨🇳 China          923
-  🇹🇼 Taiwan         302
+  🇨🇳 China          922
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Stocks Rise 1.34% in Seoul as Chip Export Hopes Offset Heavy Foreign Selling
   - [japan] Bank of Japan holds monetary policy meeting, final decision on interest rate hike expected
   - [japan] SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares
   - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
@@ -41,6 +42,7 @@ Total: 3000 manchetes
   - [korea] Samsung lifts Texas chip investment to $133 billion, plans three new fabs
   - [korea] Samsung aumentará investimento em chips no Texas para até US$ 133 bilhões
   - [taiwan] TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk's Terafab. — Barrons.com
+  - [taiwan] Commentary: The Taiwan Signal in Trump-Xi Diplomacy
   - [korea] Samsung Ups Texas Investment To $133 Billion, Will Build Three More Chip Fabs - CNBC
   - [china] AMD climbs after Trump considers expanding chip exports to China
   - [taiwan] TSMC Plans $22.6 Billion Chipmaking Campus in Texas
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan secures EU approval for atemoya exports
   - [japan] Ministry of Education, Culture, Sports, Science and Technology's scientific research funding adjusted to recor
   - [taiwan] TSMC to Invest 30 Trillion Won in the U.S. state of Texas, Too
-  - [china] The world should tell China to strengthen its currency
-  - [china] BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T19:52:44+00:00",
+      "published_utc": "2026-12-16T20:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
