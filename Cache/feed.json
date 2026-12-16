@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T00:52:45.363072+00:00",
- "collected_at_utc": "2026-12-16T00:52:45.363072+00:00",
+ "generated_at_utc": "2026-12-16T01:02:42.654121+00:00",
+ "collected_at_utc": "2026-12-16T01:02:42.654121+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 978,
-  "china": 939,
+  "japan": 980,
+  "china": 938,
   "taiwan": 292,
-  "korea": 791
+  "korea": 790
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 30.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-16T00:50:10+00:00"
+   "newest": "2026-12-16T01:00:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T00:47:21+00:00"
+   "newest": "2026-12-16T00:40:18+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T09:09:27+09:00"
+   "newest": "2026-12-16T10:00:42+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T23:10:50+00:00"
+   "newest": "2026-12-15T23:47:07+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T00:51:52+00:00"
+   "newest": "2026-12-16T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-16T09:30:00+09:00"
+   "newest": "2026-12-16T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T00:28:03+00:00"
+   "newest": "2026-12-16T00:38:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,74 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Prime Minister Takaichi announces \"soon announcement of national security strategy\" at Japan-U.S. summit meeting",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+   "published_utc": "2026-12-16T01:00:42+00:00",
+   "title_original": "高市首相 日米首脳会談で\"国家安保戦略近く発表\"伝える",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0bef373fb53c0f4b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%",
+   "url": "https://www.tradingview.com/news/tradingview:5950c3b0e2f22:0-key-facts-tsmc-plans-texas-campus-sales-up-45-3-trendforce-sees-foundry-sales-up-16-2/",
+   "published_utc": "2026-12-16T01:00:00+00:00",
+   "title_original": "Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9151852bf7c7a889"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Benchmark Japanese bonds rise as shares sell off globally before BOJ",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R011:0-benchmark-japanese-bonds-rise-as-shares-sell-off-globally-before-boj/",
+   "published_utc": "2026-12-16T00:59:30+00:00",
+   "title_original": "Benchmark Japanese bonds rise as shares sell off globally before BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3306fcb63204b8c2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Manufacturing Sector Accelerates In December - S&P Global",
+   "url": "https://www.tradingview.com/news/dpa_afx:15968061d4f51:0-japan-manufacturing-sector-accelerates-in-december-s-p-global/",
+   "published_utc": "2026-12-16T00:52:54+00:00",
+   "title_original": "Japan Manufacturing Sector Accelerates In December - S&P Global",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dd665244bc1d72b4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -588,23 +656,6 @@
    "live_wire": true,
    "manual": false,
    "id": "028b784ac62f496a"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Prime Minister Takaichi announces \"soon announcement of national security strategy\" at Japan-U.S. summit meeting",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
-   "published_utc": "2026-12-16T00:09:27+00:00",
-   "title_original": "高市首相 日米首脳会談で\"国家安保戦略近く発表\"伝える",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0bef373fb53c0f4b"
   },
   {
    "source_id": "tradingview_live",
@@ -2468,6 +2519,25 @@
    "live_wire": false,
    "manual": false,
    "id": "de04291fa612be61"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "세상을 바꾸는 시민언론 민들레",
+   "title_en": "Governor of the Bank of Korea \"2% inflation target\"... Suggestion that austerity policy will be maintained",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fQ0tkUmoxU0lxOGFxSHFkVzlpNDMzcGpXNWNVRW1OZ3VGcy04RDkzQWxMLWZhRGsxZGZNR0VoY3I1R2UzaElmS3ZWb3FkVFNCc0pXUUxTWjBOLTNCM1g5R3lZNWFkbHVnNTlFRQ?oc=5",
+   "published_utc": "2026-12-15T05:50:00+00:00",
+   "title_original": "한은 총재 \"물가 목표 2%\"…긴축 정책 유지 시사",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e05077719093b887"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -4867,24 +4937,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "92d24463abed0f67"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -4899,6 +4951,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce062ee01eb983b5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展5000亿元买断式逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92d24463abed0f67"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51911,76 +51981,6 @@
    "live_wire": false,
    "manual": false,
    "id": "94c373aeb2160e3c"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Analysis: Taiwan's automakers break into overseas markets, but can exports sustain their momentum?",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMWhnbU8tbDg0aHd1cWcwQ0QyLTRZYndaUEtpY3R5RFF0WGVaekVnUlJBQk9obE8yRk90aHBzLVBXZUxUZUNTNUZwNWlOWlY4MWhBTzl5N09oSG5CQXgyX25JR1V4M0FZN1lhUjNkNzkxWEllSDc0Z1lDdWJjVGs5ckRQaHVnNXpjQW45eFU0Rlg5TTYzckRxSnBZQWlxMnZWaER6Yg?oc=5",
-   "published_utc": "2026-11-24T02:02:45+00:00",
-   "title_original": "Analysis: Taiwan's automakers break into overseas markets, but can exports sustain their momentum?",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a2b249475069c7f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财中社",
-   "title_en": "The central bank launched a 516 billion yuan overnight reverse repurchase operation with an interest rate of 1.25% and a net investment of 16.5 billion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUGZvQWxBcmo4dXlKZjJiVWNVRGpkeUY0VUtMdVI3bzFjOFU2STRPRWpmQTQ0MHk1d2hCaW1JUUNpSGRoZkszRkZuYldSNG1FTHdDY25CcWdGQlBkbkEyWXJkWGw?oc=5",
-   "published_utc": "2026-11-24T01:35:00+00:00",
-   "title_original": "央行开展5160亿元隔夜逆回购操作 利率1.25% 净投放165亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4037647daaf8ed41"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "시사캐스트",
-   "title_en": "[Economy Focus] Will the Bank of Korea Monetary Policy Committee raise the base interest rate on the 26th?",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yZ3N4bTEwSk1MVV83bGZqX1FDTmtPX0E4bkF0RHFVODQxM29vUFUxcXB2aU1rRE5QTHVPaFo4anF0VTZ1Q0tWTGNablB0bHU4eFJhazU1YzFka2I2UUowSzV1alVlXzVp?oc=5",
-   "published_utc": "2026-11-24T01:24:34+00:00",
-   "title_original": "[경제포커스] 한은 금통위, 26일 기준금리 인상할까?",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7484ef295b1f1b37"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "Chosunbiz",
-   "title_en": "Will the base interest rate rise? Interested in whether bank term deposits will be available at 4% per annum",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3Z4dlF5RG1HOFdwdWo1c0dCa1pTbXV2Z0VyTkMzTDc5TXB4RjdQZWdfNThwaWlEb1V3VEJIUzZwY3pQWTEtVzJtOHhUM2FsMDBKZ3g3dm5uU3lMTzEySEVhSVhzWGowRW9UTVhxM0ptdGRmYkpidDBlYVlFX0pLMNIBlAFBVV95cUxNQms4S3dKMEJ0bEx2VVpfZi1TM0p1V0FPZWM2SVhjV2JCenQ5eG1IS0IzZEFWeWVlamVocWlGck9tajNiWmZnU2Q4WFFNT3VGSl9vTzRIeEVRZ0wzZ0NtQmhQLThZREwtSXYyQmN5RHQ5SnI4RFY1X0xMa1RmenpKTGxVUktJX1hOQzdkRmRIa0Z4eW5u?oc=5",
-   "published_utc": "2026-11-24T01:01:00+00:00",
-   "title_original": "기준금리 오를까… 연 4%대 은행 정기예금 나올지 관심",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4e514cb4db97590a"
   },
   {
    "source_id": "manual_ia",

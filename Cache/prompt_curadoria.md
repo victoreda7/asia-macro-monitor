@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T00:52:45.363072+00:00
+Última coleta: 2026-12-16T01:02:42.654121+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
-  🇨🇳 China          939
+  🇯🇵 Japão          980
+  🇨🇳 China          938
   🇹🇼 Taiwan         292
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
+  - [taiwan] Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%
+  - [japan] Benchmark Japanese bonds rise as shares sell off globally before BOJ
+  - [japan] Japan Manufacturing Sector Accelerates In December - S&P Global
   - [japan] Japan PMI Shows Business Upturn But Angst About Rates, Inflation — Market Talk
   - [japan] Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting — Market Talk
   - [korea] S. Korean industry minister visits US for talks on investment, trade issues
@@ -31,7 +35,6 @@ Total: 3000 manchetes
   - [japan] Japan trade balance shrinks more than expected in Nov as export growth slows
   - [japan] JAPAN NOV EXPORTS TO EU +8.9%, 16TH STRAIGHT RISE (OCT +22.1%), LED BY SHIPS, CHIPMAKING EQUIPMENT, AUTOS
   - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
-  - [japan] Prime Minister Takaichi announces "soon announcement of national security strategy" at Japan-U.S. summit meeti
   - [japan] JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICA
   - [japan] Japan exports rise 11.5% year/year in November
   - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Key Points of the 122nd Meeting of JGB Market Special Participants
   - [japan] Concerns about high prices and cooling consumption; AI special demand change? Growing uncertainty: Bank of Jap
   - [japan] Japan's young, wealthy shoppers splurge as middle class tightens belts
-  - [china] US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner
-  - [china] Brazil's Suzano open to more debt issuance in China, seeks longer-term financing
-  - [korea] BOK Financial Corporation Announces Fourth Quarter and Full-Year 2026 Earnings Conference Call
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T00:52:45+00:00",
+      "published_utc": "2026-12-16T01:02:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
