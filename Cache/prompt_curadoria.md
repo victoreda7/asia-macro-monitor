@@ -7,21 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T07:42:42.491334+00:00
+Última coleta: 2026-12-16T07:52:40.757565+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
-  🇨🇳 China          941
-  🇹🇼 Taiwan         293
-  🇰🇷 Coreia do Sul  782
+  🇯🇵 Japão          981
+  🇨🇳 China          942
+  🇹🇼 Taiwan         292
+  🇰🇷 Coreia do Sul  785
 
 ## O que já está no feed (não repita)
 
+  - [china] Copper rebounds from one-year low on risks to Chinese imports
+  - [china] NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses B
   - [japan] Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate busines
   - [taiwan] TSMC expands U.S. footprint with $22.6B Texas manufacturing campus
+  - [korea] South Korea to Raise Small-Business Restart Budget to 315.3 Billion Won Next Year
   - [korea] BOK governor opposes reported plan to relocate central bank from Seoul
   - [japan] 10-Year JGB Yield to Recover as AI Jitters Ease, Rate Hikes Loom — Market Talk
   - [japan] U.S.-Japan Rate-Hike Gap Likely to Keep Yen Weak — Market Talk
+  - [korea] Ahn Cheol-soo: Unauthorized Export of GPUs Worth 29.2 Billion Won Uncovered; Calls for Stronger International 
+  - [korea] Hyun Song Shin: BOK Relocation Outside Seoul Would Undermine Domestic and International Confidence; Union Also
   - [taiwan] TSMC's most advanced processes to remain in Taiwan: Minister
   - [japan] BOJ Governor Could Strike Hawkish Tone After Friday's Meeting — Market Talk
   - [japan] [Editorial] “Fiscal policy is temporary and selective” The Bank of Korea Governor is correct (JoongAng Ilbo Ja
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
   - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
-  - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
-  - [japan] Japan November crude import volume up 1%
-  - [china] China's yuan hits more than 2-month low as softer macro data weighs
-  - [japan] Reiwa Lucky bags that change due to rising prices
-  - [korea] South Korea shares edge up after losses on Fed tightening prospects
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T07:42:42+00:00",
+      "published_utc": "2026-12-16T07:52:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

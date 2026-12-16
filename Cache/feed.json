@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T07:42:42.491334+00:00",
- "collected_at_utc": "2026-12-16T07:42:42.491334+00:00",
+ "generated_at_utc": "2026-12-16T07:52:40.757565+00:00",
+ "collected_at_utc": "2026-12-16T07:52:40.757565+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 984,
-  "china": 941,
-  "taiwan": 293,
-  "korea": 782
+  "japan": 981,
+  "china": 942,
+  "taiwan": 292,
+  "korea": 785
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T18:18:00+00:00"
+   "newest": "2026-12-16T07:41:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T07:24:20+00:00"
+   "newest": "2026-12-16T07:42:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T07:24:20+00:00"
+   "newest": "2026-12-16T07:36:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T16:33:14+09:00"
+   "newest": "2026-12-16T16:51:20+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T16:31:24+09:00"
+   "newest": "2026-12-16T16:50:29+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:04:39+00:00"
+   "newest": "2026-12-16T07:44:19+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T04:12:07+00:00"
+   "newest": "2026-12-16T04:30:09+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T07:39:44+00:00"
+   "newest": "2026-12-16T07:47:24+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T07:42:11+00:00"
+   "newest": "2026-12-16T07:51:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:05:29+00:00"
+   "newest": "2026-12-16T07:30:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Copper rebounds from one-year low on risks to Chinese imports",
+   "url": "https://www.tradingview.com/news/cnbctv:93ab7c9a7094b:0/",
+   "published_utc": "2026-12-16T07:46:20+00:00",
+   "title_original": "Copper rebounds from one-year low on risks to Chinese imports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3fd7526d6b259183"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+   "url": "https://www.tradingview.com/news/stocktwits:367f02cc9094b:0-nvda-avgo-mu-amd-jump-overnight-china-reportedly-says-trump-is-open-to-more-chip-exports-nvidia-misses-bofa-s-top-5-for-2027/",
+   "published_utc": "2026-12-16T07:44:36+00:00",
+   "title_original": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c4e48604371cbd7f"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -378,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "3d2a6ed8cc078d91"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea to Raise Small-Business Restart Budget to 315.3 Billion Won Next Year",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80U0tUdHRWV3lia0JyVEViMHdFNHd2T1BwNFhCQ2ZydHA0eXFqemhJQWpiOXAtRzRZS19BX1l4Mnl3aDJ2RGctOEtSVk04NXllQTVj?oc=5",
+   "published_utc": "2026-12-16T07:30:00+00:00",
+   "title_original": "South Korea to Raise Small-Business Restart Budget to 315.3 Billion Won Next Year",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ba8eac10a2f3c50e"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -431,6 +483,40 @@
    "live_wire": true,
    "manual": false,
    "id": "da120a7d52a4825a"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Ahn Cheol-soo: Unauthorized Export of GPUs Worth 29.2 Billion Won Uncovered; Calls for Stronger International Cooperation",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wUXNOUFhYRW1RMTgyWE1WVEhZNkNpMG1nOVV2eGcxV2RPeGt6cmp0X2cySldNQzdSM1NzaG9fZ1p5Y2h1MnpSWm9IQl9mOXBVWENr?oc=5",
+   "published_utc": "2026-12-16T07:18:33+00:00",
+   "title_original": "Ahn Cheol-soo: Unauthorized Export of GPUs Worth 29.2 Billion Won Uncovered; Calls for Stronger International Cooperation",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a77d2b7502e15bb9"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Hyun Song Shin: BOK Relocation Outside Seoul Would Undermine Domestic and International Confidence; Union Also Slams ‘Hasty Administration’",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNlZNYy1nRi1QSEo1MnRaaTNLWHJuMGtWWFRtWmttVFlXR3dhSFpBRlR3THJ1NzNTaFJDQVgwLTlhdVJiZnRlZmRTVDB4dkZRU1E?oc=5",
+   "published_utc": "2026-12-16T07:16:38+00:00",
+   "title_original": "Hyun Song Shin: BOK Relocation Outside Seoul Would Undermine Domestic and International Confidence; Union Also Slams ‘Hasty Administration’",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "83ed4eb012afa2d3"
   },
   {
    "source_id": "focus_taiwan",
@@ -1613,25 +1699,6 @@
    "id": "bac991e269e77d0d"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision",
-   "url": "https://www.tradingview.com/news/cnbctv:3559690c5094b:0/",
-   "published_utc": "2026-12-16T01:05:17+00:00",
-   "title_original": "Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ab664cd4f6538bba"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi announces “soon announcement of national security strategy” at Japan-U.S. summit meeting",
@@ -1647,23 +1714,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3e5bb5cd95cd3154"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%",
-   "url": "https://www.tradingview.com/news/tradingview:5950c3b0e2f22:0-key-facts-tsmc-plans-texas-campus-sales-up-45-3-trendforce-sees-foundry-sales-up-16-2/",
-   "published_utc": "2026-12-16T01:00:00+00:00",
-   "title_original": "Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9151852bf7c7a889"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2994,8 +3044,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -3008,7 +3058,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -3932,8 +3982,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -3946,7 +3996,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5092,8 +5142,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -5107,7 +5157,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -5437,8 +5487,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -5452,7 +5502,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -5806,8 +5856,8 @@
    "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -5820,7 +5870,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51923,59 +51973,6 @@
    "live_wire": false,
    "manual": false,
    "id": "54d1d137c0c88c30"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Opinions regarding the effects of consumption tax reduction, etc. Central public hearing of the House of Councilors special committee",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261124de80414",
-   "published_utc": "2026-11-24T09:47:24+00:00",
-   "title_original": "消費税減税の効果などめぐり意見 参院特別委の中央公聴会",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "41051ff6631c0d5f"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "UBS sees USD/JPY at 158 through 2027 on rate differentials",
-   "url": "https://www.investing.com/news/forex-news/ubs-sees-usdjpy-at-158-through-2027-on-rate-differentials-93CH-5047434",
-   "published_utc": "2026-11-24T09:44:12+00:00",
-   "title_original": "UBS sees USD/JPY at 158 through 2027 on rate differentials",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "069c17799e6950bb"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "ThePaper.cn",
-   "title_en": "Central Bank: Launch 800 billion yuan MLF operation on November 25, with a term of 1 year",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZEYzeUcyVHgzRElZOFVSdkI0aTBrV0xJVlRBVk9rSi0xMWNYdWhPWDlzektnVlB0azE3ZnR4ZWtaQ1FYYmZYYS1jbm9ZbU4tZFVGU2NMMlcwNXU3S2R1OA?oc=5",
-   "published_utc": "2026-11-24T09:36:35+00:00",
-   "title_original": "央行：11月25日开展8000亿元MLF操作，期限为1年期",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c8dca0001fef26c"
   },
   {
    "source_id": "manual_ia",
