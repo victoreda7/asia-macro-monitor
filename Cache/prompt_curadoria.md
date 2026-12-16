@@ -7,20 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T18:22:42.091121+00:00
+Última coleta: 2026-12-16T18:32:44.517192+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          978
+  🇯🇵 Japão          979
   🇨🇳 China          927
-  🇹🇼 Taiwan         301
+  🇹🇼 Taiwan         300
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
-  - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
   - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
   - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
+  - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion
   - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133B
   - [japan] JPMorgan e BofA financiarão fábricas de chips em Nova York, apoiadas pelo Japão, no valor de US$ 21 bilhões, i
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T18:22:42+00:00",
+      "published_utc": "2026-12-16T18:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
