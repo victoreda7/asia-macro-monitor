@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T22:52:40.909679+00:00
+Última coleta: 2026-12-16T22:58:43.367922+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
-  🇨🇳 China          921
-  🇹🇼 Taiwan         303
+  🇨🇳 China          920
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [japan] Neither fiscal collapse nor national debt collapse...The "real risks" that await Prime Minister Takaichi's "re
   - [japan] Well, the Financial Services Agency will also see it as a problem... If the interest rate is 4%, the interest 
   - [japan] Kyocera President Sakushima talks about the path to doubling profit margins and improving ROE, and rebuilding 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] ByteDance Prioritizes AI Training as Computing Capacity Tightens
   - [korea] Hyundai takes majority stake in Argentine distributor to establish direct subsidiary
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
-  - [china] China Eases Property Developers’ Bond Financing Rules as Debt Issuance Shrinks
-  - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T22:52:41+00:00",
+      "published_utc": "2026-12-16T22:58:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
