@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T23:42:58.263500+00:00
+Última coleta: 2026-12-16T23:53:00.640435+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          982
@@ -17,8 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
+  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
+  - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
   - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
   - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Commentary: The Taiwan Signal in Trump-Xi Diplomacy
   - [korea] Samsung Ups Texas Investment To $133 Billion, Will Build Three More Chip Fabs - CNBC
   - [china] AMD climbs after Trump considers expanding chip exports to China
-  - [taiwan] TSMC Plans $22.6 Billion Chipmaking Campus in Texas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T23:42:58+00:00",
+      "published_utc": "2026-12-16T23:53:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

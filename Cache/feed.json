@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T23:42:58.263500+00:00",
- "collected_at_utc": "2026-12-16T23:42:58.263500+00:00",
+ "generated_at_utc": "2026-12-16T23:53:00.640435+00:00",
+ "collected_at_utc": "2026-12-16T23:53:00.640435+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,15 +11,15 @@
   "taiwan": 305,
   "korea": 792
  },
- "elapsed_s": 45.9,
+ "elapsed_s": 47.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 42,
+   "count": 43,
    "error": "",
-   "newest": "2026-12-16T17:00:00+09:00"
+   "newest": "2026-12-17T08:50:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-16T23:22:20+00:00"
+   "newest": "2026-12-16T23:45:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T23:12:56+00:00"
+   "newest": "2026-12-16T23:24:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-16T12:30:00+09:00"
+   "newest": "2026-12-17T08:50:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T06:39:27+09:00"
+   "newest": "2026-12-17T08:48:43+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T23:41:00+00:00"
+   "newest": "2026-12-16T23:52:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T21:17:17+00:00"
+   "newest": "2026-12-16T23:43:11+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+   "published_utc": "2026-12-16T23:50:00+00:00",
+   "title_original": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4dd1bb53a4b0f5b"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "TSMC confirms new $22.6 billion factory in Texas",
+   "url": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+   "published_utc": "2026-12-16T23:36:23+00:00",
+   "title_original": "TSMC confirms new $22.6 billion factory in Texas",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "84524f8ab68a0564"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,23 +394,6 @@
    "live_wire": true,
    "manual": false,
    "id": "76b18beb6fe4d39b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC confirms new $22.6 billion factory in Texas",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R16I:0-tsmc-confirms-new-22-6-billion-factory-in-texas/",
-   "published_utc": "2026-12-16T23:29:10+00:00",
-   "title_original": "TSMC confirms new $22.6 billion factory in Texas",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a4543ed4fe2c0c6f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -3971,8 +3988,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -3985,7 +4002,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -4962,8 +4979,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -4976,7 +4993,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -16191,23 +16208,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b6b12834c6673b61"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
-   "published_utc": "2026-12-09T23:50:00+00:00",
-   "title_original": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4dd1bb53a4b0f5b"
   },
   {
    "source_id": "boj_whatsnew",
