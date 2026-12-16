@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T22:32:45.378107+00:00
+Última coleta: 2026-12-16T22:42:49.651514+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Neither fiscal collapse nor national debt collapse...The "real risks" that await Prime Minister Takaichi's "re
   - [japan] Well, the Financial Services Agency will also see it as a problem... If the interest rate is 4%, the interest 
   - [japan] Kyocera President Sakushima talks about the path to doubling profit margins and improving ROE, and rebuilding 
   - [japan] The "28-year cliff" approaching, with daily sales on a "shrinking balance" and Tohan on an "expansion path", t
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] U.S.-China summit meeting Japan Did opinions exchanged regarding North Korea?
   - [china] China Eases Property Developers’ Bond Financing Rules as Debt Issuance Shrinks
   - [japan] Expected BOJ Rate Hike Unlikely to Boost Yen — Market Talk
-  - [china] Chinese electronics chairman quits after US Nvidia chip indictment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T22:32:45+00:00",
+      "published_utc": "2026-12-16T22:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
