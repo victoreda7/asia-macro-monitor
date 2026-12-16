@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T02:42:42.741689+00:00
+Última coleta: 2026-12-16T02:52:42.432217+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          985
-  🇨🇳 China          941
+  🇯🇵 Japão          987
+  🇨🇳 China          940
   🇹🇼 Taiwan         290
-  🇰🇷 Coreia do Sul  784
+  🇰🇷 Coreia do Sul  783
 
 ## O que já está no feed (não repita)
 
-  - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
+  - [japan] Lucky bag sales in 2027 will change due to rising prices
+  - [japan] Japanese futures rangebound as stock losses counter yen, oil support
   - [japan] Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update
+  - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
+  - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
   - [korea] South Korean won tumbles over 1%, other Asian currencies muted
   - [japan] Retail companies accelerate preparations for food tax cuts
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Exports Extend Growth Streak on Firm AI Demand
   - [japan] JAPAN NOV EXPORTS TO US +6.6% Y/Y, 9TH STRAIGHT RISE (OCT +23.9%), LED BY AUTOS, ENGINES, INDUSTRIAL ELECTRICA
   - [japan] Japan exports rise 11.5% year/year in November
-  - [china] [Updated from time to time] G20 ends, 4th US-China summit meeting begins this year
-  - [japan] JAPAN NOV EXPORTS POST 15TH STRAIGHT Y/Y RISE
-  - [japan] MNI: JAPAN NOV EXPORTS +11.5% Y/Y; OCT +20.5%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T02:42:42+00:00",
+      "published_utc": "2026-12-16T02:52:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

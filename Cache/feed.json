@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-16T02:42:42.741689+00:00",
- "collected_at_utc": "2026-12-16T02:42:42.741689+00:00",
+ "generated_at_utc": "2026-12-16T02:52:42.432217+00:00",
+ "collected_at_utc": "2026-12-16T02:52:42.432217+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 985,
-  "china": 941,
+  "japan": 987,
+  "china": 940,
   "taiwan": 290,
-  "korea": 784
+  "korea": 783
  },
  "elapsed_s": 29.5,
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T01:09:00+00:00"
+   "newest": "2026-12-16T02:27:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-16T02:24:37+00:00"
+   "newest": "2026-12-16T02:36:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T02:18:40+00:00"
+   "newest": "2026-12-16T02:36:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-15T16:30:00+09:00"
+   "newest": "2026-12-15T18:15:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-14T15:00:00+00:00"
+   "newest": "2026-12-15T11:34:38+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T02:31:48+00:00"
+   "newest": "2026-12-16T02:50:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-16T02:12:52+00:00"
+   "newest": "2026-12-16T02:50:02+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T01:58:52+00:00"
+   "newest": "2026-12-16T01:48:17+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,74 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Lucky bag sales in 2027 will change due to rising prices",
+   "url": "https://news.yahoo.co.jp/pickup/6606423?source=rss",
+   "published_utc": "2026-12-16T02:50:02+00:00",
+   "title_original": "物価高で変わる 2027年の福袋商戦",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6e51e466904e2f1a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japanese futures rangebound as stock losses counter yen, oil support",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R01X:0-japanese-futures-rangebound-as-stock-losses-counter-yen-oil-support/",
+   "published_utc": "2026-12-16T02:46:58+00:00",
+   "title_original": "Japanese futures rangebound as stock losses counter yen, oil support",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ea56283c412f4036"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261215009521:0-japan-exports-slow-but-grow-for-15th-straight-month-on-ai-boost-update/",
+   "published_utc": "2026-12-16T02:32:00+00:00",
+   "title_original": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a3de7fc06726c179"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "US Trade Chief Greer Says China Trade Truce Headed for Extension",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
+   "published_utc": "2026-12-16T02:27:00+00:00",
+   "title_original": "US Trade Chief Greer Says China Trade Truce Headed for Extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e429f8bd027c9398"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -360,23 +428,6 @@
    "live_wire": true,
    "manual": false,
    "id": "08249be061d5e69e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215009489:0-japan-exports-slow-but-grow-for-15th-straight-month-on-ai-boost-update/",
-   "published_utc": "2026-12-16T02:17:00+00:00",
-   "title_original": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "04b780ef5a84a6ae"
   },
   {
    "source_id": "nhk_economy",
@@ -1824,23 +1875,6 @@
    "id": "e3ad327b5c8236be"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "US Trade Chief Greer Says China Trade Truce Headed for Extension",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmo1YlhQRlZYZmtSRWJYdU83VDhzWXh1ZF9kV1ZVb0hselZLZzJrT0Y2ek5GVnJDRzhkNTZwdHBCMFVGd3UySnMtamVMSnZ4VXJIOTFVY0MtR1JRYk9xZm5IR25vTDlGZGlUQUdtSXhlUVoyTTd5aDBCV2FUdlBTb3hIdkFRRFRNTmJxbU9SWE51ODYtbmNMYkU1LUlTT3RGcURMTDVTMnB2cklpbVVERi1uNFVzZw?oc=5",
-   "published_utc": "2026-12-15T13:51:38+00:00",
-   "title_original": "US Trade Chief Greer Says China Trade Truce Headed for Extension",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e429f8bd027c9398"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Bank of Korea returns to physical gold purchases after 13-year hiatus",
@@ -2412,6 +2446,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1814fb62181860fa"
+  },
+  {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi held a press conference regarding his attendance at the G20 Miami Summit, etc.",
+   "url": "https://www.kantei.go.jp/jp/105/statement/2026/1215naigai.html",
+   "published_utc": "2026-12-15T09:15:00+00:00",
+   "title_original": "高市総理はＧ２０マイアミ・サミット出席等についての内外記者会見を行いました",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b975076415f1238"
   },
   {
    "source_id": "nikkei_asia",
@@ -3259,23 +3310,6 @@
    "id": "2643f2dd530826cc"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's home prices slide again despite big-city gains",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3pJLWhDX21QRk5KWVplblA2bGpEdzJRODRMa05NQU1qRGJSR3hBNkV3ZzNoRjN0N3NIUEszbnVkYzE5elR4MWplejVGS0huSjJxcUNfN00tRHNuRERWMTh5QXRDR0IyUU8taDVyb2E5YUw5QzktY2lMeW9lZXJseHBCOTBIZC1zdmVMMWtUY2pmR081?oc=5",
-   "published_utc": "2026-12-15T03:50:29+00:00",
-   "title_original": "China's home prices slide again despite big-city gains",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd93dfad1422fdf0"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Woman, 2 children die after residential fire in Taoyuan",
@@ -3653,6 +3687,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9676bfe0b6626830"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China's home prices slide again despite big-city gains",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3pJLWhDX21QRk5KWVplblA2bGpEdzJRODRMa05NQU1qRGJSR3hBNkV3ZzNoRjN0N3NIUEszbnVkYzE5elR4MWplejVGS0huSjJxcUNfN00tRHNuRERWMTh5QXRDR0IyUU8taDVyb2E5YUw5QzktY2lMeW9lZXJseHBCOTBIZC1zdmVMMWtUY2pmR081?oc=5",
+   "published_utc": "2026-12-15T01:47:00+00:00",
+   "title_original": "China's home prices slide again despite big-city gains",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bd93dfad1422fdf0"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -5289,24 +5340,6 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
-   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
-   "published_utc": "2026-12-14T09:18:30+00:00",
-   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce062ee01eb983b5"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Comprehensive Information",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01WmZvVTVCemNUTm1yWmNLVXRQYml3MFVZWXFBR29IMFNZX0pHSnVVR3ZrelA0VGd5UzlHdmhpMGVPYUU5S0RjNk84cjFicXlSaEpHc3kxMVY4d2tPbHk0eGhub1k?oc=5",
    "published_utc": "2026-12-14T09:18:30+00:00",
@@ -5321,6 +5354,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92d24463abed0f67"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: Will launch 400 billion yuan 14-day reverse repurchase operation on December 15_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRnZMMTd1NU1vcTh2Y0hPZ1pNZ1VSQjBreVZLMFBBRW9YSWlSX1k4VUtMREZZU1VLaktGRlZESGVteFU1WUR3RWU3Qy0talpRUzFoWXBSWVpYYi1OZDRidUpNNTg?oc=5",
+   "published_utc": "2026-12-14T09:18:30+00:00",
+   "title_original": "央行：12月15日将开展4000亿元14天期逆回购操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce062ee01eb983b5"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -7000,23 +7051,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8e7e47d6bab57396"
-  },
-  {
-   "source_id": "kantei_jnews",
-   "source_name": "Kantei 首相官邸",
-   "title_en": "Prime Minister Takaichi held a press conference regarding his attendance at the G20 Miami Summit, etc.",
-   "url": "https://www.kantei.go.jp/jp/105/statement/2026/1213kaiken.html",
-   "published_utc": "2026-12-13T08:20:00+00:00",
-   "title_original": "高市総理はＧ２０マイアミ・サミット出席等についての会見を行いました",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d728d2fd2609a8ff"
   },
   {
    "source_id": "nikkei_asia",
@@ -51951,40 +51985,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e726e2da11635dad"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea Zinc’s $7.4b smelter gains importance amid US-China rivalry",
-   "url": "https://www.koreaherald.com/article/10947622",
-   "published_utc": "2026-11-24T05:57:07+00:00",
-   "title_original": "Korea Zinc’s $7.4b smelter gains importance amid US-China rivalry",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "788c44d32b47a1b1"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "World’s First Offshore Yuan Bond ETF Lists in Hong Kong",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjhJTFc4cnlheHVOdVJKWDRZaU1iQmlUUzlGcjM2cHVkaDhWMDVPcFh3VzhRbkN6ZndrUWx6eDk3dnRodUgtbk5VYk1yM0h0VGhXNUtvb2Y1RUZfeU85SktMSWNmQ2xzREhJaXNGWG1GQTBFZjlYVEhRR0hfbXRlcFBFeXhxUnZLdldBQlRQcEJ5aDNKbkpVYlZ4VURZSUcta0g5N1ZYTkhRaEI0NHc?oc=5",
-   "published_utc": "2026-11-24T05:55:00+00:00",
-   "title_original": "World’s First Offshore Yuan Bond ETF Lists in Hong Kong",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aba9a25c5ca9f2fd"
   },
   {
    "source_id": "manual_ia",
