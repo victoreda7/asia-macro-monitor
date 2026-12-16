@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-16T06:02:44.829325+00:00",
- "collected_at_utc": "2026-12-16T06:02:44.829325+00:00",
+ "generated_at_utc": "2026-12-16T06:12:41.567753+00:00",
+ "collected_at_utc": "2026-12-16T06:12:41.567753+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 982,
-  "china": 949,
+  "japan": 983,
+  "china": 947,
   "taiwan": 291,
-  "korea": 778
+  "korea": 779
  },
  "elapsed_s": 28.9,
  "sources": [
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T05:58:24+00:00"
+   "newest": "2026-12-16T06:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T17:14:50+00:00"
+   "newest": "2026-12-16T06:10:40+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:17:22+00:00"
+   "newest": "2026-12-16T05:17:48+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T05:51:37+00:00"
+   "newest": "2026-12-16T06:10:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-16T12:25:00+09:00"
+   "newest": "2026-12-16T15:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:49:45+00:00"
+   "newest": "2026-12-16T05:58:03+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Budget retailer Daiso gains ground as inflation-weary Koreans trade down",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBocE5DOGYzUjdLeFJNTHJnZ083MGlwNmFwQ25iR0JxWk5vYTJCVzFKckpCeE1CRFoxNGtXVkRpV0VTMWdPdmh6TGQ0b2RybGZ4djJJZ1ktdFJzOWRBakZ2SlQ4b1dJckdO?oc=5",
+   "published_utc": "2026-12-16T06:10:40+00:00",
+   "title_original": "Budget retailer Daiso gains ground as inflation-weary Koreans trade down",
+   "region": "korea",
+   "topics": [
+    "fiscal",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "43af03110ba6dc4d"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzY1pQenM1NUQ5M0VSV3lpQzhVQmwzcGxaakNPTnB5QXRVWHBXQUVzN3FQVmVaeTFQal9wRXZOOTIyVklYbWhBRzgtZ1QwNms?oc=5",
+   "published_utc": "2026-12-16T05:58:03+00:00",
+   "title_original": "South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a411d468d2d91545"
+  },
   {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
@@ -1713,6 +1748,25 @@
    "live_wire": true,
    "manual": false,
    "id": "523f4ef3aedc93b5"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Japan logs 1.22 trillion yen trade deficit in Nov.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04Y0MyNGZvSDZNM2gzbVFXM2xuamxZWnJGSlRqa0V2ZmhJdS0tRTdQdjBvVGFwY21wMTdybWZhcHpJUE8zYzZpenV4X1VFMDBZbGFNLW91OUFudw?oc=5",
+   "published_utc": "2026-12-15T23:52:00+00:00",
+   "title_original": "BREAKING NEWS: Japan logs 1.22 trillion yen trade deficit in Nov.",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6aafcb252030af2a"
   },
   {
    "source_id": "tradingview_live",
@@ -9215,7 +9269,7 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
+   "source_name": "凤凰网财经",
    "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
    "published_utc": "2026-12-11T11:33:14+00:00",
@@ -51924,58 +51978,6 @@
    "live_wire": true,
    "manual": false,
    "id": "46b6ed66d774c7b0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank will launch a 500 billion yuan reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYYWIwVmctQzlTVktYRU5MdEtJSTlZcklZS1hUTVJMUnlnOGNXV3JQcnVmSV9LZnVFY0RrS2ZncllrVzhmQmFFUVU2Tm1qMXlNcm5SdUs5aUNuOFdHLVk0X0VQUzhPLXNuTXc?oc=5",
-   "published_utc": "2026-11-24T09:02:23+00:00",
-   "title_original": "央行将开展5000亿元逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0c0bba494eb0df75"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China approves 2-month suspension extension for select US export restrictions",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGJjU0RFbHBrM1lxR0JTVFdxR3Yza3RwUkZFdmp1c1JBc3NpTlFRdUFYTzJ3RXJKMVo1N040VE9FZTNPLXNHVU9uVW9ndnpWOGlUQ2FYOTQzOXpJMy05Z1cxRS1qVmZKcWtxRU9RY05lS3l1R2N4WmY0YlRzWnRRVW9MdlNZaDJKTHBnbzJnU2F0Y3lkTkdadVZxOFU4Wlg5ZC16MEV2aHZFN1hDaDZqRjczeUlYakMwWTlqOGtPMNIBvwFBVV95cUxNZlJJWkx3Qm55NVVONEpMTkEzWE1iLTNaZmR2LUZEdXNSbG1KRDhJZy1jaDJERjlVTXZfNXVaTUZwYVM1MHdpZktSa0J6UE40ZnVualM0VjdHVE03YnhTZmFEeTY0UDUzcmp1cTNqcXlaSnRsX3dxd1JaZFJwbGdhLUxwOG9CVnVFSmVQSzJLWkJVVjVObTBabkF1Ry1DXy1LdGpsbm9jU2pwdFhPZGoybVlsS05xNXczdzBQVDV0SQ?oc=5",
-   "published_utc": "2026-11-24T09:01:45+00:00",
-   "title_original": "China approves 2-month suspension extension for select US export restrictions",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b82a4a049b55806e"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Kospi roars back above 5,000 as Huang’s return ignites chip, robotics rally",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrU2p2eW9RYlcxVzlDZWMxSmVrWlV4WW9wUkJzYXJ1bndMQTBVQUQybk14ZURhaUNON29ubVl0RDJ0MlRiZ3BtbDhRNG0tb0VLMGVrUk93WS1mNS16dDdIWjQ5Vi1xa2JIalJiTWozYlRWN2ZpOUVPVThn?oc=5",
-   "published_utc": "2026-11-24T08:54:00+00:00",
-   "title_original": "Kospi roars back above 5,000 as Huang’s return ignites chip, robotics rally",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "74b691821561a003"
   },
   {
    "source_id": "manual_ia",

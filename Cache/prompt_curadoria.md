@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T06:02:44.829325+00:00
+Última coleta: 2026-12-16T06:12:41.567753+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          949
+  🇯🇵 Japão          983
+  🇨🇳 China          947
   🇹🇼 Taiwan         291
-  🇰🇷 Coreia do Sul  778
+  🇰🇷 Coreia do Sul  779
 
 ## O que já está no feed (não repita)
 
+  - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
+  - [korea] South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix
   - [korea] “Toward a Country That Exports Intelligence Instead of Goods”... Chey Tae-won’s 35 Proposals for the Future
   - [japan] Yen Likely Has More Supportive Long-Term Profile — Market Talk
   - [korea] “Home Prices Run to Tens of Billions of Won, but Generosity Is Cheap” ... “Emotional Feud” Over Playgrounds Be
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korean won tumbles over 1%, other Asian currencies muted
   - [japan] Retail companies accelerate preparations for food tax cuts
   - [china] China Telecom-Backed DITO Subsidiary Misses Senior Debt Interest Payment
-  - [japan] “Supporting personal consumption by raising interest rates” – Is the Bank of Japan’s logic valid? (NRI researc
-  - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T06:02:45+00:00",
+      "published_utc": "2026-12-16T06:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
