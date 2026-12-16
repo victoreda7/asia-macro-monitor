@@ -7,21 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T05:02:40.034865+00:00
+Última coleta: 2026-12-16T05:12:40.329202+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          985
-  🇨🇳 China          944
-  🇹🇼 Taiwan         293
+  🇨🇳 China          945
+  🇹🇼 Taiwan         292
   🇰🇷 Coreia do Sul  778
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
   - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
   - [taiwan] TSMC picks Texas for new $22.6 billion chip campus, governor says
-  - [taiwan] Wei Zhejia announced that TSMC will settle in Texas. Economics Minister: The most advanced manufacturing proce
   - [japan] Japan November crude import volume up 1%
   - [china] China's yuan hits more than 2-month low as softer macro data weighs
   - [japan] Reiwa Lucky bags that change due to rising prices
@@ -48,6 +48,7 @@ Total: 3000 manchetes
   - [china] China Telecom-Backed DITO Subsidiary Misses Senior Debt Interest Payment
   - [japan] “Supporting personal consumption by raising interest rates” – Is the Bank of Japan’s logic valid? (NRI researc
   - [china] The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips — WSJ
+  - [taiwan] Wei Zhejia announced that TSMC will settle in Texas. Economics Minister: The most advanced manufacturing proce
   - [china] Shanghai Futures Exchange Acts Again to Ease Copper Squeeze as Fog Disrupts Imports
   - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows By Investing.com
   - [japan] Japan’s November export growth misses forecasts, energy costs widen trade deficit
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] HD Hyundai Electric to Invest KRW111.70B to Build New Power Equipment Manufacturing Facilities in U.S.
   - [china] Central Bank: Launched 53.5 billion yuan overnight reverse repurchase operation on December 16_Stock Market Di
   - [japan] Commonwealth Bank Of Australia Announces Issue Of JPY 12 Bln Worth Of Subordinated Notes
-  - [japan] Japan’s manufacturing activity accelerates in December, PMI data shows
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T05:02:40+00:00",
+      "published_utc": "2026-12-16T05:12:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
