@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T11:22:41.077573+00:00
+Última coleta: 2026-12-16T11:32:44.336419+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          979
   🇨🇳 China          936
-  🇹🇼 Taiwan         297
-  🇰🇷 Coreia do Sul  788
+  🇹🇼 Taiwan         298
+  🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [china] How Nvidia Chief Executive Jensen Huang Got Involved in China's Chip and Espionage Scandal
+  - [taiwan] TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan
+  - [japan] Ahead of the Bank of Japan meeting on December 17-18, Japan Post Bank's regular savings will drop to 0.500% pe
   - [taiwan] TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus — Update
   - [china] The 10-Point: China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans — WSJ Newsletter
   - [china] AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Meiwa Corporation - To Buy Back Up To 12.3% Own Shares Worth 3.5 Billion Yen
   - [japan] BOJ Current Account Balances by Sector (Nov.)
   - [china] Key facts: NKE targets 2031 earnings; 2027 sales expected lower; China sales fell 26% excluding currency effec
-  - [china] Copper rebounds from one-year low on risks to Chinese imports
-  - [china] NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses B
-  - [japan] Liberal Democratic Party discusses tax reform, exchanges opinions on local redistribution of corporate busines
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T11:22:41+00:00",
+      "published_utc": "2026-12-16T11:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
