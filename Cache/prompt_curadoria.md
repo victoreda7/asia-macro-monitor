@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T05:23:08.112163+00:00
+Última coleta: 2026-12-16T05:32:40.823605+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
-  🇨🇳 China          946
-  🇹🇼 Taiwan         292
+  🇯🇵 Japão          983
+  🇨🇳 China          948
+  🇹🇼 Taiwan         291
   🇰🇷 Coreia do Sul  778
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump and Xi pledge chip cooperation at final summit of year, China says
   - [china] China, U.S. Agree to Cooperate on Semiconductors, State Media Says
   - [china] Trump says U.S. willing to export more chips to China, Xinhua reports
+  - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
+  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips During Xi Dinner
   - [japan] Japan's November oil import price in yen hits record as Iran war drags on
   - [japan] Oita Prefecture's economy is ``moderately recovering'' Bank of Japan raises judgment for the first time in fiv
   - [china] China's unofficial 20-fold hike in export charges slows Nepal trade
@@ -42,7 +45,6 @@ Total: 3000 manchetes
   - [china] US Trade Chief Greer Says China Trade Truce Headed for Extension
   - [china] China's 10-Year Bond Yield Falls Below 1.5% as PBOC Easing Bets Rise
   - [korea] Korean Won Falls Amid South Korea's Tech-Led Equity-Market Weakness — Market Talk
-  - [china] China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets
   - [japan] Trade balance in November: 1,216.6 billion yen deficit, 7th consecutive month of deficit
   - [korea] South Korean won tumbles over 1%, other Asian currencies muted
   - [japan] Retail companies accelerate preparations for food tax cuts
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s November export growth misses forecasts, energy costs widen trade deficit
   - [japan] Japan's exports increased by 11.5% year-on-year in November, the lowest growth rate since February | Internati
   - [china] On December 16, the central bank launched a 53.5 billion yuan overnight reverse repurchase operation.
-  - [korea] HD Hyundai Electric to Invest KRW111.70B to Build New Power Equipment Manufacturing Facilities in U.S.
-  - [china] Central Bank: Launched 53.5 billion yuan overnight reverse repurchase operation on December 16_Stock Market Di
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T05:23:08+00:00",
+      "published_utc": "2026-12-16T05:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
