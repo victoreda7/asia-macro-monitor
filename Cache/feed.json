@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-16T08:42:43.107666+00:00",
- "collected_at_utc": "2026-12-16T08:42:43.107666+00:00",
+ "generated_at_utc": "2026-12-16T08:52:45.001341+00:00",
+ "collected_at_utc": "2026-12-16T08:52:45.001341+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 981,
+  "japan": 979,
   "china": 943,
   "taiwan": 293,
-  "korea": 783
+  "korea": 785
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-16T08:38:26+00:00"
+   "newest": "2026-12-16T08:45:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T07:36:21+00:00"
+   "newest": "2026-12-16T08:30:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T07:05:30+00:00"
+   "newest": "2026-12-16T07:49:00+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-16T07:47:24+00:00"
+   "newest": "2026-12-16T08:46:47+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T08:41:56+00:00"
+   "newest": "2026-12-16T08:51:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-16T08:24:28+00:00"
+   "newest": "2026-12-16T08:49:48+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T04:59:25+00:00"
+   "newest": "2026-12-16T05:33:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Korea governor warns relocation from Seoul would undermine independence, credibility",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R0GO:0-bank-of-korea-governor-warns-relocation-from-seoul-would-undermine-independence-credibility/",
+   "published_utc": "2026-12-16T08:51:44+00:00",
+   "title_original": "Bank of Korea governor warns relocation from Seoul would undermine independence, credibility",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "be97fe7bb4ebe0f0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1020,6 +1037,25 @@
    "id": "a3790e863d08f585"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "한국금융신문",
+   "title_en": "'Interest rate hike', Monetary Policy Committee member in November, \"Respond first to the risk of rising prices while the real economy is solid\"",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBySzJtVmRSV3JkYVlCcXRKanJQanZOYmpmM1RJdkg3VE9haWgzeUJwY1B6ZDBPSnRHS0k0T3YxU3FTV1JPUHFnQmZob0FkNkdSR0ZrRWduc2RLLUgwNjJscTJHNkloTTlocDR3TF9nX1JyUlluR1kxMHlSaHA?oc=5",
+   "published_utc": "2026-12-16T05:33:37+00:00",
+   "title_original": "'금리인상' 11월 금통위원 \"실물경제 견조 상황 물가 상방 위험에 우선 대응\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bc24872af1031b2c"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China, U.S. Agree to Cooperate on Semiconductors, State Media Says",
@@ -1433,23 +1469,6 @@
    "id": "c06fe179801a90d8"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261215009521:0-japan-exports-slow-but-grow-for-15th-straight-month-on-ai-boost-update/",
-   "published_utc": "2026-12-16T02:32:00+00:00",
-   "title_original": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a3de7fc06726c179"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing",
@@ -1701,7 +1720,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Trump Warns Against Pushing Jensen Huang’s Chip Genius to China",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1N5OVU0SWJXRDlkZkdvdWxfdVVoNU0wTXBDcnNNdUJIY0JXOUZidDdKVUliZ2V1UGdxb1g2SzlVcERxaFk5R1pobVctbFl1V0JHVWZUcF9ibjBYYWNPQXN1ZEtkQVg4Y0hRZ3k5UGt2NVpoSlVyZmZuSVl4Z3p0T25uZ05YTnZSV0FsMGg5a1pMQllrS0hZdmNHUkFxeG40Z0w4anRLQU95RUJWWHhEdjAyWDc?oc=5",
    "published_utc": "2026-12-16T01:09:00+00:00",
@@ -2787,6 +2806,23 @@
    "id": "ae9dea5e8e5ed3f6"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXlQTnNBUlgzdTYwblhrSFRaTHRqbzRjd01Fa0djaXNBNWpQTVlwR2hkMzhwY3BRWmppVlVrSDdRWmpwMjZWc0RkZUdudE9wZXVCaHA4RjBhSGJaemFaT1MtZE85c0VxbWJOWjk5aEh6bEV3a3ZZOHVYcFI3enZDMmpVOXNHQ0pYRXNiYVNuZXVCVzVqWFczZUx2MGphcml0WFlaUGd1RWRoQWgtOE1KaGdUbGRJdkctYXhvQ2xB?oc=5",
+   "published_utc": "2026-12-15T11:51:53+00:00",
+   "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a688af767b47b736"
+  },
+  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%",
@@ -3011,23 +3047,6 @@
    "id": "a42acace28c67e49"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3lVWjBXZW56TU45MFNjeDNaMUtUU1ZOM1BEdVQ3ZE1vMno5b19EU1drdjNTb0pmSXFRM1pCNDRKY1N6WHc3LW8tcXIydG9NNXdDdUV4QmpUd0stOVNORjJwdkRrc0t1ZVJFaklEd3ZKdXQzU0pyVklRWjloUjlRbkRmMTk0RzR0MnM2a2tkajFjaUZLUUJJaDZkeXU4TnZoRTRnaFA3Z2UzaUx6SDFtZS1jUHE4TUVJWHdsWEtB?oc=5",
-   "published_utc": "2026-12-15T10:20:00+00:00",
-   "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "68c922d522f9e94a"
-  },
-  {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
    "title_en": "Citi sees further yen strength against the Australian dollar",
@@ -3062,8 +3081,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -3076,7 +3095,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -4000,8 +4019,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -4014,7 +4033,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5160,8 +5179,8 @@
    "id": "13c4d068e4f565d6"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction: focus on smooth implementation and policy effects",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
    "published_utc": "2026-12-14T19:57:00+00:00",
@@ -5175,7 +5194,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53320dd9ce7a4458"
+   "id": "c6818b4db5388e8c"
   },
   {
    "source_id": "tradingview_live",
@@ -5505,8 +5524,8 @@
    "id": "6d6861eea056556d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Food consumption tax reduction law passed in an unprecedented reversal from 8% to 1%",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
    "published_utc": "2026-12-14T13:49:11+00:00",
@@ -5520,7 +5539,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "40f8bd1797d5ff96"
+   "id": "0c0fb755799aacc0"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -5874,8 +5893,8 @@
    "id": "22d5849b76051755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Adjustments will be made to defense funding, including a review of special tax measures for corporate taxes.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
    "published_utc": "2026-12-14T10:56:00+00:00",
@@ -5888,7 +5907,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "1ae5b734249ce9af"
+   "id": "4af11a817ab43615"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51955,24 +51974,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1ccc371c0fb5dbc3"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Prime Minister Takaichi instructs the formulation of the second supplementary budget bill for this fiscal year",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261124de80761",
-   "published_utc": "2026-11-24T09:52:33+00:00",
-   "title_original": "高市首相 今年度の第2次補正予算案編成を指示",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "138f87422e6083fe"
   },
   {
    "source_id": "manual_ia",
