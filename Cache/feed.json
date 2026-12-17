@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T01:02:40.652468+00:00",
- "collected_at_utc": "2026-12-17T01:02:40.652468+00:00",
+ "generated_at_utc": "2026-12-17T01:12:47.443403+00:00",
+ "collected_at_utc": "2026-12-17T01:12:47.443403+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 984,
-  "china": 918,
+  "china": 917,
   "taiwan": 304,
-  "korea": 794
+  "korea": 795
  },
- "elapsed_s": 28.2,
+ "elapsed_s": 27.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T15:50:00+00:00"
+   "newest": "2026-12-17T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-17T00:51:05+00:00"
+   "newest": "2026-12-17T01:01:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T00:42:29+00:00"
+   "newest": "2026-12-17T01:07:27+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T09:53:24+09:00"
+   "newest": "2026-12-17T09:53:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T01:01:36+00:00"
+   "newest": "2026-12-17T01:12:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T08:07:14+00:00"
+   "newest": "2026-12-17T01:00:05+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-17T09:30:00+09:00"
+   "newest": "2026-12-17T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:33:37+00:00"
+   "newest": "2026-12-16T08:26:57+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korean economy growing at solid pace, while consumption slows: finance ministry",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sQVJfNEtBbkNqc3dvTXMwSFlUWXlmeUlqbDdFeHFrX3BrTzVtMXVOTjF5ZG15VHJESmtmY0JOVklfTHRxajdQdHJfR0h3cXBpRnJnMXB6b0JnQQ?oc=5",
+   "published_utc": "2026-12-17T01:00:05+00:00",
+   "title_original": "S. Korean economy growing at solid pace, while consumption slows: finance ministry",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a2575d4b77bf1519"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -378,23 +395,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6ff6a3f41b459cba"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
-   "published_utc": "2026-12-17T00:30:26+00:00",
-   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b9caad0c2d2f0284"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -481,6 +481,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5eba4993721a400f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L0K4:0-chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/",
+   "published_utc": "2026-12-17T00:00:00+00:00",
+   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1cf7e53d01a9a368"
   },
   {
    "source_id": "mof_jp",
@@ -4109,8 +4126,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4123,7 +4140,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -5136,8 +5153,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5150,7 +5167,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51961,24 +51978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9e883564c5004a85"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Yangguang Financial Morning Post (November 25) | The central bank launched a 500 billion yuan 7-day reverse repurchase and an 800 billion yuan MLF operation; the Ministry of Innovation and Development of 6G launched a provincial coordinated pilot, and 8 provinces and cities were approved",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oR0VJOFNROEpZV1VtWGg4aENvZ3hnbGxuQzJEX0FMQWk5Q0JGNkZ3MDR2V2x2dFdROTZabjRrNzhNbEFXOGYzU3NsLVJBakJUZjNYZFhBaXA0eUF4YjhOS2lXbWdKZw?oc=5",
-   "published_utc": "2026-11-25T01:12:51+00:00",
-   "title_original": "央广财经早报（11月25日）|央行开展5000亿元7天期逆回购和8000亿元MLF操作；6G创新发展部省协同试点启动，8省市获批",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "615a1888bcb8aabe"
   },
   {
    "source_id": "manual_ia",
