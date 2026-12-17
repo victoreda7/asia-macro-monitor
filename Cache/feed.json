@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T20:52:55.036873+00:00",
- "collected_at_utc": "2026-12-17T20:52:55.036873+00:00",
+ "generated_at_utc": "2026-12-17T21:04:11.990535+00:00",
+ "collected_at_utc": "2026-12-17T21:04:11.990535+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1001,
+  "japan": 1002,
   "china": 902,
   "taiwan": 315,
-  "korea": 782
+  "korea": 781
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 147.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T20:31:44+00:00"
+   "newest": "2026-12-17T20:50:33+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-17T18:19:59+00:00"
+   "newest": "2026-12-17T20:59:36+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T20:50:02+00:00"
+   "newest": "2026-12-17T21:00:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T20:30:31+00:00"
+   "newest": "2026-12-17T20:39:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T17:40:59+00:00"
+   "newest": "2026-12-17T20:52:54+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T20:52:00+00:00"
+   "newest": "2026-12-17T21:02:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R202:0-bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes/",
+   "published_utc": "2026-12-17T21:00:00+00:00",
+   "title_original": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e750078c4e8e0814"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
@@ -367,7 +384,7 @@
    "source_name": "NHK 政治",
    "title_en": "To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decided today",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
-   "published_utc": "2026-12-17T20:13:16+00:00",
+   "published_utc": "2026-12-17T20:13:00+00:00",
    "title_original": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
    "region": "japan",
    "topics": [
@@ -1351,23 +1368,6 @@
    "id": "5f9409c2f4d4d727"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "BusinessWire",
-   "title_en": "Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the Asia-Pacific",
-   "url": "https://www.tradingview.com/news/business_wire:20f48c183d6b4:0-biocytogen-officially-establishes-its-korean-subsidiary-further-strengthening-its-strategic-presence-in-the-asia-pacific/",
-   "published_utc": "2026-12-17T11:00:00+00:00",
-   "title_original": "Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the Asia-Pacific",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1c4d5ba105e01997"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200",
@@ -1505,8 +1505,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -1520,7 +1520,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -6754,8 +6754,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6768,7 +6768,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
