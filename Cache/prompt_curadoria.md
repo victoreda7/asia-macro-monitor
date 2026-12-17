@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T10:42:40.923734+00:00
+Última coleta: 2026-12-17T10:56:27.384317+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1008
-  🇨🇳 China          893
+  🇯🇵 Japão          1007
+  🇨🇳 China          894
   🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
+  - [china] The 10-Point: Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up — WSJ Newsletter
   - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
   - [china] Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200
   - [taiwan] Taiwan hikes benchmark interest rate to curb inflation for first time in three years
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue
   - [korea] Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale
   - [taiwan] U.S. lifts import restrictions on Taiwan-made Giant bicycles
-  - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
-  - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T10:42:41+00:00",
+      "published_utc": "2026-12-17T10:56:27+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
