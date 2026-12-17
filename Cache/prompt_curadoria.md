@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T12:12:47.379755+00:00
+Última coleta: 2026-12-17T12:22:55.213529+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1002
-  🇨🇳 China          891
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  794
+  🇯🇵 Japão          1004
+  🇨🇳 China          889
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
+  - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
+  - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
   - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
   - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
-  - [japan] Personal financial assets reach record high of 2,522 trillion yen at the end of September (Bank of Japan) (Jij
-  - [china] China hints at potential foreign subsidy probes against EU firms
-  - [taiwan] The central bank raises interest rates by half, ending the 10-year freeze on interest rates and loosening cont
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T12:12:48+00:00",
+      "published_utc": "2026-12-17T12:22:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

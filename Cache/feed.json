@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-17T12:12:47.379755+00:00",
- "collected_at_utc": "2026-12-17T12:12:47.379755+00:00",
+ "generated_at_utc": "2026-12-17T12:22:55.213529+00:00",
+ "collected_at_utc": "2026-12-17T12:22:55.213529+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1002,
-  "china": 891,
-  "taiwan": 313,
-  "korea": 794
+  "japan": 1004,
+  "china": 889,
+  "taiwan": 314,
+  "korea": 793
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 33.4,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -49,9 +65,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 211,
    "error": "",
-   "newest": "2026-12-17T12:05:21+00:00"
+   "newest": "2026-12-17T12:15:41+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T12:02:02+00:00"
+   "newest": "2026-12-17T12:20:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-17T02:51:00+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T20:10:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T20:49:32+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T12:12:07+00:00"
+   "newest": "2026-12-17T12:22:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T10:33:01+00:00"
+   "newest": "2026-12-17T12:01:21+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T11:40:00+00:00"
+   "newest": "2026-12-17T12:06:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T12:08:45+00:00"
+   "newest": "2026-12-17T10:16:38+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:10:57+00:00"
+   "newest": "2026-12-17T08:46:28+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217003170:0-yomiuri-japanese-auto-parts-supplier-set-to-become-subsidiary-of-indian-firm/",
+   "published_utc": "2026-12-17T12:16:00+00:00",
+   "title_original": "Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "faa57dc0781fa3fd"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Business Line",
@@ -360,6 +380,42 @@
    "live_wire": true,
    "manual": false,
    "id": "230a05ec0e29dbe9"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: the positive benefits outweigh the impacts | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbURncVZCa1dsTWFIQTFWbXNHcmJVUUJpTmRVcWY3TTBYOHZsRjNSOV80UzBYWUloVEhfNS1ZdkptSVNtQ1RKMGM5bW9DUzFvbUt4MVhBNnlldjloeEE?oc=5",
+   "published_utc": "2026-12-17T12:06:00+00:00",
+   "title_original": "央行升息半碼、房市管制4大鬆綁房仲：正面助益大於衝擊| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "045e61ce750788bb"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increases. Qing'an loan interest rate rises from 1.9%",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mTTN1NGhNZmgwd1JnNkhMZUtNbXhDenFreVlkdjJBSjl0YmFxb2tZcFNuSjJxLWJVOTNmamc2WkFGbTYzQkJ4ZjFVajM4cVoxZjZDOVh4Z1JabjBob2c?oc=5",
+   "published_utc": "2026-12-17T12:05:00+00:00",
+   "title_original": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f21b581918b45e4"
   },
   {
    "source_id": "investing_live",
@@ -1397,6 +1453,24 @@
    "id": "a21e2455ee03a774"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "USD/JPY signal: analysts predict Japanese interest rates at 2%",
+   "url": "https://www.tradingview.com/news/invezz:190de5859bc81:0/",
+   "published_utc": "2026-12-17T07:31:30+00:00",
+   "title_original": "Sinal do USD/JPY: analistas preveem juros do Japão em 2%",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "33d799257223fed6"
+  },
+  {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
    "title_en": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger",
@@ -1505,7 +1579,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "뉴시스",
    "title_en": "“More serious than interest rate intervention”… Controversy over the independence of the Bank of Korea sparked by regional relocation",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaExuS3Z2YkRCVWk2d1owZXVhVzFrd2o3SE5TVmxJaEdBWGt0cm4yNnJOLTEtWE9ZdUpPUGtDNmFScDN6cFNZOE91c1RwOVk3cFk3bUpGZC1VRlFQelpJN9IBeEFVX3lxTE1hNVJMMnFKaFNVOGtHQWlnQWJGOE01WFRTV29zYldBZDRKNDNpVkhDRkhPbTBZMW9QSU9XZWZxZmdIWmpjN1V0MTJDX1pQT2pQUE9Ydi1DYXY1ZHVjV1huLVR6eHhSZlktRXduM2g2R1VRanNDWWdwSA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaExuS3Z2YkRCVWk2d1owZXVhVzFrd2o3SE5TVmxJaEdBWGt0cm4yNnJOLTEtWE9ZdUpPUGtDNmFScDN6cFNZOE91c1RwOVk3cFk3bUpGZC1VRlFQelpJNw?oc=5",
    "published_utc": "2026-12-17T07:10:57+00:00",
    "title_original": "\"금리 개입보다 더 심각\"…지방 이전이 촉발한 한국은행 독립성 논란",
    "region": "korea",
@@ -1517,7 +1591,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06caf27d7713fb66"
+   "id": "4be6953c1d73fd13"
   },
   {
    "source_id": "nhk_politics",
@@ -1759,23 +1833,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3a158d9e2c113a71"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Bank of Korea staff protest possible relocation, union threatens walkout",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S07S:0-bank-of-korea-staff-protest-possible-relocation-union-threatens-walkout/",
-   "published_utc": "2026-12-17T06:37:36+00:00",
-   "title_original": "Bank of Korea staff protest possible relocation, union threatens walkout",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2b84dfaa2efce42d"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2372,23 +2429,6 @@
    "live_wire": false,
    "manual": false,
    "id": "40823ea4e0723d2c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S01N:0/",
-   "published_utc": "2026-12-17T01:37:13+00:00",
-   "title_original": "TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a989134b73fbbbd2"
   },
   {
    "source_id": "mof_jp",
@@ -51964,40 +52004,6 @@
    "live_wire": false,
    "manual": false,
    "id": "32c84378ad19241d"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Explainer-How China got access to Nvidia’s AI chips despite rules to stop them",
-   "url": "https://www.investing.com/news/economic-indicators/explainerhow-china-got-access-to-nvidias-ai-chips-despite-rules-to-stop-them-5051383",
-   "published_utc": "2026-11-25T19:54:39+00:00",
-   "title_original": "Explainer-How China got access to Nvidia’s AI chips despite rules to stop them",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6e1b2429cf671448"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "EU sets caps on Chinese, Korean hybrid car imports; impact on Hyundai, Kia seen limited",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EYXlnVjBJUFZXZFRaY0t2amkzVmF1QWItRmxtaGNNOHl5SXNzSktVN3Y0WnhKWFBYbzBMck9kZXlkSEE0ZHBlVzl3emhLRFJQbDJKZ2NORTNCUGYtSGE1czRDS0pCQ3JpblM2V1AzeVBHeUUta3lN?oc=5",
-   "published_utc": "2026-11-25T19:50:12+00:00",
-   "title_original": "EU sets caps on Chinese, Korean hybrid car imports; impact on Hyundai, Kia seen limited",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c80382001ed7488b"
   },
   {
    "source_id": "manual_ia",
