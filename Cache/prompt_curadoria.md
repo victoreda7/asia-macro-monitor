@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T02:33:06.063791+00:00
+Última coleta: 2026-12-17T02:42:41.593395+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          983
@@ -18,9 +18,9 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
-  - [japan] 株価 一時1500円以上値上がり 半導体関連銘柄を中心に買い注文
+  - [japan] Stock price rose by more than 1,500 yen at one point, buying orders centered on semiconductor-related stocks
   - [japan] Rising Japanese yields spur comeback in retail yen investment products
-  - [china] 12月17日央行开展2625亿元隔夜逆回购操作
+  - [china] On December 17, the central bank launched a 262.5 billion yuan overnight reverse repurchase operation.
   - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market
   - [taiwan] Impact of "election interference" by Taiwanese Yakuza, China, and collusion of generated AI...Japan is not unr
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T02:33:06+00:00",
+      "published_utc": "2026-12-17T02:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
