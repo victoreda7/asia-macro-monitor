@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T02:42:41.593395+00:00",
- "collected_at_utc": "2026-12-17T02:42:41.593395+00:00",
+ "generated_at_utc": "2026-12-17T02:52:43.972315+00:00",
+ "collected_at_utc": "2026-12-17T02:52:43.972315+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 983,
-  "china": 916,
-  "taiwan": 307,
-  "korea": 794
+  "japan": 985,
+  "china": 914,
+  "taiwan": 308,
+  "korea": 793
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T02:26:36+00:00"
+   "newest": "2026-12-17T02:30:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T11:28:00+09:00"
+   "newest": "2026-12-17T11:50:21+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T02:42:00+00:00"
+   "newest": "2026-12-17T02:51:45+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T00:30:21+00:00"
+   "newest": "2026-12-17T02:45:49+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T23:07:00+00:00"
+   "newest": "2026-12-17T02:33:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T02:00:00+00:00"
+   "newest": "2026-12-17T02:35:27+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,44 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan is expected to decide to raise interest rates three times a year for the first time in 37 years.Increasing pressure on prices due to situation in the Middle East, AI demand, and weak yen.What will happen next year? Monetary Policy Meeting starting today (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BTTRqNWk2LWFObXBQMkdlNGkydFNWTExIMURZTUZqMER1SFNwemFsY3NnSGgyLWdPdkRlQWU1WWxySjNGZERGYkZXU0NzOVpUN21UY2ZJMndLM1o3bjBBbVhicDI4bkRsbTVOcTJjWEcyYjZsS3BJRGhMT19oeDg?oc=5",
+   "published_utc": "2026-12-17T02:45:49+00:00",
+   "title_original": "日銀・37年ぶり年3回利上げ判断の見通し 中東情勢・AI需要・円安で物価上昇圧力 来年以降どうなる？ 今日から金融政策決定会合（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "844a1d515b8a1482"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Real Estate Agent: Some banks are planning to raise mortgage interest rates after the central bank's Board of Supervisors | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lMVpwNl9KSHgxTlVUVjFNcEQ4VkNuUUJqZjkzQ1ZBMnBYaFUwQ3hmT1JrMl8yeW5xei1rVzlzU0dSQ1RLX1RveDd6S3M4WDd2ZXJneXh1ZHdXaVJtUlE?oc=5",
+   "published_utc": "2026-12-17T02:33:00+00:00",
+   "title_original": "房仲：部分銀行醞釀央行理監事會後調高房貸利率| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d766c824c91875d4"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -395,6 +433,24 @@
    "live_wire": true,
    "manual": false,
    "id": "bc63cfdc2a65e9ec"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVlkR0x2aUpfOXJBS1Z5OTJhVHlKMklhclE1WWpoRUMyNzIzSUtiMzc1ajRZVnl0THUybm5aV0tjY3ZwejE5V1BLM0tZanVnUnU3T1JCbW5iSGZxaGNKcGo1RUZKYlBZNmQ3UEQ3Z1lTM2YzcnpZeXEzTzJ2aVp1d29zX3ZhaFpYaEpJc0ZB?oc=5",
+   "published_utc": "2026-12-17T02:24:16+00:00",
+   "title_original": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "005cba1fd0259184"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4421,8 +4477,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4435,7 +4491,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -5448,8 +5504,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5462,7 +5518,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51922,58 +51978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "801740b3ca2b4413"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "North Korea expels Swiss representative over sanctions related to children's camp",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5",
-   "published_utc": "2026-11-25T03:19:00+00:00",
-   "title_original": "North Korea expels Swiss representative over sanctions related to children's camp",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fd8995a4d9d25359"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "信网",
-   "title_en": "To protect the funding situation at the end of the month, the central bank accurately injects liquidity through multiple channels",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82YnZLMnkwenF5WEFmQ2owZm52MHlVa05yV1dMVkFhRE1uTzExSXNWTnVPWjZ1UTZqRWpkTVNKWnZYby1YMDhOT3hFazM?oc=5",
-   "published_utc": "2026-11-25T03:17:32+00:00",
-   "title_original": "护航月末资金面 央行多渠道精准注入流动性",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4b24deec07bc05e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "On November 25, the central bank launched a 617 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UNFV2S2poejBRZXZPVXh4UWRJWnhNYnVWaV9kM2dMR2FBdnd4c1VQc2ROM0FoSkZySmMyWl9GR1g1VFVHV3BGVDJTY25KaXFuOEMxNDc5NWYzdU05LTliNEtUTlpOdw?oc=5",
-   "published_utc": "2026-11-25T03:02:15+00:00",
-   "title_original": "11月25日央行开展6170亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a0d6c5ed19dba328"
   },
   {
    "source_id": "manual_ia",

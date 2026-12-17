@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T02:42:41.593395+00:00
+Última coleta: 2026-12-17T02:52:43.972315+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          983
-  🇨🇳 China          916
-  🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  794
+  🇯🇵 Japão          985
+  🇨🇳 China          914
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan is expected to decide to raise interest rates three times a year for the first time in 37 years.
+  - [taiwan] Real Estate Agent: Some banks are planning to raise mortgage interest rates after the central bank's Board of 
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [japan] Stock price rose by more than 1,500 yen at one point, buying orders centered on semiconductor-related stocks
   - [japan] Rising Japanese yields spur comeback in retail yen investment products
+  - [japan] Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))
   - [china] On December 17, the central bank launched a 262.5 billion yuan overnight reverse repurchase operation.
   - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] The "28-year cliff" approaching, with daily sales on a "shrinking balance" and Tohan on an "expansion path", t
   - [korea] Samsung Stocks Rise 1.34% in Seoul as Chip Export Hopes Offset Heavy Foreign Selling
   - [japan] Bank of Japan holds monetary policy meeting, final decision on interest rate hike expected
-  - [japan] SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares
-  - [japan] JPMorgan, Bank of America to help finance US chip plants, Nikkei reports
-  - [japan] JPMorgan, BofA to lend to NY semiconductor plants covered under U.S.-Japan deal - Nikkei
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T02:42:41+00:00",
+      "published_utc": "2026-12-17T02:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
