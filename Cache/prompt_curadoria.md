@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T05:42:41.890708+00:00
+Última coleta: 2026-12-17T05:52:46.373389+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Board Votes in Focus for Clues on Government's Policy Stance — Market Talk
   - [japan] Bank of Japan holds decision meeting, likely to raise policy interest rate to around 1.5%; final decision to b
   - [china] U.S., China Likely to Extend Trade Truce Soon — Market Talk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market
   - [taiwan] Impact of "election interference" by Taiwanese Yakuza, China, and collusion of generated AI...Japan is not unr
-  - [taiwan] TSMC confirms new $22.6 billion factory in Texas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T05:42:42+00:00",
+      "published_utc": "2026-12-17T05:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
