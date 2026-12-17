@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T21:52:46.438724+00:00
+Última coleta: 2026-12-17T22:02:46.827555+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1003
-  🇨🇳 China          903
+  🇯🇵 Japão          1004
+  🇨🇳 China          904
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  779
+  🇰🇷 Coreia do Sul  777
 
 ## O que já está no feed (não repita)
 
+  - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
+  - [japan] Dow Jones Industrial Average rises by $1,057, buying into high-tech stocks such as semiconductors
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS AL
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: H200 NVIDIA CHIP SALES LICENSES WERE SHARED WITH MAJOR US AGENCIES; 
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
-  - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
-  - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T21:52:47+00:00",
+      "published_utc": "2026-12-17T22:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
