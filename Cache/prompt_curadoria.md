@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T16:22:47.289828+00:00
+Última coleta: 2026-12-17T16:32:43.033241+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          998
-  🇨🇳 China          898
+  🇨🇳 China          899
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  788
+  🇰🇷 Coreia do Sul  787
 
 ## O que já está no feed (não repita)
 
+  - [china] AMD Stocks Climb 6.79% as China Chip Export Hopes Fuel Chip Rally
   - [korea] SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply
   - [china] U.S. Allowed Nvidia to Sell 127,000 Chips to China — WSJ
   - [china] Nvidia shares soar as Lutnick defends restrictions on chip exports to China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
   - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
   - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
-  - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T16:22:47+00:00",
+      "published_utc": "2026-12-17T16:32:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
