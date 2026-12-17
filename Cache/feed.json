@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T00:33:11.863566+00:00",
- "collected_at_utc": "2026-12-17T00:33:11.863566+00:00",
+ "generated_at_utc": "2026-12-17T00:42:50.335402+00:00",
+ "collected_at_utc": "2026-12-17T00:42:50.335402+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 983,
+  "japan": 984,
   "china": 920,
-  "taiwan": 305,
+  "taiwan": 304,
   "korea": 792
  },
- "elapsed_s": 54.8,
+ "elapsed_s": 27.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-16T21:55:51+00:00"
+   "newest": "2026-12-17T00:30:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T00:21:48+00:00"
+   "newest": "2026-12-17T00:30:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T00:19:44+00:00"
+   "newest": "2026-12-17T00:34:34+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T22:56:01+00:00"
+   "newest": "2026-12-17T00:15:25+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T22:56:01+00:00"
+   "newest": "2026-12-16T17:59:10+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T00:32:04+00:00"
+   "newest": "2026-12-17T00:41:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-17T09:00:00+09:00"
+   "newest": "2026-12-17T09:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216009537:0-yen-consolidates-as-boj-s-two-day-meeting-kicks-off-market-talk/",
+   "published_utc": "2026-12-17T00:33:00+00:00",
+   "title_original": "Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6ff6a3f41b459cba"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -377,6 +395,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a7f7b711c26fb60c"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "published_utc": "2026-12-17T00:15:25+00:00",
+   "title_original": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e1237bfe079a1b35"
   },
   {
    "source_id": "investing_live",
@@ -513,23 +548,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1fb666e00289685e"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-   "published_utc": "2026-12-16T22:56:01+00:00",
-   "title_original": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1237bfe079a1b35"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51960,23 +51978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e0d7c3c143b3e87c"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan accelerates domestic drone procurement with unlocked defense budgets",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWh2TFlhdFBjUGRId3RvcGVUUDlSV0VfWS1GM2QyQllublZuQzNJM0M5WjA2UlBSOHZDNlphUUtsWmlxMVVxWGJFZ0VPaVlQNU9qODFnYXN5R29naE5ZMi1zNXVMSi1XQ3JiZlBOY3JBZmY1NjNFQzgxMjNrS0dpY1RtcUh4S010dlhxVUt4bm8zempwRFE?oc=5",
-   "published_utc": "2026-11-25T00:44:46+00:00",
-   "title_original": "Taiwan accelerates domestic drone procurement with unlocked defense budgets",
-   "region": "taiwan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fba721fbf74e55ab"
   },
   {
    "source_id": "manual_ia",
