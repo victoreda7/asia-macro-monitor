@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-16T23:53:00.640435+00:00
+Última coleta: 2026-12-17T00:03:20.265655+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          982
-  🇨🇳 China          921
+  🇨🇳 China          922
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  792
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [china] Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — W
+  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
   - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung aumentará investimento em chips no Texas para até US$ 133 bilhões
   - [taiwan] TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk's Terafab. — Barrons.com
   - [taiwan] Commentary: The Taiwan Signal in Trump-Xi Diplomacy
-  - [korea] Samsung Ups Texas Investment To $133 Billion, Will Build Three More Chip Fabs - CNBC
-  - [china] AMD climbs after Trump considers expanding chip exports to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-16T23:53:01+00:00",
+      "published_utc": "2026-12-17T00:03:20+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

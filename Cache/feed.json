@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-16T23:53:00.640435+00:00",
- "collected_at_utc": "2026-12-16T23:53:00.640435+00:00",
+ "generated_at_utc": "2026-12-17T00:03:20.265655+00:00",
+ "collected_at_utc": "2026-12-17T00:03:20.265655+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 982,
-  "china": 921,
+  "china": 922,
   "taiwan": 305,
-  "korea": 792
+  "korea": 791
  },
- "elapsed_s": 47.7,
+ "elapsed_s": 58.7,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -174,22 +190,6 @@
    "newest": "2026-12-15T11:11:31+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T08:48:43+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T08:00:36+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-16T23:52:33+00:00"
+   "newest": "2026-12-17T00:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-17T08:30:00+09:00"
+   "newest": "2026-12-17T08:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,48 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:33:37+00:00"
+   "newest": "2026-12-16T07:30:00+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216009410_20261216009410:0-lutnick-commerce-department-deputies-presided-over-lax-enforcement-of-flow-of-chips-to-china-sources-say-wsj/",
+   "published_utc": "2026-12-17T00:00:00+00:00",
+   "title_original": "Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5eba4993721a400f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L0K4:0-chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/",
+   "published_utc": "2026-12-17T00:00:00+00:00",
+   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1cf7e53d01a9a368"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -51945,41 +51982,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6fb2d446240e94f6"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "비즈니스포스트",
-   "title_en": "SK Securities \"The Monetary Policy Committee's base interest rate is expected to rise to 3.25% in November, and 3.50% in February next year.\"",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpTS1GY2VyTlItd2p5bVI0djVrRmFPX0hCVWVFeklVTFJLU0hXa2wxUWlqS2E5czYwMEFiR21KU3ZNbmtOSVlDdWhvZjdmVDdPNlhVY1R3b1VLSGxJZGRnY21ORHRfQ2ZEQVV3RUZiSmM5Sms?oc=5",
-   "published_utc": "2026-11-25T00:02:01+00:00",
-   "title_original": "SK증권 \"11월 금통위 기준금리 3.25%로 인상 예상, 내년 2월 3.50% 전망\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc1a34143d2d1a1c"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China’s Booming Exports Obscure Economic Strain at Home",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcy1XZVFtNF9ZTHNqeGNUZHBRTkw1SDlWbEMtTGpDS1FJY085WXNtMEFDSC1RT2xZVkhDMVk4cVotY3ZSU21oYlpLcUJRcFluTzBaN05kYThsTThFOFRLcHh0OHNmN3h3djk0M2pabEhybWVndi1OVWVxS2NrRWwxc2kzZjdmbTN0cFVSbnllY3JMTlBWWlNlZHdzdEd4X0VzdEIwU2E2SlJvN0hj?oc=5",
-   "published_utc": "2026-11-25T00:00:00+00:00",
-   "title_original": "China’s Booming Exports Obscure Economic Strain at Home",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5b789f5484bd36cb"
   },
   {
    "source_id": "manual_ia",
