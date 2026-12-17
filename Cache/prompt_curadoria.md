@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T04:32:44.110691+00:00
+Última coleta: 2026-12-17T04:42:50.070688+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
   🇨🇳 China          909
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  791
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's crude import price hits yen record at $125.73 a barrel
   - [taiwan] TSMC Shares Climb After $22.6 Billion Investment Plan in Texas
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
@@ -40,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Stock price rose by more than 1,500 yen at one point, buying orders centered on semiconductor-related stocks
   - [japan] Rising Japanese yields spur comeback in retail yen investment products
   - [japan] Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))
+  - [japan] 政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合 (テレビ朝日系（ANN）)
   - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
   - [china] On December 17, the central bank launched a 262.5 billion yuan overnight reverse repurchase operation.
   - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y2.8T Of 2-Year Govt Bonds Dec 24
   - [china] China sets yuan midpoint firmer than expected for first time since March
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation with an operating intere
-  - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market on De
-  - [korea] S. Korean economy growing at solid pace, while consumption slows: finance ministry
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T04:32:44+00:00",
+      "published_utc": "2026-12-17T04:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

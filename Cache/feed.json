@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T04:32:44.110691+00:00",
- "collected_at_utc": "2026-12-17T04:32:44.110691+00:00",
+ "generated_at_utc": "2026-12-17T04:42:50.070688+00:00",
+ "collected_at_utc": "2026-12-17T04:42:50.070688+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 992,
   "china": 909,
-  "taiwan": 308,
-  "korea": 791
+  "taiwan": 309,
+  "korea": 790
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 214,
+   "count": 213,
    "error": "",
    "newest": "2026-12-17T03:51:22+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T04:18:23+00:00"
+   "newest": "2026-12-17T04:31:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T02:26:57+00:00"
+   "newest": "2026-12-17T04:34:35+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T03:14:29+00:00"
+   "newest": "2026-12-17T03:48:25+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T04:31:40+00:00"
+   "newest": "2026-12-17T04:40:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:00:05+00:00"
+   "newest": "2026-12-17T01:46:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T02:35:27+00:00"
+   "newest": "2026-12-17T04:29:13+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "Japan's crude import price hits yen record at $125.73 a barrel",
+   "url": "https://www.tradingview.com/news/moodys:93cfeb7579c00:0-japan-s-crude-import-price-hits-yen-record-at-125-73-a-barrel/",
+   "published_utc": "2026-12-17T04:39:16+00:00",
+   "title_original": "Japan's crude import price hits yen record at $125.73 a barrel",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f53009a423266634"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -749,6 +767,24 @@
    "id": "005cba1fd0259184"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合 (テレビ朝日系（ANN）)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09TWW9lMnJYLXdUXzNyVUVXNGJkVGxxQUpLcDFwVXJCUkVzamZrdkhNM1pGY1NVcVZyOGNPSXJhU2x6dGd1ZEJHQTRXS3FySlRyd3kxbkJGdmFHY3JmU0dTaGNUUUpnU2lrMzhfazNzTzd2UXBnRzEyNGhIZzh6ekVrUW9CdEFNSnlEY2hn?oc=5",
+   "published_utc": "2026-12-17T02:24:16+00:00",
+   "title_original": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合 (テレビ朝日系（ANN）)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4af0b99604dcb430"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
@@ -1040,6 +1076,24 @@
    "live_wire": false,
    "manual": false,
    "id": "40f2d6a3422c8209"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "US Policy on Chip Exports, Taiwan Unchanged, Official Says",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
+   "published_utc": "2026-12-17T00:54:00+00:00",
+   "title_original": "US Policy on Chip Exports, Taiwan Unchanged, Official Says",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31b60db70eb757ff"
   },
   {
    "source_id": "korea_herald_biz",
@@ -4825,8 +4879,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4839,7 +4893,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -5161,6 +5215,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -5852,8 +5924,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5866,7 +5938,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -8696,24 +8768,6 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-14T05:58:45+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51931,58 +51985,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cd087c58c189702e"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan’s key services inflation gauge hits 36-year high",
-   "url": "https://www.investing.com/news/economy-news/japans-corporate-services-inflation-spikes-in-october-5049407",
-   "published_utc": "2026-11-25T06:43:07+00:00",
-   "title_original": "Japan’s key services inflation gauge hits 36-year high",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3c281d5cc81c4ad8"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스웍스",
-   "title_en": "The last Monetary Policy Committee D-1 of the year... The Bank of Korea's base interest rate is likely to be '3.0 → 3.25%'",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CZlZnT1Z0RDZVSThDZjE2QkdpeV9fWXRaUFpwRlRkQV9heGNSZ0hHRDdpVEh5MmstSFZYQW5WU0VqdzUzMk1JMjJieGxQUVYyZ2VENHEyLVFpclhNR0t4TDJ1NXU2RG9tRjltcFU3Y9IBc0FVX3lxTFAtWEtiVE43a0QzdzVBTlBsdmR1WEFJZFRpamdPTElndVQ4QTh6aHhocVFVOER5TVBLSF9RMHZybHNhRlhXTlZOdDNvMFh5dFlSMmotTTQyVEJLdnNJYWNLQzdlREFCdmdETjBjVEM2eXhBc3c?oc=5",
-   "published_utc": "2026-11-25T06:22:55+00:00",
-   "title_original": "올해 마지막 금통위 D-1…한은 기준금리 '3.0→3.25%' 유력",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e2bf27baa709dd6f"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 40-Year JGBs on November 25, 2026(For JGB Market Special Participants)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261125a.htm",
-   "published_utc": "2026-11-25T06:15:00+00:00",
-   "title_original": "Auction Result of 40-Year JGBs on November 25, 2026(For JGB Market Special Participants)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fd67706169b1e6cd"
   },
   {
    "source_id": "manual_ia",
