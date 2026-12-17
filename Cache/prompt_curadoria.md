@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T06:42:45.983042+00:00
+Última coleta: 2026-12-17T06:52:43.429922+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          908
+  🇯🇵 Japão          1000
+  🇨🇳 China          907
   🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan to raise interest rates to 1.5% for the first time in 37 years (Jiji Press)
   - [china] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
   - [korea] Bank of Korea staff protest possible relocation, union threatens walkout
   - [korea] Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance
@@ -33,11 +34,13 @@ Total: 3000 manchetes
   - [china] U.S., China Likely to Extend Trade Truce Soon — Market Talk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [korea] Samsung to expand Texas chip investment to $133 billion, add three more plants
+  - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The economy and prices are havin
   - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The timing and prices are influe
   - [china] China tech shares inch higher on chip hopes; broader market flat
   - [japan] Japan's crude import price hits yen record at $125.73 a barrel
   - [taiwan] TSMC plans US$22.6 billion 2nm chip fab in Texas
   - [taiwan] TSMC Shares Climb After $22.6 Billion Investment Plan in Texas
+  - [japan] Japan Said to Expect Around 40 Trillion Yen of New Bonds in FY27
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
   - [china] PBOC Fixes Yuan Stronger Than Estimates, First Time Since March
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Zoom CEO Eric Yuan sells nearly $2 million in company stock
   - [korea] Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026
   - [japan] Bank of Japan preview December: 25 bps rate hike on tap, outlook in focus
-  - [japan] Bank of Japan Kochi Branch economic survey improves for 2 consecutive quarters [Kochi] (RKC Kochi Broadcasting
-  - [japan] BOJ starting meeting to decide policy rate
-  - [japan] Bank of Japan is expected to decide to raise interest rates three times a year for the first time in 37 years.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T06:42:46+00:00",
+      "published_utc": "2026-12-17T06:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
