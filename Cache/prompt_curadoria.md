@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T17:32:41.541301+00:00
+Última coleta: 2026-12-17T17:42:47.778605+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
+  🇯🇵 Japão          997
   🇨🇳 China          903
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  785
+  🇰🇷 Coreia do Sul  784
 
 ## O que já está no feed (não repita)
 
@@ -56,7 +56,7 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
   - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
-  - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
+  - [japan] BREAKING NEWS: Japan's FY2027 budget to top 140 tril. yen in record high: sources
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T17:32:42+00:00",
+      "published_utc": "2026-12-17T17:42:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
