@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T22:02:46.827555+00:00
+Última coleta: 2026-12-17T22:12:47.775571+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1004
@@ -22,7 +22,7 @@ Total: 3000 manchetes
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
-  - [japan] <Ambidextrous job-type employment> Breaking through the limits of the job-type that ``assigns people to jobs''
+  - [japan] Breaking through the limits of the job-type that ``assigns people to jobs'' by combining it with a ``growth-or
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
   - [china] The yuan is chasing borrowers; the yen kept its investors
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T22:02:47+00:00",
+      "published_utc": "2026-12-17T22:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
