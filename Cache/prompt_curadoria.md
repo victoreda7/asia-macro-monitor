@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T09:37:11.463849+00:00
+Última coleta: 2026-12-17T09:42:45.178007+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1004
-  🇨🇳 China          891
+  🇨🇳 China          890
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  796
+  🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [korea] Citi cuts Samsung Electronics stock target on won strength, softer memory market outlook
   - [korea] SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million
   - [taiwan] Taiwan Rate Hike Could Be One and Done — Market Talk
   - [china] China tech stocks rise slightly on chip expectations
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan's additional interest rate hike, long-term interest rates may rise again - Chairman of the Japan
   - [taiwan] Why is TSMC stock surging today?
   - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
-  - [japan] Government presents 14 areas of special account budget proposal, investment quota recommended by Prime Ministe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T09:37:11+00:00",
+      "published_utc": "2026-12-17T09:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
