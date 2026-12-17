@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T13:22:44.257142+00:00
+Última coleta: 2026-12-17T13:34:30.250906+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1002
-  🇨🇳 China          887
+  🇯🇵 Japão          1001
+  🇨🇳 China          888
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [china] China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information
+  - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
   - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
+  - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
   - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
   - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
@@ -32,7 +35,6 @@ Total: 3000 manchetes
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
   - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
   - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
-  - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
   - [taiwan] Central bank eases selective credit controls on housing market
   - [taiwan] U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss ex
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Central bank raises interest rates by 12.5 basis points
   - [japan] Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be deci
   - [china] China and US will work to extend trade truce, Chinese ministry says
-  - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
-  - [japan] Citi sees USD/JPY falling to ¥145 by end of 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T13:22:44+00:00",
+      "published_utc": "2026-12-17T13:34:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
