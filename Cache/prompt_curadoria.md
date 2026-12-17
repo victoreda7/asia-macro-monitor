@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T23:12:54.099944+00:00
+Última coleta: 2026-12-17T23:22:42.728980+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1004
-  🇨🇳 China          905
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  776
+  🇯🇵 Japão          1003
+  🇨🇳 China          906
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  777
 
 ## O que já está no feed (não repita)
 
+  - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] Japan Interest Rate Decision On Tap For Friday
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
   - [japan] Dow Jones Industrial Average rises by $1,057, buying into high-tech stocks such as semiconductors
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
+  - [china] Micron highlights pressure on demand for chips with export controls and weakness in China
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
   - [japan] Breaking through the limits of the job-type that ``assigns people to jobs'' by combining it with a ``growth-or
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US Senate Commission threatens to force Nvidia board to testify on chip exports to China
   - [china] China announces policy to extend US-China trade war ``truce''
   - [japan] Japan finance minister says FX commitments with US unchanged
-  - [taiwan] TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab
-  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS AL
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T23:12:54+00:00",
+      "published_utc": "2026-12-17T23:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
