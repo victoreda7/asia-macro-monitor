@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T20:42:48.151415+00:00
+Última coleta: 2026-12-17T20:52:55.036873+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1001
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
   - [china] The yuan is chasing borrowers; the yen kept its investors
   - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
@@ -52,7 +53,6 @@ Total: 3000 manchetes
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
   - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
-  - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
   - [china] NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals
   - [china] China's State Council food safety office places Harbin tainted pork case under special supervision
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T20:42:48+00:00",
+      "published_utc": "2026-12-17T20:52:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
