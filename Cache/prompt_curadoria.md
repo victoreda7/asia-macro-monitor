@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T02:02:55.789324+00:00
+Última coleta: 2026-12-17T02:12:41.947142+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
-  🇨🇳 China          917
-  🇹🇼 Taiwan         305
+  🇯🇵 Japão          983
+  🇨🇳 China          916
+  🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
+  - [taiwan] Impact of "election interference" by Taiwanese Yakuza, China, and collusion of generated AI...Japan is not unr
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
   - [korea] Protest against reported BOK relocation
   - [china] CHINA PBOC CONDUCTS CNY262.5 BLN VIA O/N REVERSE REPO THURS
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's JX Advanced Metals wants to escape copper price trap with chip investment
   - [korea] Budget retailer Daiso gains ground as inflation-weary Koreans trade down
   - [japan] MPR preview: Bank of Japan’s December meeting
-  - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
-  - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T02:02:56+00:00",
+      "published_utc": "2026-12-17T02:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
