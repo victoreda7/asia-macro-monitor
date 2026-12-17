@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T05:32:41.381402+00:00
+Última coleta: 2026-12-17T05:42:41.890708+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
-  🇨🇳 China          909
-  🇹🇼 Taiwan         306
+  🇨🇳 China          910
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [taiwan] TSMC Shares Climb After $22.6 Billion Investment Plan in Texas
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
+  - [china] PBOC Fixes Yuan Stronger Than Estimates, First Time Since March
   - [korea] Samsung to increase AI chips investment in Texas to $133 billion
   - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
   - [japan] Japan interest rates could climb above 2% next year, economists say
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market
   - [taiwan] Impact of "election interference" by Taiwanese Yakuza, China, and collusion of generated AI...Japan is not unr
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
-  - [korea] Protest against reported BOK relocation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T05:32:41+00:00",
+      "published_utc": "2026-12-17T05:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
