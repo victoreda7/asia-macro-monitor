@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T03:42:40.871865+00:00",
- "collected_at_utc": "2026-12-17T03:42:40.871865+00:00",
+ "generated_at_utc": "2026-12-17T03:52:41.359773+00:00",
+ "collected_at_utc": "2026-12-17T03:52:41.359773+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 989,
-  "china": 910,
+  "japan": 990,
+  "china": 911,
   "taiwan": 307,
-  "korea": 794
+  "korea": 792
  },
- "elapsed_s": 27.8,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T03:35:21+00:00"
+   "newest": "2026-12-17T03:42:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T08:48:09+00:00"
+   "newest": "2026-12-16T12:28:38+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T03:41:00+00:00"
+   "newest": "2026-12-17T03:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-17T02:56:24+00:00"
+   "newest": "2026-12-17T03:45:17+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,77 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan heads for 11th straight day of losses despite PBOC signal",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S021:0-china-s-yuan-heads-for-11th-straight-day-of-losses-despite-pboc-signal/",
+   "published_utc": "2026-12-17T03:45:53+00:00",
+   "title_original": "China's yuan heads for 11th straight day of losses despite PBOC signal",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9c8e8bf39f91e748"
+  },
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Consumption tax reduction on food items will affect restaurants",
+   "url": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
+   "published_utc": "2026-12-17T03:45:17+00:00",
+   "title_original": "食料品の消費減税 飲食店に影響は",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd62f1fd5f320aa0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E03C:0-japan-s-fy-2027-new-debt-issuance-seen-around-40-trillion-yen-bloomberg-reports/",
+   "published_utc": "2026-12-17T03:41:04+00:00",
+   "title_original": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eb5dc0a5f64bc418"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is Samsung Electronics stock rallying today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-rallying-today-93CH-5091541",
+   "published_utc": "2026-12-17T03:39:42+00:00",
+   "title_original": "Why is Samsung Electronics stock rallying today?",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9c322268bdb25707"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -1022,7 +1093,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Leans on Novel Chip Designs to Outsmart US Tech Curbs",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV202SnJ1V0xweVpPaW40TV9RamVvaEVWb0c3VHdNc3VOVkJzWmgycjJ0YW9qVmxwMnIyd2EzRkRjWVl5UzRwMnNBbXVYeFY3NDAzUUw3RlQ1NU15Qlg0Y1l6RnotdkpfV3J3SkxhdEhPcTJnd0lhS0JNaDR2bXg5bV9rZHBCQ202M1hDdFREMzBQWUtMQXBQbUFMM3JPRUI0N3BxRW5TUkZlYnBrT09Z?oc=5",
    "published_utc": "2026-12-16T23:00:00+00:00",
@@ -4615,8 +4686,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4629,7 +4700,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -5642,8 +5713,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5656,7 +5727,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51911,74 +51982,6 @@
    "live_wire": false,
    "manual": false,
    "id": "492fbc3ffac747e0"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Indicators for Core CPI",
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-   "published_utc": "2026-11-25T05:00:00+00:00",
-   "title_original": "Indicators for Core CPI",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "549870a4319d8a4a"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(LEAD) Banks' household mortgage lending rates hit over 14-yr high in Oct.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TNFhQZDM4OEFoREVNY25sVjVnSnVkMWM5LXR5WTFibWZrZ1ItQl9teG1ZaE1QMmVpTENzOVFzbUxvd0N6X0hjNzdKNXhmUmdmWHdBU1VHWXEwUQ?oc=5",
-   "published_utc": "2026-11-25T04:54:15+00:00",
-   "title_original": "(LEAD) Banks' household mortgage lending rates hit over 14-yr high in Oct.",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fb7565c67aa64abb"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is SK Hynix stock tumbling today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-tumbling-today-93CH-5049708",
-   "published_utc": "2026-11-25T04:48:14+00:00",
-   "title_original": "Why is SK Hynix stock tumbling today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0f2a92b3d545b04a"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is Samsung Electronics stock plunging today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-plunging-today-93CH-5049707",
-   "published_utc": "2026-11-25T04:47:51+00:00",
-   "title_original": "Why is Samsung Electronics stock plunging today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d5ebbff11fcbb1ed"
   },
   {
    "source_id": "manual_ia",

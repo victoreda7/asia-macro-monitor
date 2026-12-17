@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T03:42:40.871865+00:00
+Última coleta: 2026-12-17T03:52:41.359773+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          989
-  🇨🇳 China          910
+  🇯🇵 Japão          990
+  🇨🇳 China          911
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  794
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [china] China's yuan heads for 11th straight day of losses despite PBOC signal
+  - [japan] Consumption tax reduction on food items will affect restaurants
+  - [japan] Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports
+  - [korea] Why is Samsung Electronics stock rallying today?
   - [japan] Auction Result of 20-Year JGBs on December 17, 2026
   - [japan] Bank of Japan monetary policy meeting likely to raise interest rates to around 1.5% (TV Asahi (ANN))
   - [china] Zoom CEO Eric Yuan sells nearly $2 million in company stock
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] JGB Futures Fall, Tracking Declines in Treasurys — Market Talk
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [china] Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — W
-  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
-  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
-  - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
-  - [china] China Leans on Novel Chip Designs to Outsmart US Tech Curbs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T03:42:41+00:00",
+      "published_utc": "2026-12-17T03:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
