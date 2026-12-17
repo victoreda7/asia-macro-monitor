@@ -7,25 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T13:12:41.240865+00:00
+Última coleta: 2026-12-17T13:22:44.257142+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1003
+  🇯🇵 Japão          1002
   🇨🇳 China          887
-  🇹🇼 Taiwan         317
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
+  - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
   - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
+  - [taiwan] The central bank raises interest rates by half, ending the 10-year freeze on interest rates and loosening cont
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
   - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
   - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
-  - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
   - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China and US will work to extend trade truce, Chinese ministry says
   - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
   - [japan] Citi sees USD/JPY falling to ¥145 by end of 2027
-  - [korea] Citi cuts Samsung Electronics stock target on won strength, softer memory market outlook
-  - [korea] SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T13:12:41+00:00",
+      "published_utc": "2026-12-17T13:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
