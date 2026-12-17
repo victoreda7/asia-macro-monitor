@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T13:34:30.250906+00:00
+Última coleta: 2026-12-17T13:42:42.191556+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1001
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information
+  - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
   - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
   - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
@@ -25,7 +26,6 @@ Total: 3000 manchetes
   - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
   - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
-  - [taiwan] The central bank raises interest rates by half, ending the 10-year freeze on interest rates and loosening cont
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T13:34:30+00:00",
+      "published_utc": "2026-12-17T13:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
