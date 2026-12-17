@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T15:23:03.473095+00:00
+Última coleta: 2026-12-17T15:32:42.039277+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          894
-  🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  790
+  🇯🇵 Japão          997
+  🇨🇳 China          895
+  🇹🇼 Taiwan         319
+  🇰🇷 Coreia do Sul  789
 
 ## O que já está no feed (não repita)
 
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: BLAMES BIDEN ADMINISTRATION FOR SELLING ADVANCED CHIPS TO CHINA; CAN
+  - [japan] TTCL PCL Awarded A New Construction Project In Vietnam Worth JPY 1.04 Billion
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: HAVE 'STABLE' RELATIONSHIO WITH CHINA WHICH DID NOT GET ADVANCED CHI
   - [china] Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing
   - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
@@ -30,8 +32,6 @@ Total: 3000 manchetes
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
   - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
-  - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
-  - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
   - [china] NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals
@@ -44,6 +44,7 @@ Total: 3000 manchetes
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
+  - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
   - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
   - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
   - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
-  - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T15:23:03+00:00",
+      "published_utc": "2026-12-17T15:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
