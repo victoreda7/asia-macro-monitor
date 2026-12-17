@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T02:23:00.409287+00:00",
- "collected_at_utc": "2026-12-17T02:23:00.409287+00:00",
+ "generated_at_utc": "2026-12-17T02:33:06.063791+00:00",
+ "collected_at_utc": "2026-12-17T02:33:06.063791+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 307,
   "korea": 794
  },
- "elapsed_s": 27.7,
+ "elapsed_s": 29.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-16T21:55:51+00:00"
+   "newest": "2026-12-17T00:30:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T12:20:00+00:00"
+   "newest": "2026-12-17T02:17:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-17T02:01:02+00:00"
+   "newest": "2026-12-17T02:26:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T02:00:39+00:00"
+   "newest": "2026-12-17T02:06:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T02:20:00+00:00"
+   "newest": "2026-12-17T02:26:57+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T10:52:15+09:00"
+   "newest": "2026-12-17T11:28:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T09:53:00+09:00"
+   "newest": "2026-12-17T11:28:56+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T02:09:00+00:00"
+   "newest": "2026-12-17T02:12:04+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T02:22:00+00:00"
+   "newest": "2026-12-17T02:32:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,79 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:33:37+00:00"
+   "newest": "2026-12-16T08:26:57+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan futures hit fresh 15-year high as oil rises, yen weakens",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S05X:0-japan-futures-hit-fresh-15-year-high-as-oil-rises-yen-weakens/",
+   "published_utc": "2026-12-17T02:32:03+00:00",
+   "title_original": "Japan futures hit fresh 15-year high as oil rises, yen weakens",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e4ff5f7f0fb67f54"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "株価 一時1500円以上値上がり 半導体関連銘柄を中心に買い注文",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92880",
+   "published_utc": "2026-12-17T02:28:56+00:00",
+   "title_original": "株価 一時1500円以上値上がり 半導体関連銘柄を中心に買い注文",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7810c21a4bd43e95"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Rising Japanese yields spur comeback in retail yen investment products",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R051:0-rising-japanese-yields-spur-comeback-in-retail-yen-investment-products/",
+   "published_utc": "2026-12-17T02:27:30+00:00",
+   "title_original": "Rising Japanese yields spur comeback in retail yen investment products",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bc63cfdc2a65e9ec"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "12月17日央行开展2625亿元隔夜逆回购操作",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wNDkwM2hRaWozVTRjYno4OGV1N21uaUxtVklTcTVFaXhRcWFDdlljVGhHdElqNTRVNVRmQmhZYVBFUTVtX2YtRXEzYXdvXzZHdnZHZ0ZGcHhBT3d1b0cwSmhlX1VDdnhL?oc=5",
+   "published_utc": "2026-12-17T02:12:04+00:00",
+   "title_original": "12月17日央行开展2625亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "de9b8b7bd6d512ff"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -2388,6 +2456,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3a061b30df79d188"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "위클리서울",
+   "title_en": "성장률 4%인데 소비는 제자리…금통위가 드러낸 한국경제의 두 얼굴",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBENG8teUxhdTJGbjRNWkZNUzJ3MF9Qb29oaC12SzA0Tm9URHkxZC1teFFVZHBITmg3Q3p4clFZWUgxLWN3ME93dzdyOXk4bEdhX3ZySlF4MExOQm9zVjhCRFFMdVBleFFoT0NpUXNn?oc=5",
+   "published_utc": "2026-12-16T05:35:00+00:00",
+   "title_original": "성장률 4%인데 소비는 제자리…금통위가 드러낸 한국경제의 두 얼굴",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "ko",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5995a981178e71f"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51885,95 +51970,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a0d6c5ed19dba328"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Banks' household mortgage lending rates up for 6th month in Oct.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95bDY4UVZmaDhoM2c4MnRxd2dfVW9SVU1vN1pQVjVwS0hMWDZ5LWNNc2hSX0x1Y0Vfc0ZuY2FQVFdlNjNGLU9uOHA1dmlqQXZUSC1Pel9BWWUwdw?oc=5",
-   "published_utc": "2026-11-25T03:00:11+00:00",
-   "title_original": "Banks' household mortgage lending rates up for 6th month in Oct.",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "59b5836f500e55de"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Judgment on the prefecture's economy remains unchanged Bank of Japan Kochi Branch [Kochi] (RKC Kochi Broadcasting)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9odjI0bjcwMUNnemN1T3ozelV6c1U2M2gyM2pPN1BRcTVGLTBkSDh4dlNfNzNBYzA1OGNMUHRaYW1tclFtUVFIaGZsMkZGbzM4LUdId2VxQXdabTY2bjNPMGNaY1ZRckNuamtNbjZicEw2SFdCUFJQamZTS1NTSEE?oc=5",
-   "published_utc": "2026-11-25T02:57:00+00:00",
-   "title_original": "県内景気判断を据え置き 日銀高知支店【高知】（RKC高知放送）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "513b3e843ad57136"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Nikkei average stock price drops by more than 2,100 yen at one point, selling mainly semiconductor-related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261125de80958",
-   "published_utc": "2026-11-25T02:51:17+00:00",
-   "title_original": "日経平均株価 一時2100円超の値下がり 半導体関連中心に売り",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f3581fe8b1d09547"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Which prefecture has the highest food prices? 1st place in 2025 is Okinawa prefecture with 106.6, Tokyo is 3rd place (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeldEM2VfNU91bkFVWHFTbXRUM3hoZFVYZjgwY19IUDNnaHBtei1uM2NRX3lvVW5FU0tjb2JGckhEWVdmQS05ZGpqQ3EwaDZfVjUxVDh0RjB4UVpVeU1sdTNKUGlOaUFEYjhmUGM2blh2OHBZRzlYUUZOckxVeFE?oc=5",
-   "published_utc": "2026-11-25T02:50:33+00:00",
-   "title_original": "食料の物価が高い都道府県は？2025年の1位は沖縄県の106.6、東京都は3位（LIMO）",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e563d3adbd8c755"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "MLF continued to shrink by 200 billion yuan that month, and the 30-year treasury bond ETF Pengyang (511090) had a net outflow of approximately 625 million yuan in the past five days.",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtZEZkQ1BkRVZYczJ2ZmRYZlRUSE9CcDZLVDBKdVloUU9DZTFzcGxmdklFMFJQQ0VMS01EbGk4azktWC1qRXkzam1nS1JpcjVoVkZQYThRTFNjV3lnMElQRg?oc=5",
-   "published_utc": "2026-11-25T02:47:32+00:00",
-   "title_original": "当月MLF续作缩量2000亿元，30年国债ETF鹏扬（511090）近5日资金净流出约6.25亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6816c36889b360c4"
   },
   {
    "source_id": "manual_ia",
