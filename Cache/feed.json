@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-17T20:32:55.339506+00:00",
- "collected_at_utc": "2026-12-17T20:32:55.339506+00:00",
+ "generated_at_utc": "2026-12-17T20:42:48.151415+00:00",
+ "collected_at_utc": "2026-12-17T20:42:48.151415+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 315,
   "korea": 782
  },
- "elapsed_s": 32.4,
+ "elapsed_s": 27.9,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T20:31:06+00:00"
+   "newest": "2026-12-17T20:40:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T20:00:57+00:00"
+   "newest": "2026-12-17T20:30:31+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T00:49:00+00:00"
+   "newest": "2026-12-17T01:23:01+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-17T04:25:32+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-18T05:20:36+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-18T05:11:15+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T19:11:30+00:00"
+   "newest": "2026-12-17T20:00:15+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T20:31:28+00:00"
+   "newest": "2026-12-17T20:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T05:00:00+09:00"
+   "newest": "2026-12-18T05:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T11:27:29+00:00"
+   "newest": "2026-12-17T12:28:47+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,10 +342,7 @@
    "newest": "2026-12-17T08:46:28+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "nhk_politics",
@@ -1508,8 +1505,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -1523,7 +1520,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -6757,8 +6754,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6771,7 +6768,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
