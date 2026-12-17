@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T14:24:05.211878+00:00
+Última coleta: 2026-12-17T14:33:01.847629+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          891
+  🇯🇵 Japão          996
+  🇨🇳 China          892
   🇹🇼 Taiwan         320
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: H200 NVIDIA CHIP SALES LICENSES WERE SHARED WITH MAJOR US AGENCIES; 
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
   - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
   - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
   - [china] China signals extension of US trade war truce
-  - [korea] Samsung vai ampliar investimento em chips no Texas para US$133 bi e construir mais três fábricas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T14:24:05+00:00",
+      "published_utc": "2026-12-17T14:33:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
