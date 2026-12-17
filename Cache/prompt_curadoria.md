@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T06:13:05.331390+00:00
+Última coleta: 2026-12-17T06:22:40.491016+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          994
-  🇨🇳 China          910
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  792
+  🇯🇵 Japão          995
+  🇨🇳 China          909
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Commitment to 2% Rate Could Curb Yen Weakness — Market Talk
+  - [japan] Auction Result of 20-Year JGBs on December 17, 2026 (For JGB Market Special Participants)
+  - [korea] The South Korean government plans to move the central bank to a local location. Bank of Korea, labor and manag
   - [japan] BOJ Could Raise Rates Faster Than Market Pricing Suggests — Market Talk
   - [korea] Samsung triples Texas chip investment to $133b in 2nm race with TSMC
   - [japan] BOJ Board Votes in Focus for Clues on Government's Policy Stance — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Rising Japanese yields spur comeback in retail yen investment products
   - [japan] Bank of Japan Monetary Policy Meeting: Policy Rate Likely to Rise to Around 1.50% (TV Asahi Network (ANN))
   - [japan] Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))
-  - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
-  - [china] On December 17, the central bank launched a 262.5 billion yuan overnight reverse repurchase operation.
-  - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T06:13:05+00:00",
+      "published_utc": "2026-12-17T06:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
