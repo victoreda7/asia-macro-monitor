@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-17T06:52:43.429922+00:00",
- "collected_at_utc": "2026-12-17T06:52:43.429922+00:00",
+ "generated_at_utc": "2026-12-17T07:02:40.782950+00:00",
+ "collected_at_utc": "2026-12-17T07:02:40.782950+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1000,
-  "china": 907,
+  "japan": 1002,
+  "china": 904,
   "taiwan": 302,
-  "korea": 791
+  "korea": 792
  },
  "elapsed_s": 28.6,
  "sources": [
@@ -19,7 +19,7 @@
    "ok": true,
    "count": 43,
    "error": "",
-   "newest": "2026-12-17T08:50:00+09:00"
+   "newest": "2026-12-17T16:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 214,
    "error": "",
-   "newest": "2026-12-17T05:31:26+00:00"
+   "newest": "2026-12-17T06:30:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T06:49:22+00:00"
+   "newest": "2026-12-17T06:55:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T03:26:41+00:00"
+   "newest": "2026-12-17T06:30:04+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T06:32:05+00:00"
+   "newest": "2026-12-17T07:00:25+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T15:24:31+09:00"
+   "newest": "2026-12-17T15:51:41+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T06:41:44+00:00"
+   "newest": "2026-12-17T07:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-17T06:23:07+00:00"
+   "newest": "2026-12-17T06:54:57+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T06:26:00+00:00"
+   "newest": "2026-12-17T06:42:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,64 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T05:10:29+00:00"
+   "newest": "2026-12-16T09:01:36+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Developments in Real Exports and Real Imports",
+   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "published_utc": "2026-12-17T07:00:00+00:00",
+   "title_original": "Developments in Real Exports and Real Imports",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "660ca9ffa7c57e97"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Stronger Japan Inflation Likely to Cement BOJ Rate-Hike View — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217000797:0-stronger-japan-inflation-likely-to-cement-boj-rate-hike-view-market-talk/",
+   "published_utc": "2026-12-17T06:59:00+00:00",
+   "title_original": "Stronger Japan Inflation Likely to Cement BOJ Rate-Hike View — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "28e9e6e9bd795898"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Rising Inflation Pressures in Japan Point to Rate Hike — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217000779:0-rising-inflation-pressures-in-japan-point-to-rate-hike-market-talk/",
+   "published_utc": "2026-12-17T06:58:00+00:00",
+   "title_original": "Rising Inflation Pressures in Japan Point to Rate Hike — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "31d4f7682adfa04e"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -360,6 +413,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5c5bc2a49cf06fb8"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Government Yuan: Taiwan and the United States maintain close communication on export controls and continue to assist in combating illegal activities | Politics",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jQUFXUkV1TklnOHVWd0d4dFFNX3NGNG40N1IyOGR5NFV1ZThpNTM5c0xxUmpQa3ZHWUY0Q0RqQTBQb1N0a1djR2JHeU1neWwyd2VpSW9jRjd4bWQ0NkRv?oc=5",
+   "published_utc": "2026-12-17T06:42:00+00:00",
+   "title_original": "政院：台美就出口管制保持密切溝通持續協助打擊不法| 政治",
+   "region": "taiwan",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f4bb1804422c036e"
   },
   {
    "source_id": "tradingview_live",
@@ -1597,23 +1668,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e1237bfe079a1b35"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261216009410_20261216009410:0-lutnick-commerce-department-deputies-presided-over-lax-enforcement-of-flow-of-chips-to-china-sources-say-wsj/",
-   "published_utc": "2026-12-17T00:00:00+00:00",
-   "title_original": "Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — WSJ",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5eba4993721a400f"
   },
   {
    "source_id": "mof_jp",
@@ -3789,6 +3843,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5650c3d313c76c35"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "폴리뉴스 Polinews",
+   "title_en": "The Bank of Korea's Monetary Policy Committee is cautious about further interest rate hikes... AI investment uncertainty and domestic demand recovery are variables",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HVmxWUjgzNGZVeWpMNnpWNW1TSFRiRnpvejc4blZqNkVjTWV1SDRKRUl1a1Jib1VhSDVrQ3ppeVJyN21KRkJRTjJCUFVOS29pN1g5Q0Z1U0gyQk9wcVFQWUFMVnQ4YndqWjcwcWJB?oc=5",
+   "published_utc": "2026-12-16T01:43:52+00:00",
+   "title_original": "한은 금통위, 추가 금리 인상 신중론…AI 투자 불확실성·내수 회복이 변수",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b2322f3a43290150"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51921,75 +51993,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6768472ab7197114"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "每日经济新闻",
-   "title_en": "The central bank today launched an 800 billion yuan MLF operation and a 500 billion yuan 7-day reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdFBtcXItZDU2ci1wMnFQcE5sOHRsLXU2XzNvOEdIbW9ZWFRxZTdTNEZuR211eHZqRWZDNy1fYmRDMG5FZ3FKRU5qaXpwN3dLQ2o3QlU1SENZak13cDZqM2RsYjR2QQ?oc=5",
-   "published_utc": "2026-11-25T09:28:00+00:00",
-   "title_original": "央行今日开展8000亿元MLF操作、5000亿元7天期逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7a40be939e276d67"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "EU to Cap Hybrid Imports From China, Other Countries",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVZXcEVsV2ZiNExEa1U4TzBUV011d3c2VWctSkRmVC1nUXlYUTRJMkdFRkpJTWs2MlpwQnVoS052cWdsc3h3TGd5eU1fSFdWUEJNN205ejRzenZhMjg2bmVsOUkwdlJVdHhtLU9vOUduMVBxNkVmdURrTmtseV82MFViUDBoOUNTdDJGMzk4QXdZVTJTVHRUdXBzY3ZXLWR2R255a1hDdjkwQQ?oc=5",
-   "published_utc": "2026-11-25T09:16:00+00:00",
-   "title_original": "EU to Cap Hybrid Imports From China, Other Countries",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e02cd398e858221d"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Texas comptroller backs US$354 million tax break for TSMC",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNW91UE5kbnF1QnlwbWxfbFBaRUl1OENyVTl6MmkzaDRwbzlXejR1S2oxWXI4NTRvcXNkQzNjaXBleEtLTGFWcjZKWXI4T2dPMUdWYUtaejRHRDhaSW91WjhJa1Q5MXFNcUp5SEtmVTRma3dqUDFxS2NSaFNjb3FWTUhVZ2RnUnhpTmJOb1ZkT3dWRmNxc3oyZW5n?oc=5",
-   "published_utc": "2026-11-25T09:02:13+00:00",
-   "title_original": "Texas comptroller backs US$354 million tax break for TSMC",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "194be9b114dfe70e"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The site of the former Bank of Japan Kanazawa branch will be opened to the public from May 22, 2027 Collection exhibition at the 21st Century Museum of Contemporary Art, Kanazawa (MRO Hokuriku Broadcasting)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94SFhrQ09LaFhHNFZOX3pJQUZVRDktaENmTHdFcjluR090RnRNWE05UnlSeU5CQlBKaXJwRUhzZG1OTkpRT1FELWZCbVRuR2pDOGItS2t2UTNKMWgxSkVUVzVjYjVtMFdlMVZma09STm5RanRSUHltRVVxR0lnUlU?oc=5",
-   "published_utc": "2026-11-25T08:56:13+00:00",
-   "title_original": "旧日銀金沢支店跡地が2027年5月22日から一般開放へ 金沢21世紀美術館の収蔵品展示（MRO北陸放送）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "abe8289dfa745da5"
   },
   {
    "source_id": "manual_ia",
