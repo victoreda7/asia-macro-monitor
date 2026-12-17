@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T14:42:58.154196+00:00
+Última coleta: 2026-12-17T14:52:41.200613+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS AL
   - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: H200 NVIDIA CHIP SALES LICENSES WERE SHARED WITH MAJOR US AGENCIES; 
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
   - [korea] Samsung to Pour 180 Trillion Won Into U.S. Ahead of South Korea–U.S. Summit, Add Three More Foundries
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
-  - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T14:42:58+00:00",
+      "published_utc": "2026-12-17T14:52:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
