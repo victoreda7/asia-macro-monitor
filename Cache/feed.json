@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T00:52:46.655626+00:00",
- "collected_at_utc": "2026-12-17T00:52:46.655626+00:00",
+ "generated_at_utc": "2026-12-17T01:02:40.652468+00:00",
+ "collected_at_utc": "2026-12-17T01:02:40.652468+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 984,
-  "china": 919,
+  "china": 918,
   "taiwan": 304,
-  "korea": 793
+  "korea": 794
  },
- "elapsed_s": 27.7,
+ "elapsed_s": 28.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-17T00:30:06+00:00"
+   "newest": "2026-12-16T21:55:51+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T00:46:26+00:00"
+   "newest": "2026-12-17T00:51:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T08:00:36+09:00"
+   "newest": "2026-12-17T09:53:24+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T00:47:00+00:00"
+   "newest": "2026-12-17T01:01:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T23:58:13+00:00"
+   "newest": "2026-12-17T00:30:21+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T21:17:17+00:00"
+   "newest": "2026-12-16T23:43:11+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -395,6 +395,24 @@
    "live_wire": true,
    "manual": false,
    "id": "b9caad0c2d2f0284"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Tokyo Foreign Exchange] Dollar, low 162 yen level = flat pending the outcome of the Bank of Japan meeting (9:00 a.m. on the 17th) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByaG8zVVJpRnN1TVBWNTRBNnpaZWN5dEstaDFpZWF1MGh2STNFVmRUak9IWlpZNzBtN2JBZnRQSTI0NHZBTkl1ckU0Ym9sVGpGMlItM0d6R0I2YWxwUjllQ0p6c295UkJkeXFLMEFwbXpLbGduTU5xS3NYMkk4WGc?oc=5",
+   "published_utc": "2026-12-17T00:30:21+00:00",
+   "title_original": "〔東京外為〕ドル、162円台前半＝日銀会合の結果待ちで横ばい（17日午前9時）（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb3fed627da842fc"
   },
   {
    "source_id": "mof_jp",
@@ -482,23 +500,6 @@
    "id": "f4dd1bb53a4b0f5b"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "TSMC confirms new $22.6 billion factory in Texas",
-   "url": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
-   "published_utc": "2026-12-16T23:36:23+00:00",
-   "title_original": "TSMC confirms new $22.6 billion factory in Texas",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "84524f8ab68a0564"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas",
@@ -514,6 +515,23 @@
    "live_wire": true,
    "manual": false,
    "id": "76b18beb6fe4d39b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC confirms new $22.6 billion factory in Texas",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R16I:0-tsmc-confirms-new-22-6-billion-factory-in-texas/",
+   "published_utc": "2026-12-16T23:29:10+00:00",
+   "title_original": "TSMC confirms new $22.6 billion factory in Texas",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a4543ed4fe2c0c6f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -4621,6 +4639,25 @@
    "live_wire": false,
    "manual": false,
    "id": "f1f4379d647ff458"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합뉴스",
+   "title_en": "Governor of the Bank of Korea \"Maintain the 2% inflation target... respond until we are confident of stability\" (comprehensive)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85emN5TnZJLVpsM2N3bG4xV1EwNFNGVkdrT1NlZkhiUWpfMWJsRVh0dUU0SURVOFdYSkM0S2VlendIZXhQTXBNME96Ukp0c0JFZ1A4VXJ1QzVWMk3SAWBBVV95cUxQaGRaVDZHRnhfTXFTWHhnRXRiZnA4RmhXdEpHMnR5VlZoRVhZT1V0V3J1QTFNYTdyNE5LYVVQSURKN0NROWU4aWtZYkRyc1ZqTmhSWllBZEZoVHJVLVFDNU8?oc=5",
+   "published_utc": "2026-12-15T06:37:31+00:00",
+   "title_original": "한은 총재 \"물가 목표 2% 유지…안정 확신 들 때까지 대응\"(종합)",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cdfbad4beec88584"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51942,41 +51979,6 @@
    "live_wire": false,
    "manual": false,
    "id": "615a1888bcb8aabe"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Bank of Japan Accounts (November 20)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
-   "published_utc": "2026-11-25T01:00:00+00:00",
-   "title_original": "Bank of Japan Accounts (November 20)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "be444052708be6fb"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "CX Daily: Trade Surplus, Capital Inflows Drive Yuan’s Rise",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTY0X2JsX2lGeFhQdGg4UEk5c3ktYmlHYV9CZ05ydEg0elk2WVJOa29VdEg0RDRuMjhad1cyYUU1Zk5HVHRaTVZ1Y0F0Nkw1OUdaTU1vRXpUU1RJV3gwcmtqVHdQekEwLW1USzdTQTk0RHRmYUtOM3JrR2pPZGZWdnpHU3ZYZThSREdtVThPRHdDVGY0ZFphc0RSYkd4YzR0Mk95aU9RNEhzbXpqWlM0?oc=5",
-   "published_utc": "2026-11-25T01:00:00+00:00",
-   "title_original": "CX Daily: Trade Surplus, Capital Inflows Drive Yuan’s Rise",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f35b3e3db4cdc367"
   },
   {
    "source_id": "manual_ia",

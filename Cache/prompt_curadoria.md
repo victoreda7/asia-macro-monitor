@@ -7,26 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T00:52:46.655626+00:00
+Última coleta: 2026-12-17T01:02:40.652468+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          984
-  🇨🇳 China          919
+  🇨🇳 China          918
   🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
   - [korea] Samsung Electronics plans nearly $96b in additional US chip investment in Texas
   - [japan] Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
+  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = flat pending the outcome of the Bank of Japan meeting (9:
   - [japan] Interest Rate (December 16 2026)
   - [japan] JGB Futures Fall, Tracking Declines in Treasurys — Market Talk
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [china] Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — W
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
-  - [taiwan] TSMC confirms new $22.6 billion factory in Texas
   - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
+  - [taiwan] TSMC confirms new $22.6 billion factory in Texas
   - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
   - [china] China Leans on Novel Chip Designs to Outsmart US Tech Curbs
   - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips
   - [china] AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports
   - [korea] Samsung aumentará investimento em chips no Texas para US$ 133 bilhões
-  - [korea] Samsung to increase chips investment in Texas to $133 billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T00:52:47+00:00",
+      "published_utc": "2026-12-17T01:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
