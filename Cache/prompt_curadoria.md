@@ -7,19 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T08:02:42.810505+00:00
+Última coleta: 2026-12-17T08:12:42.569959+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1001
-  🇨🇳 China          902
-  🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  795
+  🇯🇵 Japão          1000
+  🇨🇳 China          901
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
+  - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
+  - [china] Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
+  - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
   - [china] Beijing confirms further extension of US-China trade truce
   - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
+  - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [japan] Bank of Japan raises policy rate to 1.5%, suppressing prices, highest level in 31 years (Kyodo News)
   - [korea] “More serious than interest rate intervention”… Controversy over the independence of the Bank of Korea sparked
   - [japan] Agreed on financial burden of support based on income: “2/3 national and 1/3 local”
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China tech shares inch higher on chip hopes; broader market flat
   - [japan] Japan's crude import price hits yen record at $125.73 a barrel
   - [taiwan] TSMC plans US$22.6 billion 2nm chip fab in Texas
-  - [taiwan] TSMC Shares Climb After $22.6 Billion Investment Plan in Texas
-  - [japan] Japan Said to Expect Around 40 Trillion Yen of New Bonds in FY27
-  - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
-  - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
-  - [china] PBOC Fixes Yuan Stronger Than Estimates, First Time Since March
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T08:02:43+00:00",
+      "published_utc": "2026-12-17T08:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
