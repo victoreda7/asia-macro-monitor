@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T12:02:47.900464+00:00",
- "collected_at_utc": "2026-12-17T12:02:47.900464+00:00",
+ "generated_at_utc": "2026-12-17T12:12:47.379755+00:00",
+ "collected_at_utc": "2026-12-17T12:12:47.379755+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1002,
-  "china": 892,
-  "taiwan": 309,
-  "korea": 797
+  "china": 891,
+  "taiwan": 313,
+  "korea": 794
  },
- "elapsed_s": 29.4,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 212,
    "error": "",
-   "newest": "2026-12-17T11:00:07+00:00"
+   "newest": "2026-12-17T12:05:21+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 59,
+   "count": 60,
    "error": "",
-   "newest": "2026-12-17T16:34:06+08:00"
+   "newest": "2026-12-17T19:49:33+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T11:43:52+00:00"
+   "newest": "2026-12-17T11:50:05+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T10:46:51+00:00"
+   "newest": "2026-12-17T12:02:49+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:44:17+00:00"
+   "newest": "2026-12-17T12:02:49+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T07:37:42+00:00"
+   "newest": "2026-12-17T12:08:20+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T12:02:00+00:00"
+   "newest": "2026-12-17T12:12:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:33:28+00:00"
+   "newest": "2026-12-17T12:08:45+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -346,10 +346,27 @@
  "items": [
   {
    "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_name": "Business Line",
+   "title_en": "India ETF ranks third globally in November as Taiwan, chip funds slide",
+   "url": "https://www.tradingview.com/news/moodys:fa9c00805b67b:0-india-etf-ranks-third-globally-in-november-as-taiwan-chip-funds-slide/",
+   "published_utc": "2026-12-17T12:12:07+00:00",
+   "title_original": "India ETF ranks third globally in November as Taiwan, chip funds slide",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "230a05ec0e29dbe9"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S00W:0-chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/",
-   "published_utc": "2026-12-17T12:00:00+00:00",
+   "url": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+   "published_utc": "2026-12-17T12:00:27+00:00",
    "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
    "region": "china",
    "topics": [
@@ -359,7 +376,24 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "e0778c9d4d40105f"
+   "id": "b9caad0c2d2f0284"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+   "url": "https://www.investing.com/news/stock-market-news/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan-5092261",
+   "published_utc": "2026-12-17T11:54:34+00:00",
+   "title_original": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b3699fefff904c15"
   },
   {
    "source_id": "tradingview_live",
@@ -379,23 +413,6 @@
    "id": "86dca27fc5ba09dd"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S0OF:0-foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan/",
-   "published_utc": "2026-12-17T11:42:27+00:00",
-   "title_original": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bd40fb3ba7747e13"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "The central bank relaxes housing market controls and construction companies call for the restoration of the grace period for second households | Sankei",
@@ -412,6 +429,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8a44131ab03bbdc8"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Central bank eases selective credit controls on housing market",
+   "url": "https://focustaiwan.tw/business/202612170022",
+   "published_utc": "2026-12-17T11:32:28+00:00",
+   "title_original": "Central bank eases selective credit controls on housing market",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3b0f563fe3b8eed2"
   },
   {
    "source_id": "gn_tw_cna",
@@ -722,8 +757,25 @@
    "id": "0a32726c097e601d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Central bank raises interest rates by 12.5 basis points",
+   "url": "https://focustaiwan.tw/business/202612170019",
+   "published_utc": "2026-12-17T09:53:20+00:00",
+   "title_original": "Central bank raises interest rates by 12.5 basis points",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79304c51afb104cd"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -737,7 +789,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -859,6 +911,23 @@
    "id": "322425fa4eb11123"
   },
   {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts",
+   "url": "https://focustaiwan.tw/politics/202612170017",
+   "published_utc": "2026-12-17T09:17:16+00:00",
+   "title_original": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e764ff908b33090c"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Taiwan's Central Bank Raises Rates for First Time in Over Two Years",
@@ -910,6 +979,24 @@
    "live_wire": false,
    "manual": false,
    "id": "676d3e10b204e871"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Personal financial assets reach record high of 2,522 trillion yen at the end of September (Bank of Japan) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pWHlSV3QxT05RcERqRWlGR2hNTUlYUjRFaU0tQ2JTM1VfZWc3VnNxVHpmR1FoRVZJclZrOExMWGlweXIxS0FxeDdJeDlYQVE1M09heWp3d3lENVFJMnhRNjh4STZRVlhlM09kS28tX2c4V25tRW92cXd6SV9NSnc?oc=5",
+   "published_utc": "2026-12-17T09:06:54+00:00",
+   "title_original": "個人金融資産、2522兆円 9月末、過去最高を更新 日銀（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6e45a3cd90914699"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -2285,6 +2372,23 @@
    "live_wire": false,
    "manual": false,
    "id": "40823ea4e0723d2c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S01N:0/",
+   "published_utc": "2026-12-17T01:37:13+00:00",
+   "title_original": "TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a989134b73fbbbd2"
   },
   {
    "source_id": "mof_jp",
@@ -6176,8 +6280,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6190,7 +6294,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -6529,24 +6633,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10152,6 +10238,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13826,7 +13930,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "BOK-KCCI seminar",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EeFlGTjVDWEJLXzZ2cjJuYkgybEpCWUR3SmR5anh5MW0tRXhLUlZrXy1SMWQ1cVVheWlVd1BWQXI0TlU4U2E4VXNRVFk5S3ZLVzJxSzdHZEYwbThKdjFla05OUFJaeXpfSlh3bnZNTGRVRFNEMzg4?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16VURZeXBBa1FMenNLUldMVE5yWlNHcTVLaWl4ZHltd3Azc3d5NkMxSjIwaTdRXzc2V0ppUW1KR1V2SjVzeVZhQXNkNmI3cVdiSDhyX0kxTUFhZw?oc=5",
    "published_utc": "2026-12-11T06:56:41+00:00",
    "title_original": "BOK-KCCI seminar",
    "region": "korea",
@@ -13837,7 +13941,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "58896ed15d85b2c3"
+   "id": "0ce538be62ac3df7"
   },
   {
    "source_id": "gn_kr_mk",
@@ -35591,6 +35695,23 @@
    "id": "09dd47c24baa516f"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd0hNRzA2aUhGSHJCVW5iVEcyTUJ5ZkRNeUJNYXF1U21ReWVPWlBVakxSWFVzZmRtMnZlZXdtRUk2cURhdXVDVFFQZVNqaGJzcjNRZnlGSU9odw?oc=5",
+   "published_utc": "2026-12-02T08:00:00+00:00",
+   "title_original": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8b5ffc85d6c6feb"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com",
@@ -36895,23 +37016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "91e2f633cf8d9052"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd0hNRzA2aUhGSHJCVW5iVEcyTUJ5ZkRNeUJNYXF1U21ReWVPWlBVakxSWFVzZmRtMnZlZXdtRUk2cURhdXVDVFFQZVNqaGJzcjNRZnlGSU9odw?oc=5",
-   "published_utc": "2026-12-02T00:16:34+00:00",
-   "title_original": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e8b5ffc85d6c6feb"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51894,112 +51998,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c80382001ed7488b"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "How a Bain-led deal made SK Hynix Kioxia's top shareholder",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/how-a-bain-led-deal-made-sk-hynix-kioxia-s-top-shareholder",
-   "published_utc": "2026-11-25T19:12:41.522851+00:00",
-   "title_original": "How a Bain-led deal made SK Hynix Kioxia's top shareholder",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "25a9495dec0164d8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Nvidia Chip Sellers Reportedly Scramble For New Buyers As US Tightens China Export Loopholes",
-   "url": "https://www.tradingview.com/news/stocktwits:45a0ce033094b:0-nvidia-chip-sellers-reportedly-scramble-for-new-buyers-as-us-tightens-china-export-loopholes/",
-   "published_utc": "2026-11-25T19:02:23+00:00",
-   "title_original": "Nvidia Chip Sellers Reportedly Scramble For New Buyers As US Tightens China Export Loopholes",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1366f9c1f5962391"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Chips and Rare Earths Keep the US-China Truce Fragile",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVY1NjlncFBpOU5YaElBZ1hwSThSVWZyRTFJeHN1eW1KWVQ3MmNWUDc1eURzbUczWWNlVG80TDZGcGN2ZWU2bnh0TmlDWmJOSHVqNzZ5Q0JnRnQ4TGIwYWRNUDgxU0xMTGlCQUUtYU40cFZkMnJHWjBpN2llMGJuX18wRXZySzM2QjNOV2l5NFpuTEdhWEhBZ2ZHWkJQWDR3cUg4aWRsTjlraDA?oc=5",
-   "published_utc": "2026-11-25T19:01:22+00:00",
-   "title_original": "Chips and Rare Earths Keep the US-China Truce Fragile",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad26f8331957ab9b"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ policymaker calls for faster rate hikes | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KMVFocXBHZWlaQUFjQlZJaU1lMEtjU2cwSVpYYXFJdTFraXl1aTZOdGh4U1VCQ1VNY0hMaS03VmNtWVJIVHNWT2dudzZySVlNMEhqRV9Oblk0T0VBOW1SdzYwSQ?oc=5",
-   "published_utc": "2026-11-25T18:28:00+00:00",
-   "title_original": "BOJ policymaker calls for faster rate hikes | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "094b34a45a66c5c3"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "U.S. proposes excess capacity tariffs on S. Korean goods within agreed 15 pct ceiling",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wOFQtQl9aTkpMbGMzQzV0NHVUOFdkZm9yM2hISVJsaFVCMktrTHh0RlhsczdncVloTl8wblh3WlhNS0c3ZUJfNFppcUJxbm1Bb1ZrR0s2cVVtUQ?oc=5",
-   "published_utc": "2026-11-25T18:10:25+00:00",
-   "title_original": "U.S. proposes excess capacity tariffs on S. Korean goods within agreed 15 pct ceiling",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1c5ee4e0875ff03"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "North Korea closes Swiss diplomatic office in row over children’s camp",
-   "url": "https://www.ft.com/content/5b320dc9-ff58-4036-9f84-b4cb66cf9556",
-   "published_utc": "2026-11-25T16:02:06+00:00",
-   "title_original": "North Korea closes Swiss diplomatic office in row over children’s camp",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff9822c0d2174377"
   },
   {
    "source_id": "manual_ia",

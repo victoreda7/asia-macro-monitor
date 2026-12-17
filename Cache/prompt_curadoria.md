@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T12:02:47.900464+00:00
+Última coleta: 2026-12-17T12:12:47.379755+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1002
-  🇨🇳 China          892
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  797
+  🇨🇳 China          891
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
-  - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
+  - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
   - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
+  - [taiwan] Central bank eases selective credit controls on housing market
   - [taiwan] U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss ex
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
@@ -39,6 +41,7 @@ Total: 3000 manchetes
   - [korea] Samsung vai ampliar investimento em chips no Texas para US$133 bi e construir mais três fábricas
   - [japan] Global LNG market to tighten this winter, Japan gas industry head says
   - [japan] Bank of Japan to raise interest rates three times a year for the first time in 37 years? How to protect househ
+  - [taiwan] Central bank raises interest rates by 12.5 basis points
   - [japan] Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be deci
   - [china] China and US will work to extend trade truce, Chinese ministry says
   - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
@@ -47,16 +50,13 @@ Total: 3000 manchetes
   - [korea] SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million
   - [taiwan] Taiwan Rate Hike Could Be One and Done — Market Talk
   - [china] China tech stocks rise slightly on chip expectations
+  - [china] Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
   - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
+  - [japan] Personal financial assets reach record high of 2,522 trillion yen at the end of September (Bank of Japan) (Jij
   - [china] China hints at potential foreign subsidy probes against EU firms
   - [taiwan] The central bank raises interest rates by half, ending the 10-year freeze on interest rates and loosening cont
-  - [taiwan] The central bank raises interest rates by half and the discount rate reaches a new high in 18 years, and the h
-  - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
-  - [taiwan] Taiwan central bank raises rates to 2.125% for first time since 2024
-  - [korea] BOK union threatens general strike over proposed relocation to Sejong; incumbent, ex-BOK chiefs cry foul
-  - [taiwan] Taiwan hikes benchmark interest rate, as expected
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T12:02:48+00:00",
+      "published_utc": "2026-12-17T12:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
