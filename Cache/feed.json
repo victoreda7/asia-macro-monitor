@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T00:22:43.335402+00:00",
- "collected_at_utc": "2026-12-17T00:22:43.335402+00:00",
+ "generated_at_utc": "2026-12-17T00:33:11.863566+00:00",
+ "collected_at_utc": "2026-12-17T00:33:11.863566+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 982,
-  "china": 921,
+  "japan": 983,
+  "china": 920,
   "taiwan": 305,
   "korea": 792
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 54.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T22:20:35+00:00"
+   "newest": "2026-12-16T23:00:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T00:18:39+00:00"
+   "newest": "2026-12-17T00:21:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T23:24:19+00:00"
+   "newest": "2026-12-17T00:18:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T08:50:00+09:00"
+   "newest": "2026-12-17T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T17:59:10+00:00"
+   "newest": "2026-12-16T22:56:01+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T00:19:14+00:00"
+   "newest": "2026-12-17T00:32:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 16 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-17T00:30:00+00:00",
+   "title_original": "Interest Rate (December 16 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f64d7a10095595a4"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "JGB Futures Fall, Tracking Declines in Treasurys — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216009481:0-jgb-futures-fall-tracking-declines-in-treasurys-market-talk/",
+   "published_utc": "2026-12-17T00:24:00+00:00",
+   "title_original": "JGB Futures Fall, Tracking Declines in Treasurys — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a7f7b711c26fb60c"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -445,6 +479,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b72ad5865dc74b9c"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Leans on Novel Chip Designs to Outsmart US Tech Curbs",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV202SnJ1V0xweVpPaW40TV9RamVvaEVWb0c3VHdNc3VOVkJzWmgycjJ0YW9qVmxwMnIyd2EzRkRjWVl5UzRwMnNBbXVYeFY3NDAzUUw3RlQ1NU15Qlg0Y1l6RnotdkpfV3J3SkxhdEhPcTJnd0lhS0JNaDR2bXg5bV9rZHBCQ202M1hDdFREMzBQWUtMQXBQbUFMM3JPRUI0N3BxRW5TUkZlYnBrT09Z?oc=5",
+   "published_utc": "2026-12-16T23:00:00+00:00",
+   "title_original": "China Leans on Novel Chip Designs to Outsmart US Tech Curbs",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "aa9c54b2766ae068"
   },
   {
    "source_id": "tradingview_live",
@@ -2761,23 +2812,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bc48107ef2c9212e"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 15 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-16T00:30:00+00:00",
-   "title_original": "Interest Rate (December 15 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b98529c0672c54e6"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10263,6 +10297,23 @@
    "live_wire": true,
    "manual": false,
    "id": "76a51b5186c53984"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "톱스타뉴스",
+   "title_en": "Shin Hyun-song suggests adjusting the pace of interest rate hikes… Outlook on base interest rates in Korea, the United States, and Japan",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRUUF5bGJHelFYeDUzeUJJUUMzRlA5WlVQbERPQlRlSi0yS3BjQVd4MEpFVkljV3U4cm5yQnhxSmVQS0VIRnBrM0dsaGlnNERtcjlHT28yTDV1RmhnQWNuQ0NlNjVRQXBfcC1VdlJWRnNOZw?oc=5",
+   "published_utc": "2026-12-11T14:42:27+00:00",
+   "title_original": "신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a2a8724a4edfe3f"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51926,58 +51977,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fba721fbf74e55ab"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中金在线",
-   "title_en": "The latest release from the central bank! 500 billion + 800 billion",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vMERvRklYQS1WaXlqcTFHY1Nua2NTS19pMHg5RTdOQzZHeUV1WmN5RGJOb25jSXNqa1hGMnR1cUh3UjZqUGQxRE9ucU5kc2VsSndjLTVhYWNVbUptdHRHYXd2S29Rekl1aFlF?oc=5",
-   "published_utc": "2026-11-25T00:33:30+00:00",
-   "title_original": "央行最新发布！5000亿+8000亿",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1b9e5d6c72db291"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Hanwha Aerospace secures export rights for KM3 amphibious bridging vehicle",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaTc2dnVvYVBqYk8wVWktTWRMRzFQdHZrYTZJVmhuMFZyUGJJTk04SEltUm43LW9nN3BybFBqUlVRYmYzMEpHbEdfSmZ6ZURzUngteGNPdW5uQQ?oc=5",
-   "published_utc": "2026-11-25T00:26:25+00:00",
-   "title_original": "Hanwha Aerospace secures export rights for KM3 amphibious bridging vehicle",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2788e9ad5b644201"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经",
-   "title_en": "800 billion yuan MLF + 500 billion yuan 7-day reverse repurchase, the central bank's combined operation to protect cross-month liquidity",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSG9HUjNka0gtbFc2ZTdnOE93VV9zaXRDX2pyQWhZLXJkMXpFVy1XdUtMYy0yNkdocmFpNGJHSGNMS2NCN2I1SWpPYUVXeEl5OUM0S0pmNGs4ay1nU0FqSzllMmJBTW5BbDhmNmltdVRYTzVQb192WVhrUVZsMVlGT2NoMldIZWZPa3FaWTJn?oc=5",
-   "published_utc": "2026-11-25T00:20:36+00:00",
-   "title_original": "8000亿元MLF+5000亿元7天期逆回购 央行组合操作呵护跨月流动性",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2522ad2c75f24009"
   },
   {
    "source_id": "manual_ia",

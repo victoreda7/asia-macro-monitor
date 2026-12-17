@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T00:22:43.335402+00:00
+Última coleta: 2026-12-17T00:33:11.863566+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          982
-  🇨🇳 China          921
+  🇯🇵 Japão          983
+  🇨🇳 China          920
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (December 16 2026)
+  - [japan] JGB Futures Fall, Tracking Declines in Treasurys — Market Talk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [china] Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — W
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
   - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
   - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
+  - [china] China Leans on Novel Chip Designs to Outsmart US Tech Curbs
   - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung to increase chips investment in Texas to $133 billion
   - [japan] Preview: Forecasters See Japan CPI Continuing to Heat Up in November Report
   - [korea] Samsung lifts Texas chip investment to $133 billion, plans three new fabs
-  - [korea] Samsung aumentará investimento em chips no Texas para até US$ 133 bilhões
-  - [taiwan] TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk's Terafab. — Barrons.com
-  - [taiwan] Commentary: The Taiwan Signal in Trump-Xi Diplomacy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T00:22:43+00:00",
+      "published_utc": "2026-12-17T00:33:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
