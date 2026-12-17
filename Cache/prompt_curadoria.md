@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T08:22:45.447767+00:00
+Última coleta: 2026-12-17T08:32:41.189707+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1002
   🇨🇳 China          899
-  🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  796
+  🇹🇼 Taiwan         302
+  🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [china] China tech shares inch higher on chip hopes; broader market flat
+  - [japan] Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes 
+  - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
   - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
   - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
   - [japan] [October retail prices] The cost of a single car wash in Tokyo's wards is 1,651 yen, the highest among the 47 
   - [china] Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue
+  - [korea] Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
   - [china] Beijing confirms further extension of US-China trade truce
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan holds decision meeting, likely to raise policy interest rate to around 1.5%; final decision to b
   - [china] U.S., China Likely to Extend Trade Truce Soon — Market Talk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
-  - [korea] Samsung to expand Texas chip investment to $133 billion, add three more plants
-  - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The economy and prices are havin
-  - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The timing and prices are influe
-  - [china] China tech shares inch higher on chip hopes; broader market flat
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T08:22:45+00:00",
+      "published_utc": "2026-12-17T08:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T08:22:45.447767+00:00",
- "collected_at_utc": "2026-12-17T08:22:45.447767+00:00",
+ "generated_at_utc": "2026-12-17T08:32:41.189707+00:00",
+ "collected_at_utc": "2026-12-17T08:32:41.189707+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1002,
   "china": 899,
-  "taiwan": 303,
-  "korea": 796
+  "taiwan": 302,
+  "korea": 797
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 28.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 216,
+   "count": 215,
    "error": "",
    "newest": "2026-12-17T08:09:28+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T08:19:43+00:00"
+   "newest": "2026-12-17T08:23:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T17:18:26+09:00"
+   "newest": "2026-12-17T17:29:48+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T08:21:35+00:00"
+   "newest": "2026-12-17T08:32:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:03:00+00:00"
+   "newest": "2026-12-17T08:20:24+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-17T06:54:57+00:00"
+   "newest": "2026-12-17T08:29:04+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:32:24+00:00"
+   "newest": "2026-12-17T07:59:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,57 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China tech shares inch higher on chip hopes; broader market flat",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S08E:0-china-tech-shares-inch-higher-on-chip-hopes-broader-market-flat/",
+   "published_utc": "2026-12-17T08:22:41+00:00",
+   "title_original": "China tech shares inch higher on chip hopes; broader market flat",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a262d3f23e9bf775"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes are expected to continue from next year onwards'' (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96azFJb1I4bTdfOTdGaU5VMXVJSEVOUWlHdVVrb0VXOENwTm1oX2xvakthS3c4Qi1TY0FYR1JuOEFXUXY5U20tOTdMeWg2N0hrRDNQU1pIcFEwelFUdmZ6cG1yYU4wME5GdF8yZXJ0alpBbWNMLWl1SUF5d0hXRms?oc=5",
+   "published_utc": "2026-12-17T08:20:24+00:00",
+   "title_original": "日銀3カ月ぶりの利上げの公算 専門家「来年以降も利上げ続く見通し」（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a823c1bc5b8111dd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Cointelegraph",
+   "title_en": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "url": "https://www.tradingview.com/news/cointelegraph:ea2f6d4f3094b:0-bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimism/",
+   "published_utc": "2026-12-17T08:17:35+00:00",
+   "title_original": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "50203c0871813d37"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -414,6 +465,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d36843d8596e8369"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZVEExM2Rsdk94OXlvX3JyTlRzeGs3dWhPeVpWWGRmbEo1cG1lSGVKSDV2cXE0WTFoTEZMdHFVdmFPSmgwRlBNcHdUanRuNFRlLVE?oc=5",
+   "published_utc": "2026-12-17T07:59:43+00:00",
+   "title_original": "Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9dd70d7446262ca2"
   },
   {
    "source_id": "tradingview_live",
@@ -988,9 +1056,9 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Expert analyzes the possibility of the Bank of Japan's \"interest rate hike\": \"The economy and prices are having an impact\" (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWtoTWxnamNyWlVzWUk2Q3pabmZMRUlnSTVLbW1tM1E4YWJTNTBYc0xJei1YM3JfMkpMbXkzXzhRV01kWVlWVGh3YlBGN09vOW9Pa2ltMTM2dUlBNDB1UWNWazZHdWVGeWRxdlVNYnJITEUxSW1mMGpFcGZIa0pXeTkwR2lpZERkWXZscWpR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52SG05bjlJd2RDWEJKLWxBekhtcW5TTXpNWmp5LVRYTHFscWJzbjBtVW1ZcVBFSVE1RlpLYXBHWWVJOWVzSkk4bU5WS2FLZzlKbnhaOGJzWHNWOUhIRkNHdGxIZEttUjNBeV95amVUbjR5ajBLeTFGc0hWcXkwQ3c?oc=5",
    "published_utc": "2026-12-17T04:48:30+00:00",
-   "title_original": "日銀の“利上げ”可能性を専門家が分析「景気と物価が影響している」 (テレビ朝日系（ANN）)",
+   "title_original": "日銀の“利上げ”可能性を専門家が分析「景気と物価が影響している」（テレビ朝日系（ANN））",
    "region": "japan",
    "topics": [
     "monetary",
@@ -1001,7 +1069,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7524619149bf5071"
+   "id": "4bbd7b3bc77df4ce"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1020,23 +1088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e370dd55a23bbfc2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China tech shares inch higher on chip hopes; broader market flat",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0B8:0-china-tech-shares-inch-higher-on-chip-hopes-broader-market-flat/",
-   "published_utc": "2026-12-17T04:44:42+00:00",
-   "title_original": "China tech shares inch higher on chip hopes; broader market flat",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aaa03d9c24331aad"
   },
   {
    "source_id": "tradingview_live",
@@ -1702,23 +1753,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a9ec785085d20b21"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan MOF To Auction Y2.8T Of 2-Year Govt Bonds Dec 24",
-   "url": "https://www.tradingview.com/news/DJN_DN20261216009660:0-japan-mof-to-auction-y2-8t-of-2-year-govt-bonds-dec-24/",
-   "published_utc": "2026-12-17T01:30:00+00:00",
-   "title_original": "Japan MOF To Auction Y2.8T Of 2-Year Govt Bonds Dec 24",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3d507a09c7e337e5"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -9063,6 +9097,24 @@
    "live_wire": false,
    "manual": false,
    "id": "57e7d024f32255b1"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank will launch a 400 billion yuan 14-day reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NMTNXVWdLRnFHcnJaSWpGcUtXOVp0ZDVfTWpqSzFSUXRKeHlQSW5ORDdQb3RqWFNJY2VBMkJydXZKZTJGSmZqSmN2ay0wQQ?oc=5",
+   "published_utc": "2026-12-14T09:03:00+00:00",
+   "title_original": "央行将开展4000亿元14天期逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aecf326bf16ee6e8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51944,57 +51996,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1647e7321fd7f65b"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Trump admin proposes new tariffs on 14 trading partners, 20% on China - report",
-   "url": "https://www.investing.com/news/economy-news/trump-admin-proposes-new-tariffs-on-14-trading-partners-20-on-china--report-5050709",
-   "published_utc": "2026-11-25T13:15:33+00:00",
-   "title_original": "Trump admin proposes new tariffs on 14 trading partners, 20% on China - report",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b03b4b6e3ea61535"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "US Targets China, EU With New Tariffs After Overcapacity Probe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWM5Vm8yZ0dtNTRyRFIxYjc0R3ZZMEwxeGNsT0dUWXV6STNtU2VXN0tkY1ROZHdWVkpwWHF3NXpQMk16SS1TU2VwVUJSSUtpek9FcHVmNE80eTBjNzFqdHVIa2NHSUp1WHBXRWZDMEFKUHJfNVB5cHZGT0JCUng0cktmRXowWVd4T0JyZ1RzQW5ubTk0OUZHSE11aDE0SkJjZENuelpNOGExSXMyc2dDNDNB?oc=5",
-   "published_utc": "2026-11-25T13:13:21+00:00",
-   "title_original": "US Targets China, EU With New Tariffs After Overcapacity Probe",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b577c3159eef310"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "TSMC asking for tax incentives at Texas fab suggests no AI slowdown: Wedbush",
-   "url": "https://www.tradingview.com/news/seekingalpha:58eff1eaf094b:0-tsmc-asking-for-tax-incentives-at-texas-fab-suggests-no-ai-slowdown-wedbush/",
-   "published_utc": "2026-11-25T12:30:45+00:00",
-   "title_original": "TSMC asking for tax incentives at Texas fab suggests no AI slowdown: Wedbush",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e2b788baefd9d1ec"
   },
   {
    "source_id": "manual_ia",
