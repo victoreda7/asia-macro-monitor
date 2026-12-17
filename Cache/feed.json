@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T01:42:49.789557+00:00",
- "collected_at_utc": "2026-12-17T01:42:49.789557+00:00",
+ "generated_at_utc": "2026-12-17T01:52:40.056905+00:00",
+ "collected_at_utc": "2026-12-17T01:52:40.056905+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 984,
-  "china": 919,
-  "taiwan": 304,
-  "korea": 793
+  "china": 917,
+  "taiwan": 305,
+  "korea": 794
  },
- "elapsed_s": 29.2,
+ "elapsed_s": 27.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T01:36:23+00:00"
+   "newest": "2026-12-17T01:42:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T01:18:20+00:00"
+   "newest": "2026-12-17T01:42:31+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-15T22:36:12+00:00"
+   "newest": "2026-12-15T23:40:23+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:00:05+00:00"
+   "newest": "2026-12-17T01:46:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T23:43:11+00:00"
+   "newest": "2026-12-17T01:37:29+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "TSMC confirms new $22.6 billion factory in Texas",
+   "url": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+   "published_utc": "2026-12-17T01:42:18+00:00",
+   "title_original": "TSMC confirms new $22.6 billion factory in Texas",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "84524f8ab68a0564"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Protest against reported BOK relocation",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kNFZjTGt3UTNyNnMzd2ZsdFNPaDc3VTd1eUpMMlNTbG05blh2RkVpVGNpd1pnQVl6TEZBellXSkUzdllTTEZEenRsZ1Etd2ZSUHUyVklmSGNIS0dvbE5FYi0wUE1KMGd1bVU3Q2k4TGFiMjQzRUhV?oc=5",
+   "published_utc": "2026-12-17T01:39:22+00:00",
+   "title_original": "Protest against reported BOK relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5ddd5c1e14abf99a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -362,6 +396,23 @@
    "id": "f360b373290e2dd0"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Electronics Expands U.S. Investment in Texas to 181 Trillion Won, Adds Three More Plants",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rQ3RoNHBQQU92b0syVWZrSDN1SEJOa2R1cFhCLWI0TjJYUG1IRTJJZktaVW0zcXNJcHFDNF9URnlrbDdYRFpNQW1CTUlQWUszZ3dB?oc=5",
+   "published_utc": "2026-12-17T01:37:29+00:00",
+   "title_original": "Samsung Electronics Expands U.S. Investment in Texas to 181 Trillion Won, Adds Three More Plants",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "40823ea4e0723d2c"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas",
@@ -377,23 +428,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a989134b73fbbbd2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "TSMC confirms new $22.6 billion factory in Texas",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S01I:0-tsmc-confirms-new-22-6-billion-factory-in-texas/",
-   "published_utc": "2026-12-17T01:37:00+00:00",
-   "title_original": "TSMC confirms new $22.6 billion factory in Texas",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ce054418f561ab5b"
   },
   {
    "source_id": "tradingview_live",
@@ -1221,6 +1255,23 @@
    "live_wire": true,
    "manual": false,
    "id": "29748fd33c42ab31"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "TSMC selects Texas for new chip campus",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSmNYT0xzczA1MlpZQWZaVU1Od1g4VjM1UFNBd1g1Q2NyeDZLOS1ybjA5SXdVQ0QtTVhJSzN3WmpNUThrTE1VSVhXMFFFSm9HQWFZSDBCTW5uQlRQdVFsXy1NTWlZdnFJSmVSRU5jNWFhX2FjRlpWaw?oc=5",
+   "published_utc": "2026-12-16T16:00:00+00:00",
+   "title_original": "TSMC selects Texas for new chip campus",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "deb7afafeea8b405"
   },
   {
    "source_id": "tradingview_live",
@@ -2779,7 +2830,7 @@
   },
   {
    "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
+   "source_name": "SCMP",
    "title_en": "Opinion | Trump tariffs merely rerouted US dependence on China",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVpKcVk5TGJjZkFqZXIzREs1NHRQNkU2Sm56XzBLSTlLVHJzNlBCSm4yUmpvaXFjVXRmdmUtc0FfVkdNUTJWZ1pRS3FCRkMxdjlfODlqc3BkTkp1dFZWM0JxM3E1bkE1bUV4LVYxYnRJTHZmc3laVnNOMktSb05Tb1pVMWFlXzEtUmtSMHhaMHpxd0lMWS1yVTBsb3l1Nm51cFVFTUFsM0JWMW_SAasBQVVfeXFMT0VJNFJsTTZZTWhsbE1jOTBqUE1lS2wydDVlbnZiMms1RWIxMjhnc1hvNTdqMW9UOVB4NzU3NTlRbFl1RXhUamRYdnJpZ1p2SVd6ZVU5Vlc1Rk5iaFhGSDR3SjlRbTBTSTNsQ1V5ZUdhZ05SZTR5MkhGWmlETkJpS0wwWFU3MzZYNENWNjZUWk8yNFFBWGt4WDFTQkJaeHZTQmxJWENYVndidVE4?oc=5",
    "published_utc": "2026-12-16T01:30:07+00:00",
@@ -51922,59 +51973,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ba8efc830b81e1df"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "Important signal! 500 billion + 800 billion, the central bank takes action today",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWpad1pRZzNRQ2J2ZmdXalJVZU1BZFdCSkFnYVQ4MmItUTUyVzhydk5BYzBXYThZZjlqZi12aVpMR2NLRWRRekpQOGhwSFFvN0NXeTF5Rk4zYVFfUk1Mc2RtS2Uyamt3UjF2aWFhdXFjeVhYT3NrcENPWnlRU3diNHp3b3NHeVFw?oc=5",
-   "published_utc": "2026-11-25T01:49:10+00:00",
-   "title_original": "重要信号！5000亿+8000亿，央行今日出手",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4b2ab95c20ad6700"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "N.Korea expels Swiss diplomat over sanctions | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fNVh0MFlzblJRYUhER2RidVdfOXZ2Vm5oX19tNUh2X2ZxZ2k1RldyN3cxUVp0bzZyc29CTXlweEZBVU5VV2VkaFlOX3FPd2M0dzZaanZMSk5tZlBXU2dJOWF4OA?oc=5",
-   "published_utc": "2026-11-25T01:41:13+00:00",
-   "title_original": "N.Korea expels Swiss diplomat over sanctions | NHK WORLD-JAPAN News",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2da7060c393e894a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "第一财经",
-   "title_en": "The central bank launched a 617 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rMG5ta3VReUtCZFlOYy1PTVlHcms5TWhNSG1zb1pIZFpJc0hlS195MDE3TXRiS0NTUkxmRjNsWFlZUFRvaDVSMUx6b3dacC1wX0lsWQ?oc=5",
-   "published_utc": "2026-11-25T01:34:00+00:00",
-   "title_original": "央行今日开展6170亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e60d558eb74177f4"
   },
   {
    "source_id": "manual_ia",

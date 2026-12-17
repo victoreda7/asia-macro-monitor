@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T01:42:49.789557+00:00
+Última coleta: 2026-12-17T01:52:40.056905+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          984
-  🇨🇳 China          919
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  793
+  🇨🇳 China          917
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
-  - [china] CHINA PBOC CONDUCTS CNY262.5 BLN VIA O/N REVERSE REPO THURS
-  - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
+  - [korea] Protest against reported BOK relocation
+  - [china] CHINA PBOC CONDUCTS CNY262.5 BLN VIA O/N REVERSE REPO THURS
+  - [korea] Samsung Electronics Expands U.S. Investment in Texas to 181 Trillion Won, Adds Three More Plants
+  - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7087 THURS VS 6.7061
   - [japan] Announcement of 2-year JGBs to Be Issued in January 2027
   - [japan] Japan MOF To Auction Y2.8T Of 2-Year Govt Bonds Dec 24
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] MPR preview: Bank of Japan’s December meeting
   - [japan] JPMorgan, BofA To Finance $21Bn Japan-Backed Chip Fabs In New York, Nikkei Reports
   - [japan] JPMorgan e Bank of America ajudarão a financiar fábricas de chips em Nova York, informa Nikkei
-  - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion
-  - [korea] Samsung Raises U.S. Semiconductor Investment Plans to $133B
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T01:42:50+00:00",
+      "published_utc": "2026-12-17T01:52:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
