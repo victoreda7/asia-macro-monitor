@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T04:22:43.015163+00:00",
- "collected_at_utc": "2026-12-17T04:22:43.015163+00:00",
+ "generated_at_utc": "2026-12-17T04:32:44.110691+00:00",
+ "collected_at_utc": "2026-12-17T04:32:44.110691+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 992,
-  "china": 910,
-  "taiwan": 307,
+  "china": 909,
+  "taiwan": 308,
   "korea": 791
  },
- "elapsed_s": 27.4,
+ "elapsed_s": 27.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 215,
+   "count": 214,
    "error": "",
    "newest": "2026-12-17T03:51:22+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T04:01:16+00:00"
+   "newest": "2026-12-17T04:18:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T13:10:12+09:00"
+   "newest": "2026-12-17T13:10:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T12:04:27+09:00"
+   "newest": "2026-12-17T13:27:11+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T04:22:14+00:00"
+   "newest": "2026-12-17T04:31:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:46:07+00:00"
+   "newest": "2026-12-17T01:00:05+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "TSMC Shares Climb After $22.6 Billion Investment Plan in Texas",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216009994:0-tsmc-shares-climb-after-22-6-billion-investment-plan-in-texas/",
+   "published_utc": "2026-12-17T04:24:00+00:00",
+   "title_original": "TSMC Shares Climb After $22.6 Billion Investment Plan in Texas",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4a99ad48091c8040"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -4807,8 +4825,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4821,7 +4839,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -5834,8 +5852,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5848,7 +5866,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51965,24 +51983,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fd67706169b1e6cd"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "TradingView",
-   "title_en": "The People's Bank of China launched an MLF operation of 800 billion yuan, which reduced the maturity amount by 200 billion yuan, and the unmatured balance dropped to 7.2 trillion yuan.",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3bXVmbU4tdXZlVlNwV1g1bW5pM010VTlpMlpiUG1OU040WXAxQXpWZGxQZzN5ejM4LW9vNzVKckd0TUNodVdPZXFlMnhKdzFDd3VIcHhiTV9MQVRQbWJ3VXJIT2VVRUNaX2stUHZLRmk5bkhJanVjYg?oc=5",
-   "published_utc": "2026-11-25T06:14:00+00:00",
-   "title_original": "中国央行开展8,000亿MLF操作较到期量减2,000亿，未到期余额降至72,000亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a6c8fe6f92f97656"
   },
   {
    "source_id": "manual_ia",

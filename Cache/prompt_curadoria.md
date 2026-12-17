@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T04:22:43.015163+00:00
+Última coleta: 2026-12-17T04:32:44.110691+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          992
-  🇨🇳 China          910
-  🇹🇼 Taiwan         307
+  🇨🇳 China          909
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Shares Climb After $22.6 Billion Investment Plan in Texas
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
   - [korea] Samsung to increase AI chips investment in Texas to $133 billion
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation with an operating intere
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market on De
   - [korea] S. Korean economy growing at solid pace, while consumption slows: finance ministry
-  - [korea] Samsung Electronics plans nearly $96b in additional US chip investment in Texas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T04:22:43+00:00",
+      "published_utc": "2026-12-17T04:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
