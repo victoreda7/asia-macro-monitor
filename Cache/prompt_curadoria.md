@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T01:22:47.135890+00:00
+Última coleta: 2026-12-17T01:32:44.875517+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          984
+  🇯🇵 Japão          985
   🇨🇳 China          917
   🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  795
+  🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Announcement of 2-year JGBs to Be Issued in January 2027
   - [korea] S. Korean economy growing at solid pace, while consumption slows: finance ministry
   - [korea] Samsung Electronics plans nearly $96b in additional US chip investment in Texas
   - [japan] Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC raises 2nm SRAM cell current by 7% as A14 advances
   - [japan] JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York
   - [china] Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips
-  - [china] AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T01:22:47+00:00",
+      "published_utc": "2026-12-17T01:32:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
