@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T08:52:40.245142+00:00
+Última coleta: 2026-12-17T09:02:40.510690+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1004
-  🇨🇳 China          894
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  798
+  🇯🇵 Japão          1005
+  🇨🇳 China          891
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  799
 
 ## O que já está no feed (não repita)
 
+  - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
+  - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
+  - [taiwan] Taiwan central bank raises rates to 2.125% for first time since 2024
+  - [korea] BOK union threatens general strike over proposed relocation to Sejong; incumbent, ex-BOK chiefs cry foul
+  - [taiwan] Taiwan hikes benchmark interest rate, as expected
   - [taiwan] Yongqing Housing Survey: Some banks are planning to raise interest rates after the central bank meeting. House
   - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement in the final stage as we wait for the Bank
   - [china] China tech shares inch higher on chip hopes; broader market flat
@@ -34,6 +39,7 @@ Total: 3000 manchetes
   - [china] Beijing confirms further extension of US-China trade truce
   - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
+  - [japan] Bank of Japan December Tankan Business conditions DI worsens in Kagawa, improves in Shikoku (KSB Seto Inland S
   - [japan] Bank of Japan raises policy rate to 1.5%, suppressing prices, highest level in 31 years (Kyodo News)
   - [korea] “More serious than interest rate intervention”… Controversy over the independence of the Bank of Korea sparked
   - [japan] Agreed on financial burden of support based on income: “2/3 national and 1/3 local”
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [korea] Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance
   - [japan] Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen
   - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement ahead of Bank of Japan results announcemen
-  - [japan] BOJ Unlikely to Sound Overly Dovish or Hawkish Friday — Market Talk
-  - [japan] BOJ Commitment to 2% Rate Could Curb Yen Weakness — Market Talk
-  - [japan] Auction Result of 20-Year JGBs on December 17, 2026 (For JGB Market Special Participants)
-  - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
-  - [korea] The South Korean government plans to move the central bank to a local location. Bank of Korea, labor and manag
-  - [japan] BOJ Could Raise Rates Faster Than Market Pricing Suggests — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T08:52:40+00:00",
+      "published_utc": "2026-12-17T09:02:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
