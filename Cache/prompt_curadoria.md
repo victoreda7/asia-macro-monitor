@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T12:42:42.146889+00:00
+Última coleta: 2026-12-17T12:52:54.623402+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1005
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Rate Hike Could Be One and Done — Market Talk
   - [china] China tech stocks rise slightly on chip expectations
   - [china] Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts
-  - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T12:42:42+00:00",
+      "published_utc": "2026-12-17T12:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
