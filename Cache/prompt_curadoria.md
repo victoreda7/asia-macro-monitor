@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T09:22:41.431490+00:00
+Última coleta: 2026-12-17T09:37:11.463849+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1005
-  🇨🇳 China          892
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  795
+  🇯🇵 Japão          1004
+  🇨🇳 China          891
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million
+  - [taiwan] Taiwan Rate Hike Could Be One and Done — Market Talk
   - [china] China tech stocks rise slightly on chip expectations
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
   - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
@@ -40,7 +42,7 @@ Total: 3000 manchetes
   - [taiwan] U.S. lifts import restrictions on Taiwan-made Giant bicycles
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
-  - [china] Beijing confirms further extension of US-China trade truce
+  - [china] Beijing says US, China will continue to implement trade truce
   - [china] Developing | Beijing confirms further extension of US-China trade truce
   - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Why is TSMC stock surging today?
   - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
   - [japan] Government presents 14 areas of special account budget proposal, investment quota recommended by Prime Ministe
-  - [japan] Bank of Japan to raise interest rates to 1.5% for the first time in 37 years (Jiji Press)
-  - [taiwan] Government Yuan: Taiwan and the United States maintain close communication on export controls and continue to 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T09:22:41+00:00",
+      "published_utc": "2026-12-17T09:37:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

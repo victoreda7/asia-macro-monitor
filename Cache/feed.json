@@ -1,18 +1,210 @@
 {
- "generated_at_utc": "2026-12-17T09:22:41.431490+00:00",
- "collected_at_utc": "2026-12-17T09:22:41.431490+00:00",
+ "generated_at_utc": "2026-12-17T09:37:11.463849+00:00",
+ "collected_at_utc": "2026-12-17T09:37:11.463849+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 17,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1005,
-  "china": 892,
-  "taiwan": 308,
-  "korea": 795
+  "japan": 1004,
+  "china": 891,
+  "taiwan": 309,
+  "korea": 796
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 298.5,
  "sources": [
+  {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "name": "DIGITIMES",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "name": "Focus Taiwan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "name": "Investing Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "name": "NHK World EN",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "name": "PBoC 中文",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "name": "Reuters China",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "name": "Reuters Japan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_reuters",
+   "name": "Reuters Taiwan",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "name": "SCMP Economy",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "name": "Yonhap",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -22,44 +214,12 @@
    "newest": "2026-12-17T16:00:00+09:00"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:15:00+00:00"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T04:03:00+00:00"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "name": "DIGITIMES",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:31:48+00:00"
-  },
-  {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
    "count": 215,
    "error": "",
    "newest": "2026-12-17T08:09:28+00:00"
-  },
-  {
-   "source_id": "gn_tw_focus",
-   "name": "Focus Taiwan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T08:31:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +235,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T09:12:27+00:00"
+   "newest": "2026-12-17T09:33:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -94,28 +254,12 @@
    "newest": "2026-12-17T09:12:10+00:00"
   },
   {
-   "source_id": "gn_jp_investing",
-   "name": "Investing Japan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:41:15+00:00"
-  },
-  {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": true,
    "count": 20,
    "error": "",
    "newest": ""
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T08:54:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -126,14 +270,6 @@
    "newest": "2026-12-17T11:00:00+09:00"
   },
   {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T02:20:00+00:00"
-  },
-  {
    "source_id": "korea_herald_biz",
    "name": "Korea Herald Business",
    "ok": true,
@@ -142,36 +278,12 @@
    "newest": "2026-12-17T08:50:05+00:00"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-16T12:28:38+00:00"
-  },
-  {
    "source_id": "mof_jp",
    "name": "MOF Japan",
    "ok": true,
    "count": 60,
    "error": "",
    "newest": "2026-12-17T15:15:00+09:00"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 29,
-   "error": "",
-   "newest": "2026-12-16T09:49:53+00:00"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "name": "NHK World EN",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T02:51:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +299,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T18:15:22+09:00"
+   "newest": "2026-12-17T18:31:01+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -198,46 +310,6 @@
    "newest": ""
   },
   {
-   "source_id": "gn_cn_pboc",
-   "name": "PBoC 中文",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T02:12:04+00:00"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "name": "Reuters China",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T08:28:40+00:00"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "name": "Reuters Japan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:07:57+00:00"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:38:24+00:00"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "name": "Reuters Taiwan",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:07:57+00:00"
-  },
-  {
    "source_id": "scmp_business",
    "name": "SCMP Business",
    "ok": true,
@@ -246,52 +318,12 @@
    "newest": "2026-12-17T07:37:42+00:00"
   },
   {
-   "source_id": "gn_cn_scmp",
-   "name": "SCMP Economy",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:28:44+00:00"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T03:56:20+00:00"
-  },
-  {
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T09:22:05+00:00"
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T04:23:24+00:00"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-16T10:31:00+00:00"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T08:30:18+00:00"
+   "newest": "2026-12-17T09:34:53+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -302,48 +334,75 @@
    "newest": "2026-12-17T08:29:04+00:00"
   },
   {
-   "source_id": "gn_kr_yonhap",
-   "name": "Yonhap",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T01:46:07+00:00"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T09:10:00+00:00"
-  },
-  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
    "count": 20,
    "error": "",
    "newest": "2026-12-17T17:00:00+09:00"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T07:59:43+00:00"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 30,
-   "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "gn_asia_bloomberg": 1,
+  "gn_cn_caixin": 1,
+  "gn_tw_digitimes": 1,
+  "gn_tw_focus": 1,
+  "gn_jp_investing": 1,
+  "gn_kr_ked": 1,
+  "gn_kr_herald": 1,
+  "gn_jp_kyodo": 1,
+  "gn_cn_nbs": 1,
+  "gn_jp_nhkworld": 1,
+  "gn_cn_pboc": 1,
+  "gn_cn_reuters": 1,
+  "gn_jp_reuters": 1,
+  "gn_kr_reuters": 1,
+  "gn_tw_reuters": 1,
+  "gn_cn_scmp": 1,
+  "gn_tw_taipeitimes": 1,
+  "gn_tw_udn": 1,
+  "gn_cn_xinhua": 1,
+  "gn_jp_yahoo": 1,
+  "gn_kr_yonhap": 1,
+  "gn_tw_cna": 1,
+  "gn_kr_mk": 1,
+  "gn_kr_bok": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0O0:0-sk-innovation-to-sell-50-stake-in-refining-subsidiary-to-vitol-for-680-million/",
+   "published_utc": "2026-12-17T09:29:54+00:00",
+   "title_original": "SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "837d4a7fa2e9d62b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Taiwan Rate Hike Could Be One and Done — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217001683:0-taiwan-rate-hike-could-be-one-and-done-market-talk/",
+   "published_utc": "2026-12-17T09:25:00+00:00",
+   "title_original": "Taiwan Rate Hike Could Be One and Done — Market Talk",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "658444b13eaeede0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -746,10 +805,10 @@
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
-   "title_en": "Beijing confirms further extension of US-China trade truce",
+   "title_en": "Beijing says US, China will continue to implement trade truce",
    "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
    "published_utc": "2026-12-17T07:28:44+00:00",
-   "title_original": "Beijing confirms further extension of US-China trade truce",
+   "title_original": "Beijing says US, China will continue to implement trade truce",
    "region": "china",
    "topics": [
     "trade"
@@ -758,7 +817,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "0ad5d22ab1444742"
+   "id": "e35ce39c0277524d"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -1527,24 +1586,6 @@
    "id": "c4d68d3704792bae"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's yuan heads for 11th straight day of losses despite PBOC signal",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S021:0-china-s-yuan-heads-for-11th-straight-day-of-losses-despite-pboc-signal/",
-   "published_utc": "2026-12-17T03:45:53+00:00",
-   "title_original": "China's yuan heads for 11th straight day of losses despite PBOC signal",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9c8e8bf39f91e748"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Consumption tax reduction on food items will affect restaurants",
@@ -1561,24 +1602,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cd62f1fd5f320aa0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E03C:0-japan-s-fy-2027-new-debt-issuance-seen-around-40-trillion-yen-bloomberg-reports/",
-   "published_utc": "2026-12-17T03:41:04+00:00",
-   "title_original": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eb5dc0a5f64bc418"
   },
   {
    "source_id": "investing_live",
