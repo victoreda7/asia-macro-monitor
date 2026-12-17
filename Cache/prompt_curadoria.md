@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T06:32:40.394294+00:00
+Última coleta: 2026-12-17T06:42:45.983042+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          997
   🇨🇳 China          908
-  🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  792
+  🇹🇼 Taiwan         302
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [china] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
+  - [korea] Bank of Korea staff protest possible relocation, union threatens walkout
+  - [korea] Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance
   - [japan] Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen
   - [japan] BOJ Unlikely to Sound Overly Dovish or Hawkish Friday — Market Talk
   - [japan] BOJ Commitment to 2% Rate Could Curb Yen Weakness — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Kochi Branch economic survey improves for 2 consecutive quarters [Kochi] (RKC Kochi Broadcasting
   - [japan] BOJ starting meeting to decide policy rate
   - [japan] Bank of Japan is expected to decide to raise interest rates three times a year for the first time in 37 years.
-  - [taiwan] Real Estate Agent: Some banks are planning to raise mortgage interest rates after the central bank's Board of 
-  - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
-  - [japan] Stock price rose by more than 1,500 yen at one point, buying orders centered on semiconductor-related stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T06:32:40+00:00",
+      "published_utc": "2026-12-17T06:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
