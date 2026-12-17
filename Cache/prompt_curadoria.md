@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T03:12:41.719955+00:00
+Última coleta: 2026-12-17T03:22:45.603200+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          987
@@ -41,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Japan MOF To Auction Y2.8T Of 2-Year Govt Bonds Dec 24
   - [china] China sets yuan midpoint firmer than expected for first time since March
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation with an operating intere
+  - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market on De
   - [korea] S. Korean economy growing at solid pace, while consumption slows: finance ministry
   - [korea] Samsung Electronics plans nearly $96b in additional US chip investment in Texas
   - [japan] Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [japan] Neither fiscal collapse nor national debt collapse...The "real risks" that await Prime Minister Takaichi's "re
-  - [japan] Well, the Financial Services Agency will also see it as a problem... If the interest rate is 4%, the interest 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T03:12:42+00:00",
+      "published_utc": "2026-12-17T03:22:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
