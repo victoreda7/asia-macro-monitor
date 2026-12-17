@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T07:02:40.782950+00:00
+Última coleta: 2026-12-17T07:12:44.200715+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1002
-  🇨🇳 China          904
-  🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  792
+  🇯🇵 Japão          1001
+  🇨🇳 China          903
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] Agreed on financial burden of support based on income: “2/3 national and 1/3 local”
   - [japan] Developments in Real Exports and Real Imports
   - [japan] Stronger Japan Inflation Likely to Cement BOJ Rate-Hike View — Market Talk
   - [japan] Rising Inflation Pressures in Japan Point to Rate Hike — Market Talk
+  - [taiwan] Why is TSMC stock surging today?
+  - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
   - [japan] Bank of Japan to raise interest rates to 1.5% for the first time in 37 years (Jiji Press)
   - [taiwan] Government Yuan: Taiwan and the United States maintain close communication on export controls and continue to 
   - [china] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
@@ -49,14 +52,11 @@ Total: 3000 manchetes
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
   - [china] PBOC Fixes Yuan Stronger Than Estimates, First Time Since March
   - [korea] Samsung to increase AI chips investment in Texas to $133 billion
-  - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
   - [japan] Japan interest rates could climb above 2% next year, economists say
   - [china] China's yuan heads for 11th straight day of losses despite PBOC signal
   - [japan] Consumption tax reduction on food items will affect restaurants
   - [japan] Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports
   - [korea] Why is Samsung Electronics stock rallying today?
-  - [japan] Auction Result of 20-Year JGBs on December 17, 2026
-  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement as we wait and see before the Bank of Japa
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T07:02:41+00:00",
+      "published_utc": "2026-12-17T07:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

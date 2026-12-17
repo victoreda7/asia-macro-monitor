@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T07:02:40.782950+00:00",
- "collected_at_utc": "2026-12-17T07:02:40.782950+00:00",
+ "generated_at_utc": "2026-12-17T07:12:44.200715+00:00",
+ "collected_at_utc": "2026-12-17T07:12:44.200715+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1002,
-  "china": 904,
-  "taiwan": 302,
-  "korea": 792
+  "japan": 1001,
+  "china": 903,
+  "taiwan": 303,
+  "korea": 793
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T06:55:01+00:00"
+   "newest": "2026-12-17T07:01:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T06:00:45+00:00"
+   "newest": "2026-12-17T06:48:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T06:51:01+00:00"
+   "newest": "2026-12-17T07:02:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T15:51:41+09:00"
+   "newest": "2026-12-17T16:10:01+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T03:56:20+00:00"
+   "newest": "2026-12-17T05:05:44+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T07:02:00+00:00"
+   "newest": "2026-12-17T07:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:23:38+00:00"
+   "newest": "2026-12-17T04:23:24+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T09:01:36+00:00"
+   "newest": "2026-12-17T05:10:29+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Agreed on financial burden of support based on income: “2/3 national and 1/3 local”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93089",
+   "published_utc": "2026-12-17T07:10:01+00:00",
+   "title_original": "所得に応じた支援金の財政負担“国3分の2 地方3分の1”で合意",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5d7dc6dcbf2ca13"
+  },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
@@ -396,6 +413,40 @@
    "live_wire": true,
    "manual": false,
    "id": "31d4f7682adfa04e"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is TSMC stock surging today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-tsmc-stock-surging-today-93CH-5091746",
+   "published_utc": "2026-12-17T06:50:06+00:00",
+   "title_original": "Why is TSMC stock surging today?",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e445e4ca05c340d3"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
+   "url": "https://www.investing.com/news/economy-news/explainerjapans-yen-intervention-dilemma-when-to-act-and-will-it-work-5091557",
+   "published_utc": "2026-12-17T06:48:25+00:00",
+   "title_original": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ea2348a9aeaf6d49"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -903,23 +954,6 @@
    "id": "10ae27c80cb0e11a"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
-   "url": "https://www.investing.com/news/economy-news/explainerjapans-yen-intervention-dilemma-when-to-act-and-will-it-work-5091557",
-   "published_utc": "2026-12-17T03:54:19+00:00",
-   "title_original": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea2348a9aeaf6d49"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Japan interest rates could climb above 2% next year, economists say",
@@ -1257,7 +1291,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVlkR0x2aUpfOXJBS1Z5OTJhVHlKMklhclE1WWpoRUMyNzIzSUtiMzc1ajRZVnl0THUybm5aV0tjY3ZwejE5V1BLM0tZanVnUnU3T1JCbW5iSGZxaGNKcGo1RUZKYlBZNmQ3UEQ3Z1lTM2YzcnpZeXEzTzJ2aVp1d29zX3ZhaFpYaEpJc0ZB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vbkt2YUNJSnM4aC1ZU0JlQkZuX21iU2hINWw0YUphb1JZRGZNZjVXU19UcVV3eXdhdVRnWnhvaktHSU5QdklWc19OZ0RIMVU0Z1l1eXFNRzJXTnBINlhuWHJIc0pvUm5CWGJMbnUzWEwtejBKQ3ZqLWNhdmZRTXM?oc=5",
    "published_utc": "2026-12-17T02:24:16+00:00",
    "title_original": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合（テレビ朝日系（ANN））",
    "region": "japan",
@@ -1269,7 +1303,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "005cba1fd0259184"
+   "id": "086c9214021851ba"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1546,6 +1580,23 @@
    "live_wire": false,
    "manual": false,
    "id": "40f2d6a3422c8209"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "조세금융신문",
+   "title_en": "Bank of Korea in turbulent times... Labor and management speak with one voice against local relocation",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzd2xfZXJBMDdOOXBvUHdiRFdDenFjbVNqWDJBeGVmRUxNQ1psTmZkVjMtV1ZiRGRBN0ZuTXN3dlo1QnJxRHdqMGlTdmQ4RklwSk4tbEV4QUxNVXY2TVB2aGpNMA?oc=5",
+   "published_utc": "2026-12-17T01:11:33+00:00",
+   "title_original": "격랑의 한국은행…지방 이전에 맞서 노사 한목소리",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "efcecac98a966612"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5350,8 +5401,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -5364,7 +5415,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -6394,8 +6445,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -6408,7 +6459,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -6776,7 +6827,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rTjhZM2dYZ0xPVDhQLVNfbTR0d1pZQVoxVHdfZU54c1ZqTEE2YkUzcnZOTTIxdmlBLTFqNXhWaHhXbkM3d3lUWDZwWjJMeW1fSjRSUlJNRWF1aGFmY3RDVlUxbWFGbkVHTkN1dzRwUGNRelE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
    "region": "china",
@@ -6787,7 +6838,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "88b4bd14fe0e7106"
+   "id": "953e92676e46077c"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51942,57 +51993,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ed816061c2db96aa"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "腾讯新闻",
-   "title_en": "MLF's continuous net withdrawals, what kind of signal does the 7-day reverse repo release at the end of the month?",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yNW1lOWROSlFEYlhER1NqcHlBWEwzdUViMzhpdXJvZ004d1M0cnhNZVNsT2R3ZURTNnN0aGxSOW44RFJ6MUU2VnNUbUJvTF9aYkFmem5B?oc=5",
-   "published_utc": "2026-11-25T10:13:45+00:00",
-   "title_original": "MLF连续净回笼，7天逆回购月末补位释放何种信号",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5a55f35bc3c8295"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "[There are also benefits that NISA does not have! iDeCo Complete Guide] Who will benefit from the revision? / Tax deduction simulation when premiums are increased / Optimal solution for “difference” exit strategy depending on how to receive / [Eiji Wentz's Money Farm] | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965913?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-25T10:00:00+00:00",
-   "title_original": "【NISAにないメリットも！iDeCo徹底攻略】改正で“恩恵”を受けるのはどんな人？／掛金を増額した場合の税控除シミュレーション／受け取り方で“差”出口戦略の最適解／【ウエンツ瑛士のマネーファーム】 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "18e891fe4f106b73"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Advance utilization of the former Bank of Japan Kanazawa branch site \"Machinowa Korinbo\" will begin use from May 22 next year (TV Kanazawa)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WGF0Zll1MDA2ZjFpb0NQSGpRaklRRDdaajJkbVVPRjRHMUtGSVFRanZZZkpZZ0ZEc3o1bWd0bURvRkJ0OWtYNHNtSE9HR2xXSXA0S2hienFNSHZLODhNSEktT0lrak10Sl94bWExU0JMY0FoQTl6MDBnWnVjQ0k?oc=5",
-   "published_utc": "2026-11-25T09:49:00+00:00",
-   "title_original": "先行利活用の日銀金沢支店跡地｢まちのわ香林坊｣ 来年5月22日から利用開始に（テレビ金沢）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6768472ab7197114"
   },
   {
    "source_id": "manual_ia",
