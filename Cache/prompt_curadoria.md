@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T03:32:42.412971+00:00
+Última coleta: 2026-12-17T03:42:40.871865+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          988
+  🇯🇵 Japão          989
   🇨🇳 China          910
-  🇹🇼 Taiwan         308
+  🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Auction Result of 20-Year JGBs on December 17, 2026
   - [japan] Bank of Japan monetary policy meeting likely to raise interest rates to around 1.5% (TV Asahi (ANN))
   - [china] Zoom CEO Eric Yuan sells nearly $2 million in company stock
   - [korea] Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
   - [china] China Leans on Novel Chip Designs to Outsmart US Tech Curbs
-  - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T03:32:42+00:00",
+      "published_utc": "2026-12-17T03:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
