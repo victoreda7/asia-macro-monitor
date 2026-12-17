@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T08:12:42.569959+00:00
+Última coleta: 2026-12-17T08:22:45.447767+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1000
-  🇨🇳 China          901
+  🇯🇵 Japão          1002
+  🇨🇳 China          899
   🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  796
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
   - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
+  - [japan] [October retail prices] The cost of a single car wash in Tokyo's wards is 1,651 yen, the highest among the 47 
   - [china] Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
@@ -34,6 +35,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan's additional interest rate hike, long-term interest rates may rise again - Chairman of the Japan
   - [taiwan] Why is TSMC stock surging today?
   - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
+  - [japan] Government presents 14 areas of special account budget proposal, investment quota recommended by Prime Ministe
   - [japan] Bank of Japan to raise interest rates to 1.5% for the first time in 37 years (Jiji Press)
   - [taiwan] Government Yuan: Taiwan and the United States maintain close communication on export controls and continue to 
   - [china] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The economy and prices are havin
   - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The timing and prices are influe
   - [china] China tech shares inch higher on chip hopes; broader market flat
-  - [japan] Japan's crude import price hits yen record at $125.73 a barrel
-  - [taiwan] TSMC plans US$22.6 billion 2nm chip fab in Texas
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T08:12:43+00:00",
+      "published_utc": "2026-12-17T08:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
