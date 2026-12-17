@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T21:22:51.207554+00:00
+Última coleta: 2026-12-17T21:33:20.969824+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1003
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
   - [japan] <Ambidextrous job-type employment> Breaking through the limits of the job-type that ``assigns people to jobs''
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
   - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
-  - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T21:22:51+00:00",
+      "published_utc": "2026-12-17T21:33:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
