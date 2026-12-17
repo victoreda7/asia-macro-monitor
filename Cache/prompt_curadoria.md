@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T23:22:42.728980+00:00
+Última coleta: 2026-12-17T23:32:46.104869+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1003
+  🇯🇵 Japão          1004
   🇨🇳 China          906
-  🇹🇼 Taiwan         314
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  777
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Nov core CPI rises 2.6% yr/yr
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] Japan Interest Rate Decision On Tap For Friday
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing
   - [china] US Senate Commission threatens to force Nvidia board to testify on chip exports to China
   - [china] China announces policy to extend US-China trade war ``truce''
-  - [japan] Japan finance minister says FX commitments with US unchanged
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T23:22:43+00:00",
+      "published_utc": "2026-12-17T23:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
