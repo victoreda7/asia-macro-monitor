@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T14:33:01.847629+00:00",
- "collected_at_utc": "2026-12-17T14:33:01.847629+00:00",
+ "generated_at_utc": "2026-12-17T14:42:58.154196+00:00",
+ "collected_at_utc": "2026-12-17T14:42:58.154196+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 996,
-  "china": 892,
+  "japan": 995,
+  "china": 893,
   "taiwan": 320,
   "korea": 792
  },
- "elapsed_s": 47.8,
+ "elapsed_s": 27.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T14:27:09+00:00"
+   "newest": "2026-12-17T14:41:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T23:22:06+09:00"
+   "newest": "2026-12-17T23:39:41+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T14:32:10+00:00"
+   "newest": "2026-12-17T14:41:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T06:34:45+00:00"
+   "newest": "2026-12-17T13:36:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T13:37:14+00:00"
+   "newest": "2026-12-17T11:27:29+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
+   "newest": "2026-12-17T07:10:57+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "European Central Bank decides to raise interest rate by 0.25% since September this year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
+   "published_utc": "2026-12-17T14:39:41+00:00",
+   "title_original": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2bc54b0a664fb593"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -486,6 +503,23 @@
    "id": "56923677713331af"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "新华网",
+   "title_en": "China's State Council food safety office places Harbin tainted pork case under special supervision",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXFnVDNRRmpuS3daYmtlem5Od3BjejZCbWFUMlQtTmtPbmV2dHhlS2RoRkJCYzQ0dUdRQ2pQRVZXbTJWYnQtd0pPcVdMLXlxZHJTdkgzbnBaRktQMDAyX3RvY2JoVHB6OEthdjA4cmJSQXFJVjVkNVNKRkdVb2lPQQ?oc=5",
+   "published_utc": "2026-12-17T13:36:00+00:00",
+   "title_original": "China's State Council food safety office places Harbin tainted pork case under special supervision",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1929e43f10d2c81f"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information",
@@ -501,23 +535,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b26d382ab26245a9"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "European Central Bank decides to raise interest rate by 0.25% since September this year",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
-   "published_utc": "2026-12-17T13:32:25+00:00",
-   "title_original": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2bc54b0a664fb593"
   },
   {
    "source_id": "scmp_business",
@@ -1106,8 +1123,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -1121,7 +1138,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -1467,6 +1484,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9aa1de2dbc1c58d5"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "BOK Relocation to the Provinces Was Unknown Even to Its Governor ... Fallout From Opaque Talks Is Plain to See [Editorial]",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVRW9zNl9fSlFTR2VmUHVWczYyMEZCOUFJY0k0QlQxYlNCd1hxczZCbzJ6T0NZYW5IaUdNQkVyT2Q3RHRpRFFjRjhQLVlrUHFReGNzeQ?oc=5",
+   "published_utc": "2026-12-17T08:27:22+00:00",
+   "title_original": "BOK Relocation to the Provinces Was Unknown Even to Its Governor ... Fallout From Opaque Talks Is Plain to See [Editorial]",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1fb1276fe5ba668"
   },
   {
    "source_id": "tradingview_live",
@@ -6490,8 +6524,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6504,7 +6538,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -51970,40 +52004,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5ccaa010e2164b98"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan Producer Price Index (PPI) YoY",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOWUJVdWRPNVo1bVR5cWxEWUdFVWVWWnE1a1ZYbDVXdmVfakFzTlc5TVdXa2M0YU93QWZ5TWxlc2N2TmdfX3lOTVRqeU45bHBSeDhmMlhiQXdDZVJsbEdOTUxHOUlUQ004ZUVaS1B4Vmh3cEhKejkyWmM2dlJuZk8tY3NQNDkzSG9lLVRsR2FxU3FMQUxnb055MjlFOURzNzNXenhKd2JqVkdJZEU0QVM0eXRWM3JQTmJzbVBGN2xZN2NMdUZIUENNb19uZTBnWHdjZVhPQTR0WmlYYXdDZEp4TzZqZTliajdmY2tPczVqa0hDWGVGdEJMYUotNjNvTEVfNEtsZ0JTc2duclVOR0kzVjNQM29Db2tRbnJCVEc4b2NZTDkxU2JEdElSS3NWVTRIMHlWMTdYUENYdEQzOEc3cWgwZFBvWW5q?oc=5",
-   "published_utc": "2026-11-25T21:23:57+00:00",
-   "title_original": "Japan Producer Price Index (PPI) YoY",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0fb8d396f0a5b63"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KBS 뉴스",
-   "title_en": "The Bank of Korea decides the base interest rate today... “Possibility of increase”",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MRjF5eGJ3UDRVQjV3YUlvY2JiVVV1STFrY2dtS1pQMnM1Y3Iyc0gtd0JVbE5xazZELU1YV2dqM0p3SDhRcGl5T3lEUnFOWll5bkw5VjJfMFBnWUxvczJ5NWhtUEJIUQ?oc=5",
-   "published_utc": "2026-11-25T21:08:00+00:00",
-   "title_original": "한은, 오늘 기준금리 결정…“인상 가능성”",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c8cc0b973b6d1c2c"
   },
   {
    "source_id": "manual_ia",

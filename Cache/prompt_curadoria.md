@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T14:33:01.847629+00:00
+Última coleta: 2026-12-17T14:42:58.154196+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          996
-  🇨🇳 China          892
+  🇯🇵 Japão          995
+  🇨🇳 China          893
   🇹🇼 Taiwan         320
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: H200 NVIDIA CHIP SALES LICENSES WERE SHARED WITH MAJOR US AGENCIES; 
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
@@ -25,8 +26,8 @@ Total: 3000 manchetes
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
   - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
   - [china] NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals
+  - [china] China's State Council food safety office places Harbin tainted pork case under special supervision
   - [china] China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information
-  - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
   - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
   - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung to Pour 180 Trillion Won Into U.S. Ahead of South Korea–U.S. Summit, Add Three More Foundries
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
   - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
-  - [china] China signals extension of US trade war truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T14:33:02+00:00",
+      "published_utc": "2026-12-17T14:42:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
