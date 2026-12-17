@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T09:02:40.510690+00:00
+Última coleta: 2026-12-17T09:12:50.326360+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1005
+  🇯🇵 Japão          1004
   🇨🇳 China          891
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  799
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  798
 
 ## O que já está no feed (não repita)
 
-  - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
+  - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
+  - [taiwan] The central bank raises interest rates by half and the discount rate reaches a new high in 18 years, and the h
+  - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
   - [taiwan] Taiwan central bank raises rates to 2.125% for first time since 2024
   - [korea] BOK union threatens general strike over proposed relocation to Sejong; incumbent, ex-BOK chiefs cry foul
   - [taiwan] Taiwan hikes benchmark interest rate, as expected
@@ -37,6 +39,7 @@ Total: 3000 manchetes
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
   - [china] Beijing confirms further extension of US-China trade truce
+  - [china] Developing | Beijing confirms further extension of US-China trade truce
   - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [japan] Bank of Japan December Tankan Business conditions DI worsens in Kagawa, improves in Shikoku (KSB Seto Inland S
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Government Yuan: Taiwan and the United States maintain close communication on export controls and continue to 
   - [china] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
   - [korea] Bank of Korea staff protest possible relocation, union threatens walkout
-  - [korea] Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance
-  - [japan] Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen
-  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement ahead of Bank of Japan results announcemen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T09:02:40+00:00",
+      "published_utc": "2026-12-17T09:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

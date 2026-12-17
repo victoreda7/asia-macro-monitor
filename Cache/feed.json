@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T09:02:40.510690+00:00",
- "collected_at_utc": "2026-12-17T09:02:40.510690+00:00",
+ "generated_at_utc": "2026-12-17T09:12:50.326360+00:00",
+ "collected_at_utc": "2026-12-17T09:12:50.326360+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1005,
+  "japan": 1004,
   "china": 891,
-  "taiwan": 305,
-  "korea": 799
+  "taiwan": 307,
+  "korea": 798
  },
- "elapsed_s": 28.1,
+ "elapsed_s": 27.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T08:56:37+00:00"
+   "newest": "2026-12-17T09:09:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-15T18:15:00+09:00"
+   "newest": "2026-12-17T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T17:18:00+09:00"
+   "newest": "2026-12-17T18:08:49+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T17:29:48+09:00"
+   "newest": "2026-12-17T18:09:45+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:32:28+00:00"
+   "newest": "2026-12-17T07:38:24+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:00:06+00:00"
+   "newest": "2026-12-17T07:28:44+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T09:01:00+00:00"
+   "newest": "2026-12-17T09:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:44:52+00:00"
+   "newest": "2026-12-17T09:01:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:22:52+00:00"
+   "newest": "2026-12-17T07:59:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,64 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:10:57+00:00"
+   "newest": "2026-12-17T08:46:28+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Taiwan's Central Bank Raises Rates for First Time in Over Two Years",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217001613:0-taiwan-s-central-bank-raises-rates-for-first-time-in-over-two-years/",
+   "published_utc": "2026-12-17T09:12:00+00:00",
+   "title_original": "Taiwan's Central Bank Raises Rates for First Time in Over Two Years",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e4b0164f0ecbc733"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Taiwan hikes benchmark interest rate to help curb inflation",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S09J:0-taiwan-hikes-benchmark-interest-rate-to-help-curb-inflation/",
+   "published_utc": "2026-12-17T09:10:03+00:00",
+   "title_original": "Taiwan hikes benchmark interest rate to help curb inflation",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6fbce9480ce2b333"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank raises interest rates by half and the discount rate reaches a new high in 18 years, and the housing market is loosened again | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTM3pTYUdxZ3o0dXQ3QTdLOGhmUFRxRE52SjF6M2NiN1N4aUtsM0doejRxWU1QMWZFNndqdXMxdW9aQzdxNlI4Y0dTakNrX00yOTVQX3VBNjFUZmpFd2c?oc=5",
+   "published_utc": "2026-12-17T09:01:00+00:00",
+   "title_original": "央行升息半碼、重貼現率寫18年新高房市管制再鬆綁| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2c0dedb3badab62e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CoinMarketCal",
@@ -360,23 +413,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9d65858f3644ac5d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Taiwan's Central Bank Raises Rates for First Time in Over Two Years",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217001433:0-taiwan-s-central-bank-raises-rates-for-first-time-in-over-two-years/",
-   "published_utc": "2026-12-17T08:57:00+00:00",
-   "title_original": "Taiwan's Central Bank Raises Rates for First Time in Over Two Years",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cabfc614303566ab"
   },
   {
    "source_id": "investing_live",
@@ -688,6 +724,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0ad5d22ab1444742"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Developing | Beijing confirms further extension of US-China trade truce",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGV1RG1WS3EzalZZMVZtTHFvaVZucXZ1eHNkdUZVUjJvb3pxUE84V1J1V1FuYTZXcDJMLUdlSW95LWpBRlhmZXBoSzFpaUtLV0dYN3dkQWxHTnhtUnF6ZnZzQUZvRTZTdGtjRzJ5UTYzWXNVRllMY3lNN3FScm5xam1iZDRTaDhXSmdHR3gxNUFFMFJIMnZDNE1RMjN0aUZHOWI5WG82MXdUNzZHLUZHQlVPcldqZ9IBtgFBVV95cUxPd0xkZVBNTS1MbkdCXzhfbVRTdmZVSW90VFBLejV5bHlWbk1oaGZiWmFNRTFNdmdNeVVQdEF4c3VpaHVfbTVFR2w2SzZKNVRDcklldFp1alI3TDNUQkxzSDZvN3hGbUJEa0JUNE4tcnpmNDlLUjRiNUVsWVViMzEyUnA1QkVpbTc0czlpa0gzeS0td0t1eFAyWjZCY1lQRGV3QlRpY2x6T3RCNkdDOVBlS216R2oxUQ?oc=5",
+   "published_utc": "2026-12-17T07:28:44+00:00",
+   "title_original": "Developing | Beijing confirms further extension of US-China trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d1dcf5f0052249a"
   },
   {
    "source_id": "tradingview_live",
@@ -1702,23 +1755,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7810c21a4bd43e95"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Rising Japanese yields spur comeback in retail yen investment products",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R051:0-rising-japanese-yields-spur-comeback-in-retail-yen-investment-products/",
-   "published_utc": "2026-12-17T02:27:30+00:00",
-   "title_original": "Rising Japanese yields spur comeback in retail yen investment products",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "bc63cfdc2a65e9ec"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5732,8 +5768,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -5746,7 +5782,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -6019,7 +6055,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "CEO스코어데일리",
    "title_en": "‘OK 4.3%’ Savings deposit interest rate on the rise… Banks also ‘fight back’ by launching 4.2% products",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Y0lVTVl4WTNoSUZGYlppd0xpekF1US1FM0F4ZHd1TDVPamxVb0VpSFBING9TZ2lZZFJjdEdVTWNXeVRNcFByajFpS01pWnZmTGVmZzRrMGpCazBBUnNCVEI2SUtFMm8y?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZDJ5bjh2aUxLZlNIRFJMTkxiTkw0VnpoLWl4ZFFKaWItT2RXblRmb1ZYZGN2VDdBVFVJZ3ozemdXa2pLWXJpZXVfbXJKWHVfdWNQMjRudVUzN3cyT3VCXy1LTDl1dGd0WW9n?oc=5",
    "published_utc": "2026-12-15T08:09:57+00:00",
    "title_original": "‘OK 4.3%’ 저축銀 예금금리 오름세…은행권도 4.2% 상품 출시 ‘맞불’",
    "region": "korea",
@@ -6030,7 +6066,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d401db08960844f"
+   "id": "44d803955502dd3a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6085,6 +6121,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6776,8 +6830,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -6790,7 +6844,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -9672,24 +9726,6 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-14T05:58:45+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51966,40 +52002,6 @@
    "live_wire": false,
    "manual": false,
    "id": "022bb9d387e99ff3"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Chinese AI firms face growing pressure from US chip rules - Information",
-   "url": "https://www.investing.com/news/pro/chinese-ai-firms-face-growing-pressure-from-us-chip-rules--information-432SI-5050908",
-   "published_utc": "2026-11-25T14:08:02+00:00",
-   "title_original": "Chinese AI firms face growing pressure from US chip rules - Information",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "221dcae24e36b166"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "BusinessWire",
-   "title_en": "Seoul Semiconductor Enables Beyond-OLED Picture Quality with LCD",
-   "url": "https://www.tradingview.com/news/business_wire:3e832cf3e7614:0-seoul-semiconductor-enables-beyond-oled-picture-quality-with-lcd/",
-   "published_utc": "2026-11-25T14:00:00+00:00",
-   "title_original": "Seoul Semiconductor Enables Beyond-OLED Picture Quality with LCD",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4a6d9df0f55edca4"
   },
   {
    "source_id": "manual_ia",
