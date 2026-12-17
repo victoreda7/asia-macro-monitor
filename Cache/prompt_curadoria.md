@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T23:42:48.095835+00:00
+Última coleta: 2026-12-17T23:52:47.833527+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1010
-  🇨🇳 China          902
-  🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  776
+  🇯🇵 Japão          1011
+  🇨🇳 China          901
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  775
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumer price index in November increased by 2.6% compared to the same month last year
+  - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] JAPAN NOV CPI SERVICES (EX-OWNERS’ EQUIVALENT RENT) +1.9% VS. +1.9% IN OCT; GOODS (EX-FRESH FOOD) +3.8% VS. +3
   - [japan] JAPAN NOV CPI: PROCESSED FOOD +2.1% (+0.52 POINT CONTRIBUTION) VS. +2.2% (+0.53 PT) IN OCT
   - [japan] JAPAN NOV CPI: ENERGY PRICES +7.7% Y/Y (+0.57 POINT CONTRIBUTION) VS. +2.2% (+0.16 PT) IN OCT
@@ -26,10 +28,11 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.2% Y/Y, 56TH STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.
   - [japan] JAPAN NOV TOTAL CPI +2.5% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
   - [japan] JAPAN NOV CORE CPI (EXCLUDING FRESH FOOD) +2.6% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
+  - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] Japan Nov core CPI rises 2.6% yr/yr
+  - [taiwan] Good Morning World》The central bank raised interest rates by half, ending the 10-year freeze on interest rates
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
-  - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] Japan Interest Rate Decision On Tap For Friday
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
@@ -38,7 +41,6 @@ Total: 3000 manchetes
   - [china] Micron highlights pressure on chip demand caused by export controls and weakness in China
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
   - [japan] Breaking through the limits of the job-type that ``assigns people to jobs'' by combining it with a ``growth-or
-  - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
   - [china] The yuan is chasing borrowers; the yen kept its investors
   - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: NOT IN A TRADE WAR WITH CHINA, WE'RE IN AN A.I. RACE; NEED CHINA'S C
   - [china] AMD Stocks Climb 6.79% as China Chip Export Hopes Fuel Chip Rally
   - [japan] Fitch affirms Japan at ’A’ as inflation supports debt decline By Investing.com
-  - [korea] SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply
-  - [china] U.S. Allowed Nvidia to Sell 127,000 Chips to China — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T23:42:48+00:00",
+      "published_utc": "2026-12-17T23:52:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
