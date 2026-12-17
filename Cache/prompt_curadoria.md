@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T10:12:42.660243+00:00
+Última coleta: 2026-12-17T10:22:42.957649+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1008
-  🇨🇳 China          890
-  🇹🇼 Taiwan         305
+  🇨🇳 China          891
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
+  - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
   - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
   - [china] China signals extension of US trade war truce
   - [korea] Samsung vai ampliar investimento em chips no Texas para US$133 bi e construir mais três fábricas
   - [japan] Global LNG market to tighten this winter, Japan gas industry head says
+  - [japan] Bank of Japan to raise interest rates three times a year for the first time in 37 years? How to protect househ
   - [japan] Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be deci
   - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
   - [japan] Citi sees USD/JPY falling to ¥145 by end of 2027
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Beijing says US, China to extend trade truce as chip, rare earth disputes linger
   - [china] Developing | Beijing confirms further extension of US-China trade truce
   - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
-  - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
-  - [japan] Bank of Japan December Tankan Business conditions DI worsens in Kagawa, improves in Shikoku (KSB Seto Inland S
-  - [japan] Bank of Japan raises policy rate to 1.5%, suppressing prices, highest level in 31 years (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T10:12:43+00:00",
+      "published_utc": "2026-12-17T10:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
