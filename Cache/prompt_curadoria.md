@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T18:22:42.647290+00:00
+Última coleta: 2026-12-17T18:32:45.918903+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
@@ -19,7 +19,7 @@ Total: 3000 manchetes
 
   - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
   - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
-  - [china] Nvidia shares soar as Lutnick defends controls on chip exports to China
+  - [china] Nvidia shares soar as Lutnick advocates for controls on chips for China
   - [japan] Japan's FY2027 budget to hit record high above 140 trillion yen: sources
   - [china] Senator Says Chip Smuggling Helped China Cut Into U.S. Lead on AI — WSJ
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: IF CHINA EVER ATTACKS TAIWAN 'WE ARE IN BIG TROUBLE' BECAUSE TAIWAN 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T18:22:42+00:00",
+      "published_utc": "2026-12-17T18:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
