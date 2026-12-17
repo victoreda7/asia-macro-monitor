@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T08:42:39.887610+00:00
+Última coleta: 2026-12-17T08:52:40.245142+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1004
-  🇨🇳 China          896
-  🇹🇼 Taiwan         302
+  🇨🇳 China          894
+  🇹🇼 Taiwan         304
   🇰🇷 Coreia do Sul  798
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Yongqing Housing Survey: Some banks are planning to raise interest rates after the central bank meeting. House
   - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement in the final stage as we wait for the Bank
   - [china] China tech shares inch higher on chip hopes; broader market flat
   - [japan] Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes 
@@ -27,6 +28,7 @@ Total: 3000 manchetes
   - [japan] [October retail prices] The cost of a single car wash in Tokyo's wards is 1,651 yen, the highest among the 47 
   - [china] Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue
   - [korea] Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale
+  - [taiwan] U.S. lifts import restrictions on Taiwan-made Giant bicycles
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
   - [china] Beijing confirms further extension of US-China trade truce
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
   - [korea] The South Korean government plans to move the central bank to a local location. Bank of Korea, labor and manag
   - [japan] BOJ Could Raise Rates Faster Than Market Pricing Suggests — Market Talk
-  - [korea] Samsung triples Texas chip investment to $133b in 2nm race with TSMC
-  - [japan] BOJ Board Votes in Focus for Clues on Government's Policy Stance — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T08:42:40+00:00",
+      "published_utc": "2026-12-17T08:52:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T08:42:39.887610+00:00",
- "collected_at_utc": "2026-12-17T08:42:39.887610+00:00",
+ "generated_at_utc": "2026-12-17T08:52:40.245142+00:00",
+ "collected_at_utc": "2026-12-17T08:52:40.245142+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1004,
-  "china": 896,
-  "taiwan": 302,
+  "china": 894,
+  "taiwan": 304,
   "korea": 798
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 28.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 54,
+   "count": 59,
    "error": "",
-   "newest": "2026-12-17T13:46:53+08:00"
+   "newest": "2026-12-17T16:34:06+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T08:35:02+00:00"
+   "newest": "2026-12-17T08:35:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T08:21:11+00:00"
+   "newest": "2026-12-17T08:50:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T08:41:35+00:00"
+   "newest": "2026-12-17T08:51:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:04:00+00:00"
+   "newest": "2026-12-17T08:44:52+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Yongqing Housing Survey: Some banks are planning to raise interest rates after the central bank meeting. House buyers pay attention to loan costs",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sdndNeGpYYm1ycXktWlFvTmhLV3NRZS1yY1ZSTnJ4QkJBaXpidk5RY3FKLTN0QnRBZnlQQTNha1AyYkRXV3ZVdWpuT2pPT2M1YVBWazh6eWVIUQ?oc=5",
+   "published_utc": "2026-12-17T08:44:52+00:00",
+   "title_original": "永慶房屋調查：部分銀行醞釀央行會後調升利率 購屋族留意貸款成本",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6cf6c5c29dc5ac67"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -517,6 +535,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9dd70d7446262ca2"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "U.S. lifts import restrictions on Taiwan-made Giant bicycles",
+   "url": "https://focustaiwan.tw/business/202612170009",
+   "published_utc": "2026-12-17T07:45:57+00:00",
+   "title_original": "U.S. lifts import restrictions on Taiwan-made Giant bicycles",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8ccb3982a19b0db8"
   },
   {
    "source_id": "tradingview_live",
@@ -5645,8 +5680,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -5659,7 +5694,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -6707,8 +6742,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -6721,7 +6756,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51964,40 +51999,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0ea5565065abd071"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "USTR says latest US tariffs mostly align with trade deals with China, others",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N45G05G:0-ustr-says-latest-us-tariffs-mostly-align-with-trade-deals-with-china-others/",
-   "published_utc": "2026-11-25T13:44:24+00:00",
-   "title_original": "USTR says latest US tariffs mostly align with trade deals with China, others",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "50487682a504ad15"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "USTR GREER Q&A/CNBC: PROPOSED SECTION 301 TARIFF RATE FOR CHINA SOMEWHAT ADDITIVE BUT PAIRED WITH PROPOSED EXEMPTION FOR ABOUT $30 BLN IN GOODS",
-   "url": "https://www.tradingview.com/news/macenews:f4f058ff9094b:0-ustr-greer-q-a-cnbc-proposed-section-301-tariff-rate-for-china-somewhat-additive-but-paired-with-proposed-exemption-for-about-30-bln-in-goods/",
-   "published_utc": "2026-11-25T13:42:00+00:00",
-   "title_original": "USTR GREER Q&A/CNBC: PROPOSED SECTION 301 TARIFF RATE FOR CHINA SOMEWHAT ADDITIVE BUT PAIRED WITH PROPOSED EXEMPTION FOR ABOUT $30 BLN IN GOODS",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "24f9598aad13c4c8"
   },
   {
    "source_id": "manual_ia",
