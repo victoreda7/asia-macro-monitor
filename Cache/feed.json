@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T04:42:50.070688+00:00",
- "collected_at_utc": "2026-12-17T04:42:50.070688+00:00",
+ "generated_at_utc": "2026-12-17T04:52:41.614170+00:00",
+ "collected_at_utc": "2026-12-17T04:52:41.614170+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 309,
   "korea": 790
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-17T04:31:13+00:00"
+   "newest": "2026-12-17T04:44:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T20:59:53+00:00"
+   "newest": "2026-12-17T03:26:41+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T04:34:35+00:00"
+   "newest": "2026-12-17T04:51:01+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T04:40:08+00:00"
+   "newest": "2026-12-17T04:51:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:29:13+00:00"
+   "newest": "2026-12-17T04:42:27+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China tech shares inch higher on chip hopes; broader market flat",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0B8:0-china-tech-shares-inch-higher-on-chip-hopes-broader-market-flat/",
+   "published_utc": "2026-12-17T04:44:42+00:00",
+   "title_original": "China tech shares inch higher on chip hopes; broader market flat",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aaa03d9c24331aad"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "bne Intellinews",
@@ -751,6 +768,24 @@
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Monetary Policy Meeting: Policy Rate Likely to Rise to Around 1.50% (TV Asahi Network (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09TWW9lMnJYLXdUXzNyVUVXNGJkVGxxQUpLcDFwVXJCUkVzamZrdkhNM1pGY1NVcVZyOGNPSXJhU2x6dGd1ZEJHQTRXS3FySlRyd3kxbkJGdmFHY3JmU0dTaGNUUUpnU2lrMzhfazNzTzd2UXBnRzEyNGhIZzh6ekVrUW9CdEFNSnlEY2hn?oc=5",
+   "published_utc": "2026-12-17T02:24:16+00:00",
+   "title_original": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合 (テレビ朝日系（ANN）)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4af0b99604dcb430"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVlkR0x2aUpfOXJBS1Z5OTJhVHlKMklhclE1WWpoRUMyNzIzSUtiMzc1ajRZVnl0THUybm5aV0tjY3ZwejE5V1BLM0tZanVnUnU3T1JCbW5iSGZxaGNKcGo1RUZKYlBZNmQ3UEQ3Z1lTM2YzcnpZeXEzTzJ2aVp1d29zX3ZhaFpYaEpJc0ZB?oc=5",
    "published_utc": "2026-12-17T02:24:16+00:00",
@@ -765,24 +800,6 @@
    "live_wire": false,
    "manual": false,
    "id": "005cba1fd0259184"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合 (テレビ朝日系（ANN）)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09TWW9lMnJYLXdUXzNyVUVXNGJkVGxxQUpLcDFwVXJCUkVzamZrdkhNM1pGY1NVcVZyOGNPSXJhU2x6dGd1ZEJHQTRXS3FySlRyd3kxbkJGdmFHY3JmU0dTaGNUUUpnU2lrMzhfazNzTzd2UXBnRzEyNGhIZzh6ekVrUW9CdEFNSnlEY2hn?oc=5",
-   "published_utc": "2026-12-17T02:24:16+00:00",
-   "title_original": "政策金利1.50%程度へ利上げの公算 日銀 金融政策決定会合 (テレビ朝日系（ANN）)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4af0b99604dcb430"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1737,10 +1754,10 @@
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
-   "title_en": "Samsung aumentará investimento em chips no Texas para US$ 133 bilhões",
+   "title_en": "Samsung vai ampliar o investimento em chips no Texas para US$ 133 bilhões e construir mais três fábricas",
    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R0RV:0/",
    "published_utc": "2026-12-16T16:39:14+00:00",
-   "title_original": "Samsung aumentará investimento em chips no Texas para US$ 133 bilhões",
+   "title_original": "Samsung vai ampliar o investimento em chips no Texas para US$ 133 bilhões e construir mais três fábricas",
    "region": "korea",
    "topics": [
     "industrial"
@@ -1749,7 +1766,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "20386c7a793f0199"
+   "id": "8f45e7a0e7bce55a"
   },
   {
    "source_id": "tradingview_live",
@@ -3026,8 +3043,25 @@
    "id": "2c611fc44da53251"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Memory price rally nears peak as server DRAM may decline by late 2027",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVF9vZktNU2Nyd18tbTJmdlNXTlk2eHR5YjZMN0hKTFMyeXJ2SzhJOE9xSmw1LUpZNzVYVkRZLXNhTkxmeUY4VzJYOXphcUdIZTdyYWZKbW8xNjIybElwdEpBRHFMcVZ6azIyd2l5SjFwcWp4RVduOFJGWm9ac3VPVEVuck5Gb3BjcGc?oc=5",
+   "published_utc": "2026-12-16T04:47:50+00:00",
+   "title_original": "Memory price rally nears peak as server DRAM may decline by late 2027",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "207507cfa4b408db"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVNvQmZMMkpUdjg0Y2xCVFM5U013enpQN05jM095QU1keWV1cGszVkNKcHVLbGxDUHZTa0Y4RTdvaGpkQy1iNWVkSWFfX0ZzYm5mMU5IWHZqR1BqMFdaMGs0bGYtVDhudC1VekVPZldLUWN6eWd5UGN3b2ZXMGRMdWpidUk4bENKOGtrQUhmekctR3BWT096Wjh0N21XaE1qeE00emc3T0hnNlUybVRZaTYyaw?oc=5",
    "published_utc": "2026-12-16T04:45:00+00:00",
@@ -4879,8 +4913,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4893,7 +4927,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -5215,24 +5249,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -5924,8 +5940,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5938,7 +5954,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -7483,7 +7499,7 @@
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China could restrict rare earth exports if US passes new chip controls: analyst",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ40gHTAUFVX3lxTE5EdTFURDlkRU1WQV9zeUVBZVdYazZ0Ui1YUG1ILXhXS3lFcmpUd0w1Nm5ZY3g3ckVLVUNrT3U4N1k5SWVrNEpwaU5ZWXJPMU5yRDJZeDN6YVlDaUtMS05vWGZBbGJISFNoODhweTU2ZW5EZ081Yi1EMDRvRVJ1d1RTOUdTWjkwT0tRTEp0QlJEUkNZYzF3NUJTdHdSczgyWjFpemZMeFNNT1VTcUFmdlBjdFhSZC14YnRPWXhpMTlob1FQdUdhN3N6VTBuV0c0eERUQkU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ4?oc=5",
    "published_utc": "2026-12-14T14:00:10+00:00",
    "title_original": "China could restrict rare earth exports if US passes new chip controls: analyst",
    "region": "china",
@@ -7495,7 +7511,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "6d6861eea056556d"
+   "id": "4e26e32ce5497507"
   },
   {
    "source_id": "nhk_economy",
@@ -8768,6 +8784,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51951,40 +51985,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc9ea69cacfac896"
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's Politburo shrinks as graft crackdown spreads",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkVra2VHQ1VrTFk2ZFRaLTZaLWhackFqUm9ZRkJsTVVpNUd2UjJ1ejY2XzctUmcxUFlKeDBrR3h1bE52cEpWUmhXaFloaUFLQUtCNTdzZnBUUkFtYWRNVGREZWtDWHdMdlJmaDJka0NNOEtCUkgxbnJwTDVpSk5aRTVHTko4elpoZHlFNFlMSldqcDJqUExrQ25VRVc?oc=5",
-   "published_utc": "2026-11-25T07:04:00+00:00",
-   "title_original": "China's Politburo shrinks as graft crackdown spreads",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "14de2bb14a63c1b2"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taipower to pour NT$109.6 billion into grid for TSMC-led chip boom in southern Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUktzNkxNRXg0My1rSXA3ZDJpOGgwZW9IRWhVdUFtb3FFdVBoLVJmSVVNc3VpM1FjLVNUMmJhQVNoYk43TzhsSHROeXVybURGdl91djA5aWNHdUZhaUFTSTdLYWtxMXNheTlKb3dlYmdJMTZjTlQwT3JNdVNGSDlzSmhjQmR2SmYxZF9tdF81NnY5S3ZILXZSc1RCTVk5djJkVFFPZDFBdE1MVmJkX2NPUDVIUUFpaW8?oc=5",
-   "published_utc": "2026-11-25T06:45:00+00:00",
-   "title_original": "Taipower to pour NT$109.6 billion into grid for TSMC-led chip boom in southern Taiwan",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd087c58c189702e"
   },
   {
    "source_id": "manual_ia",
