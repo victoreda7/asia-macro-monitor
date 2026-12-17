@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T09:42:45.178007+00:00",
- "collected_at_utc": "2026-12-17T09:42:45.178007+00:00",
+ "generated_at_utc": "2026-12-17T09:52:41.248401+00:00",
+ "collected_at_utc": "2026-12-17T09:52:41.248401+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1004,
+  "japan": 1006,
   "china": 890,
-  "taiwan": 309,
-  "korea": 797
+  "taiwan": 308,
+  "korea": 796
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 28.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T09:38:09+00:00"
+   "newest": "2026-12-17T09:48:54+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T18:08:49+09:00"
+   "newest": "2026-12-17T18:50:58+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T18:31:00+09:00"
+   "newest": "2026-12-17T18:50:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:37:43+00:00"
+   "newest": "2026-12-17T09:29:09+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:07:57+00:00"
+   "newest": "2026-12-17T08:44:07+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:37:43+00:00"
+   "newest": "2026-12-17T09:29:09+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:28:44+00:00"
+   "newest": "2026-12-17T07:00:06+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T09:34:53+00:00"
+   "newest": "2026-12-17T09:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:26:38+00:00"
+   "newest": "2026-12-17T08:31:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
+   "published_utc": "2026-12-17T09:50:58+00:00",
+   "title_original": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "979b0fe521ccaecf"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+   "url": "https://www.investing.com/news/stock-market-news/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says-5091953",
+   "published_utc": "2026-12-17T09:42:28+00:00",
+   "title_original": "Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d1e37c7083c46f9a"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Citi sees USD/JPY falling to ¥145 by end of 2027",
+   "url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
+   "published_utc": "2026-12-17T09:42:25+00:00",
+   "title_original": "Citi sees USD/JPY falling to ¥145 by end of 2027",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d94a7692dc7ea40b"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -6174,24 +6226,6 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
-  },
-  {
-   "source_id": "gn_kr_bok",
    "source_name": "조선일보",
    "title_en": "“Spreading of semiconductor effect in domestic demand? Still insufficient”… Interest rates raised in November, internal Monetary Policy Committee disagreements",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUxXbUpJejBGMHdUTGMweGRCTkRWMThlLU5TN2pya0FSY3FiMzl2bFhoYl9NQzJVbm1paVowcEhMYTZyMkRhQmFRcERXQkUzbW16ZTNqdmtPc2JyNzdPSnVSM2FvQ3dpTFJacGM1NG43NjkxUTZQNHJtN0RxTEcxckUtMDEwRHdfRlp1UkNR?oc=5",
@@ -8473,7 +8507,7 @@
    "source_id": "gn_cn_scmp",
    "source_name": "South China Morning Post",
    "title_en": "China could restrict rare earth exports if US passes new chip controls: analyst",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ4?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ40gHTAUFVX3lxTE5EdTFURDlkRU1WQV9zeUVBZVdYazZ0Ui1YUG1ILXhXS3lFcmpUd0w1Nm5ZY3g3ckVLVUNrT3U4N1k5SWVrNEpwaU5ZWXJPMU5yRDJZeDN6YVlDaUtMS05vWGZBbGJISFNoODhweTU2ZW5EZ081Yi1EMDRvRVJ1d1RTOUdTWjkwT0tRTEp0QlJEUkNZYzF3NUJTdHdSczgyWjFpemZMeFNNT1VTcUFmdlBjdFhSZC14YnRPWXhpMTlob1FQdUdhN3N6VTBuV0c0eERUQkU?oc=5",
    "published_utc": "2026-12-14T14:00:10+00:00",
    "title_original": "China could restrict rare earth exports if US passes new chip controls: analyst",
    "region": "china",
@@ -8485,7 +8519,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "4e26e32ce5497507"
+   "id": "6d6861eea056556d"
   },
   {
    "source_id": "nhk_economy",
@@ -9776,6 +9810,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -15836,6 +15888,23 @@
    "id": "2644061d10705883"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVmVJbFpiUXlhTXpyNTN3SDNHLTdiWHJzNS00aTBQY2JSc3RiNENheWNMNE04c0dyaWZSRWRkTWtVS2lGOThPbW5FQXFrZTJjTlB5YW9UVFNhbFBUT3dCZUwxeTE2Rng0N3RYVXNlQWhUZVBTbUpDRUpEdW4?oc=5",
+   "published_utc": "2026-12-10T10:24:15+00:00",
+   "title_original": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5884abd48fac1d21"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "China Pledges to Strengthen Evaluation, Response to Impact of Artificial Intelligence on Employment",
@@ -15991,23 +16060,6 @@
    "live_wire": false,
    "manual": false,
    "id": "09c839c7056c43a3"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42Q3RtMmc3cVNrUDdTZDdvdHBXUFFVNzM0MlNoeE5FWXlHZ3NZNmFmQWU4S0w2SlhYdDhUSFVyZTVXX1NZYXhyMV83ZXdJMmhtRmlkNHJIVE9wbEJNUkFOTmE2YVFFNzBlWE5qY1VwU1dhNWJLUnl6Q2dVcw?oc=5",
-   "published_utc": "2026-12-10T09:48:30+00:00",
-   "title_original": "China's overall tariff level drops to 7.3 pct 25 years after WTO accession",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "522c25d247b388e3"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51949,58 +52001,6 @@
    "live_wire": true,
    "manual": false,
    "id": "0ad6d565fee02327"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC Stocks Slide 6.65% as Taiwan Lands on US Tariff List",
-   "url": "https://www.tradingview.com/news/gurufocus:097f16b74094b:0-tsmc-stocks-slide-6-65-as-taiwan-lands-on-us-tariff-list/",
-   "published_utc": "2026-11-25T15:33:57+00:00",
-   "title_original": "TSMC Stocks Slide 6.65% as Taiwan Lands on US Tariff List",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7cdb38c702890b2c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Samsung Electronics Stocks Plunge 9.87%, Market Value Drops Below 1,000 Trillion Won",
-   "url": "https://www.tradingview.com/news/gurufocus:8933a8a4d094b:0-samsung-electronics-stocks-plunge-9-87-market-value-drops-below-1-000-trillion-won/",
-   "published_utc": "2026-11-25T15:32:53+00:00",
-   "title_original": "Samsung Electronics Stocks Plunge 9.87%, Market Value Drops Below 1,000 Trillion Won",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a4296de50ebfe6c3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Trump propõe novas tarifas contra China, UE e outros 12 parceiros",
-   "url": "https://www.tradingview.com/news/invezz:34e6db88dbc81:0/",
-   "published_utc": "2026-11-25T14:45:35+00:00",
-   "title_original": "Trump propõe novas tarifas contra China, UE e outros 12 parceiros",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3697320748e4b359"
   },
   {
    "source_id": "manual_ia",
