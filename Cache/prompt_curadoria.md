@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T20:12:42.937491+00:00
+Última coleta: 2026-12-17T20:22:46.766865+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1000
+  🇯🇵 Japão          1001
   🇨🇳 China          902
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  783
+  🇰🇷 Coreia do Sul  782
 
 ## O que já está no feed (não repita)
 
+  - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
   - [china] The yuan is chasing borrowers; the yen kept its investors
   - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
   - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals
   - [china] China's State Council food safety office places Harbin tainted pork case under special supervision
   - [china] China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information
-  - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T20:12:43+00:00",
+      "published_utc": "2026-12-17T20:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
