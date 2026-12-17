@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T03:22:45.603200+00:00
+Última coleta: 2026-12-17T03:32:42.412971+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          987
-  🇨🇳 China          911
+  🇯🇵 Japão          988
+  🇨🇳 China          910
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan monetary policy meeting likely to raise interest rates to around 1.5% (TV Asahi (ANN))
+  - [china] Zoom CEO Eric Yuan sells nearly $2 million in company stock
   - [korea] Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026
   - [japan] Bank of Japan preview December: 25 bps rate hike on tap, outlook in focus
   - [japan] Bank of Japan Kochi Branch economic survey improves for 2 consecutive quarters [Kochi] (RKC Kochi Broadcasting
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
   - [china] China Leans on Novel Chip Designs to Outsmart US Tech Curbs
   - [taiwan] TSMC Announces Plan To Build And Operate An Advanced Semiconductor Fab In Texas
-  - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
-  - [japan] Neither fiscal collapse nor national debt collapse...The "real risks" that await Prime Minister Takaichi's "re
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T03:22:46+00:00",
+      "published_utc": "2026-12-17T03:32:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

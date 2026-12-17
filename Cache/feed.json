@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T03:22:45.603200+00:00",
- "collected_at_utc": "2026-12-17T03:22:45.603200+00:00",
+ "generated_at_utc": "2026-12-17T03:32:42.412971+00:00",
+ "collected_at_utc": "2026-12-17T03:32:42.412971+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 987,
-  "china": 911,
+  "japan": 988,
+  "china": 910,
   "taiwan": 308,
   "korea": 794
  },
- "elapsed_s": 28.0,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T03:06:20+00:00"
+   "newest": "2026-12-17T03:22:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T10:30:00+09:00"
+   "newest": "2026-12-17T12:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T21:40:40+00:00"
+   "newest": "2026-12-17T01:57:11+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T03:00:33+00:00"
+   "newest": "2026-12-17T03:21:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,11 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:33:37+00:00"
+   "newest": "2026-12-16T08:26:57+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan monetary policy meeting likely to raise interest rates to around 1.5% (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NYlFwRmMta3h0TDc5THR0SmNlcWI0QWFNVzI0bXhBbFhrbEJ3cGNrWnlzRllYcURkQW4yVVFPdkZSQ3I5cWRBa2pQOFB5Z3B1UGJ4QWNQRnpVbnhWNE9NdTRVSHZZdzl0NzdxYmZaR1h5eDhoSjdCdUpIWHpHRHM?oc=5",
+   "published_utc": "2026-12-17T03:21:37+00:00",
+   "title_original": "日銀 金融政策決定会合 1.5％程度へ利上げの公算（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1cf1c3a55c57cb85"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Zoom CEO Eric Yuan sells nearly $2 million in company stock",
+   "url": "https://www.investing.com/news/insider-trading-news/zoom-ceo-eric-yuan-sells-nearly-2-million-in-company-stock-93CH-5091519",
+   "published_utc": "2026-12-17T03:15:55+00:00",
+   "title_original": "Zoom CEO Eric Yuan sells nearly $2 million in company stock",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7b3431cbf929edc5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CoinMarketCal",
@@ -2693,7 +2728,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "How Smuggling Nvidia Chips Into China Actually Works",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVcxU0VKWUtRUVVtck8teWRUVXRCcFhRSmd0bFhNM1o3SURHYlVqdFRYd1NUa2YtQlF5NHlKUFRmVFotYlkzdWpNcS1fQ1k1OEFTZHJLeHV0SjM0N29RYnFPV3pPbjY4dF9FbDAwd1Zqa3pYTklyYUlLbW95RUpadEJFRURnaHNSTi1lVEVJQzFqdU94RXlOc3JNRFE?oc=5",
    "published_utc": "2026-12-16T05:01:00+00:00",
@@ -4563,8 +4598,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -4577,7 +4612,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -5590,8 +5625,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -5604,7 +5639,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "af8a1dc6b7f5ee17"
+   "id": "3ebd660aca0a42f3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -9155,6 +9190,23 @@
    "id": "a543772abc2d8b67"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2JxUUhyaEQ0S1J5NWhxSUxJX3FyNXR2eFY1TkpDREdOM3dsWmE5U1N0SlhuU1V3dUJXa1NORTZnajNtOGE4ZWlmQ1pHRU5GaVVtQXJyX0VMeG1SQzl1MUZEYnR3U2I5Z1FoY0JOaFRydFpST2tHZXd4YnFlY3BqTG1TZlJBYk4xWGlDMFJkQ3MybUt4ck5V?oc=5",
+   "published_utc": "2026-12-13T23:31:58+00:00",
+   "title_original": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "df52e39c346d93db"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Good Morning World\" Scholars believe that the central bank has a high chance of raising interest rates on the 17th, and the housing market control maintains a cautious tone | Life",
@@ -11948,23 +12000,6 @@
    "live_wire": false,
    "manual": false,
    "id": "baf1d546313bb48c"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2JxUUhyaEQ0S1J5NWhxSUxJX3FyNXR2eFY1TkpDREdOM3dsWmE5U1N0SlhuU1V3dUJXa1NORTZnajNtOGE4ZWlmQ1pHRU5GaVVtQXJyX0VMeG1SQzl1MUZEYnR3U2I5Z1FoY0JOaFRydFpST2tHZXd4YnFlY3BqTG1TZlJBYk4xWGlDMFJkQ3MybUt4ck5V?oc=5",
-   "published_utc": "2026-12-11T08:00:00+00:00",
-   "title_original": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "df52e39c346d93db"
   },
   {
    "source_id": "tradingview_live",
@@ -51944,40 +51979,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0a13e8cd91459e8d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "MLF reverse repurchase portfolio operation, the central bank accurately regulates liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02T183bU9zc0RZVFlJczR4OElXUWFsSFk2SnAtejJuZkg4UC1vYjNmUXYtMFBkaElwbUx2MTlLMFFtZ0x3U0hMbnlycGs?oc=5",
-   "published_utc": "2026-11-25T04:34:55+00:00",
-   "title_original": "MLF逆回购组合操作 央行精准调控流动性",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "19065630a5fa48ac"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China Focus: China's manufacturing powerhouse deepens regional integration",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsQTRQNGJheENmZmxEMDFmc3lHdk5KUXMxbjJYSXF5WTF1bzlqWnZxdm1KVEcxUUxFdGFoZUtVR09nRXJPd0I0YTBJM2tUYnBJTHFxTGNDdWF1WlYyS1NEMFJ2NTJOLTk3X1lQTGx2N1hjRFhEXzFBTEhNYlo?oc=5",
-   "published_utc": "2026-11-25T04:07:00+00:00",
-   "title_original": "China Focus: China's manufacturing powerhouse deepens regional integration",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5f59de66a37eac87"
   },
   {
    "source_id": "manual_ia",
