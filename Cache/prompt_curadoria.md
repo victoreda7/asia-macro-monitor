@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T05:12:48.099908+00:00
+Última coleta: 2026-12-17T05:22:44.332191+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          993
+  🇯🇵 Japão          994
   🇨🇳 China          908
-  🇹🇼 Taiwan         307
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan holds decision meeting, likely to raise policy interest rate to around 1.5%; final decision to b
+  - [china] U.S., China Likely to Extend Trade Truce Soon — Market Talk
+  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [korea] Samsung to expand Texas chip investment to $133 billion, add three more plants
   - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The timing and prices are influe
   - [china] China tech shares inch higher on chip hopes; broader market flat
   - [japan] Japan's crude import price hits yen record at $125.73 a barrel
+  - [taiwan] TSMC plans US$22.6 billion 2nm chip fab in Texas
   - [taiwan] TSMC Shares Climb After $22.6 Billion Investment Plan in Texas
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
@@ -32,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Consumption tax reduction on food items will affect restaurants
   - [korea] Why is Samsung Electronics stock rallying today?
   - [japan] Auction Result of 20-Year JGBs on December 17, 2026
+  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement as we wait and see before the Bank of Japa
   - [japan] Bank of Japan monetary policy meeting likely to raise interest rates to around 1.5% (TV Asahi (ANN))
   - [china] Zoom CEO Eric Yuan sells nearly $2 million in company stock
   - [korea] Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Impact of "election interference" by Taiwanese Yakuza, China, and collusion of generated AI...Japan is not unr
   - [taiwan] TSMC confirms new $22.6 billion factory in Texas
   - [korea] Protest against reported BOK relocation
-  - [china] CHINA PBOC CONDUCTS CNY262.5 BLN VIA O/N REVERSE REPO THURS
-  - [korea] Samsung Electronics Expands U.S. Investment in Texas to 181 Trillion Won, Adds Three More Plants
-  - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7087 THURS VS 6.7061
-  - [japan] Announcement of 2-year JGBs to Be Issued in January 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T05:12:48+00:00",
+      "published_utc": "2026-12-17T05:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

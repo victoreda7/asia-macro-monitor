@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T05:12:48.099908+00:00",
- "collected_at_utc": "2026-12-17T05:12:48.099908+00:00",
+ "generated_at_utc": "2026-12-17T05:22:44.332191+00:00",
+ "collected_at_utc": "2026-12-17T05:22:44.332191+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 993,
+  "japan": 994,
   "china": 908,
-  "taiwan": 307,
+  "taiwan": 306,
   "korea": 792
  },
- "elapsed_s": 27.2,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 213,
+   "count": 212,
    "error": "",
    "newest": "2026-12-17T03:51:22+00:00"
   },
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 50,
+   "count": 53,
    "error": "",
-   "newest": "2026-12-17T10:31:39+08:00"
+   "newest": "2026-12-17T12:38:50+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T05:02:15+00:00"
+   "newest": "2026-12-17T05:15:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T18:30:32+00:00"
+   "newest": "2026-12-17T05:20:27+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T13:10:00+09:00"
+   "newest": "2026-12-17T14:20:01+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T05:11:27+00:00"
+   "newest": "2026-12-17T05:21:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:48:30+00:00"
+   "newest": "2026-12-17T05:14:20+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:45:34+00:00"
+   "newest": "2026-12-17T04:42:27+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T08:26:57+00:00"
+   "newest": "2026-12-16T09:01:36+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan holds decision meeting, likely to raise policy interest rate to around 1.5%; final decision to be made based on possibility of inflation rate exceeding 2%",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KQ3ExZmJpX2pWVEswbXdiRUdWTUxETVQyTkI3aUVvUG5fRGNMMkhMSVpmdFp5aU9BTDBBRDhBWTdpVEtmQlE1X2tKYXUySlpDZmtFaFpTenpSbjdBMThLckNYXzBDSUEwZDNEUC00X3Z4TzlWXzhtajNCYXFxdzQ?oc=5",
+   "published_utc": "2026-12-17T05:14:20+00:00",
+   "title_original": "日銀が決定会合、政策金利を1.5％程度に利上げの公算大 物価上昇率2％超えの可能性踏まえ最終判断へ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "08c9a83ec91a64cd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "U.S., China Likely to Extend Trade Truce Soon — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217000036:0-u-s-china-likely-to-extend-trade-truce-soon-market-talk/",
+   "published_utc": "2026-12-17T05:13:00+00:00",
+   "title_original": "U.S., China Likely to Extend Trade Truce Soon — Market Talk",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d98a1820ce4f5bf4"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "url": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+   "published_utc": "2026-12-17T05:12:19+00:00",
+   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b9caad0c2d2f0284"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -413,6 +465,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f53009a423266634"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "TSMC plans US$22.6 billion 2nm chip fab in Texas",
+   "url": "https://focustaiwan.tw/business/202612170006",
+   "published_utc": "2026-12-17T04:27:47+00:00",
+   "title_original": "TSMC plans US$22.6 billion 2nm chip fab in Texas",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f8d37abef717f95b"
   },
   {
    "source_id": "tradingview_live",
@@ -606,6 +675,24 @@
    "live_wire": false,
    "manual": false,
    "id": "305b20209f7417da"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement as we wait and see before the Bank of Japan decision (noon on the 17th) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQWpGWEhwWm5DX1JwYzBBMzV0YlNudXRxd0pqOEhnQnVKTVpGTDViNjZ5VHBrSk5EZnBlVElOMzRwNHdiR21RalUtZUZwU2lXcVVFMnYxaE1PelVQUzhIOVlLTktCVm9ldHROYjJhN3BHRk5rWFhLQjYzdVZaSzQ?oc=5",
+   "published_utc": "2026-12-17T03:30:21+00:00",
+   "title_original": "〔東京外為〕ドル、162円台前半＝日銀決定控えた様子見で小動き（17日正午）（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a86342dde64a1cb5"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1267,23 +1354,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5eba4993721a400f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L0K4:0-chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/",
-   "published_utc": "2026-12-17T00:00:00+00:00",
-   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1cf7e53d01a9a368"
   },
   {
    "source_id": "mof_jp",
@@ -51916,74 +51986,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5b0645ea51a03c55"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to draft 2nd supplementary budget for urgent needs",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02OUtDNjBXbVJETHJUaVNLU3RjMldJQ1VHMW5ORjF6LS10Sm8tRWdMZXBVTDlWRGJoNlY1U0VPa0k5cjZKU3RpaVZYUTVnZ2VZcGNIVjhORXJURlo3UzJaQUhITQ?oc=5",
-   "published_utc": "2026-11-25T08:00:00+00:00",
-   "title_original": "Japan to draft 2nd supplementary budget for urgent needs",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "221aa33c7968f5e0"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Dismisses US Tariff Prospect as ‘Political Maneuvering’",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV21zVHR2VllFczhLbnJxVzl5UnczbEZJSGRDM0xlY1BqUnpXcXNQSnplVU9LOVk4Y25uY3JiaVd3ZUlHdEw5eXlLUzZQak9iQ0hJRUE5SVhUT1hqQUVMc2FRTWY1LVlkRjIyU0drU09Ya25WenhjcGFrRWJ1enNobkwzUFBBbkZTMmFDdmVtTmxHV3BjdUY4VGNzVFRaYTBjQl95MGdDYUtWU1hfQXh3?oc=5",
-   "published_utc": "2026-11-25T07:57:00+00:00",
-   "title_original": "China Dismisses US Tariff Prospect as ‘Political Maneuvering’",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9d6144181f446ed0"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "NTU team develops energy-efficient chips for on-device generative AI",
-   "url": "https://focustaiwan.tw/sci-tech/202611250014",
-   "published_utc": "2026-11-25T07:52:47+00:00",
-   "title_original": "NTU team develops energy-efficient chips for on-device generative AI",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "172fda58965069ba"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Analysis: Nvidia leadership settled, but US export rules still cloud outlook for Taiwan server makers",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0VRU0xwR0tieWlkSUF5TU5WZGktVWZqTEViQXJmcEVRNkpHVHdqZFFhWjBzRzlkV3NnZUhLcERVZWctcFBSLWljSl9ZcS0tbVRyRzQzWURMTkpfVzFOMFdMekxyZTMzUFNyVkhfWWtBVDBkdUZid2hXbFYtcGpidDdWdWxrOGd1Vkk4Z3NZV0M?oc=5",
-   "published_utc": "2026-11-25T07:50:00+00:00",
-   "title_original": "Analysis: Nvidia leadership settled, but US export rules still cloud outlook for Taiwan server makers",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4208c3bca0390476"
   },
   {
    "source_id": "manual_ia",
