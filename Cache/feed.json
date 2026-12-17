@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T11:52:52.385208+00:00",
- "collected_at_utc": "2026-12-17T11:52:52.385208+00:00",
+ "generated_at_utc": "2026-12-17T12:02:47.900464+00:00",
+ "collected_at_utc": "2026-12-17T12:02:47.900464+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 309,
   "korea": 797
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 29.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 214,
+   "count": 212,
    "error": "",
    "newest": "2026-12-17T11:00:07+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T11:49:19+00:00"
+   "newest": "2026-12-17T12:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T11:51:44+00:00"
+   "newest": "2026-12-17T12:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T10:16:38+00:00"
+   "newest": "2026-12-17T08:33:28+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
+   "newest": "2026-12-17T07:10:57+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S00W:0-chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/",
+   "published_utc": "2026-12-17T12:00:00+00:00",
+   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e0778c9d4d40105f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -381,16 +398,17 @@
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
-   "title_en": "央行鬆綁房市管制建築業者籲恢復第2戶寬限期| 產經",
+   "title_en": "The central bank relaxes housing market controls and construction companies call for the restoration of the grace period for second households | Sankei",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OX1pZNXhWWExrRGtkNDdCaFkySkxfbVlJdzdFNUNpRU9pSHczajRlY0VGbHk0bHk2Q1hoYldYWEpSSnhKNzRvWW92M0g3R0xDVFg4dEFHVFZUa1Y5eFE?oc=5",
    "published_utc": "2026-12-17T11:40:00+00:00",
    "title_original": "央行鬆綁房市管制建築業者籲恢復第2戶寬限期| 產經",
    "region": "taiwan",
    "topics": [
-    "monetary"
+    "monetary",
+    "property"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "8a44131ab03bbdc8"
@@ -398,16 +416,17 @@
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
-   "title_en": "美議員查輝達晶片流向經部：積極研議擴大出口管制| 產經",
+   "title_en": "U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss expanding export controls |",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTDdBLXQ2Mm0zN21zMzlYV1FUWnBOY3JNUV9xMUF5Y25EdFpYV2lFSmpnUnR5SVg0T0lmaEotUWJhaDZTcURuZWhKNFNmUWdHVE5UY0VxYlU2Vnp6MUE?oc=5",
    "published_utc": "2026-12-17T11:26:00+00:00",
    "title_original": "美議員查輝達晶片流向經部：積極研議擴大出口管制| 產經",
    "region": "taiwan",
    "topics": [
-    "trade"
+    "trade",
+    "industrial"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "d6b2c473b7b107a4"
@@ -703,8 +722,8 @@
    "id": "0a32726c097e601d"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -718,7 +737,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -1672,23 +1691,6 @@
    "id": "2b84dfaa2efce42d"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217000685_20261217000687:0-kospi-rises-for-second-consecutive-session-chip-bank-stocks-advance/",
-   "published_utc": "2026-12-17T06:34:00+00:00",
-   "title_original": "Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aa9ab752e079fe16"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement ahead of Bank of Japan results announcement (3:00 p.m. on the 17th) (Jiji Press)",
@@ -1791,23 +1793,6 @@
    "live_wire": false,
    "manual": false,
    "id": "08c9a83ec91a64cd"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
-   "published_utc": "2026-12-17T05:12:19+00:00",
-   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b9caad0c2d2f0284"
   },
   {
    "source_id": "investing_live",
@@ -6191,8 +6176,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6205,7 +6190,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -6544,6 +6529,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -10149,24 +10152,6 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-14T05:58:45+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -24931,23 +24916,6 @@
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
-   "title_en": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8% | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HcWdaRk5YaEFFRjU2ajNnZlE1bHMtdjN6RWloN2E5aWdmNk5JWlRaVWNSVHFlcWRSQ2kyTmdxdldWOWRDNVRTUTg2Nm9yUnM3TjlrdFZueW5XSnNOdjRwNm1XWQ?oc=5",
-   "published_utc": "2026-12-07T11:55:00+00:00",
-   "title_original": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8% | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eb7c7a3cd69fbb32"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
    "title_en": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8%",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HcWdaRk5YaEFFRjU2ajNnZlE1bHMtdjN6RWloN2E5aWdmNk5JWlRaVWNSVHFlcWRSQ2kyTmdxdldWOWRDNVRTUTg2Nm9yUnM3TjlrdFZueW5XSnNOdjRwNm1XWQ?oc=5",
    "published_utc": "2026-12-07T11:55:00+00:00",
@@ -25588,6 +25556,23 @@
    "live_wire": false,
    "manual": false,
    "id": "df9bb998feb86436"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8% | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HcWdaRk5YaEFFRjU2ajNnZlE1bHMtdjN6RWloN2E5aWdmNk5JWlRaVWNSVHFlcWRSQ2kyTmdxdldWOWRDNVRTUTg2Nm9yUnM3TjlrdFZueW5XSnNOdjRwNm1XWQ?oc=5",
+   "published_utc": "2026-12-07T08:00:00+00:00",
+   "title_original": "Japan's Jul.-Sep. GDP growth revised down to minus 0.8% | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eb7c7a3cd69fbb32"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51998,6 +51983,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e1c5ee4e0875ff03"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "North Korea closes Swiss diplomatic office in row over children’s camp",
+   "url": "https://www.ft.com/content/5b320dc9-ff58-4036-9f84-b4cb66cf9556",
+   "published_utc": "2026-11-25T16:02:06+00:00",
+   "title_original": "North Korea closes Swiss diplomatic office in row over children’s camp",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff9822c0d2174377"
   },
   {
    "source_id": "manual_ia",

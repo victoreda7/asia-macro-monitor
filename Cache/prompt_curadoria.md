@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T11:52:52.385208+00:00
+Última coleta: 2026-12-17T12:02:47.900464+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1002
@@ -17,10 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
-  - [taiwan] 央行鬆綁房市管制建築業者籲恢復第2戶寬限期| 產經
-  - [taiwan] 美議員查輝達晶片流向經部：積極研議擴大出口管制| 產經
+  - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
+  - [taiwan] U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss ex
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
   - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan central bank raises rates to 2.125% for first time since 2024
   - [korea] BOK union threatens general strike over proposed relocation to Sejong; incumbent, ex-BOK chiefs cry foul
   - [taiwan] Taiwan hikes benchmark interest rate, as expected
-  - [taiwan] Yongqing Housing Survey: Some banks are planning to raise interest rates after the central bank meeting. House
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T11:52:52+00:00",
+      "published_utc": "2026-12-17T12:02:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
