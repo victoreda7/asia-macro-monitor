@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T10:33:06.173046+00:00
+Última coleta: 2026-12-17T10:42:40.923734+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1009
-  🇨🇳 China          892
-  🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  796
+  🇯🇵 Japão          1008
+  🇨🇳 China          893
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
-  - [china] Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200
-  - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
   - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
+  - [china] Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200
+  - [taiwan] Taiwan hikes benchmark interest rate to curb inflation for first time in three years
+  - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
   - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
   - [china] China signals extension of US trade war truce
@@ -47,6 +48,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes 
   - [china] Bitcoin recovers $45,000 as tech stocks rise amid US-China chip optimism
   - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
+  - [china] Swiss Watch Exports Propelled by US Growth Amid China Downturn
   - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
   - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
   - [japan] [October retail prices] The cost of a single car wash in Tokyo's wards is 1,651 yen, the highest among the 47 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] U.S. lifts import restrictions on Taiwan-made Giant bicycles
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
-  - [china] Beijing says US, China to extend trade truce as chip, rare earth disputes linger
-  - [china] Developing | Beijing confirms further extension of US-China trade truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T10:33:06+00:00",
+      "published_utc": "2026-12-17T10:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
