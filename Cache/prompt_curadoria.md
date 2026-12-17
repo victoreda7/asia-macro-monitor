@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T03:52:41.359773+00:00
+Última coleta: 2026-12-17T04:02:40.075170+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          990
-  🇨🇳 China          911
+  🇯🇵 Japão          991
+  🇨🇳 China          910
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung to increase AI chips investment in Texas to $133 billion
+  - [japan] Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports
+  - [japan] Japan interest rates could climb above 2% next year, economists say
   - [china] China's yuan heads for 11th straight day of losses despite PBOC signal
   - [japan] Consumption tax reduction on food items will affect restaurants
-  - [japan] Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports
   - [korea] Why is Samsung Electronics stock rallying today?
   - [japan] Auction Result of 20-Year JGBs on December 17, 2026
   - [japan] Bank of Japan monetary policy meeting likely to raise interest rates to around 1.5% (TV Asahi (ANN))
@@ -34,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Stock price rose by more than 1,500 yen at one point, buying orders centered on semiconductor-related stocks
   - [japan] Rising Japanese yields spur comeback in retail yen investment products
   - [japan] Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))
+  - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
   - [china] On December 17, the central bank launched a 262.5 billion yuan overnight reverse repurchase operation.
   - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
   - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk
   - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = flat pending the outcome of the Bank of Japan meeting (9:
   - [japan] Interest Rate (December 16 2026)
-  - [japan] JGB Futures Fall, Tracking Declines in Treasurys — Market Talk
-  - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
-  - [china] Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — W
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T03:52:41+00:00",
+      "published_utc": "2026-12-17T04:02:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
