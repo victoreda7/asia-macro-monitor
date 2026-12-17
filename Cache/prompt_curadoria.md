@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T14:52:41.200613+00:00
+Última coleta: 2026-12-17T15:03:03.415799+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          893
+  🇯🇵 Japão          997
+  🇨🇳 China          892
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  792
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
+  - [china] US Senate Commission threatens to force Nvidia board to testify on chip exports to China
+  - [china] China announces policy to extend US-China trade war ``truce''
+  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
+  - [japan] Japan finance minister says FX commitments with US unchanged
+  - [taiwan] TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS AL
   - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: H200 NVIDIA CHIP SALES LICENSES WERE SHARED WITH MAJOR US AGENCIES; 
@@ -25,13 +30,13 @@ Total: 3000 manchetes
   - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
   - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
+  - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
   - [china] NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals
   - [china] China's State Council food safety office places Harbin tainted pork case under special supervision
   - [china] China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information
   - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
   - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
-  - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
   - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
   - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
@@ -43,6 +48,7 @@ Total: 3000 manchetes
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
   - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
   - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
+  - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
   - [taiwan] Central bank eases selective credit controls on housing market
   - [taiwan] U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss ex
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
   - [china] The 10-Point: Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up — WSJ Newsletter
   - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
-  - [china] Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200
-  - [taiwan] Taiwan hikes benchmark interest rate to curb inflation for first time in three years
-  - [taiwan] Taiwan Defies Stock Selloff With First Rate Hike Since 2024
-  - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
-  - [korea] Samsung to Pour 180 Trillion Won Into U.S. Ahead of South Korea–U.S. Summit, Add Three More Foundries
-  - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T14:52:41+00:00",
+      "published_utc": "2026-12-17T15:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
