@@ -7,16 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T23:32:46.104869+00:00
+Última coleta: 2026-12-17T23:42:48.095835+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1004
-  🇨🇳 China          906
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  777
+  🇯🇵 Japão          1010
+  🇨🇳 China          902
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  776
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN NOV CPI SERVICES (EX-OWNERS’ EQUIVALENT RENT) +1.9% VS. +1.9% IN OCT; GOODS (EX-FRESH FOOD) +3.8% VS. +3
+  - [japan] JAPAN NOV CPI: PROCESSED FOOD +2.1% (+0.52 POINT CONTRIBUTION) VS. +2.2% (+0.53 PT) IN OCT
+  - [japan] JAPAN NOV CPI: ENERGY PRICES +7.7% Y/Y (+0.57 POINT CONTRIBUTION) VS. +2.2% (+0.16 PT) IN OCT
+  - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
+  - [japan] JAPAN NOV INFLATION ACCELERATES ON HIGHER OVERALL ENERGY PRICE RISE AFTER END TO TOKYO’S SUMMER FREE BASE WATE
+  - [korea] Hana Securities Raises Samsung E&A Target Price on Samsung Electronics Orders
+  - [japan] JAPAN NOV CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.2% Y/Y, 56TH STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.
+  - [japan] JAPAN NOV TOTAL CPI +2.5% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
+  - [japan] JAPAN NOV CORE CPI (EXCLUDING FRESH FOOD) +2.6% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
+  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] Japan Nov core CPI rises 2.6% yr/yr
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [china] Micron flags pressure on chip demand from export controls, China weakness
@@ -25,7 +35,7 @@ Total: 3000 manchetes
   - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
   - [japan] Dow Jones Industrial Average rises by $1,057, buying into high-tech stocks such as semiconductors
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
-  - [china] Micron highlights pressure on demand for chips with export controls and weakness in China
+  - [china] Micron highlights pressure on chip demand caused by export controls and weakness in China
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
   - [japan] Breaking through the limits of the job-type that ``assigns people to jobs'' by combining it with a ``growth-or
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
@@ -35,7 +45,6 @@ Total: 3000 manchetes
   - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
-  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [korea] Samsung Raises Texas Chip Investment to $133 Billion
   - [china] Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today
   - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
@@ -48,15 +57,6 @@ Total: 3000 manchetes
   - [japan] Fitch affirms Japan at ’A’ as inflation supports debt decline By Investing.com
   - [korea] SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply
   - [china] U.S. Allowed Nvidia to Sell 127,000 Chips to China — WSJ
-  - [china] Nvidia shares soar as Lutnick defends restrictions on chip exports to China
-  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: WORKING WITH CHIP FIRMS THAT SHUT OFF THE PRODUCT IF THEY GET INTO C
-  - [japan] Fitch affirms Japan at ’A’ as inflation supports debt decline
-  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: BLAMES BIDEN ADMINISTRATION FOR SELLING ADVANCED CHIPS TO CHINA; CAN
-  - [japan] TTCL PCL Awarded A New Construction Project In Vietnam Worth JPY 1.04 Billion
-  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: HAVE 'STABLE' RELATIONSHIO WITH CHINA WHICH DID NOT GET ADVANCED CHI
-  - [china] Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing
-  - [china] US Senate Commission threatens to force Nvidia board to testify on chip exports to China
-  - [china] China announces policy to extend US-China trade war ``truce''
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T23:32:46+00:00",
+      "published_utc": "2026-12-17T23:42:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
