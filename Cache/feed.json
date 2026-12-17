@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-17T04:02:40.075170+00:00",
- "collected_at_utc": "2026-12-17T04:02:40.075170+00:00",
+ "generated_at_utc": "2026-12-17T04:12:54.033828+00:00",
+ "collected_at_utc": "2026-12-17T04:12:54.033828+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 991,
+  "japan": 992,
   "china": 910,
   "taiwan": 307,
-  "korea": 792
+  "korea": 791
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 32.5,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -35,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:00:00+00:00"
+   "newest": "2026-12-17T04:03:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -49,7 +65,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 215,
+   "count": 214,
    "error": "",
    "newest": "2026-12-17T03:51:22+00:00"
   },
@@ -65,9 +81,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-17T10:17:37+08:00"
+   "newest": "2026-12-17T10:31:39+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T03:46:26+00:00"
+   "newest": "2026-12-17T04:01:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T02:55:16+00:00"
+   "newest": "2026-12-17T03:54:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -174,22 +190,6 @@
    "newest": "2026-12-17T02:51:00+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T12:57:49+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T12:04:27+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T03:14:41+00:00"
+   "newest": "2026-12-17T04:07:19+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T04:01:19+00:00"
+   "newest": "2026-12-17T04:11:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,32 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T08:26:57+00:00"
+   "newest": "2026-12-16T09:01:36+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "TSMC Shares Climb After $22.6 Bln Investment Plan in Texas",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216009961:0-tsmc-shares-climb-after-22-6-bln-investment-plan-in-texas/",
+   "published_utc": "2026-12-17T04:09:00+00:00",
+   "title_original": "TSMC Shares Climb After $22.6 Bln Investment Plan in Texas",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ed31216115df56fd"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
@@ -378,6 +399,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8958dc497bf3e19c"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
+   "url": "https://www.investing.com/news/economy-news/explainerjapans-yen-intervention-dilemma-when-to-act-and-will-it-work-5091557",
+   "published_utc": "2026-12-17T03:54:19+00:00",
+   "title_original": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ea2348a9aeaf6d49"
   },
   {
    "source_id": "ft",
@@ -2289,7 +2327,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "부산일보",
    "title_en": "[Jungang-ro 365] Housing stability in the era of high interest rates",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VcEpwcVNyYmxFVWVHaUxuUk5tWnFhZ0R0R2t4TmNLcmtPMzBzOGttQVo0a1N2QWZWUFRlOXRtVjZNUkYzZHJNZ3dfWk40UGltclhwZExYUUhTb1RLcVFoZld3OUJHRmw3ckJvdm1WWkZWcHBVYUF5dg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qdl9IbVF2UlE3XzZ5YnBOVndTRGFZSDV5TFhxR09YcmRmM3RKYjFYRk0wMEZpUXpYWmt2NWowTXN4QU5DbzdEYkNCamZHQXlic29wQU5PbFBiMGI4R3ZQSW5iUEp1cV91V1FUamVJX1Bsa0hD?oc=5",
    "published_utc": "2026-12-16T09:01:36+00:00",
    "title_original": "[중앙로365] 고금리 시대의 주거 안정",
    "region": "korea",
@@ -2301,7 +2339,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "92ee7fea9514380a"
+   "id": "fdcbde7cf74e91b4"
   },
   {
    "source_id": "gn_kr_mk",
@@ -5090,24 +5128,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -8643,6 +8663,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51947,40 +51985,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1c1fcf0e47d1dcef"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC sees AI inference fueling chip demand for years",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVmxVZTQzSHlBN0FGVmx4TWZkdTNuNEs4TS1SeW5yX0VYRVA5YURHbGpvTlU5eVRIX3FmUzNDQlI4ODktLVE3Zm4tZGM0VUpLanpQTV9PQzdqZ2VUUnYwMXFfM2UxNkx6VG1hNlM2cXRCZURTVE5vTmY1dGt1elp6YnFPVHhpWWtpMklRRERsZWVndw?oc=5",
-   "published_utc": "2026-11-25T05:58:34+00:00",
-   "title_original": "TSMC sees AI inference fueling chip demand for years",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "26a21cf756ece085"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(LEAD) Hanwha Aerospace secures export rights for KM3 amphibious bridging vehicle",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRHo5RG9KSDBRbGloOS1fclFfZDFOWFh4TU85WG80NkhKR0JNenpaSklkOG5kVl9zT0huY2xfWHNkQ2dwYUV6cmpxdGRzcTlRWlBGR0xVVnZpZw?oc=5",
-   "published_utc": "2026-11-25T05:45:35+00:00",
-   "title_original": "(LEAD) Hanwha Aerospace secures export rights for KM3 amphibious bridging vehicle",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "73868550c3f0329f"
   },
   {
    "source_id": "manual_ia",
