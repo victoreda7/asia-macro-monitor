@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T10:03:10.213236+00:00",
- "collected_at_utc": "2026-12-17T10:03:10.213236+00:00",
+ "generated_at_utc": "2026-12-17T10:12:42.660243+00:00",
+ "collected_at_utc": "2026-12-17T10:12:42.660243+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1007,
+  "japan": 1008,
   "china": 890,
-  "taiwan": 308,
-  "korea": 795
+  "taiwan": 305,
+  "korea": 797
  },
- "elapsed_s": 51.8,
+ "elapsed_s": 27.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:03:00+00:00"
+   "newest": "2026-12-17T10:04:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-17T08:09:28+00:00"
+   "newest": "2026-12-17T10:04:44+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T09:55:02+00:00"
+   "newest": "2026-12-17T10:12:07+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T18:50:58+09:00"
+   "newest": "2026-12-17T19:07:27+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T10:01:44+00:00"
+   "newest": "2026-12-17T10:11:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-17T17:00:00+09:00"
+   "newest": "2026-12-17T19:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:31:44+00:00"
+   "newest": "2026-12-17T09:48:48+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,79 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:10:57+00:00"
+   "newest": "2026-12-17T08:46:28+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant",
+   "url": "https://www.tradingview.com/news/dpa_afx:be404af48a9a6:0-tsmc-to-invest-22-6-bln-in-new-texas-semiconductor-fabrication-plant/",
+   "published_utc": "2026-12-17T10:11:29+00:00",
+   "title_original": "TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "bcceec47dd99dcc7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AASTOCKS",
+   "title_en": "Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr",
+   "url": "https://www.tradingview.com/news/moodys:2705401fba2a3:0-economists-estimate-japan-interest-rates-to-rise-above-2-next-yr/",
+   "published_utc": "2026-12-17T10:07:22+00:00",
+   "title_original": "Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c7f93afddc09a3ec"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China signals extension of US trade war truce",
+   "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea",
+   "published_utc": "2026-12-17T10:04:44+00:00",
+   "title_original": "China signals extension of US trade war truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc533724091275c2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Samsung vai ampliar investimento em chips no Texas para US$133 bi e construir mais três fábricas",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S0NU:0/",
+   "published_utc": "2026-12-17T10:04:04+00:00",
+   "title_original": "Samsung vai ampliar investimento em chips no Texas para US$133 bi e construir mais três fábricas",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3bb6f4bda121aeaa"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -366,7 +434,7 @@
    "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
-   "published_utc": "2026-12-17T09:50:58+00:00",
+   "published_utc": "2026-12-17T09:50:00+00:00",
    "title_original": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
    "region": "japan",
    "topics": [
@@ -866,19 +934,20 @@
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
-   "title_en": "Beijing says US, China will continue to implement trade truce",
+   "title_en": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger",
    "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
    "published_utc": "2026-12-17T07:28:44+00:00",
-   "title_original": "Beijing says US, China will continue to implement trade truce",
+   "title_original": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger",
    "region": "china",
    "topics": [
-    "trade"
+    "trade",
+    "industrial"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "e35ce39c0277524d"
+   "id": "22039377f656e7c3"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -1524,24 +1593,6 @@
    "id": "f8d37abef717f95b"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "TSMC Shares Climb After $22.6 Billion Investment Plan in Texas",
-   "url": "https://www.tradingview.com/news/DJN_DN20261216009994:0-tsmc-shares-climb-after-22-6-billion-investment-plan-in-texas/",
-   "published_utc": "2026-12-17T04:24:00+00:00",
-   "title_original": "TSMC Shares Climb After $22.6 Billion Investment Plan in Texas",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4a99ad48091c8040"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Japan Said to Expect Around 40 Trillion Yen of New Bonds in FY27",
@@ -1557,42 +1608,6 @@
    "live_wire": false,
    "manual": false,
    "id": "681d7c2cc50714f6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "TSMC Shares Climb After $22.6 Bln Investment Plan in Texas",
-   "url": "https://www.tradingview.com/news/DJN_DN20261216009961:0-tsmc-shares-climb-after-22-6-bln-investment-plan-in-texas/",
-   "published_utc": "2026-12-17T04:09:00+00:00",
-   "title_original": "TSMC Shares Climb After $22.6 Bln Investment Plan in Texas",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ed31216115df56fd"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
-   "url": "https://www.tradingview.com/news/stocktwits:3367f4c67094b:0-nvda-stock-rises-overnight-scott-bessent-signals-potential-china-chip-export-flexibility-as-new-generations-emerge/",
-   "published_utc": "2026-12-17T04:08:31+00:00",
-   "title_original": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "19f64ff9afda9378"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3436,6 +3451,24 @@
    "live_wire": false,
    "manual": false,
    "id": "452430c9fce215a1"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "U.S. Congress Seeks AI Chip Export-Exception Records From 10 Countries, Including South Korea",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xNC1qbjg5MG54LW53VC0zRnY4NEw0NzJEeEFPOWxrRWtnTjFnYnE2cU9aR2wwMWF3cWYzZkktYVBBWk5jaW1mTHBUSlgtR2M?oc=5",
+   "published_utc": "2026-12-16T08:15:22+00:00",
+   "title_original": "U.S. Congress Seeks AI Chip Export-Exception Records From 10 Countries, Including South Korea",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "02f31ef961f5a685"
   },
   {
    "source_id": "gn_kr_mk",
@@ -6157,7 +6190,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "CEO스코어데일리",
    "title_en": "‘OK 4.3%’ Savings deposit interest rate on the rise… Banks also ‘fight back’ by launching 4.2% products",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Y0lVTVl4WTNoSUZGYlppd0xpekF1US1FM0F4ZHd1TDVPamxVb0VpSFBING9TZ2lZZFJjdEdVTWNXeVRNcFByajFpS01pWnZmTGVmZzRrMGpCazBBUnNCVEI2SUtFMm8y?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZDJ5bjh2aUxLZlNIRFJMTkxiTkw0VnpoLWl4ZFFKaWItT2RXblRmb1ZYZGN2VDdBVFVJZ3ozemdXa2pLWXJpZXVfbXJKWHVfdWNQMjRudVUzN3cyT3VCXy1LTDl1dGd0WW9n?oc=5",
    "published_utc": "2026-12-15T08:09:57+00:00",
    "title_original": "‘OK 4.3%’ 저축銀 예금금리 오름세…은행권도 4.2% 상품 출시 ‘맞불’",
    "region": "korea",
@@ -6168,7 +6201,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0d401db08960844f"
+   "id": "44d803955502dd3a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51967,40 +52000,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6d54f6ae8f38a860"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Business sentiment cautious: TIER",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yTWtHTUJaUlI5cEU5RnlfZklZVFRmYUZkRWVWem16ZlV4Um1zcmxtcWVTWXhBcEpLVmVJMTRGUXVRcU5MMkNYUzJVa2luam1HX3I5VkUybFN6UF8zOXNVNTR4N3otLTRpc0JIeXVwU0lTa3FPM2c?oc=5",
-   "published_utc": "2026-11-25T16:00:00+00:00",
-   "title_original": "Business sentiment cautious: TIER",
-   "region": "taiwan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2e52a2f7a48c8bce"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is Taiwan Semiconductor Manufacturing stock plunging today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-plunging-today-93CH-5051157",
-   "published_utc": "2026-11-25T15:39:56+00:00",
-   "title_original": "Why is Taiwan Semiconductor Manufacturing stock plunging today?",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0ad6d565fee02327"
   },
   {
    "source_id": "manual_ia",
