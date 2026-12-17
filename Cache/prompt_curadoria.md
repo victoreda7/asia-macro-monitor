@@ -7,17 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T11:12:47.271323+00:00
+Última coleta: 2026-12-17T11:22:44.627465+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1005
-  🇨🇳 China          895
+  🇯🇵 Japão          1004
+  🇨🇳 China          896
   🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
-  - [japan] パラオ大統領が来週来日へ 高市首相と首脳会談
+  - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
   - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
   - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [japan] Global LNG market to tighten this winter, Japan gas industry head says
   - [japan] Bank of Japan to raise interest rates three times a year for the first time in 37 years? How to protect househ
   - [japan] Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be deci
+  - [china] China and US will work to extend trade truce, Chinese ministry says
   - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
   - [japan] Citi sees USD/JPY falling to ¥145 by end of 2027
   - [korea] Citi cuts Samsung Electronics stock target on won strength, softer memory market outlook
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Bitcoin recovers $45,000 as tech stocks rise amid US-China chip optimism
   - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
   - [china] Swiss Watch Exports Propelled by US Growth Amid China Downturn
-  - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T11:12:47+00:00",
+      "published_utc": "2026-12-17T11:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
