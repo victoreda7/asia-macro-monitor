@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T20:02:42.212342+00:00
+Última coleta: 2026-12-17T20:12:42.937491+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          999
-  🇨🇳 China          901
+  🇯🇵 Japão          1000
+  🇨🇳 China          902
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  785
+  🇰🇷 Coreia do Sul  783
 
 ## O que já está no feed (não repita)
 
+  - [china] The yuan is chasing borrowers; the yen kept its investors
+  - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
   - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's State Council food safety office places Harbin tainted pork case under special supervision
   - [china] China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information
   - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
-  - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
-  - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T20:02:42+00:00",
+      "published_utc": "2026-12-17T20:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
