@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T21:04:54.920240+00:00
+Última coleta: 2026-12-17T21:12:42.869402+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1002
-  🇨🇳 China          902
+  🇯🇵 Japão          1003
+  🇨🇳 China          903
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  781
+  🇰🇷 Coreia do Sul  779
 
 ## O que já está no feed (não repita)
 
+  - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
+  - [japan] <Ambidextrous job-type employment> Breaking through the limits of the job-type that ``assigns people to jobs''
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
   - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
   - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
-  - [china] NVDA Rallies Ahead Of Lutnick Testimony — Yardeni Research Flags Unresolved Risks Around China, Chip Rentals
-  - [china] China's State Council food safety office places Harbin tainted pork case under special supervision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T21:04:55+00:00",
+      "published_utc": "2026-12-17T21:12:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
