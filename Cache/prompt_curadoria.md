@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T15:52:46.744763+00:00
+Última coleta: 2026-12-17T16:02:49.214602+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          998
-  🇨🇳 China          896
-  🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  788
+  🇨🇳 China          897
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  789
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply
+  - [china] U.S. Allowed Nvidia to Sell 127,000 Chips to China — WSJ
+  - [china] Nvidia shares soar as Lutnick defends restrictions on chip exports to China
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: WORKING WITH CHIP FIRMS THAT SHUT OFF THE PRODUCT IF THEY GET INTO C
   - [japan] Fitch affirms Japan at ’A’ as inflation supports debt decline
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: BLAMES BIDEN ADMINISTRATION FOR SELLING ADVANCED CHIPS TO CHINA; CAN
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
   - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
   - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
-  - [taiwan] Central bank eases selective credit controls on housing market
-  - [taiwan] U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss ex
-  - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T15:52:47+00:00",
+      "published_utc": "2026-12-17T16:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
