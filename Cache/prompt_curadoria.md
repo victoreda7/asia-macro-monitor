@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T10:24:36.152787+00:00
+Última coleta: 2026-12-17T10:33:06.173046+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1008
-  🇨🇳 China          891
-  🇹🇼 Taiwan         304
-  🇰🇷 Coreia do Sul  797
+  🇯🇵 Japão          1009
+  🇨🇳 China          892
+  🇹🇼 Taiwan         303
+  🇰🇷 Coreia do Sul  796
 
 ## O que já está no feed (não repita)
 
+  - [china] Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200
   - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
   - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix joins TSMC, ASML push for 12-inch EUV masks
   - [china] Beijing says US, China to extend trade truce as chip, rare earth disputes linger
   - [china] Developing | Beijing confirms further extension of US-China trade truce
-  - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T10:24:36+00:00",
+      "published_utc": "2026-12-17T10:33:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

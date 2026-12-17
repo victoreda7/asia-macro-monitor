@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T10:24:36.152787+00:00",
- "collected_at_utc": "2026-12-17T10:24:36.152787+00:00",
+ "generated_at_utc": "2026-12-17T10:33:06.173046+00:00",
+ "collected_at_utc": "2026-12-17T10:33:06.173046+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1008,
-  "china": 891,
-  "taiwan": 304,
-  "korea": 797
+  "japan": 1009,
+  "china": 892,
+  "taiwan": 303,
+  "korea": 796
  },
- "elapsed_s": 40.9,
+ "elapsed_s": 27.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-17T10:04:44+00:00"
+   "newest": "2026-12-17T08:09:28+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T10:23:01+00:00"
+   "newest": "2026-12-17T10:29:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T19:22:10+09:00"
+   "newest": "2026-12-17T19:22:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T19:22:10+09:00"
+   "newest": "2026-12-17T19:30:37+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T09:29:09+00:00"
+   "newest": "2026-12-17T09:40:18+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T09:29:09+00:00"
+   "newest": "2026-12-17T09:40:18+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T10:23:50+00:00"
+   "newest": "2026-12-17T10:31:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200",
+   "url": "https://www.investing.com/news/stock-market-news/bessent-us-wont-sell-china-ai-chips-more-advanced-than-nvidias-h200-5092051",
+   "published_utc": "2026-12-17T10:27:54+00:00",
+   "title_original": "Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a0b76848b6c6e523"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -481,8 +498,8 @@
    "id": "0a32726c097e601d"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -496,7 +513,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "investing_live",
@@ -1225,6 +1242,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ea2348a9aeaf6d49"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Government presents 13 areas of special account budget proposal, investment quota recommended by Prime Minister Takaichi (Mainichi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZjRyNTJoUi1WOXVlUU8tMEotam5QMURRQWJXMTlobEZYZXBpYnFjM3JienNwT2xELWViYXJjYlFnQzZzcXdXVFRsUmVkOHo0TFZCZDF1SGVVdUNEeU9xX1VHVUZ6cEZ5R2ZJRTZsc0Jxekx0YXlHRnBaSWFNSFU?oc=5",
+   "published_utc": "2026-12-17T06:46:50+00:00",
+   "title_original": "政府、特別会計予算案の13分野を提示 高市首相肝いりの投資枠（毎日新聞）",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "64c7d9a270d3d3ba"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -5936,8 +5970,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -5950,7 +5984,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -6289,24 +6323,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6998,8 +7014,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -7012,7 +7028,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -9894,6 +9910,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13568,7 +13602,7 @@
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "BOK-KCCI seminar",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16VURZeXBBa1FMenNLUldMVE5yWlNHcTVLaWl4ZHltd3Azc3d5NkMxSjIwaTdRXzc2V0ppUW1KR1V2SjVzeVZhQXNkNmI3cVdiSDhyX0kxTUFhZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EeFlGTjVDWEJLXzZ2cjJuYkgybEpCWUR3SmR5anh5MW0tRXhLUlZrXy1SMWQ1cVVheWlVd1BWQXI0TlU4U2E4VXNRVFk5S3ZLVzJxSzdHZEYwbThKdjFla05OUFJaeXpfSlh3bnZNTGRVRFNEMzg4?oc=5",
    "published_utc": "2026-12-11T06:56:41+00:00",
    "title_original": "BOK-KCCI seminar",
    "region": "korea",
@@ -13579,7 +13613,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "0ce538be62ac3df7"
+   "id": "58896ed15d85b2c3"
   },
   {
    "source_id": "gn_kr_mk",
@@ -35333,23 +35367,6 @@
    "id": "09dd47c24baa516f"
   },
   {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd0hNRzA2aUhGSHJCVW5iVEcyTUJ5ZkRNeUJNYXF1U21ReWVPWlBVakxSWFVzZmRtMnZlZXdtRUk2cURhdXVDVFFQZVNqaGJzcjNRZnlGSU9odw?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e8b5ffc85d6c6feb"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com",
@@ -36654,6 +36671,23 @@
    "live_wire": false,
    "manual": false,
    "id": "91e2f633cf8d9052"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd0hNRzA2aUhGSHJCVW5iVEcyTUJ5ZkRNeUJNYXF1U21ReWVPWlBVakxSWFVzZmRtMnZlZXdtRUk2cURhdXVDVFFQZVNqaGJzcjNRZnlGSU9odw?oc=5",
+   "published_utc": "2026-12-02T00:16:34+00:00",
+   "title_original": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e8b5ffc85d6c6feb"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51966,40 +52000,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ff9822c0d2174377"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KBS 뉴스",
-   "title_en": "The Bank of Korea decides the base interest rate today (26th)... Should I raise it to 3.25% per year?",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRktacjdlNGEwemNLQWE1TXlEcEZqRHBqUDY2TmxlVG9jTF9OUjlUbXZmaXdXdzQ1Wjh4dGdYNHdoaHduaVZDdWhfLUpfb0Z4cmtLYXBmalR0eDg?oc=5",
-   "published_utc": "2026-11-25T16:00:00+00:00",
-   "title_original": "한은 오늘(26일) 기준 금리 결정…연 3.25%로 올릴까",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cfc623aa480047cc"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "US proposes new tariffs on 14 trading partners, including Taiwan, China",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15SWdzZE12d3BTX2NwazVQclJqS1BIS0YzWFF4RDBMeGpuQ2ctenFlYVM0b1o4d0lJWWhiRHdudWJ5M2FUdDlZUENhZVljamFCa2ZFek5fQUFnMTI1Sks1cDJ2SGgtNkVHc3o2bDJ0NnBHSllBWXdIZw?oc=5",
-   "published_utc": "2026-11-25T16:00:00+00:00",
-   "title_original": "US proposes new tariffs on 14 trading partners, including Taiwan, China",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "562afb1043f43042"
   },
   {
    "source_id": "manual_ia",
