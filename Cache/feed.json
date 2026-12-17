@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T05:02:44.398040+00:00",
- "collected_at_utc": "2026-12-17T05:02:44.398040+00:00",
+ "generated_at_utc": "2026-12-17T05:12:48.099908+00:00",
+ "collected_at_utc": "2026-12-17T05:12:48.099908+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 993,
   "china": 908,
-  "taiwan": 309,
-  "korea": 790
+  "taiwan": 307,
+  "korea": 792
  },
- "elapsed_s": 30.9,
+ "elapsed_s": 27.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T17:05:00+00:00"
+   "newest": "2026-12-17T04:28:39+00:00"
   },
   {
    "source_id": "ft",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-17T04:42:41+00:00"
+   "newest": "2026-12-17T05:02:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-16T20:49:22+00:00"
+   "newest": "2026-12-17T04:44:16+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T05:01:30+00:00"
+   "newest": "2026-12-17T05:11:27+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-17T03:45:17+00:00"
+   "newest": "2026-12-17T05:02:08+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:42:27+00:00"
+   "newest": "2026-12-17T04:45:34+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
+   "url": "https://www.investing.com/news/stock-market-news/samsung-to-increase-chips-investment-in-texas-to-133-billion-5090564",
+   "published_utc": "2026-12-17T05:00:40+00:00",
+   "title_original": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dd71549e11e40151"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -5022,6 +5039,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "뉴닉",
+   "title_en": "Prices of daily necessities rise more frequently after the war in the Middle East. Why does the Bank of Korea expect the hikes to continue until next year? 🛒",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jSlNZUHVvZmduQi1QcHc4LU4zLUotenVCc09Ub3ZBTWpPTllTSkhHN2VSOTdXVjB3dVNIWWdZc0o1M0pvc05WRlBPR002dXNXUlhR?oc=5",
+   "published_utc": "2026-12-15T09:50:58+00:00",
+   "title_original": "중동 전쟁 후 생필품값 더 자주 오른다, 한국은행이 내년까지 인상 이어질 것으로 본 이유는? 🛒",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "83e96f834292bcd8"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "주간한국",
    "title_en": "The base interest rate was raised due to the semiconductor boom... ‘Speed ​​control theory’ at the Monetary Policy Committee",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xb0xoNXZGYk1OZm5qMnlCSmJJdnU5OWsta09GMlRvZEZoTnFybDljN3lWcjZCY2EzMDB5R1Nfd0tPdzI5bVJMUkhCaUNPNnd6UkRiMFlsWnRCbXNxRXllQkd6VDRCV3RPM3RhZnF2T1TSAXRBVV95cUxONkVOcjhLZHY0YmxLb2VEZU5Hd3M3WUI1N1NxYmtpUGFsVzNZb2RJclo4TFp0MnZWTTdJNGNsUV9LaGNDNkxoM3F6bWhTY2pEVGxJeWlINERIajAwbkd1SndZVFlSM3R3WENobzZFTkVCRG1PdQ?oc=5",
@@ -5429,7 +5463,7 @@
   },
   {
    "source_id": "gn_cn_scmp",
-   "source_name": "SCMP",
+   "source_name": "South China Morning Post",
    "title_en": "Export juggernaut: Ningbo joins China’s trillion-yuan club amid Western pushback",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcmpPRE5IRGlsUWc2Q0RWMTI3WHFkYjhlR1haX3pUa1p3azE4VTVrM3kzb3VlUHhZcWxkQ3dKajBfTGNUOG9rWHdDNzVHRDFxWURZUHFCbTdSU1cyRk55cE1aNDFpWnlwUEFiQ0RIenltWmxnemQwQ25rTXVIZ2x6LXRuQzhHX3NVQ3ZJTTBoeV95UFhiZGMtdVlwSU1DQTFmZXRSMHRCRWMxTF9ZV1g2bXFicUU1SlFrS1ZHelVQUGF1Z2E2cWh1aEltaE00YkQtVmNtQU5LQzU5d9IB2gFBVV95cUxPMjMzSGF0a1VVN29YQl9iTGx3YWQ5ZzdWMkZhM2tPbUM5QmlCOEtvR1h0WTdiUGhQbmR4SVpTejNJYjNOZ0VLTUZ3SjliWjJGTWZLRUhSNGZubDJfb2xHQmlMeWtfSjlON3BENjZEdU5NOXdpMklKTk82Y3A3ek9oQXlkbGpqcU5kdWI2ZURqakUwTGw1X3ZpZGtfVGZ1czE1UVVhalh2YWFkV2g4N3F5S2hENHMtdkh4ZlR1eXBkY05yM25iUkZmd1JzbDBTdGNqUTZpTzVyeGdCZw?oc=5",
    "published_utc": "2026-12-15T07:00:11+00:00",
@@ -6304,7 +6338,7 @@
   },
   {
    "source_id": "gn_cn_scmp",
-   "source_name": "SCMP",
+   "source_name": "South China Morning Post",
    "title_en": "China’s sluggish retail sales test push to boost domestic demand",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZE1CWk4tdWdxRG5uRDFXYmNGNExUT1VYaXVZLXZ1U2NKT3I3OXBpSDc4MWRtQkUwZXVhZmEwWnZmQjJLVmZnQ2lTb0djNFZ2c094ZXFyNG50QjVjQWQzQ0JEQ0JFSDROSDdiWnZRRHRBUE1tSzBLb1MzUFV2NW40UVN3eXFfbk5QRHQ4Q3RBU29JYzhXS0tIdUUxTUxYcUxLb2RPdk5WZ0R2aEJtTXRvSWhfT1N2Ql9FWkNYQVNiME8xMC1Ia1lSNHdnQ2xmZ3lfeFh5b9IB1AFBVV95cUxQTHV5SXBpZngyM0RubVlYUVVabHJBSk10c0ZLblVTUkJlRy0tdlVmSldkN3FER1JmSjVHekpyeFpWYVRYZVZyaVNYUGJLeDhYRklEUlJiZ2ktVmlLRnhfNzc4cEphZTRfLTJwVEJjb0w4aGpLR2tmeW1YMl84NjRjcEFvYjdZaVIxOEQ2NTZlb2lFbTcwcVp3ejBnYjdDLUV5Y2wyVmtyLUw2ckU4TGhSUHFHcGNWQ2dqb2Z5eWFLQ0MwLTNuNUpMTjgtZWhLc3FSbS1kTA?oc=5",
    "published_utc": "2026-12-15T02:00:16+00:00",
@@ -51950,41 +51984,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4208c3bca0390476"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Manufacturers' business sentiment weakens amid AI concerns",
-   "url": "https://focustaiwan.tw/business/202611250013",
-   "published_utc": "2026-11-25T07:33:44+00:00",
-   "title_original": "Manufacturers' business sentiment weakens amid AI concerns",
-   "region": "taiwan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "50583491b9d196cf"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Maintenance and component demand lift profits across Taiwan's aerospace supply chain",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTJQQzFOdXpnVFBfQzdrZ3c4cUxfVVlSSnRXUzh1Wm5iOVd5RTJELW9IdWJJOGg0cXhaTjFsZ0FaQ2Y2N2ZhRzNQUm1SbzBsOS1OWnJSb3JJQVIzMXpSSjRfbURaZlRJNVU0V1pUTXZBTms2cm91dUI3WWR3bnl5N01SSmctRWx0UkpFMV96M3lkRnByYlloMmRzcWk?oc=5",
-   "published_utc": "2026-11-25T07:25:00+00:00",
-   "title_original": "Maintenance and component demand lift profits across Taiwan's aerospace supply chain",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "169e6a1a859c1110"
   },
   {
    "source_id": "manual_ia",

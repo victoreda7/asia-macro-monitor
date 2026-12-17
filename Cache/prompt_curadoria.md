@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T05:02:44.398040+00:00
+Última coleta: 2026-12-17T05:12:48.099908+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          993
   🇨🇳 China          908
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  790
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung to expand Texas chip investment to $133 billion, add three more plants
   - [japan] Expert analyzes the possibility of the Bank of Japan's "interest rate hike": "The timing and prices are influe
   - [china] China tech shares inch higher on chip hopes; broader market flat
   - [japan] Japan's crude import price hits yen record at $125.73 a barrel
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC confirma nova fábrica de US$ 22,6 bilhões no Texas
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7087 THURS VS 6.7061
   - [japan] Announcement of 2-year JGBs to Be Issued in January 2027
-  - [japan] Japan MOF To Auction Y2.8T Of 2-Year Govt Bonds Dec 24
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T05:02:45+00:00",
+      "published_utc": "2026-12-17T05:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
