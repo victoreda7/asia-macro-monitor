@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T22:12:47.775571+00:00
+Última coleta: 2026-12-17T22:22:47.084682+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1004
@@ -17,10 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
   - [japan] Dow Jones Industrial Average rises by $1,057, buying into high-tech stocks such as semiconductors
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
-  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
   - [japan] Breaking through the limits of the job-type that ``assigns people to jobs'' by combining it with a ``growth-or
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T22:12:48+00:00",
+      "published_utc": "2026-12-17T22:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
