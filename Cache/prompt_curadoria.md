@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T05:52:46.373389+00:00
+Última coleta: 2026-12-17T06:02:40.966154+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
   🇨🇳 China          910
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  791
+  🇹🇼 Taiwan         304
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Could Raise Rates Faster Than Market Pricing Suggests — Market Talk
+  - [korea] Samsung triples Texas chip investment to $133b in 2nm race with TSMC
   - [japan] BOJ Board Votes in Focus for Clues on Government's Policy Stance — Market Talk
   - [japan] Bank of Japan holds decision meeting, likely to raise policy interest rate to around 1.5%; final decision to b
   - [china] U.S., China Likely to Extend Trade Truce Soon — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
   - [china] On December 17, the central bank launched a 262.5 billion yuan overnight reverse repurchase operation.
   - [taiwan] TSMC Gains 3.5%; Foxconn Technology Up 1.9%
-  - [china] The central bank launched a 262.5 billion yuan overnight reverse repurchase operation in the open market
-  - [taiwan] Impact of "election interference" by Taiwanese Yakuza, China, and collusion of generated AI...Japan is not unr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T05:52:46+00:00",
+      "published_utc": "2026-12-17T06:02:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
