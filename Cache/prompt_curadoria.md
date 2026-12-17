@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T15:12:47.336400+00:00
+Última coleta: 2026-12-17T15:23:03.473095+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          892
+  🇯🇵 Japão          996
+  🇨🇳 China          894
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  791
+  🇰🇷 Coreia do Sul  790
 
 ## O que já está no feed (não repita)
 
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: HAVE 'STABLE' RELATIONSHIO WITH CHINA WHICH DID NOT GET ADVANCED CHI
+  - [china] Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing
+  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] US Senate Commission threatens to force Nvidia board to testify on chip exports to China
   - [china] China announces policy to extend US-China trade war ``truce''
-  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [japan] Japan finance minister says FX commitments with US unchanged
   - [taiwan] TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS AL
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
   - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
   - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
-  - [china] The 10-Point: Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up — WSJ Newsletter
-  - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T15:12:47+00:00",
+      "published_utc": "2026-12-17T15:23:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
