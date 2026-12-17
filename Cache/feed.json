@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T03:08:11.020738+00:00",
- "collected_at_utc": "2026-12-17T03:08:11.020738+00:00",
+ "generated_at_utc": "2026-12-17T03:12:41.719955+00:00",
+ "collected_at_utc": "2026-12-17T03:12:41.719955+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 986,
-  "china": 912,
+  "japan": 987,
+  "china": 911,
   "taiwan": 308,
   "korea": 794
  },
- "elapsed_s": 27.4,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T03:05:29+00:00"
+   "newest": "2026-12-17T03:06:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T02:06:57+00:00"
+   "newest": "2026-12-17T02:55:16+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T11:50:21+09:00"
+   "newest": "2026-12-17T12:09:44+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T02:04:38+00:00"
+   "newest": "2026-12-17T03:06:06+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T00:26:18+00:00"
+   "newest": "2026-12-17T03:06:06+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T03:06:53+00:00"
+   "newest": "2026-12-17T03:01:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T02:45:49+00:00"
+   "newest": "2026-12-17T02:53:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T08:26:57+00:00"
+   "newest": "2026-12-16T05:33:37+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -362,8 +362,8 @@
    "id": "4155908918e6c66f"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Bank of Japan preview December: 25 bps rate hike on tap, outlook in focus",
    "url": "https://www.investing.com/news/economy-news/bank-of-japan-preview-december-25-bps-rate-hike-on-tap-outlook-in-focus-5091499",
    "published_utc": "2026-12-17T02:55:16+00:00",
@@ -374,9 +374,26 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "7ba6a92638d0cda3"
+   "id": "0b7ca8d8c96bda6f"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Kochi Branch economic survey improves for 2 consecutive quarters [Kochi] (RKC Kochi Broadcasting)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tNXJjU09rNDRlYTNEQ0ZhRnpNNndESEhldFpLS1dGSXNkaHBSNE1ZOG1NWG1hdWJYOFZIRlJNcTlBRTVLdmJLSWVteGlWZVdET0ZuZnROVXBHTktibGxrMUM3Tm5YN1diZ3Z0OWdYZV9ubnB6Nl8tYjNQRllNV3c?oc=5",
+   "published_utc": "2026-12-17T02:53:00+00:00",
+   "title_original": "日銀高知支店の経済調査 2四半期連続で改善【高知】（RKC高知放送）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f438c30d0f263409"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -51961,23 +51978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b91a567c16499ee1"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中华网",
-   "title_en": "The central bank launches 500 billion reverse repurchase today to maintain ample liquidity",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxbEpUUFpmY0R2MDFyWlhKRzNGQzkyemNnSUNPelVJR3ZMaldKUDR2dzRZWWQxanM4c05OdUw4M21vaHlqenZmbm9kMS0zYmVidHg1X0UtTFp6MF9uS0ZETWpvaEZuZlNHaWxjeklGSng?oc=5",
-   "published_utc": "2026-11-25T03:56:38+00:00",
-   "title_original": "央行今日开展5000亿逆回购 保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "73c4ebf7902b9283"
   },
   {
    "source_id": "manual_ia",

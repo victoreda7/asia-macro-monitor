@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T03:08:11.020738+00:00
+Última coleta: 2026-12-17T03:12:41.719955+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          986
-  🇨🇳 China          912
+  🇯🇵 Japão          987
+  🇨🇳 China          911
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  794
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [korea] Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026
   - [japan] Bank of Japan preview December: 25 bps rate hike on tap, outlook in focus
+  - [japan] Bank of Japan Kochi Branch economic survey improves for 2 consecutive quarters [Kochi] (RKC Kochi Broadcasting
   - [japan] BOJ starting meeting to decide policy rate
   - [japan] Bank of Japan is expected to decide to raise interest rates three times a year for the first time in 37 years.
   - [taiwan] Real Estate Agent: Some banks are planning to raise mortgage interest rates after the central bank's Board of 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner
   - [japan] Neither fiscal collapse nor national debt collapse...The "real risks" that await Prime Minister Takaichi's "re
   - [japan] Well, the Financial Services Agency will also see it as a problem... If the interest rate is 4%, the interest 
-  - [japan] Kyocera President Sakushima talks about the path to doubling profit margins and improving ROE, and rebuilding 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T03:08:11+00:00",
+      "published_utc": "2026-12-17T03:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
