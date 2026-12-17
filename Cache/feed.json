@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-17T01:52:40.056905+00:00",
- "collected_at_utc": "2026-12-17T01:52:40.056905+00:00",
+ "generated_at_utc": "2026-12-17T02:02:55.789324+00:00",
+ "collected_at_utc": "2026-12-17T02:02:55.789324+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 305,
   "korea": 794
  },
- "elapsed_s": 27.7,
+ "elapsed_s": 32.4,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -51,7 +67,7 @@
    "ok": true,
    "count": 215,
    "error": "",
-   "newest": "2026-12-16T21:55:51+00:00"
+   "newest": "2026-12-17T00:30:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T01:42:31+00:00"
+   "newest": "2026-12-17T01:55:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-15T23:40:23+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T10:28:27+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-17T09:53:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T01:40:00+00:00"
+   "newest": "2026-12-17T02:01:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:37:29+00:00"
+   "newest": "2026-12-17T01:59:14+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,10 +339,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T05:33:37+00:00"
+   "newest": "2026-12-16T08:26:57+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "investing_live",
@@ -568,23 +571,6 @@
    "id": "6ff6a3f41b459cba"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
-   "published_utc": "2026-12-17T00:30:26+00:00",
-   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b9caad0c2d2f0284"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "[Tokyo Foreign Exchange] Dollar, low 162 yen level = flat pending the outcome of the Bank of Japan meeting (9:00 a.m. on the 17th) (Jiji Press)",
@@ -669,6 +655,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5eba4993721a400f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L0K4:0-chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/",
+   "published_utc": "2026-12-17T00:00:00+00:00",
+   "title_original": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1cf7e53d01a9a368"
   },
   {
    "source_id": "mof_jp",

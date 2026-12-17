@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T01:52:40.056905+00:00
+Última coleta: 2026-12-17T02:02:55.789324+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          984
@@ -30,12 +30,12 @@ Total: 3000 manchetes
   - [korea] S. Korean economy growing at solid pace, while consumption slows: finance ministry
   - [korea] Samsung Electronics plans nearly $96b in additional US chip investment in Texas
   - [japan] Yen Consolidates as BOJ's Two-Day Meeting Kicks Off — Market Talk
-  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = flat pending the outcome of the Bank of Japan meeting (9:
   - [japan] Interest Rate (December 16 2026)
   - [japan] JGB Futures Fall, Tracking Declines in Treasurys — Market Talk
   - [china] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain
   - [china] Lutnick, Commerce Department Deputies Presided Over Lax Enforcement of Flow of Chips to China, Sources Say — W
+  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [taiwan] Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
   - [china] China Leans on Novel Chip Designs to Outsmart US Tech Curbs
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T01:52:40+00:00",
+      "published_utc": "2026-12-17T02:02:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
