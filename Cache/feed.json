@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T05:22:44.332191+00:00",
- "collected_at_utc": "2026-12-17T05:22:44.332191+00:00",
+ "generated_at_utc": "2026-12-17T05:32:41.381402+00:00",
+ "collected_at_utc": "2026-12-17T05:32:41.381402+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 994,
-  "china": 908,
+  "china": 909,
   "taiwan": 306,
-  "korea": 792
+  "korea": 791
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,9 +49,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 215,
    "error": "",
-   "newest": "2026-12-17T03:51:22+00:00"
+   "newest": "2026-12-17T05:31:26+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T05:15:20+00:00"
+   "newest": "2026-12-17T05:24:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T13:27:11+09:00"
+   "newest": "2026-12-17T14:27:11+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T05:21:05+00:00"
+   "newest": "2026-12-17T05:30:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:59:49+00:00"
+   "newest": "2026-12-17T05:23:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:42:27+00:00"
+   "newest": "2026-12-17T04:45:34+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,7 +339,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T09:01:36+00:00"
+   "newest": "2026-12-16T08:26:57+00:00"
   }
  ],
  "falhas_seguidas": {},
@@ -555,24 +555,6 @@
    "id": "10ae27c80cb0e11a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S044:0-japan-s-fy-2027-new-debt-issuance-seen-around-40-trillion-yen-bloomberg-reports/",
-   "published_utc": "2026-12-17T03:55:08+00:00",
-   "title_original": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8958dc497bf3e19c"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Explainer-Japan’s yen intervention dilemma: When to act, and will it work?",
@@ -641,6 +623,24 @@
    "live_wire": false,
    "manual": false,
    "id": "cd62f1fd5f320aa0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E03C:0-japan-s-fy-2027-new-debt-issuance-seen-around-40-trillion-yen-bloomberg-reports/",
+   "published_utc": "2026-12-17T03:41:04+00:00",
+   "title_original": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eb5dc0a5f64bc418"
   },
   {
    "source_id": "investing_live",
@@ -6478,7 +6478,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83ekl0cTd4bjJ3WVhIclNmRVNyNXJuMVpjZEh1d0x4cHAwTFZ3M1BfSGdJdEZGckNyYktOUEdUbG1LVlJpRFM2UlNpQ0JmTXo2SUR5Z2gzb3o3MDdZS0hqakZKdHFHcnc0SDQ1TTdJWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份全国房地产市场基本情况",
    "region": "china",
@@ -6489,7 +6489,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "16e384de2e6b55b3"
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -6612,6 +6612,23 @@
    "live_wire": false,
    "manual": false,
    "id": "da7c8b2ada064772"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Yang Caifang, senior statistician of the Urban Department of the National Bureau of Statistics, interprets the statistical data on sales price changes of commercial housing in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hOFZfWWJ4RnV5SENPMDkyclJrOU5qZl9tVHR6bS1HeE1PQVBPNWxUdFNHalZhOHVOWTJGQy1BX1lEem05Tkg5a2hUOWJjbjRSeV9HVTAzaHE3ZFkxN1dyY1ZyS01EeVNOUGtld1J6NXVUa3c?oc=5",
+   "published_utc": "2026-12-15T01:30:00+00:00",
+   "title_original": "国家统计局城市司高级统计师杨彩芳解读2026年11月份商品住宅销售价格变动情况统计数据",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "97505e52b9ad6096"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51969,23 +51986,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b6ae99c639411b03"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UcUF1NDVFZWRjZmJOcTBQaTg5X01JVEVaenA0QzhGTG9Lc0tBa0pkOHFWVFNVNk0zSkNhdURJc21PTG5MSUJLamNZX01PdzBsRkg3azN4VQ?oc=5",
-   "published_utc": "2026-11-25T08:00:00+00:00",
-   "title_original": "Samsung Electronics, SK hynix plunge as Wall Street rally fades",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5b0645ea51a03c55"
   },
   {
    "source_id": "manual_ia",

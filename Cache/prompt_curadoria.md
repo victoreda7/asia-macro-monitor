@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T05:22:44.332191+00:00
+Última coleta: 2026-12-17T05:32:41.381402+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          994
-  🇨🇳 China          908
+  🇨🇳 China          909
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  792
+  🇰🇷 Coreia do Sul  791
 
 ## O que já está no feed (não repita)
 
@@ -29,11 +29,11 @@ Total: 3000 manchetes
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
   - [korea] Samsung to increase AI chips investment in Texas to $133 billion
-  - [japan] Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports
   - [japan] Explainer-Japan’s yen intervention dilemma: When to act, and will it work?
   - [japan] Japan interest rates could climb above 2% next year, economists say
   - [china] China's yuan heads for 11th straight day of losses despite PBOC signal
   - [japan] Consumption tax reduction on food items will affect restaurants
+  - [japan] Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports
   - [korea] Why is Samsung Electronics stock rallying today?
   - [japan] Auction Result of 20-Year JGBs on December 17, 2026
   - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement as we wait and see before the Bank of Japa
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T05:22:44+00:00",
+      "published_utc": "2026-12-17T05:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
