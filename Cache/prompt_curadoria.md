@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T08:32:41.189707+00:00
+Última coleta: 2026-12-17T08:42:39.887610+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1002
-  🇨🇳 China          899
+  🇯🇵 Japão          1004
+  🇨🇳 China          896
   🇹🇼 Taiwan         302
-  🇰🇷 Coreia do Sul  797
+  🇰🇷 Coreia do Sul  798
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement in the final stage as we wait for the Bank
   - [china] China tech shares inch higher on chip hopes; broader market flat
   - [japan] Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes 
+  - [china] Bitcoin recovers $45,000 as tech stocks rise amid US-China chip optimism
   - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
   - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
   - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
@@ -46,6 +48,7 @@ Total: 3000 manchetes
   - [korea] Bank of Korea staff protest possible relocation, union threatens walkout
   - [korea] Kospi Rises for Second Consecutive Session; Chip, Bank Stocks Advance
   - [japan] Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen
+  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement ahead of Bank of Japan results announcemen
   - [japan] BOJ Unlikely to Sound Overly Dovish or Hawkish Friday — Market Talk
   - [japan] BOJ Commitment to 2% Rate Could Curb Yen Weakness — Market Talk
   - [japan] Auction Result of 20-Year JGBs on December 17, 2026 (For JGB Market Special Participants)
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Could Raise Rates Faster Than Market Pricing Suggests — Market Talk
   - [korea] Samsung triples Texas chip investment to $133b in 2nm race with TSMC
   - [japan] BOJ Board Votes in Focus for Clues on Government's Policy Stance — Market Talk
-  - [japan] Bank of Japan holds decision meeting, likely to raise policy interest rate to around 1.5%; final decision to b
-  - [china] U.S., China Likely to Extend Trade Truce Soon — Market Talk
-  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T08:32:41+00:00",
+      "published_utc": "2026-12-17T08:42:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

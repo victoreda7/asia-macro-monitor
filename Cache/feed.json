@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T08:32:41.189707+00:00",
- "collected_at_utc": "2026-12-17T08:32:41.189707+00:00",
+ "generated_at_utc": "2026-12-17T08:42:39.887610+00:00",
+ "collected_at_utc": "2026-12-17T08:42:39.887610+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1002,
-  "china": 899,
+  "japan": 1004,
+  "china": 896,
   "taiwan": 302,
-  "korea": 797
+  "korea": 798
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T02:17:00+00:00"
+   "newest": "2026-12-17T08:31:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T08:23:26+00:00"
+   "newest": "2026-12-17T08:35:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T17:18:26+09:00"
+   "newest": "2026-12-17T17:18:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:32:28+00:00"
+   "newest": "2026-12-17T08:28:40+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T08:32:24+00:00"
+   "newest": "2026-12-17T08:41:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:20:24+00:00"
+   "newest": "2026-12-17T08:30:18+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement in the final stage as we wait for the Bank of Japan (5 p.m. on the 17th) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lUTZLNnNiVmk4bTdPM3ZnUkFDWGVKQ2RkcUxKa050R00wX1FZWTVsQXBFS0FzS2UtNWxkQU44MDdkdjVjWlJUVzVFdGtocnpkX3hSZ29sdUZxQkhOWlVnbmFUbFZxZ0hqc3puLUFwN1Jlblh5OVlveTZZLXRhUFk?oc=5",
+   "published_utc": "2026-12-17T08:30:18+00:00",
+   "title_original": "〔東京外為〕ドル、162円台前半＝終盤も日銀待ちで小動き（17日午後5時）（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9aa1de2dbc1c58d5"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China tech shares inch higher on chip hopes; broader market flat",
@@ -377,6 +395,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a823c1bc5b8111dd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Cointelegraph",
+   "title_en": "Bitcoin recovers $45,000 as tech stocks rise amid US-China chip optimism",
+   "url": "https://www.tradingview.com/news/cointelegraph:c6d02349abc81:0/",
+   "published_utc": "2026-12-17T08:17:35+00:00",
+   "title_original": "Bitcoin recupera US$ 45 mil com alta das ações de tecnologia em meio ao otimismo sobre chips entre EUA e China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "5dbf7a89c8661503"
   },
   {
    "source_id": "tradingview_live",
@@ -844,6 +879,24 @@
    "live_wire": true,
    "manual": false,
    "id": "eeb593180efd6203"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement ahead of Bank of Japan results announcement (3:00 p.m. on the 17th) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaUZ6Z0N5NGdPSzZVb3NoUHhPNmRiSDNMQ0tvQVpfQ2VfVzZlbVVlSVAxeTZCRGFsaE95WE1IYXRvZjJydnl5cTJZZTBBa3RrcHZmWm5JMTlpSzVkZWxDLU95SlNwVTJwYXNoSmxYNDVkZkNvaVFWRm9YamkwZGM?oc=5",
+   "published_utc": "2026-12-17T06:30:12+00:00",
+   "title_original": "〔東京外為〕ドル、162円台前半＝日銀結果公表を控え小動き（17日午後3時）（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc27c1e506cd657a"
   },
   {
    "source_id": "tradingview_live",
@@ -1719,23 +1772,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a989134b73fbbbd2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7087 THURS VS 6.7061",
-   "url": "https://www.tradingview.com/news/dpa_afx:959e6141a9125:0-china-sets-yuan-central-parity-at-6-7087-thurs-vs-6-7061/",
-   "published_utc": "2026-12-17T01:31:44+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7087 THURS VS 6.7061",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "965e6603b2098fa8"
   },
   {
    "source_id": "mof_jp",
@@ -7099,6 +7135,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4cf3604db27a4f24"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "메디컬투데이",
+   "title_en": "Banks lower lending rates despite interest rate hike... Deposit-to-deposit interest rate gap collapsed by 1% point",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96QnI4SGsyNmZCNkdrS2Jid2poZUhQV2w2Y1RrSkYzN3phQjFqTDdiUEtRMVpuMW9sZDg5cXlBYVd1RUtfYzJVNS03R2E3WnJydEVRWjhGVW1jdm9Bc3Y3bWVhOEgyNzFvTEx2bA?oc=5",
+   "published_utc": "2026-12-15T01:55:09+00:00",
+   "title_original": "기준금리 인상에도 대출금리 내리는 은행권…예대금리차 1%p 붕괴",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "84b00dad258e15d2"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -15338,10 +15391,10 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스TV",
+   "source_name": "연합뉴스",
    "title_en": "US interest rate hike... Will the Bank of Korea implement further tightening measures?",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWUDJ5eHVpMGFLUXotYS1jNUtET3poS3RDNUhmY3Q5WGU4bGNaRnpRbHhtem0tT0tPOTMtczBtWmwycWR1T0RoYkdob1FCbzJhQmdnZlVtUVJ3TmhPTzNUM3hnUTJmREk?oc=5",
-   "published_utc": "2026-12-10T12:18:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tellPajdjMHJUa1FvS1liSXFsSHJ6V3d1UWNvMGlNaDNObkM0NEdmRFpjeUZFVDR4aDVBTDZIZE1xenlGdFZxNG5kNHNOcWd2eFlKS29Iai00RDjSAWBBVV95cUxPLUhNejFBWGxDZGRoVWx6ck95Qi1SekJZX19McWFQN3FGdU1CU25MU214RmoxT1FBU1dzeTE2ekRDNmhuaDhSRm0yaG1ockVHRmNOeVViN1VydXJyd2tqUEg?oc=5",
+   "published_utc": "2026-12-10T12:18:34+00:00",
    "title_original": "미국 기준금리 인상…한은, 추가 긴축 나서나",
    "region": "korea",
    "topics": [
@@ -15351,7 +15404,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f8f72daa8bcc175"
+   "id": "8151b397b548e140"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -51945,57 +51998,6 @@
    "live_wire": true,
    "manual": false,
    "id": "24f9598aad13c4c8"
-  },
-  {
-   "source_id": "scmp_business",
-   "source_name": "SCMP Business",
-   "title_en": "Could potential US tariffs put the US-China trade truce at risk?",
-   "url": "https://www.scmp.com/economy/global-economy/article/3375790/could-potential-us-tariffs-put-us-china-trade-truce-risk",
-   "published_utc": "2026-11-25T13:39:44+00:00",
-   "title_original": "Could potential US tariffs put the US-China trade truce at risk?",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "980f0e3afbe74eee"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "U.S. Set to Raise Tariffs on China, EU and Others — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261125003755:0-u-s-set-to-raise-tariffs-on-china-eu-and-others-wsj/",
-   "published_utc": "2026-11-25T13:36:00+00:00",
-   "title_original": "U.S. Set to Raise Tariffs on China, EU and Others — WSJ",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1d285b99160c6407"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "China Southern Airlines Subsidiary Orders 50 Boeing Aircraft For $7.4 Bln",
-   "url": "https://www.tradingview.com/news/dpa_afx:74edc32a9cbd5:0-china-southern-airlines-subsidiary-orders-50-boeing-aircraft-for-7-4-bln/",
-   "published_utc": "2026-11-25T13:17:51+00:00",
-   "title_original": "China Southern Airlines Subsidiary Orders 50 Boeing Aircraft For $7.4 Bln",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1647e7321fd7f65b"
   },
   {
    "source_id": "manual_ia",
