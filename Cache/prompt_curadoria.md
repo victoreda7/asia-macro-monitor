@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T19:32:48.826560+00:00
+Última coleta: 2026-12-17T19:42:43.709808+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
@@ -17,12 +17,13 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
+  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [korea] Samsung Raises Texas Chip Investment to $133 Billion
   - [china] Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today
   - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
-  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] Nvidia shares soar as Lutnick advocates for controls on chips for China
   - [japan] Japan's FY2027 budget to hit record high above 140 trillion yen: sources
   - [china] Senator Says Chip Smuggling Helped China Cut Into U.S. Lead on AI — WSJ
@@ -44,7 +45,6 @@ Total: 3000 manchetes
   - [japan] Japan finance minister says FX commitments with US unchanged
   - [taiwan] TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS AL
-  - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: H200 NVIDIA CHIP SALES LICENSES WERE SHARED WITH MAJOR US AGENCIES; 
   - [taiwan] US COMMERCE'S LUTNICK OPENNING STATEMENT/SEN BANKING: RAMPING UP DOMESTIC CHIP PRODUCTION, INCLUDING TSMC'S; H
   - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T19:32:49+00:00",
+      "published_utc": "2026-12-17T19:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
