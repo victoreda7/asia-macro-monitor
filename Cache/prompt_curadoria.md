@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T17:12:48.590463+00:00
+Última coleta: 2026-12-17T17:22:40.626485+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          995
-  🇨🇳 China          902
-  🇹🇼 Taiwan         317
+  🇨🇳 China          903
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  786
 
 ## O que já está no feed (não repita)
 
+  - [china] Nvidia shares soar as Lutnick defends controls on chip exports to China
   - [china] Senator Says Chip Smuggling Helped China Cut Into U.S. Lead on AI — WSJ
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: IF CHINA EVER ATTACKS TAIWAN 'WE ARE IN BIG TROUBLE' BECAUSE TAIWAN 
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: NOT IN A TRADE WAR WITH CHINA, WE'RE IN AN A.I. RACE; NEED CHINA'S C
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
   - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
   - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
-  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T17:12:48+00:00",
+      "published_utc": "2026-12-17T17:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
