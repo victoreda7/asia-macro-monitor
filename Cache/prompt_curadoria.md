@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T11:42:40.174597+00:00
+Última coleta: 2026-12-17T11:52:52.385208+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1004
-  🇨🇳 China          895
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  796
+  🇯🇵 Japão          1002
+  🇨🇳 China          892
+  🇹🇼 Taiwan         309
+  🇰🇷 Coreia do Sul  797
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
+  - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
+  - [taiwan] 央行鬆綁房市管制建築業者籲恢復第2戶寬限期| 產經
+  - [taiwan] 美議員查輝達晶片流向經部：積極研議擴大出口管制| 產經
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
   - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
@@ -27,6 +31,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan hikes benchmark interest rate to curb inflation for first time in three years
   - [taiwan] Taiwan Defies Stock Selloff With First Rate Hike Since 2024
   - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
+  - [korea] Samsung to Pour 180 Trillion Won Into U.S. Ahead of South Korea–U.S. Summit, Add Three More Foundries
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
   - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
   - [china] China signals extension of US trade war truce
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK union threatens general strike over proposed relocation to Sejong; incumbent, ex-BOK chiefs cry foul
   - [taiwan] Taiwan hikes benchmark interest rate, as expected
   - [taiwan] Yongqing Housing Survey: Some banks are planning to raise interest rates after the central bank meeting. House
-  - [japan] [Tokyo Foreign Exchange] Dollar, low 162 yen level = small movement in the final stage as we wait for the Bank
-  - [china] China tech shares inch higher on chip hopes; broader market flat
-  - [japan] Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes 
-  - [china] Bitcoin recovers $45,000 as tech stocks rise amid US-China chip optimism
-  - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T11:42:40+00:00",
+      "published_utc": "2026-12-17T11:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
