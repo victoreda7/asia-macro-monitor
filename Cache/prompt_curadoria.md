@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T11:32:41.436462+00:00
+Última coleta: 2026-12-17T11:42:40.174597+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1004
@@ -44,6 +44,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
   - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
+  - [china] China hints at potential foreign subsidy probes against EU firms
   - [taiwan] The central bank raises interest rates by half, ending the 10-year freeze on interest rates and loosening cont
   - [taiwan] The central bank raises interest rates by half and the discount rate reaches a new high in 18 years, and the h
   - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan likely to raise interest rates for the first time in three months Expert: ``Interest rate hikes 
   - [china] Bitcoin recovers $45,000 as tech stocks rise amid US-China chip optimism
   - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
-  - [china] Swiss Watch Exports Propelled by US Growth Amid China Downturn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T11:32:41+00:00",
+      "published_utc": "2026-12-17T11:42:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
