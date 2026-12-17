@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T17:52:44.614999+00:00",
- "collected_at_utc": "2026-12-17T17:52:44.614999+00:00",
+ "generated_at_utc": "2026-12-17T18:03:01.589726+00:00",
+ "collected_at_utc": "2026-12-17T18:03:01.589726+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 997,
+  "japan": 998,
   "china": 903,
-  "taiwan": 316,
+  "taiwan": 315,
   "korea": 784
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 47.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 161,
    "error": "",
-   "newest": "2026-12-17T17:44:16+00:00"
+   "newest": "2026-12-17T17:47:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T00:49:00+00:00"
+   "newest": "2026-12-17T01:23:01+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T17:51:23+00:00"
+   "newest": "2026-12-17T18:01:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound",
+   "url": "https://www.tradingview.com/news/gurufocus:2842c4c5f094b:0-advantest-stocks-jump-8-24-as-ai-test-demand-powers-tokyo-chip-rebound/",
+   "published_utc": "2026-12-17T17:56:38+00:00",
+   "title_original": "Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "217995891aca4bec"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209",
+   "published_utc": "2026-12-17T17:44:47+00:00",
+   "title_original": "US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f5f209eb83158a21"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -601,24 +636,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c4854bfa807d7de7"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-   "url": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209",
-   "published_utc": "2026-12-17T14:54:24+00:00",
-   "title_original": "US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f5f209eb83158a21"
   },
   {
    "source_id": "tradingview_live",
@@ -1279,23 +1296,6 @@
    "live_wire": true,
    "manual": false,
    "id": "108d22a98257b8d6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Taiwan Raises Interest Rates for First Time Since 2024 — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217002067:0-taiwan-raises-interest-rates-for-first-time-since-2024-update/",
-   "published_utc": "2026-12-17T10:33:00+00:00",
-   "title_original": "Taiwan Raises Interest Rates for First Time Since 2024 — Update",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "824da7853d04e7dc"
   },
   {
    "source_id": "investing_live",

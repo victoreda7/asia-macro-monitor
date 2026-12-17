@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T17:52:44.614999+00:00
+Última coleta: 2026-12-17T18:03:01.589726+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
+  🇯🇵 Japão          998
   🇨🇳 China          903
-  🇹🇼 Taiwan         316
+  🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  784
 
 ## O que já está no feed (não repita)
 
+  - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
+  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] Nvidia shares soar as Lutnick defends controls on chip exports to China
   - [china] Senator Says Chip Smuggling Helped China Cut Into U.S. Lead on AI — WSJ
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: IF CHINA EVER ATTACKS TAIWAN 'WE ARE IN BIG TROUBLE' BECAUSE TAIWAN 
@@ -32,7 +34,6 @@ Total: 3000 manchetes
   - [japan] TTCL PCL Awarded A New Construction Project In Vietnam Worth JPY 1.04 Billion
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: HAVE 'STABLE' RELATIONSHIO WITH CHINA WHICH DID NOT GET ADVANCED CHI
   - [china] Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing
-  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] US Senate Commission threatens to force Nvidia board to testify on chip exports to China
   - [china] China announces policy to extend US-China trade war ``truce''
   - [japan] Japan finance minister says FX commitments with US unchanged
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
   - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
-  - [japan] BREAKING NEWS: Japan's FY2027 budget to top 140 tril. yen in record high: sources
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T17:52:44+00:00",
+      "published_utc": "2026-12-17T18:03:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
