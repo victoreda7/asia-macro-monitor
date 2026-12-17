@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T10:56:27.384317+00:00
+Última coleta: 2026-12-17T11:02:51.880008+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1007
-  🇨🇳 China          894
-  🇹🇼 Taiwan         304
+  🇯🇵 Japão          1005
+  🇨🇳 China          895
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
+  - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
   - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
   - [china] The 10-Point: Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up — WSJ Newsletter
   - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
@@ -39,6 +41,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
   - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
+  - [taiwan] The central bank raises interest rates by half, ending the 10-year freeze on interest rates and loosening cont
   - [taiwan] The central bank raises interest rates by half and the discount rate reaches a new high in 18 years, and the h
   - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
   - [taiwan] Taiwan central bank raises rates to 2.125% for first time since 2024
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
   - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
   - [japan] [October retail prices] The cost of a single car wash in Tokyo's wards is 1,651 yen, the highest among the 47 
-  - [china] Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue
-  - [korea] Roughly One in Three Units at Raemian One Bailey, a ‘Symbol of Gangnam Home Prices,’ Is Listed for Sale
-  - [taiwan] U.S. lifts import restrictions on Taiwan-made Giant bicycles
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T10:56:27+00:00",
+      "published_utc": "2026-12-17T11:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
