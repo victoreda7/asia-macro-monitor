@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T14:02:50.242905+00:00
+Última coleta: 2026-12-17T14:12:56.291513+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          999
-  🇨🇳 China          890
+  🇯🇵 Japão          998
+  🇨🇳 China          891
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report
+  - [korea] The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com
   - [taiwan] Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
   - [taiwan] The central bank raised interest rates by half and significantly relaxed housing market controls. A quick look
@@ -26,13 +28,13 @@ Total: 3000 manchetes
   - [china] Why Bessent warned the Fed against over-tightening – and what it means for China
   - [taiwan] Foxconn says Nvidia AI chips stolen in Taiwan
   - [taiwan] The central bank relaxes housing market controls and construction companies call for the restoration of the gr
-  - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
   - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
   - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
   - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
+  - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
   - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China signals extension of US trade war truce
   - [korea] Samsung vai ampliar investimento em chips no Texas para US$133 bi e construir mais três fábricas
   - [japan] Global LNG market to tighten this winter, Japan gas industry head says
-  - [japan] Bank of Japan to raise interest rates three times a year for the first time in 37 years? How to protect househ
-  - [taiwan] Central bank raises interest rates by 12.5 basis points
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T14:02:50+00:00",
+      "published_utc": "2026-12-17T14:12:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

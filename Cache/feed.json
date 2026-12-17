@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-17T14:02:50.242905+00:00",
- "collected_at_utc": "2026-12-17T14:02:50.242905+00:00",
+ "generated_at_utc": "2026-12-17T14:12:56.291513+00:00",
+ "collected_at_utc": "2026-12-17T14:12:56.291513+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 999,
-  "china": 890,
+  "japan": 998,
+  "china": 891,
   "taiwan": 319,
   "korea": 792
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-17T14:01:09+00:00"
+   "newest": "2026-12-17T14:02:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T13:43:54+00:00"
+   "newest": "2026-12-17T14:01:09+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T10:38:29+00:00"
+   "newest": "2026-12-17T11:22:23+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:23:01+00:00"
+   "newest": "2026-12-17T00:49:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T13:11:40+00:00"
+   "newest": "2026-12-17T13:53:27+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T14:01:48+00:00"
+   "newest": "2026-12-17T14:12:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T13:51:00+00:00"
+   "newest": "2026-12-17T13:57:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T11:27:29+00:00"
+   "newest": "2026-12-17T13:37:14+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
+   "newest": "2026-12-17T07:10:57+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 1
+  "ked_global": 2
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report",
+   "url": "https://www.tradingview.com/news/seekingalpha:73188554f094b:0-chinese-ai-companies-seek-to-cut-memory-chip-orders-from-samsung-sk-hynix-report/",
+   "published_utc": "2026-12-17T14:08:34+00:00",
+   "title_original": "Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e95772ca788f1fd3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217004695:0-the-chip-stocks-set-to-benefit-from-samsung-s-133-billion-texas-bet-barrons-com/",
+   "published_utc": "2026-12-17T14:03:00+00:00",
+   "title_original": "The Chip Stocks Set to Benefit From Samsung's $133 Billion Texas Bet — Barrons.com",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0733973b99798407"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -504,24 +538,6 @@
    "id": "8a44131ab03bbdc8"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increases. Qing'an loan interest rate rises from 1.9%",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mTTN1NGhNZmgwd1JnNkhMZUtNbXhDenFreVlkdjJBSjl0YmFxb2tZcFNuSjJxLWJVOTNmamc2WkFGbTYzQkJ4ZjFVajM4cVoxZjZDOVh4Z1JabjBob2c?oc=5",
-   "published_utc": "2026-12-17T13:07:00+00:00",
-   "title_original": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1f21b581918b45e4"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "USD/JPY Extends Losses, Now Down 0.7% To 161.11",
@@ -625,6 +641,24 @@
    "live_wire": false,
    "manual": false,
    "id": "045e61ce750788bb"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increases. Qing'an loan interest rate rises from 1.9%",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mTTN1NGhNZmgwd1JnNkhMZUtNbXhDenFreVlkdjJBSjl0YmFxb2tZcFNuSjJxLWJVOTNmamc2WkFGbTYzQkJ4ZjFVajM4cVoxZjZDOVh4Z1JabjBob2c?oc=5",
+   "published_utc": "2026-12-17T12:05:00+00:00",
+   "title_original": "央行升息半碼房貸族壓力增 青安貸款利率1.9%起跳",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f21b581918b45e4"
   },
   {
    "source_id": "investing_live",
@@ -1695,23 +1729,6 @@
    "id": "5d1dcf5f0052249a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R1B1:0-sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems/",
-   "published_utc": "2026-12-17T07:26:40+00:00",
-   "title_original": "SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d72770eecd221784"
-  },
-  {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
@@ -1832,24 +1849,6 @@
    "live_wire": false,
    "manual": false,
    "id": "660ca9ffa7c57e97"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Stronger Japan Inflation Likely to Cement BOJ Rate-Hike View — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217000797:0-stronger-japan-inflation-likely-to-cement-boj-rate-hike-view-market-talk/",
-   "published_utc": "2026-12-17T06:59:00+00:00",
-   "title_original": "Stronger Japan Inflation Likely to Cement BOJ Rate-Hike View — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "28e9e6e9bd795898"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -12215,6 +12214,24 @@
    "id": "ad51ec561f5fbf36"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券时报",
+   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmUDV2eks3RUV4cWJvVGFFNWtJX0VTUlZZdlZkcFJ4VEdwOHlzQmswbkRaQW5lb3U5Z1ZBMFFPbGFuYmo2Q3JJSHU0UGZNQlZ2MHRPZEpHMnJMLU5ObHc?oc=5",
+   "published_utc": "2026-12-12T04:52:00+00:00",
+   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3827c4910089d75b"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Wei Shangao takes over from Pelosi and advocates strict control of AI chip exports",
@@ -15567,24 +15584,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a2d93f0f707f0d75"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36Kr",
-   "title_en": "Central Bank: Comprehensive use of various monetary policy tools such as RRR cuts and interest rate cuts to maintain sufficient liquidity",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lRFRpbER5ejU0alZHSVEzOE1mUjVkd196SnBQTlA2eHVfUEhhdGY2cVptaWpwZkVWb1FJU2NJZDU2T0lKOVJqSU4xaUdoTHdtT3lYWElVUkk1UTA?oc=5",
-   "published_utc": "2026-12-10T19:37:00+00:00",
-   "title_original": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a2ff0bba642bfc64"
   },
   {
    "source_id": "investing_live",
@@ -20390,6 +20389,25 @@
    "id": "550699891e98461e"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oSWctdEVHUnN5aDNQY05TSFlaYUxDYXNYY2d6ekp4Mk1rOTZCcTJncEJBS2thTEx2d1hGYXBfSjVoVGJscEFjYTdvWm9iaGN6alR4MUEyMDd2Zw?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5f652bb1538769db"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Stock prices fall, sell orders mainly related to semiconductors",
@@ -21847,25 +21865,6 @@
    "live_wire": true,
    "manual": false,
    "id": "18bb05b0b7944d8e"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oSWctdEVHUnN5aDNQY05TSFlaYUxDYXNYY2d6ekp4Mk1rOTZCcTJncEJBS2thTEx2d1hGYXBfSjVoVGJscEFjYTdvWm9iaGN6alR4MUEyMDd2Zw?oc=5",
-   "published_utc": "2026-12-08T23:00:08+00:00",
-   "title_original": "Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5f652bb1538769db"
   },
   {
    "source_id": "gn_kr_yonhap",
