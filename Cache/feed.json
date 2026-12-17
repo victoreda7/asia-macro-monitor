@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-17T04:12:54.033828+00:00",
- "collected_at_utc": "2026-12-17T04:12:54.033828+00:00",
+ "generated_at_utc": "2026-12-17T04:22:43.015163+00:00",
+ "collected_at_utc": "2026-12-17T04:22:43.015163+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 307,
   "korea": 791
  },
- "elapsed_s": 32.5,
+ "elapsed_s": 27.4,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -65,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 214,
+   "count": 215,
    "error": "",
    "newest": "2026-12-17T03:51:22+00:00"
   },
@@ -190,6 +174,22 @@
    "newest": "2026-12-17T02:51:00+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-17T13:10:12+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-17T12:04:27+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T04:11:06+00:00"
+   "newest": "2026-12-17T04:22:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,10 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T09:01:36+00:00"
+   "newest": "2026-12-16T08:26:57+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -364,6 +361,24 @@
    "live_wire": true,
    "manual": false,
    "id": "ed31216115df56fd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+   "url": "https://www.tradingview.com/news/stocktwits:3367f4c67094b:0-nvda-stock-rises-overnight-scott-bessent-signals-potential-china-chip-export-flexibility-as-new-generations-emerge/",
+   "published_utc": "2026-12-17T04:08:31+00:00",
+   "title_original": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "19f64ff9afda9378"
   },
   {
    "source_id": "tradingview_live",
@@ -51968,23 +51983,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a6c8fe6f92f97656"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China's YMTC boosted by Samsung and SK Hynix adopting its memory technology",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-s-ymtc-boosted-by-samsung-and-sk-hynix-adopting-its-memory-technology",
-   "published_utc": "2026-11-25T06:12:42.245462+00:00",
-   "title_original": "China's YMTC boosted by Samsung and SK Hynix adopting its memory technology",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1c1fcf0e47d1dcef"
   },
   {
    "source_id": "manual_ia",
