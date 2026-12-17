@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T11:02:51.880008+00:00
+Última coleta: 2026-12-17T11:12:47.271323+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1005
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] パラオ大統領が来週来日へ 高市首相と首脳会談
   - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
   - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
   - [china] US would not sell China AI chips more advanced than Nvidia's H200, says Bessent
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan Raises Interest Rates for First Time Since 2024 — Update
   - [china] Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200
   - [taiwan] Taiwan hikes benchmark interest rate to curb inflation for first time in three years
+  - [taiwan] Taiwan Defies Stock Selloff With First Rate Hike Since 2024
   - [china] Analysis: China’s Weak Consumer Demand Looms Larger as Export Tailwinds Fade
   - [taiwan] TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant
   - [japan] Economists Estimate Japan Interest Rates to Rise Above 2% Next Yr
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
   - [china] Swiss Watch Exports Propelled by US Growth Amid China Downturn
   - [japan] Bank of Japan monetary policy meeting begins; final decision on whether to raise interest rates for the third 
-  - [taiwan] Hitachi And Toshiba Sign An Additional Contract For 12 High-Speed Trainsets For Taiwan At Approximately 124 Bi
-  - [japan] [October retail prices] The cost of a single car wash in Tokyo's wards is 1,651 yen, the highest among the 47 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T11:02:52+00:00",
+      "published_utc": "2026-12-17T11:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
