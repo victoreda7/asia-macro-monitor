@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T16:42:44.964885+00:00
+Última coleta: 2026-12-17T16:50:54.072131+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          899
+  🇯🇵 Japão          995
+  🇨🇳 China          902
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  787
+  🇰🇷 Coreia do Sul  786
 
 ## O que já está no feed (não repita)
 
+  - [china] Senator Says Chip Smuggling Helped China Cut Into U.S. Lead on AI — WSJ
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: IF CHINA EVER ATTACKS TAIWAN 'WE ARE IN BIG TROUBLE' BECAUSE TAIWAN 
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: NOT IN A TRADE WAR WITH CHINA, WE'RE IN AN A.I. RACE; NEED CHINA'S C
   - [china] AMD Stocks Climb 6.79% as China Chip Export Hopes Fuel Chip Rally
   - [korea] SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply
   - [china] U.S. Allowed Nvidia to Sell 127,000 Chips to China — WSJ
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] The central bank raised interest rates by half and loosened real estate market controls. Real estate agents: t
   - [taiwan] The central bank raises interest rates by half the amount, and the pressure on mortgage loan borrowers increas
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
-  - [taiwan] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
-  - [taiwan] Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China
-  - [taiwan] Foxconn colabora com a polícia após relato de roubo de chips da Nvidia em Taiwan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T16:42:45+00:00",
+      "published_utc": "2026-12-17T16:50:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
