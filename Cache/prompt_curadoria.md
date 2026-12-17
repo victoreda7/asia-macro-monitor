@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T09:12:50.326360+00:00
+Última coleta: 2026-12-17T09:22:41.431490+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1004
-  🇨🇳 China          891
-  🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  798
+  🇯🇵 Japão          1005
+  🇨🇳 China          892
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [china] China tech stocks rise slightly on chip expectations
   - [taiwan] Taiwan's Central Bank Raises Rates for First Time in Over Two Years
   - [taiwan] Taiwan hikes benchmark interest rate to help curb inflation
+  - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
   - [taiwan] The central bank raises interest rates by half and the discount rate reaches a new high in 18 years, and the h
   - [korea] GenLayer: Bithumb opens GEN/KRW spot trading - 17 Dec 2026
   - [taiwan] Taiwan central bank raises rates to 2.125% for first time since 2024
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Government presents 14 areas of special account budget proposal, investment quota recommended by Prime Ministe
   - [japan] Bank of Japan to raise interest rates to 1.5% for the first time in 37 years (Jiji Press)
   - [taiwan] Government Yuan: Taiwan and the United States maintain close communication on export controls and continue to 
-  - [china] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
-  - [korea] Bank of Korea staff protest possible relocation, union threatens walkout
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T09:12:50+00:00",
+      "published_utc": "2026-12-17T09:22:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

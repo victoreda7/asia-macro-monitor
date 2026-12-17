@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T09:12:50.326360+00:00",
- "collected_at_utc": "2026-12-17T09:12:50.326360+00:00",
+ "generated_at_utc": "2026-12-17T09:22:41.431490+00:00",
+ "collected_at_utc": "2026-12-17T09:22:41.431490+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1004,
-  "china": 891,
-  "taiwan": 307,
-  "korea": 798
+  "japan": 1005,
+  "china": 892,
+  "taiwan": 308,
+  "korea": 795
  },
- "elapsed_s": 27.8,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T09:09:40+00:00"
+   "newest": "2026-12-17T09:12:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T08:42:27+00:00"
+   "newest": "2026-12-17T09:09:40+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T04:44:16+00:00"
+   "newest": "2026-12-17T09:12:10+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T18:09:45+09:00"
+   "newest": "2026-12-17T18:15:22+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T09:12:00+00:00"
+   "newest": "2026-12-17T09:22:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T09:01:00+00:00"
+   "newest": "2026-12-17T09:10:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:59:44+00:00"
+   "newest": "2026-12-17T07:59:43+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China tech stocks rise slightly on chip expectations",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S0M6:0/",
+   "published_utc": "2026-12-17T09:21:59+00:00",
+   "title_original": "Ações de tecnologia da China sobem ligeiramente com expectativa sobre chips",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "322425fa4eb11123"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -378,6 +395,24 @@
    "live_wire": true,
    "manual": false,
    "id": "6fbce9480ce2b333"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank relaxes four major restrictions on the housing market without limiting the loan percentage for the second household and raises the luxury line line | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51elluXzM3aGktQzRscDNkeTktTGtxaldnNk1RcWRTa09aeUY0REVYNXhmYWxNWXVmZGpseHRHQ0l5d0pIUUptalUxR043bk9UNnhFQkh3SFBjdWRsZUE?oc=5",
+   "published_utc": "2026-12-17T09:10:00+00:00",
+   "title_original": "央行房市管制4大鬆綁不限第2戶貸款成數、上調豪宅線| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "676d3e10b204e871"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1143,7 +1178,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWhDTXdkWi1wa01OMTZsYmx3cUprdjNJSGs4b0NTUzBBTDh1djRJaXBhVk9VNVRudWpJMUQwSzJKeE8tWHJoeWkwU3lvX3ctbHgwMjhUWVpXeWh2YlEwS3pGRS05c09lMVh1bVdLMXlwVlk4ZzhsVnJKNk9XSjNPVzQ1VXVMUW9PcE9oV2FjSk8tdVJfUmxSRWtqSmNGaFNTUnVtTktJVFN3Rzg?oc=5",
    "published_utc": "2026-12-17T06:09:00+00:00",
@@ -1388,7 +1423,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Japan Said to Expect Around 40 Trillion Yen of New Bonds in FY27",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaHgycEVjZG1lSmFncV93MnlGS2ZCMmxBVEVtMXpCZC0xODduUjNBeUNSSlFfdllhMlN4MWNTQjlNWFNDUFB2RGhpRDdTbDljblFYVFhqUUNpRWtyMUpaUHVBUGxZZlhOWjl3QVdwNGQxMG9USV80RXVmZUhGR1k0MmFzR3M0bHFOcFBSdHc5Nl9UTzYwa185cnNzdXNsaE1hN3daZS1OSldfT2hIZGNqZnQzRkQyUQ?oc=5",
    "published_utc": "2026-12-17T04:10:00+00:00",
@@ -1441,7 +1476,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFLYjZmQ0M2MUZSWDJtYzFobmh5Q2tORHpvSlFqYzlVLW52UnZmUTA2QnpkQ2kzM0JRTlVhYTRUOXhlOEsyY2p6VXRkbnZoMG9TWXhHVDUwY3otc19ORjVzZ3NVYkluX1hLMUk5YVFSR21waGtlNnV5bmRjSWdDY3NkSnotUEo1ZXEwTnlPVnFwOHNnWk9ETUxyZVZwX0JWcEtBSVFILXVKd0Y4Y1RKV3JhSQ?oc=5",
    "published_utc": "2026-12-17T03:58:00+00:00",
@@ -1633,23 +1668,6 @@
    "id": "7b3431cbf929edc5"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "CoinMarketCal",
-   "title_en": "Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026",
-   "url": "https://www.tradingview.com/news/coinmarketcal:1bf7d2a6c094b:0-notcoin-upbit-schedules-not-spot-trading-against-krw-and-usdt-by-17-dec-2026/",
-   "published_utc": "2026-12-17T03:00:30+00:00",
-   "title_original": "Notcoin: Upbit schedules NOT spot trading against KRW and USDT - By 17 Dec 2026",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4155908918e6c66f"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Bank of Japan preview December: 25 bps rate hike on tap, outlook in focus",
@@ -1737,6 +1755,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d766c824c91875d4"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Rising Japanese yields spur comeback in retail yen investment products",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV3QwenhlcmMwOUV3RUF4Um9hcFJSbGJYSWlnaVhrOV81LXo2b2JUMlRsYzlnZTJaZVZSQTlTMzNmMHFlQlQ4WTVGQWdVbVNLRGhiNks5cVd0dmp5N2ZTQU5pY09IN3F2SFZUWkR1Sko2S1U0d012d2Jsby05Z09RQ3NOc05STXk2clF2SGhVcS1MOVlZalViOEdMd2pQVmNETnhBR01iMjV5U2RrZllZSzNob3FWRWtJSHZMeg?oc=5",
+   "published_utc": "2026-12-17T02:32:22+00:00",
+   "title_original": "Rising Japanese yields spur comeback in retail yen investment products",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c42201e38d6354e8"
   },
   {
    "source_id": "nhk_economy",
@@ -6055,7 +6090,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "CEO스코어데일리",
    "title_en": "‘OK 4.3%’ Savings deposit interest rate on the rise… Banks also ‘fight back’ by launching 4.2% products",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZDJ5bjh2aUxLZlNIRFJMTkxiTkw0VnpoLWl4ZFFKaWItT2RXblRmb1ZYZGN2VDdBVFVJZ3ozemdXa2pLWXJpZXVfbXJKWHVfdWNQMjRudVUzN3cyT3VCXy1LTDl1dGd0WW9n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Y0lVTVl4WTNoSUZGYlppd0xpekF1US1FM0F4ZHd1TDVPamxVb0VpSFBING9TZ2lZZFJjdEdVTWNXeVRNcFByajFpS01pWnZmTGVmZzRrMGpCazBBUnNCVEI2SUtFMm8y?oc=5",
    "published_utc": "2026-12-15T08:09:57+00:00",
    "title_original": "‘OK 4.3%’ 저축銀 예금금리 오름세…은행권도 4.2% 상품 출시 ‘맞불’",
    "region": "korea",
@@ -6066,7 +6101,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "44d803955502dd3a"
+   "id": "0d401db08960844f"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6121,24 +6156,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e80b3893ae0f9aab"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "진주인터넷뉴스",
-   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_kr_bok",
@@ -9625,7 +9642,7 @@
   },
   {
    "source_id": "gn_cn_scmp",
-   "source_name": "SCMP",
+   "source_name": "South China Morning Post",
    "title_en": "China removes German firm from export ban list after Xi-Merz meeting in Miami",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNVM2eFhmYXJhcllKYXRFUGU4aWFyNXRCZlNCWWRDZnFaWkNZVnNkSVZTTGJfY2w1VTI1R3htSWd0Rkc0R0RaZ1ZielpaZ0Q2VFBhRGVkQWJqaGR0VmRmbUJtLVJGdmR6aEh4eEt3djJhTFVPMHJVN1Nubmg4czhreTc3SzhIaVhhaVdwNzMzZmRZTkl6Q0ZJeU9nRHVIMnE3UFZsaVVuTURodDZQeDVMUVoydkRjc1V3enhZd3o3UjVpTjZvVUE1TC04TjNhZTdKZno4Q9IB1AFBVV95cUxOelNyYS0yeE1jdTM1SUdhYk5rTWxxRU95SWR2c25GU2JsVm1YLXdMaFRzS193VFRlN2NOWVhNdlp2eXhwai1xNlFIUXdzQzZTSjNJSTYwOEZtSUc1UEFEOTBRek0xSUVDQjRlbG9RTTd3em9pUDU0ZTBWbkxBdFUtclJqcURRdHN0dm5wN3NkWkNwN0UtQ3FvdTUyZW1PNzcydkNramtqSkZhcU51d2FhYVpNYmU2enhPNVUwOHZYZWZRSGlWemptaEdOUGhTZVJoYXo0bA?oc=5",
    "published_utc": "2026-12-14T06:31:50+00:00",
@@ -9726,6 +9743,24 @@
    "live_wire": false,
    "manual": false,
    "id": "843a739c217f63fc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "진주인터넷뉴스",
+   "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LUVJWjlQeUlvM1A3WXB0SmhGZ2Q1SGlpMnJ2UXFlVTYtemxYbzhlWVJnV244d052RUVJUHFORzdxVlNZV2tHaXZTeENpYm5WMzV2N3hqbm94SEVQV09ZZlRXYTdTcnZPOFU1ckFmV18tUkgzZDlZ?oc=5",
+   "published_utc": "2026-12-14T05:58:45+00:00",
+   "title_original": "한국은행 기준금리 3.25% 인상…반도체 호황 뒤에 가려진 민생경제의 위기",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5464ad2aad15fca6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51968,40 +52003,6 @@
    "live_wire": true,
    "manual": false,
    "id": "16df47f5161c3a64"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Business Line",
-   "title_en": "LG Electronics Inc to divest 2% stake in Indian subsidiary",
-   "url": "https://www.tradingview.com/news/moodys:9fca8f32eae7b:0-lg-electronics-inc-to-divest-2-stake-in-indian-subsidiary/",
-   "published_utc": "2026-11-25T14:20:59+00:00",
-   "title_original": "LG Electronics Inc to divest 2% stake in Indian subsidiary",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d34955a89d905d66"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea to retain 15% tariff cap under new US tariff proposal",
-   "url": "https://www.koreaherald.com/article/10949511",
-   "published_utc": "2026-11-25T14:08:57+00:00",
-   "title_original": "Korea to retain 15% tariff cap under new US tariff proposal",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "022bb9d387e99ff3"
   },
   {
    "source_id": "manual_ia",
