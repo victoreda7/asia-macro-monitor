@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T06:22:40.491016+00:00",
- "collected_at_utc": "2026-12-17T06:22:40.491016+00:00",
+ "generated_at_utc": "2026-12-17T06:32:40.394294+00:00",
+ "collected_at_utc": "2026-12-17T06:32:40.394294+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 995,
-  "china": 909,
+  "japan": 997,
+  "china": 908,
   "taiwan": 303,
-  "korea": 793
+  "korea": 792
  },
- "elapsed_s": 28.2,
+ "elapsed_s": 27.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T03:58:00+00:00"
+   "newest": "2026-12-17T06:09:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T06:16:15+00:00"
+   "newest": "2026-12-17T06:24:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T05:59:48+00:00"
+   "newest": "2026-12-17T06:26:33+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T14:48:17+09:00"
+   "newest": "2026-12-17T15:24:31+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T06:22:00+00:00"
+   "newest": "2026-12-17T06:32:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-17T05:02:08+00:00"
+   "newest": "2026-12-17T06:23:07+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:45:34+00:00"
+   "newest": "2026-12-17T06:14:07+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-16T09:01:36+00:00"
+   "newest": "2026-12-17T05:10:29+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S034:0-noritake-co-ltd-to-buy-back-up-to-4-of-shares-worth-5-billion-yen/",
+   "published_utc": "2026-12-17T06:31:30+00:00",
+   "title_original": "Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eeb593180efd6203"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Unlikely to Sound Overly Dovish or Hawkish Friday — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217000650:0-boj-unlikely-to-sound-overly-dovish-or-hawkish-friday-market-talk/",
+   "published_utc": "2026-12-17T06:30:00+00:00",
+   "title_original": "BOJ Unlikely to Sound Overly Dovish or Hawkish Friday — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "39c919f0b6ce05b8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -378,6 +412,23 @@
    "live_wire": false,
    "manual": false,
    "id": "279c3b856ef48949"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWhDTXdkWi1wa01OMTZsYmx3cUprdjNJSGs4b0NTUzBBTDh1djRJaXBhVk9VNVRudWpJMUQwSzJKeE8tWHJoeWkwU3lvX3ctbHgwMjhUWVpXeWh2YlEwS3pGRS05c09lMVh1bVdLMXlwVlk4ZzhsVnJKNk9XSjNPVzQ1VXVMUW9PcE9oV2FjSk8tdVJfUmxSRWtqSmNGaFNTUnVtTktJVFN3Rzg?oc=5",
+   "published_utc": "2026-12-17T06:09:00+00:00",
+   "title_original": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0655ec67c7447e06"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1044,23 +1095,6 @@
    "live_wire": false,
    "manual": false,
    "id": "005cba1fd0259184"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWhDTXdkWi1wa01OMTZsYmx3cUprdjNJSGs4b0NTUzBBTDh1djRJaXBhVk9VNVRudWpJMUQwSzJKeE8tWHJoeWkwU3lvX3ctbHgwMjhUWVpXeWh2YlEwS3pGRS05c09lMVh1bVdLMXlwVlk4ZzhsVnJKNk9XSjNPVzQ1VXVMUW9PcE9oV2FjSk8tdVJfUmxSRWtqSmNGaFNTUnVtTktJVFN3Rzg?oc=5",
-   "published_utc": "2026-12-17T02:14:00+00:00",
-   "title_original": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0655ec67c7447e06"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -5140,8 +5174,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -5154,7 +5188,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -6184,8 +6218,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -6198,7 +6232,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -51955,40 +51989,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3400e940ba879c30"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Clash over end of AI memory boom heats up, roiling Korean chip stocks",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FV2c2Rm1ncEJYVVRQeWhXUVR6c2xDaXdmWEJtUXoxX0VVQTZta1RBZGJfVkU5YldFNG0zUVBJcDhCVnFtaUptbzhuNDNSQXFXZS1seGo1a3ZRRFhPU2pPSm1xaFFNWURNRHpqS084dkFvdkF6b0Nj?oc=5",
-   "published_utc": "2026-11-25T08:27:00+00:00",
-   "title_original": "Clash over end of AI memory boom heats up, roiling Korean chip stocks",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a1a9cc5d3d65aa56"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China, US Set for ‘New Chapter’ of Trade Talks, Ex-Official Says",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXNHUkhmNU9qNlc5SUphend6U184Y1FWa1AtemhrWlBhRUw0elViZG1YTVFxMHZkME03YXlqUk9LSFVaMGI5enZwelJZVlhHWDdFcXEwLVYwMUZEOW5COURWMG5VcWhIbERGcUVrWWtlN181TEdpcGNJZkpqSUhuY2c5OXh4SW9DYlJ2XzNFRjVYS0FjNlRsM3FhNkFfZms5enA0V0h5TFNGOVduY2pLdA?oc=5",
-   "published_utc": "2026-11-25T08:26:54+00:00",
-   "title_original": "China, US Set for ‘New Chapter’ of Trade Talks, Ex-Official Says",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d094e665fc3acad"
   },
   {
    "source_id": "manual_ia",

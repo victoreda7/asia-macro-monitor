@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T06:22:40.491016+00:00
+Última coleta: 2026-12-17T06:32:40.394294+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          995
-  🇨🇳 China          909
+  🇯🇵 Japão          997
+  🇨🇳 China          908
   🇹🇼 Taiwan         303
-  🇰🇷 Coreia do Sul  793
+  🇰🇷 Coreia do Sul  792
 
 ## O que já está no feed (não repita)
 
+  - [japan] Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen
+  - [japan] BOJ Unlikely to Sound Overly Dovish or Hawkish Friday — Market Talk
   - [japan] BOJ Commitment to 2% Rate Could Curb Yen Weakness — Market Talk
   - [japan] Auction Result of 20-Year JGBs on December 17, 2026 (For JGB Market Special Participants)
+  - [japan] Hedge Funds Boost Yen Shorts as Intervention Risks Mount
   - [korea] The South Korean government plans to move the central bank to a local location. Bank of Korea, labor and manag
   - [japan] BOJ Could Raise Rates Faster Than Market Pricing Suggests — Market Talk
   - [korea] Samsung triples Texas chip investment to $133b in 2nm race with TSMC
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Real Estate Agent: Some banks are planning to raise mortgage interest rates after the central bank's Board of 
   - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [japan] Stock price rose by more than 1,500 yen at one point, buying orders centered on semiconductor-related stocks
-  - [japan] Rising Japanese yields spur comeback in retail yen investment products
-  - [japan] Bank of Japan Monetary Policy Meeting: Policy Rate Likely to Rise to Around 1.50% (TV Asahi Network (ANN))
-  - [japan] Bank of Japan monetary policy meeting likely to raise policy rate to around 1.50% (TV Asahi (ANN))
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T06:22:40+00:00",
+      "published_utc": "2026-12-17T06:32:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
