@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T09:52:41.248401+00:00",
- "collected_at_utc": "2026-12-17T09:52:41.248401+00:00",
+ "generated_at_utc": "2026-12-17T10:03:10.213236+00:00",
+ "collected_at_utc": "2026-12-17T10:03:10.213236+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1006,
+  "japan": 1007,
   "china": 890,
   "taiwan": 308,
-  "korea": 796
+  "korea": 795
  },
- "elapsed_s": 28.1,
+ "elapsed_s": 51.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-17T09:48:54+00:00"
+   "newest": "2026-12-17T09:55:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T09:09:40+00:00"
+   "newest": "2026-12-17T09:53:29+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T09:12:10+00:00"
+   "newest": "2026-12-17T09:42:25+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -161,7 +161,7 @@
    "source_id": "gn_cn_nbs",
    "name": "NBS 国家统计局",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-16T09:49:53+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T18:50:58+09:00"
+   "newest": "2026-12-17T18:57:34+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T09:29:09+00:00"
+   "newest": "2026-12-17T08:37:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T09:29:09+00:00"
+   "newest": "2026-12-17T08:37:43+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:00:06+00:00"
+   "newest": "2026-12-17T07:28:44+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T09:51:00+00:00"
+   "newest": "2026-12-17T10:01:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:30:18+00:00"
+   "newest": "2026-12-17T09:53:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,14 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
+   "newest": "2026-12-17T07:10:57+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Global LNG market to tighten this winter, Japan gas industry head says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S09Q:0-global-lng-market-to-tighten-this-winter-japan-gas-industry-head-says/",
+   "published_utc": "2026-12-17T10:00:43+00:00",
+   "title_original": "Global LNG market to tighten this winter, Japan gas industry head says",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3b205af5bf78396e"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:58+00:00",
@@ -360,7 +377,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "investing_live",
@@ -380,8 +397,8 @@
    "id": "d1e37c7083c46f9a"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
    "title_en": "Citi sees USD/JPY falling to ¥145 by end of 2027",
    "url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
    "published_utc": "2026-12-17T09:42:25+00:00",
@@ -392,9 +409,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "d94a7692dc7ea40b"
+   "id": "2c5856515cd524cd"
   },
   {
    "source_id": "investing_live",
@@ -1594,23 +1611,6 @@
    "live_wire": false,
    "manual": false,
    "id": "66b13925867bbfa3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Samsung to increase AI chips investment in Texas to $133 billion",
-   "url": "https://www.tradingview.com/news/cnbctv:cb9f605b3094b:0/",
-   "published_utc": "2026-12-17T03:56:18+00:00",
-   "title_original": "Samsung to increase AI chips investment in Texas to $133 billion",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "10ae27c80cb0e11a"
   },
   {
    "source_id": "ft",
@@ -5870,8 +5870,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -5884,7 +5884,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -6914,8 +6914,8 @@
    "id": "5c9e442063929f59"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "The continuation of special tax measures for small and medium-sized enterprises will also be ``reviewed, including abolition''.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750",
    "published_utc": "2026-12-15T04:24:06+00:00",
@@ -6928,7 +6928,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3ebd660aca0a42f3"
+   "id": "af8a1dc6b7f5ee17"
   },
   {
    "source_id": "gn_cn_scmp",

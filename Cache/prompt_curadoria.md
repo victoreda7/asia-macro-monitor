@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T09:52:41.248401+00:00
+Última coleta: 2026-12-17T10:03:10.213236+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1006
+  🇯🇵 Japão          1007
   🇨🇳 China          890
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  796
+  🇰🇷 Coreia do Sul  795
 
 ## O que já está no feed (não repita)
 
+  - [japan] Global LNG market to tighten this winter, Japan gas industry head says
   - [japan] Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be deci
   - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
   - [japan] Citi sees USD/JPY falling to ¥145 by end of 2027
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Agreed on financial burden of support based on income: “2/3 national and 1/3 local”
   - [japan] Developments in Real Exports and Real Imports
   - [japan] Stronger Japan Inflation Likely to Cement BOJ Rate-Hike View — Market Talk
-  - [japan] Rising Inflation Pressures in Japan Point to Rate Hike — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T09:52:41+00:00",
+      "published_utc": "2026-12-17T10:03:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
