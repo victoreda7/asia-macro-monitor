@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-17T12:52:54.623402+00:00",
- "collected_at_utc": "2026-12-17T12:52:54.623402+00:00",
+ "generated_at_utc": "2026-12-17T13:02:46.816193+00:00",
+ "collected_at_utc": "2026-12-17T13:02:46.816193+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1005,
+  "japan": 1004,
   "china": 887,
-  "taiwan": 315,
+  "taiwan": 316,
   "korea": 793
  },
- "elapsed_s": 32.5,
+ "elapsed_s": 27.9,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -67,7 +51,7 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "newest": "2026-12-17T12:40:36+00:00"
+   "newest": "2026-12-17T13:01:48+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:31:00+00:00"
+   "newest": "2026-12-17T12:49:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T12:45:59+00:00"
+   "newest": "2026-12-17T13:01:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-17T02:51:00+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-17T21:41:44+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-17T21:31:43+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T12:52:22+00:00"
+   "newest": "2026-12-17T13:01:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:23:52+00:00"
+   "newest": "2026-12-17T10:24:05+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T12:01:21+00:00"
+   "newest": "2026-12-17T12:20:39+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T12:26:00+00:00"
+   "newest": "2026-12-17T12:40:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T11:27:29+00:00"
+   "newest": "2026-12-17T12:28:47+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,14 +339,46 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
+   "newest": "2026-12-17T07:10:57+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "USD/JPY Extends Losses, Now Down 0.7% To 161.11",
+   "url": "https://www.investing.com/news/pro/usdjpy-extends-losses-now-down-07-to-16111-432SI-5092462",
+   "published_utc": "2026-12-17T12:56:02+00:00",
+   "title_original": "USD/JPY Extends Losses, Now Down 0.7% To 161.11",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7bbe204ac14eccff"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rSjU5ZTFRWnd0SXFkeHA0ODFxbUQwdmM0M1lwQ1psZ0RtWTc3RW9wam9Eanl4OEd0WDk4M1lBUGhXRkpCQUZmLW01aFJSb2plbDY5cFNRdw?oc=5",
+   "published_utc": "2026-12-17T12:49:00+00:00",
+   "title_original": "Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3ac06d1edec6dac3"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -884,8 +916,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -899,7 +931,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -1071,24 +1103,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6fbce9480ce2b333"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Personal financial assets reach record high of 2,522 trillion yen at the end of September (Bank of Japan) (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pWHlSV3QxT05RcERqRWlGR2hNTUlYUjRFaU0tQ2JTM1VfZWc3VnNxVHpmR1FoRVZJclZrOExMWGlweXIxS0FxeDdJeDlYQVE1M09heWp3d3lENVFJMnhRNjh4STZRVlhlM09kS28tX2c4V25tRW92cXd6SV9NSnc?oc=5",
-   "published_utc": "2026-12-17T09:06:54+00:00",
-   "title_original": "個人金融資産、2522兆円 9月末、過去最高を更新 日銀（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6e45a3cd90914699"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -2622,6 +2636,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f64d7a10095595a4"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Personal financial assets reach record high of 2,522 trillion yen at the end of September (Bank of Japan) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pWHlSV3QxT05RcERqRWlGR2hNTUlYUjRFaU0tQ2JTM1VfZWc3VnNxVHpmR1FoRVZJclZrOExMWGlweXIxS0FxeDdJeDlYQVE1M09heWp3d3lENVFJMnhRNjh4STZRVlhlM09kS28tX2c4V25tRW92cXd6SV9NSnc?oc=5",
+   "published_utc": "2026-12-17T00:08:18+00:00",
+   "title_original": "個人金融資産、2522兆円 9月末、過去最高を更新 日銀（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6e45a3cd90914699"
   },
   {
    "source_id": "mof_jp",
@@ -6356,8 +6388,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6370,7 +6402,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -51972,40 +52004,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b9168afb5e2bd1f6"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Yen, Swiss franc gain as dollar slips in volatile AI-driven session",
-   "url": "https://www.investing.com/news/economy-news/dollar-takes-breather-ahead-of-us-data-on-fed-path-aussie-jumps-on-cpi-5049486",
-   "published_utc": "2026-11-25T20:30:23+00:00",
-   "title_original": "Yen, Swiss franc gain as dollar slips in volatile AI-driven session",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1c33feaea5577450"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Full-scale development of the former Bank of Japan Kanazawa branch to be discussed in FY2017 Pre-opening, May 22, 2017 Mayor exchanges opinions with Kanazawa Association of Corporate Executives (Hokkoku Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSXdOY2FXbDRSaFRGaWtGNVo2a01WX3RpTlp5X1VqREpXYU5QelNYZ3dlSG1ZME5OcjdVel9kS0Rzelo2cjZvRVJXS0tOaWlnUk9TS3lNeFdlZENYSU5yVTV5V0Z4MzgzZTItVm93ZUswcVQta2hOTnJnYWlIRlE?oc=5",
-   "published_utc": "2026-11-25T20:12:50+00:00",
-   "title_original": "旧日銀金沢支店の本格整備、29年度に議論 先行オープン、27年5月22日 市長、金沢経済同友会と意見交換 （北國新聞社）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa7e6807d2f53a26"
   },
   {
    "source_id": "manual_ia",

@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T12:52:54.623402+00:00
+Última coleta: 2026-12-17T13:02:46.816193+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1005
+  🇯🇵 Japão          1004
   🇨🇳 China          887
-  🇹🇼 Taiwan         315
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  793
 
 ## O que já está no feed (não repita)
 
+  - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
+  - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
   - [taiwan] The central bank relaxes four major restrictions on the housing market without limiting the loan percentage fo
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
   - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Citi cuts Samsung Electronics stock target on won strength, softer memory market outlook
   - [korea] SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million
   - [taiwan] Taiwan Rate Hike Could Be One and Done — Market Talk
-  - [china] China tech stocks rise slightly on chip expectations
-  - [china] Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T12:52:54+00:00",
+      "published_utc": "2026-12-17T13:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
