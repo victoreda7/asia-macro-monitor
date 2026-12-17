@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T18:52:40.832560+00:00
+Última coleta: 2026-12-17T19:02:44.396096+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          999
-  🇨🇳 China          903
+  🇨🇳 China          901
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  783
+  🇰🇷 Coreia do Sul  785
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
+  - [korea] Samsung Raises Texas Chip Investment to $133 Billion
   - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
   - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
   - [china] Nvidia shares soar as Lutnick advocates for controls on chips for China
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] USD/JPY Extends Losses, Now Down 0.7% To 161.11
   - [taiwan] Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%
   - [japan] Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation e
-  - [japan] Yomiuri: Japanese Auto Parts Supplier Set to Become Subsidiary of Indian Firm
-  - [taiwan] India ETF ranks third globally in November as Taiwan, chip funds slide
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T18:52:41+00:00",
+      "published_utc": "2026-12-17T19:02:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
