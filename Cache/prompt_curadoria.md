@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T15:42:41.914700+00:00
+Última coleta: 2026-12-17T15:52:46.744763+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          997
-  🇨🇳 China          895
-  🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  789
+  🇯🇵 Japão          998
+  🇨🇳 China          896
+  🇹🇼 Taiwan         318
+  🇰🇷 Coreia do Sul  788
 
 ## O que já está no feed (não repita)
 
+  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: WORKING WITH CHIP FIRMS THAT SHUT OFF THE PRODUCT IF THEY GET INTO C
+  - [japan] Fitch affirms Japan at ’A’ as inflation supports debt decline
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: BLAMES BIDEN ADMINISTRATION FOR SELLING ADVANCED CHIPS TO CHINA; CAN
   - [japan] TTCL PCL Awarded A New Construction Project In Vietnam Worth JPY 1.04 Billion
   - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: HAVE 'STABLE' RELATIONSHIO WITH CHINA WHICH DID NOT GET ADVANCED CHI
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Central bank eases selective credit controls on housing market
   - [taiwan] U.S. congressman investigates the flow of Huida chips to the Ministry of Economic Affairs: Actively discuss ex
   - [japan] President of Palau will visit Japan next week for summit meeting with Prime Minister Takaichi
-  - [korea] Biocytogen Officially Establishes Its Korean Subsidiary, Further Strengthening Its Strategic Presence in the A
-  - [china] Biocytogen Pharmaceuticals (Beijing) Co., Ltd. Establishes Korean Subsidiary
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T15:42:42+00:00",
+      "published_utc": "2026-12-17T15:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
