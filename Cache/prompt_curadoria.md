@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T07:32:57.469621+00:00
+Última coleta: 2026-12-17T07:42:43.351565+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1001
-  🇨🇳 China          903
-  🇹🇼 Taiwan         302
+  🇨🇳 China          902
+  🇹🇼 Taiwan         303
   🇰🇷 Coreia do Sul  794
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan futures hit fresh 15-year high as oil rises, yen weakens
   - [china] Beijing confirms further extension of US-China trade truce
   - [korea] SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems
   - [japan] Bank of Japan raises policy rate to 1.5%, suppressing prices, highest level in 31 years (Kyodo News)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Shares Climb After $22.6 Bln Investment Plan in Texas
   - [china] NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations E
   - [china] PBOC Fixes Yuan Stronger Than Estimates, First Time Since March
-  - [korea] Samsung to increase AI chips investment in Texas to $133 billion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T07:32:57+00:00",
+      "published_utc": "2026-12-17T07:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
