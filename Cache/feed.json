@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-17T12:22:55.213529+00:00",
- "collected_at_utc": "2026-12-17T12:22:55.213529+00:00",
+ "generated_at_utc": "2026-12-17T12:32:44.726244+00:00",
+ "collected_at_utc": "2026-12-17T12:32:44.726244+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1004,
-  "china": 889,
-  "taiwan": 314,
+  "japan": 1005,
+  "china": 887,
+  "taiwan": 315,
   "korea": 793
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 29.5,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-17T12:20:16+00:00"
+   "newest": "2026-12-17T12:25:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T11:50:05+00:00"
+   "newest": "2026-12-17T12:24:46+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T00:49:00+00:00"
+   "newest": "2026-12-17T01:23:01+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-17T02:51:00+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-17T21:23:35+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-17T20:49:32+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T12:08:20+00:00"
+   "newest": "2026-12-17T12:30:07+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T12:22:22+00:00"
+   "newest": "2026-12-17T12:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T12:06:00+00:00"
+   "newest": "2026-12-17T12:12:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T10:16:38+00:00"
+   "newest": "2026-12-17T12:28:47+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,14 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:46:28+00:00"
+   "newest": "2026-12-17T07:10:57+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Ruling party tax reform outline decision confirmed on 18th, Liberal Democratic Party Ishin tax investigation executives meet",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93338",
+   "published_utc": "2026-12-17T12:23:35+00:00",
+   "title_original": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3203a9457ca062f1"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -380,6 +395,24 @@
    "live_wire": true,
    "manual": false,
    "id": "230a05ec0e29dbe9"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Central Bank: AI disruption will not hinder Taiwan's export growth this year, non-K-shaped economy | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BLUhhdlBQUk1hTk9RWVdLRnRLTFMtd2NlaGM1aGluTEVuUXdpM0ZNSno4UlVFbUZLcE1VMnBCNEZfSHBVSWVWWDZaZE5hR3hsdnlhTzM5LWo0LXl4WXc?oc=5",
+   "published_utc": "2026-12-17T12:12:00+00:00",
+   "title_original": "央行：AI紛擾無礙台灣出口成長今年非K型經濟| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f943f55d9dfc66f1"
   },
   {
    "source_id": "gn_tw_cna",
@@ -830,8 +863,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -845,7 +878,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -6320,8 +6353,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6334,7 +6367,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -51970,40 +52003,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aa7e6807d2f53a26"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Huang back at Nvidia as China builds own chip production system",
-   "url": "https://asia.nikkei.com/opinion/huang-back-at-nvidia-as-china-builds-own-chip-production-system",
-   "published_utc": "2026-11-25T20:12:43.273105+00:00",
-   "title_original": "Huang back at Nvidia as China builds own chip production system",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "62df56070f0d2b15"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US Targets China, EU With New Tariffs Citing Overcapacity",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWM5Vm8yZ0dtNTRyRFIxYjc0R3ZZMEwxeGNsT0dUWXV6STNtU2VXN0tkY1ROZHdWVkpwWHF3NXpQMk16SS1TU2VwVUJSSUtpek9FcHVmNE80eTBjNzFqdHVIa2NHSUp1WHBXRWZDMEFKUHJfNVB5cHZGT0JCUng0cktmRXowWVd4T0JyZ1RzQW5ubTk0OUZHSE11aDE0SkJjZENuelpNOGExSXMyc2dDNDNB?oc=5",
-   "published_utc": "2026-11-25T20:06:28+00:00",
-   "title_original": "US Targets China, EU With New Tariffs Citing Overcapacity",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "32c84378ad19241d"
   },
   {
    "source_id": "manual_ia",
