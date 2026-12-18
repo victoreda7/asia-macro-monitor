@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T02:42:46.210058+00:00
+Última coleta: 2026-12-18T02:52:44.643637+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1023
-  🇨🇳 China          902
+  🇯🇵 Japão          1024
+  🇨🇳 China          901
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  764
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
+  - [japan] Bank of Japan to raise policy interest rate to 1.5% “Three rate hikes in one year” for the first time in 37 ye
   - [japan] How serious are you? Is it OK if the Takaichi administration's "de-reflation" budget meets the "touchstone" of
   - [japan] Japan eyes phased corporate tax hike by 2031 to help fund defence spending
   - [korea] South Korea to Supply 260.5 Trillion Won Next Year, 160 Trillion for AI and Chips
@@ -48,7 +50,6 @@ Total: 3000 manchetes
   - [japan] Japan's core inflation accelerated to 2.6% in November and the market expects the Bank of Japan to raise inter
   - [japan] Japanese bond yields rise, extend weekly gains ahead of BOJ decision
   - [japan] Japan Inflation Points to Faster BOJ Rate Hikes — Market Talk
-  - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
   - [japan] JGBs Fall Ahead of BOJ Meeting Outcome — Market Talk
   - [japan] [Tokyo Foreign Exchange] Dollar falls to mid-161 yen level = adjustment selling before Bank of Japan results (
   - [japan] Interest Rate (December 17 2026)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s core consumer inflation jumps in November
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
-  - [korea] South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T02:42:47+00:00",
+      "published_utc": "2026-12-18T02:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
