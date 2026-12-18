@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T12:32:47.738404+00:00",
- "collected_at_utc": "2026-12-18T12:32:47.738404+00:00",
+ "generated_at_utc": "2026-12-18T12:43:03.658202+00:00",
+ "collected_at_utc": "2026-12-18T12:43:03.658202+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 718
  },
- "elapsed_s": 27.9,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-18T12:21:45+00:00"
+   "newest": "2026-12-18T12:30:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T11:48:38+00:00"
+   "newest": "2026-12-18T12:30:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T21:04:38+09:00"
+   "newest": "2026-12-18T21:38:49+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T21:23:18+09:00"
+   "newest": "2026-12-18T21:36:10+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T12:25:31+00:00"
+   "newest": "2026-12-18T12:41:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -346,21 +346,20 @@
  "items": [
   {
    "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0ED:0-yen-wavers-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/",
-   "published_utc": "2026-12-18T12:17:34+00:00",
-   "title_original": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "source_name": "Seeking Alpha",
+   "title_en": "JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project",
+   "url": "https://www.tradingview.com/news/seekingalpha:677f0324f094b:0-jpmorgan-bank-of-america-help-finance-21b-japan-backed-u-s-chip-project/",
+   "published_utc": "2026-12-18T12:37:59+00:00",
+   "title_original": "JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project",
    "region": "japan",
    "topics": [
-    "monetary",
-    "fx"
+    "industrial"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "3c88b1341a436084"
+   "id": "bde35a3ef362eb70"
   },
   {
    "source_id": "tradingview_live",
@@ -567,6 +566,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0d942a9e9752f0f6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "In response to the Bank of Japan's interest rate hike, mega banks raise interest rates on ordinary deposits. Mitsubishi UFJ and Mizuho also raise short-term prime rates. Possible impact on housing loans (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GLTdNNEF0VHN6TnVNR3lOT2h6RllHU0w3bnVhNWtCWkprOEFUVFVHZkFrd3Zsbjh0UlJNTm14T0N3SVlhZnJIQnVQVmRPMEVqWDFoeWFRendBczB5RWNzek9jQzlaQUFHWncyeXRqcmhFejE3a0hVRXhfaVF4MHc?oc=5",
+   "published_utc": "2026-12-18T10:44:14+00:00",
+   "title_original": "日銀の利上げうけ メガバンクが普通預金の金利を引き上げ 三菱UFJとみずほは短期プライムレートも引き上げ 住宅ローンに影響の可能性（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef976d21a5367363"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1973,7 +1990,7 @@
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETjU5QzBzX1RRSTZlUDVkamg5Y19IQ1NRcVd3UEREQXQ5YWhBcUIzUzFOZGxvWThNY3BWNzFDTWtEYUJ1bU9TN1dHcmxGTHFyRG9wWmd6eF9jQQ?oc=5",
-   "published_utc": "2026-12-18T06:35:30+00:00",
+   "published_utc": "2026-12-18T06:35:00+00:00",
    "title_original": "BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda",
    "region": "japan",
    "topics": [
@@ -3032,23 +3049,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ec195f68e785d574"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan decides to raise interest rate to 1.5% by 7-2 vote; ``accommodative environment'' even after rate hike (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Hc2V6Z1gzWndiaXBDNzdOWVlSR3BYd0ZCenk0R1BISnVkY2tQYVB4Y0ctRVRnOW00akkxeUFlUWZBXy1nZGUxQmVEZkUxaS1IRkdmR05VQUc2ZW9fRXA1VEdGSXI1bXdnR2QzXzlETGl4LVhaWHRtb1VyX0xwdHM?oc=5",
-   "published_utc": "2026-12-18T03:03:39+00:00",
-   "title_original": "日銀、7対2で1.5％への利上げ決定 利上げ後も「緩和的な環境」（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d6dbceb2c6b18c25"
   },
   {
    "source_id": "nikkei_asia",
