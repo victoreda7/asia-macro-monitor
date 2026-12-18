@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-18T15:33:12.253508+00:00",
- "collected_at_utc": "2026-12-18T15:33:12.253508+00:00",
+ "generated_at_utc": "2026-12-18T15:42:58.014354+00:00",
+ "collected_at_utc": "2026-12-18T15:42:58.014354+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 306,
   "korea": 713
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 27.3,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T12:49:00+00:00"
+   "newest": "2026-12-18T02:34:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T15:27:02+00:00"
+   "newest": "2026-12-18T15:37:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T14:54:21+00:00"
+   "newest": "2026-12-18T15:25:15+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-18T11:29:35+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-18T23:48:28+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-19T00:05:04+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T15:32:33+00:00"
+   "newest": "2026-12-18T15:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:35:49+00:00"
+   "newest": "2026-12-18T13:36:55+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -342,29 +342,8 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0HA:0-yen-wavers-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/",
-   "published_utc": "2026-12-18T15:23:29+00:00",
-   "title_original": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "de8fd41bcef8ec6e"
-  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2608,6 +2587,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b8659f5bb23e4354"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "Nikkei 225 Index: Why Japanese Stocks Rise After BoJ Hike",
+   "url": "https://www.tradingview.com/news/invezz:eb1502033bc81:0/",
+   "published_utc": "2026-12-18T05:54:02+00:00",
+   "title_original": "Índice Nikkei 225: por que as ações japonesas sobem após alta do BoJ",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "f0cea1524197586e"
   },
   {
    "source_id": "gn_jp_investing",
