@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T16:52:39.900874+00:00",
- "collected_at_utc": "2026-12-18T16:52:39.900874+00:00",
+ "generated_at_utc": "2026-12-18T17:03:15.044994+00:00",
+ "collected_at_utc": "2026-12-18T17:03:15.044994+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 892,
+  "japan": 1090,
+  "china": 893,
   "taiwan": 306,
   "korea": 711
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 57.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-18T16:32:40+00:00"
+   "newest": "2026-12-18T17:01:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T16:51:35+00:00"
+   "newest": "2026-12-18T17:02:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -361,6 +361,23 @@
    "live_wire": false,
    "manual": false,
    "id": "deeb133093f0fd60"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "GM slows push to move supply chains away from China - Reuters",
+   "url": "https://www.investing.com/news/pro/gm-slows-push-to-move-supply-chains-away-from-china--reuters-432SI-5095369",
+   "published_utc": "2026-12-18T16:29:01+00:00",
+   "title_original": "GM slows push to move supply chains away from China - Reuters",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d671b5468e0d759"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2695,7 +2712,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMWRyeVEzdnRZcTMyOTk3NFBpNDQzZGFqMFhjdlFpRWdxWGU4bTZBM1VfaUIyT1ZrejB1bDlYWEgzV3otbUI0U1ctZnIweHlnTFh0UktuN3VBMXkwUGhJRTd3enhXeG1YMXB3VFI5djZhTWJEanplVVQ2U2Z2eXYxSDhLZGhaWlhNdUZJbzlEVFRMLVJObnpaRmpnd0pFaG1ZR0RFeHRITE1VakdmVGxRWQ?oc=5",
    "published_utc": "2026-12-18T05:55:00+00:00",
@@ -5408,8 +5425,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5423,7 +5440,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -7011,7 +7028,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
    "published_utc": "2026-12-16T22:20:35+00:00",
@@ -51993,23 +52010,6 @@
    "live_wire": false,
    "manual": false,
    "id": "90adec63e6870e04"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "BOJ calls for safeguards against digital money, AI risks",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUkwSF9SZW9Zb0hBVG5IekxCYWhKRTk3al8ydkszblJYQThwVVFqVjNzSlF3b1VZLU9qdmVOa1dEc19PcmtLYl9XdEgwd0p6RURKNk9ILTMxYnhTa2ExcXBlazRNMWYyUlJvN2Q0NzRpSEt0c0YyYzVxemZ4ZjY3bUV3dU1RTDRFTElUZ0VUcVpWdS15allYVmVSR0FNNG8?oc=5",
-   "published_utc": "2026-11-27T01:57:47+00:00",
-   "title_original": "BOJ calls for safeguards against digital money, AI risks",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a4f02bcb26428d2e"
   },
   {
    "source_id": "manual_ia",
