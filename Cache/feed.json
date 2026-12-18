@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T12:13:00.016165+00:00",
- "collected_at_utc": "2026-12-18T12:13:00.016165+00:00",
+ "generated_at_utc": "2026-12-18T12:22:45.031908+00:00",
+ "collected_at_utc": "2026-12-18T12:22:45.031908+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1082,
   "china": 893,
-  "taiwan": 307,
-  "korea": 718
+  "taiwan": 308,
+  "korea": 717
  },
- "elapsed_s": 27.2,
+ "elapsed_s": 27.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T12:02:04+00:00"
+   "newest": "2026-12-18T12:18:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T11:27:00+00:00"
+   "newest": "2026-12-18T12:16:59+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T12:12:15+00:00"
+   "newest": "2026-12-18T12:22:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-18T11:16:52+00:00"
+   "newest": "2026-12-18T12:13:59+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0ED:0-yen-wavers-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/",
+   "published_utc": "2026-12-18T12:17:34+00:00",
+   "title_original": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3c88b1341a436084"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261218002760:0-boj-could-struggle-to-raise-rates-in-2027-after-new-appointments-market-talk/",
+   "published_utc": "2026-12-18T12:12:00+00:00",
+   "title_original": "BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "261535c783cc7764"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2177,41 +2212,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1b68c15f42bc9964"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261218000103:0-hawkish-boj-statement-signals-need-room-for-more-hikes-market-talk/",
-   "published_utc": "2026-12-18T06:03:00+00:00",
-   "title_original": "Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "98ed708fd7297004"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan",
-   "url": "https://www.tradingview.com/news/DJN_DN20261218000101_20261218000101:0-sanofi-dupixent-gets-marketing-manufacturing-authorization-in-japan/",
-   "published_utc": "2026-12-18T06:03:00+00:00",
-   "title_original": "Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "31497f3af172ed12"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5045,8 +5045,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5060,7 +5060,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -9795,6 +9795,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d8079fa9797bf734"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Cathay raises Taiwan’s GDP forecast to 13.1%",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UYkxSeUdaM1htYUhxUVhNRVpOZFhiNGZqUGlUVDVFcDFSZDJ1SEdxWDZZODhvQ3hGbVFETWpJeVAweXdZU19jN3AtdUNkNUxFQnc5aWo3dVNSRHpiU0MwNmw3TDB0Nm9KYVRheEhwTTlsODF6cmc?oc=5",
+   "published_utc": "2026-12-15T16:00:00+00:00",
+   "title_original": "Cathay raises Taiwan’s GDP forecast to 13.1%",
+   "region": "taiwan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "03806f1fdfbbee30"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -51999,23 +52016,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d0da547e4a22ec74"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "White House's Coupang broadside alarms Seoul as US weighs 25% tariffs",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YbjFIQXp1aVR5blNCcWxxcVZDMjJGcXhGMHVyaGJwME5mbDJmVWlZa3ZMR0Nac2pHNnNJajVKckhxUjlSNmZWRHJUWE9acVNaejBQWFFyandNMU5zMmp5SVVFTGtFMXF1M2pIV1VFam1vS25hd25V?oc=5",
-   "published_utc": "2026-11-26T23:50:43+00:00",
-   "title_original": "White House's Coupang broadside alarms Seoul as US weighs 25% tariffs",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7062d34466b1f4d2"
   },
   {
    "source_id": "manual_ia",
