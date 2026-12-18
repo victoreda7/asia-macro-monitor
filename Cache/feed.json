@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T13:32:55.701234+00:00",
- "collected_at_utc": "2026-12-18T13:32:55.701234+00:00",
+ "generated_at_utc": "2026-12-18T13:42:43.625470+00:00",
+ "collected_at_utc": "2026-12-18T13:42:43.625470+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1086,
-  "china": 894,
+  "japan": 1087,
+  "china": 893,
   "taiwan": 306,
   "korea": 714
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 27.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T13:30:05+00:00"
+   "newest": "2026-12-18T13:33:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T13:06:23+00:00"
+   "newest": "2026-12-18T13:30:34+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T12:19:06+00:00"
+   "newest": "2026-12-18T13:26:28+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T13:32:31+00:00"
+   "newest": "2026-12-18T13:41:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+   "published_utc": "2026-12-18T13:30:34+00:00",
+   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20b674332ed99cd2"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -1084,24 +1102,6 @@
    "id": "963c2d7f00c9a2fc"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
-   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
-   "published_utc": "2026-12-18T09:18:21+00:00",
-   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20b674332ed99cd2"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push",
@@ -1634,6 +1634,24 @@
    "id": "69e6eb5fa26edcff"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Asian stocks rise but AI worries linger, yen firms after BOJ hike By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkpPYzJlN0RWc2Fpb2ZuY094NWdNRlkzelRZcDR2bHNVWjIzUHJiZlVlRmRCbWhWRlk0UEV6a0p6RmZuT1J4ektjVGVIME9OR0l1dFg4TWFfUzE0bElWSVVRRV9PbWQ0WElTRGxqN0h4UzNWOG52MjdZMWtwWkRPYm5lQm42YUdzclNNTXdUZThIVkc3VkxzMnYwdk1yQklRMTBvTElEZS04QVU1?oc=5",
+   "published_utc": "2026-12-18T08:15:00+00:00",
+   "title_original": "Asian stocks rise but AI worries linger, yen firms after BOJ hike By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5ce00a14f658f34e"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "Bank Of Japan Hikes Key Rate To 31-Year High",
@@ -1787,6 +1805,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c5e95809d30768fd"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUVQeXY5LWxZRDlSZmVxY053QnRLWVRCcTROd2JNc3lBTjh5c3dZTnZWUHdHS2t4Vl9sSEY3ZmNQdlAyWlRZSklWVkxvaFBqUWVpeFhMSDU5QjJRc3dXNFptOUViYWQ3NzRYTnJrWEFydDl4Yk1hYnkxeDBDME9sdDR2S1BhSHRTbGdydnM1bHBob3U2TXlKRGdEbHRkQ0JnMWtXcG0tX3M3aU5UX1BHT0xUWQ?oc=5",
+   "published_utc": "2026-12-18T07:30:00+00:00",
+   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4029df266854310f"
   },
   {
    "source_id": "tradingview_live",
@@ -4209,23 +4244,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b18279c869cf590f"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUVQeXY5LWxZRDlSZmVxY053QnRLWVRCcTROd2JNc3lBTjh5c3dZTnZWUHdHS2t4Vl9sSEY3ZmNQdlAyWlRZSklWVkxvaFBqUWVpeFhMSDU5QjJRc3dXNFptOUViYWQ3NzRYTnJrWEFydDl4Yk1hYnkxeDBDME9sdDR2S1BhSHRTbGdydnM1bHBob3U2TXlKRGdEbHRkQ0JnMWtXcG0tX3M3aU5UX1BHT0xUWQ?oc=5",
-   "published_utc": "2026-12-17T21:17:58+00:00",
-   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes By Reuters",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4029df266854310f"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51995,24 +52013,6 @@
    "live_wire": false,
    "manual": false,
    "id": "af10b8d1899bbf4d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 794 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSSHVsYU8zSkJIQ2pLZXhEMkZ5ejJtX1lOTjNxaUxaT3o2S0hUaGtVR2FsRnREX295aHM2aDF0SXlWcmJFY1d3VzJUdHNLODI0ZEw1dDU1MjhTcDViXzZCUg?oc=5",
-   "published_utc": "2026-11-27T01:25:41+00:00",
-   "title_original": "央行今日开展7940亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dbba90977ce684e3"
   },
   {
    "source_id": "manual_ia",
