@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T19:13:12.312996+00:00",
- "collected_at_utc": "2026-12-18T19:13:12.312996+00:00",
+ "generated_at_utc": "2026-12-18T19:22:46.514685+00:00",
+ "collected_at_utc": "2026-12-18T19:22:46.514685+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
-  "china": 892,
+  "japan": 1092,
+  "china": 891,
   "taiwan": 306,
-  "korea": 712
+  "korea": 711
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 27.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T14:26:35+00:00"
+   "newest": "2026-12-18T16:28:39+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T18:52:40+00:00"
+   "newest": "2026-12-18T19:12:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:43:46+00:00"
+   "newest": "2026-12-18T04:09:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T19:10:00+00:00"
+   "newest": "2026-12-18T19:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,11 +345,28 @@
  "falhas_seguidas": {},
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds",
+   "published_utc": "2026-12-18T19:22:45.545205+00:00",
+   "title_original": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "region": "japan",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "820bf19bd8beb892"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "Los Angeles container port set to break volume record after US-China trade truce",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0QJ:0-los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce/",
-   "published_utc": "2026-12-18T19:06:09+00:00",
+   "url": "https://www.investing.com/news/stock-market-news/los-angeles-container-port-set-to-break-volume-record-after-uschina-trade-truce-5095492",
+   "published_utc": "2026-12-18T19:12:19+00:00",
    "title_original": "Los Angeles container port set to break volume record after US-China trade truce",
    "region": "china",
    "topics": [
@@ -359,7 +376,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "46adce933a756bb3"
+   "id": "ca95d21e6263cfac"
   },
   {
    "source_id": "investing_econ",
@@ -2779,6 +2796,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b8659f5bb23e4354"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "Nikkei 225 Index: Why Japanese Stocks Rise After BoJ Hike",
+   "url": "https://www.tradingview.com/news/invezz:eb1502033bc81:0/",
+   "published_utc": "2026-12-18T05:54:02+00:00",
+   "title_original": "Índice Nikkei 225: por que as ações japonesas sobem após alta do BoJ",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "f0cea1524197586e"
   },
   {
    "source_id": "gn_jp_investing",
@@ -5478,8 +5512,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5493,7 +5527,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51977,40 +52011,6 @@
    "live_wire": false,
    "manual": false,
    "id": "648c8548fba49558"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The test of corporate compliance under the technological competition between the United States and China KPMG: Export control becomes the key to governance",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xZ3dJcngxTlJRczV2WTJjOGJJZTZuZjhhUjRsQ3Q2UnY4NS1UZHRhS1BZc1hMYXhCRnpQXzlzTUstY2d0QXFpUG9fa3BEZEU3N3J5QjBUdXhOQQ?oc=5",
-   "published_utc": "2026-11-27T02:07:54+00:00",
-   "title_original": "美中科技競爭下的企業法遵考驗 KPMG：出口管制成治理關鍵",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7eb50580a139ed1d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국경제",
-   "title_en": "‘The Bank of Korea’s interest rate hike cycle is virtually over’… Overseas securities firms’ ‘reversal’ expected",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aUGUwUXQ2ejg3cnAzRXVVMlFyNVpvenlfblpjTkdfQWZIR1pBNzIxdjVqenkyckFiUjAzWnNmRHJ2ZmVCT09nTm8ydHB4ZFVZRC1RXzFPLU1NZw?oc=5",
-   "published_utc": "2026-11-27T02:04:39+00:00",
-   "title_original": "'한은 금리 인상 사이클 사실상 끝'…해외 증권사 '반전' 전망",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "78c10a5941123c9d"
   },
   {
    "source_id": "manual_ia",
