@@ -7,27 +7,30 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T07:03:06.075698+00:00
+Última coleta: 2026-12-18T07:12:45.299354+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1082
-  🇨🇳 China          886
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  724
+  🇯🇵 Japão          1083
+  🇨🇳 China          885
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
   - [japan] Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023
+  - [japan] BREAKING NEWS: Ueda sees rate-hiking pace right, stabilizing inflation more difficult
   - [japan] Asian stocks rise but AI worries linger, yen firms after BOJ hike
   - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high
   - [japan] Bank of Japan Governor Ueda's comments at news conference
   - [japan] BREAKING NEWS: BOJ to maintain rate-hike stance, weigh risks in deciding timing, pace: Ueda
   - [japan] BREAKING NEWS: BOJ to check impact of AI, Mideast, forex on Japan economy, prices: Ueda
-  - [japan] 「引き続き政策金利引き上げ」と日銀総裁（共同通信）
-  - [japan] 利上げ後も「緩和的な金融環境」と日銀総裁（共同通信）
+  - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan governor (Kyodo News)
+  - [japan] Bank of Japan Governor says ``accommodative financial environment'' even after interest rate hike (Kyodo News)
   - [korea] Why is Samsung Electronics stock sliding today?
   - [japan] BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda
   - [japan] Tax cut: Will eating out be cut back for the third time?
+  - [japan] [Tokyo Foreign Exchange] Dollar, high 160 yen level = adjustment selling before Bank of Japan governor's confe
   - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Watch BOJ Governor Ueda's press conference (Japanese only)
   - [japan] Broadcast: Bank of Japan Governor's Conference Interest Rate Raise Decision
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Could Lift Rates Toward 2.5% if Oil Jumps, Yen Slides — Market Talk
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
   - [japan] Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens
-  - [japan] Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast
-  - [japan] BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk
-  - [china] Micron warns export controls, China slowdown pressuring chip demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T07:03:06+00:00",
+      "published_utc": "2026-12-18T07:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
