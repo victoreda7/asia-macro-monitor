@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T14:52:46.125227+00:00
+Última coleta: 2026-12-18T15:02:47.260845+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -47,8 +47,8 @@ Total: 3000 manchetes
   - [japan] In response to the Bank of Japan's interest rate hike, mega banks raise interest rates on ordinary deposits. M
   - [china] The central bank’s net investment in the open market this week was 390.5 billion yuan and reverse repurchase o
   - [china] The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this we
-  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
+  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
   - [korea] Why is SK hynix stock sliding today?
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T14:52:46+00:00",
+      "published_utc": "2026-12-18T15:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
