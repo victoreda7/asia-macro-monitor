@@ -7,18 +7,38 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T02:52:44.643637+00:00
+Última coleta: 2026-12-18T03:02:52.972268+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1024
-  🇨🇳 China          901
-  🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  764
+  🇯🇵 Japão          1037
+  🇨🇳 China          900
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  755
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ raises rates to 1.5%, most hikes in a single year since 1989
+  - [japan] BOJ REPEATS: FINANCIAL CONDITIONS WILL REMAIN ACCOMMODATIVE AFTER TODAY’S RATE HIKE
+  - [korea] SK hynix, Budget Ministry eye advance purchases of carbon removal credits
+  - [japan] Bank of Japan to raise policy interest rate to 1.5%
+  - [japan] BOJ BOARD MEMBERS ASANO, SATO CALL FOR NO CHANGE IN POLICY RATE, ARGUING BOARD SHOULD CONFIRM CUMULATIVE EFFEC
+  - [japan] BOJ raises interest rates to 31-year high
+  - [japan] BOJ BOARD DECIDES TO RAISE OVERNIGHT INTEREST RATE TARGET TO 1.50% FROM 1.25% IN 7TH RATE HIKE IN CURRENT CYCL
+  - [japan] BOJ BOARD VOTE ON SHORT-TERM RATE TARGET IS 7 TO 2
+  - [japan] URGENT: BOJ raises key rate to 1.5% in 3rd hike of year, 1st such move in 37 yrs
+  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
+  - [japan] BREAKING NEWS: BOJ's 3 rate hikes in a single year mark 1st such move in 37 years
+  - [japan] Bank of Japan raises policy interest rate to around 1.5% (Kyodo News)
+  - [japan] Bank of Japan raises interest rates to 1.5% for third time this year, first time in 37 years (Kyodo News)
+  - [japan] (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)
+  - [japan] Change in the Guideline for Money Market Operations
+  - [japan] Bank of Japan to raise policy rate to around 1.5% What is the key to curbing price fluctuations? (NTV NEWS NNN
   - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
+  - [china] Micron warns of export controls and weak Chinese demand, memory chip market under pressure | International
   - [japan] Bank of Japan to raise policy interest rate to 1.5% “Three rate hikes in one year” for the first time in 37 ye
+  - [japan] Governor Ueda entering the Bank of Japan head office (Jiji Press)
+  - [japan] Resend - Dollar weakens to low 161 yen in the morning, waiting for Bank of Japan meeting; real demand selling 
+  - [japan] How serious are you? Is it OK for the Takaichi administration to move away from reflation if it clears the “to
   - [japan] How serious are you? Is it OK if the Takaichi administration's "de-reflation" budget meets the "touchstone" of
   - [japan] Japan eyes phased corporate tax hike by 2031 to help fund defence spending
   - [korea] South Korea to Supply 260.5 Trillion Won Next Year, 160 Trillion for AI and Chips
@@ -37,26 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk
   - [china] Central Bank: On December 18, it launched a 246.5 billion yuan overnight reverse repurchase operation_Stock Ma
   - [china] The central bank launches 246.5 billion yuan overnight reverse repurchase operation
-  - [japan] Japan Underlying Inflation Likely to Near 3% Next Year — Market Talk
-  - [korea] Bank of Korea team leaders: “Today will be local relocation, tomorrow will we be in charge of base interest ra
-  - [japan] Consumer price index rose 2.6% in November
-  - [japan] 2 men flee with gold worth 40 mil. yen in Tokyo
-  - [korea] Group Loans Drive 1.4 Trillion Won Mortgage Rise at Five South Korean Banks
-  - [korea] Bloomberg Economics: “BOK relocation will have no impact on monetary policy”… poses a reliability risk
-  - [japan] Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023
-  - [japan] Japan Inflation Expected to Accelerate Through Mid-2027 — Market Talk
-  - [taiwan] Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending
-  - [japan] Yen Consolidates Ahead of BOJ's Rate Decision — Market Talk
-  - [japan] Japan's core inflation accelerated to 2.6% in November and the market expects the Bank of Japan to raise inter
-  - [japan] Japanese bond yields rise, extend weekly gains ahead of BOJ decision
-  - [japan] Japan Inflation Points to Faster BOJ Rate Hikes — Market Talk
-  - [japan] JGBs Fall Ahead of BOJ Meeting Outcome — Market Talk
-  - [japan] [Tokyo Foreign Exchange] Dollar falls to mid-161 yen level = adjustment selling before Bank of Japan results (
-  - [japan] Interest Rate (December 17 2026)
-  - [japan] Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike
-  - [japan] Japan’s core consumer inflation jumps in November
-  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
-  - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T02:52:45+00:00",
+      "published_utc": "2026-12-18T03:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
