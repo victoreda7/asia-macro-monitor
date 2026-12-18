@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T16:32:43.908922+00:00
+Última coleta: 2026-12-18T16:42:41.928732+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          893
+  🇯🇵 Japão          1091
+  🇨🇳 China          892
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Renesas to buy US chip software developer Aras in $2.25bn deal
   - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
   - [china] GM decelerates effort to pull supply chains from China, sources say
   - [china] China’s EV, Battery and Solar Exports Rise 63.4% in November
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this we
   - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
   - [japan] Expert: BOJ likely to keep raising rates into next year
-  - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T16:32:44+00:00",
+      "published_utc": "2026-12-18T16:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
