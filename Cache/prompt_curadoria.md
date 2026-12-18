@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T20:52:44.893680+00:00
+Última coleta: 2026-12-18T21:02:45.293348+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
-  🇨🇳 China          890
-  🇹🇼 Taiwan         306
+  🇯🇵 Japão          1095
+  🇨🇳 China          889
+  🇹🇼 Taiwan         305
   🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [japan] Will Japanese stocks “rise” in 2027? Expectations for domestic demand and large-cap stocks with good performan
+  - [japan] <Policy interest rate to be set at 1.5%> Bank of Japan Governor Ueda's hawkish stance hints at a sense of caut
+  - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
+  - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
   - [japan] Yen lower after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
   - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen pares gains, dollar stable after fresh BOJ rate hike By Investing.com
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
-  - [china] Micron shares slide as export curbs, weak China demand cloud outlook
-  - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
-  - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
-  - [japan] Banks continue to raise deposit interest rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T20:52:45+00:00",
+      "published_utc": "2026-12-18T21:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
