@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T17:12:43.993513+00:00
+Última coleta: 2026-12-18T17:22:47.277742+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -49,6 +49,7 @@ Total: 3000 manchetes
   - [japan] Banks continue to raise deposit interest rates
   - [china] Agricultural Bank Of China To Invest 5 Billion Yuan In China Internet Investment Fund
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
+  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
   - [china] Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains
   - [japan] Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] In response to the Bank of Japan's interest rate hike, mega banks raise interest rates on ordinary deposits. M
   - [china] The central bank’s net investment in the open market this week was 390.5 billion yuan and reverse repurchase o
   - [china] The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this we
-  - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T17:12:44+00:00",
+      "published_utc": "2026-12-18T17:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
