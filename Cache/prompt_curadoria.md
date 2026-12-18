@@ -7,27 +7,34 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T06:13:04.571330+00:00
+Última coleta: 2026-12-18T06:22:45.173077+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1077
-  🇨🇳 China          891
+  🇯🇵 Japão          1079
+  🇨🇳 China          890
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  724
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high
+  - [japan] [Live Schedule] Bank of Japan decides to raise interest rates, Governor Ueda will hold a press conference from
+  - [japan] Yen Rises Against Majors
+  - [taiwan] Nvidia semiconductors stolen in Taiwan and resold to China Taiwan media
+  - [japan] Yen Little Moved by BOJ Hike as Focus Turns to Ueda — Market Talk
+  - [japan] BOJ Dissents Reflect Caution on Pace, Not Rate Hikes — Market Talk
+  - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
   - [japan] Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk
   - [japan] Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan
   - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
   - [korea] Tightened power grid rules stall foreign, local AI data center builds
-  - [japan] 日銀 政策金利1.5％程度に 年間3回利上げは37年ぶり（ABEMA TIMES）
-  - [japan] 日銀の「利下げ」の議論はどうなっていくのか（TBS CROSS DIG with Bloomberg）
-  - [japan] 日銀が今年3回目の利上げ 1.5％程度に 植田総裁が会見へ（FNNプライムオンライン（フジテレビ系））
+  - [japan] Bank of Japan raises interest rate three times a year to around 1.5% for the first time in 37 years (ABEMA TIM
+  - [japan] What will happen to the discussion on the Bank of Japan's "interest rate cuts"? (TBS CROSS DIG with Bloomberg)
+  - [japan] Bank of Japan raises interest rates for the third time this year to around 1.5%; Governor Ueda attends press c
   - [japan] Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook
   - [japan] Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea
   - [japan] BOJ Could Lift Rates Toward 2.5% if Oil Jumps, Yen Slides — Market Talk
-  - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
+  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
   - [japan] Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens
   - [japan] Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast
   - [japan] BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank Of Japan Hikes Rate By 25 Bps As Expected
   - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
   - [japan] Japan's Nikkei extends gains, yen remains firm after BOJ rate hike
-  - [japan] Kioxia To Acquire Toshiba's Semiconductor Product Assembly Business In The Philippines, Nikkei Reports
-  - [japan] Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Toky
-  - [japan] Asian stocks rise after US tech rally, yen steady as BOJ hikes
-  - [japan] Bank of Japan Raises Policy Rate Further to 1.5% from 1.25% to Anchor Inflation Around Its 2% Target, Vows to 
-  - [japan] Raising interest rates to fight inflation and worrying about weak consumption, the Bank of Japan faces policy 
-  - [japan] Bank of Japan raises policy interest rate to around 1.5%; financial environment is assessed as ``accommodative
-  - [japan] Bank of Japan raises interest rate to 1.5% Your voice
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T06:13:05+00:00",
+      "published_utc": "2026-12-18T06:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
