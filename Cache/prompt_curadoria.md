@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T05:52:59.847524+00:00
+Última coleta: 2026-12-18T06:03:29.544174+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
+  🇯🇵 Japão          1075
   🇨🇳 China          891
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  726
+  🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook
+  - [japan] Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea
+  - [japan] BOJ Could Lift Rates Toward 2.5% if Oil Jumps, Yen Slides — Market Talk
+  - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
   - [japan] Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens
   - [japan] Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast
   - [japan] BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
-  - [japan] The impact of the Bank of Japan's interest rate hike and the outlook for monetary policy in 2027 (current even
-  - [japan] Bank of Japan raises rates to 31-year high
-  - [japan] BOJ Path to Further Tightening Fraught With Risks — Market Talk
-  - [japan] Resilient U.S. Growth, Hawkish Fed Remain Hurdles to Yen Appreciation — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T05:53:00+00:00",
+      "published_utc": "2026-12-18T06:03:29+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
