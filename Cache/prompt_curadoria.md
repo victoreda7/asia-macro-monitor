@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T17:52:44.611801+00:00
+Última coleta: 2026-12-18T18:03:11.013257+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock indexes up more than 1%; yen briefly strengthens after BoJ hike
   - [japan] Bitcoin reclaims $45K as Japan raises interest rates to 31-year high
   - [korea] Samsung Stocks Move Lower as Micron Flags Softer NAND Demand
   - [japan] Japan's Renesas to buy US chip software developer Aras in $2.25bn deal
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains
   - [japan] Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results
   - [china] Micron shares fall as export restrictions and weak demand in China hurt outlook
-  - [japan] In response to the Bank of Japan's interest rate hike, mega banks raise interest rates on ordinary deposits. M
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T17:52:44+00:00",
+      "published_utc": "2026-12-18T18:03:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

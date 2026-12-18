@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T17:52:44.611801+00:00",
- "collected_at_utc": "2026-12-18T17:52:44.611801+00:00",
+ "generated_at_utc": "2026-12-18T18:03:11.013257+00:00",
+ "collected_at_utc": "2026-12-18T18:03:11.013257+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 306,
   "korea": 712
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 53.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-18T16:30:09+00:00"
+   "newest": "2026-12-18T17:57:15+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-18T17:26:27+00:00"
+   "newest": "2026-12-18T17:48:46+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T17:24:22+00:00"
+   "newest": "2026-12-18T17:36:09+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T17:49:00+00:00"
+   "newest": "2026-12-18T18:02:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Y8:0-stock-indexes-up-more-than-1-yen-briefly-strengthens-after-boj-hike/",
+   "published_utc": "2026-12-18T17:54:55+00:00",
+   "title_original": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f1ea834a5d8d5016"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
@@ -1925,23 +1943,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5ce00a14f658f34e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Bank Of Japan Hikes Key Rate To 31-Year High",
-   "url": "https://www.tradingview.com/news/dpa_afx:adfb7de304b30:0-bank-of-japan-hikes-key-rate-to-31-year-high/",
-   "published_utc": "2026-12-18T08:10:28+00:00",
-   "title_original": "Bank Of Japan Hikes Key Rate To 31-Year High",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1d53ba38181d36d3"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5425,8 +5426,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5440,7 +5441,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
