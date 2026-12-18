@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T02:12:41.280319+00:00
+Última coleta: 2026-12-18T02:22:44.017908+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1020
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Toky
   - [japan] Japan Core Inflation Likely to Hit 3% in December — Market Talk
   - [korea] What happens during a strike at the Bank of Korea? Are account transfers and base interest rate decisions okay
   - [china] White House Blame Game Shows China's Strong Hand in Chip Export Fight — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision
   - [japan] JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%
   - [japan] MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%
-  - [china] Micron flags pressure on chip demand from export controls, China weakness
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T02:12:41+00:00",
+      "published_utc": "2026-12-18T02:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
