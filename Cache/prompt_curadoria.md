@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T21:02:45.293348+00:00
+Última coleta: 2026-12-18T21:12:46.926973+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
@@ -21,7 +21,6 @@ Total: 3000 manchetes
   - [japan] <Policy interest rate to be set at 1.5%> Bank of Japan Governor Ueda's hawkish stance hints at a sense of caut
   - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
-  - [japan] Yen lower after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
   - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
   - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [japan] Yen pares gains, dollar stable after fresh BOJ rate hike By Investing.com
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
+  - [china] Micron shares slide as export curbs, weak China demand cloud outlook
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T21:02:45+00:00",
+      "published_utc": "2026-12-18T21:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
