@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T10:43:44.846201+00:00",
- "collected_at_utc": "2026-12-18T10:43:44.846201+00:00",
+ "generated_at_utc": "2026-12-18T10:52:44.524979+00:00",
+ "collected_at_utc": "2026-12-18T10:52:44.524979+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 882,
+  "japan": 1090,
+  "china": 884,
   "taiwan": 307,
   "korea": 719
  },
- "elapsed_s": 91.5,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:07:26+00:00"
+   "newest": "2026-12-18T10:08:12+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 208,
+   "count": 209,
    "error": "",
    "newest": "2026-12-18T10:27:09+00:00"
   },
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 57,
+   "count": 60,
    "error": "",
-   "newest": "2026-12-18T16:08:18+08:00"
+   "newest": "2026-12-18T18:35:30+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T10:34:37+00:00"
+   "newest": "2026-12-18T10:51:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T19:06:58+09:00"
+   "newest": "2026-12-18T19:40:27+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T19:25:36+09:00"
+   "newest": "2026-12-18T19:40:27+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T10:42:06+00:00"
+   "newest": "2026-12-18T10:51:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:37:51+00:00"
+   "newest": "2026-12-18T10:39:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,59 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Micron shares fall as export restrictions and weak demand in China hurt outlook",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0CM:0/",
+   "published_utc": "2026-12-18T10:51:44+00:00",
+   "title_original": "Ações da Micron caem à medida que restrições às exportações e a demanda fraca na China prejudicam as perspectivas",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "0d942a9e9752f0f6"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0HK:0-micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook/",
+   "published_utc": "2026-12-18T10:51:26+00:00",
+   "title_original": "Micron shares slide as export curbs, weak China demand cloud outlook",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "630e11d3984e25ed"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshima (MBC Southern Japan Broadcasting)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42b09Sa19OTWo2VU1XYUNjLWJLbzV5ZGhzZ2VfdUhjZWhaYUhQNFFYWG4zWjhKcHJyQUxraWxoQ2NKT1lKU3RqQ2lYYk4xd3pvSHFyc1AtcWtVaFlWaWFyNWpCRTZaMS15ak9iZV9GRDZMVmpUczhLVG5fcjVKLVE?oc=5",
+   "published_utc": "2026-12-18T10:39:16+00:00",
+   "title_original": "総額185億円余の追加の補正予算など議案39件可決 鹿児島（MBC南日本放送）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "911e43183e8590f7"
+  },
+  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Why is SK hynix stock sliding today?",
@@ -395,6 +448,25 @@
    "live_wire": false,
    "manual": false,
    "id": "3377284691e55e66"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises interest rate to 1.5% (Kyodo News): Governor: “Forex market trends are an important factor”",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93dmZMUDV2a1dGVFVZU0xtVWJ2SzY4UThlUWgybm54TmN3dzlDUnI0R0hDYjhEZlpzd1lTcnkwWVhrWmF6Njh3UG5pNW9VZVZwYzZXdGdfY1c2RmVvRTRXVERCY0hpVjQ1Uk1OakFFYml0cGo0NDdpcHJINDY1VkU?oc=5",
+   "published_utc": "2026-12-18T10:13:30+00:00",
+   "title_original": "総裁「為替相場動向が重要要因」 日銀が1.5％に利上げ（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a873801b710ce8b"
   },
   {
    "source_id": "nhk_economy",
@@ -2071,40 +2143,6 @@
    "id": "629ae6636513b764"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast",
-   "url": "https://www.tradingview.com/news/seekingalpha:e78090098094b:0-japan-s-november-inflation-climbs-to-2-5-core-cpi-matches-2-6-forecast/",
-   "published_utc": "2026-12-18T05:40:41+00:00",
-   "title_original": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "95ca5f3ead1a5e6d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261218000044:0-boj-s-accommodative-view-points-to-neutral-rate-above-1-75-market-talk/",
-   "published_utc": "2026-12-18T05:40:00+00:00",
-   "title_original": "BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4f748e13466b2c58"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "[Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day",
@@ -2872,24 +2910,6 @@
    "id": "9fc701e6198083f2"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Breaking News] Bank of Japan decides to raise interest rate from 1.25% to 1.5%, first in three months since September, first time in 37 years that interest rate has been raised three times a year, to suppress upward swings in prices",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zMUdsQWJCX2JKdHhLNnZJS21CRW1XR1FtZmJPME9ZTDdZQnIyOHRLZ0h3ME1oUGJsNWlCa3NkOE5FcFlqZkt2X2k3UFRBRHpZOVJHMnZEYUNoZ1pwS0REUGc0elNZUUphdnFXZFIxb2V4Mjc4YmdNNUI4RXJLbnc?oc=5",
-   "published_utc": "2026-12-18T03:00:35+00:00",
-   "title_original": "【速報】日銀 利上げ決定 政策金利1.25％→1.5％へ 9月以来3か月ぶり 年3回の利上げは37年ぶり 物価上振れ抑制へ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0e5f11a6c55320d1"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "SK hynix, Budget Ministry eye advance purchases of carbon removal credits",
@@ -2958,23 +2978,6 @@
    "live_wire": false,
    "manual": false,
    "id": "29f87836708374a2"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises interest rates three times a year for the first time in 37 years (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acUNRSzNtWW1zdUxlVDh6cV9lLThBTy1oMGY5Y0lUV3BPWE1CXzdvV2MxQ3VDZkk4elJHZmFGVHl4bzI4MjR1WlNnS0tNMzNaUDdRQzlkR3pGUVFnRWFrZUlaTnNiOXZFSjBLa1dtMzlOOHM4MV9PekFTVzRWVjQ?oc=5",
-   "published_utc": "2026-12-18T02:56:33+00:00",
-   "title_original": "日銀、年3回の利上げ37年ぶり（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "78fe1953449d9530"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -4884,8 +4887,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -4899,7 +4902,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -19882,6 +19885,23 @@
    "id": "f965054c09c7e6a3"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZ1ZWVVRSWWwtUW9ZZWIteHB3Vmt3bXRrT2FWeEppLTF1UGlxV2hBODAxTkFSS09ON3pLTUFNa1pHOG1NdHFVUVZPUUJCWXVLZWFJUHotZHZfZw?oc=5",
+   "published_utc": "2026-12-10T13:50:00+00:00",
+   "title_original": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5107a037a1df817"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in October, hitting a new high | Industrial Economics",
@@ -20883,23 +20903,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3500ab945a42502c"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZ1ZWVVRSWWwtUW9ZZWIteHB3Vmt3bXRrT2FWeEppLTF1UGlxV2hBODAxTkFSS09ON3pLTUFNa1pHOG1NdHFVUVZPUUJCWXVLZWFJUHotZHZfZw?oc=5",
-   "published_utc": "2026-12-10T08:00:00+00:00",
-   "title_original": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a5107a037a1df817"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -24187,6 +24190,23 @@
    "id": "c80afab28815a0d9"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33162be8edcc7d59"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -26314,23 +26334,6 @@
    "live_wire": false,
    "manual": false,
    "id": "337292be9be3a3b7"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
-   "published_utc": "2026-12-08T12:45:00+00:00",
-   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "33162be8edcc7d59"
   },
   {
    "source_id": "ft",
