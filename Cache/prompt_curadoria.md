@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T03:42:48.278033+00:00
+Última coleta: 2026-12-18T03:52:42.787739+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          898
+  🇯🇵 Japão          1058
+  🇨🇳 China          899
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  736
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
+  - [korea] Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order
+  - [japan] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023
   - [china] Yuan holds steady, heads for worst week in nearly six months
   - [japan] Change in the Guideline for Money Market Operations
   - [taiwan] Taiwan Central Bank Could Hike Rate Once More in March — Market Talk
@@ -26,7 +29,6 @@ Total: 3000 manchetes
   - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Bank of Japan Raises Rates to Highest Since 1995
   - [japan] Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International
-  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
   - [japan] BREAKING NEWS: Japan's economy, prices moving generally in line with outlook report: BOJ
   - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989
   - [japan] Bank of Japan to raise policy interest rate to 1.5%
   - [japan] BOJ BOARD MEMBERS ASANO, SATO CALL FOR NO CHANGE IN POLICY RATE, ARGUING BOARD SHOULD CONFIRM CUMULATIVE EFFEC
-  - [japan] Bank of Japan raises interest rates three times a year for the first time in 37 years (Kyodo News)
-  - [japan] BOJ BOARD DECIDES TO RAISE OVERNIGHT INTEREST RATE TARGET TO 1.50% FROM 1.25% IN 7TH RATE HIKE IN CURRENT CYCL
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T03:42:48+00:00",
+      "published_utc": "2026-12-18T03:52:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

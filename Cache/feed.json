@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T03:42:48.278033+00:00",
- "collected_at_utc": "2026-12-18T03:42:48.278033+00:00",
+ "generated_at_utc": "2026-12-18T03:52:42.787739+00:00",
+ "collected_at_utc": "2026-12-18T03:52:42.787739+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1059,
-  "china": 898,
+  "japan": 1058,
+  "china": 899,
   "taiwan": 307,
   "korea": 736
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 27.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 211,
    "error": "",
    "newest": "2026-12-18T03:00:05+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T11:52:00+09:00"
+   "newest": "2026-12-18T12:41:51+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T12:19:27+09:00"
+   "newest": "2026-12-18T12:49:36+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T09:30:07+00:00"
+   "newest": "2026-12-17T22:00:14+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T03:42:12+00:00"
+   "newest": "2026-12-18T03:52:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:14:23+00:00"
+   "newest": "2026-12-18T02:00:40+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+   "published_utc": "2026-12-18T03:49:36+00:00",
+   "title_original": "日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "572e31bf139d6b26"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T02U:0-sebo-manufacturing-engineering-corp-wins-37-7-billion-won-order/",
+   "published_utc": "2026-12-18T03:45:32+00:00",
+   "title_original": "Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7c3bd46a494ff78a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T024:0-yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023/",
+   "published_utc": "2026-12-18T03:44:02+00:00",
+   "title_original": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7dccd481195c7f91"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -496,23 +548,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c387ed6a9ab3fce5"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-   "published_utc": "2026-12-18T03:19:27+00:00",
-   "title_original": "日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "572e31bf139d6b26"
   },
   {
    "source_id": "investing_econ",
@@ -1423,8 +1458,8 @@
    "id": "21f4c2e55724243e"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Tokyo and local areas",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
    "published_utc": "2026-12-18T02:13:00+00:00",
@@ -1438,7 +1473,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3fc3fd99dda7aea8"
+   "id": "b10126e040c310ab"
   },
   {
    "source_id": "tradingview_live",
@@ -1529,6 +1564,24 @@
    "id": "4ff9c9593efdee0a"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Asian stocks rise after US tech rally, yen frail before BOJ",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T02P:0-asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/",
+   "published_utc": "2026-12-18T01:45:14+00:00",
+   "title_original": "Asian stocks rise after US tech rally, yen frail before BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6bf0d002c69b1a6f"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Consumer price index in November increased by 2.6% compared to the same month last year",
@@ -1615,23 +1668,6 @@
    "id": "2ae9beffe4fe7473"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217010715:0-japan-inflation-set-to-keep-rising-pressuring-demand-market-talk/",
-   "published_utc": "2026-12-18T01:32:00+00:00",
-   "title_original": "Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "866cd47c005dad71"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: On December 18, it launched a 246.5 billion yuan overnight reverse repurchase operation_Stock Market Direct",
@@ -1666,23 +1702,6 @@
    "live_wire": false,
    "manual": false,
    "id": "59dce308cb0e565e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Underlying Inflation Likely to Near 3% Next Year — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217010691:0-japan-underlying-inflation-likely-to-near-3-next-year-market-talk/",
-   "published_utc": "2026-12-18T01:21:00+00:00",
-   "title_original": "Japan Underlying Inflation Likely to Near 3% Next Year — Market Talk",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f87a963fa6d4fa68"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1787,23 +1806,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e0b27205216d85d3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Inflation Expected to Accelerate Through Mid-2027 — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217010617:0-japan-inflation-expected-to-accelerate-through-mid-2027-market-talk/",
-   "published_utc": "2026-12-18T01:01:00+00:00",
-   "title_original": "Japan Inflation Expected to Accelerate Through Mid-2027 — Market Talk",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5a85e60ffb9a8295"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2306,6 +2308,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6d43245554d2aa25"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Will safety concerns and subsidy cutbacks clip Chinese drone makers’ wings?",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUDBDcWpjcnhsdE51azVwLUNyaWhhd1pMVkV6QmZPc3VoLWYtUm9McHZZcDJfRmZxRTgwOEZyMzREQnZyREhNWllmNnhfbE50WkRoblpyQUxHanhOOGJaODNmNG1zdXdGUG52Z0dOMzZUWjVDRDg0NlRZdXhYc25mdzZTSi1zWEVWMkNBNVZBRXgtbHVaaXpLVm9ndXlYX3F6OGVjUVpGcjlPRllWZmlYcWhyaGJyMFNzMUU0SXpXUnNDaWpRQmRiX3VDTdIBywFBVV95cUxOX0FCS3lGcThMZUp3UFhXUVB2S3hGbG9TVmNpbkQ4NlUxYkJRbTBTMVp5ekVpUmJmd1hFaDVIZUVsOXRMbUk1YzNqRi0xM2RDUk50Y3d3am52WF82VldmNEtxbjltajNHZWdlT2d3OXNWMjhkbmpWTVVGVGdENHNkWUdDXzZaTHg1aWN0UUJsZFVZVU5vZGdVSHlQUzV2NlBQZnNMVlJlVUsycmEyWVgybkZ4N1cyQ19kYTFNMS1Sbk04TVplUGlOMWVtTQ?oc=5",
+   "published_utc": "2026-12-17T22:00:14+00:00",
+   "title_original": "Will safety concerns and subsidy cutbacks clip Chinese drone makers’ wings?",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d1e40095073e6dff"
   },
   {
    "source_id": "nhk_economy",
@@ -3297,8 +3316,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -3312,7 +3331,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -22174,6 +22193,23 @@
    "id": "a01b314daadb68ca"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
+   "published_utc": "2026-12-09T10:50:16+00:00",
+   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c80afab28815a0d9"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
@@ -22479,23 +22515,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e66b2275b9081eae"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
-   "published_utc": "2026-12-09T08:00:00+00:00",
-   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c80afab28815a0d9"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51969,23 +51988,6 @@
    "live_wire": false,
    "manual": false,
    "id": "dce5cdb5fcabe4bd"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The number of people subject to comprehensive real estate tax this year increased by 190,000 in a ye..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90OTh3ZjZuM3c4emc2dFVUdi1oMGh3X29EQmNsNWdrS1VYY2VHRWFYYkN2ZVhjWm52OUxpNG9Ed2l6VmR2VUQzV2JNcTNZQ0xoNkE?oc=5",
-   "published_utc": "2026-11-26T08:41:45+00:00",
-   "title_original": "The number of people subject to comprehensive real estate tax this year increased by 190,000 in a ye..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9ef18d6ab6a0a7b2"
   },
   {
    "source_id": "manual_ia",
