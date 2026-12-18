@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T01:43:08.801376+00:00
+Última coleta: 2026-12-18T01:52:54.772145+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1020
-  🇨🇳 China          901
+  🇯🇵 Japão          1019
+  🇨🇳 China          902
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  768
 
 ## O que já está no feed (não repita)
 
+  - [japan] Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ
+  - [china] 12月18日央行开展2465亿元隔夜逆回购操作
+  - [japan] Asian stocks rise after US tech rally, yen frail before BOJ
+  - [japan] Consumer price index in November increased by 2.6% compared to the same month last year
+  - [korea] BOK workers protest government plan to relocate central bank out of Seoul
+  - [china] CHINA PBOC CONDUCTS CNY246.5 BLN VIA O/N REVERSE REPO FRI
   - [japan] BOJ Could Hike Again by March Amid Yen Weakness — Market Talk
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7060 FRI VS 6.7087
   - [japan] Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk
@@ -47,16 +53,10 @@ Total: 3000 manchetes
   - [japan] Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision
   - [japan] JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%
   - [japan] MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%
-  - [japan] Consumer price index in November increased by 2.6% compared to the same month last year
   - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] JAPAN NOV CPI SERVICES (EX-OWNERS’ EQUIVALENT RENT) +1.9% VS. +1.9% IN OCT; GOODS (EX-FRESH FOOD) +3.8% VS. +3
   - [japan] JAPAN NOV CPI: PROCESSED FOOD +2.1% (+0.52 POINT CONTRIBUTION) VS. +2.2% (+0.53 PT) IN OCT
   - [japan] JAPAN NOV CPI: ENERGY PRICES +7.7% Y/Y (+0.57 POINT CONTRIBUTION) VS. +2.2% (+0.16 PT) IN OCT
-  - [china] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says
-  - [japan] JAPAN NOV INFLATION ACCELERATES ON HIGHER OVERALL ENERGY PRICE RISE AFTER END TO TOKYO’S SUMMER FREE BASE WATE
-  - [korea] Hana Securities Raises Samsung E&A Target Price on Samsung Electronics Orders
-  - [japan] JAPAN NOV CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.2% Y/Y, 56TH STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.
-  - [japan] JAPAN NOV TOTAL CPI +2.5% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T01:43:09+00:00",
+      "published_utc": "2026-12-18T01:52:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

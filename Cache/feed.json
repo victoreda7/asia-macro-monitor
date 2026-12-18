@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-18T01:43:08.801376+00:00",
- "collected_at_utc": "2026-12-18T01:43:08.801376+00:00",
+ "generated_at_utc": "2026-12-18T01:52:54.772145+00:00",
+ "collected_at_utc": "2026-12-18T01:52:54.772145+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1020,
-  "china": 901,
+  "japan": 1019,
+  "china": 902,
   "taiwan": 311,
   "korea": 768
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 28.8,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -43,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:20:33+00:00"
+   "newest": "2026-12-18T01:48:15+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T01:31:13+00:00"
+   "newest": "2026-12-18T01:39:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +123,7 @@
    "ok": true,
    "count": 23,
    "error": "",
-   "newest": "2026-12-17T18:05:00+09:00"
+   "newest": "2026-12-18T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -155,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T01:21:56+00:00"
+   "newest": "2026-12-18T01:50:36+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T21:53:47+00:00"
+   "newest": "2026-12-17T01:23:01+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-17T12:12:07+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-18T08:05:29+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-18T10:44:48+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:26:35+00:00"
+   "newest": "2026-12-18T01:45:19+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T01:41:00+00:00"
+   "newest": "2026-12-18T01:51:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T22:31:27+00:00"
+   "newest": "2026-12-17T19:29:15+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:20:30+00:00"
+   "newest": "2026-12-18T01:36:44+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T01:46:07+00:00"
+   "newest": "2026-12-18T01:42:17+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -342,11 +342,112 @@
    "newest": "2026-12-18T01:20:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T010:0/",
+   "published_utc": "2026-12-18T01:45:45+00:00",
+   "title_original": "Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "pt",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c20d7aa692851709"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "12月18日央行开展2465亿元隔夜逆回购操作",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
+   "published_utc": "2026-12-18T01:45:19+00:00",
+   "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4ff9c9593efdee0a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Asian stocks rise after US tech rally, yen frail before BOJ",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T02P:0-asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/",
+   "published_utc": "2026-12-18T01:45:14+00:00",
+   "title_original": "Asian stocks rise after US tech rally, yen frail before BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6bf0d002c69b1a6f"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Consumer price index in November increased by 2.6% compared to the same month last year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+   "published_utc": "2026-12-18T01:44:48+00:00",
+   "title_original": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "916affbdca5394af"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "BOK workers protest government plan to relocate central bank out of Seoul",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHVsamZzeTh3RUlMUzcxaG5wQ0lnODJHOFBMN3dJOGJBY3RFcFEwSzVuUnFnX3ZJZklVcnNWczN3NmdiVGNncHB4ZzJfOVhGcnBIbXplOXZCWEhyckowMTI5emM3dGo5UmMwWi03NTZVcWVyRlVGaTE2d0s2ZGxxLTF0QWw?oc=5",
+   "published_utc": "2026-12-18T01:42:17+00:00",
+   "title_original": "BOK workers protest government plan to relocate central bank out of Seoul",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f9ddaaa939dbc4f9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY246.5 BLN VIA O/N REVERSE REPO FRI",
+   "url": "https://www.tradingview.com/news/dpa_afx:9296e3844d69b:0-china-pboc-conducts-cny246-5-bln-via-o-n-reverse-repo-fri/",
+   "published_utc": "2026-12-18T01:41:57+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY246.5 BLN VIA O/N REVERSE REPO FRI",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "de03e35bc0b36f23"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -870,23 +971,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d86b92da3bf7984e"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Consumer price index in November increased by 2.6% compared to the same month last year",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
-   "published_utc": "2026-12-17T23:44:00+00:00",
-   "title_original": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "916affbdca5394af"
   },
   {
    "source_id": "investing_live",
@@ -51909,94 +51993,6 @@
    "live_wire": false,
    "manual": false,
    "id": "632cfc7482729b6f"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Honda re-imported Acura to be released next month",
-   "url": "https://news.yahoo.co.jp/pickup/6604052?source=rss",
-   "published_utc": "2026-11-26T04:25:06+00:00",
-   "title_original": "ホンダ 逆輸入のアキュラ来月発売",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e4b7294dd046e9d1"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan Protests New US Tariff Rate, Allegation of Excess Capacity",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQlAtT3dPUUQ5T3YxTVBXWjA5Y0ZKdUtJZEp5dlVpaDhlTExVNnNVTk0yT014eWhoX3R0TEc4V0l5aTk5ZjNHOWdhUU5aQzlRYUZRSkU2RGlYM1NRS212NjY2bDUxMVVLSy1CUXBjQTd4b0xsM0JLYnJZTnFaNGltQW5YSkJReGZxZ1J2V2U1X2hBQTU5Q2h3SGlnMGtJRkhBUXd3QkpPS1BuRGJTX2U4akFpT0g?oc=5",
-   "published_utc": "2026-11-26T04:19:00+00:00",
-   "title_original": "Japan Protests New US Tariff Rate, Allegation of Excess Capacity",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8274b93bf8391239"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "South Korea’s central bank raises rates, upgrades 2027 growth outlook",
-   "url": "https://www.investing.com/news/economy-news/south-koreas-central-bank-raises-rates-upgrades-2027-growth-outlook-5051906",
-   "published_utc": "2026-11-26T04:18:41+00:00",
-   "title_original": "South Korea’s central bank raises rates, upgrades 2027 growth outlook",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7448972a8c731289"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ’s Tamura flags faster pace of rate hikes amid inflation risk",
-   "url": "https://www.investing.com/news/economy-news/bojs-tamura-flags-faster-pace-of-rate-hikes-amid-inflation-risk-5051988",
-   "published_utc": "2026-11-26T03:55:28+00:00",
-   "title_original": "BOJ’s Tamura flags faster pace of rate hikes amid inflation risk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2a9995af36464003"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Trump’s China Tariffs Raise Threat of New Test for Trade Truce",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTVMWExHUXNZQS1TWHdON1BLSjgydFhicUlOeWo0dXZ4cVBxYm4zUk9ydG5YXy1oNlVNMDB4TlU1ZjRoaDdGMlJieE5XSlJsenNFZ3ZDWGtvVEt0V0IyaGNwRnYyRGNJdXlBaGs0MEdsUjhPZ1FwNFV2NlVfZ21Ldk9DLTk3Wk1lWF9FenVEZHdselN5X2ktUHItdUpMZVM4eldXMnNiM2pqWExNMUotWGdjYw?oc=5",
-   "published_utc": "2026-11-26T03:45:00+00:00",
-   "title_original": "Trump’s China Tariffs Raise Threat of New Test for Trade Truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "de1d5af19786f941"
   },
   {
    "source_id": "manual_ia",
