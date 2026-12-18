@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T14:03:11.008613+00:00",
- "collected_at_utc": "2026-12-18T14:03:11.008613+00:00",
+ "generated_at_utc": "2026-12-18T14:12:44.848640+00:00",
+ "collected_at_utc": "2026-12-18T14:12:44.848640+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1087,
-  "china": 892,
-  "taiwan": 307,
+  "japan": 1089,
+  "china": 891,
+  "taiwan": 306,
   "korea": 714
  },
- "elapsed_s": 43.4,
+ "elapsed_s": 27.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T04:48:00+00:00"
+   "newest": "2026-12-18T02:34:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-18T14:02:09+00:00"
+   "newest": "2026-12-18T13:52:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T13:15:24+00:00"
+   "newest": "2026-12-18T13:45:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T21:49:37+09:00"
+   "newest": "2026-12-18T23:07:10+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T13:32:30+00:00"
+   "newest": "2026-12-18T13:44:30+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -360,6 +360,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f3b68d969e632895"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "FOCUS: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYZGllYlBXV1ZWczFVRUx5bURUQXNhVHJEYUZkNnRhV2hxTWNLQTRrTkZkOHg2QjZaMG9GWFJRRnp2UVpWM3RKV01adjh6dDRpVEo3UWloU0FQZw?oc=5",
+   "published_utc": "2026-12-18T13:45:00+00:00",
+   "title_original": "FOCUS: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8970d95f1cee517d"
   },
   {
    "source_id": "tradingview_live",
@@ -3465,7 +3482,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjVJakJCcnZacmVKcTl0Q05hMFlrZ1ZsS3U1djdxN3pOeXBYLTVnMnBVUHNqNXpmdzJsVGpYR2hlemhfLVoyT094QlNMTkxzR1h5YkY3bUlvNGR3UUV2SVZybDZWMndBS2d1Ti1qWWVTekhPckpqSXNIOUthYjQ5OXN0NE1hckxsVjVoRjhwb2lpMFRrM2M4OExTakJyNkoydnRDdzZRTmNzeUN2T1g0?oc=5",
    "published_utc": "2026-12-18T02:40:00+00:00",
@@ -3479,23 +3496,6 @@
    "live_wire": false,
    "manual": false,
    "id": "391a55ac274e8ce8"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ0NKaS1ROUdSZThhbktwcjE1VDM3NEk4aXdaaEdKUXdGODRvRHNpcWR6M1R2azY5eFdwNHdzWDJOTDNlSzRQTTRrV05NMkZYdFZXLVJLVG1RQlVDWmNGbEgzcw?oc=5",
-   "published_utc": "2026-12-18T02:37:28+00:00",
-   "title_original": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d420e8e9e10e3cb4"
   },
   {
    "source_id": "toyo_keizai",
@@ -3565,6 +3565,24 @@
    "live_wire": false,
    "manual": false,
    "id": "9ff6daa0d85dfc03"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkpPYzJlN0RWc2Fpb2ZuY094NWdNRlkzelRZcDR2bHNVWjIzUHJiZlVlRmRCbWhWRlk0UEV6a0p6RmZuT1J4ektjVGVIME9OR0l1dFg4TWFfUzE0bElWSVVRRV9PbWQ0WElTRGxqN0h4UzNWOG52MjdZMWtwWkRPYm5lQm42YUdzclNNTXdUZThIVkc3VkxzMnYwdk1yQklRMTBvTElEZS04QVU1?oc=5",
+   "published_utc": "2026-12-18T01:52:33+00:00",
+   "title_original": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "110ea86d4d1004b8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3831,7 +3849,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
    "published_utc": "2026-12-18T00:01:00+00:00",
@@ -3968,6 +3986,23 @@
    "live_wire": true,
    "manual": false,
    "id": "fa8643c31fbda2e0"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ0NKaS1ROUdSZThhbktwcjE1VDM3NEk4aXdaaEdKUXdGODRvRHNpcWR6M1R2azY5eFdwNHdzWDJOTDNlSzRQTTRrV05NMkZYdFZXLVJLVG1RQlVDWmNGbEgzcw?oc=5",
+   "published_utc": "2026-12-17T23:37:28+00:00",
+   "title_original": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d420e8e9e10e3cb4"
   },
   {
    "source_id": "tradingview_live",
@@ -5080,7 +5115,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHVJLTRCNmFFR2puRWU0UFZMbWY0VEVyWjEyV2MxMEVyaVRqNl9yTUtncjhSb055ZV9xeGh4bnBjSV93dkcwR214bFFlZV9oUzZCOEM5YnpCb2ZCNmM0ZUFGSlI2YVUwQmlVN0stZXpEX0tOQ3N5QV9fTTktYm1QV2Qzai1VbXpNMDFrMWh6SlQ1ZXphcmo0NDRoUkl0c1l5TEFwN0J5SWtYQWU3UzVvRElKN1hGQQ?oc=5",
    "published_utc": "2026-12-17T11:45:16+00:00",
@@ -5304,8 +5339,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5319,7 +5354,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51976,42 +52011,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2a0b9a86c0135a6a"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan seeks to lock in 15% US tariff to shield AI server and chip exports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkFmdkRIMFRQUVVGc0dBTE5WSGxodHBRcnAzc2lBUWdGMVdIdjlOaGFVMW9LcEw5OFZiVWFhNmtZNFhiUi10UzJSMFUtMmRCRW91cWwxZ3ZTNWg1NXNiN20tcE13X1V4b0M3VGIyMXRoSmh6RjhkeVBMR3NCS1VLN2ZfTGNKa1FkZjRSNnJMaHpKcFhRaHc?oc=5",
-   "published_utc": "2026-11-27T01:36:26+00:00",
-   "title_original": "Taiwan seeks to lock in 15% US tariff to shield AI server and chip exports",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "017ee43e3e058665"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "On November 27, the central bank launched a 794 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUdTUHJBc3lvNV81aXM1eWZSeFJuY01XN2NqY1d3dGhXZzRjSUpvSWY2bDg1TUNWV0I4dTg0WWloSmdlVFNRT2FRWWxYYkVTYXBPNFVYQ2UwOEEtMC1vMEtDcVFaanAxd04tRm1hMnNGcDhTLTl0ZzhWRThSbWJtZ3F1ekFSdXhq?oc=5",
-   "published_utc": "2026-11-27T01:31:20+00:00",
-   "title_original": "11月27日央行开展7940亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c49c23241df46a5"
   },
   {
    "source_id": "manual_ia",

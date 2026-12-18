@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T14:03:11.008613+00:00
+Última coleta: 2026-12-18T14:12:44.848640+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1087
-  🇨🇳 China          892
-  🇹🇼 Taiwan         307
+  🇯🇵 Japão          1089
+  🇨🇳 China          891
+  🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
   - [taiwan] TSMC Stock Gains as Goldman Raises Price Target to $700
+  - [japan] FOCUS: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more
   - [china] Volvo Car AB To Divest Manufacturing Plant In Chengdu, China
   - [china] Chinese premier chairs State Council executive meeting
   - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source
   - [japan] [Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” 
   - [japan] The Bank of Japan's monetary policy was out of control even before Governor Ueda took office #Expert Topic (Ke
-  - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T14:03:11+00:00",
+      "published_utc": "2026-12-18T14:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
