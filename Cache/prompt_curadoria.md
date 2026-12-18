@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T11:22:44.698649+00:00
+Última coleta: 2026-12-18T11:33:00.111015+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1086
-  🇨🇳 China          889
+  🇯🇵 Japão          1085
+  🇨🇳 China          890
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  718
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
   - [japan] Banks continue to raise deposit interest rates
+  - [china] Agricultural Bank Of China To Invest 5 Billion Yuan In China Internet Investment Fund
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
@@ -35,6 +36,7 @@ Total: 3000 manchetes
   - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
   - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
   - [japan] [Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” 
+  - [japan] The Bank of Japan's monetary policy was out of control even before Governor Ueda took office #Expert Topic (Ke
   - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com
   - [china] NVIDIA stock rating reiterated by Raymond James amid China chip probe
   - [japan] Bank of Japan raises rates amid inflation pressure and yen weakness
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises rates to 31-year high
   - [korea] Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the admini
   - [korea] South Korea’s Vice Prime Minister hopes to export self-developed AI products and says he is negotiating with s
-  - [japan] Bank of Japan raises rates to 31-year high, signals more hikes
-  - [korea] [National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T11:22:45+00:00",
+      "published_utc": "2026-12-18T11:33:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
