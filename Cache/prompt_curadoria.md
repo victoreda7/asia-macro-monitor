@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T05:32:41.246267+00:00
+Última coleta: 2026-12-18T05:43:02.414389+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
+  🇯🇵 Japão          1075
   🇨🇳 China          890
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  727
+  🇰🇷 Coreia do Sul  726
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast
+  - [japan] BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk
   - [japan] [Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day
+  - [china] China seen holding lending rates for 19th month as Fed tightening looms
   - [japan] Bank of Japan raises key rate 25bps to 1.5%, highest since 1995
   - [china] China's November refined fuel exports rise 12% as diesel shipments surge
   - [japan] BOJ Watchers Eye Ueda Remarks for Hints on Further Tightening — Market Talk
-  - [china] China seen holding lending rates for 19th month as Fed tightening looms
   - [japan] Yen's Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction — Market Talk
   - [japan] JBIC - JPMorgan, Bank Of America Will Join Japan's State-Owned Lender In Financing A Project To Build Globalfo
   - [japan] What will happen to mortgage loans if the Bank of Japan raises interest rates?
@@ -49,14 +51,12 @@ Total: 3000 manchetes
   - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
+  - [japan] 日本銀行の利上げの影響と2027年の金融政策展望（NRI研究員の時事解説）
   - [japan] Bank of Japan raises rates to 31-year high
   - [japan] BOJ Path to Further Tightening Fraught With Risks — Market Talk
   - [japan] Resilient U.S. Growth, Hawkish Fed Remain Hurdles to Yen Appreciation — Market Talk
   - [china] The central bank launched a 246.5 billion yuan overnight reverse repurchase operation in the open market
-  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance
-  - [japan] Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen
-  - [japan] BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News
-  - [japan] BOJ raises key interest rate to 1.5%
+  - [japan] 日銀が政策金利を1.5%に引き上げ そもそも利上げって何なのか？不動産投資への影響は？（山岸俊介） - エキスパート
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T05:32:41+00:00",
+      "published_utc": "2026-12-18T05:43:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

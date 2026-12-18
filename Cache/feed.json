@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T05:32:41.246267+00:00",
- "collected_at_utc": "2026-12-18T05:32:41.246267+00:00",
+ "generated_at_utc": "2026-12-18T05:43:02.414389+00:00",
+ "collected_at_utc": "2026-12-18T05:43:02.414389+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1074,
+  "japan": 1075,
   "china": 890,
   "taiwan": 309,
-  "korea": 727
+  "korea": 726
  },
- "elapsed_s": 28.1,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 213,
+   "count": 212,
    "error": "",
    "newest": "2026-12-18T05:31:13+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T05:17:54+00:00"
+   "newest": "2026-12-18T05:37:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T05:12:37+00:00"
+   "newest": "2026-12-18T05:24:18+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T04:43:14+00:00"
+   "newest": "2026-12-18T04:46:59+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T05:31:48+00:00"
+   "newest": "2026-12-18T05:40:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T05:06:30+00:00"
+   "newest": "2026-12-18T05:21:22+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast",
+   "url": "https://www.tradingview.com/news/seekingalpha:e78090098094b:0-japan-s-november-inflation-climbs-to-2-5-core-cpi-matches-2-6-forecast/",
+   "published_utc": "2026-12-18T05:40:41+00:00",
+   "title_original": "Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "95ca5f3ead1a5e6d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261218000044:0-boj-s-accommodative-view-points-to-neutral-rate-above-1-75-market-talk/",
+   "published_utc": "2026-12-18T05:40:00+00:00",
+   "title_original": "BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4f748e13466b2c58"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "[Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day",
@@ -361,6 +395,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4bc56021bb6f13b8"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China seen holding lending rates for 19th month as Fed tightening looms",
+   "url": "https://www.investing.com/news/economy-news/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms-5094246",
+   "published_utc": "2026-12-18T05:24:18+00:00",
+   "title_original": "China seen holding lending rates for 19th month as Fed tightening looms",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e62314e9195d90e9"
   },
   {
    "source_id": "tradingview_live",
@@ -412,23 +463,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ec294546852e2612"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China seen holding lending rates for 19th month as Fed tightening looms",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S101:0-china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms/",
-   "published_utc": "2026-12-18T05:16:02+00:00",
-   "title_original": "China seen holding lending rates for 19th month as Fed tightening looms",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8f9ef44a5aa4d068"
   },
   {
    "source_id": "tradingview_live",
@@ -906,6 +940,24 @@
    "id": "7c7a8aca8d46b0ca"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "日本銀行の利上げの影響と2027年の金融政策展望（NRI研究員の時事解説）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04eEllZWlXX0o3Q3pPVVF6RVpEQmtMdjA3cDFwZWwxTi1lU015RGYwNkpPUUhjWHFRTkNTMzRkQ0FINUV3ZHhYZ3JJcWMyRC1xV1pubW9CRi1jQ2dCLVZyRnBvdjRUdHB2SEZZYU05czZ3NXl3Nld6djY5Zndya2s?oc=5",
+   "published_utc": "2026-12-18T04:19:56+00:00",
+   "title_original": "日本銀行の利上げの影響と2027年の金融政策展望（NRI研究員の時事解説）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "589cad26b60fa49e"
+  },
+  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Bank of Japan raises rates to 31-year high",
@@ -974,6 +1026,24 @@
    "live_wire": false,
    "manual": false,
    "id": "52bc88d19d0c5fdc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "日銀が政策金利を1.5%に引き上げ そもそも利上げって何なのか？不動産投資への影響は？（山岸俊介） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk1LazFZQTBFNERXQXdnTVp4N1dYMy05cnJFd0NZclpPNzhPRXQ2RTZ3OTRGRm0zQnZncEVnMXJMRHJkVmNrUnVjYkpEWGxNVzh3Zy1uV3FBYzhGTDkwN0tWazNyWmRMd0x1YXZEb0p1OUtiMF9BRWVwN2FqWkF0UDdlcWVDTTZR?oc=5",
+   "published_utc": "2026-12-18T04:07:17+00:00",
+   "title_original": "日銀が政策金利を1.5%に引き上げ そもそも利上げって何なのか？不動産投資への影響は？（山岸俊介） - エキスパート",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d574518c7683c178"
   },
   {
    "source_id": "investing_fx",
@@ -1440,23 +1510,6 @@
    "live_wire": true,
    "manual": false,
    "id": "13d7ae69922ed129"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "BOJ RAISES POLICY RATE THREE TIMES IN 2026",
-   "url": "https://www.tradingview.com/news/dpa_afx:e0a3c0bea6502:0-boj-raises-policy-rate-three-times-in-2026/",
-   "published_utc": "2026-12-18T03:08:42+00:00",
-   "title_original": "BOJ RAISES POLICY RATE THREE TIMES IN 2026",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c8f6bd447adc41e8"
   },
   {
    "source_id": "investing_econ",
@@ -23034,23 +23087,6 @@
    "id": "c80afab28815a0d9"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
-   "published_utc": "2026-12-09T08:00:00+00:00",
-   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "33162be8edcc7d59"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -25178,6 +25214,23 @@
    "live_wire": false,
    "manual": false,
    "id": "337292be9be3a3b7"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
+   "published_utc": "2026-12-08T12:45:00+00:00",
+   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33162be8edcc7d59"
   },
   {
    "source_id": "ft",
@@ -51930,57 +51983,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e9e1a100b60edcc7"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "North Korea expels Swiss diplomat over sanctions weeks after office reopening",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5",
-   "published_utc": "2026-11-26T10:29:41+00:00",
-   "title_original": "North Korea expels Swiss diplomat over sanctions weeks after office reopening",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f52bdccfc9a6a8ce"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Councilor Tamura: ``There are cases where a judgment on the financial environment can be made in just three months.'' Positive attitude toward interest rate hike in December",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qTkpZTC1BUzlrX3BLOEdBM1JCUzgwQ2hDTDZDNnl5TU5xMUNDbURSU1djSWVocTRXWUp0UHFpUVZLRW9VdGtsU09MX0xINlNkWTRKNUt6UVV1cjQ5Q29md3lnSVdSSjh6bmpnLWp6VVd1bXd6VHhQVzM2UTFwY0E?oc=5",
-   "published_utc": "2026-11-26T10:28:03+00:00",
-   "title_original": "日銀・田村審議委員「金融環境の判断が3か月でもつく場合は十分にある」12月の利上げに前向きな姿勢",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "96eae4f8fae987e2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Candriam Stays Long Yen, Returns to Neutral in Euro — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261126002017:0-candriam-stays-long-yen-returns-to-neutral-in-euro-market-talk/",
-   "published_utc": "2026-11-26T10:27:00+00:00",
-   "title_original": "Candriam Stays Long Yen, Returns to Neutral in Euro — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c9125109dd33b684"
   },
   {
    "source_id": "manual_ia",
