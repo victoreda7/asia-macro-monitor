@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T06:42:40.603880+00:00
+Última coleta: 2026-12-18T06:52:51.545720+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1081
-  🇨🇳 China          889
+  🇨🇳 China          887
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Governor Ueda's comments at news conference
+  - [japan] BREAKING NEWS: BOJ to maintain rate-hike stance, weigh risks in deciding timing, pace: Ueda
+  - [japan] BREAKING NEWS: BOJ to check impact of AI, Mideast, forex on Japan economy, prices: Ueda
   - [japan] BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda
   - [japan] Tax cut: Will eating out be cut back for the third time?
   - [japan] Investors react to BOJ’s decision to raise rates
@@ -26,6 +29,7 @@ Total: 3000 manchetes
   - [japan] BOJ Ueda Remarks Unlikely to Give Yen Much Lift — Market Talk
   - [japan] Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high
   - [japan] [Live Schedule] Bank of Japan decides to raise interest rates, Governor Ueda will hold a press conference from
+  - [korea] “Another 1 Trillion Won Just 3 Years After Spending 413 Billion Won on Renovations?”...Im Lee-ja Bristles at B
   - [japan] Yen Rises Against Majors
   - [taiwan] Nvidia semiconductors stolen in Taiwan and resold to China Taiwan media
   - [japan] Yen Little Moved by BOJ Hike as Focus Turns to Ueda — Market Talk
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises key rate 25bps to 1.5%, highest since 1995
   - [china] China's November refined fuel exports rise 12% as diesel shipments surge
   - [japan] BOJ Watchers Eye Ueda Remarks for Hints on Further Tightening — Market Talk
-  - [japan] Yen's Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction — Market Talk
-  - [japan] JBIC - JPMorgan, Bank Of America Will Join Japan's State-Owned Lender In Financing A Project To Build Globalfo
-  - [japan] What will happen to mortgage loans if the Bank of Japan raises interest rates?
-  - [china] Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T06:42:41+00:00",
+      "published_utc": "2026-12-18T06:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

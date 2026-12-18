@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-18T06:42:40.603880+00:00",
- "collected_at_utc": "2026-12-18T06:42:40.603880+00:00",
+ "generated_at_utc": "2026-12-18T06:52:51.545720+00:00",
+ "collected_at_utc": "2026-12-18T06:52:51.545720+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1081,
-  "china": 889,
+  "china": 887,
   "taiwan": 308,
-  "korea": 722
+  "korea": 724
  },
  "elapsed_s": 28.0,
  "sources": [
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 211,
+   "count": 208,
    "error": "",
    "newest": "2026-12-18T06:30:55+00:00"
   },
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T08:21:11+00:00"
+   "newest": "2026-12-18T02:25:30+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T06:35:30+00:00"
+   "newest": "2026-12-18T06:41:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T15:39:41+09:00"
+   "newest": "2026-12-18T15:50:22+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T06:32:14+00:00"
+   "newest": "2026-12-18T06:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T06:04:43+00:00"
+   "newest": "2026-12-18T06:16:42+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Japan Governor Ueda's comments at news conference",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T063:0-bank-of-japan-governor-ueda-s-comments-at-news-conference/",
+   "published_utc": "2026-12-18T06:47:22+00:00",
+   "title_original": "Bank of Japan Governor Ueda's comments at news conference",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b52a45bc8f2e8c05"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: BOJ to maintain rate-hike stance, weigh risks in deciding timing, pace: Ueda",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zbElwcnJEdE1FZUxWQmRTRnVKYXZwZS13NDMxOFQ1bkNVcVZtcEN2TDh3UFZSd0hLLVRVbVlPdmF4eEhLM1VLcnYwNFRvMGJBbF9VSE1mM2F0QQ?oc=5",
+   "published_utc": "2026-12-18T06:41:00+00:00",
+   "title_original": "BREAKING NEWS: BOJ to maintain rate-hike stance, weigh risks in deciding timing, pace: Ueda",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6a537f6300840f48"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: BOJ to check impact of AI, Mideast, forex on Japan economy, prices: Ueda",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbndGYWRTNzgwdVZNbU9oVGlCdHYzSDZ0M3JtcVk2Nmd1cVBja3QzeG5scl93aTlsTVR0endONzl2djV3aWpUYlllaVVmVFpnVjBhQ0tjN2R0Zw?oc=5",
+   "published_utc": "2026-12-18T06:41:00+00:00",
+   "title_original": "BREAKING NEWS: BOJ to check impact of AI, Mideast, forex on Japan economy, prices: Ueda",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6919708bf27686dc"
+  },
   {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
@@ -500,6 +552,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6a0b1dfab50f0d8d"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Another 1 Trillion Won Just 3 Years After Spending 413 Billion Won on Renovations?”...Im Lee-ja Bristles at BOK Relocation Rumors",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SbXRVY0gxdzFqVDJET2REZDVLSlZtamlLRVhKZ2g0S3J5elNJM0swTGc3NHd6VmoyXzVEakVSdkRSZUM2NUZuZ3N4WU5nQ3dzMzJv?oc=5",
+   "published_utc": "2026-12-18T06:16:42+00:00",
+   "title_original": "“Another 1 Trillion Won Just 3 Years After Spending 413 Billion Won on Renovations?”...Im Lee-ja Bristles at BOK Relocation Rumors",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d97d535b87ef64c7"
   },
   {
    "source_id": "tradingview_live",
@@ -1391,23 +1460,6 @@
    "id": "29d9ad997648472f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217011069:0-bank-of-japan-raises-rates-to-highest-since-1995-update/",
-   "published_utc": "2026-12-18T04:24:00+00:00",
-   "title_original": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6cb8e43572c61f80"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "The impact of the Bank of Japan's interest rate hike and the outlook for monetary policy in 2027 (current events commentary by NRI researchers)",
@@ -1530,6 +1582,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0a170b3de5d7adc6"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[The Bank of Japan raises interest rates] The policy interest rate will be set at around 1.5%. How will rising interest rates change your life? 《Positive aspects / Negative aspects》 (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVmhaNnlwV2hXM2R3elZNaU9jVWhsR0wyUS1ZRHJSNE8tTF8xZGwtQjh2RWI1SmNZZkdYeWp0bU1PRWJsNzlZSlNkRGdGZkh6Zy12NXBZN0RTTjJRd1BNTUVLUXZxZlpBMDZVZncxNDNwR2tzR2Q5NWhUSngza0k?oc=5",
+   "published_utc": "2026-12-18T04:02:00+00:00",
+   "title_original": "【日銀が利上げ】政策金利を「1.5％程度」に。利上げで暮らしはどう変わる？《プラス面・マイナス面》（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c29f076447213681"
   },
   {
    "source_id": "investing_econ",
@@ -2273,24 +2342,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a6e68e0d1f83d3ed"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "How serious are you? Is it OK for the Takaichi administration to move away from reflation if it clears the “touchstone” of “new national debt of 40 trillion yen or less” in budget formulation?",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YTE43Zld2Vy1iV3BHVE5HZU1jdlBfbFY4WTduMVRvVDNwSEhfNFJEZ0dwSmdJUWt4cDJtVzdUMlJlcWhicklJYy13UzA5eWUtWFhtcDRuWFBmb191M29rYjItc3BuY3RRa2V4TkhuVk9SQ2FDVzQ0RzQyR2d1UjQ?oc=5",
-   "published_utc": "2026-12-18T02:30:37+00:00",
-   "title_original": "どこまで本気？高市政権の「脱リフレ」、予算編成で「新規国債40兆円以下」の“試金石”をクリアすればOKなのか",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "853df78542933211"
   },
   {
    "source_id": "toyo_keizai",
@@ -3837,7 +3888,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHVJLTRCNmFFR2puRWU0UFZMbWY0VEVyWjEyV2MxMEVyaVRqNl9yTUtncjhSb055ZV9xeGh4bnBjSV93dkcwR214bFFlZV9oUzZCOEM5YnpCb2ZCNmM0ZUFGSlI2YVUwQmlVN0stZXpEX0tOQ3N5QV9fTTktYm1QV2Qzai1VbXpNMDFrMWh6SlQ1ZXphcmo0NDRoUkl0c1l5TEFwN0J5SWtYQWU3UzVvRElKN1hGQQ?oc=5",
    "published_utc": "2026-12-17T11:45:16+00:00",
@@ -4929,6 +4980,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f8d37abef717f95b"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "SK Hynix boosts HBM output despite DRAM price surge",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5",
+   "published_utc": "2026-12-17T04:16:21+00:00",
+   "title_original": "SK Hynix boosts HBM output despite DRAM price surge",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "761153df0023ccdf"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51916,75 +51984,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e09395f89d149c40"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Bayer to Invest Up to $549 Million in China Drug Manufacturing Site",
-   "url": "https://www.tradingview.com/news/DJN_DN20261126002410:0-bayer-to-invest-up-to-549-million-in-china-drug-manufacturing-site/",
-   "published_utc": "2026-11-26T11:53:00+00:00",
-   "title_original": "Bayer to Invest Up to $549 Million in China Drug Manufacturing Site",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6045cd0434e99720"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Personal information of 3.11 million people leaked due to unauthorized access to Mitsui Fudosan app",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261126de82098",
-   "published_utc": "2026-11-26T11:33:17+00:00",
-   "title_original": "三井不動産アプリ 不正アクセスで個人情報311万人分漏えい",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2cd0e05388c2b408"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Barclays downgrades European forklift makers as Chinese imports jump 51% in Q3",
-   "url": "https://www.investing.com/news/stock-market-news/barclays-downgrades-european-forklift-makers-as-chinese-imports-jump-51-in-q3-5052419",
-   "published_utc": "2026-11-26T11:31:43+00:00",
-   "title_original": "Barclays downgrades European forklift makers as Chinese imports jump 51% in Q3",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f196f558626339f"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ policymaker calls for faster rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KMVFocXBHZWlaQUFjQlZJaU1lMEtjU2cwSVpYYXFJdTFraXl1aTZOdGh4U1VCQ1VNY0hMaS03VmNtWVJIVHNWT2dudzZySVlNMEhqRV9Oblk0T0VBOW1SdzYwSQ?oc=5",
-   "published_utc": "2026-11-26T11:28:37+00:00",
-   "title_original": "BOJ policymaker calls for faster rate hikes",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6aa2ffaa9ef8aca1"
   },
   {
    "source_id": "manual_ia",
