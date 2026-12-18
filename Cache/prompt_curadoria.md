@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T10:22:45.056382+00:00
+Última coleta: 2026-12-18T10:32:44.498533+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          883
+  🇯🇵 Japão          1092
+  🇨🇳 China          882
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
   - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
   - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
   - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
   - [japan] [Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” 
+  - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com
   - [china] NVIDIA stock rating reiterated by Raymond James amid China chip probe
   - [japan] Bank of Japan raises rates amid inflation pressure and yen weakness
   - [japan] Bank of Japan decides to raise policy interest rate to 1.5%, highest level in 31 years ``We also need to pay a
@@ -31,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Stocks mixed as AI concerns persist; ECB and BoJ boost euro and yen
   - [japan] BOJ's Hike Seen to Have Limited Impact on Yen, Japanese Equities — Market Talk
   - [japan] Yen Could Gain in 2027 Even if BOJ Slows Rate Hikes — Market Talk
+  - [japan] [Illustration] Bank of Japan raises interest rate to 1.5%, keeping an eye on upward movement in prices, "Forei
   - [japan] [Illustrated] Bank of Japan raises interest rate to 1.5%, keeping an eye on upward movement in prices, "Forex 
   - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
   - [japan] BOJ Governor Ueda: Rate hikes to continue
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan yields retreat from highs, yen pares gains on BOJ's measured tone
   - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
   - [japan] [Breaking news] Bank of Japan Governor Ueda holds a press conference, the reason for the interest rate hike, a
-  - [japan] Bank Of Japan Hikes Key Rate To 31-Year High
-  - [china] China's January-November fiscal revenue up 4.5% y/y
-  - [japan] Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T10:22:45+00:00",
+      "published_utc": "2026-12-18T10:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T10:22:45.056382+00:00",
- "collected_at_utc": "2026-12-18T10:22:45.056382+00:00",
+ "generated_at_utc": "2026-12-18T10:32:44.498533+00:00",
+ "collected_at_utc": "2026-12-18T10:32:44.498533+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 883,
+  "japan": 1092,
+  "china": 882,
   "taiwan": 307,
   "korea": 719
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 208,
    "error": "",
-   "newest": "2026-12-18T09:38:35+00:00"
+   "newest": "2026-12-18T10:27:09+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T10:13:35+00:00"
+   "newest": "2026-12-18T10:19:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T10:13:35+00:00"
+   "newest": "2026-12-18T10:07:18+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:11:15+00:00"
+   "newest": "2026-12-18T09:52:41+00:00"
   },
   {
    "source_id": "ked_global",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T19:18:45+09:00"
+   "newest": "2026-12-18T19:25:36+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T10:11:38+00:00"
+   "newest": "2026-12-18T10:31:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Bank of Japan Raises Rates to Highest Since 1995 — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261218002021:0-bank-of-japan-raises-rates-to-highest-since-1995-wsj/",
+   "published_utc": "2026-12-18T10:30:00+00:00",
+   "title_original": "Bank of Japan Raises Rates to Highest Since 1995 — WSJ",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "caa3ea2de4de8a61"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]",
@@ -415,6 +432,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8a69697d2dd16f67"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV1FFQkdHamJiT3FrWGdNeFM1NXROdG1DOWdILWN2elRQX0RnYXdsbWIxWm9DaFp2UzNCdW9JZ2pLZnltemtIbUF6eC1Cc2FVaU4ydW5OeFhfRDY0VVlaZk1xMzV5MG5pRXRkVWQ5UmhuOEpXc3hibm52enQ5RkRKUmJYVXNPZVR0SXZTS1VxYmF5NFkxRS1mNy0xSW4wVTlGd3FDNlo5THFBUnRFbnFmTkx5bElYV3doS0h6ZWpONWpEZw?oc=5",
+   "published_utc": "2026-12-18T09:52:41+00:00",
+   "title_original": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "059c65deaec2f6ca"
   },
   {
    "source_id": "investing_live",
@@ -593,6 +628,26 @@
    "live_wire": true,
    "manual": false,
    "id": "1a5785a39670d955"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Illustration] Bank of Japan raises interest rate to 1.5%, keeping an eye on upward movement in prices, \"Foreign exchange is an important factor\" - First decision-making meeting held three times a year in 37 years (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMm9NNGE2TUhpM0hFZHM0TzRQc0s3MmRDSWVRbnpRWnUtZS1iQklkWmp4S3EyUjJPVGtQTE8xcWhsV19zb3dFYVh6TmR2M0c0RjQzZUtmc1YyTFBtWEc0Y0R1bzJUN1pWR2RDMHZaME9ROTk3cS1EQThhYXNPNW14cEpqcU9QTEdBaU03N0xR?oc=5",
+   "published_utc": "2026-12-18T09:07:10+00:00",
+   "title_original": "【図解】日銀、1．5％に利上げ＝物価上振れ注視、「為替は重要要因」―37年ぶり年3回・決定会合 (時事通信)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "49f596e2aacf637d"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2033,24 +2088,6 @@
    "id": "4f748e13466b2c58"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Crypto Briefing",
-   "title_en": "Micron warns export controls, China slowdown pressuring chip demand",
-   "url": "https://www.tradingview.com/news/cryptobriefing:d79bf45ba094b:0-micron-warns-export-controls-china-slowdown-pressuring-chip-demand/",
-   "published_utc": "2026-12-18T05:31:36+00:00",
-   "title_original": "Micron warns export controls, China slowdown pressuring chip demand",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "acf91ba2966c30c6"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "[Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day",
@@ -2938,24 +2975,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6f1efe35be92a639"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Breaking news] Bank of Japan raises policy interest rate to around 1.5%, in response to rising prices? Third rate hike this year (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZHA3eDhsam1fd3Bmd2RvYVhzc1lMbndtMVJuVVV3X0RWTUt3VlQ4SXlPeEJ2dkhlX0t3Uzd1NF9TV0FwbFdNTTRFcHJvZld2TDE3Q0NHODFKSUhGaWhIcmt0ckJEYVNlWVZjejlEOHJFOUtEbnJrMElkQVF4TWM?oc=5",
-   "published_utc": "2026-12-18T02:55:28+00:00",
-   "title_original": "【速報】日銀 政策金利を1.5%程度に引き上げ 物価上振れに対応か 今年3回目の利上げ（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "35203af56ada8a08"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -4848,8 +4867,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -4863,7 +4882,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -19846,6 +19865,23 @@
    "id": "f965054c09c7e6a3"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZ1ZWVVRSWWwtUW9ZZWIteHB3Vmt3bXRrT2FWeEppLTF1UGlxV2hBODAxTkFSS09ON3pLTUFNa1pHOG1NdHFVUVZPUUJCWXVLZWFJUHotZHZfZw?oc=5",
+   "published_utc": "2026-12-10T13:50:00+00:00",
+   "title_original": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5107a037a1df817"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in October, hitting a new high | Industrial Economics",
@@ -20847,23 +20883,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3500ab945a42502c"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZ1ZWVVRSWWwtUW9ZZWIteHB3Vmt3bXRrT2FWeEppLTF1UGlxV2hBODAxTkFSS09ON3pLTUFNa1pHOG1NdHFVUVZPUUJCWXVLZWFJUHotZHZfZw?oc=5",
-   "published_utc": "2026-12-10T08:00:00+00:00",
-   "title_original": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a5107a037a1df817"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -24151,6 +24170,23 @@
    "id": "c80afab28815a0d9"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33162be8edcc7d59"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -26278,23 +26314,6 @@
    "live_wire": false,
    "manual": false,
    "id": "337292be9be3a3b7"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
-   "published_utc": "2026-12-08T12:45:00+00:00",
-   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "33162be8edcc7d59"
   },
   {
    "source_id": "ft",
@@ -51990,24 +52009,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b2cfbc9ba6cdccee"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Tokyo core inflation at 16-month high, bolsters case for BOJ hike",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbUU2UTdMSzhabVJEYUYzN1Y1SGk3MWdLeVo4cV9iWDVCd3RZWDVDR2lFZ0dtUTRlUUxxbExIRlJDeGx3dEVVLVBuRU1qaDlrXzd6aHpwUHVWTEhMemE2ZzdaSjROTy1HQUF2dkdDcFhNYWtnMU51a2dsSURKSmlfdjlkTnMzeDdySmZLbWotTnR2clUxR0hrQ255ekNnM3dR?oc=5",
-   "published_utc": "2026-11-26T23:42:00+00:00",
-   "title_original": "Tokyo core inflation at 16-month high, bolsters case for BOJ hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "176a9018c32c9172"
   },
   {
    "source_id": "manual_ia",
