@@ -1,18 +1,26 @@
 {
- "generated_at_utc": "2026-12-18T10:02:45.203454+00:00",
- "collected_at_utc": "2026-12-18T10:02:45.203454+00:00",
+ "generated_at_utc": "2026-12-18T10:12:59.807040+00:00",
+ "collected_at_utc": "2026-12-18T10:12:59.807040+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 882,
+  "japan": 1091,
+  "china": 883,
   "taiwan": 307,
   "korea": 719
  },
- "elapsed_s": 32.2,
+ "elapsed_s": 42.6,
  "sources": [
+  {
+   "source_id": "ked_global",
+   "name": "KED Global",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (HTTP 502) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -49,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 208,
    "error": "",
    "newest": "2026-12-18T09:38:35+00:00"
   },
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T09:51:02+00:00"
+   "newest": "2026-12-18T10:05:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -100,14 +108,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T09:11:15+00:00"
-  },
-  {
-   "source_id": "ked_global",
-   "name": "KED Global",
-   "ok": true,
-   "count": 20,
-   "error": "",
-   "newest": ""
   },
   {
    "source_id": "gn_kr_ked",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T18:58:00+09:00"
+   "newest": "2026-12-18T19:06:58+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T18:54:24+09:00"
+   "newest": "2026-12-18T19:10:21+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:12:18+00:00"
+   "newest": "2026-12-18T09:27:30+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T10:01:35+00:00"
+   "newest": "2026-12-18T10:11:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T07:33:51+00:00"
+   "newest": "2026-12-18T04:32:27+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T18:01:00+09:00"
+   "newest": "2026-12-18T19:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -342,7 +342,9 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "ked_global": 1
+ },
  "items": [
   {
    "source_id": "scmp_business",
@@ -360,6 +362,26 @@
    "live_wire": false,
    "manual": false,
    "id": "8065effe83e369ce"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "[Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” for the yen depreciation to enter a “new dimension” / Is there a limit to “raising interest rates to prevent the yen depreciation”? / Currency effects brought about by “turbulence” in AI investment / How far will the trade deficit expand? | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968040?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-18T10:00:00+00:00",
+   "title_original": "【円安は終わらない】唐鎌大輔氏が2027年のドル円相場を展望／円安が「新たな次元」に入る“きっかけ”／「円安抑止のための利上げ」に限界？／AI投資の“波乱”がもたらす為替影響／貿易赤字はどこまで拡大？ | ビジネス | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "fx",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a69697d2dd16f67"
   },
   {
    "source_id": "investing_live",
@@ -1978,23 +2000,6 @@
    "id": "4f748e13466b2c58"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ0NKaS1ROUdSZThhbktwcjE1VDM3NEk4aXdaaEdKUXdGODRvRHNpcWR6M1R2azY5eFdwNHdzWDJOTDNlSzRQTTRrV05NMkZYdFZXLVJLVG1RQlVDWmNGbEgzcw?oc=5",
-   "published_utc": "2026-12-18T05:37:28+00:00",
-   "title_original": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d420e8e9e10e3cb4"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Crypto Briefing",
    "title_en": "Micron warns export controls, China slowdown pressuring chip demand",
@@ -2488,6 +2493,23 @@
    "id": "4bb107d895a9118f"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ0NKaS1ROUdSZThhbktwcjE1VDM3NEk4aXdaaEdKUXdGODRvRHNpcWR6M1R2azY5eFdwNHdzWDJOTDNlSzRQTTRrV05NMkZYdFZXLVJLVG1RQlVDWmNGbEgzcw?oc=5",
+   "published_utc": "2026-12-18T03:37:28+00:00",
+   "title_original": "BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d420e8e9e10e3cb4"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International",
@@ -2953,6 +2975,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c85e523bd38fbce5"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjVJakJCcnZacmVKcTl0Q05hMFlrZ1ZsS3U1djdxN3pOeXBYLTVnMnBVUHNqNXpmdzJsVGpYR2hlemhfLVoyT094QlNMTkxzR1h5YkY3bUlvNGR3UUV2SVZybDZWMndBS2d1Ti1qWWVTekhPckpqSXNIOUthYjQ5OXN0NE1hckxsVjVoRjhwb2lpMFRrM2M4OExTakJyNkoydnRDdzZRTmNzeUN2T1g0?oc=5",
+   "published_utc": "2026-12-18T02:40:00+00:00",
+   "title_original": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "391a55ac274e8ce8"
   },
   {
    "source_id": "toyo_keizai",
@@ -24061,23 +24100,6 @@
    "id": "c80afab28815a0d9"
   },
   {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
-   "published_utc": "2026-12-09T08:00:00+00:00",
-   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "33162be8edcc7d59"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -26205,6 +26227,23 @@
    "live_wire": false,
    "manual": false,
    "id": "337292be9be3a3b7"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
+   "published_utc": "2026-12-08T12:45:00+00:00",
+   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33162be8edcc7d59"
   },
   {
    "source_id": "ft",
@@ -51971,40 +52010,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7cab29fb868cc419"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV TOKYO TOTAL CPI +2.8% Y/Y (OCT REVISED DOWN TO +2.7% FROM +2.8%); MEDIAN FORECAST +3.0% Y/Y (RANGE: +3.0% TO +3.3%)",
-   "url": "https://www.tradingview.com/news/macenews:816c2620b094b:0-japan-nov-tokyo-total-cpi-2-8-y-y-oct-revised-down-to-2-7-from-2-8-median-forecast-3-0-y-y-range-3-0-to-3-3/",
-   "published_utc": "2026-11-26T23:34:00+00:00",
-   "title_original": "JAPAN NOV TOKYO TOTAL CPI +2.8% Y/Y (OCT REVISED DOWN TO +2.7% FROM +2.8%); MEDIAN FORECAST +3.0% Y/Y (RANGE: +3.0% TO +3.3%)",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0e9a1bfe63ece09e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV TOKYO CORE CPI (EX-FRESH FOOD) +2.9% Y/Y (OCT +2.6%), MEDIAN FORECAST +2.9% (RANGE: +2.8% TO +3.1%)",
-   "url": "https://www.tradingview.com/news/macenews:1f25df09d094b:0-japan-nov-tokyo-core-cpi-ex-fresh-food-2-9-y-y-oct-2-6-median-forecast-2-9-range-2-8-to-3-1/",
-   "published_utc": "2026-11-26T23:33:00+00:00",
-   "title_original": "JAPAN NOV TOKYO CORE CPI (EX-FRESH FOOD) +2.9% Y/Y (OCT +2.6%), MEDIAN FORECAST +2.9% (RANGE: +2.8% TO +3.1%)",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "deed31538d87fa95"
   },
   {
    "source_id": "manual_ia",
