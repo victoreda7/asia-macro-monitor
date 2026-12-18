@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T17:42:50.295513+00:00",
- "collected_at_utc": "2026-12-18T17:42:50.295513+00:00",
+ "generated_at_utc": "2026-12-18T17:50:05.196022+00:00",
+ "collected_at_utc": "2026-12-18T17:50:05.196022+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
-  "china": 893,
+  "japan": 1090,
+  "china": 892,
   "taiwan": 306,
   "korea": 712
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 27.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-18T17:26:27+00:00"
+   "newest": "2026-12-18T17:47:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T15:56:54+00:00"
+   "newest": "2026-12-18T16:38:34+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T17:24:50+00:00"
+   "newest": "2026-12-18T17:47:49+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T17:41:53+00:00"
+   "newest": "2026-12-18T17:49:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:59:00+00:00"
+   "newest": "2026-12-18T17:32:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Cointelegraph",
+   "title_en": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "url": "https://www.tradingview.com/news/cointelegraph:9d2e417a5094b:0-bitcoin-reclaims-45k-as-japan-raises-interest-rates-to-31-year-high/",
+   "published_utc": "2026-12-18T17:40:44+00:00",
+   "title_original": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4fb3e10663d62ad9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
@@ -1682,7 +1699,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
    "published_utc": "2026-12-18T08:47:51+00:00",
@@ -1942,23 +1959,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ac1758c9b2e7427f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's January-November fiscal revenue up 4.5% y/y",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4U0WY8:0-china-s-january-november-fiscal-revenue-up-4-5-y-y/",
-   "published_utc": "2026-12-18T08:03:09+00:00",
-   "title_original": "China's January-November fiscal revenue up 4.5% y/y",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1e2d3328e5c06694"
   },
   {
    "source_id": "nhk_economy",
@@ -3952,7 +3952,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
    "published_utc": "2026-12-18T00:01:00+00:00",
@@ -5425,8 +5425,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5440,7 +5440,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
