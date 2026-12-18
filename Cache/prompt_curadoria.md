@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T08:23:29.865103+00:00
+Última coleta: 2026-12-18T08:33:02.130981+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
-  🇨🇳 China          885
+  🇨🇳 China          886
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold
+  - [china] China’s tech giants seek to cut memory orders from Samsung, SK Hynix
+  - [japan] Japan yields retreat from highs, yen pares gains on BOJ's measured tone
+  - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
   - [japan] [Breaking news] Bank of Japan Governor Ueda holds a press conference, the reason for the interest rate hike, a
   - [japan] Bank Of Japan Hikes Key Rate To 31-Year High
-  - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
   - [china] China's January-November fiscal revenue up 4.5% y/y
   - [japan] Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo
   - [korea] The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?
@@ -45,6 +48,7 @@ Total: 3000 manchetes
   - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan governor (Kyodo News)
   - [japan] Bank of Japan Governor says ``accommodative financial environment'' even after interest rate hike (Kyodo News)
   - [korea] Why is Samsung Electronics stock sliding today?
+  - [japan] BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News
   - [japan] BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda
   - [japan] Tax cut: Will eating out be cut back for the third time?
   - [japan] [Tokyo Foreign Exchange] Dollar, high 160 yen level = adjustment selling before Bank of Japan governor's confe
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Broadcast: Bank of Japan Governor's Conference Interest Rate Raise Decision
   - [japan] Yen Rises As BoJ Raises Policy Rates
   - [japan] BOJ Ueda Remarks Unlikely to Give Yen Much Lift — Market Talk
-  - [japan] Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high
-  - [korea] “Another 1 Trillion Won Just 3 Years After Spending 413 Billion Won on Renovations?”...Im Lee-ja Bristles at B
-  - [japan] Yen Rises Against Majors
-  - [taiwan] Nvidia semiconductors stolen in Taiwan and resold to China Taiwan media
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T08:23:30+00:00",
+      "published_utc": "2026-12-18T08:33:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
