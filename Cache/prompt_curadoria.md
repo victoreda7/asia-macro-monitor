@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T20:02:45.440348+00:00
+Última coleta: 2026-12-18T20:12:49.577204+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
   - [japan] Japan developer lures price-shy condo buyers with robot vacuums, smart blinds
   - [china] Los Angeles container port set to break volume record after US-China trade truce
   - [japan] Stock indexes up more than 1%; yen briefly strengthens after BoJ hike
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Agricultural Bank Of China To Invest 5 Billion Yuan In China Internet Investment Fund
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [japan] Expert: BOJ likely to keep raising rates into next year
-  - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T20:02:45+00:00",
+      "published_utc": "2026-12-18T20:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

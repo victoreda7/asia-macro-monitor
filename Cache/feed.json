@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T20:02:45.440348+00:00",
- "collected_at_utc": "2026-12-18T20:02:45.440348+00:00",
+ "generated_at_utc": "2026-12-18T20:12:49.577204+00:00",
+ "collected_at_utc": "2026-12-18T20:12:49.577204+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 306,
   "korea": 711
  },
- "elapsed_s": 28.1,
+ "elapsed_s": 28.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T19:59:01+00:00"
+   "newest": "2026-12-18T20:03:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-19T00:05:04+09:00"
+   "newest": "2026-12-19T05:06:34+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T16:38:34+00:00"
+   "newest": "2026-12-18T18:50:16+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T20:01:00+00:00"
+   "newest": "2026-12-18T20:10:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T19:00:00+09:00"
+   "newest": "2026-12-19T05:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest rates",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
+   "published_utc": "2026-12-18T20:06:34+00:00",
+   "title_original": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "efdba47c0046fcc4"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -1408,6 +1425,23 @@
    "live_wire": true,
    "manual": false,
    "id": "95006839cebfbdda"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The Bank of Japan and Taiwan both raise interest rates, hitting multi-year highs",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SThqb0NlMkE2UnZvVFVhcVpTLUh2aVdHOXdIaHhPbTlFTFVfRGo1S1RlWjJZdnpQVVNEc1I4LW45T2VRX0czaTNiNTdMUkFIcHRZ?oc=5",
+   "published_utc": "2026-12-18T09:40:07+00:00",
+   "title_original": "日台央行雙升息 利率同創多年新高",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b18279c869cf590f"
   },
   {
    "source_id": "ft",
@@ -4471,23 +4505,6 @@
    "id": "d91ef8775232212b"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The Bank of Japan and Taiwan both raise interest rates, hitting multi-year highs",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SThqb0NlMkE2UnZvVFVhcVpTLUh2aVdHOXdIaHhPbTlFTFVfRGo1S1RlWjJZdnpQVVNEc1I4LW45T2VRX0czaTNiNTdMUkFIcHRZ?oc=5",
-   "published_utc": "2026-12-17T21:35:00+00:00",
-   "title_original": "日台央行雙升息 利率同創多年新高",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b18279c869cf590f"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount By Reuters",
@@ -5513,8 +5530,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5528,7 +5545,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -24925,6 +24942,23 @@
    "id": "5686d7f90a0e94f1"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan govt. mulls defense funding without tax hike for now",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "Japan govt. mulls defense funding without tax hike for now",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e09ea124963fa204"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Stock prices fall, sell orders mainly related to semiconductors",
@@ -26570,23 +26604,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3216fa8de3361306"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan govt. mulls defense funding without tax hike for now",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd2N4bUN5YTVRUXdSd2U1Y0ZGVmluXzFweDBoa2hMcXRzUEJjWDJEUFZJN1pJWklFcDR4X2swTzg2bWtqRVFSS1BjN3c0LXUwc2haY3BrZGF6bndNanJXc2JMbw?oc=5",
-   "published_utc": "2026-12-08T20:23:00+00:00",
-   "title_original": "Japan govt. mulls defense funding without tax hike for now",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e09ea124963fa204"
   },
   {
    "source_id": "tradingview_live",
@@ -51995,23 +52012,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f21ded3a1c72786b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Councilor Tamura praises Yamanashi Prefecture's economy as \"rich in nature and high technology\" (Asahi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBObHZXM2hoMnNBbmo4Y2tOZFhMZUNjdDc2cFZ0WUxjZUdqemlQMVo2X0RsanlocW44ckpaajJwbDUzWDg3Uk9pNWliOW15eEctZGVLT3ZGT3NwU3Y3bm5pREtlRXpnZ3N2UTEtd1hMSlJVNGNiRzE5VWtidTExaTg?oc=5",
-   "published_utc": "2026-11-27T02:15:01+00:00",
-   "title_original": "日銀の田村審議委員、山梨県の経済を評価「豊かな自然と高い技術力」（朝日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "648c8548fba49558"
   },
   {
    "source_id": "manual_ia",
