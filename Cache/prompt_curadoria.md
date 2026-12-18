@@ -7,16 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-17T23:52:47.833527+00:00
+Última coleta: 2026-12-18T00:03:38.551305+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1011
-  🇨🇳 China          901
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  775
+  🇯🇵 Japão          1013
+  🇨🇳 China          899
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  776
 
 ## O que já está no feed (não repita)
 
+  - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
+  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
+  - [korea] South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise
+  - [japan] Japan’s core consumer inflation jumps in November
+  - [japan] Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision
+  - [japan] JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%
+  - [japan] MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%
   - [japan] Consumer price index in November increased by 2.6% compared to the same month last year
   - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] JAPAN NOV CPI SERVICES (EX-OWNERS’ EQUIVALENT RENT) +1.9% VS. +1.9% IN OCT; GOODS (EX-FRESH FOOD) +3.8% VS. +3
@@ -34,7 +41,6 @@ Total: 3000 manchetes
   - [taiwan] Good Morning World》The central bank raised interest rates by half, ending the 10-year freeze on interest rates
   - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [japan] Japan Interest Rate Decision On Tap For Friday
-  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
   - [japan] Dow Jones Industrial Average rises by $1,057, buying into high-tech stocks such as semiconductors
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today
   - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
   - [china] Nvidia shares soar as Lutnick advocates for controls on chips for China
-  - [japan] Japan's FY2027 budget to hit record high above 140 trillion yen: sources
-  - [china] Senator Says Chip Smuggling Helped China Cut Into U.S. Lead on AI — WSJ
-  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: IF CHINA EVER ATTACKS TAIWAN 'WE ARE IN BIG TROUBLE' BECAUSE TAIWAN 
-  - [china] US COMMERCE'S LUTNICK Q&A/SENATE BANKING: NOT IN A TRADE WAR WITH CHINA, WE'RE IN AN A.I. RACE; NEED CHINA'S C
-  - [china] AMD Stocks Climb 6.79% as China Chip Export Hopes Fuel Chip Rally
-  - [japan] Fitch affirms Japan at ’A’ as inflation supports debt decline By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-17T23:52:48+00:00",
+      "published_utc": "2026-12-18T00:03:39+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

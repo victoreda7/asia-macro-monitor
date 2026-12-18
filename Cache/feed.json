@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-17T23:52:47.833527+00:00",
- "collected_at_utc": "2026-12-17T23:52:47.833527+00:00",
+ "generated_at_utc": "2026-12-18T00:03:38.551305+00:00",
+ "collected_at_utc": "2026-12-18T00:03:38.551305+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1011,
-  "china": 901,
-  "taiwan": 313,
-  "korea": 775
+  "japan": 1013,
+  "china": 899,
+  "taiwan": 312,
+  "korea": 776
  },
- "elapsed_s": 35.1,
+ "elapsed_s": 86.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-17T23:42:38+00:00"
+   "newest": "2026-12-17T23:54:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-17T23:24:56+00:00"
+   "newest": "2026-12-17T23:54:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-17T23:41:08+00:00"
+   "newest": "2026-12-18T00:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T23:43:10+00:00"
+   "newest": "2026-12-17T23:57:48+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,127 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform",
+   "url": "https://www.tradingview.com/news/tradingview:cce300fc3a64e:0-key-facts-sk-hynix-expects-hbm4-to-outship-hbm3e-in-q4-unveils-hbm-platform/",
+   "published_utc": "2026-12-18T00:00:00+00:00",
+   "title_original": "Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "497f56b9bddc3167"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+   "published_utc": "2026-12-17T23:54:23+00:00",
+   "title_original": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fd842af1a0d2db1c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise",
+   "url": "https://www.tradingview.com/news/moodys:4fad74ee33950:0-south-korea-s-central-bank-faces-relocation-push-as-japan-passes-food-tax-cut-ahead-of-expected-rate-rise/",
+   "published_utc": "2026-12-17T23:49:10+00:00",
+   "title_original": "South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "41855160e67a06c1"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan’s core consumer inflation jumps in November",
+   "url": "https://www.investing.com/news/economy-news/japans-core-consumer-inflation-jumps-in-november-5093916",
+   "published_utc": "2026-12-17T23:48:28+00:00",
+   "title_original": "Japan’s core consumer inflation jumps in November",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e67f0a51c80b4a0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217010290:0-japan-consumer-inflation-picks-up-ahead-of-boj-rate-decision/",
+   "published_utc": "2026-12-17T23:48:00+00:00",
+   "title_original": "Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "af18ffe445515757"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%",
+   "url": "https://www.tradingview.com/news/dpa_afx:0b7f7d9fb7033:0-japan-nov-core-core-cpi-2-2-y-y-oct-2-2/",
+   "published_utc": "2026-12-17T23:46:13+00:00",
+   "title_original": "JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d77e0d23233bb6d5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%",
+   "url": "https://www.tradingview.com/news/dpa_afx:84e22c13ba077:0-mni-japan-nov-core-cpi-2-6-y-y-oct-2-2/",
+   "published_utc": "2026-12-17T23:46:13+00:00",
+   "title_original": "MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d86b92da3bf7984e"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -635,23 +756,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c694a7c7f626ca56"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
-   "published_utc": "2026-12-17T22:07:17+00:00",
-   "title_original": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fd842af1a0d2db1c"
   },
   {
    "source_id": "scmp_business",
@@ -1190,41 +1294,6 @@
    "id": "c4854bfa807d7de7"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US Senate Commission threatens to force Nvidia board to testify on chip exports to China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S0NE:0/",
-   "published_utc": "2026-12-17T14:53:35+00:00",
-   "title_original": "Comissão do Senado dos EUA ameaça obrigar conselho da Nvidia a prestar depoimento sobre exportações de chips para a China",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "8a7fe7a00b59c891"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan finance minister says FX commitments with US unchanged",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S0MT:0-japan-finance-minister-says-fx-commitments-with-us-unchanged/",
-   "published_utc": "2026-12-17T14:53:02+00:00",
-   "title_original": "Japan finance minister says FX commitments with US unchanged",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3385822529661aa1"
-  },
-  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "China announces policy to extend US-China trade war ``truce''",
@@ -1240,40 +1309,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f8d9562bb8dec641"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab",
-   "url": "https://www.tradingview.com/news/gurufocus:52037d427094b:0-tsmc-takes-its-2nm-chips-to-texas-in-22-6-billion-fab/",
-   "published_utc": "2026-12-17T14:46:43+00:00",
-   "title_original": "TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c1924a156905b8ad"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS ALL THE TIME; REPEAT, INDICTMENTS COMING",
-   "url": "https://www.tradingview.com/news/macenews:b4e072e5f094b:0-us-commerce-s-lutnick-q-a-senate-banking-think-some-megaspeed-nvidia-chips-got-to-china-smuggling-happens-all-the-time-repeat-indictments-coming/",
-   "published_utc": "2026-12-17T14:44:00+00:00",
-   "title_original": "US COMMERCE'S LUTNICK Q&A/SENATE BANKING: THINK SOME MEGASPEED NVIDIA CHIPS GOT TO CHINA; SMUGGLING HAPPENS ALL THE TIME; REPEAT, INDICTMENTS COMING",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "af924631727f8163"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1712,8 +1747,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -1727,7 +1762,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -4392,7 +4427,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "부산일보",
    "title_en": "[Jungang-ro 365] Housing stability in the era of high interest rates",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qdl9IbVF2UlE3XzZ5YnBOVndTRGFZSDV5TFhxR09YcmRmM3RKYjFYRk0wMEZpUXpYWmt2NWowTXN4QU5DbzdEYkNCamZHQXlic29wQU5PbFBiMGI4R3ZQSW5iUEp1cV91V1FUamVJX1Bsa0hD?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VcEpwcVNyYmxFVWVHaUxuUk5tWnFhZ0R0R2t4TmNLcmtPMzBzOGttQVo0a1N2QWZWUFRlOXRtVjZNUkYzZHJNZ3dfWk40UGltclhwZExYUUhTb1RLcVFoZld3OUJHRmw3ckJvdm1WWkZWcHBVYUF5dg?oc=5",
    "published_utc": "2026-12-16T09:01:36+00:00",
    "title_original": "[중앙로365] 고금리 시대의 주거 안정",
    "region": "korea",
@@ -4404,7 +4439,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fdcbde7cf74e91b4"
+   "id": "92ee7fea9514380a"
   },
   {
    "source_id": "gn_kr_mk",
@@ -6980,8 +7015,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -6994,7 +7029,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
@@ -51965,40 +52000,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7c0175f53decb4d5"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: BOJ Tamura says monetary conditions remain accommodative, not yet neutral",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubEVyX2trdFN2TFZyckZucmN3dXNqSGZhaWtBTy1XUDU3WjhGMnktbmR2NjVnZFduN1YzZVFqWlpyMHdxNGZjSFg4LUp6Y29ZUFNqRFpQY29fUQ?oc=5",
-   "published_utc": "2026-11-26T01:27:00+00:00",
-   "title_original": "BREAKING NEWS: BOJ Tamura says monetary conditions remain accommodative, not yet neutral",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "74c2b8a2b9480054"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Seoul Semiconductor begins mass production of WICOP Pixel RGB backlights for LCD TVs",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTExONEMyM1FfSFFfb3I1THZYWDdtbzZKQURmMkN6VFNpZ0tteGp6OXRoWVo1Ni1QRzVKbkxsd2pON1JyWjBPdWJYcWFvMU9Ual9YbjhJendPdllvSVZ1c3plcjlGZlBKVkg2UE5wc0UzQ3ZWSjZvbUZocVVjNmtDV0JPeU5reldyRUZrY0p6WXlSYThNSExjcTcwaEpkcHFy?oc=5",
-   "published_utc": "2026-11-26T01:26:28+00:00",
-   "title_original": "Seoul Semiconductor begins mass production of WICOP Pixel RGB backlights for LCD TVs",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2364739c6fc11d6b"
   },
   {
    "source_id": "manual_ia",
