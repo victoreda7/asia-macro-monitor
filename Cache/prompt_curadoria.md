@@ -7,21 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T04:12:39.753857+00:00
+Última coleta: 2026-12-18T04:22:39.558154+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          894
+  🇯🇵 Japão          1065
+  🇨🇳 China          893
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  734
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan raises rates to 31-year high
+  - [japan] BOJ Path to Further Tightening Fraught With Risks — Market Talk
+  - [japan] Resilient U.S. Growth, Hawkish Fed Remain Hurdles to Yen Appreciation — Market Talk
+  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance
   - [japan] Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen
   - [japan] BOJ raises key interest rate to 1.5%
-  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
+  - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023
   - [korea] Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order
   - [japan] Bank of Japan raises policy interest rate from 1.25% to 1.5% (CNET Japan)
@@ -33,7 +37,6 @@ Total: 3000 manchetes
   - [china] China's new measures to promote global yuan use
   - [japan] Nikkei Stock Average Rises 1.3% to 60535.96; Was up 1.0% Prior to BOJ Decision
   - [japan] Nikkei Stock Average Extends Gains After Midday Break, BOJ Rate Decision
-  - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Bank of Japan Raises Rates to Highest Since 1995
   - [japan] Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International
   - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ: TO CONSIDER TIMING, PACE OF POLICY RATE ADJUSTMENT BY CLOSELY WATCHING IMPACT OF MIDEAST CONFLICT, AI, FO
   - [japan] Bank of Japan raises interest rate to 1.5% for 3 months, third decision meeting this year (Jiji Press)
   - [japan] Bank of Japan decides to raise interest rate to 1.5% by 7-2 vote; ``accommodative environment'' even after rat
-  - [japan] BOJ raises rates to 1.5%, most hikes in a single year since 1989
-  - [japan] BOJ: TO CONTINUE HIKING RATES IN LINE WITH GDP, CPI, GIVEN UNDERLYING INFLATION LARGELY CONSISTENT WITH 2% TAR
-  - [japan] Bank of Japan decides to raise policy interest rate to 1.5% in response to price rise risk, raising interest r
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T04:12:40+00:00",
+      "published_utc": "2026-12-18T04:22:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
