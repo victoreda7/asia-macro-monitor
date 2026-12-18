@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T05:23:08.886497+00:00
+Última coleta: 2026-12-18T05:32:41.246267+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
+  🇯🇵 Japão          1074
   🇨🇳 China          890
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day
+  - [japan] Bank of Japan raises key rate 25bps to 1.5%, highest since 1995
   - [china] China's November refined fuel exports rise 12% as diesel shipments surge
   - [japan] BOJ Watchers Eye Ueda Remarks for Hints on Further Tightening — Market Talk
   - [china] China seen holding lending rates for 19th month as Fed tightening looms
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen
   - [japan] BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News
   - [japan] BOJ raises key interest rate to 1.5%
-  - [japan] Investors react to BOJ’s decision to raise rates
-  - [japan] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T05:23:09+00:00",
+      "published_utc": "2026-12-18T05:32:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

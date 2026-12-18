@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T05:23:08.886497+00:00",
- "collected_at_utc": "2026-12-18T05:23:08.886497+00:00",
+ "generated_at_utc": "2026-12-18T05:32:41.246267+00:00",
+ "collected_at_utc": "2026-12-18T05:32:41.246267+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1073,
+  "japan": 1074,
   "china": 890,
   "taiwan": 309,
-  "korea": 728
+  "korea": 727
  },
- "elapsed_s": 51.8,
+ "elapsed_s": 28.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,9 +49,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 210,
+   "count": 213,
    "error": "",
-   "newest": "2026-12-18T05:00:00+00:00"
+   "newest": "2026-12-18T05:31:13+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T13:43:35+09:00"
+   "newest": "2026-12-18T14:29:12+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T03:53:47+00:00"
+   "newest": "2026-12-18T04:06:21+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T05:21:42+00:00"
+   "newest": "2026-12-18T05:31:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T13:00:00+09:00"
+   "newest": "2026-12-18T14:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "[Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93474",
+   "published_utc": "2026-12-18T05:29:12+00:00",
+   "title_original": "【きょうのおはBiz 12月18日(金)】日銀 金融政策決定会合2日目",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4bc56021bb6f13b8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Bank of Japan raises key rate 25bps to 1.5%, highest since 1995",
+   "url": "https://www.tradingview.com/news/seekingalpha:ca832ac75094b:0-bank-of-japan-raises-key-rate-25bps-to-1-5-highest-since-1995/",
+   "published_utc": "2026-12-18T05:21:46+00:00",
+   "title_original": "Bank of Japan raises key rate 25bps to 1.5%, highest since 1995",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6490067a90c72627"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1422,23 +1457,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c8f6bd447adc41e8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "BOJ'S RATE HIKE SINCE SEPTEMBER",
-   "url": "https://www.tradingview.com/news/dpa_afx:c6f2ce16673cd:0-boj-s-rate-hike-since-september/",
-   "published_utc": "2026-12-18T03:08:42+00:00",
-   "title_original": "BOJ'S RATE HIKE SINCE SEPTEMBER",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "23d98b7ec0541868"
   },
   {
    "source_id": "investing_econ",
@@ -51963,24 +51981,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c9125109dd33b684"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KBS 뉴스",
-   "title_en": "The Bank of Korea raises the base interest rate to 3.25% per annum... Growth rate expected to be 4.1% next year",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FZV8tN3ZGeDdORFZlRXNRYk1YQkZLNmZpQUt1ZHBRX0hqWlVidkhJalZHSGhEbmF6R0dxbFlYRm92djVoUDVZX1M4d1U2cVNDZGt1bHFrME5nQlk?oc=5",
-   "published_utc": "2026-11-26T10:03:00+00:00",
-   "title_original": "한은, 기준금리 연 3.25%로 올려…내년 성장률 4.1% 전망",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7bd15adac2df2834"
   },
   {
    "source_id": "manual_ia",
