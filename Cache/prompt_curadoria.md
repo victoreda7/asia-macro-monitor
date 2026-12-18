@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T21:47:40.888595+00:00
+Última coleta: 2026-12-18T21:52:47.236296+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
+  🇯🇵 Japão          1093
   🇨🇳 China          889
   🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [korea] President Lee Says Bank of Korea's Independence Won't Exempt It From Move for Balanced Development
   - [japan] The Bank of Japan has decided to raise the policy interest rate to 1.5%, but the "market mechanism" that peopl
   - [japan] Policy interest rate to be set at 1.5%〉Behind the hawkish stance of the Bank of Japan, there is a sense of cau
   - [japan] Will Japanese stocks “rise” in 2027? Expectations for domestic demand and large-cap stocks with good performan
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [japan] Yen pares gains, dollar stable after fresh BOJ rate hike By Investing.com
-  - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T21:47:41+00:00",
+      "published_utc": "2026-12-18T21:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
