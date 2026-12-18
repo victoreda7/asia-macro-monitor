@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T00:22:44.088629+00:00",
- "collected_at_utc": "2026-12-18T00:22:44.088629+00:00",
+ "generated_at_utc": "2026-12-18T00:32:39.846807+00:00",
+ "collected_at_utc": "2026-12-18T00:32:39.846807+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 312,
   "korea": 776
  },
- "elapsed_s": 28.8,
+ "elapsed_s": 27.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T00:16:02+00:00"
+   "newest": "2026-12-18T00:25:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-17T10:58:15+00:00"
+   "newest": "2026-12-18T00:31:16+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-17T15:15:00+09:00"
+   "newest": "2026-12-18T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T23:23:27+00:00"
+   "newest": "2026-12-17T23:44:40+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T11:49:38+00:00"
+   "newest": "2026-12-17T23:38:24+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 17 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-18T00:30:00+00:00",
+   "title_original": "Interest Rate (December 17 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "261c6768f73e9731"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1765,8 +1782,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -1780,7 +1797,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -3211,23 +3228,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bb3fed627da842fc"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 16 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-17T00:30:00+00:00",
-   "title_original": "Interest Rate (December 16 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f64d7a10095595a4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -7033,8 +7033,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -7047,7 +7047,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b674a0937c122b1"
+   "id": "9eb0cda093a7c7ea"
   },
   {
    "source_id": "tradingview_live",
