@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T19:02:50.146271+00:00
+Última coleta: 2026-12-18T19:13:12.312996+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          891
+  🇯🇵 Japão          1090
+  🇨🇳 China          892
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [china] Los Angeles container port set to break volume record after US-China trade truce
   - [japan] Stock indexes up more than 1%; yen briefly strengthens after BoJ hike
   - [japan] Bitcoin reclaims $45K as Japan raises interest rates to 31-year high
   - [korea] Samsung Stocks Move Lower as Micron Flags Softer NAND Demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Expert: BOJ likely to keep raising rates into next year
   - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
   - [china] Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains
-  - [japan] Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T19:02:50+00:00",
+      "published_utc": "2026-12-18T19:13:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

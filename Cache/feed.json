@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T19:02:50.146271+00:00",
- "collected_at_utc": "2026-12-18T19:02:50.146271+00:00",
+ "generated_at_utc": "2026-12-18T19:13:12.312996+00:00",
+ "collected_at_utc": "2026-12-18T19:13:12.312996+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 891,
+  "japan": 1090,
+  "china": 892,
   "taiwan": 306,
   "korea": 712
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T18:56:27+00:00"
+   "newest": "2026-12-18T18:52:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T16:30:46+00:00"
+   "newest": "2026-12-18T18:11:07+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T19:01:42+00:00"
+   "newest": "2026-12-18T19:10:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Los Angeles container port set to break volume record after US-China trade truce",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0QJ:0-los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce/",
+   "published_utc": "2026-12-18T19:06:09+00:00",
+   "title_original": "Los Angeles container port set to break volume record after US-China trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "46adce933a756bb3"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -2762,23 +2779,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b8659f5bb23e4354"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Nikkei 225 Index: Why Japanese Stocks Rise After BoJ Hike",
-   "url": "https://www.tradingview.com/news/invezz:eb1502033bc81:0/",
-   "published_utc": "2026-12-18T05:54:02+00:00",
-   "title_original": "Índice Nikkei 225: por que as ações japonesas sobem após alta do BoJ",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "f0cea1524197586e"
   },
   {
    "source_id": "gn_jp_investing",
