@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T06:33:03.679424+00:00
+Última coleta: 2026-12-18T06:42:40.603880+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1081
@@ -17,6 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda
+  - [japan] Tax cut: Will eating out be cut back for the third time?
+  - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Watch BOJ Governor Ueda's press conference (Japanese only)
   - [japan] Broadcast: Bank of Japan Governor's Conference Interest Rate Raise Decision
   - [japan] Yen Rises As BoJ Raises Policy Rates
@@ -26,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Yen Rises Against Majors
   - [taiwan] Nvidia semiconductors stolen in Taiwan and resold to China Taiwan media
   - [japan] Yen Little Moved by BOJ Hike as Focus Turns to Ueda — Market Talk
+  - [china] China's new measures to promote global yuan use
   - [japan] BOJ Dissents Reflect Caution on Pace, Not Rate Hikes — Market Talk
   - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
   - [japan] Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] JBIC - JPMorgan, Bank Of America Will Join Japan's State-Owned Lender In Financing A Project To Build Globalfo
   - [japan] What will happen to mortgage loans if the Bank of Japan raises interest rates?
   - [china] Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China
-  - [korea] Finance Ministry calls BOK strike 'excessive' amid relocation dispute
-  - [korea] (LEAD) BOK workers protest government plan to relocate central bank out of Seoul
-  - [japan] BOJ Raises Rates to Highest Level in 31 Years
-  - [taiwan] Construction stocks rose as the central bank relaxed credit controls, and Xinbaba in Beijing hit the limit | S
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T06:33:04+00:00",
+      "published_utc": "2026-12-18T06:42:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
