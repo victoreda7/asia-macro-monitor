@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T03:52:42.787739+00:00",
- "collected_at_utc": "2026-12-18T03:52:42.787739+00:00",
+ "generated_at_utc": "2026-12-18T04:02:50.902521+00:00",
+ "collected_at_utc": "2026-12-18T04:02:50.902521+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1058,
-  "china": 899,
+  "japan": 1061,
+  "china": 897,
   "taiwan": 307,
-  "korea": 736
+  "korea": 735
  },
- "elapsed_s": 27.2,
+ "elapsed_s": 36.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 211,
+   "count": 212,
    "error": "",
    "newest": "2026-12-18T03:00:05+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T03:24:57+00:00"
+   "newest": "2026-12-18T03:48:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T03:24:57+00:00"
+   "newest": "2026-12-18T03:48:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T03:52:12+00:00"
+   "newest": "2026-12-18T04:01:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T03:01:45+00:00"
+   "newest": "2026-12-18T03:45:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -362,6 +362,24 @@
    "id": "572e31bf139d6b26"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "url": "https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988",
+   "published_utc": "2026-12-18T03:48:35+00:00",
+   "title_original": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7986fed28aa43844"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order",
@@ -379,22 +397,38 @@
    "id": "7c3bd46a494ff78a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T024:0-yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023/",
-   "published_utc": "2026-12-18T03:44:02+00:00",
-   "title_original": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises policy interest rate from 1.25% to 1.5% (CNET Japan)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOHRSdDVLQUQwZFh3aFM0Y0ZmeUlYcHVBUXdLS1ZZelhYVUdqMnRwZEo5LVJ6cGxKeEhYT2hScU9wdmk3U0xJNE5ocTh3SC1BYUxDa2VGWFVhNnNGUEdycS14RG1JYmpYVTZzTWU0T3NQeVFuZGdSZEN0MnRKalU?oc=5",
+   "published_utc": "2026-12-18T03:45:00+00:00",
+   "title_original": "日銀、政策金利を1.25％→1.5％に引き上げ（CNET Japan）",
    "region": "japan",
    "topics": [
-    "monetary",
-    "fx"
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9e54672782bf9552"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141",
+   "published_utc": "2026-12-18T03:42:15+00:00",
+   "title_original": "Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high",
+   "region": "japan",
+   "topics": [
+    "monetary"
    ],
    "lang_original": "en",
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "7dccd481195c7f91"
+   "id": "c52e1f0d9bccc564"
   },
   {
    "source_id": "tradingview_live",
@@ -446,6 +480,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b08a2087722fdf23"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ hikes interest rates by 25 bps as expected in third raise this year",
+   "url": "https://www.investing.com/news/economy-news/boj-hikes-interest-rates-by-25-bps-as-expected-in-third-raise-this-year-5094140",
+   "published_utc": "2026-12-18T03:38:03+00:00",
+   "title_original": "BOJ hikes interest rates by 25 bps as expected in third raise this year",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4bb107d895a9118f"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -828,6 +879,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ec195f68e785d574"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan decides to raise interest rate to 1.5% by 7-2 vote; ``accommodative environment'' even after rate hike (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Hc2V6Z1gzWndiaXBDNzdOWVlSR3BYd0ZCenk0R1BISnVkY2tQYVB4Y0ctRVRnOW00akkxeUFlUWZBXy1nZGUxQmVEZkUxaS1IRkdmR05VQUc2ZW9fRXA1VEdGSXI1bXdnR2QzXzlETGl4LVhaWHRtb1VyX0xwdHM?oc=5",
+   "published_utc": "2026-12-18T03:03:39+00:00",
+   "title_original": "日銀、7対2で1.5％への利上げ決定 利上げ後も「緩和的な環境」（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d6dbceb2c6b18c25"
   },
   {
    "source_id": "nikkei_asia",
@@ -1788,24 +1856,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d4ad862a927a3dc2"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-   "url": "https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988",
-   "published_utc": "2026-12-18T01:06:21+00:00",
-   "title_original": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e0b27205216d85d3"
   },
   {
    "source_id": "gn_tw_cna",
@@ -22193,23 +22243,6 @@
    "id": "a01b314daadb68ca"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
-   "published_utc": "2026-12-09T10:50:16+00:00",
-   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c80afab28815a0d9"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
@@ -22515,6 +22548,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e66b2275b9081eae"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c80afab28815a0d9"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51934,60 +51984,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8eec03ce3d0a360"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국경제",
-   "title_en": "“With the semiconductor boom, recovery in consumption is only a matter of time”... Skepticism within the Monetary Policy Committee",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ1BoZFJ0X3pYSG9xUUsxOEFQalBJQkhQb19TSlN6cUNsWFBIb3FNdlV4Ti1YandoOGZTaXdMWWdqbmRsYjdRekhhVjYtWElPSnVWODBXREhUUQ?oc=5",
-   "published_utc": "2026-11-26T08:50:32+00:00",
-   "title_original": "\"반도체 호황發 소비 회복은 시간문제\"…금통위 내부선 회의론도",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity",
-    "industrial",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1b925169934a20bd"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Trump Riles Trade Partners With Tariffs That Undercut ‘China+1’",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNalFybkwxanpDZHdLeGlnSHN6dTBsUnoxS0Zrc3FjaDJ1ZDhGS3Y4Y09qRnNEMmhMazJfeXRlMVdnNy1RM2RoenR0VDlCOWpfZTdWME5pY19lcFlkbzIzUDgwYkN0RXVlcTRET0dEMGNpUnFUcnhkUDQ0a1dzZGpzaXByMnRvTGFMQlZZRVlMOHlBdDRfNUV2VlBPZklRdmFyeTZRWC1lZGdGX1R4MmdGRU1R?oc=5",
-   "published_utc": "2026-11-26T08:42:23+00:00",
-   "title_original": "Trump Riles Trade Partners With Tariffs That Undercut ‘China+1’",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "196c5ec2f9e973d6"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Trump Aims to Keep Leverage Over Xi With 40% China Tariff Threat",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTVMWExHUXNZQS1TWHdON1BLSjgydFhicUlOeWo0dXZ4cVBxYm4zUk9ydG5YXy1oNlVNMDB4TlU1ZjRoaDdGMlJieE5XSlJsenNFZ3ZDWGtvVEt0V0IyaGNwRnYyRGNJdXlBaGs0MEdsUjhPZ1FwNFV2NlVfZ21Ldk9DLTk3Wk1lWF9FenVEZHdselN5X2ktUHItdUpMZVM4eldXMnNiM2pqWExNMUotWGdjYw?oc=5",
-   "published_utc": "2026-11-26T08:41:53+00:00",
-   "title_original": "Trump Aims to Keep Leverage Over Xi With 40% China Tariff Threat",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dce5cdb5fcabe4bd"
   },
   {
    "source_id": "manual_ia",
