@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T09:52:46.849453+00:00
+Última coleta: 2026-12-18T10:02:45.203454+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          880
+  🇯🇵 Japão          1092
+  🇨🇳 China          882
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
+  - [china] NVIDIA stock rating reiterated by Raymond James amid China chip probe
   - [japan] Bank of Japan raises rates amid inflation pressure and yen weakness
   - [japan] Bank of Japan decides to raise policy interest rate to 1.5%, highest level in 31 years ``We also need to pay a
   - [taiwan] Foxconn Group collaborates with investigation into alleged theft of Nvidia chips
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?
   - [japan] Bank of Japan Governor Ueda’s comments at news conference
   - [japan] Bank of Japan raises key rate to 1.5% in 3rd hike of year, 1st such move in 37 years
-  - [japan] Interest rate hike is at an “appropriate pace”: Bank of Japan Governor Ueda (Jiji Press)
-  - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T09:52:47+00:00",
+      "published_utc": "2026-12-18T10:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
