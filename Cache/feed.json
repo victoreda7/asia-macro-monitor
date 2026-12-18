@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T09:22:46.522609+00:00",
- "collected_at_utc": "2026-12-18T09:22:46.522609+00:00",
+ "generated_at_utc": "2026-12-18T09:32:46.485159+00:00",
+ "collected_at_utc": "2026-12-18T09:32:46.485159+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -8,8 +8,8 @@
  "by_region": {
   "japan": 1092,
   "china": 879,
-  "taiwan": 307,
-  "korea": 722
+  "taiwan": 308,
+  "korea": 721
  },
  "elapsed_s": 29.0,
  "sources": [
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T07:07:44+00:00"
+   "newest": "2026-12-18T09:27:33+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T18:06:57+09:00"
+   "newest": "2026-12-18T18:25:58+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T18:19:22+09:00"
+   "newest": "2026-12-18T18:25:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T07:41:45+00:00"
+   "newest": "2026-12-18T09:12:18+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T09:21:37+00:00"
+   "newest": "2026-12-18T09:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:04:37+00:00"
+   "newest": "2026-12-18T09:07:10+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AFP",
+   "title_en": "Foxconn Group collaborates with investigation into alleged theft of Nvidia chips",
+   "url": "https://www.tradingview.com/news/afp:d8cca14af0c24:0/",
+   "published_utc": "2026-12-18T09:25:44+00:00",
+   "title_original": "Grupo Foxconn colabora com investigação por suposto roubo de chips da Nvidia",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "b329ef31e4e710b3"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -431,6 +448,26 @@
    "live_wire": true,
    "manual": false,
    "id": "1a5785a39670d955"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Illustrated] Bank of Japan raises interest rate to 1.5%, keeping an eye on upward movement in prices, \"Forex is an important factor\" - First three-year decision-making meeting in 37 years (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSXRMWnBZNVl1NGxTdGxxWWc3cFZZak1NRUZJV0JBRHM5aHgwRTM2amw3cDRLVkdNQ1BWQ1ZHUUotNzg0QkhqeTg5YnV0OVFZaTdkdlh1TGxrVjhZa21wN1FPdzVsWXE4RVprbjdTLTFoVXBwUE12MFZlemY3bGc?oc=5",
+   "published_utc": "2026-12-18T09:07:10+00:00",
+   "title_original": "【図解】日銀、1．5％に利上げ＝物価上振れ注視、「為替は重要要因」―37年ぶり年3回・決定会合（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1ab6909425cf4a3f"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -2718,23 +2755,6 @@
    "id": "f2877a9a65b02631"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Breaking News] Bank of Japan decides to raise interest rate from around 1.25% to around 1.5% (TV Tokyo BIZ)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcDdoUUczNmhEN29lLWRqOTVXRzNBSG9QUFE3eDlXdHNrYTV3cmx4UzZpYXJsaXhKYWZ2bWZfa3JSZW1WOVNrZGdSZjFuVXphUzNFYzdrOXNXT01BUnJzYm5DZWRVUWEtT09oaXpKZ3RzQ094SVZqVkZPZmJ2VFU?oc=5",
-   "published_utc": "2026-12-18T02:54:20+00:00",
-   "title_original": "【速報】日銀 利上げを決定 1.25%程度から1.5%程度へ（テレ東BIZ）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1a17ff0c12458fe6"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: BOJ's 3 rate hikes in a single year mark 1st such move in 37 years",
@@ -2854,24 +2874,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9ff6daa0d85dfc03"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Asian shares rise after US technology sector rises; weak yen before BOJ",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T010:0/",
-   "published_utc": "2026-12-18T01:45:45+00:00",
-   "title_original": "Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "c20d7aa692851709"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3617,6 +3619,24 @@
    "live_wire": true,
    "manual": false,
    "id": "ac97ac868ed710a1"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Japan version of DBS, new system related budget proposal for Children and Families Agency of approximately 10.1 billion yen (Asahi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ySzBFdzhyY3JERW50ZFJucEI0ZGEyM19NR3huNTM5WlljR2JQS093bFhIVzQwOGpwc0hYdzFlRmFoY1ltYjgteDJGRXZkZ1NuTVZHWTBITWtxZWMtUVBRaTBncXAxX1Z4cEZNQXZtMHJfLTJhSEFqalEzRTQySmM?oc=5",
+   "published_utc": "2026-12-17T21:01:00+00:00",
+   "title_original": "日本版DBS、新システム関連に計約101億円 こども家庭庁予算案（朝日新聞）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5ec33f63ff8ad7f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51977,23 +51997,6 @@
    "live_wire": false,
    "manual": false,
    "id": "699f646300f7ae98"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "투데이안",
-   "title_en": "[Short form] Bank of Korea base interest rate increase by 3.25%, if it is a variable interest rate, when will the interest rate rise?",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50aldEbXVtdEdETkRfOTlhUmFEeUNVODVUckE5c0ZLRzh0ZXdfanZaRngzampoSmIyNVR2Z3ZmaUhVWl9aMTdJVzlVTUloOEZfdTNTZ1BVbmFZUm9XNUFIeUhTVU5KZE5Zenc?oc=5",
-   "published_utc": "2026-11-26T20:39:00+00:00",
-   "title_original": "[숏폼]한국은행 기준금리 3,25%인상, 변동금리라면 이자 언제 오를까?",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "be45ce801921d2b2"
   },
   {
    "source_id": "manual_ia",
