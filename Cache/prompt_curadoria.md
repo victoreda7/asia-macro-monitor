@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T05:12:41.173318+00:00
+Última coleta: 2026-12-18T05:23:08.886497+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1075
-  🇨🇳 China          888
+  🇯🇵 Japão          1073
+  🇨🇳 China          890
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [china] China's November refined fuel exports rise 12% as diesel shipments surge
+  - [japan] BOJ Watchers Eye Ueda Remarks for Hints on Further Tightening — Market Talk
+  - [china] China seen holding lending rates for 19th month as Fed tightening looms
   - [japan] Yen's Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction — Market Talk
   - [japan] JBIC - JPMorgan, Bank Of America Will Join Japan's State-Owned Lender In Financing A Project To Build Globalfo
   - [japan] What will happen to mortgage loans if the Bank of Japan raises interest rates?
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ raises key interest rate to 1.5%
   - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023
-  - [korea] Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order
-  - [japan] Bank of Japan raises policy interest rate from 1.25% to 1.5% (CNET Japan)
-  - [japan] Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T05:12:41+00:00",
+      "published_utc": "2026-12-18T05:23:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
