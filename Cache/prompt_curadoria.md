@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T13:42:43.625470+00:00
+Última coleta: 2026-12-18T13:52:46.372141+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1087
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Volvo Car AB To Divest Manufacturing Plant In Chengdu, China
+  - [china] Chinese premier chairs State Council executive meeting
   - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
   - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] The Bank of Japan's monetary policy was out of control even before Governor Ueda took office #Expert Topic (Ke
   - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com
   - [china] NVIDIA stock rating reiterated by Raymond James amid China chip probe
-  - [japan] Bank of Japan raises rates amid inflation pressure and yen weakness
-  - [japan] Bank of Japan decides to raise policy interest rate to 1.5%, highest level in 31 years ``We also need to pay a
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T13:42:44+00:00",
+      "published_utc": "2026-12-18T13:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
