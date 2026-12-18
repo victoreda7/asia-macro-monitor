@@ -7,16 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T06:03:29.544174+00:00
+Última coleta: 2026-12-18T06:13:04.571330+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1075
+  🇯🇵 Japão          1077
   🇨🇳 China          891
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  725
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [japan] Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk
+  - [japan] Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan
+  - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
+  - [korea] Tightened power grid rules stall foreign, local AI data center builds
+  - [japan] 日銀 政策金利1.5％程度に 年間3回利上げは37年ぶり（ABEMA TIMES）
+  - [japan] 日銀の「利下げ」の議論はどうなっていくのか（TBS CROSS DIG with Bloomberg）
+  - [japan] 日銀が今年3回目の利上げ 1.5％程度に 植田総裁が会見へ（FNNプライムオンライン（フジテレビ系））
   - [japan] Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook
   - [japan] Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea
   - [japan] BOJ Could Lift Rates Toward 2.5% if Oil Jumps, Yen Slides — Market Talk
@@ -26,6 +33,7 @@ Total: 3000 manchetes
   - [japan] BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk
   - [china] Micron warns export controls, China slowdown pressuring chip demand
   - [japan] [Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day
+  - [korea] Bank of Korea Staff Protest Relocation Plan and Threaten Strike
   - [china] China seen holding lending rates for 19th month as Fed tightening looms
   - [japan] Bank of Japan raises key rate 25bps to 1.5%, highest since 1995
   - [china] China's November refined fuel exports rise 12% as diesel shipments surge
@@ -36,9 +44,11 @@ Total: 3000 manchetes
   - [china] Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China
   - [korea] Finance Ministry calls BOK strike 'excessive' amid relocation dispute
   - [korea] (LEAD) BOK workers protest government plan to relocate central bank out of Seoul
+  - [japan] BOJ Raises Rates to Highest Level in 31 Years
   - [taiwan] Construction stocks rose as the central bank relaxed credit controls, and Xinbaba in Beijing hit the limit | S
   - [japan] BOJ on Track to Raise Rates Further Amid Mounting Inflation Concerns — Market Talk
   - [japan] Bank Of Japan Hikes Rate By 25 Bps As Expected
+  - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
   - [japan] Japan's Nikkei extends gains, yen remains firm after BOJ rate hike
   - [japan] Kioxia To Acquire Toshiba's Semiconductor Product Assembly Business In The Philippines, Nikkei Reports
   - [japan] Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Toky
@@ -47,16 +57,6 @@ Total: 3000 manchetes
   - [japan] Raising interest rates to fight inflation and worrying about weak consumption, the Bank of Japan faces policy 
   - [japan] Bank of Japan raises policy interest rate to around 1.5%; financial environment is assessed as ``accommodative
   - [japan] Bank of Japan raises interest rate to 1.5% Your voice
-  - [japan] Post a comment on "Bank of Japan's interest rate hike" Everyone's thread
-  - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
-  - [japan] Tax cut: Is the restaurant market at a third turning point?
-  - [japan] [Topics on Yahoo! Comments] "Contradiction between active fiscal policy and rising interest rates" and "Concer
-  - [japan] BOJ Likely to Deliver Two More Rate Hikes in 2027 — Market Talk
-  - [japan] BOJ Raises Rates to Highest Level in 31 Years
-  - [japan] Japan's Wage-Consumption Cycle Warrants Caution Against Aggressive BOJ Tightening — Market Talk
-  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
-  - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
-  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T06:03:29+00:00",
+      "published_utc": "2026-12-18T06:13:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
