@@ -1,18 +1,34 @@
 {
- "generated_at_utc": "2026-12-18T01:32:48.530358+00:00",
- "collected_at_utc": "2026-12-18T01:32:48.530358+00:00",
+ "generated_at_utc": "2026-12-18T01:43:08.801376+00:00",
+ "collected_at_utc": "2026-12-18T01:43:08.801376+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1019,
-  "china": 899,
+  "japan": 1020,
+  "china": 901,
   "taiwan": 311,
-  "korea": 771
+  "korea": 768
  },
- "elapsed_s": 29.1,
+ "elapsed_s": 33.8,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T01:06:21+00:00"
+   "newest": "2026-12-18T01:31:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-17T12:12:07+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-18T08:05:29+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-18T10:22:51+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:22:00+00:00"
+   "newest": "2026-12-18T01:26:35+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T23:40:45+00:00"
+   "newest": "2026-12-18T00:22:44+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T01:31:48+00:00"
+   "newest": "2026-12-18T01:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T19:29:15+00:00"
+   "newest": "2026-12-17T22:31:27+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:07:26+00:00"
+   "newest": "2026-12-18T01:19:32+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -342,8 +342,81 @@
    "newest": "2026-12-18T01:20:00+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Could Hike Again by March Amid Yen Weakness — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217010726:0-boj-could-hike-again-by-march-amid-yen-weakness-market-talk/",
+   "published_utc": "2026-12-18T01:41:00+00:00",
+   "title_original": "BOJ Could Hike Again by March Amid Yen Weakness — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9dd4b0dd0827a42e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 FRI VS 6.7087",
+   "url": "https://www.tradingview.com/news/dpa_afx:67ae7706bd994:0-china-sets-yuan-central-parity-at-6-7060-fri-vs-6-7087/",
+   "published_utc": "2026-12-18T01:40:24+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 FRI VS 6.7087",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2ae9beffe4fe7473"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217010715:0-japan-inflation-set-to-keep-rising-pressuring-demand-market-talk/",
+   "published_utc": "2026-12-18T01:32:00+00:00",
+   "title_original": "Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "866cd47c005dad71"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: On December 18, it launched a 246.5 billion yuan overnight reverse repurchase operation_Stock Market Direct",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yTC1LamxKZHI5ODh2SFZFWVIwa2FhWS1UYjY0U2hUc1c2N1V4cTZQbG5RVm1DMktuazJhY3pNLVNuS05VNXZ2UGY4Z3VEN1NJYWpUejhZc0doOHByNU54TkRB?oc=5",
+   "published_utc": "2026-12-18T01:26:35+00:00",
+   "title_original": "央行：12月18日开展了2465亿元隔夜逆回购操作_股市直击",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0cf27c6da09c6a27"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
@@ -2013,7 +2086,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Taiwan Defies Stock Selloff With First Rate Hike Since 2024",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkN2ZllMcXpZX0JJeEtsVGRrYlpoS0pIU0FHaXg4b1J1YmNnVWlxb0VyUG9UN0hHVU81NEYySVBxMGZvWXRiZzRzM3h0X2JvQlY5MHA3QXJSUDFoQkRtaEs4dm9QSG00Nng4N2FBUlc1VUdscm4yMGVUeEJBZjhxbUlzTEc1M2VuX0xyX0dqaVZmYkhLbjZUTThKVF8zUXdVaXZxUDJlcWRad05wXzVIMnBWdXhWUQ?oc=5",
    "published_utc": "2026-12-17T10:21:42+00:00",
@@ -20974,6 +21047,23 @@
    "id": "a01b314daadb68ca"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
+   "published_utc": "2026-12-09T10:50:16+00:00",
+   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c80afab28815a0d9"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
@@ -21279,23 +21369,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e66b2275b9081eae"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
-   "published_utc": "2026-12-09T08:00:00+00:00",
-   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c80afab28815a0d9"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51924,77 +51997,6 @@
    "live_wire": false,
    "manual": false,
    "id": "de1d5af19786f941"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Some said that the nominal GDP, which was around 2,600 trillion won last year, will far exceed 3,000..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZ2g3Q0RnMGFQeHIxeVdpRGNDT3pWVnVKUHhMRzRCN25FWGt4OVJQN2N5eldoNDVKLXRvRDV3Ymx5RzlPaGd1cmhmeFRvcmpWblE?oc=5",
-   "published_utc": "2026-11-26T03:34:27+00:00",
-   "title_original": "Some said that the nominal GDP, which was around 2,600 trillion won last year, will far exceed 3,000..",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "db7c5d70ddcc621b"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(URGENT) BOK chief sees improvement in S. Korea's potential growth rate",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xU2dBYW1pSVZJWUQxRm5JWVhqNDVYeHZqYXdrZjFMZUV4dktZNEJNZDBkRldIdHk0MnZ0MWpfUGI1R1ZVSzhWbUhaZTFESTdSMG11SHJwalU4QQ?oc=5",
-   "published_utc": "2026-11-26T02:55:02+00:00",
-   "title_original": "(URGENT) BOK chief sees improvement in S. Korea's potential growth rate",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7863206c6bafae39"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "U.S. expected to maintain agreed-upon 15 pct tariff rate for S. Korea, issues warning on chips",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RdXkyQzR3Y3I5S0c1TU9GU0dONkZ2N3NtdUF1TjZaYVJ1SVlGQ1lBTlU5VmhSckZ1U2REYnZEN0UxalU4UzN5X1ZqazNVeGlyRzlLa2JUWTN3Zw?oc=5",
-   "published_utc": "2026-11-26T02:49:44+00:00",
-   "title_original": "U.S. expected to maintain agreed-upon 15 pct tariff rate for S. Korea, issues warning on chips",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "53add908e0a8bb0c"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "``Reacting swiftly'' to rising prices, Bank of Japan Councilor Tamura says, accelerating rate hike pace (Asahi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtRk5fMHJDdk9GZmdXeUFiMzgxemRYZUhnOTZqZjZqdWN2WnVLTlFQS1BHUkowOFFuRm1nNDdPQTFfUjctNzY0SGxwNVhJaGNGenNQY2RQT3BlMHcxV0hOdkVIUU9NYk1MQ2l2OUJfdnkzZ0E2bE9BWUZDVVhGSkk?oc=5",
-   "published_utc": "2026-11-26T02:43:56+00:00",
-   "title_original": "物価の上ぶれ「俊敏に反応」日銀・田村審議委員、利上げペース加速も（朝日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "93da32e282560771"
   },
   {
    "source_id": "manual_ia",

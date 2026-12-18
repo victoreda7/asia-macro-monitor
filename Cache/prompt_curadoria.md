@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T01:32:48.530358+00:00
+Última coleta: 2026-12-18T01:43:08.801376+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1019
-  🇨🇳 China          899
+  🇯🇵 Japão          1020
+  🇨🇳 China          901
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  771
+  🇰🇷 Coreia do Sul  768
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Could Hike Again by March Amid Yen Weakness — Market Talk
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7060 FRI VS 6.7087
+  - [japan] Japan Inflation Set to Keep Rising, Pressuring Demand — Market Talk
+  - [china] Central Bank: On December 18, it launched a 246.5 billion yuan overnight reverse repurchase operation_Stock Ma
   - [china] The central bank launches 246.5 billion yuan overnight reverse repurchase operation
   - [japan] Japan Underlying Inflation Likely to Near 3% Next Year — Market Talk
   - [korea] Bank of Korea team leaders: “Today will be local relocation, tomorrow will we be in charge of base interest ra
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Hana Securities Raises Samsung E&A Target Price on Samsung Electronics Orders
   - [japan] JAPAN NOV CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.2% Y/Y, 56TH STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.
   - [japan] JAPAN NOV TOTAL CPI +2.5% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
-  - [japan] JAPAN NOV CORE CPI (EXCLUDING FRESH FOOD) +2.6% Y/Y, 63RD STRAIGHT RISE (OCT +2.2%); MEDIAN FORECAST +2.6%
-  - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
-  - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
-  - [japan] Japan Nov core CPI rises 2.6% yr/yr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T01:32:49+00:00",
+      "published_utc": "2026-12-18T01:43:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
