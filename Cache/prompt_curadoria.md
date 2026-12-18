@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T10:32:44.498533+00:00
+Última coleta: 2026-12-18T10:43:44.846201+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Why is SK hynix stock sliding today?
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
   - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
   - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] USD/JPY: Hawkish BoJ Hike Gives Yen a Chance
   - [japan] Japan yields retreat from highs, yen pares gains on BOJ's measured tone
   - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
-  - [japan] [Breaking news] Bank of Japan Governor Ueda holds a press conference, the reason for the interest rate hike, a
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T10:32:44+00:00",
+      "published_utc": "2026-12-18T10:43:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
