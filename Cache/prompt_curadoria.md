@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T10:12:59.807040+00:00
+Última coleta: 2026-12-18T10:22:45.056382+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
+  - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
   - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
   - [japan] [Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” 
   - [china] NVIDIA stock rating reiterated by Raymond James amid China chip probe
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank Of Japan Hikes Key Rate To 31-Year High
   - [china] China's January-November fiscal revenue up 4.5% y/y
   - [japan] Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo
-  - [korea] The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?
-  - [japan] Bank of Japan Governor Ueda’s comments at news conference
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T10:13:00+00:00",
+      "published_utc": "2026-12-18T10:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

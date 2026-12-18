@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-18T10:12:59.807040+00:00",
- "collected_at_utc": "2026-12-18T10:12:59.807040+00:00",
+ "generated_at_utc": "2026-12-18T10:22:45.056382+00:00",
+ "collected_at_utc": "2026-12-18T10:22:45.056382+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,16 +11,8 @@
   "taiwan": 307,
   "korea": 719
  },
- "elapsed_s": 42.6,
+ "elapsed_s": 28.3,
  "sources": [
-  {
-   "source_id": "ked_global",
-   "name": "KED Global",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (HTTP 502) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -35,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:18:19+00:00"
+   "newest": "2026-12-18T09:07:26+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T05:47:18+00:00"
+   "newest": "2026-12-18T10:14:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T10:05:50+00:00"
+   "newest": "2026-12-18T10:13:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T09:48:19+00:00"
+   "newest": "2026-12-18T10:13:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -108,6 +100,14 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T09:11:15+00:00"
+  },
+  {
+   "source_id": "ked_global",
+   "name": "KED Global",
+   "ok": true,
+   "count": 20,
+   "error": "",
+   "newest": ""
   },
   {
    "source_id": "gn_kr_ked",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T07:40:08+00:00"
+   "newest": "2026-12-18T10:15:09+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T19:10:21+09:00"
+   "newest": "2026-12-18T19:18:45+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -342,10 +342,43 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "ked_global": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+   "published_utc": "2026-12-18T10:18:20+00:00",
+   "title_original": "11月の消費者物価指数 前年同月比2.6％上昇【消費の現場は】",
+   "region": "japan",
+   "topics": [
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3377284691e55e66"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "[Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93848",
+   "published_utc": "2026-12-18T10:12:31+00:00",
+   "title_original": "【会見詳報】植田総裁 “2％の物価安定目標 持続的な実現を”",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89a17a6c5cc76ada"
+  },
   {
    "source_id": "scmp_business",
    "source_name": "SCMP Business",
@@ -2959,6 +2992,23 @@
    "id": "02d8b8f94dd0a6ec"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXlWdVB2M2NPQUhIT0RRVnJaNGlyRnU2RFdZc18wazE4dDh1WHRSVGFSUXF0V1BFdkJyajJndFRjOHRLdVVKUDJXcWwwbkhfWFpra3VIT3J3YkVjeFZuWHhxWXRNZ2ZDbWdjUDRhdmJkYnpIWFNwTkJwN2oxUDJTWWxIWENSVVVSbFRVeGItTzlrY1Y0amNFTXJfYkN1WFd3d1o1V2Q4bjQ4SGh6WVJQYTBn?oc=5",
+   "published_utc": "2026-12-18T02:47:00+00:00",
+   "title_original": "SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3d74b862fe72f3b8"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Micron warns of export controls and weak Chinese demand, memory chip market under pressure | International",
@@ -3079,23 +3129,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4ff9c9593efdee0a"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Consumer price index in November increased by 2.6% compared to the same month last year",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
-   "published_utc": "2026-12-18T01:44:00+00:00",
-   "title_original": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "916affbdca5394af"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -3220,10 +3253,10 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "부산파이낸셜뉴스",
+   "source_name": "연합뉴스",
    "title_en": "Bloomberg Economics: “BOK relocation will have no impact on monetary policy”… poses a reliability risk",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uSEowaUlYOFRWUWNQOHBoQVM0M1oyM2JXTUFTeGloUkY4NGFtVkxGVnNaZkNBSk8zUTBVeUJfMWpQbG9ya3lXR1BfUVlFXzcxVzU5amk3ZE5LT1lM?oc=5",
-   "published_utc": "2026-12-18T01:07:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZMDdpNXh1cGk2Y0l4UHN0MGlkWFhyMjc2QjYtRFllMll5RUFJY2tEY2R3YjJEenNuRlE1dDVMQ0V0bjVsa3FqcGplcDdtTHJIeWJjbGw1dHFTRHPSAWBBVV95cUxPRmRlbWJXQnZiSW0wX2o2N21XZGdrLTVNWkRXSU1qU0l4N3pnVEhJQ2tnLUZlZXlDTkplNmJfNzV3TE5WaV85RHlQT1hwUElUNUQyYXBFSEhpaGFkdUZuc0M?oc=5",
+   "published_utc": "2026-12-18T01:06:29+00:00",
    "title_original": "블룸버그 이코노믹스 \"한은 이전, 통화정책 영향 없지만\"…신뢰성 위험 제기",
    "region": "korea",
    "topics": [
@@ -3234,7 +3267,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd654fb1f416ffd8"
+   "id": "d4ad862a927a3dc2"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3323,6 +3356,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d2e4731390047199"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
+   "published_utc": "2026-12-18T00:01:00+00:00",
+   "title_original": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5b9684347d79079"
   },
   {
    "source_id": "tradingview_live",
@@ -19795,23 +19846,6 @@
    "id": "f965054c09c7e6a3"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZ1ZWVVRSWWwtUW9ZZWIteHB3Vmt3bXRrT2FWeEppLTF1UGlxV2hBODAxTkFSS09ON3pLTUFNa1pHOG1NdHFVUVZPUUJCWXVLZWFJUHotZHZfZw?oc=5",
-   "published_utc": "2026-12-10T13:50:00+00:00",
-   "title_original": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a5107a037a1df817"
-  },
-  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Operational and export momentum is strong. China National Bank’s loans increased by 631.6 billion monthly in October, hitting a new high | Industrial Economics",
@@ -20813,6 +20847,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3500ab945a42502c"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KZ1ZWVVRSWWwtUW9ZZWIteHB3Vmt3bXRrT2FWeEppLTF1UGlxV2hBODAxTkFSS09ON3pLTUFNa1pHOG1NdHFVUVZPUUJCWXVLZWFJUHotZHZfZw?oc=5",
+   "published_utc": "2026-12-10T08:00:00+00:00",
+   "title_original": "Japan eyes over 80 tril. yen for defense, related spending over next 5 years",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5107a037a1df817"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51957,59 +52008,6 @@
    "live_wire": false,
    "manual": false,
    "id": "176a9018c32c9172"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV TOKYO INFLATION RATE ACCELERATES ON HIGHER UTILITY BILLS AFTER SUMMER SUBSIDIES ENDED AND AS MIDEAST CONFLICT KEEPS ENERGY COST HIGH",
-   "url": "https://www.tradingview.com/news/macenews:793e5ab37094b:0-japan-nov-tokyo-inflation-rate-accelerates-on-higher-utility-bills-after-summer-subsidies-ended-and-as-mideast-conflict-keeps-energy-cost-high/",
-   "published_utc": "2026-11-26T23:40:00+00:00",
-   "title_original": "JAPAN NOV TOKYO INFLATION RATE ACCELERATES ON HIGHER UTILITY BILLS AFTER SUMMER SUBSIDIES ENDED AND AS MIDEAST CONFLICT KEEPS ENERGY COST HIGH",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f3c10b31f40e9df6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Core inflation in Tokyo hits 16-month high, bolsters case for BOJ hike",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N4770CG:0-core-inflation-in-tokyo-hits-16-month-high-bolsters-case-for-boj-hike/",
-   "published_utc": "2026-11-26T23:38:36+00:00",
-   "title_original": "Core inflation in Tokyo hits 16-month high, bolsters case for BOJ hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c031ce56a6f50db4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN NOV TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.5% Y/Y (OCT +2.6%); MEDIAN FORECAST +2.8% (range: +2.7% TO +2.9%)",
-   "url": "https://www.tradingview.com/news/macenews:3f3467c5a094b:0-japan-nov-tokyo-core-core-cpi-ex-fresh-food-energy-2-5-y-y-oct-2-6-median-forecast-2-8-range-2-7-to-2-9/",
-   "published_utc": "2026-11-26T23:35:00+00:00",
-   "title_original": "JAPAN NOV TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.5% Y/Y (OCT +2.6%); MEDIAN FORECAST +2.8% (range: +2.7% TO +2.9%)",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7cab29fb868cc419"
   },
   {
    "source_id": "manual_ia",
