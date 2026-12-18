@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T08:02:45.304032+00:00
+Última coleta: 2026-12-18T08:23:29.865103+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
-  🇨🇳 China          884
+  🇨🇳 China          885
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  723
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Breaking news] Bank of Japan Governor Ueda holds a press conference, the reason for the interest rate hike, a
+  - [japan] Bank Of Japan Hikes Key Rate To 31-Year High
+  - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
+  - [china] China's January-November fiscal revenue up 4.5% y/y
   - [japan] Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo
   - [korea] The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?
   - [japan] Bank of Japan Governor Ueda’s comments at news conference
@@ -28,6 +32,7 @@ Total: 3000 manchetes
   - [japan] BREAKING NEWS: Financial conditions remain accommodative after latest hike: BOJ Ueda
   - [japan] BREAKING NEWS: BOJ chief says signs may be emerging of cumulative rate hikes
   - [japan] BOJ Raises Rates to Highest Level in 31 Years
+  - [japan] Bank of Japan governor says he will “carefully watch” the impact of interest rate hikes (Kyodo News)
   - [japan] Asian stocks rise but AI worries linger, yen firms after BOJ hike
   - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
   - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
@@ -49,14 +54,9 @@ Total: 3000 manchetes
   - [japan] Yen Rises As BoJ Raises Policy Rates
   - [japan] BOJ Ueda Remarks Unlikely to Give Yen Much Lift — Market Talk
   - [japan] Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high
-  - [japan] [Live Schedule] Bank of Japan decides to raise interest rates, Governor Ueda will hold a press conference from
   - [korea] “Another 1 Trillion Won Just 3 Years After Spending 413 Billion Won on Renovations?”...Im Lee-ja Bristles at B
   - [japan] Yen Rises Against Majors
   - [taiwan] Nvidia semiconductors stolen in Taiwan and resold to China Taiwan media
-  - [japan] Yen Little Moved by BOJ Hike as Focus Turns to Ueda — Market Talk
-  - [china] China's new measures to promote global yuan use
-  - [japan] BOJ Dissents Reflect Caution on Pace, Not Rate Hikes — Market Talk
-  - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T08:02:45+00:00",
+      "published_utc": "2026-12-18T08:23:30+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
