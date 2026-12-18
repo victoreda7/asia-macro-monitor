@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T01:12:45.695636+00:00
+Última coleta: 2026-12-18T01:22:44.733540+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1019
@@ -17,15 +17,22 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Underlying Inflation Likely to Near 3% Next Year — Market Talk
+  - [korea] Bank of Korea team leaders: “Today will be local relocation, tomorrow will we be in charge of base interest ra
+  - [japan] Consumer price index rose 2.6% in November
+  - [japan] 2 men flee with gold worth 40 mil. yen in Tokyo
+  - [korea] Group Loans Drive 1.4 Trillion Won Mortgage Rise at Five South Korean Banks
+  - [korea] Bloomberg Economics: “BOK relocation will have no impact on monetary policy”… poses a reliability risk
+  - [japan] Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023
   - [japan] Japan Inflation Expected to Accelerate Through Mid-2027 — Market Talk
   - [taiwan] Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending
-  - [japan] Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023
   - [japan] Yen Consolidates Ahead of BOJ's Rate Decision — Market Talk
   - [japan] Japan's core inflation accelerated to 2.6% in November and the market expects the Bank of Japan to raise inter
   - [japan] Japanese bond yields rise, extend weekly gains ahead of BOJ decision
   - [japan] Japan Inflation Points to Faster BOJ Rate Hikes — Market Talk
   - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
   - [japan] JGBs Fall Ahead of BOJ Meeting Outcome — Market Talk
+  - [japan] [Tokyo Foreign Exchange] Dollar falls to mid-161 yen level = adjustment selling before Bank of Japan results (
   - [japan] Interest Rate (December 17 2026)
   - [japan] Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike
   - [japan] Japan’s core consumer inflation jumps in November
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] Japan Nov core CPI rises 2.6% yr/yr
   - [taiwan] Good Morning World》The central bank raised interest rates by half, ending the 10-year freeze on interest rates
-  - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
-  - [japan] Japan Interest Rate Decision On Tap For Friday
-  - [china] Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads
-  - [japan] Dow Jones Industrial Average rises by $1,057, buying into high-tech stocks such as semiconductors
-  - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
-  - [china] Micron highlights pressure on chip demand caused by export controls and weakness in China
-  - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T01:12:46+00:00",
+      "published_utc": "2026-12-18T01:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
