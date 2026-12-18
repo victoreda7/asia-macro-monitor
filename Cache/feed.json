@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T16:03:07.328679+00:00",
- "collected_at_utc": "2026-12-18T16:03:07.328679+00:00",
+ "generated_at_utc": "2026-12-18T16:12:49.381529+00:00",
+ "collected_at_utc": "2026-12-18T16:12:49.381529+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
-  "china": 892,
+  "japan": 1089,
+  "china": 893,
   "taiwan": 306,
   "korea": 712
  },
- "elapsed_s": 27.3,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T15:59:02+00:00"
+   "newest": "2026-12-18T16:05:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T16:01:30+00:00"
+   "newest": "2026-12-18T16:11:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T11:41:03+00:00"
+   "newest": "2026-12-18T16:11:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37 years (FNN Prime Online (Fuji TV))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XenF2aGVjaVNYYmM5QjNILVhjTVFTUE9RVXpOelpvdEtZeElLTk9Sbmhxb1dldzFpWHFraHRDYkliMElZWVBvTjJzaUJUcFRoRWRXWlhOODQ5WWVYTFJOUHRMcDNZZFd5MXJ2cnVXTW16MkFnU1MySjViaVRHWm8?oc=5",
+   "published_utc": "2026-12-18T16:11:01+00:00",
+   "title_original": "日銀、政策金利1.5％程度に引き上げ 1年に3回目利上げは37年ぶり（FNNプライムオンライン（フジテレビ系））",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fbd3e0358dec948b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "GM decelerates effort to pull supply chains from China, sources say",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0WI:0-gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say/",
+   "published_utc": "2026-12-18T16:07:51+00:00",
+   "title_original": "GM decelerates effort to pull supply chains from China, sources say",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e86f92376622cbd2"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "China’s EV, Battery and Solar Exports Rise 63.4% in November",
@@ -360,6 +394,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5cb775cc16d87ad2"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Growing anxiety about housing loans: Bank of Japan raises policy interest rate “three times a year” to around 1.5% (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Q19GenBiMDU3YXM2VktUT3cwX3RBRkdCYzZ1YTMtNjM4OFpITjl0NHY3dUpVYkpSS1A5a3hISnNGNlNCc2lLcGh0ZkVHeTBLU1dJOWMzNWc2MGtQNUhKVU1kSHVKek9XVTlIalVWd0F5XzZpNlJLX0tJU0hLcmc?oc=5",
+   "published_utc": "2026-12-18T15:32:08+00:00",
+   "title_original": "住宅ローン 広がる不安 日銀 政策金利を1.5％程度に“年3回”スピード利上げ（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "69fbf78ecd58f1be"
   },
   {
    "source_id": "tradingview_live",
@@ -2623,23 +2675,6 @@
    "id": "b8659f5bb23e4354"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Nikkei 225 Index: Why Japanese Stocks Rise After BoJ Hike",
-   "url": "https://www.tradingview.com/news/invezz:eb1502033bc81:0/",
-   "published_utc": "2026-12-18T05:54:02+00:00",
-   "title_original": "Índice Nikkei 225: por que as ações japonesas sobem após alta do BoJ",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "f0cea1524197586e"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com",
@@ -3083,23 +3118,6 @@
    "id": "7986fed28aa43844"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises policy interest rate from 1.25% to 1.5% (CNET Japan)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOHRSdDVLQUQwZFh3aFM0Y0ZmeUlYcHVBUXdLS1ZZelhYVUdqMnRwZEo5LVJ6cGxKeEhYT2hScU9wdmk3U0xJNE5ocTh3SC1BYUxDa2VGWFVhNnNGUEdycS14RG1JYmpYVTZzTWU0T3NQeVFuZGdSZEN0MnRKalU?oc=5",
-   "published_utc": "2026-12-18T03:45:00+00:00",
-   "title_original": "日銀、政策金利を1.25％→1.5％に引き上げ（CNET Japan）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9e54672782bf9552"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high",
@@ -3270,23 +3288,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d85c8e034108a377"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Macroscope: \"Shock\" and variables behind Prime Minister Takaichi's acceptance of Bank of Japan interest rate hike (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kbWVNMWNPckJNbG5UOFhCRGdZVGF1dzNxS0tLb2wwT3hNTzA4Z3JVOVQ5S0lYV0RGV0RBX3ZZZUJoaEI0b2laUWhlNEc3WFNIS2RkUTBaT0JVOVZRVm5MQUYtbDBXUVltal9TejhfSzVfNzdKdHRDZXJNeFZNb2c?oc=5",
-   "published_utc": "2026-12-18T03:04:32+00:00",
-   "title_original": "マクロスコープ：日銀利上げ、容認の高市首相 背景にある「ショック」と変数（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "824d5568d974e0d1"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -5371,8 +5372,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5386,7 +5387,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",

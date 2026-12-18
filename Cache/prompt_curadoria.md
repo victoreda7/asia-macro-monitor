@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T16:03:07.328679+00:00
+Última coleta: 2026-12-18T16:12:49.381529+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          892
+  🇯🇵 Japão          1089
+  🇨🇳 China          893
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
+  - [china] GM decelerates effort to pull supply chains from China, sources say
   - [china] China’s EV, Battery and Solar Exports Rise 63.4% in November
+  - [japan] Growing anxiety about housing loans: Bank of Japan raises policy interest rate “three times a year” to around 
   - [china] LVGEM (China) Real Estate Investment Says Property Sold For HK$2.7 Billion Under Agreement Dated November 13, 
   - [japan] COMMENT: Fed to lead global swing to rate cuts in 2027 as Japan keeps tightening - Capital Economics
   - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
   - [korea] Why is SK hynix stock sliding today?
-  - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
-  - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
-  - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T16:03:07+00:00",
+      "published_utc": "2026-12-18T16:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
