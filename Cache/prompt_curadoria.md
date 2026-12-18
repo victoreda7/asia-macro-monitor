@@ -7,23 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T13:12:41.772815+00:00
+Última coleta: 2026-12-18T13:22:46.765388+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
-  🇨🇳 China          895
+  🇯🇵 Japão          1086
+  🇨🇳 China          894
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  714
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
-  - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
+  - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
   - [japan] Minister of Land, Infrastructure, Transport and Tourism to strengthen housing loan reduction measures
   - [japan] UBS Expects BOJ to Raise Rates Again in Apr Next Year
   - [japan] Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”
   - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
+  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
@@ -44,6 +45,7 @@ Total: 3000 manchetes
   - [korea] Why is SK hynix stock sliding today?
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
   - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
+  - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
   - [japan] Bank of Japan raises interest rate to 1.5% (Kyodo News): Governor: “Forex market trends are an important facto
   - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
   - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises rates amid inflation pressure and yen weakness
   - [japan] Bank of Japan decides to raise policy interest rate to 1.5%, highest level in 31 years ``We also need to pay a
   - [japan] Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023
-  - [taiwan] Foxconn Group collaborates with investigation into alleged theft of Nvidia chips
-  - [japan] Yen market price rises due to concerns about foreign exchange intervention
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T13:12:42+00:00",
+      "published_utc": "2026-12-18T13:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

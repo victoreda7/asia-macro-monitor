@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T13:12:41.772815+00:00",
- "collected_at_utc": "2026-12-18T13:12:41.772815+00:00",
+ "generated_at_utc": "2026-12-18T13:22:46.765388+00:00",
+ "collected_at_utc": "2026-12-18T13:22:46.765388+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1084,
-  "china": 895,
+  "japan": 1086,
+  "china": 894,
   "taiwan": 307,
-  "korea": 714
+  "korea": 713
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 27.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T04:48:00+00:00"
+   "newest": "2026-12-18T02:34:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-18T12:54:17+00:00"
+   "newest": "2026-12-18T13:13:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T12:48:21+00:00"
+   "newest": "2026-12-18T13:06:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T13:11:47+00:00"
+   "newest": "2026-12-18T13:22:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,24 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
+   "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+   "published_utc": "2026-12-18T13:06:23+00:00",
+   "title_original": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b18e6800eb2f0fbd"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen",
@@ -361,24 +379,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b855855859616817"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0LN:0-stocks-mixed-as-ai-concerns-persist-ecb-boj-briefly-lift-euro-yen/",
-   "published_utc": "2026-12-18T13:02:59+00:00",
-   "title_original": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c8d1ddea1710c0ab"
   },
   {
    "source_id": "yahoo_business",
@@ -465,6 +465,24 @@
    "live_wire": true,
    "manual": false,
    "id": "bde35a3ef362eb70"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+   "published_utc": "2026-12-18T12:19:06+00:00",
+   "title_original": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "56b9c30d9e28f6a3"
   },
   {
    "source_id": "tradingview_live",
@@ -813,6 +831,24 @@
    "live_wire": false,
    "manual": false,
    "id": "3377284691e55e66"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+   "published_utc": "2026-12-18T10:16:01+00:00",
+   "title_original": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5677136f778f9df5"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1948,24 +1984,6 @@
    "id": "efb16d6fc699a851"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
-   "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-   "published_utc": "2026-12-18T07:06:35+00:00",
-   "title_original": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "71b2649d4618f4e2"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
@@ -2452,6 +2470,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b8659f5bb23e4354"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Invezz",
+   "title_en": "Nikkei 225 Index: Why Japanese Stocks Rise After BoJ Hike",
+   "url": "https://www.tradingview.com/news/invezz:eb1502033bc81:0/",
+   "published_utc": "2026-12-18T05:54:02+00:00",
+   "title_original": "Índice Nikkei 225: por que as ações japonesas sobem após alta do BoJ",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "f0cea1524197586e"
   },
   {
    "source_id": "gn_jp_investing",
@@ -3567,6 +3602,24 @@
    "live_wire": false,
    "manual": false,
    "id": "4624e73ca0a264d2"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWRVNWNtbHZfUVBTbXZmSnp1azgxdVNvcW1KOG1LYXpXNXdMNkpDa0tSNWZuamd2NU9EQjVqWERVTXdqLWo5emJEYnRXaXloYTJKa09HbXVCY1ByRHJfcjBJWkJpQlFZZ2pNMkxsVHF1T2ZkTjhVbVJ2clZjdFFqbi1TelNDd0hxbndKeEEzWkRfRFlDYVFYNGNIWjF1TGNrRm9Kb2xGSU1KUWc5eklYU21YU0VqWXVpZ0hFQ0tMSQ?oc=5",
+   "published_utc": "2026-12-18T01:12:24+00:00",
+   "title_original": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e27746aaa04e72f7"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51959,61 +52012,6 @@
    "live_wire": false,
    "manual": false,
    "id": "182a2641823d3e6b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "The central bank launched a 794 billion overnight reverse repurchase operation, with a net investment of 222.5 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQWV4dEFUeWkzSFd0S1Etdi04bmJqVmpfTm5iV3Vxa3Jwb01XbENWUGl5bm5scHRMNjhDQWtWS29zTWZXamNjM0ZWR3ZLb2JhTUowUzBuRTRPbGpnODluU1FOVTlxTWNUNWxBcUg0eVNCZFVLYXpEdV9uWWFYOFZTemplMUxDdw?oc=5",
-   "published_utc": "2026-11-27T01:12:14+00:00",
-   "title_original": "央行开展7940亿隔夜逆回购操作，净投放2225亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7caa13e0406e3fe7"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "골든타임뉴스",
-   "title_en": "Bank of Korea raises base interest rate to 3.25%... Next year’s growth rate increased by 4.1%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhUjRKSUczWDRnVUZlTXlyNExKejZWbF9zY2ZhMFNoY1NlTVRreHlSVFc4dFdRS2dob2dqMThqYzB1SXVpdFFHTDVXUXBtNGNPMXBjd0ZORW5wd1NNWUlaVTFUR2d2QXN3ZlE?oc=5",
-   "published_utc": "2026-11-27T01:04:21+00:00",
-   "title_original": "한국은행, 기준금리 3.25%로 인상…내년 성장률 4.1% 파격 상향",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9ff73b86120bd3a6"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Tokyo's 23 wards Consumer price index rose 2.9% in November The growth rate increased from the previous month Over 2% for 3 consecutive months Due to the end of electricity and gas fee subsidies, etc.",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NdXptcFVFY2ZPeC11WkozM2FHZFBNSTlSMEJZbnJ6dEF1RW1VZTZEMVBWS2h1S3FEV1NGcU0zRXA4dUVtTHZULXJSSDUxM0plaEZyUWJ3X29qV1NRdXE1Q0l5UHFNZEhvem01VUFaajhaeGNCMEU5c0Q3STQ3TE0?oc=5",
-   "published_utc": "2026-11-27T00:59:22+00:00",
-   "title_original": "東京23区 11月の消費者物価指数、2.9％上昇 伸び率は前月から拡大 3か月連続2％超 電気代・ガス料金補助終了などが要因",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3ea0cd26d60359b5"
   },
   {
    "source_id": "manual_ia",
