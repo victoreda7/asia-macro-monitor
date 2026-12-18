@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T10:52:44.524979+00:00
+Última coleta: 2026-12-18T11:12:13.937674+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          884
+  🇯🇵 Japão          1089
+  🇨🇳 China          885
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
+  - [japan] Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results
   - [china] Micron shares fall as export restrictions and weak demand in China hurt outlook
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] FAB Expands Global Funding Platform With Inaugural Renminbi Panda Bond
   - [china] Skychem Technology Plans To Acquire 70% Stake In High-Tech Material Firm For 546 Million Yuan
   - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold, and More
-  - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold
-  - [china] China’s tech giants seek to cut memory orders from Samsung, SK Hynix
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T10:52:44+00:00",
+      "published_utc": "2026-12-18T11:12:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
