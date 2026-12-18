@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T00:32:39.846807+00:00
+Última coleta: 2026-12-18T00:42:45.982948+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1013
-  🇨🇳 China          899
+  🇯🇵 Japão          1016
+  🇨🇳 China          898
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  776
+  🇰🇷 Coreia do Sul  774
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Inflation Points to Faster BOJ Rate Hikes — Market Talk
+  - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
+  - [japan] JGBs Fall Ahead of BOJ Meeting Outcome — Market Talk
   - [japan] Interest Rate (December 17 2026)
   - [japan] Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike
-  - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
-  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
-  - [korea] South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise
   - [japan] Japan’s core consumer inflation jumps in November
+  - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
+  - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
+  - [korea] South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise
   - [japan] Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision
   - [japan] JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%
   - [japan] MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
   - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
   - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
-  - [china] How Nvidia CEO Jensen Huang found himself caught up in China's chip and spy scandal
-  - [korea] Samsung Raises Texas Chip Investment to $133 Billion
-  - [china] Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T00:32:40+00:00",
+      "published_utc": "2026-12-18T00:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
