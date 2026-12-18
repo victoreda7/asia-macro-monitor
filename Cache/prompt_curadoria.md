@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T17:22:47.277742+00:00
+Última coleta: 2026-12-18T17:32:45.831691+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
+  🇯🇵 Japão          1089
   🇨🇳 China          893
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  711
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Stocks Move Lower as Micron Flags Softer NAND Demand
   - [japan] Japan's Renesas to buy US chip software developer Aras in $2.25bn deal
   - [china] GM slows push to move supply chains away from China - Reuters
   - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Micron shares fall as export restrictions and weak demand in China hurt outlook
   - [japan] In response to the Bank of Japan's interest rate hike, mega banks raise interest rates on ordinary deposits. M
   - [china] The central bank’s net investment in the open market this week was 390.5 billion yuan and reverse repurchase o
-  - [china] The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this we
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T17:22:47+00:00",
+      "published_utc": "2026-12-18T17:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
