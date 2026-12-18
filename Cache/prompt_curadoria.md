@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T06:22:45.173077+00:00
+Última coleta: 2026-12-18T06:33:03.679424+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1079
-  🇨🇳 China          890
+  🇯🇵 Japão          1081
+  🇨🇳 China          889
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  723
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] Watch BOJ Governor Ueda's press conference (Japanese only)
+  - [japan] Broadcast: Bank of Japan Governor's Conference Interest Rate Raise Decision
+  - [japan] Yen Rises As BoJ Raises Policy Rates
+  - [japan] BOJ Ueda Remarks Unlikely to Give Yen Much Lift — Market Talk
   - [japan] Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high
   - [japan] [Live Schedule] Bank of Japan decides to raise interest rates, Governor Ueda will hold a press conference from
   - [japan] Yen Rises Against Majors
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] (LEAD) BOK workers protest government plan to relocate central bank out of Seoul
   - [japan] BOJ Raises Rates to Highest Level in 31 Years
   - [taiwan] Construction stocks rose as the central bank relaxed credit controls, and Xinbaba in Beijing hit the limit | S
-  - [japan] BOJ on Track to Raise Rates Further Amid Mounting Inflation Concerns — Market Talk
-  - [japan] Bank Of Japan Hikes Rate By 25 Bps As Expected
-  - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
-  - [japan] Japan's Nikkei extends gains, yen remains firm after BOJ rate hike
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T06:22:45+00:00",
+      "published_utc": "2026-12-18T06:33:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
