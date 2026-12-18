@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T14:12:44.848640+00:00
+Última coleta: 2026-12-18T14:22:47.546410+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          891
+  🇯🇵 Japão          1090
+  🇨🇳 China          890
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  714
 
@@ -30,10 +30,13 @@ Total: 3000 manchetes
   - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
+  - [japan] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
+  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
+  - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
   - [japan] Banks continue to raise deposit interest rates
   - [china] Agricultural Bank Of China To Invest 5 Billion Yuan In China Internet Investment Fund
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises interest rate to 1.5% (Kyodo News): Governor: “Forex market trends are an important facto
   - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
   - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
-  - [china] Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source
-  - [japan] [Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” 
-  - [japan] The Bank of Japan's monetary policy was out of control even before Governor Ueda took office #Expert Topic (Ke
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T14:12:45+00:00",
+      "published_utc": "2026-12-18T14:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
