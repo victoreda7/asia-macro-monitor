@@ -7,18 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T05:03:03.194771+00:00
+Última coleta: 2026-12-18T05:12:41.173318+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
-  🇨🇳 China          890
-  🇹🇼 Taiwan         308
+  🇯🇵 Japão          1075
+  🇨🇳 China          888
+  🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen's Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction — Market Talk
+  - [japan] JBIC - JPMorgan, Bank Of America Will Join Japan's State-Owned Lender In Financing A Project To Build Globalfo
+  - [japan] What will happen to mortgage loans if the Bank of Japan raises interest rates?
   - [china] Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China
   - [korea] Finance Ministry calls BOK strike 'excessive' amid relocation dispute
+  - [korea] (LEAD) BOK workers protest government plan to relocate central bank out of Seoul
+  - [taiwan] Construction stocks rose as the central bank relaxed credit controls, and Xinbaba in Beijing hit the limit | S
   - [japan] BOJ on Track to Raise Rates Further Amid Mounting Inflation Concerns — Market Talk
   - [japan] Bank Of Japan Hikes Rate By 25 Bps As Expected
   - [japan] Japan's Nikkei extends gains, yen remains firm after BOJ rate hike
@@ -27,6 +32,7 @@ Total: 3000 manchetes
   - [japan] Asian stocks rise after US tech rally, yen steady as BOJ hikes
   - [japan] Bank of Japan Raises Policy Rate Further to 1.5% from 1.25% to Anchor Inflation Around Its 2% Target, Vows to 
   - [japan] Raising interest rates to fight inflation and worrying about weak consumption, the Bank of Japan faces policy 
+  - [japan] Bank of Japan raises policy interest rate to around 1.5%; financial environment is assessed as ``accommodative
   - [japan] Bank of Japan raises interest rate to 1.5% Your voice
   - [japan] Post a comment on "Bank of Japan's interest rate hike" Everyone's thread
   - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [korea] Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order
   - [japan] Bank of Japan raises policy interest rate from 1.25% to 1.5% (CNET Japan)
   - [japan] Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high
-  - [china] Yuan holds steady, heads for worst week in nearly six months
-  - [japan] Change in the Guideline for Money Market Operations
-  - [taiwan] Taiwan Central Bank Could Hike Rate Once More in March — Market Talk
-  - [japan] BOJ hikes interest rates by 25 bps as expected in third raise this year
-  - [china] China's new measures to promote global yuan use
-  - [japan] Nikkei Stock Average Rises 1.3% to 60535.96; Was up 1.0% Prior to BOJ Decision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T05:03:03+00:00",
+      "published_utc": "2026-12-18T05:12:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
