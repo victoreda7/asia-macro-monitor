@@ -1,14 +1,14 @@
 {
- "generated_at_utc": "2026-12-18T00:42:45.982948+00:00",
- "collected_at_utc": "2026-12-18T00:42:45.982948+00:00",
+ "generated_at_utc": "2026-12-18T00:52:40.438116+00:00",
+ "collected_at_utc": "2026-12-18T00:52:40.438116+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1016,
+  "japan": 1017,
   "china": 898,
-  "taiwan": 312,
+  "taiwan": 311,
   "korea": 774
  },
  "elapsed_s": 27.7,
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T00:38:42+00:00"
+   "newest": "2026-12-18T00:47:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T19:02:15+00:00"
+   "newest": "2026-12-17T23:29:58+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T23:38:24+00:00"
+   "newest": "2026-12-17T11:49:38+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T00:42:08+00:00"
+   "newest": "2026-12-18T00:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Consolidates Ahead of BOJ's Rate Decision — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217010595:0-yen-consolidates-ahead-of-boj-s-rate-decision-market-talk/",
+   "published_utc": "2026-12-18T00:51:00+00:00",
+   "title_original": "Yen Consolidates Ahead of BOJ's Rate Decision — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "813c3ab94cd815e0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japanese bond yields rise, extend weekly gains ahead of BOJ decision",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T00H:0-japanese-bond-yields-rise-extend-weekly-gains-ahead-of-boj-decision/",
+   "published_utc": "2026-12-18T00:45:55+00:00",
+   "title_original": "Japanese bond yields rise, extend weekly gains ahead of BOJ decision",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e8854b8bf7130356"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1853,8 +1888,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -1868,7 +1903,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -7104,8 +7139,8 @@
    "id": "fe6aea123de3006c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party League requests “drastic expansion of growth investment” in next year’s budget bill",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de92067",
    "published_utc": "2026-12-15T10:13:00+00:00",
@@ -7118,7 +7153,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9eb0cda093a7c7ea"
+   "id": "5b674a0937c122b1"
   },
   {
    "source_id": "tradingview_live",
@@ -39463,6 +39498,25 @@
    "id": "62d2ebd1b2cb3ba3"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hM2RIWE5Tc0ZOSnR2bWFWYVRvdHBfeVh0WjlIZ2RvSjBOSlh3RW1FZkIzcDFIVEYteDdzT2V5WXJPNFVwV2lLUXJCb205R25XMlE4SFl1WlQzZw?oc=5",
+   "published_utc": "2026-12-01T08:00:00+00:00",
+   "title_original": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "941b01d94bae2241"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com South Africa",
    "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
@@ -40221,25 +40275,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21b342dfa1f980c4"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hM2RIWE5Tc0ZOSnR2bWFWYVRvdHBfeVh0WjlIZ2RvSjBOSlh3RW1FZkIzcDFIVEYteDdzT2V5WXJPNFVwV2lLUXJCb205R25XMlE4SFl1WlQzZw?oc=5",
-   "published_utc": "2026-12-01T03:00:04+00:00",
-   "title_original": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "941b01d94bae2241"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51964,41 +51999,6 @@
    "live_wire": false,
    "manual": false,
    "id": "432fb13d0d12761f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Policy interest rate to be brought to neutral level as soon as possible, ``react swiftly'' to signs of upward movement in prices - Bank of Japan member Tamura (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSm1lX014UXFCc2ltcGg4bXY4TzhfTllxMDNmMWVHTXJobVZKMkRwUkFSZlQ0a1RqRjlwSWxCcDBRaHVnWmEtczd0OVlqNnF5SGcwaDJZMkRIUTllOWZidEIyeDllN2JyLVlzQkZxWDRRS0JfUHNWOGRyV1UtS3c?oc=5",
-   "published_utc": "2026-11-26T01:59:06+00:00",
-   "title_original": "政策金利は早期に中立水準へ、物価上振れの兆しに「俊敏な反応を」＝田村日銀委員（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e3534b8cb7ce1e4f"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "EnliTech's semiconductor inspection share nears 50% as NT$1 billion plant targets SiPh mass production",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU3BRN24xU1pNdkNUbG1TV2VSRGZ0ajNKZlBYa0hQVG81RDZHcTVxZ3Z5ckZUNnhfa21UengtcUdLQzM2My1Ld0l5SUxjcnlsUGpfeldtMGR4QTVYdEc0RTR6bkdQV29qYjJYYk5ReU0wZ2gyZmN3RjIwd0ZGMWFzMUQ4M093enBraWZFMjV1UzBvQ0Vy?oc=5",
-   "published_utc": "2026-11-26T01:55:19+00:00",
-   "title_original": "EnliTech's semiconductor inspection share nears 50% as NT$1 billion plant targets SiPh mass production",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c0d93adc9043d230"
   },
   {
    "source_id": "manual_ia",

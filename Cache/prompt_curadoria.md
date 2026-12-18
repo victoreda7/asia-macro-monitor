@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T00:42:45.982948+00:00
+Última coleta: 2026-12-18T00:52:40.438116+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1016
+  🇯🇵 Japão          1017
   🇨🇳 China          898
-  🇹🇼 Taiwan         312
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  774
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Consolidates Ahead of BOJ's Rate Decision — Market Talk
+  - [japan] Japanese bond yields rise, extend weekly gains ahead of BOJ decision
   - [japan] Japan Inflation Points to Faster BOJ Rate Hikes — Market Talk
   - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
   - [japan] JGBs Fall Ahead of BOJ Meeting Outcome — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
   - [china] The yuan is chasing borrowers; the yen kept its investors
   - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
-  - [japan] European Central Bank decides to raise interest rate by 0.25% since September this year
-  - [china] US Senate panel threatens to compel Nvidia board to testify on China chip exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T00:42:46+00:00",
+      "published_utc": "2026-12-18T00:52:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
