@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T08:53:03.415860+00:00",
- "collected_at_utc": "2026-12-18T08:53:03.415860+00:00",
+ "generated_at_utc": "2026-12-18T09:03:01.468122+00:00",
+ "collected_at_utc": "2026-12-18T09:03:01.468122+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1086,
-  "china": 885,
-  "taiwan": 307,
+  "japan": 1088,
+  "china": 882,
+  "taiwan": 308,
   "korea": 722
  },
- "elapsed_s": 47.4,
+ "elapsed_s": 44.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T08:42:33+00:00"
+   "newest": "2026-12-18T08:55:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T06:31:50+00:00"
+   "newest": "2026-12-18T08:22:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T07:11:00+00:00"
+   "newest": "2026-12-18T07:40:08+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T07:14:00+00:00"
+   "newest": "2026-12-18T08:41:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T16:30:00+09:00"
+   "newest": "2026-12-18T18:01:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T07:45:00+00:00"
+   "newest": "2026-12-18T08:53:10+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "천지일보",
+   "title_en": "[National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarters”… Strengthening coordination of fiscal, financial, and monetary policies",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GeDlPVTNobzU4MUp4YTFORFVobEtPWnZhWEZIcVdIaEJ0TWNMV3pCNVBpXzZpbzJGWjU3bVFwNnpHN0RFS3JKbmxhN3lmazZ4X0hYV3dmOXYxLW1Nd1JDMGo5Wnl0M0ozTWc?oc=5",
+   "published_utc": "2026-12-18T08:53:10+00:00",
+   "title_original": "[전국포커스] 조상호 세종시장 “한국은행 본점, 세종이 최적지”… 재정·금융·통화정책 공조 강화",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "38c592fd315033e4"
+  },
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
@@ -379,6 +398,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4a5fc3d700d3add6"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Central Bank: U.S. data center construction slows down but will not stop. AI risks affect the stock market through 3 channels | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nQ3E4YXQ0WThQVnZROGlZZlgyRzd3Mnk4Z0xHdXRWWTBjVnBrUk82NlJGZzI2c2R6UlZQV3pWSmlfLWhxMVViZHFEdWN3a1dScjlSNkRybzZLOXBNREE?oc=5",
+   "published_utc": "2026-12-18T08:41:00+00:00",
+   "title_original": "央行：美資料中心建置趨緩但不致停擺AI風險3管道牽動股市| 產經",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "44c52f8e47a3d8ad"
   },
   {
    "source_id": "tradingview_live",
@@ -449,6 +485,24 @@
    "live_wire": false,
    "manual": false,
    "id": "194914848fae9d6c"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "USD/JPY: Hawkish BoJ Hike Gives Yen a Chance",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajV4UnhQTjk0ZGk5VnhwZllGdmYwaDFRVnpLbC0wbnUtOW1lYVcyT3U0MzJYNl9ENkRGMTZoWUFFUVQtUXBSMGItc3N2QTZ5Y2M3U28tZWM5S0pjZ0V4QllRZXdHVjUxMS1HT3djU2otT1BxNFMtQjAxVE55WEVkeUZDcTVOdXNPLWlDNmliQQ?oc=5",
+   "published_utc": "2026-12-18T08:22:00+00:00",
+   "title_original": "USD/JPY: Hawkish BoJ Hike Gives Yen a Chance",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5bfcc8877d19de1"
   },
   {
    "source_id": "tradingview_live",
@@ -588,6 +642,41 @@
    "live_wire": false,
    "manual": false,
    "id": "0f58570a9fd8ea2a"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Bank of Japan raises key rate to 1.5% in 3rd hike of year, 1st such move in 37 years",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aNkJCMlBReHhKd2pySVpGREJqNGVlYkNiSzRZVjAwLXhyOWs4RkhrOVhrWFdJUjVTUTRnblYxWkI1VXktUlhhbUJmQTBNa0ptTUlHNDc4VlB4UQ?oc=5",
+   "published_utc": "2026-12-18T07:40:08+00:00",
+   "title_original": "Bank of Japan raises key rate to 1.5% in 3rd hike of year, 1st such move in 37 years",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "dc6a28d3fbdc2e3e"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Interest rate hike is at an “appropriate pace”: Bank of Japan Governor Ueda (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BeUVIMnZLY1BhQ0NBNlNJeVZkQmlFY1V0ck1leEhUS3U3djJBcHVFMllwcW4wbE5GUEpBbWhYQko5UUduMGVhR3BhbVZEYkt5US1TcV9henAwUFBHdmpfdEc3R1ZwUlZDYV83OEtaUHU5S1JRWDhrb1BheUtBaUE?oc=5",
+   "published_utc": "2026-12-18T07:32:03+00:00",
+   "title_original": "利上げは「適切なペース」 植田日銀総裁（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1612ea65f7672747"
   },
   {
    "source_id": "tradingview_live",
@@ -2558,23 +2647,6 @@
    "id": "b55bfa78efc6073e"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises policy interest rate to around 1.5% (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rcnRmcjlOTGxobjg2V3ZVbHFzVkFkbmRRck9OQnAza2hyNWpQTmlBS2U2aWNkU19SM3ZwTWs0MVhRdWE0Y0ppaWFiOFIxLWpxd0k3VlR2dnUzT3BhR2hPQVU5YUhhZW1hTDU5aTlWREEtMVI4eVZtNTFMdGpidUE?oc=5",
-   "published_utc": "2026-12-18T02:53:32+00:00",
-   "title_original": "日銀、政策金利を1.5％程度に引き上げ（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "80ac16ce028a36c6"
-  },
-  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
@@ -4154,7 +4226,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHVJLTRCNmFFR2puRWU0UFZMbWY0VEVyWjEyV2MxMEVyaVRqNl9yTUtncjhSb055ZV9xeGh4bnBjSV93dkcwR214bFFlZV9oUzZCOEM5YnpCb2ZCNmM0ZUFGSlI2YVUwQmlVN0stZXpEX0tOQ3N5QV9fTTktYm1QV2Qzai1VbXpNMDFrMWh6SlQ1ZXphcmo0NDRoUkl0c1l5TEFwN0J5SWtYQWU3UzVvRElKN1hGQQ?oc=5",
    "published_utc": "2026-12-17T11:45:16+00:00",
@@ -23681,6 +23753,23 @@
    "id": "c80afab28815a0d9"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "33162be8edcc7d59"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(2nd LD) Korean economy grows faster than expected in Q3 on strong exports, investment: BOK",
@@ -25808,23 +25897,6 @@
    "live_wire": false,
    "manual": false,
    "id": "337292be9be3a3b7"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02azRNQVBydjFfWmhIajJNdTlNaTJ2N2NHT3ZUR0lSVnM3UTdfR0xvWTFIbEM4WGtoaHFaVzJTUlRpY2o4aDF0dGd4anNZQjM5SGdNNVFkV0dNZWR5QkE5Zm1ZVGlYRUxDNjZiNW9BeHM?oc=5",
-   "published_utc": "2026-12-08T12:45:00+00:00",
-   "title_original": "Even S.Korea’s elite graduates struggle to find jobs as youth employment crisis deteriorates",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "33162be8edcc7d59"
   },
   {
    "source_id": "ft",
@@ -51923,74 +51995,6 @@
    "live_wire": false,
    "manual": false,
    "id": "54750114c2c3895c"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Nissan poised to import cars from China to Japan for first time",
-   "url": "https://asia.nikkei.com/business/automobiles/nissan-poised-to-import-cars-from-china-to-japan-for-first-time",
-   "published_utc": "2026-11-26T18:42:39.872202+00:00",
-   "title_original": "Nissan poised to import cars from China to Japan for first time",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ebdafef4dc41b8b"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Monthly report on industrial production above designated size",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZU3dwdjlWYXFuV1pHdFBEOVlDSWFNNGZLZnY5VFU4UjNObXhPUkp4MF9YUEpWbmtKV0M1VVAzd2pHbElHR3ZZd09WMEw2Ym5OSFY4THNleUFfR2phR2RYQzRGUWpTVnVsWGhqb1BkQQ?oc=5",
-   "published_utc": "2026-11-26T18:38:58+00:00",
-   "title_original": "规模以上工业生产月度报告",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "97d6c6fd1608e22d"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China Rejects U.S. Proposal for Additional 20% Tariff",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGdaRXBTOFB0S2FoZ0VVRkM0RzJyTjY1bnR1US1fZGF3ZE1lMnVBMmdhU0s2eXE3dGt5U3U3QkNxank2ZmJyNHdYSGFuQ01hNUs1bWpiMkpZU0YzUmtXT2xFNlhuVTNMbjFVY09Hb0k2VFpqTXNhM2puYlRYYmhkREQ2NDdIVFlXRUhUd2lqYTJqWWxSNGFmNHlHS1dtZTNRbXZ2VWVEU0Q?oc=5",
-   "published_utc": "2026-11-26T17:23:00+00:00",
-   "title_original": "China Rejects U.S. Proposal for Additional 20% Tariff",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "224839201356ef59"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Nvidia, Kioxia team on AI server memory as alternative to South Korean chips",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-kioxia-team-on-ai-server-memory-as-alternative-to-south-korean-chips",
-   "published_utc": "2026-11-26T17:22:42.998365+00:00",
-   "title_original": "Nvidia, Kioxia team on AI server memory as alternative to South Korean chips",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9171564eb8298be8"
   },
   {
    "source_id": "manual_ia",

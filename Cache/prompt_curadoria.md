@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T08:53:03.415860+00:00
+Última coleta: 2026-12-18T09:03:01.468122+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1086
-  🇨🇳 China          885
-  🇹🇼 Taiwan         307
+  🇯🇵 Japão          1088
+  🇨🇳 China          882
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [korea] [National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarter
   - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027
+  - [taiwan] Central Bank: U.S. data center construction slows down but will not stop. AI risks affect the stock market thr
   - [china] Skychem Technology Plans To Acquire 70% Stake In High-Tech Material Firm For 546 Million Yuan
   - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold, and More
   - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold
   - [china] China’s tech giants seek to cut memory orders from Samsung, SK Hynix
+  - [japan] USD/JPY: Hawkish BoJ Hike Gives Yen a Chance
   - [japan] Japan yields retreat from highs, yen pares gains on BOJ's measured tone
   - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
   - [japan] [Breaking news] Bank of Japan Governor Ueda holds a press conference, the reason for the interest rate hike, a
@@ -31,6 +34,8 @@ Total: 3000 manchetes
   - [japan] Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo
   - [korea] The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?
   - [japan] Bank of Japan Governor Ueda’s comments at news conference
+  - [japan] Bank of Japan raises key rate to 1.5% in 3rd hike of year, 1st such move in 37 years
+  - [japan] Interest rate hike is at an “appropriate pace”: Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
   - [japan] USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%
   - [japan] Japanese stocks held on to gains and ended higher as the Bank of Japan raised interest rates as expected | Sec
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan governor (Kyodo News)
   - [japan] Bank of Japan Governor says ``accommodative financial environment'' even after interest rate hike (Kyodo News)
   - [korea] Why is Samsung Electronics stock sliding today?
-  - [japan] BREAKING NEWS: Japan's economy likely to continue moderate recovery: BOJ chief Ueda
-  - [japan] Tax cut: Will eating out be cut back for the third time?
-  - [japan] [Tokyo Foreign Exchange] Dollar, high 160 yen level = adjustment selling before Bank of Japan governor's confe
-  - [japan] Investors react to BOJ’s decision to raise rates
-  - [japan] Watch BOJ Governor Ueda's press conference (Japanese only)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T08:53:03+00:00",
+      "published_utc": "2026-12-18T09:03:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
