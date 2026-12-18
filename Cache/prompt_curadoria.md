@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T18:12:48.414936+00:00
+Última coleta: 2026-12-18T18:23:00.292841+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          892
+  🇨🇳 China          891
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
@@ -34,7 +34,6 @@ Total: 3000 manchetes
   - [china] Volvo Car AB To Divest Manufacturing Plant In Chengdu, China
   - [china] Chinese premier chairs State Council executive meeting
   - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
-  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
   - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
   - [japan] Minister of Land, Infrastructure, Transport and Tourism to strengthen housing loan reduction measures
   - [japan] UBS Expects BOJ to Raise Rates Again in Apr Next Year
@@ -42,6 +41,7 @@ Total: 3000 manchetes
   - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
+  - [japan] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [japan] Yen pares gains, dollar stable after fresh BOJ rate hike By Investing.com
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T18:12:48+00:00",
+      "published_utc": "2026-12-18T18:23:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
