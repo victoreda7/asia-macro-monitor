@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T14:43:01.924648+00:00
+Última coleta: 2026-12-18T14:52:46.125227+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -34,7 +34,6 @@ Total: 3000 manchetes
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
-  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
   - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
@@ -48,6 +47,7 @@ Total: 3000 manchetes
   - [japan] In response to the Bank of Japan's interest rate hike, mega banks raise interest rates on ordinary deposits. M
   - [china] The central bank’s net investment in the open market this week was 390.5 billion yuan and reverse repurchase o
   - [china] The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this we
+  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
   - [korea] Why is SK hynix stock sliding today?
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T14:43:02+00:00",
+      "published_utc": "2026-12-18T14:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
