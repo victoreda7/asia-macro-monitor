@@ -7,18 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T20:43:05.298982+00:00
+Última coleta: 2026-12-18T20:52:44.893680+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          891
+  🇯🇵 Japão          1093
+  🇨🇳 China          890
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
   - [japan] Yen lower after BOJ delivers expected hike, dollar on best run since 2023
-  - [japan] 利上げで続く銀行の｢我が世の春｣､3メガの純利益は合算6兆円超へ､資金需要も歴史的な高水準 | ビジネス | 東洋経済オンライン
+  - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
   - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
   - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
   - [japan] Japan developer lures price-shy condo buyers with robot vacuums, smart blinds
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T20:43:05+00:00",
+      "published_utc": "2026-12-18T20:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
