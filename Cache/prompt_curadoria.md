@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T11:12:13.937674+00:00
+Última coleta: 2026-12-18T11:13:14.921924+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
-  🇨🇳 China          885
+  🇯🇵 Japão          1088
+  🇨🇳 China          887
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
   - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
+  - [china] Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains
   - [japan] Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results
   - [china] Micron shares fall as export restrictions and weak demand in China hurt outlook
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
+  - [china] 央行本周公开市场净投放3905亿元 逆回购操作14630亿元
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
   - [korea] Why is SK hynix stock sliding today?
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
@@ -33,6 +35,7 @@ Total: 3000 manchetes
   - [china] NVIDIA stock rating reiterated by Raymond James amid China chip probe
   - [japan] Bank of Japan raises rates amid inflation pressure and yen weakness
   - [japan] Bank of Japan decides to raise policy interest rate to 1.5%, highest level in 31 years ``We also need to pay a
+  - [japan] Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023
   - [taiwan] Foxconn Group collaborates with investigation into alleged theft of Nvidia chips
   - [japan] Yen market price rises due to concerns about foreign exchange intervention
   - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027
   - [taiwan] Central Bank: U.S. data center construction slows down but will not stop. AI risks affect the stock market thr
-  - [china] FAB Expands Global Funding Platform With Inaugural Renminbi Panda Bond
-  - [china] Skychem Technology Plans To Acquire 70% Stake In High-Tech Material Firm For 546 Million Yuan
-  - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold, and More
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T11:12:14+00:00",
+      "published_utc": "2026-12-18T11:13:15+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
