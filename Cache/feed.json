@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-18T09:12:46.667708+00:00",
- "collected_at_utc": "2026-12-18T09:12:46.667708+00:00",
+ "generated_at_utc": "2026-12-18T09:22:46.522609+00:00",
+ "collected_at_utc": "2026-12-18T09:22:46.522609+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 882,
+  "japan": 1092,
+  "china": 879,
   "taiwan": 307,
-  "korea": 720
+  "korea": 722
  },
  "elapsed_s": 29.0,
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:47:51+00:00"
+   "newest": "2026-12-18T09:18:19+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T08:57:02+00:00"
+   "newest": "2026-12-18T09:19:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T08:30:20+00:00"
+   "newest": "2026-12-18T09:12:28+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:26:00+00:00"
+   "newest": "2026-12-18T09:15:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T17:39:00+09:00"
+   "newest": "2026-12-18T18:19:22+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T09:12:00+00:00"
+   "newest": "2026-12-18T09:21:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:41:00+00:00"
+   "newest": "2026-12-18T08:59:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,11 +339,45 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:53:10+00:00"
+   "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Yen market price rises due to concerns about foreign exchange intervention",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93912",
+   "published_utc": "2026-12-18T09:19:22+00:00",
+   "title_original": "円相場 値上がり 為替介入への警戒感から",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "963c2d7f00c9a2fc"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DanhveXk5RUNSbDItS0hJQXpuY010WjZiRFhnTEJodjFSTjk2ejVPbHdIZmUxVjktOEQ1dGY1ekVKY0pfaHhXVU55RnZwTVlNMTFHdGJZcXpyVUJTS2ktNzIzQkxhMTM5NUp2T3dZVFk4U1U5eFRDdDZGRGdOVGM?oc=5",
+   "published_utc": "2026-12-18T09:15:00+00:00",
+   "title_original": "Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push",
+   "region": "korea",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "dff87edd5a83d241"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -361,24 +395,6 @@
    "live_wire": true,
    "manual": false,
    "id": "debc152d6ae97ae1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0GI:0-stocks-mixed-as-ai-concerns-persist-ecb-boj-lift-euro-yen/",
-   "published_utc": "2026-12-18T09:10:25+00:00",
-   "title_original": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8f06c71f6dcc9b11"
   },
   {
    "source_id": "tradingview_live",
@@ -435,6 +451,23 @@
    "id": "6129d34fbf574ff4"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
+   "url": "https://www.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-5094483",
+   "published_utc": "2026-12-18T09:04:23+00:00",
+   "title_original": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6f32e7bb8f9e2959"
+  },
+  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Bank of Japan raises rates to 31-year high",
@@ -451,6 +484,40 @@
    "live_wire": false,
    "manual": false,
    "id": "b7870a9bdde23b75"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "디트NEWS24",
+   "title_en": "Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the administrative capital.”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBueU51NWVTN1l3OWVSaF9xMDFGOGlId3hCSVk4VWZPQ0dLc2tpUWIyT1ZJdjRHZWZZMG5RUjRuOUY3eERweGdnUlgtNUZERWk5cnFTTFhWRkZ0czVRN1dKanVxanpCdWRZdGRn?oc=5",
+   "published_utc": "2026-12-18T08:59:37+00:00",
+   "title_original": "조상호 세종시장 “한국은행 본질적 정책 기능, 행정수도에 있어야”",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cf466271992e606a"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "South Korea’s Vice Prime Minister hopes to export self-developed AI products and says he is negotiating with some countries | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ra1hKeHhHSWtzTW1zWjdtNE9qWmZsZnVHWjgwRDY1WDFETFR3QU54b3pBRFIzREJBQWxxcjV2RHotZk42N25lTy1zeXlUblNUT3lud1hqa2xod0NLWWJZ?oc=5",
+   "published_utc": "2026-12-18T08:59:00+00:00",
+   "title_original": "韓國副總理盼出口自研AI產品稱正與部分國家洽談| 國際",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e703b32a73a7ccc2"
   },
   {
    "source_id": "gn_kr_bok",
@@ -2789,6 +2856,24 @@
    "id": "9ff6daa0d85dfc03"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Asian shares rise after US technology sector rises; weak yen before BOJ",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T010:0/",
+   "published_utc": "2026-12-18T01:45:45+00:00",
+   "title_original": "Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "c20d7aa692851709"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
@@ -4488,8 +4573,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -4503,7 +4588,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51909,95 +51994,6 @@
    "live_wire": false,
    "manual": false,
    "id": "be45ce801921d2b2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国经营网",
-   "title_en": "800 billion MLF + 500 billion reverse repurchase central bank's \"combination punch\" accurately protects liquidity - China Business Network",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zd1ZiS1FGcFhlak9fbng3WjAySVozNm91NUc4SVNwRzQxbm9vcjMzMXRLNjByWFVBMnBXb0oyelhvWkt4UUxPY2Z0UWlaX0dpck5aY2NweXZSdVdaRDVXSEVB?oc=5",
-   "published_utc": "2026-11-26T20:38:00+00:00",
-   "title_original": "8000亿MLF+5000亿逆回购央行“组合拳”精准呵护流动性-中国经营网",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f69acd05d1c048e"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Trump-Xi summits unlikely to solve China's rare-earth licensing maze",
-   "url": "https://asia.nikkei.com/opinion/trump-xi-summits-unlikely-to-solve-china-s-rare-earth-licensing-maze",
-   "published_utc": "2026-11-26T20:16:47.316860+00:00",
-   "title_original": "Trump-Xi summits unlikely to solve China's rare-earth licensing maze",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "69ab3ae4cd9ad6ad"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Condominium prices continue to decline...still clear evidence that the \"real estate bubble\" is not over | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965843?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-26T20:15:00+00:00",
-   "title_original": "マンション価格の下落が止まらない…それでも｢不動産バブル｣は終わっていないと言える明確な根拠 | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea1215983ebeed15"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "매일경제",
-   "title_en": "Exchange rates, prices, and lastly, stock prices... Priorities that the Bank of Korea Governor considers in monetary policy",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zZkRDZExLM1ZuZHNvYXJCdmwzdXI5eVFsUlk2b2Y5UEx2YkExR0NENjA4S0NHbUZGZXBQX0hTa2hLZG1VTWFyZERzYkZFVzE3LTdVcg?oc=5",
-   "published_utc": "2026-11-26T20:00:00+00:00",
-   "title_original": "환율, 물가, 마지막은 주가 … 한은 총재가 통화정책에 고려하는 우선 순위",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "39ecf44f928d61ed"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Monthly report on commodity housing sales price index",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSDV2c0xNdWpUcXNvUnR0YVM0UU84SjlmTTFPVEZRZEZrUkZoZWJQZjEwWS1pNmhMZDhjSV80Z3J2bWlNZGxRV0p0SHZsS1RGWklJSDdOVWVWcnNkZmI2TFpucmtxd1IyQjNJMnFPUQ?oc=5",
-   "published_utc": "2026-11-26T19:15:52+00:00",
-   "title_original": "商品住宅销售价格指数月度报告",
-   "region": "china",
-   "topics": [
-    "inflation",
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea074c9a3610cbf2"
   },
   {
    "source_id": "manual_ia",

@@ -7,22 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T09:12:46.667708+00:00
+Última coleta: 2026-12-18T09:22:46.522609+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          882
+  🇯🇵 Japão          1092
+  🇨🇳 China          879
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  720
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen market price rises due to concerns about foreign exchange intervention
+  - [korea] Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push
   - [japan] Stocks mixed as AI concerns persist; ECB and BoJ boost euro and yen
-  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
   - [japan] BOJ's Hike Seen to Have Limited Impact on Yen, Japanese Equities — Market Talk
   - [japan] Yen Could Gain in 2027 Even if BOJ Slows Rate Hikes — Market Talk
   - [japan] BOJ Governor Ueda: Rate hikes to continue
+  - [japan] Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets
   - [japan] Bank of Japan raises rates to 31-year high
+  - [korea] Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the admini
+  - [korea] South Korea’s Vice Prime Minister hopes to export self-developed AI products and says he is negotiating with s
   - [korea] [National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarter
   - [japan] BOJ Hikes Rate to Highest Since 1995, Signals More Coming
   - [japan] Expert: BOJ likely to keep raising rates into next year
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] BREAKING NEWS: Financial conditions remain accommodative after latest hike: BOJ Ueda
   - [japan] BREAKING NEWS: BOJ chief says signs may be emerging of cumulative rate hikes
   - [japan] BOJ Raises Rates to Highest Level in 31 Years
-  - [japan] Bank of Japan governor says he will “carefully watch” the impact of interest rate hikes (Kyodo News)
-  - [japan] Asian stocks rise but AI worries linger, yen firms after BOJ hike
-  - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
-  - [japan] Bank of Japan governor says interest rate hike is at an “appropriate pace” (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T09:12:47+00:00",
+      "published_utc": "2026-12-18T09:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
