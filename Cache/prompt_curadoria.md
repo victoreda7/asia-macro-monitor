@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T15:42:58.014354+00:00
+Última coleta: 2026-12-18T15:53:07.278603+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          891
+  🇨🇳 China          892
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [china] China’s EV, Battery and Solar Exports Rise 63.4% in November
   - [china] LVGEM (China) Real Estate Investment Says Property Sold For HK$2.7 Billion Under Agreement Dated November 13, 
   - [japan] COMMENT: Fed to lead global swing to rate cuts in 2027 as Japan keeps tightening - Capital Economics
   - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
   - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
-  - [japan] Bank of Japan raises interest rate to 1.5% (Kyodo News): Governor: “Forex market trends are an important facto
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T15:42:58+00:00",
+      "published_utc": "2026-12-18T15:53:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
