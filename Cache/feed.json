@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T11:13:14.921924+00:00",
- "collected_at_utc": "2026-12-18T11:13:14.921924+00:00",
+ "generated_at_utc": "2026-12-18T11:22:44.698649+00:00",
+ "collected_at_utc": "2026-12-18T11:22:44.698649+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1088,
-  "china": 887,
+  "japan": 1086,
+  "china": 889,
   "taiwan": 307,
   "korea": 718
  },
- "elapsed_s": 28.4,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 206,
+   "count": 207,
    "error": "",
    "newest": "2026-12-18T10:27:09+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T11:08:50+00:00"
+   "newest": "2026-12-18T11:21:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T10:48:38+00:00"
+   "newest": "2026-12-18T11:14:33+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T19:52:19+09:00"
+   "newest": "2026-12-18T19:52:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:43:46+00:00"
+   "newest": "2026-12-18T10:43:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T11:08:54+00:00"
+   "newest": "2026-12-18T11:21:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-18T07:43:16+00:00"
+   "newest": "2026-12-18T11:16:52+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:45:41+00:00"
+   "newest": "2026-12-18T10:49:01+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,74 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "India tightens curbs on Chinese solar cells in clean energy projects from January 1",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T0SX:0-india-tightens-curbs-on-chinese-solar-cells-in-clean-energy-projects-from-january-1/",
+   "published_utc": "2026-12-18T11:17:54+00:00",
+   "title_original": "India tightens curbs on Chinese solar cells in clean energy projects from January 1",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b19bc2765c28da44"
+  },
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Banks continue to raise deposit interest rates",
+   "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
+   "published_utc": "2026-12-18T11:16:52+00:00",
+   "title_original": "銀行で預金金利の引き上げ相次ぐ",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "081b2c94913197b6"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
+   "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
+   "published_utc": "2026-12-18T11:12:59+00:00",
+   "title_original": "Micron shares slide as export curbs, weak China demand cloud outlook",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b29a24316c5ef8df"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
+   "url": "https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
+   "published_utc": "2026-12-18T11:08:17+00:00",
+   "title_original": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e86c5483fb2bd37"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -414,38 +482,40 @@
    "id": "0d942a9e9752f0f6"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Micron shares slide as export curbs, weak China demand cloud outlook",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0HK:0-micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook/",
-   "published_utc": "2026-12-18T10:51:26+00:00",
-   "title_original": "Micron shares slide as export curbs, weak China demand cloud outlook",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "630e11d3984e25ed"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "观点网",
-   "title_en": "央行本周公开市场净投放3905亿元 逆回购操作14630亿元",
+   "title_en": "The central bank’s net investment in the open market this week was 390.5 billion yuan and reverse repurchase operations were 1.463 billion yuan.",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVTEdweFlpaVBvV2xCeVpXbk1mVnd2cWdZdWhPYUEzSlMxQ241WXRlaEdGbmQ4RXJNNEdFR1VIRGRQQ1FXV0xZWk1ZdTVvSzFVTktOMHd5WVkzSHRDNnh0cThn?oc=5",
    "published_utc": "2026-12-18T10:43:46+00:00",
    "title_original": "央行本周公开市场净投放3905亿元 逆回购操作14630亿元",
    "region": "china",
    "topics": [
-    "monetary"
+    "monetary",
+    "fx"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "ddddfb970e0a8223"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this week and 1.463 billion yuan_Company News_Finance",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NSTB6SzBkemVsamI5NjZUVjNTRHJlMEtESTkwU1JlTDY2YlJEQ0xUcHcyS214Z2EzSlRLVmQ1RW1ZZEtOM0tCMTB2NWZhblAwd0cyUGplX2RBZFNvRzNrNg?oc=5",
+   "published_utc": "2026-12-18T10:43:00+00:00",
+   "title_original": "央行本周公开市场净投放3905亿元逆回购操作14630亿元_公司新闻_财经",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d39edec3b8211e0"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3794,23 +3864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "608d99fbd8972320"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
-   "url": "https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
-   "published_utc": "2026-12-17T23:24:56+00:00",
-   "title_original": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3e86c5483fb2bd37"
   },
   {
    "source_id": "tradingview_live",
@@ -51961,57 +52014,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2fd5028cecb9e4f7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "MNI JAPAN NOV TOKYO CORE CPI +2.9% Y/Y; OCT +2.6%",
-   "url": "https://www.tradingview.com/news/dpa_afx:414a013bb3713:0-mni-japan-nov-tokyo-core-cpi-2-9-y-y-oct-2-6/",
-   "published_utc": "2026-11-26T23:48:07+00:00",
-   "title_original": "MNI JAPAN NOV TOKYO CORE CPI +2.9% Y/Y; OCT +2.6%",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e472080a1a12483d"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Tokyo prices rose 2.9% in November (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWt2a29HWVNtUnZuZTRJdHl3RDlvUklPTldoTkFDYzNhM05qdWhMQjhfSWFlZFF5YkFYZ3p2amdWZHR1VVFGdjRuY3RXUTRkTTd5UV9Wcnk2bENjeWdRUkFEM3B3YVBQVTNXOFhDT3dxN3UwdkRJOTBfVmlwV29VUlFnMWFxX0pWWGZoQm1n?oc=5",
-   "published_utc": "2026-11-26T23:44:17+00:00",
-   "title_original": "11月の東京物価2.9％上昇（共同通信）",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0aaa25ee0dc35d6"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Tokyo CPI firms in Nov, core inflation slightly misses expectations",
-   "url": "https://www.investing.com/news/economic-indicators/tokyo-cpi-firms-in-nov-core-inflation-slightly-misses-expectations-5052758",
-   "published_utc": "2026-11-26T23:44:16+00:00",
-   "title_original": "Tokyo CPI firms in Nov, core inflation slightly misses expectations",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b75a8ec33ebb7ba6"
   },
   {
    "source_id": "manual_ia",

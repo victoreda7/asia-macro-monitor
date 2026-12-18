@@ -7,22 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T11:13:14.921924+00:00
+Última coleta: 2026-12-18T11:22:44.698649+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
-  🇨🇳 China          887
+  🇯🇵 Japão          1086
+  🇨🇳 China          889
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
+  - [japan] Banks continue to raise deposit interest rates
+  - [china] Micron shares slide as export curbs, weak China demand cloud outlook
+  - [china] Behind China’s renewed push to turn geopolitical turmoil into yuan gains
   - [china] The 10-Point: China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports — WSJ Newsletter
   - [china] Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains
   - [japan] Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results
   - [china] Micron shares fall as export restrictions and weak demand in China hurt outlook
-  - [china] Micron shares slide as export curbs, weak China demand cloud outlook
-  - [china] 央行本周公开市场净投放3905亿元 逆回购操作14630亿元
+  - [china] The central bank’s net investment in the open market this week was 390.5 billion yuan and reverse repurchase o
+  - [china] The central bank invested a net 390.5 billion yuan in reverse repurchase operations in the open market this we
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
   - [korea] Why is SK hynix stock sliding today?
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea’s Vice Prime Minister hopes to export self-developed AI products and says he is negotiating with s
   - [japan] Bank of Japan raises rates to 31-year high, signals more hikes
   - [korea] [National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarter
-  - [japan] BOJ Hikes Rate to Highest Since 1995, Signals More Coming
-  - [japan] Expert: BOJ likely to keep raising rates into next year
-  - [japan] BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027
-  - [taiwan] Central Bank: U.S. data center construction slows down but will not stop. AI risks affect the stock market thr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T11:13:15+00:00",
+      "published_utc": "2026-12-18T11:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
