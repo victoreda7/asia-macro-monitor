@@ -7,17 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T11:53:06.601405+00:00
+Última coleta: 2026-12-18T12:03:02.437545+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
-  🇨🇳 China          891
+  🇯🇵 Japão          1083
+  🇨🇳 China          892
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
-  - [japan] 日銀・植田総裁 引き続き利上げする考え示す 就任後に利上げ7回 「適切なペース」（テレビ朝日系（ANN））
+  - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
   - [japan] Banks continue to raise deposit interest rates
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises interest rate to 1.5% (Kyodo News): Governor: “Forex market trends are an important facto
   - [japan] [Details of press conference] Governor Ueda “Sustainably achieve the 2% price stability target”
   - [china] Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source
+  - [china] Exclusive | Beijing seeking exclusions from EU rules targeting foreign subsidies: source
   - [japan] [Yen depreciation will not end] Daisuke Karakama forecasts the dollar-yen exchange rate in 2027 / A “trigger” 
   - [japan] The Bank of Japan's monetary policy was out of control even before Governor Ueda took office #Expert Topic (Ke
   - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high By Investing.com
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Governor Ueda: Rate hikes to continue
   - [japan] Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets
   - [japan] Bank of Japan raises rates to 31-year high
-  - [korea] Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the admini
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T11:53:07+00:00",
+      "published_utc": "2026-12-18T12:03:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
