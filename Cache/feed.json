@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T06:52:51.545720+00:00",
- "collected_at_utc": "2026-12-18T06:52:51.545720+00:00",
+ "generated_at_utc": "2026-12-18T07:03:06.075698+00:00",
+ "collected_at_utc": "2026-12-18T07:03:06.075698+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1081,
-  "china": 887,
+  "japan": 1082,
+  "china": 886,
   "taiwan": 308,
   "korea": 724
  },
- "elapsed_s": 28.0,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,7 +49,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 208,
+   "count": 210,
    "error": "",
    "newest": "2026-12-18T06:30:55+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T06:31:14+00:00"
+   "newest": "2026-12-18T06:56:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T06:30:36+00:00"
+   "newest": "2026-12-18T06:54:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T04:06:25+00:00"
+   "newest": "2026-12-18T06:49:03+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T15:50:22+09:00"
+   "newest": "2026-12-18T16:00:44+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T05:29:28+00:00"
+   "newest": "2026-12-18T06:48:29+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T06:52:00+00:00"
+   "newest": "2026-12-18T07:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T06:28:33+00:00"
+   "newest": "2026-12-18T06:38:27+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T15:00:00+09:00"
+   "newest": "2026-12-18T16:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,60 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T04S:0-yen-firms-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023/",
+   "published_utc": "2026-12-18T06:56:27+00:00",
+   "title_original": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "460b0028961cc383"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
+   "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+   "published_utc": "2026-12-18T06:54:21+00:00",
+   "title_original": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "71b2649d4618f4e2"
+  },
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+   "published_utc": "2026-12-18T06:49:03+00:00",
+   "title_original": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c864724c12967ff0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -395,6 +449,59 @@
    "live_wire": false,
    "manual": false,
    "id": "6919708bf27686dc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "「引き続き政策金利引き上げ」と日銀総裁（共同通信）",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG4xZmx6bnhwamZ1QVE1amE0d3JRN3oyM21fTGNFWVZNMnlHal9hX1MxWHg1b2szMlVwd1Npd1J0NFAwQVp2MjNPNU9jMC12SVAyTktuQ3IxQlFqRmRtUjhvVjZjVHJNNzB6bTJKZ2ZSU19NU0Y4WE81cU9kVUxXRWY3ZUdmM1prYThZTkd3?oc=5",
+   "published_utc": "2026-12-18T06:38:27+00:00",
+   "title_original": "「引き続き政策金利引き上げ」と日銀総裁（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cdad97c6235ca436"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "利上げ後も「緩和的な金融環境」と日銀総裁（共同通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TclE5YmpGVW1qTlYwLWpTVlpvZXBzdHMyMlVnV2RPbTRSRlUtSjVFMVJFZGF6b1RUSDJVamlySE1iOEc2QjJWc3lMeXFwcW5wbEh6WFlIZlJ1eTRvbWh3SmJRVjVxNHhOc2Z2bk13SS1zMGJ5dnBDMGE3U3Y2aVU?oc=5",
+   "published_utc": "2026-12-18T06:37:54+00:00",
+   "title_original": "利上げ後も「緩和的な金融環境」と日銀総裁（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9e7b3a15453c4b7e"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Why is Samsung Electronics stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
+   "published_utc": "2026-12-18T06:37:38+00:00",
+   "title_original": "Why is Samsung Electronics stock sliding today?",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8388b9a5b9573b1d"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -1263,8 +1370,8 @@
    "id": "90e49c530d242d60"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Tokyo and local areas",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
    "published_utc": "2026-12-18T04:43:35+00:00",
@@ -1278,25 +1385,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "b10126e040c310ab"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
-   "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-   "published_utc": "2026-12-18T04:42:22+00:00",
-   "title_original": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0a65c2fe29c0f4f"
+   "id": "3fc3fd99dda7aea8"
   },
   {
    "source_id": "tradingview_live",
@@ -1442,24 +1531,6 @@
    "id": "7b57a496fa5b1dac"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan's Wage-Consumption Cycle Warrants Caution Against Aggressive BOJ Tightening — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261217011072:0-japan-s-wage-consumption-cycle-warrants-caution-against-aggressive-boj-tightening-market-talk/",
-   "published_utc": "2026-12-18T04:27:00+00:00",
-   "title_original": "Japan's Wage-Consumption Cycle Warrants Caution Against Aggressive BOJ Tightening — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "29d9ad997648472f"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "The impact of the Bank of Japan's interest rate hike and the outlook for monetary policy in 2027 (current events commentary by NRI researchers)",
@@ -1530,24 +1601,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d574518c7683c178"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
-   "published_utc": "2026-12-18T04:06:25+00:00",
-   "title_original": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2aee1f8753cf7935"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -2307,41 +2360,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ccf6dc4d96c91e4b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Governor Ueda entering the Bank of Japan head office (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtQWVMVElLODJJNFZCQktjT3Fvck5oMHdseTV1ZnVvSXFFZ216ajVicDg4NDVYNVg1UC1ObVhvTWlVM2lra2swTjlva1ZnOU01ejdfZ2M4cHo5VWpmWnY2eS1xN3ZTeXA5MGtacGZwZXNtWXg2dnFWTGlkMk1JQ1U?oc=5",
-   "published_utc": "2026-12-18T02:38:05+00:00",
-   "title_original": "日銀本店に入る植田総裁（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2df706376f138c53"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Resend - Dollar weakens to low 161 yen in the morning, waiting for Bank of Japan meeting; real demand selling expected (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBScFA5S3h5MlJCc3JjWl9KWjVJS3cxUmtCamVqQ3c2eWdwUjJNN1FMS1Z4SVZ0UVJXNXBiMUpHSllaN3RVc0NZdlE3TFRicEFtZEc4QnFqdEdzbmJta1lqdWxfdDhtcGFIQUtIRWdocW1xT29FNFh0aW9rNlJQUk0?oc=5",
-   "published_utc": "2026-12-18T02:36:01+00:00",
-   "title_original": "再送-午前のドルは161円前半へ軟化、日銀会合待ち 実需売り観測（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a6e68e0d1f83d3ed"
   },
   {
    "source_id": "toyo_keizai",
@@ -4112,8 +4130,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -4127,7 +4145,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -4511,6 +4529,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8ccb3982a19b0db8"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Gold Outlook: BOJ Rate Decision and Central Bank Buying in Focus",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY19VTV8xcmg0TC03dTVsQjlBak9jQmdmcmNrN2ZhbVluMWZyeWF4WEJzbU5RY1BXMGFqSFE0TzREaDJrSlppYThfeXZLWGRmZHRYMmZlaHVta0xwR3NvTDFPcmhJckJIc0VuanVUTE9xY3RhR3BGTDJ5ZnRLX29sd0paRU44cktTdTlXS1JFejBUQzU3ZGxYcElWdmNyOW83b0ZYdWY0MnIyQkE?oc=5",
+   "published_utc": "2026-12-17T07:37:54+00:00",
+   "title_original": "Gold Outlook: BOJ Rate Decision and Central Bank Buying in Focus",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fb84e7a65356fd10"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -33643,23 +33678,6 @@
    "id": "3a113e40b11037a0"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is Samsung Electronics stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5066210",
-   "published_utc": "2026-12-04T06:02:08+00:00",
-   "title_original": "Why is Samsung Electronics stock sliding today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "44e0b1e663d0c183"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order",
@@ -51967,23 +51985,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0674ae3a08db79d5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China’s low interest rate comes with high stakes",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4770DX:0-china-s-low-interest-rate-comes-with-high-stakes/",
-   "published_utc": "2026-11-26T12:00:00+00:00",
-   "title_original": "China’s low interest rate comes with high stakes",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e09395f89d149c40"
   },
   {
    "source_id": "manual_ia",
