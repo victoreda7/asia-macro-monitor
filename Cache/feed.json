@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T09:32:46.485159+00:00",
- "collected_at_utc": "2026-12-18T09:32:46.485159+00:00",
+ "generated_at_utc": "2026-12-18T09:43:06.069411+00:00",
+ "collected_at_utc": "2026-12-18T09:43:06.069411+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 879,
+  "japan": 1093,
+  "china": 880,
   "taiwan": 308,
-  "korea": 721
+  "korea": 719
  },
- "elapsed_s": 29.0,
+ "elapsed_s": 32.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-18T09:03:51+00:00"
+   "newest": "2026-12-18T09:38:35+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T09:19:23+00:00"
+   "newest": "2026-12-18T09:37:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T09:12:28+00:00"
+   "newest": "2026-12-18T09:30:27+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:22:00+00:00"
+   "newest": "2026-12-18T06:31:50+00:00"
   },
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T18:25:58+09:00"
+   "newest": "2026-12-18T18:40:26+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T18:25:58+09:00"
+   "newest": "2026-12-18T18:40:26+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T03:04:07+00:00"
+   "newest": "2026-12-18T05:27:09+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T09:32:00+00:00"
+   "newest": "2026-12-18T09:41:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T09:07:10+00:00"
+   "newest": "2026-12-18T09:29:56+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -345,6 +345,44 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Japan raises rates amid rising inflation and yen weakness",
+   "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "published_utc": "2026-12-18T09:38:35+00:00",
+   "title_original": "Bank of Japan raises rates amid rising inflation and yen weakness",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e9f0dd90ef25543b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "日銀 政策金利1.5％に引き上げ決定 31年ぶりの高水準「物価の上振れリスクにも留意する必要」 住宅ローン金利の上昇などの影響も（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44YjNhcmNUQ18tVUlKV0lpc3BXcXEyWmt6NlM1OHRiODNOd1JGUDBuZ3ZXZ0p3czRHZFRTdl9pYndaRE1CUXpHUVlDRlZuTW1qZklwMm40a2Z1MGhKSUxHanlLTzBkQmdEZEYzRUhGNGw4ZFRWdmwzY01ZMVZsamM?oc=5",
+   "published_utc": "2026-12-18T09:29:56+00:00",
+   "title_original": "日銀 政策金利1.5％に引き上げ決定 31年ぶりの高水準「物価の上振れリスクにも留意する必要」 住宅ローン金利の上昇などの影響も（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8956e339473e246f"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "AFP",
    "title_en": "Foxconn Group collaborates with investigation into alleged theft of Nvidia chips",
@@ -377,6 +415,24 @@
    "live_wire": false,
    "manual": false,
    "id": "963c2d7f00c9a2fc"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+   "published_utc": "2026-12-18T09:18:21+00:00",
+   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20b674332ed99cd2"
   },
   {
    "source_id": "gn_kr_ked",
@@ -472,6 +528,24 @@
   {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
+   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+   "published_utc": "2026-12-18T09:06:13+00:00",
+   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe0623ef418893"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
    "title_en": "BOJ Governor Ueda: Rate hikes to continue",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
    "published_utc": "2026-12-18T09:06:13+00:00",
@@ -555,6 +629,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e703b32a73a7ccc2"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+   "published_utc": "2026-12-18T08:56:59+00:00",
+   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b1cb2a883e42900e"
   },
   {
    "source_id": "gn_kr_bok",
@@ -976,6 +1067,25 @@
    "live_wire": true,
    "manual": false,
    "id": "4dcd3433a7fc593e"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "為替相場、金融政策判断の重要な要因 植田日銀総裁（時事通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GNnlQOGQtbHdGdDJsb2E4bS1Kb3Z2WlI1UmNYOUVHdVZ3V0l4Zl94WUdMZ001SXdzbEd4SFY0dHBwZW53Wmd3LWRibUxpUEZORDYzU2lmUEdrWE5LQTRZS1NjWmZxTXNGZGRpcVBLNTZWWnRSZjA4a1dHQ1VWYmM?oc=5",
+   "published_utc": "2026-12-18T07:14:30+00:00",
+   "title_original": "為替相場、金融政策判断の重要な要因 植田日銀総裁（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "356c2d80471b4fb8"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1868,6 +1978,24 @@
    "id": "4bc56021bb6f13b8"
   },
   {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Alibaba’s HappyWan model powers AI revenue as tech giant surpasses growth target",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFdibkh3UVE1V3c5WUJ5Mi1FeE1KX2FvV0tWVnZFT1Baa05LYkktaVlIejNQbHY5R2xrVGtoQmtmOFRKTHVuUWtsME9kOU9vX1owYWVjYTFBVjg1N1R3aElqU2w5RnZheUpZMEo2NFdMNlFsNE4yWGpYT2ExbTQ3VFN5SjdEbjFDZzJ3NE0tTm1sYkxoNlMwZzI0RUtyUDg0WVhlU0xHYVpCOFFhdHE1SG9lcVIzV2pMejRjVHlxV2xIak0xaUp5N2V2ek1lSFBa0gHQAUFVX3lxTFB4UUZVd3pfWGtrWmx1d0tjdUxwbnl1TERUUHRMWU1JaW1vMFpXa2FqM0hjUURVNzA1bkJySEprZ1RiQ3lSSEx3TkJmRUI0TUNuOXZTbTZTQkdSZ21Ncnk4dnlsbVY2X3hzNEtsTTVPeFVmTWZGT3JsSlE1Z1cySFV5alVtM005WEhxU2lueGMxTjRrZXZHTE5sRFo3RWZNSDE5ZDA0cm5zdXptaTcxX2FDOFk3dlV4cXJnOFdwbFM2Ylk3R0RMSEZiNTdUaldpWDc?oc=5",
+   "published_utc": "2026-12-18T05:27:09+00:00",
+   "title_original": "Alibaba’s HappyWan model powers AI revenue as tech giant surpasses growth target",
+   "region": "china",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "75fde1e24ecd78dd"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "China seen holding lending rates for 19th month as Fed tightening looms",
@@ -2721,40 +2849,6 @@
    "id": "e3e70d81d6b0facf"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Bank of Japan raises interest rates further, bringing the policy rate to 1.5%, the highest level in 31 and a half years (Mainichi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05ekVuRFExekJtcnROUE51b3EtUjFSdl9Nd3hUVXRJMXdpSWlFV0FEX3l5Y0dvQzNTc1RkYzAtQlg0Wl82dkxZUVl4eFZpdVZvQU1EUlVkWGFoeUdYUHQ5cFhBX2o0WlNUMEF3eWE0c0UzSG5sOHAwLWNGREZXdlE?oc=5",
-   "published_utc": "2026-12-18T02:54:23+00:00",
-   "title_original": "日銀が追加利上げ、政策金利1.5％に 31年半ぶりの高水準（毎日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1ced6bb0558d94e6"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Breaking News] Bank of Japan raises policy interest rate to around 1.5%, third rate hike this year (FNN Prime Online (Fuji TV))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtelMzZHVWTnphdUhiT2RZT0xmUjYwQ2xJR2tSVFNZMWFpd1NmVVVEWjhVZU5kWnA5N0tGMzRRVVF6NTZieTFnckw4LVhhLTExbTR2UDg0OWE0aTFFZ1ZCMTlTbUhTZEhyR2UzME9BNGFaOENrSDR2T2dIUV92N28?oc=5",
-   "published_utc": "2026-12-18T02:54:22+00:00",
-   "title_original": "【速報】日銀 政策金利を1.5％程度に引き上げ 今年3回目の利上げ（FNNプライムオンライン（フジテレビ系））",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f2877a9a65b02631"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: BOJ's 3 rate hikes in a single year mark 1st such move in 37 years",
@@ -3118,23 +3212,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3e67f0a51c80b4a0"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
-   "published_utc": "2026-12-18T00:18:27+00:00",
-   "title_original": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fd842af1a0d2db1c"
   },
   {
    "source_id": "gn_jp_investing",
@@ -3584,6 +3661,40 @@
    "live_wire": false,
    "manual": false,
    "id": "d91ef8775232212b"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "日台央行雙升息 利率同創多年新高",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SThqb0NlMkE2UnZvVFVhcVpTLUh2aVdHOXdIaHhPbTlFTFVfRGo1S1RlWjJZdnpQVVNEc1I4LW45T2VRX0czaTNiNTdMUkFIcHRZ?oc=5",
+   "published_utc": "2026-12-17T21:35:00+00:00",
+   "title_original": "日台央行雙升息 利率同創多年新高",
+   "region": "taiwan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b18279c869cf590f"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Bank of Japan raises rates to 31-year high, signals more hikes By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUVQeXY5LWxZRDlSZmVxY053QnRLWVRCcTROd2JNc3lBTjh5c3dZTnZWUHdHS2t4Vl9sSEY3ZmNQdlAyWlRZSklWVkxvaFBqUWVpeFhMSDU5QjJRc3dXNFptOUViYWQ3NzRYTnJrWEFydDl4Yk1hYnkxeDBDME9sdDR2S1BhSHRTbGdydnM1bHBob3U2TXlKRGdEbHRkQ0JnMWtXcG0tX3M3aU5UX1BHT0xUWQ?oc=5",
+   "published_utc": "2026-12-17T21:17:58+00:00",
+   "title_original": "Bank of Japan raises rates to 31-year high, signals more hikes By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4029df266854310f"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51892,111 +52003,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8645cc1d3a719761"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Hackers target Taiwan's semiconductor supply chain, fishing and food sectors",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk5RWEJVdTN2VE9veVJmUHRVZ21CMzgzVm5SVXV0XzJUeUJIbUJWcnNBNEFJN1R5Z193Y1ViWEUwUjAwZVFCUDNlMXpaWDBadnRjT0djZFkzTjVfZ1pJMnlYbDQxWHFIMnJsOXRPMEFaMVI5b1E0dkhBUThWbktieVlwRURheVQ4djV4TWxkZjFBSnRMNTRBTg?oc=5",
-   "published_utc": "2026-11-26T22:33:19+00:00",
-   "title_original": "Hackers target Taiwan's semiconductor supply chain, fishing and food sectors",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5a017dca915e38ea"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "AI Rout Makes Kioxia Japan’s Cheapest Blue Chip, Backing Bulls",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2FodVVwb3pGT0lXWmRnTUprN0ZBQVZyX1VXcGJOY2w1QzRaR2NLZ0ZIdFFKT3FhYkZHTkRJYVczbXRjYW1EVHgtc2JfS3dvem1NTkZTalBNMVlONTB2akJCSVNwRFdJZzNIMnQzbmdLeEUtSjRuUGpJYWFSZ2xPN1dtWnMzbkxHR1RzZFlhZ0x3LVZIQy1VVmx5TkVEc3Vzb1JSVDdiZHY2enppM0JIelp3?oc=5",
-   "published_utc": "2026-11-26T22:30:13+00:00",
-   "title_original": "AI Rout Makes Kioxia Japan’s Cheapest Blue Chip, Backing Bulls",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "98e2c441266e04f5"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Adjustments being made to extend the gift tax exemption for funds used to purchase a home",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82144",
-   "published_utc": "2026-11-26T22:29:45+00:00",
-   "title_original": "住宅購入の資金 贈与税の非課税措置を延長の方向で調整",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ce1225ab50feab46"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "전자신문",
-   "title_en": "The Bank of Korea raises the base interest rate by 0.25% point to 3.25% per annum... The growth rate for this year and next year has been significantly increased to 3.9% and 4.1%.",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2RWFsd29FbnhYRDU4TkJqZG96Vko0TVp6SkREby1vbVRQUGlZVkw5VHNTZG9Jb3dSXzBRQmtLQ1p0TnVRVDNxM1cyU3hXdw?oc=5",
-   "published_utc": "2026-11-26T21:43:50+00:00",
-   "title_original": "한은, 기준금리 연 3.25%로 0.25%p 인상…올해·내년 성장률 3.9%·4.1%로 대폭 상향",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b60146975b98e6a0"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "The Bank of Korea raises its benchmark interest rate and significantly raises its growth rate forecast.",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1odHM5Y0V4TzdLLS1qUUkzVzBqSm1heF9XNkhWandBZ0VFelVCXy1QQ0dtcExZeGEwVjVWM3dTZ19FcjJTbTVGUWstaW9RNzhJd3J0bzRjbGo2c2E1S3g5MVVWcFVqLVFRX1ZGc0R1Slowb1pFQnZEYWpB0gF6QVVfeXFMTXF4VWZVSFhNVEJKQzR0MjBxLUxsSFhpVGtaUDRBekwwcGhrazdtYkRfV3BoNzkwWFZaQWJFUm1kT19Pd01FRDlLQzlpRk1ZZW1OSDRpRXFOd0lXajNIdERGVTBoMGRhSmlEUDRhTDRDVU1vS3VkTmUwVFE?oc=5",
-   "published_utc": "2026-11-26T21:06:57+00:00",
-   "title_original": "한은 기준금리 인상‥성장률 전망 대폭 상향",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "be79047d4ca4464b"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "``I don't want to rely on welfare anymore'' ``What can I master here?'' The true feelings and conflicts of people with disabilities working in the employment support business | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963019?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-26T20:50:00+00:00",
-   "title_original": "〈現場ルポ後編〉｢もう福祉には頼りたくない｣｢ここで何が極められるのか｣､雇用支援ビジネスで働く障害者の本音と葛藤 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "699f646300f7ae98"
   },
   {
    "source_id": "manual_ia",

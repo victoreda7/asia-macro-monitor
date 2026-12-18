@@ -7,28 +7,33 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T09:32:46.485159+00:00
+Última coleta: 2026-12-18T09:43:06.069411+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          879
+  🇯🇵 Japão          1093
+  🇨🇳 China          880
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan raises rates amid rising inflation and yen weakness
+  - [japan] 日銀 政策金利1.5％に引き上げ決定 31年ぶりの高水準「物価の上振れリスクにも留意する必要」 住宅ローン金利の上昇などの影響も（TBS NEWS DIG Powered by JNN）
   - [taiwan] Foxconn Group collaborates with investigation into alleged theft of Nvidia chips
   - [japan] Yen market price rises due to concerns about foreign exchange intervention
+  - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
   - [korea] Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push
   - [japan] Stocks mixed as AI concerns persist; ECB and BoJ boost euro and yen
   - [japan] BOJ's Hike Seen to Have Limited Impact on Yen, Japanese Equities — Market Talk
   - [japan] Yen Could Gain in 2027 Even if BOJ Slows Rate Hikes — Market Talk
   - [japan] [Illustrated] Bank of Japan raises interest rate to 1.5%, keeping an eye on upward movement in prices, "Forex 
+  - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
   - [japan] BOJ Governor Ueda: Rate hikes to continue
   - [japan] Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets
   - [japan] Bank of Japan raises rates to 31-year high
   - [korea] Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the admini
   - [korea] South Korea’s Vice Prime Minister hopes to export self-developed AI products and says he is negotiating with s
+  - [japan] Bank of Japan raises rates to 31-year high, signals more hikes
   - [korea] [National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarter
   - [japan] BOJ Hikes Rate to Highest Since 1995, Signals More Coming
   - [japan] Expert: BOJ likely to keep raising rates into next year
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises key rate to 1.5% in 3rd hike of year, 1st such move in 37 years
   - [japan] Interest rate hike is at an “appropriate pace”: Bank of Japan Governor Ueda (Jiji Press)
   - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
-  - [japan] USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%
-  - [japan] Japanese stocks held on to gains and ended higher as the Bank of Japan raised interest rates as expected | Sec
-  - [korea] Opposition’s Im Lee-ja: ‘No Surprise BOK Relocation; It Would Undermine Independence and Threaten Financial St
-  - [japan] Maintaining an accommodative environment and continuing to raise interest rates in line with economic, price a
-  - [japan] BREAKING NEWS: Financial conditions remain accommodative after latest hike: BOJ Ueda
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T09:32:46+00:00",
+      "published_utc": "2026-12-18T09:43:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
