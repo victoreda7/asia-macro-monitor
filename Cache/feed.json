@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T12:03:02.437545+00:00",
- "collected_at_utc": "2026-12-18T12:03:02.437545+00:00",
+ "generated_at_utc": "2026-12-18T12:13:00.016165+00:00",
+ "collected_at_utc": "2026-12-18T12:13:00.016165+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1083,
-  "china": 892,
+  "japan": 1082,
+  "china": 893,
   "taiwan": 307,
   "korea": 718
  },
- "elapsed_s": 28.1,
+ "elapsed_s": 27.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:53:43+00:00"
+   "newest": "2026-12-18T11:37:55+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T11:57:16+00:00"
+   "newest": "2026-12-18T12:02:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T20:56:01+09:00"
+   "newest": "2026-12-18T21:04:38+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:55:47+00:00"
+   "newest": "2026-12-18T10:55:58+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:55:47+00:00"
+   "newest": "2026-12-18T10:55:58+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T11:52:23+00:00"
+   "newest": "2026-12-18T12:12:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:49:01+00:00"
+   "newest": "2026-12-18T11:58:14+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Geely Holding - Announces Manufacturing Agreements In Europe And China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0D6:0-geely-holding-announces-manufacturing-agreements-in-europe-and-china/",
+   "published_utc": "2026-12-18T11:54:08+00:00",
+   "title_original": "Geely Holding - Announces Manufacturing Agreements In Europe And China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "52b929e83ed8054e"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -2281,23 +2298,6 @@
    "live_wire": false,
    "manual": false,
    "id": "75f1e0faca32cdc3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook",
-   "url": "https://www.tradingview.com/news/seekingalpha:970b4dd56094b:0-asian-markets-mixed-after-boj-hikes-rate-to-1-5-u-s-futures-dip-on-micron-outlook/",
-   "published_utc": "2026-12-18T05:58:18+00:00",
-   "title_original": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "018c61dcbe0efed1"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -5045,8 +5045,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5060,7 +5060,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -17111,6 +17111,23 @@
    "id": "915ce795dffaf22a"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Chinese premier chairs State Council executive meeting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xU3NlNTl3bV84Mk5ueGwxSHI1OTBPNUN5anIxZlBFeXV6V2lyTHN4c1BQUWhkdXJ6V2VZYzg4SkZOSzhxN0dXUmVWc0Z3XzJrOHFDbWZtLWJuNGplTXVGeUVUWkNhT0ZCU2lRMmoyMHhhcnZ2dVcxUVNudHI?oc=5",
+   "published_utc": "2026-12-11T12:54:17+00:00",
+   "title_original": "Chinese premier chairs State Council executive meeting",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "765029df0202fa8e"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: Japan to set 5-yr defense spending target at 66.3 tril. yen: PM Takaichi",
@@ -17268,23 +17285,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f51fb54623988120"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VM180XzhKVWhuWWFDLV9sSFVpWXd4bGpDb09jOEpEUmNZbVJPVkNyU2x0cGd6ZHY0Tmc3U281bFFnaEYzMmNVQTEtMFdWNmlfUkhPSy0zcThfZ0E2UE4zT09kRUV2R21FMzlvWFd0VEtVb05nSTRvR3JwOEo?oc=5",
-   "published_utc": "2026-12-11T12:08:15+00:00",
-   "title_original": "Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "335cd642c0eb9e71"
   },
   {
    "source_id": "tradingview_live",

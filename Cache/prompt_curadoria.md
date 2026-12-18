@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T12:03:02.437545+00:00
+Última coleta: 2026-12-18T12:13:00.016165+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1083
-  🇨🇳 China          892
+  🇯🇵 Japão          1082
+  🇨🇳 China          893
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
   - [japan] BOJ Governor Ueda: Rate hikes to continue
   - [japan] Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets
-  - [japan] Bank of Japan raises rates to 31-year high
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T12:03:02+00:00",
+      "published_utc": "2026-12-18T12:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
