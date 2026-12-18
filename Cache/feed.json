@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T04:02:50.902521+00:00",
- "collected_at_utc": "2026-12-18T04:02:50.902521+00:00",
+ "generated_at_utc": "2026-12-18T04:12:39.753857+00:00",
+ "collected_at_utc": "2026-12-18T04:12:39.753857+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1061,
-  "china": 897,
-  "taiwan": 307,
-  "korea": 735
+  "japan": 1064,
+  "china": 894,
+  "taiwan": 308,
+  "korea": 734
  },
- "elapsed_s": 36.5,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,13 +43,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T07:31:48+00:00"
+   "newest": "2026-12-18T03:14:28+00:00"
   },
   {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 211,
    "error": "",
    "newest": "2026-12-18T03:00:05+00:00"
   },
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T03:48:35+00:00"
+   "newest": "2026-12-18T04:06:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:45:40+00:00"
+   "newest": "2026-12-18T04:02:03+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T00:22:44+00:00"
+   "newest": "2026-12-18T03:38:29+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T04:01:29+00:00"
+   "newest": "2026-12-18T04:09:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T12:00:00+09:00"
+   "newest": "2026-12-18T13:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,80 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:00:40+00:00"
+   "newest": "2026-12-18T04:06:15+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261217011048:0-bank-of-japan-raises-rates-to-highest-since-1995-update/",
+   "published_utc": "2026-12-18T04:09:00+00:00",
+   "title_original": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "55fd93723e9aed91"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+   "published_utc": "2026-12-18T04:06:25+00:00",
+   "title_original": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a8f615a82847d2e8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S12K:0-eneos-holdings-inc-to-buy-back-up-to-5-27-of-own-shares-worth-150-billion-yen/",
+   "published_utc": "2026-12-18T04:03:11+00:00",
+   "title_original": "Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ec58b032d9814e39"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ raises key interest rate to 1.5%",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ0NKaS1ROUdSZThhbktwcjE1VDM3NEk4aXdaaEdKUXdGODRvRHNpcWR6M1R2azY5eFdwNHdzWDJOTDNlSzRQTTRrV05NMkZYdFZXLVJLVG1RQlVDWmNGbEgzcw?oc=5",
+   "published_utc": "2026-12-18T04:02:03+00:00",
+   "title_original": "BOJ raises key interest rate to 1.5%",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0a170b3de5d7adc6"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -617,6 +686,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0f9d9e45a491a414"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan excluded from US EDA exemption? MOEA calls it an export-control partner",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSG56RVdPelVUUEtRRDVkR0VWVjZ3TnZEeDJSYXBka0lxYVBUTUZSMWpYRzZnWjBjZkNra0NRcURnMFRrd2xodDVBNXo1d1Rvc0dKVW92UGJFZFhaaGxLUTdSNHM4SjdUWE03TGJFeWhDeHRkZVhIeC1BenpKbGRER3lHVWExRUk?oc=5",
+   "published_utc": "2026-12-18T03:14:28+00:00",
+   "title_original": "Taiwan excluded from US EDA exemption? MOEA calls it an export-control partner",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c25247df7fb0294f"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -1233,6 +1319,23 @@
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
+   "title_en": "[Breaking News] Bank of Japan raises policy interest rate to around 1.5%, third rate hike this year (FNN Prime Online (Fuji TV))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtelMzZHVWTnphdUhiT2RZT0xmUjYwQ2xJR2tSVFNZMWFpd1NmVVVEWjhVZU5kWnA5N0tGMzRRVVF6NTZieTFnckw4LVhhLTExbTR2UDg0OWE0aTFFZ1ZCMTlTbUhTZEhyR2UzME9BNGFaOENrSDR2T2dIUV92N28?oc=5",
+   "published_utc": "2026-12-18T02:54:22+00:00",
+   "title_original": "【速報】日銀 政策金利を1.5％程度に引き上げ 今年3回目の利上げ（FNNプライムオンライン（フジテレビ系））",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f2877a9a65b02631"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
    "title_en": "[Breaking News] Bank of Japan decides to raise interest rate from around 1.25% to around 1.5% (TV Tokyo BIZ)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcDdoUUczNmhEN29lLWRqOTVXRzNBSG9QUFE3eDlXdHNrYTV3cmx4UzZpYXJsaXhKYWZ2bWZfa3JSZW1WOVNrZGdSZjFuVXphUzNFYzdrOXNXT01BUnJzYm5DZWRVUWEtT09oaXpKZ3RzQ094SVZqVkZPZmJ2VFU?oc=5",
    "published_utc": "2026-12-18T02:54:20+00:00",
@@ -1717,23 +1820,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9dd4b0dd0827a42e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 FRI VS 6.7087",
-   "url": "https://www.tradingview.com/news/dpa_afx:67ae7706bd994:0-china-sets-yuan-central-parity-at-6-7060-fri-vs-6-7087/",
-   "published_utc": "2026-12-18T01:40:24+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 FRI VS 6.7087",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2ae9beffe4fe7473"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2272,6 +2358,24 @@
    "live_wire": true,
    "manual": false,
    "id": "c11f40881f2d8bfa"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Good Morning World》The central bank raises interest rates by half, ending the 10-year freeze on interest rates, and further loosening of housing market controls | Life",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6bEp1UkY1YTJNNXhHQlZvQlliVG80YkF6dEFyOWNxU3k4YW55YXh1Smh6Q1BhUXA1ek1WSWtZSW80dFd1X3lZVlhlM3NKbWlNS3NGZUR5VWxJc0JkTDk4?oc=5",
+   "published_utc": "2026-12-17T23:29:00+00:00",
+   "title_original": "早安世界》央行升息半碼終結利率連10凍 房市管制再鬆綁 | 生活",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc2accc0e4394082"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3663,7 +3767,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "Swiss Watch Exports Propelled by US Growth Amid China Downturn",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlNndGhieG5hbFJNY0g4TFVCMC04ZkdSd2Q5MkZobmI3QnNRSUtkU29PSHdMaWNQVUcxWEUwajJZdVJiN2ozTWp4TVQwSHUwUDUySy1qQ1pDUHJTZXpjUXEzYkNCWjc5ekJMNUpzNi1SMmh4cnRENC13dDRKR3MzaWJfM2M3SXBJOFdadWVmazRTdklfdzZobVRIUXZsc3paRjRXX0VDcEhTZ3E4eEs2dlNjbw?oc=5",
    "published_utc": "2026-12-17T08:15:18+00:00",
@@ -4254,7 +4358,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFLYjZmQ0M2MUZSWDJtYzFobmh5Q2tORHpvSlFqYzlVLW52UnZmUTA2QnpkQ2kzM0JRTlVhYTRUOXhlOEsyY2p6VXRkbnZoMG9TWXhHVDUwY3otc19ORjVzZ3NVYkluX1hLMUk5YVFSR21waGtlNnV5bmRjSWdDY3NkSnotUEo1ZXEwTnlPVnFwOHNnWk9ETUxyZVZwX0JWcEtBSVFILXVKd0Y4Y1RKV3JhSQ?oc=5",
    "published_utc": "2026-12-17T03:58:00+00:00",
@@ -4762,7 +4866,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "US Policy on Chip Exports, Taiwan Unchanged, Official Says",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
    "published_utc": "2026-12-17T00:54:00+00:00",
@@ -4918,7 +5022,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
    "published_utc": "2026-12-16T22:20:35+00:00",
@@ -51880,110 +51984,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fe59b88ea3db933c"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Bank of Japan ETF valuation gain expands to 76 trillion yen, but valuation loss on government bonds expands to 55 trillion yen",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261126de81984",
-   "published_utc": "2026-11-26T09:04:00+00:00",
-   "title_original": "日銀 ETF評価益76兆円に拡大も国債評価損55兆円に膨らむ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4ee1fde956631d2e"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Huawei, local software partner claim breakthrough in domestic chip design tools",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRmFxdl9udHRuYnlQZDVwSUlTeTJhRl9zekdOdmhYN1piX0RlRzVRWHJOczhyZVpLU2dTelVvdzBrLVUwa2s1dzQxTWFwNjEzNFpNV0FGX2dJSE9Mdmd6WVRrYWE3cTloa3dLdGVJZmZQbFVXaUZqRHRkcDdoNjFwTkMtbEVkem5hWlg5MzY5UUNmZE1lek5BbmpPd3B5WlA2YUhfeE1Da2Zpc21TMFFoM1JMYWxNNmhlV2NmUGxhaE92dXFLMVM2a19DZi1qZHgwV2Y40gHTAUFVX3lxTE5BSTVkRkpELWhBanhGVzBoSWlJM01MUHpnZFozTW1lM183dUFRLUdSOG85MWxKeGdoQ1BvQ29oODd4RjJ4d2QyUm1RUEdTYndwVXlRaWNoUWNUUVNjQnd1Vk1IUXlhR09iQW9ob0xXdm9CUWtPUnI4ODd3QWF4TW1wTHFrb0lEWGlwbTlVRHAzdWwtV29ybldyQzkxN1pDbnhvd0dUbkpUR3IxZVdEcjJESHlxelVXSGNhQXhqODdxZEd4NU1nckpVWDFJTk1yYWpNMHc?oc=5",
-   "published_utc": "2026-11-26T09:00:15+00:00",
-   "title_original": "Huawei, local software partner claim breakthrough in domestic chip design tools",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "529149a5316db45e"
-  },
-  {
-   "source_id": "kantei_jnews",
-   "source_name": "Kantei 首相官邸",
-   "title_en": "Prime Minister Takaichi held a summit meeting with President Hilda C. Heine of the Republic of the Marshall Islands.",
-   "url": "https://www.kantei.go.jp/jp/105/actions/202611/26marshall.html",
-   "published_utc": "2026-11-26T09:00:00+00:00",
-   "title_original": "高市総理はマーシャル諸島共和国のヒルダ・Ｃ・ハイネ大統領と首脳会談を行いました",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "381a550402f17e81"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Southeast Asia No Longer a Tariff-Safe Alternative to China — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261126001394:0-southeast-asia-no-longer-a-tariff-safe-alternative-to-china-market-talk/",
-   "published_utc": "2026-11-26T08:59:00+00:00",
-   "title_original": "Southeast Asia No Longer a Tariff-Safe Alternative to China — Market Talk",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c596bed3a63846d8"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "U.S. dollar closes sharply lower on Taipei forex market",
-   "url": "https://focustaiwan.tw/business/202611260014",
-   "published_utc": "2026-11-26T08:53:05+00:00",
-   "title_original": "U.S. dollar closes sharply lower on Taipei forex market",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "11fe577cd76e9c93"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스1",
-   "title_en": "The 'hawkish Bank of Korea' set the base interest rate at 3.75%... Confidence in growth in the 4% range",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ldFR1VlA5XzZ5T3Zlc1BiYzhvSUJLZG13WnU3YUN2bmxSeWEtY3RTeFEwN1htQzlMbFBYV3VsYWxZb3pYLXhLS21hWWNPdHBlNW13RQ?oc=5",
-   "published_utc": "2026-11-26T08:52:45+00:00",
-   "title_original": "기준금리 3.75%까지 점 찍은 '매파 한은'…4%대 성장 자신감",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e8eec03ce3d0a360"
   },
   {
    "source_id": "manual_ia",

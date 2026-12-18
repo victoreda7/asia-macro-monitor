@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T04:02:50.902521+00:00
+Última coleta: 2026-12-18T04:12:39.753857+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
-  🇨🇳 China          897
-  🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  735
+  🇯🇵 Japão          1064
+  🇨🇳 China          894
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  734
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
+  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance
+  - [japan] Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen
+  - [japan] BOJ raises key interest rate to 1.5%
   - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023
   - [korea] Sebo Manufacturing Engineering Corp Wins 37.7 Billion Won Order
@@ -33,6 +37,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Raises Rates to Highest Since 1995
   - [japan] Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International
   - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
+  - [taiwan] Taiwan excluded from US EDA exemption? MOEA calls it an export-control partner
   - [japan] BREAKING NEWS: Japan's economy, prices moving generally in line with outlook report: BOJ
   - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
   - [japan] Stock price rose more than 1,100 yen at one point, recovered to the 60,000 yen level Buy orders related to AI 
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ raises rates to 1.5%, most hikes in a single year since 1989
   - [japan] BOJ: TO CONTINUE HIKING RATES IN LINE WITH GDP, CPI, GIVEN UNDERLYING INFLATION LARGELY CONSISTENT WITH 2% TAR
   - [japan] Bank of Japan decides to raise policy interest rate to 1.5% in response to price rise risk, raising interest r
-  - [japan] BOJ REPEATS: FINANCIAL CONDITIONS WILL REMAIN ACCOMMODATIVE AFTER TODAY’S RATE HIKE
-  - [korea] SK hynix, South Korean Government Advance Chey Tae-won’s Environmental Performance Credit Plan
-  - [japan] BREAKING NEWS: BOJ says financial conditions accommodative, to continue raising key rate
-  - [japan] [Breaking News] Bank of Japan decides to raise interest rate from 1.25% to 1.5%, first in three months since S
-  - [japan] Bank of Japan raises rates to 31-year high
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T04:02:51+00:00",
+      "published_utc": "2026-12-18T04:12:40+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
