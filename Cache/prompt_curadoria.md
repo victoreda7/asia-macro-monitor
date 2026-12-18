@@ -7,18 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T04:43:06.165303+00:00
+Última coleta: 2026-12-18T04:53:03.362514+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          891
+  🇯🇵 Japão          1074
+  🇨🇳 China          889
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
-  - [japan] Asian stocks rise after US tech rally, yen steady as BOJ hikes
+  - [japan] BOJ on Track to Raise Rates Further Amid Mounting Inflation Concerns — Market Talk
+  - [japan] Bank Of Japan Hikes Rate By 25 Bps As Expected
+  - [japan] Japan's Nikkei extends gains, yen remains firm after BOJ rate hike
+  - [japan] Kioxia To Acquire Toshiba's Semiconductor Product Assembly Business In The Philippines, Nikkei Reports
+  - [japan] Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Toky
+  - [japan] Bank of Japan Raises Policy Rate Further to 1.5% from 1.25% to Anchor Inflation Around Its 2% Target, Vows to 
   - [japan] Bank of Japan raises interest rate to 1.5% Your voice
+  - [japan] Post a comment on "Bank of Japan's interest rate hike" Everyone's thread
+  - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
   - [japan] Tax cut: Is the restaurant market at a third turning point?
   - [japan] [Topics on Yahoo! Comments] "Contradiction between active fiscal policy and rising interest rates" and "Concer
   - [japan] BOJ Likely to Deliver Two More Rate Hikes in 2027 — Market Talk
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Raises Rates to Highest Since 1995
   - [japan] Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International
   - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
-  - [taiwan] Taiwan excluded from US EDA exemption? MOEA calls it an export-control partner
-  - [japan] Yen Holds Gains After BOJ Raises Rates With Two Dissents
-  - [japan] BREAKING NEWS: Japan's economy, prices moving generally in line with outlook report: BOJ
-  - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
-  - [japan] Stock price rose more than 1,100 yen at one point, recovered to the 60,000 yen level Buy orders related to AI 
-  - [japan] BOJ: IT'S VITAL TO STABILIZE UNDERLYING CPI AT 2%
-  - [japan] BOJ SEES MORE HIKES TO ADJUST FNCL CONDITIONS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T04:43:06+00:00",
+      "published_utc": "2026-12-18T04:53:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
