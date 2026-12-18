@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T12:52:47.392929+00:00",
- "collected_at_utc": "2026-12-18T12:52:47.392929+00:00",
+ "generated_at_utc": "2026-12-18T13:03:39.703192+00:00",
+ "collected_at_utc": "2026-12-18T13:03:39.703192+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1081,
+  "japan": 1084,
   "china": 895,
   "taiwan": 307,
-  "korea": 717
+  "korea": 714
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 81.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T12:40:42+00:00"
+   "newest": "2026-12-18T13:03:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T12:30:20+00:00"
+   "newest": "2026-12-18T12:48:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -121,7 +121,7 @@
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": "",
    "newest": "2026-12-18T18:00:00+09:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T11:22:50+00:00"
+   "newest": "2026-12-18T11:26:17+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T12:52:19+00:00"
+   "newest": "2026-12-18T13:02:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-18T12:13:59+00:00"
+   "newest": "2026-12-18T12:54:25+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Minister of Land, Infrastructure, Transport and Tourism to strengthen housing loan reduction measures",
+   "url": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
+   "published_utc": "2026-12-18T12:54:25+00:00",
+   "title_original": "住宅ローン軽減策を強化へ 国交相",
+   "region": "japan",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f3ca0786ca205788"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "AASTOCKS",
@@ -1195,6 +1212,23 @@
    "id": "b7870a9bdde23b75"
   },
   {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi held a press conference regarding security-related \"three documents\" cabinet decisions, etc.",
+   "url": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html",
+   "published_utc": "2026-12-18T09:00:00+00:00",
+   "title_original": "高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "041681ab0cdd5634"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "디트NEWS24",
    "title_en": "Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the administrative capital.”",
@@ -1543,6 +1577,23 @@
    "live_wire": true,
    "manual": false,
    "id": "1d53ba38181d36d3"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Bank of Japan Joins Ranks of the Normies",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWl4R2R6aENLVE8xcC1hOHFqSTZIQllZanVxUTBtTkI0Q01IZTZiQl9xQlJjSnFqSEpYbXBhSEhBVzVROFZ4V0ROM1ZYdk9ETHdSUDZpd2NZZ2tZRGtlclpETVkzSDJrNThRXzY5LVBIRkplQW9jUFJXZ1FzUE91NnJXc2tUcVF0LXlDQWdpRm1TU3lwQlNJUkFn?oc=5",
+   "published_utc": "2026-12-18T08:04:14+00:00",
+   "title_original": "Bank of Japan Joins Ranks of the Normies",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ac1758c9b2e7427f"
   },
   {
    "source_id": "tradingview_live",
@@ -5113,8 +5164,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -5128,7 +5179,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51962,57 +52013,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3ea0cd26d60359b5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "시사캐스트",
-   "title_en": "[Economic Issue] Bank of Korea raises base interest rate by 0.25%... Increased to 3.25%",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSWElSRDJHLWhIX0xPWW9zNXh2dFJuaGdpa2pyMUloMzVCMWs0bUU3OGJSNHNCR2RDUXhCNWc1V1hUVTJoOC1wbWQ3cHhvbThlYlJJTFVNM21HOUhpdngxSkplMHIyYmQ2?oc=5",
-   "published_utc": "2026-11-27T00:27:02+00:00",
-   "title_original": "[경제 이슈] 한국은행, 기준금리 0.25% 인상…3.25%로 상향 조정",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a136b3213239af4b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "이데일리",
-   "title_en": "“The Bank of Korea raises the base interest rate by 3.25%… the pace of further actions is expected to be adjusted” - Heungkuk News",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0Mwdl82ODltWnc1WDc1SVJXR3ZEQzlDWmtDbDBRdmJPbktwbDQ5V0NUaGRzVzJrNFROV0R0c01oUUhzdFpIakpPT1BrSDJld1BVR1ZJLUszbTZpTXRhR0IzaDd3NHZYRWJrTi1yV0stWk1McEJVZGFNMTREU0tkdQ?oc=5",
-   "published_utc": "2026-11-27T00:23:10+00:00",
-   "title_original": "\"한은 기준금리 3.25% 인상…추가 행보는 속도 조절 전망\"-흥국證",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "33a21954855f762c"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Samsung, SK Hynix adopt China’s YMTC memory technology, Nikkei reports",
-   "url": "https://www.investing.com/news/stock-market-news/samsung-sk-hynix-adopt-chinas-ymtc-memory-technology-nikkei-reports-5052784",
-   "published_utc": "2026-11-27T00:15:53+00:00",
-   "title_original": "Samsung, SK Hynix adopt China’s YMTC memory technology, Nikkei reports",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3a9a5b56ed9182f9"
   },
   {
    "source_id": "manual_ia",
