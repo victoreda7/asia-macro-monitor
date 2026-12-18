@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T07:12:45.299354+00:00
+Última coleta: 2026-12-18T07:22:48.259797+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1083
+  🇯🇵 Japão          1085
   🇨🇳 China          885
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  725
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
-  - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
-  - [japan] Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023
-  - [japan] BREAKING NEWS: Ueda sees rate-hiking pace right, stabilizing inflation more difficult
+  - [japan] USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%
+  - [japan] Maintaining an accommodative environment and continuing to raise interest rates in line with economic, price a
+  - [japan] BREAKING NEWS: Financial conditions remain accommodative after latest hike: BOJ Ueda
+  - [japan] BREAKING NEWS: BOJ chief says signs may be emerging of cumulative rate hikes
   - [japan] Asian stocks rise but AI worries linger, yen firms after BOJ hike
+  - [japan] Bank of Japan Governor Ueda’s comments at news conference
+  - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
+  - [japan] Bank of Japan governor says interest rate hike is at an “appropriate pace” (Kyodo News)
+  - [japan] BREAKING NEWS: Ueda sees rate-hiking pace right, stabilizing inflation more difficult
   - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high
-  - [japan] Bank of Japan Governor Ueda's comments at news conference
+  - [japan] Bank of Japan governor says interest rate hike will be decided at every meeting (Kyodo News)
   - [japan] BREAKING NEWS: BOJ to maintain rate-hike stance, weigh risks in deciding timing, pace: Ueda
   - [japan] BREAKING NEWS: BOJ to check impact of AI, Mideast, forex on Japan economy, prices: Ueda
   - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan governor (Kyodo News)
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises interest rate three times a year to around 1.5% for the first time in 37 years (ABEMA TIM
   - [japan] What will happen to the discussion on the Bank of Japan's "interest rate cuts"? (TBS CROSS DIG with Bloomberg)
   - [japan] Bank of Japan raises interest rates for the third time this year to around 1.5%; Governor Ueda attends press c
-  - [japan] Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook
-  - [japan] Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea
-  - [japan] BOJ Could Lift Rates Toward 2.5% if Oil Jumps, Yen Slides — Market Talk
-  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
-  - [japan] Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T07:12:45+00:00",
+      "published_utc": "2026-12-18T07:22:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
