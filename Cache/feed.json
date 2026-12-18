@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T00:03:38.551305+00:00",
- "collected_at_utc": "2026-12-18T00:03:38.551305+00:00",
+ "generated_at_utc": "2026-12-18T00:13:05.907422+00:00",
+ "collected_at_utc": "2026-12-18T00:13:05.907422+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 312,
   "korea": 776
  },
- "elapsed_s": 86.2,
+ "elapsed_s": 44.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-17T23:54:23+00:00"
+   "newest": "2026-12-18T00:10:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T04:25:32+00:00"
+   "newest": "2026-12-17T12:12:07+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T08:44:08+09:00"
+   "newest": "2026-12-18T08:44:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-17T22:42:12+00:00"
+   "newest": "2026-12-18T00:05:02+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T08:30:00+09:00"
+   "newest": "2026-12-18T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
+   "url": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939",
+   "published_utc": "2026-12-18T00:10:19+00:00",
+   "title_original": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "491c01b5efb612a9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -470,7 +488,7 @@
    "source_name": "NHK 経済",
    "title_en": "Consumer price index in November increased by 2.6% compared to the same month last year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
-   "published_utc": "2026-12-17T23:44:08+00:00",
+   "published_utc": "2026-12-17T23:44:00+00:00",
    "title_original": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
    "region": "japan",
    "topics": [
@@ -51983,23 +52001,6 @@
    "live_wire": false,
    "manual": false,
    "id": "08a82bb8f344c8b8"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Announcement of 10-year JGBs to Be Issued in December 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/announcement/auct20261126e.htm",
-   "published_utc": "2026-11-26T01:30:00+00:00",
-   "title_original": "Announcement of 10-year JGBs to Be Issued in December 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c0175f53decb4d5"
   },
   {
    "source_id": "manual_ia",

@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T00:03:38.551305+00:00
+Última coleta: 2026-12-18T00:13:05.907422+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1013
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike
   - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
   - [japan] Bank of Japan to raise rates to 31-year high, signal more hikes
   - [korea] South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Raises Texas Chip Investment to $133 Billion
   - [china] Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today
   - [japan] Advantest Stocks Jump 8.24% as AI Test Demand Powers Tokyo Chip Rebound
-  - [china] Nvidia shares soar as Lutnick advocates for controls on chips for China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T00:03:39+00:00",
+      "published_utc": "2026-12-18T00:13:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
