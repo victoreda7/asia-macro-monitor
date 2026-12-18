@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T04:32:45.688182+00:00
+Última coleta: 2026-12-18T04:43:06.165303+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          892
+  🇯🇵 Japão          1073
+  🇨🇳 China          891
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asian stocks rise after US tech rally, yen steady as BOJ hikes
+  - [japan] Bank of Japan raises interest rate to 1.5% Your voice
+  - [japan] Tax cut: Is the restaurant market at a third turning point?
+  - [japan] [Topics on Yahoo! Comments] "Contradiction between active fiscal policy and rising interest rates" and "Concer
   - [japan] BOJ Likely to Deliver Two More Rate Hikes in 2027 — Market Talk
+  - [japan] BOJ Raises Rates to Highest Level in 31 Years
   - [japan] Japan's Wage-Consumption Cycle Warrants Caution Against Aggressive BOJ Tightening — Market Talk
   - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
@@ -25,8 +30,10 @@ Total: 3000 manchetes
   - [japan] BOJ Path to Further Tightening Fraught With Risks — Market Talk
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
   - [japan] Resilient U.S. Growth, Hawkish Fed Remain Hurdles to Yen Appreciation — Market Talk
+  - [china] The central bank launched a 246.5 billion yuan overnight reverse repurchase operation in the open market
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance
   - [japan] Eneos Holdings, Inc. - To Buy Back Up To 5.27% Of Own Shares Worth 150 Billion Yen
+  - [japan] BOJ raises key interest rate to 1.5% | NHK WORLD-JAPAN News
   - [japan] BOJ raises key interest rate to 1.5%
   - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023
@@ -44,19 +51,12 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International
   - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
   - [taiwan] Taiwan excluded from US EDA exemption? MOEA calls it an export-control partner
+  - [japan] Yen Holds Gains After BOJ Raises Rates With Two Dissents
   - [japan] BREAKING NEWS: Japan's economy, prices moving generally in line with outlook report: BOJ
   - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
   - [japan] Stock price rose more than 1,100 yen at one point, recovered to the 60,000 yen level Buy orders related to AI 
   - [japan] BOJ: IT'S VITAL TO STABILIZE UNDERLYING CPI AT 2%
   - [japan] BOJ SEES MORE HIKES TO ADJUST FNCL CONDITIONS
-  - [japan] BOJ: FINANCIAL CONDITIONS REMAIN ACCOMMODATIVE
-  - [japan] BOJ RAISES POLICY RATE THREE TIMES IN 2026
-  - [japan] BOJ'S RATE HIKE SINCE SEPTEMBER
-  - [japan] BOJ raises interest rates to 31-year high
-  - [japan] BOJ ALSO REPEATS: THERE’S RISK OF UNDERLING INFLATION DEVIATING UPWARD ABOVE BANK’S 2% PRICE STABILITY TARGET
-  - [japan] BREAKING NEWS: BOJ to consider timing, pace of policy adjustment while examining risks
-  - [japan] Mitsui & Co., Ltd. - To Expand Share Buyback Plan To Up To 80 Million Shares Worth 300 Billion Yen
-  - [japan] Macroscope: "Shock" and variables behind Prime Minister Takaichi's acceptance of Bank of Japan interest rate h
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T04:32:46+00:00",
+      "published_utc": "2026-12-18T04:43:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
