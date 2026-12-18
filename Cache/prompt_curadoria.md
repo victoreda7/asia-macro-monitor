@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T13:03:39.703192+00:00
+Última coleta: 2026-12-18T13:12:41.772815+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1084
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
+  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
   - [japan] Minister of Land, Infrastructure, Transport and Tourism to strengthen housing loan reduction measures
   - [japan] UBS Expects BOJ to Raise Rates Again in Apr Next Year
   - [japan] Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023
   - [taiwan] Foxconn Group collaborates with investigation into alleged theft of Nvidia chips
   - [japan] Yen market price rises due to concerns about foreign exchange intervention
-  - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
-  - [korea] Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T13:03:40+00:00",
+      "published_utc": "2026-12-18T13:12:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

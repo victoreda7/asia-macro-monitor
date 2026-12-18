@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T13:03:39.703192+00:00",
- "collected_at_utc": "2026-12-18T13:03:39.703192+00:00",
+ "generated_at_utc": "2026-12-18T13:12:41.772815+00:00",
+ "collected_at_utc": "2026-12-18T13:12:41.772815+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 307,
   "korea": 714
  },
- "elapsed_s": 81.2,
+ "elapsed_s": 28.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-18T13:03:05+00:00"
+   "newest": "2026-12-18T12:54:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T12:30:06+00:00"
+   "newest": "2026-12-18T13:04:12+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T13:02:50+00:00"
+   "newest": "2026-12-18T13:11:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0GE:0/",
+   "published_utc": "2026-12-18T13:03:29+00:00",
+   "title_original": "Ações têm desempenho misto com persistência de preocupações com IA; BCE e BoJ elevam brevemente euro e iene",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "b855855859616817"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0LN:0-stocks-mixed-as-ai-concerns-persist-ecb-boj-briefly-lift-euro-yen/",
+   "published_utc": "2026-12-18T13:02:59+00:00",
+   "title_original": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c8d1ddea1710c0ab"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -2230,24 +2266,6 @@
    "id": "b903ccc09c0ae4d2"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Ueda Remarks Unlikely to Give Yen Much Lift — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261218000623:0-boj-ueda-remarks-unlikely-to-give-yen-much-lift-market-talk/",
-   "published_utc": "2026-12-18T06:26:00+00:00",
-   "title_original": "BOJ Ueda Remarks Unlikely to Give Yen Much Lift — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f8d67241392ac801"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high",
@@ -2280,23 +2298,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d97d535b87ef64c7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Rises Against Majors",
-   "url": "https://www.tradingview.com/news/dpa_afx:af85ce4341e72:0-yen-rises-against-majors/",
-   "published_utc": "2026-12-18T06:16:34+00:00",
-   "title_original": "Yen Rises Against Majors",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "19c9c5acb5a359b5"
   },
   {
    "source_id": "nhk_economy",
