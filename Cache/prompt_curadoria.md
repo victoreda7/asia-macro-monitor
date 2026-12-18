@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T16:23:12.675826+00:00
+Última coleta: 2026-12-18T16:32:43.908922+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1089
+  🇯🇵 Japão          1090
   🇨🇳 China          893
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
@@ -38,6 +38,7 @@ Total: 3000 manchetes
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
+  - [japan] Yen pares gains, dollar stable after fresh BOJ rate hike By Investing.com
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
   - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] 39 proposals were passed, including an additional supplementary budget totaling over 18.5 billion yen Kagoshim
-  - [korea] Why is SK hynix stock sliding today?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T16:23:12+00:00",
+      "published_utc": "2026-12-18T16:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
