@@ -7,24 +7,33 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T09:03:01.468122+00:00
+Última coleta: 2026-12-18T09:12:46.667708+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
+  🇯🇵 Japão          1091
   🇨🇳 China          882
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  722
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stocks mixed as AI concerns persist; ECB and BoJ boost euro and yen
+  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
+  - [japan] BOJ's Hike Seen to Have Limited Impact on Yen, Japanese Equities — Market Talk
+  - [japan] Yen Could Gain in 2027 Even if BOJ Slows Rate Hikes — Market Talk
+  - [japan] BOJ Governor Ueda: Rate hikes to continue
+  - [japan] Bank of Japan raises rates to 31-year high
   - [korea] [National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarter
+  - [japan] BOJ Hikes Rate to Highest Since 1995, Signals More Coming
   - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027
   - [taiwan] Central Bank: U.S. data center construction slows down but will not stop. AI risks affect the stock market thr
+  - [china] FAB Expands Global Funding Platform With Inaugural Renminbi Panda Bond
   - [china] Skychem Technology Plans To Acquire 70% Stake In High-Tech Material Firm For 546 Million Yuan
   - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold, and More
   - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold
   - [china] China’s tech giants seek to cut memory orders from Samsung, SK Hynix
+  - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
   - [japan] USD/JPY: Hawkish BoJ Hike Gives Yen a Chance
   - [japan] Japan yields retreat from highs, yen pares gains on BOJ's measured tone
   - [japan] BOJ Chief Keeps Guard Up Against Inflation After Rate Hike
@@ -47,16 +56,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan governor says he will “carefully watch” the impact of interest rate hikes (Kyodo News)
   - [japan] Asian stocks rise but AI worries linger, yen firms after BOJ hike
   - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
-  - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
   - [japan] Bank of Japan governor says interest rate hike is at an “appropriate pace” (Kyodo News)
-  - [japan] BREAKING NEWS: Ueda sees rate-hiking pace right, stabilizing inflation more difficult
-  - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high
-  - [japan] Bank of Japan governor says interest rate hike will be decided at every meeting (Kyodo News)
-  - [japan] BREAKING NEWS: BOJ to maintain rate-hike stance, weigh risks in deciding timing, pace: Ueda
-  - [japan] BREAKING NEWS: BOJ to check impact of AI, Mideast, forex on Japan economy, prices: Ueda
-  - [japan] ``Continue to raise policy interest rates,'' says Bank of Japan governor (Kyodo News)
-  - [japan] Bank of Japan Governor says ``accommodative financial environment'' even after interest rate hike (Kyodo News)
-  - [korea] Why is Samsung Electronics stock sliding today?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T09:03:01+00:00",
+      "published_utc": "2026-12-18T09:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
