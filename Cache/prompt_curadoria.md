@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T01:22:44.733540+00:00
+Última coleta: 2026-12-18T01:32:48.530358+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1019
-  🇨🇳 China          898
+  🇨🇳 China          899
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  772
+  🇰🇷 Coreia do Sul  771
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank launches 246.5 billion yuan overnight reverse repurchase operation
   - [japan] Japan Underlying Inflation Likely to Near 3% Next Year — Market Talk
   - [korea] Bank of Korea team leaders: “Today will be local relocation, tomorrow will we be in charge of base interest ra
   - [japan] Consumer price index rose 2.6% in November
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk
   - [china] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
   - [japan] Japan Nov core CPI rises 2.6% yr/yr
-  - [taiwan] Good Morning World》The central bank raised interest rates by half, ending the 10-year freeze on interest rates
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T01:22:45+00:00",
+      "published_utc": "2026-12-18T01:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
