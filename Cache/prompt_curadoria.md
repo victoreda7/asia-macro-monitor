@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T02:22:44.017908+00:00
+Última coleta: 2026-12-18T02:32:58.799113+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1020
+  🇯🇵 Japão          1024
   🇨🇳 China          902
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  767
+  🇰🇷 Coreia do Sul  763
 
 ## O que já está no feed (não repita)
 
+  - [japan] How serious are you? Is it OK if the Takaichi administration's "de-reflation" budget meets the "touchstone" of
+  - [japan] Japan eyes phased corporate tax hike by 2031 to help fund defence spending
   - [japan] Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Toky
   - [japan] Japan Core Inflation Likely to Hit 3% in December — Market Talk
   - [korea] What happens during a strike at the Bank of Korea? Are account transfers and base interest rate decisions okay
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform
   - [korea] South Korea's central bank faces relocation push as Japan passes food tax cut ahead of expected rate rise
   - [japan] Japan Consumer Inflation Picks Up Ahead of BOJ Rate Decision
-  - [japan] JAPAN NOV CORE-CORE CPI +2.2% Y/Y; OCT +2.2%
-  - [japan] MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T02:22:44+00:00",
+      "published_utc": "2026-12-18T02:32:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T02:22:44.017908+00:00",
- "collected_at_utc": "2026-12-18T02:22:44.017908+00:00",
+ "generated_at_utc": "2026-12-18T02:32:58.799113+00:00",
+ "collected_at_utc": "2026-12-18T02:32:58.799113+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1020,
+  "japan": 1024,
   "china": 902,
   "taiwan": 311,
-  "korea": 767
+  "korea": 763
  },
- "elapsed_s": 28.3,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T02:15:49+00:00"
+   "newest": "2026-12-18T02:17:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T02:19:05+00:00"
+   "newest": "2026-12-18T02:28:39+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T11:13:46+09:00"
+   "newest": "2026-12-18T11:22:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T23:44:40+00:00"
+   "newest": "2026-12-18T00:54:23+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T01:30:08+00:00"
+   "newest": "2026-12-18T02:26:44+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T02:20:15+00:00"
+   "newest": "2026-12-18T02:32:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:53:25+00:00"
+   "newest": "2026-12-18T02:11:19+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-18T11:00:00+09:00"
+   "newest": "2026-12-18T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "How serious are you? Is it OK if the Takaichi administration's \"de-reflation\" budget meets the \"touchstone\" of \"new national debt of 40 trillion yen or less\"? | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967693?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-18T02:30:00+00:00",
+   "title_original": "どこまで本気？高市政権の｢脱リフレ｣､予算編成で｢新規国債40兆円以下｣の\"試金石\"をクリアすればOKなのか | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d958a908140c99d9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan eyes phased corporate tax hike by 2031 to help fund defence spending",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R0KF:0-japan-eyes-phased-corporate-tax-hike-by-2031-to-help-fund-defence-spending/",
+   "published_utc": "2026-12-18T02:27:15+00:00",
+   "title_original": "Japan eyes phased corporate tax hike by 2031 to help fund defence spending",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cc427adb8d68650f"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1403,6 +1438,24 @@
    "live_wire": true,
    "manual": false,
    "id": "ac97ac868ed710a1"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Japan version of DBS, total 10.1 billion yen to rebuild the system; Children and Families Agency budget proposal (Asahi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ySzBFdzhyY3JERW50ZFJucEI0ZGEyM19NR3huNTM5WlljR2JQS093bFhIVzQwOGpwc0hYdzFlRmFoY1ltYjgteDJGRXZkZ1NuTVZHWTBITWtxZWMtUVBRaTBncXAxX1Z4cEZNQXZtMHJfLTJhSEFqalEzRTQySmM?oc=5",
+   "published_utc": "2026-12-17T21:01:00+00:00",
+   "title_original": "日本版DBS、システム作り直しに計101億円 こども家庭庁予算案（朝日新聞）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4a9600f61f54fb2b"
   },
   {
    "source_id": "toyo_keizai",
@@ -21184,6 +21237,23 @@
    "id": "a01b314daadb68ca"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
+   "published_utc": "2026-12-09T10:50:16+00:00",
+   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c80afab28815a0d9"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Yomiuri: Japan's Defense Ministry Seeks 9.5 Billion Yen to Support Industry",
@@ -21489,23 +21559,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e66b2275b9081eae"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMDNSaWY2czI3N0V2MGR1MjRTNTM3YmNZdXBsVi1WSkt5VE1lcjV1Z3JvRlVtQXVJbm1LbGhaQi1mSlpEX0pIZkFpOXJ1ak1scHFiRFNpVEx3c1B2THc?oc=5",
-   "published_utc": "2026-12-09T08:00:00+00:00",
-   "title_original": "Japan's Security Debate: Defense Budget, Non-Nuclear Policy in Focus - Today's Close-Up | NHK WORLD-JAPAN",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c80afab28815a0d9"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51343,6 +51396,24 @@
    "id": "16aefdadc8ea0282"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ policymaker calls for faster rate hikes | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KMVFocXBHZWlaQUFjQlZJaU1lMEtjU2cwSVpYYXFJdTFraXl1aTZOdGh4U1VCQ1VNY0hMaS03VmNtWVJIVHNWT2dudzZySVlNMEhqRV9Oblk0T0VBOW1SdzYwSQ?oc=5",
+   "published_utc": "2026-11-26T08:00:00+00:00",
+   "title_original": "BOJ policymaker calls for faster rate hikes | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "094b34a45a66c5c3"
+  },
+  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "Samsung Electronics, SK hynix rebound as U.S. chip stocks recover",
@@ -51923,77 +51994,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f810fbe02aeb3a8f"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Dollar steady after strong PCE data, won firms as BOK hikes interest rates",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-won-muted-after-bok-hikes-rates-dollar-steady-5052015",
-   "published_utc": "2026-11-26T04:48:40+00:00",
-   "title_original": "Dollar steady after strong PCE data, won firms as BOK hikes interest rates",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "46e65a052fc4eb13"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "South Korea's central bank raises interest rates for the third time this year, aiming to curb price rises",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261126de81753",
-   "published_utc": "2026-11-26T04:48:00+00:00",
-   "title_original": "韓国の中央銀行ことし3回目の利上げ 物価上昇抑えるねらい",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cfc913aac02d31fc"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Bank of Korea Hikes Rate as AI Boom Powers Growth, Inflation",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTTAzSnF0UXZLcGIzQnV0VXoxU2x5UF9Vb1JqNGtuVENiTGg0Z1FMNno4dTZRcVNFR1BHUE81QTg4QWpZOXdxbnhUb2RDT0VWbTBBM1dVVUUwTUh5M20zNHp0SmNkS0hMYUZBazZ2c09pNWdvMTdQa0NCRWNpZDdZRGFXME8zcnU1akZOWmNxcVZhOS1LS0pkdnpiaHdBa20yWVVtcWJfNlBwU0VGeGtXNHV3?oc=5",
-   "published_utc": "2026-11-26T04:45:00+00:00",
-   "title_original": "Bank of Korea Hikes Rate as AI Boom Powers Growth, Inflation",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "82d920ddb65b6751"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The Bank of Korea raised interest rates by 1 percentage point to 3.25%, a two-year high, and raised its GDP forecast for this year to 3.9%.",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TOWRBTWI4RGZJNlVhQndoRTBRTjRncUtuR3FISnNrNDBVUjZIZjdydkp3bkRYN3ZLc1pDbUM1WUVoek4ycnRBLW85bndELUxmVGo5TGVWdFMwMDF0Z3lN?oc=5",
-   "published_utc": "2026-11-26T04:37:00+00:00",
-   "title_original": "韓國央行升息1碼至3.25%創2年新高 上調今年GDP預估值至3.9%",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c0c9413555272db2"
   },
   {
    "source_id": "manual_ia",
