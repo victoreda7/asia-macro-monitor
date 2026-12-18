@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-18T15:53:07.278603+00:00",
- "collected_at_utc": "2026-12-18T15:53:07.278603+00:00",
+ "generated_at_utc": "2026-12-18T16:03:07.328679+00:00",
+ "collected_at_utc": "2026-12-18T16:03:07.328679+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 306,
   "korea": 712
  },
- "elapsed_s": 32.4,
+ "elapsed_s": 27.3,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -67,7 +51,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-18T14:31:56+00:00"
+   "newest": "2026-12-18T15:55:22+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T15:47:02+00:00"
+   "newest": "2026-12-18T15:59:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T15:25:15+00:00"
+   "newest": "2026-12-18T15:48:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-18T11:29:35+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-18T23:48:28+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-19T00:05:04+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T15:52:03+00:00"
+   "newest": "2026-12-18T16:01:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,10 +342,7 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "gn_cn_caixin",
