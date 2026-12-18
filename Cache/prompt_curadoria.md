@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T05:48:27.150129+00:00
+Última coleta: 2026-12-18T05:52:59.847524+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1075
-  🇨🇳 China          890
+  🇯🇵 Japão          1074
+  🇨🇳 China          891
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  726
 
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [japan] Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens
   - [japan] Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast
   - [japan] BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk
+  - [china] Micron warns export controls, China slowdown pressuring chip demand
   - [japan] [Today's Oha Biz December 18th (Friday)] Bank of Japan Monetary Policy Meeting 2nd day
   - [china] China seen holding lending rates for 19th month as Fed tightening looms
   - [japan] Bank of Japan raises key rate 25bps to 1.5%, highest since 1995
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises rates to 31-year high
   - [japan] BOJ Path to Further Tightening Fraught With Risks — Market Talk
   - [japan] Resilient U.S. Growth, Hawkish Fed Remain Hurdles to Yen Appreciation — Market Talk
-  - [china] The central bank launched a 246.5 billion yuan overnight reverse repurchase operation in the open market
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T05:48:27+00:00",
+      "published_utc": "2026-12-18T05:53:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
