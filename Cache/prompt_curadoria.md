@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T00:52:40.438116+00:00
+Última coleta: 2026-12-18T01:02:43.331861+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1017
+  🇯🇵 Japão          1019
   🇨🇳 China          898
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  774
+  🇰🇷 Coreia do Sul  772
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Inflation Expected to Accelerate Through Mid-2027 — Market Talk
+  - [taiwan] Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending
+  - [japan] Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023
   - [japan] Yen Consolidates Ahead of BOJ's Rate Decision — Market Talk
+  - [japan] Japan's core inflation accelerated to 2.6% in November and the market expects the Bank of Japan to raise inter
   - [japan] Japanese bond yields rise, extend weekly gains ahead of BOJ decision
   - [japan] Japan Inflation Points to Faster BOJ Rate Hikes — Market Talk
   - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Officials Reported Hundreds of Millions of Won in ‘Deposits’—A Closer Look Reveals ETFs Holding Samsung Electr
   - [china] Micron highlights pressure on chip demand caused by export controls and weakness in China
   - [japan] <Is that true? 〉The Bank of Japan says that ``the mechanism for increasing wages and prices has been restored,
-  - [japan] Breaking through the limits of the job-type that ``assigns people to jobs'' by combining it with a ``growth-or
-  - [japan] To correct the tax revenue disparity between Tokyo and local regions, the outline of the tax reform was decide
-  - [china] The yuan is chasing borrowers; the yen kept its investors
-  - [japan] Bank of Japan decides to raise interest rates on second day of monetary policy meeting today
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T00:52:40+00:00",
+      "published_utc": "2026-12-18T01:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
