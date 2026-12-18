@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T11:42:45.135710+00:00
+Última coleta: 2026-12-18T11:53:06.601405+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1085
-  🇨🇳 China          890
+  🇯🇵 Japão          1084
+  🇨🇳 China          891
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] 日銀・植田総裁 引き続き利上げする考え示す 就任後に利上げ7回 「適切なペース」（テレビ朝日系（ANN））
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
   - [japan] Banks continue to raise deposit interest rates
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets
   - [japan] Bank of Japan raises rates to 31-year high
   - [korea] Sejong Mayor Cho Sang-ho says, “The Bank of Korea’s essential policy functions should be located in the admini
-  - [korea] South Korea’s Vice Prime Minister hopes to export self-developed AI products and says he is negotiating with s
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T11:42:45+00:00",
+      "published_utc": "2026-12-18T11:53:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
