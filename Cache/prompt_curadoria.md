@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T01:52:54.772145+00:00
+Última coleta: 2026-12-18T02:02:46.963479+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1019
@@ -17,9 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ
-  - [china] 12月18日央行开展2465亿元隔夜逆回购操作
+  - [korea] What happens during a strike at the Bank of Korea? Are account transfers and base interest rate decisions okay
+  - [china] White House Blame Game Shows China's Strong Hand in Chip Export Fight — WSJ
   - [japan] Asian stocks rise after US tech rally, yen frail before BOJ
+  - [japan] Ações asiáticas sobem após alta no setor de tecnologia dos EUA; iene fraco antes do BOJ
+  - [china] On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.
   - [japan] Consumer price index in November increased by 2.6% compared to the same month last year
   - [korea] BOK workers protest government plan to relocate central bank out of Seoul
   - [china] CHINA PBOC CONDUCTS CNY246.5 BLN VIA O/N REVERSE REPO FRI
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] MNI JAPAN NOV CORE CPI +2.6% Y/Y; OCT +2.2%
   - [china] Micron flags pressure on chip demand from export controls, China weakness
   - [japan] JAPAN NOV CPI SERVICES (EX-OWNERS’ EQUIVALENT RENT) +1.9% VS. +1.9% IN OCT; GOODS (EX-FRESH FOOD) +3.8% VS. +3
-  - [japan] JAPAN NOV CPI: PROCESSED FOOD +2.1% (+0.52 POINT CONTRIBUTION) VS. +2.2% (+0.53 PT) IN OCT
-  - [japan] JAPAN NOV CPI: ENERGY PRICES +7.7% Y/Y (+0.57 POINT CONTRIBUTION) VS. +2.2% (+0.16 PT) IN OCT
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T01:52:55+00:00",
+      "published_utc": "2026-12-18T02:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
