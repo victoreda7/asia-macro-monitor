@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T07:53:05.656378+00:00
+Última coleta: 2026-12-18T08:02:45.304032+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -17,8 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
+  - [japan] Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo
+  - [korea] The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?
   - [japan] Bank of Japan Governor Ueda’s comments at news conference
+  - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
   - [japan] USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%
   - [japan] Japanese stocks held on to gains and ended higher as the Bank of Japan raised interest rates as expected | Sec
   - [korea] Opposition’s Im Lee-ja: ‘No Surprise BOK Relocation; It Would Undermine Independence and Threaten Financial St
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's new measures to promote global yuan use
   - [japan] BOJ Dissents Reflect Caution on Pace, Not Rate Hikes — Market Talk
   - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
-  - [japan] Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk
-  - [japan] Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T07:53:05+00:00",
+      "published_utc": "2026-12-18T08:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

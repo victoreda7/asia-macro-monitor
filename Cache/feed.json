@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-18T07:53:05.656378+00:00",
- "collected_at_utc": "2026-12-18T07:53:05.656378+00:00",
+ "generated_at_utc": "2026-12-18T08:02:45.304032+00:00",
+ "collected_at_utc": "2026-12-18T08:02:45.304032+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,13 +11,13 @@
   "taiwan": 307,
   "korea": 723
  },
- "elapsed_s": 27.1,
+ "elapsed_s": 29.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 46,
+   "count": 45,
    "error": "",
    "newest": "2026-12-18T12:40:00+09:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-18T07:33:59+00:00"
+   "newest": "2026-12-18T07:54:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T07:25:26+00:00"
+   "newest": "2026-12-18T07:54:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T16:42:26+09:00"
+   "newest": "2026-12-18T16:54:50+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T16:48:31+09:00"
+   "newest": "2026-12-18T16:54:50+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T07:52:09+00:00"
+   "newest": "2026-12-18T08:01:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,63 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T05:00:00+00:00"
+   "newest": "2026-12-18T07:45:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Liberal Democratic Party Restoration Tax Reform Outline decided to correct tax revenue disparity between Tokyo and local regions",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+   "published_utc": "2026-12-18T07:54:50+00:00",
+   "title_original": "自民 維新 税制改正大綱決定 東京と地方の税収格差是正へ",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "59304ccf232943dd"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "이코노미스트",
+   "title_en": "The base interest rate is rising... Home loan interest rate ‘fixed vs. variable’: How to choose?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYWlljYzlGTE1nX3NzMXBuYmN4MDgtcnlxakEzNE1pOGNXYTJEeDdCeVdHYmJZQUVGT2V4TS12T3cyMjVQLTdzMVQwMTc2X1hpYTFfV0tUMXlWMk5Id2FDRjR3?oc=5",
+   "published_utc": "2026-12-18T07:45:00+00:00",
+   "title_original": "기준금리 오르는데…주담대 금리 ‘고정 vs 변동’ 선택은?",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5e7f77298f9b00e"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan Governor Ueda’s comments at news conference",
+   "url": "https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348",
+   "published_utc": "2026-12-18T07:43:16+00:00",
+   "title_original": "Bank of Japan Governor Ueda’s comments at news conference",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0f58570a9fd8ea2a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -360,23 +412,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5b5329445e76f845"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan Governor Ueda’s comments at news conference",
-   "url": "https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348",
-   "published_utc": "2026-12-18T07:18:38+00:00",
-   "title_original": "Bank of Japan Governor Ueda’s comments at news conference",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f58570a9fd8ea2a"
   },
   {
    "source_id": "tradingview_live",
@@ -1599,24 +1634,6 @@
    "id": "7b38d08dea5afcf5"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Tokyo and local areas",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
-   "published_utc": "2026-12-18T04:43:00+00:00",
-   "title_original": "自民 維新 税制改正大綱了承 東京と地方の税収格差是正へ",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b10126e040c310ab"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "Bank of Japan Raises Policy Rate Further to 1.5% from 1.25% to Anchor Inflation Around Its 2% Target, Vows to Continue Raising Rates",
@@ -2573,9 +2590,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "Sohu",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVG1KMTlPWE1rNURuTFI3Mm12bVhFQzU4aUhnckFJQXVsRnc1RVlleldnVWYxWFFFMjlab1pMSXRLd2E0Szd2ZEswTmFJbkpTOFB1S1RkOE9NR0t3TlFUMEh3b2kydTFTeFBOZlo3Qm5pcnNlQTVKdk85RlpOM3NfN0tmZjVEdXJi?oc=5",
    "published_utc": "2026-12-18T01:45:19+00:00",
    "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
    "region": "china",
@@ -2587,7 +2604,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4ff9c9593efdee0a"
+   "id": "dca39d1bd32940d8"
   },
   {
    "source_id": "nhk_economy",
@@ -4271,8 +4288,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -4286,7 +4303,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51972,24 +51989,6 @@
    "live_wire": false,
    "manual": false,
    "id": "90197cbf99ec0349"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "MBC 뉴스",
-   "title_en": "“Confident of next year’s growth rate of 4.1%”... Bank of Korea steps on austerity pedal",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OMVdGcjBhdDYySjYwRkU0SndDY29IVENuVTJtZEdmYWE4OGdENXpyaWJJVl94MkQ0eEo4Mjc0OUZDc3RhLTFobFRPVXR5dTZwWVhpcU5TMmlCRkhleWhLck56aXE1MkVfWDZfd1dld2dsampYXzdaddIBeEFVX3lxTFBVWDhGZ21FZ1ZpdEROSndqenlUdlVVbTNXN0Zwa2dxRXlkQVFudTdINWlHNUJxb3hHNVdIV1JHTlR2dTE0RE5LaUxzdjlrcUF3TWltSnZHV2R1RHhrMHJjeG1nb0QzYTI2S3N5bjA4NVEyM1gyQ1pDNg?oc=5",
-   "published_utc": "2026-11-26T15:02:27+00:00",
-   "title_original": "\"내년 성장률 4.1% 자신\"‥긴축 페달 밟은 한은",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "31036103852822be"
   },
   {
    "source_id": "manual_ia",
