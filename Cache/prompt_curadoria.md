@@ -7,23 +7,29 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T03:12:59.676908+00:00
+Última coleta: 2026-12-18T03:22:46.626800+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1052
-  🇨🇳 China          898
+  🇯🇵 Japão          1056
+  🇨🇳 China          897
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  743
+  🇰🇷 Coreia do Sul  740
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
+  - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
+  - [japan] BREAKING NEWS: Japan's economy, prices moving generally in line with outlook report: BOJ
+  - [japan] Investors react to BOJ’s decision to raise rates
+  - [japan] Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike
+  - [japan] Stock price rose more than 1,100 yen at one point, recovered to the 60,000 yen level Buy orders related to AI 
   - [japan] BOJ: IT'S VITAL TO STABILIZE UNDERLYING CPI AT 2%
   - [japan] BOJ SEES MORE HIKES TO ADJUST FNCL CONDITIONS
   - [japan] BOJ: FINANCIAL CONDITIONS REMAIN ACCOMMODATIVE
   - [japan] Bank of Japan Raises Rates to Highest Since 1995
   - [japan] BOJ RAISES POLICY RATE THREE TIMES IN 2026
   - [japan] BOJ'S RATE HIKE SINCE SEPTEMBER
-  - [japan] Investors react to BOJ's decision to raise rates
+  - [japan] BOJ raises interest rates to 31-year high
   - [japan] BOJ ALSO REPEATS: THERE’S RISK OF UNDERLING INFLATION DEVIATING UPWARD ABOVE BANK’S 2% PRICE STABILITY TARGET
   - [japan] BREAKING NEWS: BOJ to consider timing, pace of policy adjustment while examining risks
   - [japan] Mitsui & Co., Ltd. - To Expand Share Buyback Plan To Up To 80 Million Shares Worth 300 Billion Yen
@@ -32,7 +38,6 @@ Total: 3000 manchetes
   - [japan] BOJ raises rates to 1.5%, most hikes in a single year since 1989
   - [japan] BOJ: TO CONTINUE HIKING RATES IN LINE WITH GDP, CPI, GIVEN UNDERLYING INFLATION LARGELY CONSISTENT WITH 2% TAR
   - [japan] Bank of Japan decides to raise policy interest rate to 1.5% in response to price rise risk, raising interest r
-  - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] BOJ REPEATS: FINANCIAL CONDITIONS WILL REMAIN ACCOMMODATIVE AFTER TODAY’S RATE HIKE
   - [korea] SK hynix, South Korean Government Advance Chey Tae-won’s Environmental Performance Credit Plan
   - [japan] BREAKING NEWS: BOJ says financial conditions accommodative, to continue raising key rate
@@ -41,7 +46,6 @@ Total: 3000 manchetes
   - [korea] SK hynix, Budget Ministry eye advance purchases of carbon removal credits
   - [japan] Bank of Japan to raise policy interest rate to 1.5%
   - [japan] BOJ BOARD MEMBERS ASANO, SATO CALL FOR NO CHANGE IN POLICY RATE, ARGUING BOARD SHOULD CONFIRM CUMULATIVE EFFEC
-  - [japan] BOJ raises interest rates to 31-year high
   - [japan] Bank of Japan raises interest rates three times a year for the first time in 37 years (Kyodo News)
   - [japan] BOJ BOARD DECIDES TO RAISE OVERNIGHT INTEREST RATE TARGET TO 1.50% FROM 1.25% IN 7TH RATE HIKE IN CURRENT CYCL
   - [japan] BOJ BOARD VOTE ON SHORT-TERM RATE TARGET IS 7 TO 2
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises policy interest rate to around 1.5% (Kyodo News)
   - [japan] Bank of Japan raises interest rates to 1.5% for third time this year, first time in 37 years (Kyodo News)
   - [japan] (Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)
-  - [japan] Change in the Guideline for Money Market Operations
-  - [japan] Bank of Japan to raise policy rate to around 1.5% What is the key to curbing price fluctuations? (NTV NEWS NNN
-  - [japan] Japan's Nikkei rises as tech shares join global AI rally; BOJ in focus
-  - [china] Micron warns of export controls and weak Chinese demand, memory chip market under pressure | International
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T03:13:00+00:00",
+      "published_utc": "2026-12-18T03:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
