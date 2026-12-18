@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T08:42:46.932425+00:00
+Última coleta: 2026-12-18T08:53:03.415860+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Expert: BOJ likely to keep raising rates into next year
   - [japan] BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027
   - [china] Skychem Technology Plans To Acquire 70% Stake In High-Tech Material Firm For 546 Million Yuan
   - [japan] Forex Market Highlights: Yen Rises After BOJ Hike, Pound Surprised by BOE Hold, and More
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [Tokyo Foreign Exchange] Dollar, high 160 yen level = adjustment selling before Bank of Japan governor's confe
   - [japan] Investors react to BOJ’s decision to raise rates
   - [japan] Watch BOJ Governor Ueda's press conference (Japanese only)
-  - [japan] Broadcast: Bank of Japan Governor's Conference Interest Rate Raise Decision
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T08:42:47+00:00",
+      "published_utc": "2026-12-18T08:53:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
