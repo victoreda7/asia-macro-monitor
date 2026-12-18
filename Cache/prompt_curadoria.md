@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T22:52:43.898534+00:00
+Última coleta: 2026-12-18T23:02:59.610051+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion
   - [korea] President Lee Says Bank of Korea's Independence Won't Exempt It From Move for Balanced Development
   - [japan] The Bank of Japan has decided to raise its policy interest rate to 1.5%, but... Those who react emotionally to
   - [japan] The Bank of Japan has decided to raise the policy interest rate to 1.5%, but the "market mechanism" that peopl
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
   - [japan] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
-  - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T22:52:44+00:00",
+      "published_utc": "2026-12-18T23:02:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
