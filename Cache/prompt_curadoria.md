@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T07:33:03.363777+00:00
+Última coleta: 2026-12-18T07:43:02.116861+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1086
@@ -18,15 +18,17 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
+  - [japan] Bank of Japan Governor Ueda’s comments at news conference
   - [japan] USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%
   - [japan] Japanese stocks held on to gains and ended higher as the Bank of Japan raised interest rates as expected | Sec
   - [korea] Opposition’s Im Lee-ja: ‘No Surprise BOK Relocation; It Would Undermine Independence and Threaten Financial St
   - [japan] Maintaining an accommodative environment and continuing to raise interest rates in line with economic, price a
   - [japan] BREAKING NEWS: Financial conditions remain accommodative after latest hike: BOJ Ueda
   - [japan] BREAKING NEWS: BOJ chief says signs may be emerging of cumulative rate hikes
+  - [japan] BOJ Raises Rates to Highest Level in 31 Years
   - [japan] Asian stocks rise but AI worries linger, yen firms after BOJ hike
-  - [japan] Bank of Japan Governor Ueda’s comments at news conference
   - [korea] South Korea eyes AI exports as foreign interest grows, deputy PM says
+  - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
   - [japan] Bank of Japan governor says interest rate hike is at an “appropriate pace” (Kyodo News)
   - [japan] BREAKING NEWS: Ueda sees rate-hiking pace right, stabilizing inflation more difficult
   - [japan] Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JPMorgan, BofA to help finance $21 billion Japan-backed US chip project
   - [japan] Hawkish BOJ Statement Signals Need, Room for More Hikes — Market Talk
   - [japan] Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan
-  - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
-  - [korea] Tightened power grid rules stall foreign, local AI data center builds
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T07:33:03+00:00",
+      "published_utc": "2026-12-18T07:43:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
