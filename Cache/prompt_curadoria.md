@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T15:23:01.358364+00:00
+Última coleta: 2026-12-18T15:33:12.253508+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
   - [china] LVGEM (China) Real Estate Investment Says Property Sold For HK$2.7 Billion Under Agreement Dated November 13, 
   - [japan] COMMENT: Fed to lead global swing to rate cuts in 2027 as Japan keeps tightening - Capital Economics
   - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
@@ -33,11 +34,11 @@ Total: 3000 manchetes
   - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
-  - [japan] Yen wavers after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
   - [japan] Bank of Japan Governor Ueda indicates intention to continue raising interest rates 7 times since taking office
   - [china] Micron shares slide as export curbs, weak China demand cloud outlook
+  - [japan] BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News
   - [china] India tightens curbs on Chinese solar cells in clean energy projects from January 1
   - [japan] Banks continue to raise deposit interest rates
   - [china] Agricultural Bank Of China To Invest 5 Billion Yuan In China Internet Investment Fund
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — WSJ
   - [japan] November consumer price index increased by 2.6% compared to the same month last year [Consumption sites]
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
-  - [japan] Bank of Japan raises interest rate to 1.5% (Kyodo News): Governor: “Forex market trends are an important facto
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T15:23:01+00:00",
+      "published_utc": "2026-12-18T15:33:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

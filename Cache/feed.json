@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-18T15:23:01.358364+00:00",
- "collected_at_utc": "2026-12-18T15:23:01.358364+00:00",
+ "generated_at_utc": "2026-12-18T15:33:12.253508+00:00",
+ "collected_at_utc": "2026-12-18T15:33:12.253508+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 306,
   "korea": 713
  },
- "elapsed_s": 42.9,
+ "elapsed_s": 32.7,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-18T15:12:40+00:00"
+   "newest": "2026-12-18T15:27:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,23 +187,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:39:20+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-18T23:48:28+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T00:05:04+09:00"
+   "newest": "2026-12-18T11:29:35+00:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T12:43:26+00:00"
+   "newest": "2026-12-18T14:47:34+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T15:22:28+00:00"
+   "newest": "2026-12-18T15:32:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,8 +342,29 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0HA:0-yen-wavers-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/",
+   "published_utc": "2026-12-18T15:23:29+00:00",
+   "title_original": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "de8fd41bcef8ec6e"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -623,24 +644,6 @@
    "id": "56b9c30d9e28f6a3"
   },
   {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
-   "published_utc": "2026-12-18T12:19:02+00:00",
-   "title_original": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dc2f23ed1b8dd4b8"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk",
@@ -707,6 +710,24 @@
    "live_wire": true,
    "manual": false,
    "id": "b29a24316c5ef8df"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+   "published_utc": "2026-12-18T11:29:35+00:00",
+   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "tradingview_live",
@@ -1978,24 +1999,6 @@
    "id": "946b8019cc515b0b"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%",
-   "url": "https://www.tradingview.com/news/tradingview:0e8536d62094b:0-usdjpy-yen-edges-higher-as-bank-of-japan-raises-interest-rates-to-31-year-high-of-1-5/",
-   "published_utc": "2026-12-18T07:15:03+00:00",
-   "title_original": "USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4dcd3433a7fc593e"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Exchange rates and important factors in monetary policy decisions Bank of Japan Governor Ueda (Jiji Press)",
@@ -2346,24 +2349,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ec348db2d2231ad8"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
-   "published_utc": "2026-12-18T06:30:35+00:00",
-   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52010,6 +51995,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f6afab42efc00ad9"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Trade Statistics (First 10 Days of November 2026 [Provisional])",
+   "url": "https://www.mof.go.jp/outside_link/20261126113848.html",
+   "published_utc": "2026-11-26T23:50:00+00:00",
+   "title_original": "Trade Statistics (First 10 Days of November 2026 [Provisional])",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8cacaaa795289fbf"
   },
   {
    "source_id": "manual_ia",
