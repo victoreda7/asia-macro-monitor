@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T12:43:03.658202+00:00",
- "collected_at_utc": "2026-12-18T12:43:03.658202+00:00",
+ "generated_at_utc": "2026-12-18T12:52:47.392929+00:00",
+ "collected_at_utc": "2026-12-18T12:52:47.392929+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1080,
-  "china": 894,
-  "taiwan": 308,
-  "korea": 718
+  "japan": 1081,
+  "china": 895,
+  "taiwan": 307,
+  "korea": 717
  },
- "elapsed_s": 28.0,
+ "elapsed_s": 28.7,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -49,9 +49,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 206,
+   "count": 207,
    "error": "",
-   "newest": "2026-12-18T10:27:09+00:00"
+   "newest": "2026-12-18T12:50:46+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:34:00+00:00"
+   "newest": "2026-12-18T04:48:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-18T12:30:20+00:00"
+   "newest": "2026-12-18T12:40:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T21:38:49+09:00"
+   "newest": "2026-12-18T21:49:37+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T12:41:59+00:00"
+   "newest": "2026-12-18T12:52:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "AASTOCKS",
+   "title_en": "UBS Expects BOJ to Raise Rates Again in Apr Next Year",
+   "url": "https://www.tradingview.com/news/moodys:932ba8a71f2b4:0-ubs-expects-boj-to-raise-rates-again-in-apr-next-year/",
+   "published_utc": "2026-12-18T12:51:41+00:00",
+   "title_original": "UBS Expects BOJ to Raise Rates Again in Apr Next Year",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4b1ec3e005a170ae"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de94018",
+   "published_utc": "2026-12-18T12:49:37+00:00",
+   "title_original": "インフラ輸出戦略を改定へ“2030年の受注額目標を50兆円に”",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "aa8b39abb77d24d7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Businessworld",
+   "title_en": "Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation",
+   "url": "https://www.tradingview.com/news/moodys:69bec3e8ff35e:0-chinese-court-convicts-manufacturer-for-counterfeiting-havells-trademark-orders-rmb-30-000-compensation/",
+   "published_utc": "2026-12-18T12:48:07+00:00",
+   "title_original": "Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5707d4c16f291421"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -1597,6 +1649,23 @@
    "id": "1612ea65f7672747"
   },
   {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi attended the third national and local consultation forum in 2026.",
+   "url": "https://www.kantei.go.jp/jp/105/actions/202612/18kunitochihou.html",
+   "published_utc": "2026-12-18T07:30:00+00:00",
+   "title_original": "高市総理は令和８年度第３回国と地方の協議の場に出席しました。",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5e95809d30768fd"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says",
@@ -2196,24 +2265,6 @@
    "id": "f4d07259dc75383b"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Little Moved by BOJ Hike as Focus Turns to Ueda — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261218000326:0-yen-little-moved-by-boj-hike-as-focus-turns-to-ueda-market-talk/",
-   "published_utc": "2026-12-18T06:16:00+00:00",
-   "title_original": "Yen Little Moved by BOJ Hike as Focus Turns to Ueda — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d03f8cf93a4c2273"
-  },
-  {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "China's new measures to promote global yuan use",
@@ -2229,23 +2280,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ff140f5dc41850ba"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Dissents Reflect Caution on Pace, Not Rate Hikes — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261218000300:0-boj-dissents-reflect-caution-on-pace-not-rate-hikes-market-talk/",
-   "published_utc": "2026-12-18T06:15:00+00:00",
-   "title_original": "BOJ Dissents Reflect Caution on Pace, Not Rate Hikes — Market Talk",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "37ff7e9e60c8c784"
   },
   {
    "source_id": "investing_econ",
@@ -51979,41 +52013,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3a9a5b56ed9182f9"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Hee-yong Jeong, “Despite the interest rate hike by the Bank of Korea, the government is expanding its budget… The misalignment must stop.”",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5weHIzQlVBamc5VlhTLVNRdGlKTjgyVzA5anlJRENvdmF6ZmoyWnN3QVN6bXVxM0V1OGVTNXB5YzUxU0d5RlpoZHV5V1VEeGpxNHJqdXpvWkpTemFj?oc=5",
-   "published_utc": "2026-11-27T00:03:00+00:00",
-   "title_original": "정희용 \"한은 금리 인상에도 정부는 확장재정…엇박자 멈춰야\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f8bff8e9df662a0d"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "From satellites to AI chips: Global space startups turn to Taiwan for growth",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1lKdFZ6N1pFT0oxUGxiSXk4M0l4OS1SNnV2S3hpNkZYN0Rob1BCOFJ4ajBEalFWazdVUUg1RXR3YjFHNkJHampqaEVQUlV0Smk3eWxVbDR0YzMySTZyUXlsSzNHYlc4aEpSaTlmekxJRWNqVW5LaFIzZUVIaGIxdHVpYk1Yam5URHlmUA?oc=5",
-   "published_utc": "2026-11-27T00:00:00+00:00",
-   "title_original": "From satellites to AI chips: Global space startups turn to Taiwan for growth",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6e6689d7134d2e31"
   },
   {
    "source_id": "manual_ia",

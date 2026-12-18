@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T12:43:03.658202+00:00
+Última coleta: 2026-12-18T12:52:47.392929+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
-  🇨🇳 China          894
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  718
+  🇯🇵 Japão          1081
+  🇨🇳 China          895
+  🇹🇼 Taiwan         307
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] UBS Expects BOJ to Raise Rates Again in Apr Next Year
+  - [japan] Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”
+  - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
   - [japan] BOJ Could Struggle to Raise Rates in 2027 After New Appointments — Market Talk
   - [china] Geely Holding - Announces Manufacturing Agreements In Europe And China
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
   - [korea] Hyundai nearly doubles data center budget on global backing in $9.7 bn Korean AI push
   - [japan] Stocks mixed as AI concerns persist; ECB and BoJ boost euro and yen
-  - [japan] BOJ's Hike Seen to Have Limited Impact on Yen, Japanese Equities — Market Talk
-  - [japan] Yen Could Gain in 2027 Even if BOJ Slows Rate Hikes — Market Talk
-  - [japan] [Illustration] Bank of Japan raises interest rate to 1.5%, keeping an eye on upward movement in prices, "Forei
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T12:43:03+00:00",
+      "published_utc": "2026-12-18T12:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
