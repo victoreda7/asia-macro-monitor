@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T07:22:48.259797+00:00
+Última coleta: 2026-12-18T07:33:03.363777+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1085
-  🇨🇳 China          885
+  🇯🇵 Japão          1086
+  🇨🇳 China          884
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [japan] Toyota Labour Union To Ask For Base Salary Increase Of 15,000 Yen A Month For 2027, Nikkei Says
   - [japan] USDJPY: Yen Edges Higher as Bank of Japan Raises Interest Rates to 31-Year High of 1.5%
+  - [japan] Japanese stocks held on to gains and ended higher as the Bank of Japan raised interest rates as expected | Sec
+  - [korea] Opposition’s Im Lee-ja: ‘No Surprise BOK Relocation; It Would Undermine Independence and Threaten Financial St
   - [japan] Maintaining an accommodative environment and continuing to raise interest rates in line with economic, price a
   - [japan] BREAKING NEWS: Financial conditions remain accommodative after latest hike: BOJ Ueda
   - [japan] BREAKING NEWS: BOJ chief says signs may be emerging of cumulative rate hikes
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Sanofi: Dupixent Gets Marketing, Manufacturing Authorization in Japan
   - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
   - [korea] Tightened power grid rules stall foreign, local AI data center builds
-  - [japan] Bank of Japan raises interest rate three times a year to around 1.5% for the first time in 37 years (ABEMA TIM
-  - [japan] What will happen to the discussion on the Bank of Japan's "interest rate cuts"? (TBS CROSS DIG with Bloomberg)
-  - [japan] Bank of Japan raises interest rates for the third time this year to around 1.5%; Governor Ueda attends press c
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T07:22:48+00:00",
+      "published_utc": "2026-12-18T07:33:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
