@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-18T04:53:03.362514+00:00",
- "collected_at_utc": "2026-12-18T04:53:03.362514+00:00",
+ "generated_at_utc": "2026-12-18T05:03:03.194771+00:00",
+ "collected_at_utc": "2026-12-18T05:03:03.194771+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1074,
-  "china": 889,
+  "china": 890,
   "taiwan": 308,
-  "korea": 729
+  "korea": 728
  },
- "elapsed_s": 52.0,
+ "elapsed_s": 30.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T04:42:22+00:00"
+   "newest": "2026-12-18T04:45:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-18T04:24:18+00:00"
+   "newest": "2026-12-18T04:42:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T04:18:45+00:00"
+   "newest": "2026-12-18T04:21:44+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-18T03:04:46+00:00"
+   "newest": "2026-12-18T05:01:00+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T04:21:33+00:00"
+   "newest": "2026-12-18T04:43:14+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T01:06:26+00:00"
+   "newest": "2026-12-18T03:53:47+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-18T04:51:57+00:00"
+   "newest": "2026-12-18T05:01:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:50:56+00:00"
+   "newest": "2026-12-18T01:42:17+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T04:19:02+00:00"
+   "newest": "2026-12-18T04:40:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S15G:0-nihon-flush-co-ltd-concerning-establishment-of-a-subsidiary-in-china/",
+   "published_utc": "2026-12-18T05:01:15+00:00",
+   "title_original": "Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "269c1a2470d13837"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Finance Ministry calls BOK strike 'excessive' amid relocation dispute",
+   "url": "https://www.koreaherald.com/article/10974039",
+   "published_utc": "2026-12-18T05:01:00+00:00",
+   "title_original": "Finance Ministry calls BOK strike 'excessive' amid relocation dispute",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe9f928cef5775"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -415,8 +449,8 @@
    "id": "90e49c530d242d60"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Tokyo and local areas",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
    "published_utc": "2026-12-18T04:43:35+00:00",
@@ -430,7 +464,25 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3fc3fd99dda7aea8"
+   "id": "b10126e040c310ab"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+   "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+   "published_utc": "2026-12-18T04:42:22+00:00",
+   "title_original": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0a65c2fe29c0f4f"
   },
   {
    "source_id": "tradingview_live",
@@ -449,6 +501,25 @@
    "live_wire": true,
    "manual": false,
    "id": "fd5d2f8fb6be5865"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Raising interest rates to fight inflation and worrying about weak consumption, the Bank of Japan faces policy dilemmas | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4td0JZTFd6cHlqa0hkSUNLRWFWdlFBcEd5RW1Jb0k2SVpvNU10bUc2UHdYNkhGRmZuVWY0TG5aSGtTZTU3MXFDNlRGazd5Qi1KNTZyN0loengwMzJnZXhz?oc=5",
+   "published_utc": "2026-12-18T04:40:00+00:00",
+   "title_original": "升息抗通膨又擔憂消費疲弱日本央行面臨政策兩難| 國際",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "112f88e831d07cd7"
   },
   {
    "source_id": "yahoo_business",
@@ -627,6 +698,24 @@
    "id": "6cb8e43572c61f80"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV1FFQkdHamJiT3FrWGdNeFM1NXROdG1DOWdILWN2elRQX0RnYXdsbWIxWm9DaFp2UzNCdW9JZ2pLZnltemtIbUF6eC1Cc2FVaU4ydW5OeFhfRDY0VVlaZk1xMzV5MG5pRXRkVWQ5UmhuOEpXc3hibm52enQ5RkRKUmJYVXNPZVR0SXZTS1VxYmF5NFkxRS1mNy0xSW4wVTlGd3FDNlo5THFBUnRFbnFmTkx5bElYV3doS0h6ZWpONWpEZw?oc=5",
+   "published_utc": "2026-12-18T04:21:44+00:00",
+   "title_original": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c7a8aca8d46b0ca"
+  },
+  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "Bank of Japan raises rates to 31-year high",
@@ -660,24 +749,6 @@
    "live_wire": true,
    "manual": false,
    "id": "38d460ad4b34eac1"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV1FFQkdHamJiT3FrWGdNeFM1NXROdG1DOWdILWN2elRQX0RnYXdsbWIxWm9DaFp2UzNCdW9JZ2pLZnltemtIbUF6eC1Cc2FVaU4ydW5OeFhfRDY0VVlaZk1xMzV5MG5pRXRkVWQ5UmhuOEpXc3hibm52enQ5RkRKUmJYVXNPZVR0SXZTS1VxYmF5NFkxRS1mNy0xSW4wVTlGd3FDNlo5THFBUnRFbnFmTkx5bElYV3doS0h6ZWpONWpEZw?oc=5",
-   "published_utc": "2026-12-18T04:18:45+00:00",
-   "title_original": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c7a8aca8d46b0ca"
   },
   {
    "source_id": "tradingview_live",
@@ -1021,24 +1092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c387ed6a9ab3fce5"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Asian stocks gain after US tech rally, yen frail as BOJ hikes",
-   "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-   "published_utc": "2026-12-18T03:18:38+00:00",
-   "title_original": "Asian stocks gain after US tech rally, yen frail as BOJ hikes",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f9d9e45a491a414"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -1598,24 +1651,6 @@
    "live_wire": false,
    "manual": false,
    "id": "78fe1953449d9530"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "BOJ BOARD DECIDES TO RAISE OVERNIGHT INTEREST RATE TARGET TO 1.50% FROM 1.25% IN 7TH RATE HIKE IN CURRENT CYCLE BEGUN IN MARCH 2024",
-   "url": "https://www.tradingview.com/news/macenews:1930dd75c094b:0-boj-board-decides-to-raise-overnight-interest-rate-target-to-1-50-from-1-25-in-7th-rate-hike-in-current-cycle-begun-in-march-2024/",
-   "published_utc": "2026-12-18T02:56:00+00:00",
-   "title_original": "BOJ BOARD DECIDES TO RAISE OVERNIGHT INTEREST RATE TARGET TO 1.50% FROM 1.25% IN 7TH RATE HIKE IN CURRENT CYCLE BEGUN IN MARCH 2024",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c67cfafbf679d695"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -3699,8 +3734,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -3714,7 +3749,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51952,40 +51987,6 @@
    "live_wire": false,
    "manual": false,
    "id": "81c89bc2dd8a3de8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron - report",
-   "url": "https://www.tradingview.com/news/seekingalpha:d6671891d094b:0-huawei-eyes-ai-memory-market-dominated-by-samsung-sk-hynix-micron-report/",
-   "published_utc": "2026-11-26T09:50:00+00:00",
-   "title_original": "Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron - report",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8a145b702274d85f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron",
-   "url": "https://www.tradingview.com/news/seekingalpha:d6671891d094b:0-huawei-eyes-ai-memory-market-dominated-by-samsung-sk-hynix-micron/",
-   "published_utc": "2026-11-26T09:50:00+00:00",
-   "title_original": "Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "918de4a9aa12dbcb"
   },
   {
    "source_id": "manual_ia",

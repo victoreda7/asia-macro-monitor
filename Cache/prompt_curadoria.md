@@ -7,22 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T04:53:03.362514+00:00
+Última coleta: 2026-12-18T05:03:03.194771+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
-  🇨🇳 China          889
+  🇨🇳 China          890
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  729
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [china] Nihon Flush Co Ltd - Concerning Establishment Of A Subsidiary In China
+  - [korea] Finance Ministry calls BOK strike 'excessive' amid relocation dispute
   - [japan] BOJ on Track to Raise Rates Further Amid Mounting Inflation Concerns — Market Talk
   - [japan] Bank Of Japan Hikes Rate By 25 Bps As Expected
   - [japan] Japan's Nikkei extends gains, yen remains firm after BOJ rate hike
   - [japan] Kioxia To Acquire Toshiba's Semiconductor Product Assembly Business In The Philippines, Nikkei Reports
   - [japan] Liberal Democratic Party Restoration tax reform outline approved to correct tax revenue disparity between Toky
+  - [japan] Asian stocks rise after US tech rally, yen steady as BOJ hikes
   - [japan] Bank of Japan Raises Policy Rate Further to 1.5% from 1.25% to Anchor Inflation Around Its 2% Target, Vows to 
+  - [japan] Raising interest rates to fight inflation and worrying about weak consumption, the Bank of Japan faces policy 
   - [japan] Bank of Japan raises interest rate to 1.5% Your voice
   - [japan] Post a comment on "Bank of Japan's interest rate hike" Everyone's thread
   - [japan] Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap
@@ -33,9 +37,9 @@ Total: 3000 manchetes
   - [japan] Japan's Wage-Consumption Cycle Warrants Caution Against Aggressive BOJ Tightening — Market Talk
   - [japan] Bank of Japan decides to raise interest rate to 1.5%, first rate hike three times a year since bubble period
   - [japan] Bank of Japan Raises Rates to Highest Since 1995 — Update
+  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
   - [japan] Bank of Japan raises rates to 31-year high
   - [japan] BOJ Path to Further Tightening Fraught With Risks — Market Talk
-  - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance By Investing.com
   - [japan] Resilient U.S. Growth, Hawkish Fed Remain Hurdles to Yen Appreciation — Market Talk
   - [china] The central bank launched a 246.5 billion yuan overnight reverse repurchase operation in the open market
   - [japan] Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ hikes interest rates by 25 bps as expected in third raise this year
   - [china] China's new measures to promote global yuan use
   - [japan] Nikkei Stock Average Rises 1.3% to 60535.96; Was up 1.0% Prior to BOJ Decision
-  - [japan] Nikkei Stock Average Extends Gains After Midday Break, BOJ Rate Decision
-  - [japan] Bank of Japan Raises Rates to Highest Since 1995
-  - [japan] Bank of Japan raises interest rate to 1.5%, interest rate hits 31-year high | International
-  - [japan] Asian stocks gain after US tech rally, yen frail as BOJ hikes
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T04:53:03+00:00",
+      "published_utc": "2026-12-18T05:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
