@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T13:02:44.677558+00:00",
- "collected_at_utc": "2026-12-19T13:02:44.677558+00:00",
+ "generated_at_utc": "2026-12-19T13:12:46.380269+00:00",
+ "collected_at_utc": "2026-12-19T13:12:46.380269+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1094,
+  "japan": 1095,
   "china": 878,
-  "taiwan": 311,
+  "taiwan": 310,
   "korea": 717
  },
- "elapsed_s": 27.7,
+ "elapsed_s": 28.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
    "newest": "2026-12-19T12:45:53+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T12:10:28+00:00"
+   "newest": "2026-12-19T11:15:35+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T09:00:32+00:00"
+   "newest": "2026-12-19T05:28:19+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T12:51:38+00:00"
+   "newest": "2026-12-19T13:05:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T07:43:39+00:00"
+   "newest": "2026-12-19T10:44:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T09:29:49+00:00"
+   "newest": "2026-12-19T12:48:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan raised interest rates on December 18th. The interest rate for depositing 1 million yen in a Japan Post Bank regular savings account for one year is 5,578 yen. Should you make a regular deposit now that interest rates are rising? Or is it better to invest? (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ocDMxYVJEWHJNcTdsVURDRDNCUnVmUlp4WG9uYS1qbEk2eU1JckNOOUVBM0l6T1BtakxDYmFicXJFcjBxcXVYYUZ6UXNXTmVKZWFfTFVMenM4NmQ2al92MmtGWk00amdvRVlUZURFWVZQMEoydHBmU0tMRVdaSW8?oc=5",
+   "published_utc": "2026-12-19T12:48:00+00:00",
+   "title_original": "日銀が12月18日に利上げ。ゆうちょ銀行の定期貯金に100万円を1年預けた利息は5578円。金利が上がったいま、定期に預けるべき？それとも投資に回したほうがいい？（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7822faaa4c1c994f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
@@ -22455,24 +22473,6 @@
    "id": "b4c934767bedec03"
   },
   {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Commentary: Better Lives Are China’s Best Economic Stimulus",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUktTFZfdUFqMjYxai1sMjIwbjhUTDJqWk1vXzhZaHV4OHBwUWFvcDFxbklwYThoQjFWcDlMc3IzeGQ5RmdyZXY0Z2Y5VHFVQ0NIWTZ3YWlsSW01TEJmWG0tc1RFVkd5WjZHS3JaRTNYb0FlcEpOVG5rNERLYkd1LTlTdjlGeThzb1JnbGpycmxsSEdYVm5TUmpWajFubS1qS2g1elN5OFE0Vl9RUDBZVElB?oc=5",
-   "published_utc": "2026-12-10T08:55:00+00:00",
-   "title_original": "Commentary: Better Lives Are China’s Best Economic Stimulus",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c447a40abf4a361b"
-  },
-  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution By Reuters",
@@ -22679,6 +22679,24 @@
    "live_wire": false,
    "manual": false,
    "id": "a5107a037a1df817"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Commentary: Better Lives Are China’s Best Economic Stimulus",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUktTFZfdUFqMjYxai1sMjIwbjhUTDJqWk1vXzhZaHV4OHBwUWFvcDFxbklwYThoQjFWcDlMc3IzeGQ5RmdyZXY0Z2Y5VHFVQ0NIWTZ3YWlsSW01TEJmWG0tc1RFVkd5WjZHS3JaRTNYb0FlcEpOVG5rNERLYkd1LTlTdjlGeThzb1JnbGpycmxsSEdYVm5TUmpWajFubS1qS2g1elN5OFE0Vl9RUDBZVElB?oc=5",
+   "published_utc": "2026-12-10T08:00:00+00:00",
+   "title_original": "Commentary: Better Lives Are China’s Best Economic Stimulus",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c447a40abf4a361b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52000,24 +52018,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5f3d0a02d1ee353a"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Taiwan Lifts 2027 Growth Outlook Despite Mounting AI Concern",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHFXWGpzc05jdUliT1hfVFBXUUhVemRTRTZpbXNwZ3lxZWhPSTFYeUZFX1FhQkRoQXUyV2p4bzUtdUVIazVMNGZ6S1BYUUNSN0MwdFd2NGZoclJsdWh1Y2tya1pMd05VTk80R2RTNGthSXRfc2hWVXRVbTZJMEsxRmNzZE4zUWZuaS13aXpYbVlSN1RjQXB0cTVRdldDYTRfSWVaRE1yR1pid3g3WXEyRg?oc=5",
-   "published_utc": "2026-11-27T09:28:49+00:00",
-   "title_original": "Taiwan Lifts 2027 Growth Outlook Despite Mounting AI Concern",
-   "region": "taiwan",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8c7ebe6e03a865a8"
   },
   {
    "source_id": "manual_ia",
