@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-19T02:52:41.951437+00:00",
- "collected_at_utc": "2026-12-19T02:52:41.951437+00:00",
+ "generated_at_utc": "2026-12-19T03:03:09.003586+00:00",
+ "collected_at_utc": "2026-12-19T03:03:09.003586+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 306,
   "korea": 713
  },
- "elapsed_s": 27.4,
+ "elapsed_s": 34.2,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -35,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T01:00:00+00:00"
+   "newest": "2026-12-18T15:45:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -73,7 +89,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 162,
    "error": "",
    "newest": "2026-12-19T02:34:53+00:00"
   },
@@ -171,23 +187,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T11:29:35+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T11:38:07+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T05:06:00+09:00"
+   "newest": "2026-12-18T06:36:28+00:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T02:43:48+00:00"
+   "newest": "2026-12-19T03:00:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,7 +342,10 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "gn_tw_cna",
@@ -501,6 +504,23 @@
    "live_wire": false,
    "manual": false,
    "id": "41cf965f6828599f"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "日銀・植田総裁 引き続き利上げする考え (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTDMzWXlmdENwcG5UUmI3NHN3S3FwVUc0MGtsc0VESU5IU29ZSTlpV0kwMVRrS2VUcDNoSHhJdUJ5ZHZGLVZNWXBnSnZ2RlZGSnB6MzJtUXByczdWYXFuZGxVbTZBOVUtVEt6TVczVnBQV2pSZDFLWDRxNy1FSi1NNWtjYVE3X2Vqd1YwVkd3?oc=5",
+   "published_utc": "2026-12-19T00:06:18+00:00",
+   "title_original": "日銀・植田総裁 引き続き利上げする考え (ABEMA TIMES)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "51c1ac6248c448e5"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1348,24 +1368,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b29a24316c5ef8df"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
-   "published_utc": "2026-12-18T11:29:35+00:00",
-   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3477,23 +3479,6 @@
    "id": "a896deba23d3af52"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Expert: BOJ likely to keep raising rates into next year",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBINWh1OFFSM04teHYtTXFFSTRnbnZwcFJjS1NwMjJ4RDhqNmNsNmlXZ3FhLXp6SGdYeVNIUjBfdE9JR0dhX0doempFUmhBczQwMWFrajg0RzRXT3p6ZUFFdXpwYw?oc=5",
-   "published_utc": "2026-12-18T04:36:20+00:00",
-   "title_original": "Expert: BOJ likely to keep raising rates into next year",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a8818f8ae3024f32"
-  },
-  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Tax cut: Is the restaurant market at a third turning point?",
@@ -4609,6 +4594,23 @@
    "id": "d1e37c7083c46f9a"
   },
   {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Expert: BOJ likely to keep raising rates into next year",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBINWh1OFFSM04teHYtTXFFSTRnbnZwcFJjS1NwMjJ4RDhqNmNsNmlXZ3FhLXp6SGdYeVNIUjBfdE9JR0dhX0doempFUmhBczQwMWFrajg0RzRXT3p6ZUFFdXpwYw?oc=5",
+   "published_utc": "2026-12-17T23:36:20+00:00",
+   "title_original": "Expert: BOJ likely to keep raising rates into next year",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a8818f8ae3024f32"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
    "title_en": "JAPAN NOV INFLATION ACCELERATES ON HIGHER OVERALL ENERGY PRICE RISE AFTER END TO TOKYO’S SUMMER FREE BASE WATER CHARGE PROGRAM, GASOLINE STILL DOWN",
@@ -4814,6 +4816,24 @@
    "live_wire": true,
    "manual": false,
    "id": "c694a7c7f626ca56"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWjZfamRyZDRoUWkwM3lwdnJvbVlSNnJEX3Z6R2V4a2NLaWZXYW40ajQwNnhkOFgyankzRjZFOS1QSGpUMWU2WVNwNkhfWVV0eVp3NVRISm90Z2cwWG5IcnB1OA?oc=5",
+   "published_utc": "2026-12-17T22:30:35+00:00",
+   "title_original": "BOJ Governor Ueda: Rate hikes to continue | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9bbe0623ef418893"
   },
   {
    "source_id": "scmp_business",
@@ -51997,24 +52017,6 @@
    "live_wire": true,
    "manual": false,
    "id": "298dbcd49a814d07"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock price rises due to buyback of AI/semiconductor related stocks, price rises by more than 1,200 yen",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82344",
-   "published_utc": "2026-11-27T07:12:18+00:00",
-   "title_original": "株価 AI・半導体関連銘柄買い戻しで上昇 1200円余値上がり",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "89904c0d6e813b9a"
   },
   {
    "source_id": "manual_ia",
