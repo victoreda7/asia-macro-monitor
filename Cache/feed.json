@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-19T05:22:54.745599+00:00",
- "collected_at_utc": "2026-12-19T05:22:54.745599+00:00",
+ "generated_at_utc": "2026-12-19T05:33:02.725743+00:00",
+ "collected_at_utc": "2026-12-19T05:33:02.725743+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 307,
   "korea": 713
  },
- "elapsed_s": 37.6,
+ "elapsed_s": 33.1,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +91,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-19T05:03:36+00:00"
+   "newest": "2026-12-19T05:30:59+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-19T04:15:10+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T11:38:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T05:06:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T23:14:52+00:00"
+   "newest": "2026-12-19T05:12:23+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T05:19:47+00:00"
+   "newest": "2026-12-19T05:30:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T05:03:00+00:00"
+   "newest": "2026-12-19T05:23:15+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T04:22:00+00:00"
+   "newest": "2026-12-18T17:32:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -342,7 +342,10 @@
    "newest": "2026-12-18T08:59:37+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "gn_tw_cna",
@@ -4168,6 +4171,23 @@
    "live_wire": false,
    "manual": false,
    "id": "21f4c2e55724243e"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Yongqing Housing: Loosening of second home mortgages, raising the threshold for luxury homes, benefiting mid- to high-priced homes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UTEZ4clktVEUwODRDcnhqcVBZRVNmdzBRbUY3enhPNGtkWDd2akFFbWp6d1Jxd3pLOTZVZG52WUl5UDdVSUhKVDdWSkd3cnpCRG0wX0pYQmI3QQ?oc=5",
+   "published_utc": "2026-12-18T02:13:26+00:00",
+   "title_original": "永慶房屋：第二戶房貸鬆綁、豪宅門檻調高 中高總價住宅受惠",
+   "region": "taiwan",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "17cd9d2e6c2fb858"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51996,23 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cdca1078d409c7f0"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "From lab to fab: Taiwan's supply chain holds key to mass-producing silicon photonics and CPO",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6YXNkeml6cVk3bUtMblVKTHN4ZzN5WElVbGFSYTltSXlYM2xYSU05Wm1EZ3VDZXY1a3pWRmJubDBRQkdpN0RYV2U2SzNEcFQ2SDZuUUVNOGw4M3NKb3hCcXVGQU5PQ284NVc2RnFpTUtweTB2LWFKd1d0S2VPYW8?oc=5",
-   "published_utc": "2026-11-27T07:53:57+00:00",
-   "title_original": "From lab to fab: Taiwan's supply chain holds key to mass-producing silicon photonics and CPO",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5d0d505a23f0fc4"
   },
   {
    "source_id": "manual_ia",
