@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T15:02:42.643361+00:00
+Última coleta: 2026-12-19T15:12:45.128100+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
-  🇨🇳 China          877
+  🇯🇵 Japão          1097
+  🇨🇳 China          876
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese companies issue record $160bn in foreign-currency bonds
   - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
   - [japan] The Bank of Japan raised interest rates on December 18th. The interest rate for depositing 1 million yen in a 
   - [china] Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Mode
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Trump says Bessent and Lutnick “resolved” dispute over chip exports to China
   - [china] Trump says Bessent, Lutnick 'straightened out' China chip export dispute
   - [japan] [Mortgage loan] The decisive difference between those who will save 50,000 yen a year and those who will save 
-  - [japan] Bank of Japan Governor Ueda intends to continue raising interest rates (ABEMA TIMES)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T15:02:42+00:00",
+      "published_utc": "2026-12-19T15:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
