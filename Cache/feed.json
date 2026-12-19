@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T09:12:50.529293+00:00",
- "collected_at_utc": "2026-12-19T09:12:50.529293+00:00",
+ "generated_at_utc": "2026-12-19T09:22:46.942122+00:00",
+ "collected_at_utc": "2026-12-19T09:22:46.942122+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1093,
-  "china": 881,
-  "taiwan": 308,
+  "japan": 1092,
+  "china": 880,
+  "taiwan": 310,
   "korea": 718
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 27.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T07:27:00+00:00"
+   "newest": "2026-12-19T09:11:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-19T09:06:04+00:00"
+   "newest": "2026-12-19T09:00:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVV9pVnlMRzRNVUFPazA0WEhMZ19LNGVFSGw3ZXJWcUkzd29jQXY0WjhCSGlIME9pX1JEN2dPdE01blZVVnFJaFR2YUtXV2tVRXlRM0tsRQ?oc=5",
+   "published_utc": "2026-12-19T09:11:00+00:00",
+   "title_original": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "af3d0a230618b1dd"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "CNC NEWS",
    "title_en": "Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%",
@@ -575,25 +592,6 @@
    "id": "139a494149feb612"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers \"caught off guard\" by variable interest rates (TV Asahi Network (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
-   "published_utc": "2026-12-19T05:48:51+00:00",
-   "title_original": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "072418508d9ae6aa"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "매일경제 마켓",
    "title_en": "BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary policy”",
@@ -661,6 +659,25 @@
    "live_wire": false,
    "manual": false,
    "id": "3526941e5124e63b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers \"caught off guard\" by variable interest rates (TV Asahi Network (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
+   "published_utc": "2026-12-19T02:40:28+00:00",
+   "title_original": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "072418508d9ae6aa"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5707,6 +5724,23 @@
    "id": "4b0c07a3396dc2d3"
   },
   {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
+   "title_en": "Hon Hai cooperating in Nvidia chip theft probe",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ObXFrcU5qWWkweTByQ1ZEZHBoM0s4UUo5a3IxR1NBcVBEcERqWmg4bXd6bEhVUmpqN1A0YUhqRUpzU1lFUDhnY0YxWGZteXNOb29yTHhReTk2dFNrSUJlNkV6RVBwTHM2dGk5am9UVW52NlFpbFM2ajFn?oc=5",
+   "published_utc": "2026-12-17T16:00:00+00:00",
+   "title_original": "Hon Hai cooperating in Nvidia chip theft probe",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d689460579053dcf"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply",
@@ -6349,8 +6383,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6364,7 +6398,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51986,41 +52020,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e59338621427779c"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Tax exemption for donations of funds for home purchase to be extended and expanded LDP Executive Committee",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82594",
-   "published_utc": "2026-11-27T08:40:19+00:00",
-   "title_original": "住宅購入資金贈与の非課税措置 延長・拡充へ 自民税調幹部会",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "357dec170fef2f29"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "To protect cross-month liquidity, the central bank launched 794 billion yuan in overnight reverse repurchases",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRwemg2M2ZYMnBjV3ExX0ZaUDNpNmlTak9XYU91Vi1TeVdHR0VrQlNoS2NRYmFLSGdlX0pYT1o4SXlsZk5pekEzeVhuS0U2NXlRaGQybjdqdXZsM0x4YlRpUm5uWjFiNURkZzNGdGNtOVZLYUtJZXNxZ09OZDhfamVqNHZDcnh2SXpYcEZSTQ?oc=5",
-   "published_utc": "2026-11-27T08:37:00+00:00",
-   "title_original": "呵护跨月流动性，央行开展7940亿元隔夜逆回购",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a319a2095d3cf0a"
   },
   {
    "source_id": "manual_ia",

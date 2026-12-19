@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T09:12:50.529293+00:00
+Última coleta: 2026-12-19T09:22:46.942122+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
-  🇨🇳 China          881
-  🇹🇼 Taiwan         308
+  🇯🇵 Japão          1092
+  🇨🇳 China          880
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
   - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
@@ -30,11 +31,11 @@ Total: 3000 manchetes
   - [korea] BIS “Central bank independence is the institutional basis for protecting monetary policy”
   - [korea] Central bank independence is to protect monetary policy amid controversy over BIS and BOK relocation
   - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
-  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
   - [korea] BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary pol
   - [taiwan] Taiwan sea bream ghost head knife exports decline Fisheries Administration: US importers have large inventorie
   - [china] Local finance in China is “short of money” and “land finance” is disappearing (Kota Takaguchi) - Expert
   - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
+  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
   - [taiwan] The United States adds 47 new entities to its export control blacklist, and 2 people from 10 Taiwanese compani
   - [japan] Mortgage loan expert: “Make calm decisions”
   - [japan] Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the s
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Will Japanese stocks “rise” in 2027? Expectations for domestic demand and large-cap stocks with good performan
   - [japan] <Policy interest rate to be set at 1.5%> Bank of Japan Governor Ueda's hawkish stance hints at a sense of caut
   - [japan] NY foreign exchange market = Yen falls, dollar continues to rise for 8th week; Bank of Japan interest rate hik
-  - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T09:12:50+00:00",
+      "published_utc": "2026-12-19T09:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
