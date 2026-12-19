@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-19T12:32:42.097440+00:00",
- "collected_at_utc": "2026-12-19T12:32:42.097440+00:00",
+ "generated_at_utc": "2026-12-19T12:42:44.578387+00:00",
+ "collected_at_utc": "2026-12-19T12:42:44.578387+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 717
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 27.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 206,
    "error": "",
-   "newest": "2026-12-18T23:46:30+00:00"
+   "newest": "2026-12-19T11:39:02+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-19T12:01:11+00:00"
+   "newest": "2026-12-19T12:30:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-19T10:59:33+00:00"
+   "newest": "2026-12-19T12:34:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:24:11+00:00"
+   "newest": "2026-12-18T02:36:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T12:21:02+00:00"
+   "newest": "2026-12-19T12:41:37+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T07:43:39+00:00"
+   "newest": "2026-12-19T10:44:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+   "url": "https://www.tradingview.com/news/stocktwits:afab4cca1094b:0-howard-lutnick-grilled-over-nvidia-s-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/",
+   "published_utc": "2026-12-19T12:30:00+00:00",
+   "title_original": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c9fd23938c367dc3"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -4664,6 +4681,23 @@
    "id": "110ea86d4d1004b8"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2%",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUFXb1lGTUtaVHM3ZnhybDZaR21CeHZMczc2NzJtVHNYSV9HNDJDdHlSZ0tkSmdtYzB6VUJoWWtZeUN3dTdlSlRUd3hveC1udGE1SWFkTWNpanJrWEhna01Rc2NQRVpRRzdobWdRWnJlV09pcmNxR2EyNjEzVlYybzhfVnExUUFCTTdyN2c3SS1QdDMwaG1LZGpFS0lmR1BFaU5uMHA2dWtzbHlBaXdubThCTkc?oc=5",
+   "published_utc": "2026-12-18T01:47:20+00:00",
+   "title_original": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2%",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fa14a5e4ecf8edfd"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
@@ -6504,8 +6538,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6519,7 +6553,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51984,41 +52018,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8c7ebe6e03a865a8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Guangdong Songfa Ceramics' Subsidiary To Invest About 17 Billion Yuan In Project",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N4780N9:0-guangdong-songfa-ceramics-subsidiary-to-invest-about-17-billion-yuan-in-project/",
-   "published_utc": "2026-11-27T09:24:47+00:00",
-   "title_original": "Guangdong Songfa Ceramics' Subsidiary To Invest About 17 Billion Yuan In Project",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4dbaa379203de8c7"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "2nd LD-Writethru: China's major stock indexes surge, chip shares rally",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByekFzRDFrTDgzRVFNcmJGeXdLOWpmc2JsLWZ6enI0eXJBaDduVG9lMU9TdlFybFRLRU53aXY5Wm5jb3R4TkZ1SFVXZzRqWjJaTEkxSVhTdVRySWpQenNBZkxGeUdpdmptbVp2RDg5eDRLUzFZZzdYWFE2Y1Q?oc=5",
-   "published_utc": "2026-11-27T09:24:45+00:00",
-   "title_original": "2nd LD-Writethru: China's major stock indexes surge, chip shares rally",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c9aa16b92bfe359"
   },
   {
    "source_id": "manual_ia",
