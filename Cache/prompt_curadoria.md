@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T07:32:59.070382+00:00
+Última coleta: 2026-12-19T07:42:58.709612+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
@@ -18,6 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] "Please do it responsibly"...Prime Minister Abe scolds Bank of Japan Governor Shirakawa at advisory meeting Ro
+  - [korea] BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary p
   - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
   - [japan] Japan Football Association's FY27 budget is expected to be in the red for the second year in a row Financial s
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
   - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
   - [japan] Japan developer lures price-shy condo buyers with robot vacuums, smart blinds
-  - [china] Los Angeles container port set to break volume record after US-China trade truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T07:32:59+00:00",
+      "published_utc": "2026-12-19T07:42:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

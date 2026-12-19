@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-19T07:32:59.070382+00:00",
- "collected_at_utc": "2026-12-19T07:32:59.070382+00:00",
+ "generated_at_utc": "2026-12-19T07:42:58.709612+00:00",
+ "collected_at_utc": "2026-12-19T07:42:58.709612+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,22 +11,14 @@
   "taiwan": 307,
   "korea": 717
  },
- "elapsed_s": 32.3,
+ "elapsed_s": 42.2,
  "sources": [
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
+   "source_id": "ked_global",
+   "name": "KED Global",
    "ok": true,
    "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "falha pontual (HTTP 502) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -75,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-17T12:49:00+00:00"
+   "newest": "2026-12-19T07:27:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -116,14 +108,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T14:06:00+00:00"
-  },
-  {
-   "source_id": "ked_global",
-   "name": "KED Global",
-   "ok": true,
-   "count": 20,
-   "error": "",
-   "newest": ""
   },
   {
    "source_id": "gn_kr_ked",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T21:21:50+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-19T16:18:13+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-19T16:23:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T01:42:28+00:00"
+   "newest": "2026-12-19T04:41:28+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,12 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T06:45:41+00:00"
+   "newest": "2026-12-19T06:59:42+00:00"
   }
  ],
  "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 1
  },
  "items": [
   {
@@ -365,6 +364,24 @@
    "live_wire": false,
    "manual": false,
    "id": "631399d12787d583"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "아시아경제",
+   "title_en": "BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary policy protection”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcGgyckFwY1h5VGlMMkxEVmNxTmhGYmZiVjdCS01mT3JWVmtmWlZVTXkyMy1iUklqQURyR0xXTnNTX3lEU1huQXctWW5lMDFzYVp2MmFjMHlfZFJwV1FYMQ?oc=5",
+   "published_utc": "2026-12-19T06:59:42+00:00",
+   "title_original": "BIS, 한은 세종 이전 논란에 \"중앙은행 독립성, 통화정책 보호\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b26bfa09846b63c"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52006,23 +52023,6 @@
    "live_wire": false,
    "manual": false,
    "id": "aec39a8973c7bc3d"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "마켓인",
-   "title_en": "It will grow by 4.1% next year...interest rates will be raised again next year",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpS1IxX3R5aWQ4UnVvYzFLa1pib0xqenktQjJYd1lYMVRrWGlrUDN5VVJhMTZSSnMwNHdnTHEtMkVUU2xoMzUzWVJ1QjkzOTlJZGFxbURxRlNHeks5UUFwb0VGWWVBMm1CN1ZNeWdNRzBCUkU?oc=5",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "내년 4.1% 성장한다...내년에도 또 금리 올린다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9d5fcf1961e559cb"
   },
   {
    "source_id": "manual_ia",
