@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T08:22:44.913192+00:00
+Última coleta: 2026-12-19T08:32:46.283667+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1094
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
   - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
   - [china] Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] NY foreign exchange market = Yen falls, dollar continues to rise for 8th week; Bank of Japan interest rate hik
   - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
-  - [japan] Bank of Japan aims to continue raising interest rates to 1.5% At press conference, Governor Ueda hints at the 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T08:22:45+00:00",
+      "published_utc": "2026-12-19T08:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
