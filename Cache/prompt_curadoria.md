@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T21:02:45.288162+00:00
+Última coleta: 2026-12-19T21:13:08.038546+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] 経営危機の中国不動産大手｢万科｣､社債償還の再延期に債権者が反対…デフォルト回避は筆頭株主次第 | ビジネス | 東洋経済オンライン
   - [taiwan] Foxconn interview, part 3: can Taiwan become quantum's TSMC?
   - [japan] Japanese companies issue record $160bn in foreign-currency bonds
   - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] The United States adds 47 new entities to its export control blacklist, and 2 people from 10 Taiwanese compani
   - [japan] Mortgage loan expert: “Make calm decisions”
   - [japan] Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the s
-  - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T21:02:45+00:00",
+      "published_utc": "2026-12-19T21:13:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
