@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-19T21:13:08.038546+00:00",
- "collected_at_utc": "2026-12-19T21:13:08.038546+00:00",
+ "generated_at_utc": "2026-12-19T21:22:46.106461+00:00",
+ "collected_at_utc": "2026-12-19T21:22:46.106461+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1097,
+  "japan": 1096,
   "china": 872,
   "taiwan": 312,
-  "korea": 719
+  "korea": 720
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 28.1,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -115,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T14:06:00+00:00"
+   "newest": "2026-12-19T09:14:00+00:00"
   },
   {
    "source_id": "ked_global",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-19T10:31:57+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-19T16:18:00+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-19T19:58:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T20:55:00+00:00"
+   "newest": "2026-12-19T21:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T19:46:31+00:00"
+   "newest": "2026-12-19T16:45:30+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-20T06:01:00+09:00"
+   "newest": "2026-12-20T06:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -342,15 +342,29 @@
    "newest": "2026-12-19T08:26:18+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47600F:0-north-korean-leader-kim-makes-important-speech-at-plenary-meeting-kcna-reports/",
+   "published_utc": "2026-12-19T21:09:21+00:00",
+   "title_original": "North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e08879ccf8cba61d"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
-   "title_en": "経営危機の中国不動産大手｢万科｣､社債償還の再延期に債権者が反対…デフォルト回避は筆頭株主次第 | ビジネス | 東洋経済オンライン",
+   "title_en": "Creditors oppose another postponement of bond redemption for major Chinese real estate company Vanke, which is in financial crisis... Avoiding default is up to its largest shareholder | Business | Toyo Keizai Online",
    "url": "https://toyokeizai.net/articles/-/967799?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "published_utc": "2026-12-19T21:00:00+00:00",
    "title_original": "経営危機の中国不動産大手｢万科｣､社債償還の再延期に債権者が反対…デフォルト回避は筆頭株主次第 | ビジネス | 東洋経済オンライン",
@@ -359,7 +373,7 @@
     "property"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "4721f0be8afb587e"
@@ -6714,8 +6728,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6729,7 +6743,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52001,24 +52015,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b5895aca82be7dca"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "House of Councilors consumption tax reduction bill ruling and opposition parties agree to hold question and answer session on 2nd of next month",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82743",
-   "published_utc": "2026-11-27T10:44:18+00:00",
-   "title_original": "参議院 消費税減税法案 来月2日に質疑実施で与野党が合意",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e860b58c458307c"
   },
   {
    "source_id": "manual_ia",
