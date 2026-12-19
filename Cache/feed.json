@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T11:03:45.581849+00:00",
- "collected_at_utc": "2026-12-19T11:03:45.581849+00:00",
+ "generated_at_utc": "2026-12-19T11:12:47.540751+00:00",
+ "collected_at_utc": "2026-12-19T11:12:47.540751+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1094,
-  "china": 879,
-  "taiwan": 310,
+  "china": 878,
+  "taiwan": 311,
   "korea": 717
  },
- "elapsed_s": 85.9,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T07:27:00+00:00"
+   "newest": "2026-12-19T09:11:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-19T10:31:01+00:00"
+   "newest": "2026-12-19T11:08:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T10:05:46+00:00"
+   "newest": "2026-12-19T10:59:40+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T04:41:28+00:00"
+   "newest": "2026-12-19T07:43:39+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
+   "url": "https://www.investing.com/news/economy-news/taiwan-to-investigate-usblacklisted-firms-over-alleged-ai-chip-smuggling-5096435",
+   "published_utc": "2026-12-19T10:59:33+00:00",
+   "title_original": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "58151997e25b4e24"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -52002,23 +52019,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4c9aa16b92bfe359"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "AASTOCKS",
-   "title_en": "UBS Cites Experts that Rising Social Security Costs Pressure Intermediaries; Shenzhen Rent Uptick Supports Home Prices",
-   "url": "https://www.tradingview.com/news/moodys:49333825bee95:0-ubs-cites-experts-that-rising-social-security-costs-pressure-intermediaries-shenzhen-rent-uptick-supports-home-prices/",
-   "published_utc": "2026-11-27T09:20:27+00:00",
-   "title_original": "UBS Cites Experts that Rising Social Security Costs Pressure Intermediaries; Shenzhen Rent Uptick Supports Home Prices",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ad5dbd8894ac51c8"
   },
   {
    "source_id": "manual_ia",

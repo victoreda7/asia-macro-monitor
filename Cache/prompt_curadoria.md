@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T11:03:45.581849+00:00
+Última coleta: 2026-12-19T11:12:47.540751+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1094
-  🇨🇳 China          879
-  🇹🇼 Taiwan         310
+  🇨🇳 China          878
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
   - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
   - [japan] Interest rate hike decision: home buyers ``unexpected''
   - [taiwan] Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility
   - [korea] Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%
   - [taiwan] Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion
-  - [korea] President Lee Says Bank of Korea's Independence Won't Exempt It From Move for Balanced Development
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T11:03:45+00:00",
+      "published_utc": "2026-12-19T11:12:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
