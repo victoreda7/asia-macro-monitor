@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T00:53:02.568668+00:00
+Última coleta: 2026-12-19T01:03:06.322020+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
-  🇨🇳 China          891
-  🇹🇼 Taiwan         305
-  🇰🇷 Coreia do Sul  711
+  🇯🇵 Japão          1094
+  🇨🇳 China          888
+  🇹🇼 Taiwan         306
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
+  - [japan] Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the 
   - [japan] Fixed-type mortgages are attracting attention
   - [china] Trump says Bessent and Lutnick “resolved” dispute over chip exports to China
   - [china] Trump says Bessent, Lutnick 'straightened out' China chip export dispute
@@ -31,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Policy interest rate to be set at 1.5%〉Behind the hawkish stance of the Bank of Japan, there is a sense of cau
   - [japan] Will Japanese stocks “rise” in 2027? Expectations for domestic demand and large-cap stocks with good performan
   - [japan] <Policy interest rate to be set at 1.5%> Bank of Japan Governor Ueda's hawkish stance hints at a sense of caut
+  - [japan] NY foreign exchange market = Yen falls, dollar continues to rise for 8th week; Bank of Japan interest rate hik
   - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
   - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] FOCUS: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more
   - [china] Volvo Car AB To Divest Manufacturing Plant In Chengdu, China
   - [china] Chinese premier chairs State Council executive meeting
-  - [japan] Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount
-  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
-  - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T00:53:02+00:00",
+      "published_utc": "2026-12-19T01:03:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T00:53:02.568668+00:00",
- "collected_at_utc": "2026-12-19T00:53:02.568668+00:00",
+ "generated_at_utc": "2026-12-19T01:03:06.322020+00:00",
+ "collected_at_utc": "2026-12-19T01:03:06.322020+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1093,
-  "china": 891,
-  "taiwan": 305,
-  "korea": 711
+  "japan": 1094,
+  "china": 888,
+  "taiwan": 306,
+  "korea": 712
  },
- "elapsed_s": 27.1,
+ "elapsed_s": 28.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-19T00:36:36+00:00"
+   "newest": "2026-12-19T00:45:51+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T00:52:00+00:00"
+   "newest": "2026-12-19T01:01:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:06:18+00:00"
+   "newest": "2026-12-19T00:50:07+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-19T09:00:00+09:00"
+   "newest": "2026-12-19T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,42 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700",
+   "url": "https://www.tradingview.com/news/tradingview:e573a9322baf3:0-key-facts-tsmc-confirms-texas-campus-gets-record-subsidies-goldman-raises-target-to-700/",
+   "published_utc": "2026-12-19T01:00:00+00:00",
+   "title_original": "Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700",
+   "region": "taiwan",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f444788b3599d34d"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the impact; support for economy, consumption, ``necessary'' (Fukushima Minyu Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWHEySG1hdjBrRTFtSTFLaFZjcDFBd092ejBTUEZjbVNrMjdqSWZhVVE1RnpCazdlOUFJM1ptcF9xdGE0YnFHYU1WTFJJZ2p0ZFhfYTJYYTgtdzR0ZGxpd3VGXzh4RWtiRk9ZTjFsNTB2aVNZcWpfZW5hVk5EM0E?oc=5",
+   "published_utc": "2026-12-19T00:50:07+00:00",
+   "title_original": "日銀利上げ1.5％、福島県内地銀は影響注視 景気や消費、下支え「必要」（福島民友新聞）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "73e3996e6e4c6675"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -583,6 +619,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0a2ac3b4157b399a"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "NY foreign exchange market = Yen falls, dollar continues to rise for 8th week; Bank of Japan interest rate hike also affects interest rate differential (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pV2NJYldkX1Q4bm1JdXJibnAzVDFlV3c5T1ZYcHFRVU13M0h6UkhKX21Ta2dHcHdZem0yV0FNc0o0VWpNd0FvZDdQbXdfMWdPVzBCc0hfSWJWYWlJM2hSSFJCcWdJanNjdWxYN0RRcGFjNGdseWNFM21xNDVPWkE?oc=5",
+   "published_utc": "2026-12-18T20:52:51+00:00",
+   "title_original": "ＮＹ外為市場＝円下落、ドルは8週続伸へ 日銀利上げも金利差響く（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c330fcb7413bd170"
   },
   {
    "source_id": "investing_live",
@@ -3426,24 +3480,6 @@
    "id": "21f64719a7049815"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The impact of the Bank of Japan's interest rate hike and the outlook for monetary policy in 2027 (current events commentary by NRI researchers)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04eEllZWlXX0o3Q3pPVVF6RVpEQmtMdjA3cDFwZWwxTi1lU015RGYwNkpPUUhjWHFRTkNTMzRkQ0FINUV3ZHhYZ3JJcWMyRC1xV1pubW9CRi1jQ2dCLVZyRnBvdjRUdHB2SEZZYU05czZ3NXl3Nld6djY5Zndya2s?oc=5",
-   "published_utc": "2026-12-18T04:19:56+00:00",
-   "title_original": "日本銀行の利上げの影響と2027年の金融政策展望（NRI研究員の時事解説）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "589cad26b60fa49e"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "经济观察网",
    "title_en": "The central bank launched a 246.5 billion yuan overnight reverse repurchase operation in the open market",
@@ -4153,6 +4189,23 @@
    "live_wire": false,
    "manual": false,
    "id": "59dce308cb0e565e"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "이투데이",
+   "title_en": "The Bank of Korea's team and managers say, \"Today will be local relocation, tomorrow will we be in charge of the base interest rate?\"",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aWERXa1M1Vm8xamJGMzY3WS1JZ0F2TW0tcUt4UGVSekRQbEZ0WGNOejdweXdWRElScTYzWGFsZ1BQUDQyMUwxcVBWR0N5Z3ZuNU9TUg?oc=5",
+   "published_utc": "2026-12-18T01:20:00+00:00",
+   "title_original": "한은 팀‧부장들 \"오늘은 지방이전, 내일은 기준금리 주무를건가\" 반기",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8e48f0eff92f796e"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51962,57 +52015,6 @@
    "live_wire": false,
    "manual": false,
    "id": "72e2b887c5d9309b"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s State Council considering more measures to bolster flagging stocks",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2JvNExkZlZNQVJPMldGVkF6ZE9yV29rQXdHMElmRTNRZVR0Y3RxM2ZKYVJ4T2gzWjFjRWVvRWNvX0V3aHlEQkRHVmNkM1NDODZ0b3FkTk83SjUydjlJaXZXY0JnWGtXeUVXRVZDblBvMVpHcF9yallHVjk5a0VycWV2R3JHNFZQd3VzLWlfdFNZY1djTi00MXZNOEJ3LVFwcnprdFdvUXp1d2xXWEV3amVXZ2NHVVpqT2piWXdoSDFiOEl4WXYyeGQtaXBqSnBxMmUtUW9n0gHWAUFVX3lxTE8zWFhYWGh3OVlMZzJEblNkMVNVaElDbWtJc3hpTnlZanFxRjhYX0NCclBjbW5CMFFLbGZhbkxxbzFVbzJuU29rYmJnMGtZYV83WWotSWVKeTdQUmVOTENnQ1N2ZFJVaEoxR0pFRGdxLXZIRGQ4eHlPbTlHQ1dWcHF0TXVPS0hEVEd2T1JxaEdOSnRJUUdCSnZVd0w1QlFPWDUxMjJoMTJuVktQcFRnOE9nc0xCSFd4bWxBdzdIcTNrNDh3Q2kwMEt2WC1xTnY2bU8zTmY2OUE?oc=5",
-   "published_utc": "2026-11-27T06:56:23+00:00",
-   "title_original": "China’s State Council considering more measures to bolster flagging stocks",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f3f350b383bc2e87"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China stocks, yuan rally after Beijing vows stronger market support",
-   "url": "https://www.investing.com/news/stock-market-news/china-stocks-yuan-rally-after-beijing-vows-stronger-market-support-5053026",
-   "published_utc": "2026-11-27T06:48:37+00:00",
-   "title_original": "China stocks, yuan rally after Beijing vows stronger market support",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "76b49a774c72cad3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "Zhanhao: What impact will the RRR cut have on the stock market and the economy? What will be the policy in the future?",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tRUdSa0RjVFdCdWFrdXJXd2VCaTJmbW5zeTdlb19Camw0cHVrcXl3MFFqS0REQWFwQ2Jma1dSOWE1cXk3LVI4Z2U1RjI?oc=5",
-   "published_utc": "2026-11-27T06:36:48+00:00",
-   "title_original": "占豪：降准对股市和经济有何影响？未来政策会怎么干？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5fbe4a09dd74f85"
   },
   {
    "source_id": "manual_ia",
