@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T00:03:00.415223+00:00
+Última coleta: 2026-12-19T00:13:31.124833+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
+  🇯🇵 Japão          1092
   🇨🇳 China          890
   🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  711
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [korea] (Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility
   - [korea] Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%
   - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
   - [taiwan] Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion
@@ -38,8 +39,8 @@ Total: 3000 manchetes
   - [korea] Samsung Stocks Move Lower as Micron Flags Softer NAND Demand
   - [japan] Japan's Renesas to buy US chip software developer Aras in $2.25bn deal
   - [china] GM slows push to move supply chains away from China - Reuters
-  - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
   - [china] GM decelerates effort to pull supply chains from China, sources say
+  - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
   - [china] China’s EV, Battery and Solar Exports Rise 63.4% in November
   - [japan] Growing anxiety about housing loans: Bank of Japan raises policy interest rate “three times a year” to around 
   - [china] LVGEM (China) Real Estate Investment Says Property Sold For HK$2.7 Billion Under Agreement Dated November 13, 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] UBS Expects BOJ to Raise Rates Again in Apr Next Year
   - [japan] Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”
   - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
-  - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T00:03:00+00:00",
+      "published_utc": "2026-12-19T00:13:31+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

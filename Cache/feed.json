@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T00:03:00.415223+00:00",
- "collected_at_utc": "2026-12-19T00:03:00.415223+00:00",
+ "generated_at_utc": "2026-12-19T00:13:31.124833+00:00",
+ "collected_at_utc": "2026-12-19T00:13:31.124833+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1093,
+  "japan": 1092,
   "china": 890,
   "taiwan": 306,
-  "korea": 711
+  "korea": 712
  },
- "elapsed_s": 44.3,
+ "elapsed_s": 74.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-18T23:54:19+00:00"
+   "newest": "2026-12-18T23:58:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T22:40:24+00:00"
+   "newest": "2026-12-18T23:14:52+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T19:39:53+00:00"
+   "newest": "2026-12-18T22:43:45+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T22:11:41+00:00"
+   "newest": "2026-12-19T00:00:04+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-19T08:30:00+09:00"
+   "newest": "2026-12-19T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RYlhjVmdQRlpDMkxIcEVGUnVCOWVJcnk4dlRBbXRUY09QSTVZcnVhR055aTMzdGZ4ZmpXMEJacE9QSzV3WXdjeVNCWE50cGVza1BHVVVpaHk0QQ?oc=5",
+   "published_utc": "2026-12-19T00:00:04+00:00",
+   "title_original": "(Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "dceeba875415e01d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -706,23 +723,6 @@
    "id": "0d671b5468e0d759"
   },
   {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37 years (FNN Prime Online (Fuji TV))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XenF2aGVjaVNYYmM5QjNILVhjTVFTUE9RVXpOelpvdEtZeElLTk9Sbmhxb1dldzFpWHFraHRDYkliMElZWVBvTjJzaUJUcFRoRWRXWlhOODQ5WWVYTFJOUHRMcDNZZFd5MXJ2cnVXTW16MkFnU1MySjViaVRHWm8?oc=5",
-   "published_utc": "2026-12-18T16:11:01+00:00",
-   "title_original": "日銀、政策金利1.5％程度に引き上げ 1年に3回目利上げは37年ぶり（FNNプライムオンライン（フジテレビ系））",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fbd3e0358dec948b"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "GM decelerates effort to pull supply chains from China, sources say",
@@ -738,6 +738,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e86f92376622cbd2"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37 years (FNN Prime Online (Fuji TV))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XenF2aGVjaVNYYmM5QjNILVhjTVFTUE9RVXpOelpvdEtZeElLTk9Sbmhxb1dldzFpWHFraHRDYkliMElZWVBvTjJzaUJUcFRoRWRXWlhOODQ5WWVYTFJOUHRMcDNZZFd5MXJ2cnVXTW16MkFnU1MySjViaVRHWm8?oc=5",
+   "published_utc": "2026-12-18T16:02:20+00:00",
+   "title_original": "日銀、政策金利1.5％程度に引き上げ 1年に3回目利上げは37年ぶり（FNNプライムオンライン（フジテレビ系））",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fbd3e0358dec948b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -810,7 +827,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Yen Pares Gains After BOJ Raises Rates With Two Dissents",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
    "published_utc": "2026-12-18T14:26:35+00:00",
@@ -1402,7 +1419,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnpOSENxQ3NYUlhPUWh4bDJHUHMyQW0zZU9BVUxEdk9Ud1NmTmdqVGQ0MkNCbUtqdDBhTDM4R1Qxc0FkQ0VUaG9vWFZUaHNyZDExSVlvS2pKRllZUjlrY0MxQ01ZZkpERkJCRUtwZHZLTTBOdjZkSGxuSEgzcElPOHl2YmdONGlwb3hLOEEtcFZxbTVnVmpNRVlicWV4MDU1bk5IS2lMVF9iejUyMUptUEVWSUJZUQ?oc=5",
    "published_utc": "2026-12-18T10:39:25+00:00",
@@ -2025,7 +2042,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
    "published_utc": "2026-12-18T08:47:51+00:00",
@@ -2897,23 +2914,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f4d07259dc75383b"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China's new measures to promote global yuan use",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
-   "published_utc": "2026-12-18T06:15:30+00:00",
-   "title_original": "China's new measures to promote global yuan use",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff140f5dc41850ba"
   },
   {
    "source_id": "investing_econ",
@@ -4607,6 +4607,23 @@
    "id": "608d99fbd8972320"
   },
   {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "China's new measures to promote global yuan use",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
+   "published_utc": "2026-12-17T23:04:00+00:00",
+   "title_original": "China's new measures to promote global yuan use",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ff140f5dc41850ba"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
    "title_en": "Japan Interest Rate Decision On Tap For Friday",
@@ -5075,6 +5092,23 @@
    "live_wire": true,
    "manual": false,
    "id": "cc95a266a2deffb2"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "US House China panel puts Taiwan's chips and AI servers at center of case for deeper defense ties",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYVhNb0xNMGdjbWEzQnpzTEFJTUJ0TVFzS3UxRzIyREdXVW5fWS01U0RFMmtsZ3JBVTNuUWRLbjdQWE9sZ0t5M0NidV9CYjZieTM3LXh6OVkxVm1fUEpaTUcydjdBLWpWdndLVlVadEYwV2VFZXNjM0oxY05VYU54OVBNdTFmNkxRTlpTRldBLS1vQ0lWMTdwQXBuYjk?oc=5",
+   "published_utc": "2026-12-17T16:45:00+00:00",
+   "title_original": "US House China panel puts Taiwan's chips and AI servers at center of case for deeper defense ties",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "28a1583fa2d98b4b"
   },
   {
    "source_id": "tradingview_live",
@@ -51978,40 +52012,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1e01b508b773f4cf"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Former Bank of Japan Governor Haruhiko Kuroda hopes for skill in central bank coordination between Japan, the US and Europe (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZTZDTEdaeXl1SmFjSE81Znc1Y0NYQkt6RFV1LVdsa2VYc19ObUkxbGlWWWdHcHBRaVZscUJWdTJwdXNiRVlPR0xVQlpmZ2xSRWNMVDR2a2ZsS2ZYRUI0R2g4N1R1MEp5V0tjMV9ld092WERtdzNtS2R3UTA4UTg?oc=5",
-   "published_utc": "2026-11-27T05:59:22+00:00",
-   "title_original": "日米欧の中央銀行協調に手腕期待 日銀の黒田東彦前総裁がエール（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0775223dc160f477"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "1st LD: Chinese premier chairs State Council executive meeting",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNk40MUdMWlhxVGtlUWdUcGR0R01TODBDaTlDUERtcmhFUkEzQWVUOTJ1Y1F3YzJZQkRsS2o3TmRYV3NfQVl0Qk9OUk93VjViWl9UT2ZtaHFsZk1sM1UxWnBJT0JlUjliS3VSWkl3ZVROUm00WnJUdVZZMFI?oc=5",
-   "published_utc": "2026-11-27T05:30:30+00:00",
-   "title_original": "1st LD: Chinese premier chairs State Council executive meeting",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fdd876c7b4e578b4"
   },
   {
    "source_id": "manual_ia",
