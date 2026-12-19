@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-19T07:53:00.510064+00:00",
- "collected_at_utc": "2026-12-19T07:53:00.510064+00:00",
+ "generated_at_utc": "2026-12-19T08:03:03.153561+00:00",
+ "collected_at_utc": "2026-12-19T08:03:03.153561+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,16 @@
   "taiwan": 307,
   "korea": 717
  },
- "elapsed_s": 27.2,
+ "elapsed_s": 41.6,
  "sources": [
+  {
+   "source_id": "ked_global",
+   "name": "KED Global",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (HTTP 502) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -100,14 +108,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T14:06:00+00:00"
-  },
-  {
-   "source_id": "ked_global",
-   "name": "KED Global",
-   "ok": true,
-   "count": 20,
-   "error": "",
-   "newest": ""
   },
   {
    "source_id": "gn_kr_ked",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-19T06:31:38+00:00"
+   "newest": "2026-12-19T08:00:13+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T07:45:00+00:00"
+   "newest": "2026-12-19T08:00:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,7 +342,9 @@
    "newest": "2026-12-19T06:59:42+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "ked_global": 1
+ },
  "items": [
   {
    "source_id": "toyo_keizai",
@@ -6208,8 +6210,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6223,7 +6225,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
