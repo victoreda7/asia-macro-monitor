@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T02:12:52.492163+00:00
+Última coleta: 2026-12-19T02:22:46.585881+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] The United States adds 47 new entities to its export control blacklist, and 2 people from 10 Taiwanese compani
   - [japan] Mortgage loan expert: “Make calm decisions”
   - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
   - [japan] Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
   - [taiwan] TSMC Stock Gains as Goldman Raises Price Target to $700
   - [japan] FOCUS: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more
-  - [china] Volvo Car AB To Divest Manufacturing Plant In Chengdu, China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T02:12:52+00:00",
+      "published_utc": "2026-12-19T02:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
