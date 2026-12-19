@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T00:22:49.723207+00:00
+Última coleta: 2026-12-19T00:32:46.499119+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
-  🇨🇳 China          890
-  🇹🇼 Taiwan         306
-  🇰🇷 Coreia do Sul  712
+  🇨🇳 China          892
+  🇹🇼 Taiwan         305
+  🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [japan] Fixed-type mortgages are attracting attention
+  - [china] Trump says Bessent and Lutnick “resolved” dispute over chip exports to China
+  - [china] Trump says Bessent, Lutnick 'straightened out' China chip export dispute
   - [korea] (Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility
   - [korea] Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%
   - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen
   - [japan] Stocks Have Mixed Performance as AI Concerns Persist; ECB and BoJ briefly raise euro and yen
   - [japan] Minister of Land, Infrastructure, Transport and Tourism to strengthen housing loan reduction measures
-  - [japan] UBS Expects BOJ to Raise Rates Again in Apr Next Year
-  - [japan] Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”
-  - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T00:22:50+00:00",
+      "published_utc": "2026-12-19T00:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
