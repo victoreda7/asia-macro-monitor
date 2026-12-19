@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T20:12:43.356427+00:00
+Última coleta: 2026-12-19T20:22:52.500941+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
-  🇨🇳 China          873
+  🇨🇳 China          872
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  718
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
@@ -39,6 +39,7 @@ Total: 3000 manchetes
   - [japan] "Please do it responsibly"...Prime Minister Abe scolds Bank of Japan Governor Shirakawa at advisory meeting Ro
   - [korea] BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary p
   - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
+  - [korea] BIS, the ‘central bank of central banks’, responds to the controversy over the relocation of the Bank of Korea
   - [japan] Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial s
   - [japan] Japan Football Association's FY27 budget is expected to be in the red for the second year in a row Financial s
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the s
   - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
   - [japan] Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the 
-  - [japan] Fixed-type mortgages are attracting attention
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T20:12:43+00:00",
+      "published_utc": "2026-12-19T20:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
