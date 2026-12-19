@@ -1,26 +1,18 @@
 {
- "generated_at_utc": "2026-12-19T08:03:03.153561+00:00",
- "collected_at_utc": "2026-12-19T08:03:03.153561+00:00",
+ "generated_at_utc": "2026-12-19T08:12:45.961668+00:00",
+ "collected_at_utc": "2026-12-19T08:12:45.961668+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1095,
+  "japan": 1094,
   "china": 881,
   "taiwan": 307,
-  "korea": 717
+  "korea": 718
  },
- "elapsed_s": 41.6,
+ "elapsed_s": 29.3,
  "sources": [
-  {
-   "source_id": "ked_global",
-   "name": "KED Global",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (HTTP 502) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -108,6 +100,14 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T14:06:00+00:00"
+  },
+  {
+   "source_id": "ked_global",
+   "name": "KED Global",
+   "ok": true,
+   "count": 20,
+   "error": "",
+   "newest": ""
   },
   {
    "source_id": "gn_kr_ked",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T06:32:12+00:00"
+   "newest": "2026-12-19T07:53:03+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -342,9 +342,7 @@
    "newest": "2026-12-19T06:59:42+00:00"
   }
  ],
- "falhas_seguidas": {
-  "ked_global": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "toyo_keizai",
@@ -436,6 +434,24 @@
    "live_wire": false,
    "manual": false,
    "id": "65e74ea11325e24d"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "BBS불교방송",
+   "title_en": "BIS “Central bank independence is the institutional basis for protecting monetary policy”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcXFXY1ZqSzFFcnl3RHJKMEw3amxPSlJPeHJrNzNlMDg4LVpkLW1mb1JNczJUU1VRcEQzb3QwY002Q0tBTDVvSW5vdUU3U1hsU19QMHpHLTk3bWRQa3pvM01IeWx6UW1UODEw?oc=5",
+   "published_utc": "2026-12-19T06:20:31+00:00",
+   "title_original": "BIS \"중앙은행 독립성은 통화정책 보호 위한 제도적 기반\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7cbfa0147ed12970"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52006,23 +52022,6 @@
    "live_wire": false,
    "manual": false,
    "id": "195f27bfa92c7dcd"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "School bullying in Japan hit record high in fiscal 2025 | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xXzJnTjhrSHBuREtKZTY1UmdTSFplVnhqZnFpSDVsLWU0dllYZXpWQmVjX3VmVmpCdjhxSW1MVldZNUVqNnVzOERmbC1ycmViWkd3bnRNeUVNT3JNbklXRXlwYw?oc=5",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "School bullying in Japan hit record high in fiscal 2025 | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aec39a8973c7bc3d"
   },
   {
    "source_id": "manual_ia",

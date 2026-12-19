@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T08:03:03.153561+00:00
+Última coleta: 2026-12-19T08:12:45.961668+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
+  🇯🇵 Japão          1094
   🇨🇳 China          881
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  717
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
   - [japan] Japan Football Association's FY27 budget is expected to be in the red for the second year in a row Financial s
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
+  - [korea] BIS “Central bank independence is the institutional basis for protecting monetary policy”
   - [korea] Central bank independence is to protect monetary policy amid controversy over BIS and BOK relocation
   - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
   - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
   - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
   - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
-  - [japan] Japan developer lures price-shy condo buyers with robot vacuums, smart blinds
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T08:03:03+00:00",
+      "published_utc": "2026-12-19T08:12:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
