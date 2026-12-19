@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-19T07:22:44.338027+00:00",
- "collected_at_utc": "2026-12-19T07:22:44.338027+00:00",
+ "generated_at_utc": "2026-12-19T07:32:59.070382+00:00",
+ "collected_at_utc": "2026-12-19T07:32:59.070382+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 307,
   "korea": 717
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 32.3,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -27,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:20:00+00:00"
+   "newest": "2026-12-19T05:58:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +89,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-19T07:01:06+00:00"
+   "newest": "2026-12-19T07:15:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,23 +187,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T04:15:10+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T16:18:13+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-19T16:17:32+09:00"
+   "newest": "2026-12-18T21:21:50+00:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T22:43:45+00:00"
+   "newest": "2026-12-19T01:42:28+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-19T03:49:03+00:00"
+   "newest": "2026-12-19T07:22:31+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -342,7 +342,10 @@
    "newest": "2026-12-19T06:45:41+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "toyo_keizai",
@@ -434,6 +437,23 @@
    "live_wire": false,
    "manual": false,
    "id": "18645cfe36770fe3"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIelppUVBRM3I2VDdNaHBhdU5pSzA5aE5wOVRWUXp1azcwaG1tSExocnFOSEJZRm4ycmd1MDB3TjFZeU1iWUUya2dDSWZxM2YzRVBSOXUxRHpqVWV3dnZTWDhLMHozVXo2V0U3SkxPekRLaXNtbmtlTDdrV3V4dDN3X0E0Z1lHNEdXbk8wN2k1TVV3a1E?oc=5",
+   "published_utc": "2026-12-19T05:58:00+00:00",
+   "title_original": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "139a494149feb612"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -731,23 +751,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b5f3d9a98bda30e6"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIelppUVBRM3I2VDdNaHBhdU5pSzA5aE5wOVRWUXp1azcwaG1tSExocnFOSEJZRm4ycmd1MDB3TjFZeU1iWUUya2dDSWZxM2YzRVBSOXUxRHpqVWV3dnZTWDhLMHozVXo2V0U3SkxPekRLaXNtbmtlTDdrV3V4dDN3X0E0Z1lHNEdXbk8wN2k1TVV3a1E?oc=5",
-   "published_utc": "2026-12-18T22:19:43+00:00",
-   "title_original": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "139a494149feb612"
   },
   {
    "source_id": "tradingview_live",

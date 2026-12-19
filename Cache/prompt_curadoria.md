@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T07:22:44.338027+00:00
+Última coleta: 2026-12-19T07:32:59.070382+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [japan] Japan Football Association's FY27 budget is expected to be in the red for the second year in a row Financial s
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
   - [korea] Central bank independence is to protect monetary policy amid controversy over BIS and BOK relocation
+  - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
   - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
   - [korea] BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary pol
   - [taiwan] Taiwan sea bream ghost head knife exports decline Fisheries Administration: US importers have large inventorie
@@ -39,7 +40,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda plans to continue raising interest rates (ABEMA TIMES)
   - [korea] (Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility
   - [korea] Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%
-  - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
   - [taiwan] Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion
   - [korea] President Lee Says Bank of Korea's Independence Won't Exempt It From Move for Balanced Development
   - [japan] The Bank of Japan has decided to raise its policy interest rate to 1.5%, but... Those who react emotionally to
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T07:22:44+00:00",
+      "published_utc": "2026-12-19T07:32:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
