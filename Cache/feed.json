@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T06:52:43.678542+00:00",
- "collected_at_utc": "2026-12-19T06:52:43.678542+00:00",
+ "generated_at_utc": "2026-12-19T07:02:47.109167+00:00",
+ "collected_at_utc": "2026-12-19T07:02:47.109167+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1096,
+  "japan": 1095,
   "china": 881,
   "taiwan": 307,
-  "korea": 716
+  "korea": 717
  },
- "elapsed_s": 27.4,
+ "elapsed_s": 27.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-19T06:36:51+00:00"
+   "newest": "2026-12-19T06:30:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:36:00+00:00"
+   "newest": "2026-12-18T02:24:11+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T05:12:23+00:00"
+   "newest": "2026-12-19T05:28:19+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T06:46:00+00:00"
+   "newest": "2026-12-19T07:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,29 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T06:21:00+00:00"
+   "newest": "2026-12-19T06:45:41+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "천지일보",
+   "title_en": "In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independence, monetary policy protection”",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnbzZNYUE0S1czSVBRQ0NZYWtqT3otLWtjLVJKdkJZUzl5Qy1aVWUzSU5RNi0yNW5qY08xdmJOQkg1bzN1SlJiXzFLeXh2NGxELXdjdVFyUi1jNHFmZTgzcGdnWFphdHZDb1E?oc=5",
+   "published_utc": "2026-12-19T06:45:41+00:00",
+   "title_original": "사실상 공식화된 한은 이전 논란… BIS “중앙은행 독립성, 통화정책 보호”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "13e8634cc72220cb"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -52000,23 +52018,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b592cedd34eaba7f"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Consumer inflation in Tokyo accelerates to 2.9% in Nov.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwS3lEYkx1UjdYZTRzNVQzTjMzTThxenE4b3J1QmtrZG1feGU4UDYtUjhDWm9lQ2U3WEV4eHE1Rm1IeWpjM2pBWFFlaWJ5NFh5dk01Rkl5bDNYUQ?oc=5",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "BREAKING NEWS: Consumer inflation in Tokyo accelerates to 2.9% in Nov.",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f0060faa8919ee0e"
   },
   {
    "source_id": "manual_ia",

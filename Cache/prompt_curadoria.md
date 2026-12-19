@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T06:52:43.678542+00:00
+Última coleta: 2026-12-19T07:02:47.109167+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
+  🇯🇵 Japão          1095
   🇨🇳 China          881
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
   - [japan] Japan Football Association's FY27 budget is expected to be in the red for the second year in a row Financial s
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
   - [korea] Central bank independence is to protect monetary policy amid controversy over BIS and BOK relocation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan developer lures price-shy condo buyers with robot vacuums, smart blinds
   - [china] Los Angeles container port set to break volume record after US-China trade truce
   - [japan] Stock indexes up more than 1%; yen briefly strengthens after BoJ hike
-  - [japan] Bitcoin reclaims $45K as Japan raises interest rates to 31-year high
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T06:52:43+00:00",
+      "published_utc": "2026-12-19T07:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
