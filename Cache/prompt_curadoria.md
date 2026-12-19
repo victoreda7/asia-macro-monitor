@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-18T23:52:45.800511+00:00
+Última coleta: 2026-12-19T00:03:00.415223+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%
   - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
   - [taiwan] Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion
   - [korea] President Lee Says Bank of Korea's Independence Won't Exempt It From Move for Balanced Development
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Infrastructure export strategy revised to “2030 order value target of 50 trillion yen”
   - [china] Chinese Court Convicts Manufacturer for Counterfeiting Havells Trademark, Orders RMB 30,000 Compensation
   - [japan] JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project
-  - [japan] Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-18T23:52:46+00:00",
+      "published_utc": "2026-12-19T00:03:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
