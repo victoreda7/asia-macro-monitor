@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T02:22:46.585881+00:00",
- "collected_at_utc": "2026-12-19T02:22:46.585881+00:00",
+ "generated_at_utc": "2026-12-19T02:32:45.651544+00:00",
+ "collected_at_utc": "2026-12-19T02:32:45.651544+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1095,
-  "china": 886,
+  "japan": 1096,
+  "china": 885,
   "taiwan": 306,
   "korea": 713
  },
- "elapsed_s": 28.9,
+ "elapsed_s": 28.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-19T02:06:21+00:00"
+   "newest": "2026-12-19T02:16:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T14:06:00+00:00"
+   "newest": "2026-12-18T12:05:07+00:00"
   },
   {
    "source_id": "ked_global",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T02:06:22+00:00"
+   "newest": "2026-12-19T02:27:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T22:43:45+00:00"
+   "newest": "2026-12-18T19:39:53+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:50:07+00:00"
+   "newest": "2026-12-19T01:00:33+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -377,6 +377,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2d6c5bb2c1f6e7ec"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the strength of “per capita consumption” (TBS CROSS DIG with Bloomberg)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SaHhaR1JGSk5xaGxqaDZQelFQX3Z5ZDR1WDdBRTlCSHhCeVgxR1JKOFV5SUdvTm9FTFlrQmY1OEtOM2VYdzB3LUZVUUdVUHpaZmhIazdoYWV4SmN4UXhnOFNYcEp5UmRGbTZ3OFZBdmlDMXc0RjJXWmZGMG5PcGc?oc=5",
+   "published_utc": "2026-12-19T01:00:33+00:00",
+   "title_original": "人口減だから消費減でも仕方ないのか? 日銀分析は「一人当たり消費」の強さに注目（TBS CROSS DIG with Bloomberg）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f125682edd7acac1"
   },
   {
    "source_id": "tradingview_live",
@@ -11849,24 +11867,6 @@
    "id": "59df15ae29e2139d"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "The central bank launched a 500 billion yuan buyout reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTS2FJX0VBNHBSd09ZUXVNVF8tWnJ4UmEzTnN0QWttVXdWY1pCZGZTLW9OZ1gwOVNmTlpobWVGZ0czOEtDV1dTTDcxdXJuaVA4bWxpYng5Q01YdmdSSVZYbzJYQ1pXZkZoRVUxem8ySE11aFJfQWc?oc=5",
-   "published_utc": "2026-12-15T07:51:00+00:00",
-   "title_original": "央行今天开展5000亿元买断式逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ccd1fc990ea8abaf"
-  },
-  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "The ins and outs of Japan's food tax cut",
@@ -11917,6 +11917,24 @@
    "live_wire": false,
    "manual": false,
    "id": "a35d6b04a06e1aba"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Sohu",
+   "title_en": "The central bank launched a 500 billion yuan buyout reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRpZFN0N0RBdkRhX0FhMWVrT05MdmZCa3RNeGpmMFpha3Exd3Z1a21fVFlxWjQ2X1ZoNk9HaExFdFNOTGNJY3NzNUVUeE5jUThnNVpFU1J6YkRBRkJaY3g0X1pYSDVwdVlyUzRmQ2ppZW9tRC1pd1p0ZUYxY2dKNFRCcTZGRkNt?oc=5",
+   "published_utc": "2026-12-15T07:24:01+00:00",
+   "title_original": "央行今天开展5000亿元买断式逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "29e599534e0e6de8"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51997,23 +52015,6 @@
    "live_wire": false,
    "manual": false,
    "id": "89904c0d6e813b9a"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Analysis-Trump’s new tariffs aim to prise global trade from China’s grip",
-   "url": "https://www.investing.com/news/economy-news/analysistrumps-new-tariffs-aim-to-prise-global-trade-from-chinas-grip-5053032",
-   "published_utc": "2026-11-27T07:12:17+00:00",
-   "title_original": "Analysis-Trump’s new tariffs aim to prise global trade from China’s grip",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab30141e6990f561"
   },
   {
    "source_id": "manual_ia",

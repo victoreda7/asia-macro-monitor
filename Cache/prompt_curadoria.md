@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T02:22:46.585881+00:00
+Última coleta: 2026-12-19T02:32:45.651544+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          886
+  🇯🇵 Japão          1096
+  🇨🇳 China          885
   🇹🇼 Taiwan         306
   🇰🇷 Coreia do Sul  713
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [taiwan] The United States adds 47 new entities to its export control blacklist, and 2 people from 10 Taiwanese compani
   - [japan] Mortgage loan expert: “Make calm decisions”
+  - [japan] Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the s
   - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
   - [japan] Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the 
   - [japan] Fixed-type mortgages are attracting attention
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] COMMENT: Fed to lead global swing to rate cuts in 2027 as Japan keeps tightening - Capital Economics
   - [japan] Yen Pares Gains After BOJ Raises Rates With Two Dissents
   - [taiwan] TSMC Stock Gains as Goldman Raises Price Target to $700
-  - [japan] FOCUS: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T02:22:47+00:00",
+      "published_utc": "2026-12-19T02:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
