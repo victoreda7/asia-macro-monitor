@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T13:33:02.395650+00:00
+Última coleta: 2026-12-19T13:42:46.490470+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
   - [japan] The Bank of Japan raised interest rates on December 18th. The interest rate for depositing 1 million yen in a 
   - [china] Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Mode
   - [taiwan] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
@@ -26,7 +27,6 @@ Total: 3000 manchetes
   - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
   - [japan] Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial s
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
-  - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
   - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T13:33:02+00:00",
+      "published_utc": "2026-12-19T13:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
