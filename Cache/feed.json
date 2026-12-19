@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T10:22:46.239918+00:00",
- "collected_at_utc": "2026-12-19T10:22:46.239918+00:00",
+ "generated_at_utc": "2026-12-19T10:33:06.410585+00:00",
+ "collected_at_utc": "2026-12-19T10:33:06.410585+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1093,
+  "japan": 1092,
   "china": 881,
-  "taiwan": 309,
+  "taiwan": 310,
   "korea": 717
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 48.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -65,9 +65,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 46,
+   "count": 51,
    "error": "",
-   "newest": "2026-12-19T15:27:13+08:00"
+   "newest": "2026-12-19T18:13:26+08:00"
   },
   {
    "source_id": "investing_live",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-19T10:01:01+00:00"
+   "newest": "2026-12-19T10:26:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T11:29:52+00:00"
+   "newest": "2026-12-18T20:21:50+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-19T10:03:36+00:00"
+   "newest": "2026-12-19T10:24:05+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T10:20:55+00:00"
+   "newest": "2026-12-19T10:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T09:29:49+00:00"
+   "newest": "2026-12-19T10:15:24+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-19T16:00:00+09:00"
+   "newest": "2026-12-19T19:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny",
+   "url": "https://focustaiwan.tw/business/202612190011",
+   "published_utc": "2026-12-19T10:13:26+00:00",
+   "title_original": "Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "706b1ba940d7275a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Business Line",
@@ -380,11 +397,11 @@
    "id": "1293aab37d71f500"
   },
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVV9pVnlMRzRNVUFPazA0WEhMZ19LNGVFSGw3ZXJWcUkzd29jQXY0WjhCSGlIME9pX1JEN2dPdE01blZVVnFJaFR2YUtXV2tVRXlRM0tsRQ?oc=5",
-   "published_utc": "2026-12-19T09:11:00+00:00",
+   "url": "https://focustaiwan.tw/politics/202612190008",
+   "published_utc": "2026-12-19T09:11:19+00:00",
    "title_original": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks",
    "region": "taiwan",
    "topics": [
@@ -394,7 +411,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "af3d0a230618b1dd"
+   "id": "e58fd8a68f0e7dc7"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52001,24 +52018,6 @@
    "live_wire": true,
    "manual": false,
    "id": "4eacca386c3f7b3b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan ETFs record unrealized gains of 76 trillion yen at end of September, interim results (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16VFoyWlU2U1NQWjZEREJqX2gycVNNTWlZbjZmYm55R0ZST0JRbzc5bXRjcWlPc19FS25vQjBGX0pRZjhtZVBuWUF4ZGdrVFpxWjZNNHdyTUFMMFpWSkEtQ2F2QTYxQTI3T2M4ZzRQcnVXZ1NQT21rek5hcTJVMjA?oc=5",
-   "published_utc": "2026-11-27T08:48:00+00:00",
-   "title_original": "日銀保有ETF、含み益76兆円 9月末、過去最高に 中間決算（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "da1247cd4cbb4a9d"
   },
   {
    "source_id": "manual_ia",
