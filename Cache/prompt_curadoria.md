@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T15:52:45.926263+00:00
+Última coleta: 2026-12-19T16:02:51.799755+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
@@ -27,7 +27,6 @@ Total: 3000 manchetes
   - [japan] Interest rate hike decision: home buyers ``unexpected''
   - [taiwan] Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny
   - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
-  - [japan] Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial s
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
@@ -37,6 +36,7 @@ Total: 3000 manchetes
   - [japan] "Please do it responsibly"...Prime Minister Abe scolds Bank of Japan Governor Shirakawa at advisory meeting Ro
   - [korea] BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary p
   - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
+  - [japan] Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial s
   - [japan] Japan Football Association's FY27 budget is expected to be in the red for the second year in a row Financial s
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
   - [korea] BIS “Central bank independence is the institutional basis for protecting monetary policy”
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T15:52:46+00:00",
+      "published_utc": "2026-12-19T16:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
