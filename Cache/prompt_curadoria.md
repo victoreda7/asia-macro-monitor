@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T10:02:46.866542+00:00
+Última coleta: 2026-12-19T10:12:44.970688+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
-  🇨🇳 China          880
-  🇹🇼 Taiwan         310
+  🇨🇳 China          881
+  🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
   - [japan] Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial s
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The Bank of Japan has decided to raise its policy interest rate to 1.5%, but... Those who react emotionally to
   - [japan] The Bank of Japan has decided to raise the policy interest rate to 1.5%, but the "market mechanism" that peopl
   - [japan] Policy interest rate to be set at 1.5%〉Behind the hawkish stance of the Bank of Japan, there is a sense of cau
-  - [japan] Will Japanese stocks “rise” in 2027? Expectations for domestic demand and large-cap stocks with good performan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T10:02:47+00:00",
+      "published_utc": "2026-12-19T10:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
