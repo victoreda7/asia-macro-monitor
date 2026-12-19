@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T14:42:43.840394+00:00
+Última coleta: 2026-12-19T14:52:46.226349+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
+  🇯🇵 Japão          1096
   🇨🇳 China          877
-  🇹🇼 Taiwan         311
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
   - [japan] The Bank of Japan raised interest rates on December 18th. The interest rate for depositing 1 million yen in a 
   - [china] Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Mode
+  - [japan] Japan to Give Ukraine $3.5 Billion in Budget Aid, Zelenskyy Says
   - [taiwan] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
   - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
   - [japan] Interest rate hike decision: home buyers ``unexpected''
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Trump says Bessent, Lutnick 'straightened out' China chip export dispute
   - [japan] [Mortgage loan] The decisive difference between those who will save 50,000 yen a year and those who will save 
   - [japan] Bank of Japan Governor Ueda intends to continue raising interest rates (ABEMA TIMES)
-  - [japan] Bank of Japan Governor Ueda plans to continue raising interest rates (ABEMA TIMES)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T14:42:44+00:00",
+      "published_utc": "2026-12-19T14:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
