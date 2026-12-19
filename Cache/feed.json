@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T09:52:45.814595+00:00",
- "collected_at_utc": "2026-12-19T09:52:45.814595+00:00",
+ "generated_at_utc": "2026-12-19T10:02:46.866542+00:00",
+ "collected_at_utc": "2026-12-19T10:02:46.866542+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 881,
+  "japan": 1093,
+  "china": 880,
   "taiwan": 310,
   "korea": 717
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 162,
    "error": "",
-   "newest": "2026-12-19T09:18:22+00:00"
+   "newest": "2026-12-19T09:49:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T09:51:18+00:00"
+   "newest": "2026-12-19T10:00:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T08:01:40+00:00"
+   "newest": "2026-12-19T09:29:49+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial stability is stable despite a deficit of approximately 2.5 billion yen National team-related expenditures of 9.9 billion yen (Sports Hochi)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Sa015MlltVHdaMmtnSUZpcGRCZ0JnVGEyX0l2Rk5NU0ZvbGRIbF9NckFzaElIVXZyeDZLT0ZFMmNKaXpFQ1FkTzBQVHJTcUJtMkhYN3hqWG90V2JjMU5JemVtRXlPN2JseWtZak9JRkdpNFlGT0FINzVCUVJBVVE?oc=5",
+   "published_utc": "2026-12-19T09:29:49+00:00",
+   "title_original": "日本サッカー協会２７年度予算 ２年連続の赤字見込み 約２５億円の赤字も財務は安定 代表関連支出９９億円（スポーツ報知）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1293aab37d71f500"
+  },
   {
    "source_id": "gn_tw_focus",
    "source_name": "Focus Taiwan",
@@ -52002,23 +52020,6 @@
    "live_wire": true,
    "manual": false,
    "id": "504a65ebcd3d48e3"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Euro Set for Biggest Drop in Two Decades Against Yuan This Year",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmRfdlhSS0pHcURIQUdHekg4SHFIU3NxN3RVZVUzX2xFaXBsZ2wtalFHSUJQUU1qOWdPaVF6eHRSYW5kV3AzaERxdlFyeUMzajlsckw1eDFyMl80YjV3Ri1WSTlmQnhaUFFDbU5iejhsRW05MENMODdPVGhyeHBXTVZzbzZaLUdPbkQ3dlltQ090RTN0STNpQzROZUJiUUFzSm9Ld0VJZzZHcGpiUmN0WkZHemE?oc=5",
-   "published_utc": "2026-11-27T08:40:50+00:00",
-   "title_original": "Euro Set for Biggest Drop in Two Decades Against Yuan This Year",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a727d5932ad00a82"
   },
   {
    "source_id": "manual_ia",
