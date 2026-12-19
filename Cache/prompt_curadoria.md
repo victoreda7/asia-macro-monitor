@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T20:52:42.799528+00:00
+Última coleta: 2026-12-19T21:02:45.288162+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
@@ -52,11 +52,11 @@ Total: 3000 manchetes
   - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
   - [china] From Evergrande to Agile, PAG digs deep for gold in distressed property sector
   - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
+  - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
   - [taiwan] The United States adds 47 new entities to its export control blacklist, and 2 people from 10 Taiwanese compani
   - [japan] Mortgage loan expert: “Make calm decisions”
   - [japan] Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the s
   - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
-  - [japan] Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T20:52:43+00:00",
+      "published_utc": "2026-12-19T21:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
