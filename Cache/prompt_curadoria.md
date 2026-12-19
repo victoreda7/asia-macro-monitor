@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T06:12:46.823537+00:00
+Última coleta: 2026-12-19T06:22:46.998811+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
-  🇨🇳 China          883
+  🇯🇵 Japão          1097
+  🇨🇳 China          882
   🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  714
 
@@ -46,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
   - [japan] Bank of Japan aims to continue raising interest rates to 1.5% At press conference, Governor Ueda hints at the 
+  - [japan] Yen lower after BOJ delivers expected hike, dollar on best run since 2023
   - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
   - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
   - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung Stocks Move Lower as Micron Flags Softer NAND Demand
   - [japan] Japan's Renesas to buy US chip software developer Aras in $2.25bn deal
   - [china] GM slows push to move supply chains away from China - Reuters
-  - [china] GM decelerates effort to pull supply chains from China, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T06:12:47+00:00",
+      "published_utc": "2026-12-19T06:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
