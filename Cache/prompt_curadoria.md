@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T08:42:43.939305+00:00
+Última coleta: 2026-12-19T08:52:46.199138+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          880
+  🇯🇵 Japão          1093
+  🇨🇳 China          881
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  718
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
   - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
   - [china] Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved
+  - [china] Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips t
   - [japan] "Please do it responsibly"...Prime Minister Abe scolds Bank of Japan Governor Shirakawa at advisory meeting Ro
   - [korea] BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary p
   - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] <Policy interest rate to be set at 1.5%> Bank of Japan Governor Ueda's hawkish stance hints at a sense of caut
   - [japan] NY foreign exchange market = Yen falls, dollar continues to rise for 8th week; Bank of Japan interest rate hik
   - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
-  - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T08:42:44+00:00",
+      "published_utc": "2026-12-19T08:52:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

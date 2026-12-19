@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T08:42:43.939305+00:00",
- "collected_at_utc": "2026-12-19T08:42:43.939305+00:00",
+ "generated_at_utc": "2026-12-19T08:52:46.199138+00:00",
+ "collected_at_utc": "2026-12-19T08:52:46.199138+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1094,
-  "china": 880,
+  "japan": 1093,
+  "china": 881,
   "taiwan": 308,
   "korea": 718
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 27.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T05:58:00+00:00"
+   "newest": "2026-12-19T06:20:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-19T08:34:21+00:00"
+   "newest": "2026-12-19T08:36:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T08:02:38+00:00"
+   "newest": "2026-12-19T08:44:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-19T08:37:34+00:00"
+   "newest": "2026-12-19T08:47:56+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -346,7 +346,7 @@
  "items": [
   {
    "source_id": "gn_kr_bok",
-   "source_name": "www.cncnews.co.kr",
+   "source_name": "CNC NEWS",
    "title_en": "Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ST3g1RnNLcUlJYURLQkRTcWtLZVpVQXVGaVNEU0IyQ1hINVFMQWw5N29QcUF4bzc1aFF0V19LbjRCSXJRQmlOQWhuRkp1UXV5SjZOZVRXSUk4NHFfS045djNR?oc=5",
    "published_utc": "2026-12-19T08:26:18+00:00",
@@ -412,6 +412,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d73179aedb7614c9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: ‘I’m Afraid of America Losing...’",
+   "url": "https://www.tradingview.com/news/benzinga:a038818fa094b:0-kevin-o-leary-warns-excessive-ai-regulation-could-hand-china-an-edge-over-us-defends-sale-of-older-ai-chips-to-beijing-i-m-afraid-of-america-losing/",
+   "published_utc": "2026-12-19T07:48:41+00:00",
+   "title_original": "Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: ‘I’m Afraid of America Losing...’",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e013e4f939bbf6a8"
   },
   {
    "source_id": "toyo_keizai",
@@ -6332,8 +6349,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6347,7 +6364,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52004,24 +52021,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3a319a2095d3cf0a"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Confirmed before the Bank of Japan meeting, 5-year term deposits in Osaka and Kanto are around 2% per year. Conditions of Kansai Mirai Bank 2.4%, Chiba Kogyo Bank 2.3%, Mito Shinkin Bank 2.0%, Towa Bank 1.8% and interest of 3 million yen (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51YWFDcElnbHBQMWpOUWpVSXpyUjZ4c2VDQVBSSGtrVmtqS2lRalc4Y2VXLVhQNThRTGhJd1BrM0JfMkhsWUFWUy03eHoyUW1ZRFlReTF1MWE0cl9WSjdUSWY0c28xNko4VlJjZEJUbWxReUhoTTBTSmw5Q3BDaUk?oc=5",
-   "published_utc": "2026-11-27T08:25:33+00:00",
-   "title_original": "日銀会合前に確認、大阪・関東の5年定期預金は年2％前後に。関西みらい銀行2.4％、千葉興業銀行2.3％、水戸信金2.0％、東和銀行1.8％の条件と300万円の利息（LIMO）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "38993adfbb80ed39"
   },
   {
    "source_id": "manual_ia",
