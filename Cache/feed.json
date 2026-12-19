@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T10:42:45.941005+00:00",
- "collected_at_utc": "2026-12-19T10:42:45.941005+00:00",
+ "generated_at_utc": "2026-12-19T10:52:46.914642+00:00",
+ "collected_at_utc": "2026-12-19T10:52:46.914642+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 881,
+  "japan": 1093,
+  "china": 880,
   "taiwan": 310,
   "korea": 717
  },
- "elapsed_s": 27.8,
+ "elapsed_s": 29.1,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-19T10:15:54+00:00"
+   "newest": "2026-12-19T10:31:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T08:22:07+00:00"
+   "newest": "2026-12-19T10:05:46+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T10:30:00+00:00"
+   "newest": "2026-12-19T10:44:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-19T08:47:56+00:00"
+   "newest": "2026-12-19T10:41:59+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Interest rate hike decision: home buyers ``unexpected''",
+   "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+   "published_utc": "2026-12-19T10:41:59+00:00",
+   "title_original": "利上げ決定 住宅購入者「想定外」",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d2a277f56c2d1cd3"
+  },
   {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
@@ -52001,23 +52019,6 @@
    "live_wire": false,
    "manual": false,
    "id": "07bad6666430f008"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Jiangsu Shemar Electric Plans To Invest Up To 510 Million Yuan In Project",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N4780MN:0-jiangsu-shemar-electric-plans-to-invest-up-to-510-million-yuan-in-project/",
-   "published_utc": "2026-11-27T09:18:09+00:00",
-   "title_original": "Jiangsu Shemar Electric Plans To Invest Up To 510 Million Yuan In Project",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4eacca386c3f7b3b"
   },
   {
    "source_id": "manual_ia",
