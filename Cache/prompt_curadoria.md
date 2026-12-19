@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T13:12:46.380269+00:00
+Última coleta: 2026-12-19T13:22:42.409047+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1095
-  🇨🇳 China          878
-  🇹🇼 Taiwan         310
+  🇨🇳 China          877
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
   - [japan] Japan Football Association's FY27 budget is expected to be in deficit for the second year in a row Financial s
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
+  - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
   - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [Mortgage loan] The decisive difference between those who will save 50,000 yen a year and those who will save 
   - [japan] Bank of Japan Governor Ueda intends to continue raising interest rates (ABEMA TIMES)
   - [japan] Bank of Japan Governor Ueda plans to continue raising interest rates (ABEMA TIMES)
-  - [korea] (Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T13:12:46+00:00",
+      "published_utc": "2026-12-19T13:22:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
