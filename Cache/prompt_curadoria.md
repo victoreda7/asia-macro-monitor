@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T05:52:45.567035+00:00
+Última coleta: 2026-12-19T06:02:43.098435+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1096
-  🇨🇳 China          884
+  🇨🇳 China          883
   🇹🇼 Taiwan         307
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
+  - [korea] BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary pol
   - [taiwan] Taiwan sea bream ghost head knife exports decline Fisheries Administration: US importers have large inventorie
   - [china] Local finance in China is “short of money” and “land finance” is disappearing (Kota Takaguchi) - Expert
   - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
-  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
   - [taiwan] The United States adds 47 new entities to its export control blacklist, and 2 people from 10 Taiwanese compani
   - [japan] Mortgage loan expert: “Make calm decisions”
   - [japan] Is it okay to reduce consumption because the population is decreasing? Bank of Japan analysis focuses on the s
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Renesas to buy US chip software developer Aras in $2.25bn deal
   - [china] GM slows push to move supply chains away from China - Reuters
   - [china] GM decelerates effort to pull supply chains from China, sources say
-  - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T05:52:46+00:00",
+      "published_utc": "2026-12-19T06:02:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

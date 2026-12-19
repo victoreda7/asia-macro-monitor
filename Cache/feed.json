@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T05:52:45.567035+00:00",
- "collected_at_utc": "2026-12-19T05:52:45.567035+00:00",
+ "generated_at_utc": "2026-12-19T06:02:43.098435+00:00",
+ "collected_at_utc": "2026-12-19T06:02:43.098435+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1096,
-  "china": 884,
+  "china": 883,
   "taiwan": 307,
-  "korea": 713
+  "korea": 714
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 27.3,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -73,7 +73,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
    "newest": "2026-12-19T05:30:59+00:00"
   },
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T05:23:15+00:00"
+   "newest": "2026-12-19T05:48:51+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:56:12+00:00"
+   "newest": "2026-12-19T05:37:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,48 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T08:59:37+00:00"
+   "newest": "2026-12-19T05:45:30+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers \"caught off guard\" by variable interest rates (TV Asahi Network (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
+   "published_utc": "2026-12-19T05:48:51+00:00",
+   "title_original": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "072418508d9ae6aa"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일경제 마켓",
+   "title_en": "BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary policy”",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMSkVCcWFWRTM4cm8tVUJrVUZXUEtzR2VCZzBVU21LN2ZLRUw5MXpsQ1FfXzRwT1NIUjd4Y1NuQ2VaWjZGOWdURFhFM1hWMmt2N1E?oc=5",
+   "published_utc": "2026-12-19T05:45:30+00:00",
+   "title_original": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3fffa8a39fbeeca"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -394,25 +431,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3526941e5124e63b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers \"caught off guard\" by variable interest rates (TV Asahi Network (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
-   "published_utc": "2026-12-19T02:40:28+00:00",
-   "title_original": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "072418508d9ae6aa"
   },
   {
    "source_id": "gn_tw_cna",
@@ -6063,8 +6081,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6078,7 +6096,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51996,23 +52014,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3be5d19a611650a3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财富号",
-   "title_en": "The central bank raises the foreign exchange deposit reserve ratio! The value ETF Huabao (510030) tracking index fell 0.45%! Institutions: The banking sector’s characteristics of low volatility and high dividends make it easier for medium and long-term funds to favor it_Fortune_Oriental Fortune Network",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvbHZ1YkZsU2FtbVVKeTBwc3UtV09uOG10QUZSS29YYmd2eERtN0dEODFIMkoybmM5a0s1a2hSYThRcDBtOGxyb3BhZ05qaWZhaHAzYXhwNW1OcjZWbFpvSjlsaERoRUNFZWY4?oc=5",
-   "published_utc": "2026-11-27T07:55:00+00:00",
-   "title_original": "央行上调外汇存款准备金率！价值ETF华宝（510030）跟踪指数跌0.45%！机构：银行板块低波高红利特征更易获中长期资金青睐_财富号_东方财富网",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cdca1078d409c7f0"
   },
   {
    "source_id": "manual_ia",
