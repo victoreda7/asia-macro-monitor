@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T18:12:55.616381+00:00
+Última coleta: 2026-12-19T18:22:43.357458+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
-  🇨🇳 China          875
+  🇨🇳 China          874
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
@@ -29,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Interest rate hike decision: home buyers ``unexpected''
   - [taiwan] Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny
   - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
+  - [korea] Sejong Chamber of Commerce, “We actively welcome discussions on relocating the Bank of Korea’s headquarters to
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700
   - [japan] Bank of Japan raises interest rate by 1.5%, regional banks in Fukushima Prefecture are closely monitoring the 
   - [japan] Fixed-type mortgages are attracting attention
-  - [china] Trump says Bessent and Lutnick “resolved” dispute over chip exports to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T18:12:55+00:00",
+      "published_utc": "2026-12-19T18:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
