@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T04:32:44.046653+00:00
+Última coleta: 2026-12-19T04:42:44.199187+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1096
-  🇨🇳 China          885
-  🇹🇼 Taiwan         306
+  🇨🇳 China          884
+  🇹🇼 Taiwan         307
   🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan sea bream ghost head knife exports decline Fisheries Administration: US importers have large inventorie
   - [china] Local finance in China is “short of money” and “land finance” is disappearing (Kota Takaguchi) - Expert
   - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
   - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] GM slows push to move supply chains away from China - Reuters
   - [china] GM decelerates effort to pull supply chains from China, sources say
   - [japan] Bank of Japan raises policy interest rate to around 1.5%, third rate hike in one year for the first time in 37
-  - [china] China’s EV, Battery and Solar Exports Rise 63.4% in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T04:32:44+00:00",
+      "published_utc": "2026-12-19T04:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
