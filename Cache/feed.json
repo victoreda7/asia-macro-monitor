@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-19T08:12:45.961668+00:00",
- "collected_at_utc": "2026-12-19T08:12:45.961668+00:00",
+ "generated_at_utc": "2026-12-19T08:22:44.913192+00:00",
+ "collected_at_utc": "2026-12-19T08:22:44.913192+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1094,
-  "china": 881,
-  "taiwan": 307,
+  "china": 880,
+  "taiwan": 308,
   "korea": 718
  },
- "elapsed_s": 29.3,
+ "elapsed_s": 29.2,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T02:24:11+00:00"
+   "newest": "2026-12-18T02:36:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-19T08:00:14+00:00"
+   "newest": "2026-12-19T08:02:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T07:53:03+00:00"
+   "newest": "2026-12-19T08:01:40+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T17:32:00+00:00"
+   "newest": "2026-12-19T08:01:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81QnQxQWJEcGdRcjZuNWYyd29yYjlZY3dzdHNQTkZ4c1drenF2MHlPcUg4bkJKQ2k5U3hreUpuV1dOeXZ0dU10TmY1TTJWREhoVDkwQ2I4emJNM3QwbE8wOWdiaGVRN3lLQnAxeU5ucHVTZFpqSkVfYzJWbFlicEE?oc=5",
+   "published_utc": "2026-12-19T08:01:40+00:00",
+   "title_original": "27年度予算は26億円赤字 日本サッカー協会（時事通信）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "610db6b9e548b9cd"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and server OEMs | Industrial Economics",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PbTV3VVpMU0RGazl0V1VZbnpYSElJRndwSlhNZnNkSTVIMHBfMjN3cXJ1ZFk2Y1h2dmpxS2dMWmtXUWl4UEhXNHNGMGN0VThKNjNJbWlYOWI5NXBOWVE?oc=5",
+   "published_utc": "2026-12-19T08:01:00+00:00",
+   "title_original": "美增出口管制清單專家：恐加劇零組件與伺服器代工廠出貨遞延| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c7d11aacb9e9ac09"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved",
+   "url": "https://www.tradingview.com/news/tradingview:7f84436907902:0-key-facts-nvidia-revenue-rose-103-some-china-chips-halted-trump-says-dispute-resolved/",
+   "published_utc": "2026-12-19T08:00:00+00:00",
+   "title_original": "Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d73179aedb7614c9"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -716,6 +768,25 @@
    "live_wire": true,
    "manual": false,
    "id": "a90a1c948fdd8d20"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Mortgage loan] The decisive difference between those who will save 50,000 yen a year and those who will save 30,000 yen a year due to the Bank of Japan interest rate hike (Diamond Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6UElSQTBxbnhkajRsRlpmN1daREl3d1h2Sm81MzlrSS1LQ1JCbXhMOVduanZRN2VrQUliOF9JNDBaU0psMkhsS3g1RGxqLWJhb0tQYVdoOTliQ3ZzMUp5UDlHRElVZjlnLUxTbDZSVUt0NU1YYVZGbTcyaFlOVGM?oc=5",
+   "published_utc": "2026-12-19T00:09:00+00:00",
+   "title_original": "【住宅ローン】日銀利上げで「年5万円ソンする人」と「年3万円トクする人」の決定的な違い（ダイヤモンド・オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b935b97140d8047a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3900,6 +3971,24 @@
    "live_wire": false,
    "manual": false,
    "id": "4bb107d895a9118f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "TradingView",
+   "title_en": "The unexpired balance of the central bank's MLF remains unchanged at 7.2 trillion yuan, with 400 billion yuan due next Friday.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OanA1c21NeUFsY2JDUWZsRW5kS0kwUmNWX3ZqT3B4bWhSMmptRmhEckw1SEN1MHBVMU0xMWdGQ1plSVRJdzl0VzNyaHdiRUtsY25HTWNqdUtCaVdXQTlnZzFwOXpRazBiTDdhbGJFMDN1YzJrblFj?oc=5",
+   "published_utc": "2026-12-18T03:27:16+00:00",
+   "title_original": "中国央行MLF未到期余额维持72,000亿元不变，下周五到期4,000亿元",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "198d7cf0ad92fce9"
   },
   {
    "source_id": "gn_tw_cna",
@@ -51935,93 +52024,6 @@
    "live_wire": false,
    "manual": false,
    "id": "286b825ca68da866"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Tokyo metropolitan government plans to install more furnaces at crematoriums. Announces supplementary budget proposal for Mizue Funeral Home in Edogawa Ward (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rVl9wblhWSTc4R0JFWEEtQ01zbktfeWlOOUJWbTVQN1JiQlZ0WjkwRkdDRWljRmQ5RTctRm1udy1hRGVjTlR5MHFJVElmSXhodWE3ZUFGSmNYNXNDMG1DVVlXOEYzeTlsN3JVTVU1bEE0Q2piSl9KZXVXMXo2V0k?oc=5",
-   "published_utc": "2026-11-27T08:04:17+00:00",
-   "title_original": "東京都が火葬場の炉の増設へ 江戸川区の瑞江葬儀所に 補正予算案を発表（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cc25e2afc05e5aec"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Why did an AI chip frenzy send a Chinese blender maker’s stock soaring 370%?",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEhIZWhQaWRVSUd5V3pDamN5UnMyb2VjX2dYRlZkRFdpQUMtWTRzSWZlbUR6cUc5SXhmRnRGcWt0Yl9uZF9YdWIyUDV2dy03WkM2TDkyZksyVUY0dnk2RXVwVV9rYnN1NHNWSUR5QU5ZM3QwUHgyQS1ldGVNRTBEZ213VjdUNnh5RWVuelJyYjRWazJQbVV6Q0FMNEdEdnVfaUlKbTdkWHl6bC1oSWREMFBsSGsyMTdteERwTTRPZ9IBvwFBVV95cUxPVTFQZDV0dmotRGdTdEUtR29DOWpmQV9OYnJudlZ4Q3dkSlhTYkJLVUlwSzl6Mk5vNVU5RVJmbFBsbldwUGxFRVktQzFTTzU1dTdTRE44M3lqaG0yQnRxaGw5OWhlNHJybkpJeXpaLU9uN3dsaE4tbkRjZjB0QlhpUlZLa25VSEpOTEtqek9OekZabHFrSHJSelFVRWR5akRSSml0VGFNellHUWFVa0NGQjdKQ0V1eVoxcGFiRG5nbw?oc=5",
-   "published_utc": "2026-11-27T08:01:50+00:00",
-   "title_original": "Why did an AI chip frenzy send a Chinese blender maker’s stock soaring 370%?",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f0f8e190b79460f7"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "JGB Monthly Newsletter (November 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/publication/newsletter/jgb2026_11e.pdf",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "JGB Monthly Newsletter (November 2026)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "005ac2426c69b9fc"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "From January to October 2026, profits of industrial enterprises above designated size nationwide increased by 16.0%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42dTZsSlcyNlppdk16UlR2cmxMcS1oYi12TDR2TFZyWnNqWGl6bHRHWkxnVEhYWjNBRXVJMGxsZ0Jfa0VORlJGbmRRdnprS2dCZlR0NjhCbGtXdjAxemd5YUV1amJ1ellFUm02bFlsOA?oc=5",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "955ccb4dc8eb8564"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Commentary: China’s Consumption Problem Needs Cash for Households, Not Subsidies for Producers",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeFFLenVaY0dmNVZnVXRRcnRuOFkyNWlZbWUwUEhSZGJ6SmNZN1NZeHdaY1Jnb1dBdUh6STlNSXoweUZLOTd4dllGcWJpMk1hMmdOcWlUTDZXSFQ1VEpoX2NUTUJJSEJmZ3FXSUJDcFA0MjdpQ3Bocnk3d1BYY3l2VzI3bFQ1em9hRm11TFVUUFI3U3I1ZFdOR1U5cTVmalhPX3B6eGNTWVdSLUR2eUpFTGtSaEkwS0hFSGp3RXJiNFoxNEF5Wm5uZkp3RTVYM3otbzBNbzM0RE9raUZobHNR?oc=5",
-   "published_utc": "2026-11-27T08:00:00+00:00",
-   "title_original": "Commentary: China’s Consumption Problem Needs Cash for Households, Not Subsidies for Producers",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "195f27bfa92c7dcd"
   },
   {
    "source_id": "manual_ia",

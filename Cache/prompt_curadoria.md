@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-19T08:12:45.961668+00:00
+Última coleta: 2026-12-19T08:22:44.913192+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1094
-  🇨🇳 China          881
-  🇹🇼 Taiwan         307
+  🇨🇳 China          880
+  🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
+  - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
+  - [china] Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved
   - [japan] "Please do it responsibly"...Prime Minister Abe scolds Bank of Japan Governor Shirakawa at advisory meeting Ro
   - [korea] BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary p
   - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
@@ -38,6 +41,7 @@ Total: 3000 manchetes
   - [japan] Fixed-type mortgages are attracting attention
   - [china] Trump says Bessent and Lutnick “resolved” dispute over chip exports to China
   - [china] Trump says Bessent, Lutnick 'straightened out' China chip export dispute
+  - [japan] [Mortgage loan] The decisive difference between those who will save 50,000 yen a year and those who will save 
   - [japan] Bank of Japan Governor Ueda intends to continue raising interest rates (ABEMA TIMES)
   - [japan] Bank of Japan Governor Ueda plans to continue raising interest rates (ABEMA TIMES)
   - [korea] (Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027
   - [japan] BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
   - [japan] Bank of Japan aims to continue raising interest rates to 1.5% At press conference, Governor Ueda hints at the 
-  - [japan] Yen lower after BOJ delivers expected hike, dollar on best run since 2023
-  - [japan] Banks' "spring of the world" continues with interest rate hikes, net profits of three megabanks exceed 6 trill
-  - [china] AI competition between US and China, implementation will accelerate in corporate workplaces in 2027, momentum 
-  - [japan] Bank of Japan raises interest rates for the third time this year Difficult decision to raise future interest r
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-19T08:12:46+00:00",
+      "published_utc": "2026-12-19T08:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
