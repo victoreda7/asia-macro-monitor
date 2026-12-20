@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-20T03:02:48.557135+00:00",
- "collected_at_utc": "2026-12-20T03:02:48.557135+00:00",
+ "generated_at_utc": "2026-12-20T03:13:04.645095+00:00",
+ "collected_at_utc": "2026-12-20T03:13:04.645095+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,16 +11,8 @@
   "taiwan": 312,
   "korea": 721
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 29.6,
  "sources": [
-  {
-   "source_id": "kantei_jnews",
-   "name": "Kantei 首相官邸",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -83,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-20T02:45:47+00:00"
+   "newest": "2026-12-20T03:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -124,6 +116,14 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T18:17:00+00:00"
+  },
+  {
+   "source_id": "kantei_jnews",
+   "name": "Kantei 首相官邸",
+   "ok": true,
+   "count": 25,
+   "error": "",
+   "newest": "2026-12-18T18:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T02:45:32+00:00"
+   "newest": "2026-12-20T03:07:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T01:57:18+00:00"
+   "newest": "2026-12-20T02:36:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-20T11:30:00+09:00"
+   "newest": "2026-12-20T12:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -342,10 +342,27 @@
    "newest": "2026-12-20T02:30:17+00:00"
   }
  ],
- "falhas_seguidas": {
-  "kantei_jnews": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers \"caught off guard\" by variable interest rates (TV Asahi Network (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
+   "published_utc": "2026-12-20T02:36:37+00:00",
+   "title_original": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "072418508d9ae6aa"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -1094,25 +1111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7c970b8a26e2d723"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers \"caught off guard\" by variable interest rates (TV Asahi Network (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMlBtM1BsY3pRMnRRYW55Nnc5Y0FfRmZmUFhyaWMwQjU5VkNoTXA4Nkt1V29NdHdScjJYX3lnRG5vZDhpMUFYdkNkWkstSWJ3Ylh0Sl85ZzZHQ2pKeVNud2FyQ1c1X0thZU9IcXhkalBWQ09CUnVGSGVYZGJkSHM?oc=5",
-   "published_utc": "2026-12-19T02:40:28+00:00",
-   "title_original": "日銀、政策金利1.5％程度に 物価高に対応 変動金利で住宅購入者「想定外」（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "072418508d9ae6aa"
   },
   {
    "source_id": "gn_asia_bloomberg",

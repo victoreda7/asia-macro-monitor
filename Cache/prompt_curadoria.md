@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T03:02:48.557135+00:00
+Última coleta: 2026-12-20T03:13:04.645095+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
   - [korea] The Bank of Korea reveals its base interest rate projections for next year… Should we start with ‘austerity’?
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Central bank independence is to protect monetary policy amid controversy over BIS and BOK relocation
   - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
   - [korea] BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary pol
-  - [taiwan] Taiwan sea bream ghost head knife exports decline Fisheries Administration: US importers have large inventorie
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T03:02:48+00:00",
+      "published_utc": "2026-12-20T03:13:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
