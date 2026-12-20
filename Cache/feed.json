@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-20T22:02:44.877244+00:00",
- "collected_at_utc": "2026-12-20T22:02:44.877244+00:00",
+ "generated_at_utc": "2026-12-20T22:12:52.937165+00:00",
+ "collected_at_utc": "2026-12-20T22:12:52.937165+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 39,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,24 @@
   "taiwan": 317,
   "korea": 725
  },
- "elapsed_s": 27.4,
+ "elapsed_s": 32.4,
  "sources": [
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -174,22 +190,6 @@
    "newest": "2026-12-20T12:47:20+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-21T06:13:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-21T06:30:27+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T22:00:00+00:00"
+   "newest": "2026-12-20T22:11:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-21T06:30:00+09:00"
+   "newest": "2026-12-21T07:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -342,7 +342,10 @@
    "newest": "2026-12-20T15:30:00+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "nhk_politics": 1,
+  "nhk_economy": 1
+ },
  "items": [
   {
    "source_id": "gn_jp_yahoo",
