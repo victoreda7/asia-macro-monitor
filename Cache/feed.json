@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-20T12:12:44.661291+00:00",
- "collected_at_utc": "2026-12-20T12:12:44.661291+00:00",
+ "generated_at_utc": "2026-12-20T12:22:45.383453+00:00",
+ "collected_at_utc": "2026-12-20T12:22:45.383453+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
+  "japan": 1091,
   "china": 869,
   "taiwan": 316,
-  "korea": 723
+  "korea": 724
  },
  "elapsed_s": 27.5,
  "sources": [
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-20T11:45:57+00:00"
+   "newest": "2026-12-20T12:06:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T18:17:00+00:00"
+   "newest": "2026-12-20T10:38:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T21:13:06+00:00"
+   "newest": "2026-12-20T11:39:54+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T12:07:01+00:00"
+   "newest": "2026-12-20T12:15:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -378,6 +378,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4fda6391553fcbe4"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "LG Electronics breaks into custom chip design with Meta’s Instagram deal",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01X01sZF85ODZNTldnRjFJaXhlRUh1cTZJclpmM2IzVjZJRFdnSlFoR3gxLTFfYXNkVk8yU0ZsYi1rU1JlbHdvLUhwMXFTcFFBWDl3YVZRbUZibWxtNU42bGxRcDlpV2NfQ09sWkFPTQ?oc=5",
+   "published_utc": "2026-12-20T10:38:00+00:00",
+   "title_original": "LG Electronics breaks into custom chip design with Meta’s Instagram deal",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31e6d8ccbf08ea36"
   },
   {
    "source_id": "tradingview_live",
@@ -7647,8 +7664,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7662,7 +7679,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51997,25 +52014,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4a7400b739201def"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "When the Bank of Japan raises policy interest rates, loan interest rates also rise, suppressing consumption and putting a brake on price increases...The key to price adjustment",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hUUdKSlBtZERtRkRaQzB1T1c2enByV3ZEMG1FR1hwN3c0dENjUGhJMWl4VDEweExCaW4wajJEZGY4RXVCaGlnWkxneWVxN2g3RmxkMWdYYkp3ZFRrUU1KWjJnUTJ0czFEa3ZQYWxYVFRoTDZxR1VBOXBRVERndUk?oc=5",
-   "published_utc": "2026-11-28T02:30:10+00:00",
-   "title_original": "日本銀行が政策金利を上げると、ローン金利も上がって消費抑制され物価上昇にブレーキ…物価調整のカギ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f87d32efaa43655b"
   },
   {
    "source_id": "manual_ia",
