@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T09:22:45.764493+00:00
+Última coleta: 2026-12-20T09:32:47.006844+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1097
-  🇨🇳 China          866
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  721
+  🇯🇵 Japão          1095
+  🇨🇳 China          868
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [china] China records first shipment of gallium to the US since 2023
   - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
   - [china] China taps more copper concentrate from Russia even as total imports fall
   - [china] China's November soybean imports from Brazil fall amid weak demand
+  - [korea] South Korea Honors Three Innovators, Including Developer of Disability Care Vest
   - [korea] Bank of Korea relocation to regional areas raises issue of ‘central bank independence’
   - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
   - [china] China's coal imports from Australia and Russia fall in November from recent highs
@@ -30,6 +32,7 @@ Total: 3000 manchetes
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
   - [japan] Western confectionery shop has decided to close due to high prices
+  - [china] China Plans More Proactive Fiscal Policy for 2027, CCTV Says
   - [korea] ‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 't
   - [japan] Three Japanese companies are included in the new US entity export control list | International
   - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to Give Ukraine $3.5 Billion in Budget Aid, Zelenskyy Says
   - [taiwan] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
   - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
-  - [japan] Interest rate hike decision: home buyers ``unexpected''
-  - [taiwan] Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny
-  - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T09:22:46+00:00",
+      "published_utc": "2026-12-20T09:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
