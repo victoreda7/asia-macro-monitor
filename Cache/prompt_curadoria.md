@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T09:32:47.006844+00:00
+Última coleta: 2026-12-20T09:42:46.327977+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          868
+  🇯🇵 Japão          1094
+  🇨🇳 China          869
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [china] China resumes gallium shipments to U.S. after more than three years
   - [china] China records first shipment of gallium to the US since 2023
   - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
   - [china] China taps more copper concentrate from Russia even as total imports fall
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Mode
   - [japan] Japan to Give Ukraine $3.5 Billion in Budget Aid, Zelenskyy Says
   - [taiwan] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
-  - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T09:32:47+00:00",
+      "published_utc": "2026-12-20T09:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
