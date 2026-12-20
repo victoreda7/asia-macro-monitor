@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-20T11:02:57.801387+00:00",
- "collected_at_utc": "2026-12-20T11:02:57.801387+00:00",
+ "generated_at_utc": "2026-12-20T11:13:05.028427+00:00",
+ "collected_at_utc": "2026-12-20T11:13:05.028427+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 316,
   "korea": 722
  },
- "elapsed_s": 27.2,
+ "elapsed_s": 48.6,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-20T10:30:58+00:00"
+   "newest": "2026-12-20T11:05:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-20T20:00:35+09:00"
+   "newest": "2026-12-20T20:02:18+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T11:00:00+00:00"
+   "newest": "2026-12-20T11:10:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T04:47:14+00:00"
+   "newest": "2026-12-20T07:48:14+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "[Breaking news] Saga prefecture gubernatorial election exit poll results",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94528",
+   "published_utc": "2026-12-20T11:02:18+00:00",
+   "title_original": "【速報】佐賀県知事選挙 出口調査の結果は",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7c1e93964b0e44ad"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China taps more copper concentrate from Russia even as total imports fall",
@@ -396,11 +413,11 @@
    "id": "f319e3ee966eba8a"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
    "title_en": "China records first shipment of gallium to the US since 2023",
-   "url": "https://www.investing.com/news/commodities-news/china-records-first-shipment-of-gallium-to-the-us-since-2023-5096944",
-   "published_utc": "2026-12-20T09:30:20+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47V00H:0-china-records-first-shipment-of-gallium-to-the-us-since-2023/",
+   "published_utc": "2026-12-20T09:23:02+00:00",
    "title_original": "China records first shipment of gallium to the US since 2023",
    "region": "china",
    "topics": [
@@ -410,7 +427,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "bf189d50f2986de4"
+   "id": "75ca6bd1f45a5d94"
   },
   {
    "source_id": "tradingview_live",
@@ -1512,7 +1529,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIelppUVBRM3I2VDdNaHBhdU5pSzA5aE5wOVRWUXp1azcwaG1tSExocnFOSEJZRm4ycmd1MDB3TjFZeU1iWUUya2dDSWZxM2YzRVBSOXUxRHpqVWV3dnZTWDhLMHozVXo2V0U3SkxPekRLaXNtbmtlTDdrV3V4dDN3X0E0Z1lHNEdXbk8wN2k1TVV3a1E?oc=5",
    "published_utc": "2026-12-19T05:58:00+00:00",
@@ -7612,8 +7629,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7627,7 +7644,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51998,25 +52015,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c0664ffdfde0ac04"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "2026 Japanese Stock Summary and 2027 Outlook: Next steps influenced by “Bank of Japan interest rate hike” and “consumption tax cut” (TBS CROSS DIG with Bloomberg)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kcXlFU0E0NmhoUURQWk05eDc2NVBiMHNkbHFBaTZSR2VOTjRpT2JZS2lUdWg3WlFtdXNTMmV0S05VMUpsVnFHSzVHdHJfQTVnWFlWSlNORzR2c2lBRHo1ejVVbHdzSi1lRVhQYmVEbHpkeUJISEZwODQxVkZUdEU?oc=5",
-   "published_utc": "2026-11-28T01:00:31+00:00",
-   "title_original": "2026年日本株総括と2027年見通し 「日銀利上げ」や「消費減税」が左右する次の一手（TBS CROSS DIG with Bloomberg）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "654aa7ecb5967d22"
   },
   {
    "source_id": "manual_ia",

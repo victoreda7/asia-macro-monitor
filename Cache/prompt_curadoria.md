@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T11:02:57.801387+00:00
+Última coleta: 2026-12-20T11:13:05.028427+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
   - [china] China taps more copper concentrate from Russia even as total imports fall
   - [japan] Saga prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news
   - [china] China resumes gallium shipments to U.S. after more than three years
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] [Retail Price Statistics] Golf playing fees in the Tokyo wards will be 15,732 yen per person in October 2026, 
   - [china] Creditors oppose another postponement of bond redemption for major Chinese real estate company Vanke, which is
   - [taiwan] Foxconn interview, part 3: can Taiwan become quantum's TSMC?
-  - [taiwan] Taiwan vows to fight illegal chip transshipments
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T11:02:58+00:00",
+      "published_utc": "2026-12-20T11:13:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
