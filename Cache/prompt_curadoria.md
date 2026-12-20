@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T03:32:43.419218+00:00
+Última coleta: 2026-12-20T03:42:45.846209+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1100
-  🇨🇳 China          867
+  🇯🇵 Japão          1102
+  🇨🇳 China          866
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [japan] Three Japanese companies are included in the new US entity export control list | International
   - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [japan] Hiroyuki says of the Bank of Japan's decision to raise interest rates, ``It's not stagflation: recession + sus
   - [japan] The “defense bond” trap hidden in the Takaichi administration’s “disarmament budget” (weekly pre-NEWS)
   - [china] China’s mine-to-port supply chain in Peru opens direct channel for major minerals
+  - [japan] [Additional interest rate hike by the Bank of Japan] What are the “unexpected assets” that people who will win
   - [korea] North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports
   - [japan] [Retail Price Statistics] Golf playing fees in the Tokyo wards will be 15,732 yen per person in October 2026, 
   - [china] Creditors oppose another postponement of bond redemption for major Chinese real estate company Vanke, which is
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] ‘The world’s central bank’ BIS responds to the controversy over the relocation of the Bank of Korea by saying,
   - [korea] BIS “Central bank independence is the institutional basis for protecting monetary policy”
   - [korea] Central bank independence is to protect monetary policy amid controversy over BIS and BOK relocation
-  - [china] Trump Refers to China as Top Chipmaker in Slight to Taiwan
-  - [korea] BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary pol
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T03:32:43+00:00",
+      "published_utc": "2026-12-20T03:42:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
