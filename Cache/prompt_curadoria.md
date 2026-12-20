@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T06:22:46.636945+00:00
+Última coleta: 2026-12-20T06:32:44.636403+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
-  🇨🇳 China          864
+  🇨🇳 China          865
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [china] China fuel oil imports soften in November while exports for bunkering fall
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips t
   - [japan] "Please do it responsibly"...Prime Minister Abe scolds Bank of Japan Governor Shirakawa at advisory meeting Ro
   - [korea] BIS, Bank of Korea responds to Sejong relocation controversy by saying, “Central bank independence, monetary p
-  - [korea] In fact, the controversy over the transfer of the Bank of Korea became official… BIS “Central bank independenc
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T06:22:47+00:00",
+      "published_utc": "2026-12-20T06:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
