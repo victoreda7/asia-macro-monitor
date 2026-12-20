@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-20T21:13:03.290521+00:00",
- "collected_at_utc": "2026-12-20T21:13:03.290521+00:00",
+ "generated_at_utc": "2026-12-20T21:23:01.017462+00:00",
+ "collected_at_utc": "2026-12-20T21:23:01.017462+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 317,
   "korea": 724
  },
- "elapsed_s": 32.5,
+ "elapsed_s": 27.1,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -91,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-20T20:48:15+00:00"
+   "newest": "2026-12-20T21:12:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-20T12:47:20+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T06:13:54+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T05:43:25+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T21:07:40+00:00"
+   "newest": "2026-12-20T21:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-20T10:43:19+00:00"
+   "newest": "2026-12-20T21:17:04+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -342,10 +342,7 @@
    "newest": "2026-12-20T15:30:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "nikkei_asia",
@@ -7804,8 +7801,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7819,7 +7816,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
