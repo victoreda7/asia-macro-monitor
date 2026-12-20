@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-20T10:32:42.810606+00:00",
- "collected_at_utc": "2026-12-20T10:32:42.810606+00:00",
+ "generated_at_utc": "2026-12-20T10:42:45.006146+00:00",
+ "collected_at_utc": "2026-12-20T10:42:45.006146+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T10:19:00+00:00"
+   "newest": "2026-12-19T09:11:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -73,9 +73,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 162,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-20T10:15:41+00:00"
+   "newest": "2026-12-20T10:30:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-20T09:39:46+00:00"
+   "newest": "2026-12-20T10:25:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T10:30:00+00:00"
+   "newest": "2026-12-20T10:41:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -345,6 +345,23 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China taps more copper concentrate from Russia even as total imports fall",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47V01T:0-china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall/",
+   "published_utc": "2026-12-20T10:36:51+00:00",
+   "title_original": "China taps more copper concentrate from Russia even as total imports fall",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d7cfce9fc8e315a1"
+  },
+  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Saga prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news]",
@@ -411,23 +428,6 @@
    "live_wire": true,
    "manual": false,
    "id": "39455f4a383b0b84"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China taps more copper concentrate from Russia even as total imports fall",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46Q0NK:0-china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall/",
-   "published_utc": "2026-12-20T08:47:16+00:00",
-   "title_original": "China taps more copper concentrate from Russia even as total imports fall",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c38e5d2c031c885e"
   },
   {
    "source_id": "gn_kr_mk",
@@ -635,6 +635,42 @@
    "live_wire": false,
    "manual": false,
    "id": "8e2924bf63c0104d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "South Korea to Provide Record KRW 94.9 Billion in Export Vouchers to SMEs",
+   "url": "https://www.tradingview.com/news/binance_news:e5f1e7068094b:0-south-korea-to-provide-record-krw-94-9-billion-in-export-vouchers-to-smes/",
+   "published_utc": "2026-12-20T05:33:03+00:00",
+   "title_original": "South Korea to Provide Record KRW 94.9 Billion in Export Vouchers to SMEs",
+   "region": "korea",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8920b9ed75726e32"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "China to Adopt More Proactive Fiscal Policy in 2027, CCTV Reports",
+   "url": "https://www.tradingview.com/news/binance_news:4235d7b55094b:0-china-to-adopt-more-proactive-fiscal-policy-in-2027-cctv-reports/",
+   "published_utc": "2026-12-20T05:29:05+00:00",
+   "title_original": "China to Adopt More Proactive Fiscal Policy in 2027, CCTV Reports",
+   "region": "china",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ffd86de63f8326fa"
   },
   {
    "source_id": "yahoo_business",
@@ -7576,8 +7612,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7591,7 +7627,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51981,40 +52017,6 @@
    "live_wire": false,
    "manual": false,
    "id": "654aa7ecb5967d22"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "SK hynix Speeds Up Share Buybacks After Sharp Stock Drop, Raising Daily Buy Orders to 700,000 Shares",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92UWliTVFpRnV0VXowbjRQb050MU51YWdJTXpoVHNMemZRc01VWVhldHJVcmJNQy1aSFJ4MHMxZ0JiejBmeXBvUmgyd3V4MnNfeHQ4?oc=5",
-   "published_utc": "2026-11-28T00:33:47+00:00",
-   "title_original": "SK hynix Speeds Up Share Buybacks After Sharp Stock Drop, Raising Daily Buy Orders to 700,000 Shares",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "536878f31bafa654"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13ejJLeTlPNTZCUU9GdzlGRzEzUUNKX2dUQ2F6TzhmMkpuZ0YzV0RQYmRfVTNqSloxTV9HdFpjb2xiNXNkYTNXXzJoc0FpcUhOQjhCVzJSazV6QjJib3ltajBOSQ?oc=5",
-   "published_utc": "2026-11-28T00:08:31+00:00",
-   "title_original": "Bloomberg: Nvidia's chips found in data center in China | NHK WORLD-JAPAN News",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "39a12b45382bb165"
   },
   {
    "source_id": "manual_ia",

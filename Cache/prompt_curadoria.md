@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T10:32:42.810606+00:00
+Última coleta: 2026-12-20T10:42:45.006146+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China taps more copper concentrate from Russia even as total imports fall
   - [japan] Saga prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news
   - [china] China resumes gallium shipments to U.S. after more than three years
   - [china] China records first shipment of gallium to the US since 2023
   - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
-  - [china] China taps more copper concentrate from Russia even as total imports fall
   - [korea] Lee: “The BOK ... Can’t It Perform Its Duties Independently in Daegu or Sejong?”
   - [china] China's November soybean imports from Brazil fall amid weak demand
   - [korea] South Korea Honors Three Innovators, Including Developer of Disability Care Vest
@@ -34,6 +34,8 @@ Total: 3000 manchetes
   - [china] China fuel oil imports soften in November while exports for bunkering fall
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
+  - [korea] South Korea to Provide Record KRW 94.9 Billion in Export Vouchers to SMEs
+  - [china] China to Adopt More Proactive Fiscal Policy in 2027, CCTV Reports
   - [japan] Western confectionery shop has decided to close due to high prices
   - [korea] The Bank of Korea's Daegu-Gyeongbuk headquarters also opposed the head office relocation... Hang a banner and 
   - [china] China Plans More Proactive Fiscal Policy for 2027, CCTV Says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Creditors oppose another postponement of bond redemption for major Chinese real estate company Vanke, which is
   - [taiwan] Foxconn interview, part 3: can Taiwan become quantum's TSMC?
   - [taiwan] Taiwan vows to fight illegal chip transshipments
-  - [japan] Japanese companies issue record $160bn in foreign-currency bonds
-  - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T10:32:43+00:00",
+      "published_utc": "2026-12-20T10:42:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
