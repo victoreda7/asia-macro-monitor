@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T23:22:43.924820+00:00
+Última coleta: 2026-12-20T23:33:01.155781+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Weekly Recap: TSMC confirms Texas investment and announces $265 billion U.S. commitments
   - [china] Shenzhen CVA Innovation Designs AI Chips for Consumer Electronics, Cars
   - [japan] [Additional interest rate hike by the Bank of Japan] What will happen to those who borrowed home loans with "f
   - [japan] Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
   - [taiwan] Half a point of interest rate hike Xinyi Housing: Optimistic about three major loosening restrictions that wil
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
-  - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T23:22:44+00:00",
+      "published_utc": "2026-12-20T23:33:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
