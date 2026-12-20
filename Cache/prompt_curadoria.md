@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T11:52:46.205853+00:00
+Última coleta: 2026-12-20T12:02:45.472493+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [korea] Bank of Korea researchers say it will take about 10 quarters for prices to return to 2%... Expected second hal
   - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
+  - [korea] Bank of Korea researchers say it will take about 10 quarters for prices to return to 2%... Expected second hal
   - [china] China taps more copper concentrate from Russia even as total imports fall
   - [japan] Saga prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news
   - [china] China resumes gallium shipments to U.S. after more than three years
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T11:52:46+00:00",
+      "published_utc": "2026-12-20T12:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
