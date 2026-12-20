@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T15:23:03.020724+00:00
+Última coleta: 2026-12-20T15:32:46.375928+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
-  🇨🇳 China          869
-  🇹🇼 Taiwan         316
+  🇨🇳 China          868
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
   - [korea] Bank of Korea researchers say it will take about 10 quarters for prices to return to 2%... Expected second hal
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China’s mine-to-port supply chain in Peru opens direct channel for major minerals
   - [japan] [Additional interest rate hike by the Bank of Japan] What are the “unexpected assets” that people who will win
   - [korea] North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports
-  - [japan] [Retail Price Statistics] Golf playing fees in the Tokyo wards will be 15,732 yen per person in October 2026, 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T15:23:03+00:00",
+      "published_utc": "2026-12-20T15:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
