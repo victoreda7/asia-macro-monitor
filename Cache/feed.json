@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-20T18:03:00.882894+00:00",
- "collected_at_utc": "2026-12-20T18:03:00.882894+00:00",
+ "generated_at_utc": "2026-12-20T18:12:48.364821+00:00",
+ "collected_at_utc": "2026-12-20T18:12:48.364821+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
+  "japan": 1090,
   "china": 868,
   "taiwan": 318,
-  "korea": 725
+  "korea": 724
  },
- "elapsed_s": 32.4,
+ "elapsed_s": 27.7,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -179,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T06:49:56+00:00"
+   "newest": "2026-12-20T15:25:24+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-19T23:21:13+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T00:11:40+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-20T16:45:57+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T17:48:41+00:00"
+   "newest": "2026-12-20T18:04:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T16:49:14+00:00"
+   "newest": "2026-12-20T13:50:02+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -342,10 +342,7 @@
    "newest": "2026-12-20T15:30:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
   {
    "source_id": "tradingview_live",
@@ -5772,6 +5769,24 @@
    "live_wire": false,
    "manual": false,
    "id": "110ea86d4d1004b8"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkpPYzJlN0RWc2Fpb2ZuY094NWdNRlkzelRZcDR2bHNVWjIzUHJiZlVlRmRCbWhWRlk0UEV6a0p6RmZuT1J4ektjVGVIME9OR0l1dFg4TWFfUzE0bElWSVVRRV9PbWQ0WElTRGxqN0h4UzNWOG52MjdZMWtwWkRPYm5lQm42YUdzclNNTXdUZThIVkc3VkxzMnYwdk1yQklRMTBvTElEZS04QVU1?oc=5",
+   "published_utc": "2026-12-18T01:52:33+00:00",
+   "title_original": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "69a7994d04ddedbc"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52001,23 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bef3e20e2e242aef"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Mr. A put 50 million won into a one-year term deposit with an annual interest rate of 3%. Six months..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSVZ5cVpLZ0tFNm9RQTZNOUNqbWZLSXFSQTVuTW1qUlNCVFd5QW1ldmI0R1MwUVpza1dRdGpMbUh1SjBqNFNVdmVSRC1Ya045bEE?oc=5",
-   "published_utc": "2026-11-28T04:28:01+00:00",
-   "title_original": "Mr. A put 50 million won into a one-year term deposit with an annual interest rate of 3%. Six months..",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2db4d8fbb074f6f4"
   },
   {
    "source_id": "manual_ia",
