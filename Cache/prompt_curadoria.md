@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T05:52:44.814896+00:00
+Última coleta: 2026-12-20T06:03:03.589478+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1101
-  🇨🇳 China          864
-  🇹🇼 Taiwan         315
+  🇨🇳 China          863
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
   - [japan] Western confectionery shop has decided to close due to high prices
   - [japan] Three Japanese companies are included in the new US entity export control list | International
-  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
+  - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
   - [korea] The Bank of Korea reveals its base interest rate projections for next year… Should we start with ‘austerity’?
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T05:52:45+00:00",
+      "published_utc": "2026-12-20T06:03:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
