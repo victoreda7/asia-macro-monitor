@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T09:42:46.327977+00:00
+Última coleta: 2026-12-20T09:52:49.936157+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          869
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  722
+  🇯🇵 Japão          1093
+  🇨🇳 China          870
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [china] China records first shipment of gallium to the US since 2023
   - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
   - [china] China taps more copper concentrate from Russia even as total imports fall
+  - [korea] Lee: “The BOK ... Can’t It Perform Its Duties Independently in Daegu or Sejong?”
   - [china] China's November soybean imports from Brazil fall amid weak demand
   - [korea] South Korea Honors Three Innovators, Including Developer of Disability Care Vest
   - [korea] Bank of Korea relocation to regional areas raises issue of ‘central bank independence’
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [korea] ‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 't
   - [japan] Three Japanese companies are included in the new US entity export control list | International
   - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
+  - [taiwan] Half a point of interest rate hike Xinyi Housing: Optimistic about three major loosening restrictions that wil
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
   - [korea] The Bank of Korea reveals its base interest rate projections for next year… Should we start with ‘austerity’?
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan to Probe Firms Sanctioned by US Over Chip Diversion
   - [japan] The Bank of Japan raised interest rates on December 18th. The interest rate for depositing 1 million yen in a 
   - [china] Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Mode
-  - [japan] Japan to Give Ukraine $3.5 Billion in Budget Aid, Zelenskyy Says
-  - [taiwan] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T09:42:46+00:00",
+      "published_utc": "2026-12-20T09:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
