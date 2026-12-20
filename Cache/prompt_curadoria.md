@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T07:22:45.862682+00:00
+Última coleta: 2026-12-20T07:32:46.756956+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1099
-  🇨🇳 China          862
+  🇨🇳 China          863
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  723
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] China's coal imports from Australia and Russia fall in November from recent highs
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [korea] BOK relocation plan draws international concern
+  - [china] Trump Says Top Officials Settle Dispute Over Nvidia China Chip Exports After Public Blame Game
   - [china] China fuel oil imports soften in November while exports for bunkering fall
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Sejong Chamber of Commerce, “We actively welcome discussions on relocating the Bank of Korea’s headquarters to
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
-  - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T07:22:46+00:00",
+      "published_utc": "2026-12-20T07:32:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
