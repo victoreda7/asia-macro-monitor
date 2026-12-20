@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T10:12:42.438464+00:00
+Última coleta: 2026-12-20T10:23:06.536503+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
+  🇯🇵 Japão          1092
   🇨🇳 China          870
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
@@ -35,8 +35,10 @@ Total: 3000 manchetes
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
   - [japan] Western confectionery shop has decided to close due to high prices
+  - [korea] The Bank of Korea's Daegu-Gyeongbuk headquarters also opposed the head office relocation... Hang a banner and 
   - [china] China Plans More Proactive Fiscal Policy for 2027, CCTV Says
   - [korea] ‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 't
+  - [korea] Sejong business community: “Economic policy cooperation must be strengthened by relocating the Bank of Korea”
   - [japan] Three Japanese companies are included in the new US entity export control list | International
   - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
   - [taiwan] Half a point of interest rate hike Xinyi Housing: Optimistic about three major loosening restrictions that wil
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan vows to fight illegal chip transshipments
   - [japan] Japanese companies issue record $160bn in foreign-currency bonds
   - [taiwan] Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion
-  - [taiwan] Taiwan to Probe Firms Sanctioned by US Over Chip Diversion
-  - [japan] The Bank of Japan raised interest rates on December 18th. The interest rate for depositing 1 million yen in a 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T10:12:43+00:00",
+      "published_utc": "2026-12-20T10:23:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
