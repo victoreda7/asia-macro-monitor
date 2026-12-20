@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T21:23:01.017462+00:00
+Última coleta: 2026-12-20T21:32:45.985951+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          867
+  🇯🇵 Japão          1093
+  🇨🇳 China          866
   🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [japan] [Additional interest rate hike by the Bank of Japan] What will happen to those who borrowed home loans with "f
   - [japan] Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner
   - [japan] [Exclusive] ``Retail will die if it stops'' ``Restructuring will inevitably proceed''...Donki's PPIH president
   - [japan] A consumption tax increase is equivalent to an "elegant tax on the wealthy"...Why it's so much better than the
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
   - [korea] The Bank of Korea reveals its base interest rate projections for next year… Should we start with ‘austerity’?
   - [korea] BIS responds to controversy over the Bank of Korea relocation to Sejong, saying, “Central bank independence pr
-  - [japan] Hiroyuki says of the Bank of Japan's decision to raise interest rates, ``It's not stagflation: recession + sus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T21:23:01+00:00",
+      "published_utc": "2026-12-20T21:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
