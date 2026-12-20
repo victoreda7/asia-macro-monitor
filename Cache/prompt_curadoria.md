@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T12:52:43.626915+00:00
+Última coleta: 2026-12-20T13:02:44.965221+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China's GDP scale estimated to reach new height in 2026: official
   - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
   - [korea] Bank of Korea researchers say it will take about 10 quarters for prices to return to 2%... Expected second hal
   - [korea] LG Electronics breaks into custom chip design with Meta’s Instagram deal
@@ -31,7 +32,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea relocation to regional areas raises issue of ‘central bank independence’
   - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
   - [china] China's coal imports from Australia and Russia fall in November from recent highs
-  - [china] China's GDP scale estimated to reach new height in 2026: official
   - [korea] BOK relocation plan draws international concern
   - [china] Trump Says Top Officials Settle Dispute Over Nvidia China Chip Exports After Public Blame Game
   - [china] China fuel oil imports soften in November while exports for bunkering fall
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T12:52:43+00:00",
+      "published_utc": "2026-12-20T13:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
