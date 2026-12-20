@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T01:12:44.343161+00:00
+Última coleta: 2026-12-20T01:22:45.172101+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1098
@@ -21,6 +21,7 @@ Total: 3000 manchetes
   - [japan] The “defense bond” trap hidden in the Takaichi administration’s “disarmament budget” (weekly pre-NEWS)
   - [china] China’s mine-to-port supply chain in Peru opens direct channel for major minerals
   - [korea] North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports
+  - [japan] [Retail Price Statistics] Golf playing fees in the Tokyo wards will be 15,732 yen per person in October 2026, 
   - [china] Creditors oppose another postponement of bond redemption for major Chinese real estate company Vanke, which is
   - [taiwan] Foxconn interview, part 3: can Taiwan become quantum's TSMC?
   - [japan] Japanese companies issue record $160bn in foreign-currency bonds
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Local finance in China is “short of money” and “land finance” is disappearing (Kota Takaguchi) - Expert
   - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
   - [china] From Evergrande to Agile, PAG digs deep for gold in distressed property sector
-  - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T01:12:44+00:00",
+      "published_utc": "2026-12-20T01:22:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
