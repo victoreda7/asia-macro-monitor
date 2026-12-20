@@ -7,22 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T07:03:04.543080+00:00
+Última coleta: 2026-12-20T07:13:06.569190+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1100
+  🇯🇵 Japão          1099
   🇨🇳 China          862
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [korea] ‘중앙은행 독립성’ 이슈 불러낸 한국은행 지방이전
   - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
   - [china] China's coal imports from Australia and Russia fall in November from recent highs
+  - [china] China's GDP scale estimated to reach new height in 2026: official
   - [korea] BOK relocation plan draws international concern
   - [china] China fuel oil imports soften in November while exports for bunkering fall
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
-  - [china] China's GDP scale estimated to reach new height in 2026: official
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
   - [japan] Western confectionery shop has decided to close due to high prices
   - [korea] ‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 't
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
-  - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T07:03:04+00:00",
+      "published_utc": "2026-12-20T07:13:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-20T07:03:04.543080+00:00",
- "collected_at_utc": "2026-12-20T07:03:04.543080+00:00",
+ "generated_at_utc": "2026-12-20T07:13:06.569190+00:00",
+ "collected_at_utc": "2026-12-20T07:13:06.569190+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1100,
+  "japan": 1099,
   "china": 862,
   "taiwan": 316,
-  "korea": 722
+  "korea": 723
  },
- "elapsed_s": 27.3,
+ "elapsed_s": 35.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-20T06:36:20+00:00"
+   "newest": "2026-12-20T07:06:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T06:14:45+00:00"
+   "newest": "2026-12-20T06:41:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T06:22:19+00:00"
+   "newest": "2026-12-20T07:00:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-20T12:00:00+09:00"
+   "newest": "2026-12-20T16:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,28 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T05:52:00+00:00"
+   "newest": "2026-12-20T06:55:00+00:00"
   }
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "한겨레",
+   "title_en": "‘중앙은행 독립성’ 이슈 불러낸 한국은행 지방이전",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EX0VtZ0poWGZBR2N6b2U2N0JsNVdNNzN3UFYtM1hDWTVjT0kxWkZ6Tmw4Z3VpbS1jX1pxQUFFendSZWVKT2swcEZyWXlvVm1fUjliM3d3VXpGU0RJQk9SSm9fOERQZ0hpaUlBdnViSWlaQQ?oc=5",
+   "published_utc": "2026-12-20T06:55:00+00:00",
+   "title_original": "‘중앙은행 독립성’ 이슈 불러낸 한국은행 지방이전",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "10c1f177f12e6e53"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -378,6 +395,23 @@
    "live_wire": true,
    "manual": false,
    "id": "08beb2a951b61b2a"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "China's GDP scale estimated to reach new height in 2026: official",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lc1hITnJya1JXMG9oUGxjYWdKY1dlYnhocEh2WVZfWko4YU00dnRlbExocTdhelBxRHFoZVYyazhDU1AxYmx2SGJtSEprSE9TRXlDMUxQTzRSMGdEU3RfRWRmanVhVXhlQ3M1R0FBU1Z0VjdiM3hzcFFaYVY?oc=5",
+   "published_utc": "2026-12-20T06:41:15+00:00",
+   "title_original": "China's GDP scale estimated to reach new height in 2026: official",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "125cf50ad6b66635"
   },
   {
    "source_id": "korea_herald_biz",
@@ -429,23 +463,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a8b96105cdf356ca"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China's GDP scale estimated to reach new height in 2026: official",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jU3J2blVFWTAyRVgycHlMcld4bEJodEdQN2tnaHUyQXhzdWZGcGZDS29STGdVWDZaMVNicUk3VHpla1hrempDSkN1SHcxWGRuRERvMzB1V1Q5ZHFCTU9XcEN2bDc2d1ZlZ0I0S3JQbGRlcE5oaGRJdm1xb0M?oc=5",
-   "published_utc": "2026-12-20T06:14:45+00:00",
-   "title_original": "China's GDP scale estimated to reach new height in 2026: official",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2df6eba18857a7ef"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51999,23 +52016,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7a1920d5b5e4596b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 753.33, Implies 11% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:c1bfdd45b4cbd:0-nippon-steel-corp-stock-12-month-price-target-raised-to-jpy-753-33-implies-11-upside/",
-   "published_utc": "2026-11-27T19:20:00+00:00",
-   "title_original": "NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 753.33, Implies 11% Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "daf484d9ff07626b"
   },
   {
    "source_id": "manual_ia",
