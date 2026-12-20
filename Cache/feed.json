@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-20T00:03:39.980959+00:00",
- "collected_at_utc": "2026-12-20T00:03:39.980959+00:00",
+ "generated_at_utc": "2026-12-20T00:12:44.308109+00:00",
+ "collected_at_utc": "2026-12-20T00:12:44.308109+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1097,
+  "japan": 1098,
   "china": 871,
-  "taiwan": 312,
+  "taiwan": 311,
   "korea": 720
  },
- "elapsed_s": 82.7,
+ "elapsed_s": 28.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-19T23:45:59+00:00"
+   "newest": "2026-12-19T23:55:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T22:17:45+00:00"
+   "newest": "2026-12-20T00:03:19+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-20T08:30:00+09:00"
+   "newest": "2026-12-20T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T12:31:47+00:00"
+   "newest": "2026-12-19T23:57:33+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,25 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Hiroyuki says of the Bank of Japan's decision to raise interest rates, ``It's not stagflation: recession + sustained high inflation + interest rate hikes'' (Sponichi Annex)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wbkdveFNBcXAzY1VsVkJCYjNuRjJUUllHZFRTbEhnczFEcHY4SklQR1dOaWdZRl8yODF0ZjBVblFFXzFEQm1QT1I0bmlsV21ZSDhuWGgxSkdKVnZRZHByakJQSG5ubDItRGpOYWxYWm0wMHVBdVFKckk5cU9la3c?oc=5",
+   "published_utc": "2026-12-20T00:03:19+00:00",
+   "title_original": "ひろゆき氏 日銀の利上げ決定に「不景気＋持続的な高インフレ＋利上げ スタグフレーションではないと」（スポニチアネックス）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1cdf937409690ef3"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -6832,8 +6851,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6847,7 +6866,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51997,24 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0476a43ac12bffd4"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
-   "url": "https://focustaiwan.tw/business/202611270017",
-   "published_utc": "2026-11-27T11:43:26+00:00",
-   "title_original": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
-   "region": "taiwan",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4a533a2081183212"
   },
   {
    "source_id": "manual_ia",

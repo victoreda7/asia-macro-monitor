@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T00:03:39.980959+00:00
+Última coleta: 2026-12-20T00:12:44.308109+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1097
+  🇯🇵 Japão          1098
   🇨🇳 China          871
-  🇹🇼 Taiwan         312
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [japan] Hiroyuki says of the Bank of Japan's decision to raise interest rates, ``It's not stagflation: recession + sus
   - [japan] The “defense bond” trap hidden in the Takaichi administration’s “disarmament budget” (weekly pre-NEWS)
   - [china] China’s mine-to-port supply chain in Peru opens direct channel for major minerals
   - [korea] North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
   - [china] From Evergrande to Agile, PAG digs deep for gold in distressed property sector
   - [japan] Bank of Japan raises policy interest rate to around 1.5% in response to rising prices; homebuyers "caught off 
-  - [china] China Returns to Fiscal Austerity With 2026 Growth Goal in Reach
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T00:03:40+00:00",
+      "published_utc": "2026-12-20T00:12:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
