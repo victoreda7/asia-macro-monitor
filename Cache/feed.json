@@ -1,34 +1,18 @@
 {
- "generated_at_utc": "2026-12-20T22:12:52.937165+00:00",
- "collected_at_utc": "2026-12-20T22:12:52.937165+00:00",
+ "generated_at_utc": "2026-12-20T22:22:44.042970+00:00",
+ "collected_at_utc": "2026-12-20T22:22:44.042970+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1093,
-  "china": 865,
-  "taiwan": 317,
+  "china": 867,
+  "taiwan": 315,
   "korea": 725
  },
- "elapsed_s": 32.4,
+ "elapsed_s": 27.8,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -179,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T06:49:56+00:00"
+   "newest": "2026-12-20T15:20:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-20T12:47:20+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T06:13:00+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T06:30:27+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T11:39:54+00:00"
+   "newest": "2026-12-20T19:57:59+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T22:11:00+00:00"
+   "newest": "2026-12-20T22:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,11 +342,25 @@
    "newest": "2026-12-20T15:30:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Shenzhen CVA Innovation Designs AI Chips for Consumer Electronics, Cars",
+   "url": "https://www.tradingview.com/news/DJN_DN20261220000407_20261220000413:0-shenzhen-cva-innovation-designs-ai-chips-for-consumer-electronics-cars/",
+   "published_utc": "2026-12-20T22:21:00+00:00",
+   "title_original": "Shenzhen CVA Innovation Designs AI Chips for Consumer Electronics, Cars",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fb843136f8483e3b"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -433,6 +447,24 @@
    "live_wire": false,
    "manual": false,
    "id": "41f8795ca782bbbe"
+  },
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+   "published_utc": "2026-12-20T17:31:13+00:00",
+   "title_original": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d8e771069853299d"
   },
   {
    "source_id": "tradingview_live",
@@ -7822,8 +7854,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7837,7 +7869,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51986,40 +52018,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3028f2750379ed24"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "KMT incumbent Chang declares reelection win in Taoyuan mayoral race",
-   "url": "https://focustaiwan.tw/politics/202611280014",
-   "published_utc": "2026-11-28T12:23:32+00:00",
-   "title_original": "KMT incumbent Chang declares reelection win in Taoyuan mayoral race",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "674cf5dcfc5bd645"
-  },
-  {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
-   "title_en": "2026 ELECTIONS KMT incumbent Chang declares reelection win in Taoyuan mayoral race",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vTS1UQlIybVA3ZjNITVVPTmlGZGRzREFVWWhCS3Z5YWplU05iWURGSXM1cHk5LVREdXJPVE5KWHI0WFJtZU16U28zX3d5cHRta0trM3JxSQ?oc=5",
-   "published_utc": "2026-11-28T12:23:00+00:00",
-   "title_original": "2026 ELECTIONS KMT incumbent Chang declares reelection win in Taoyuan mayoral race",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8a84b05e4d76bab3"
   },
   {
    "source_id": "manual_ia",

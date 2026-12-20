@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T22:12:52.937165+00:00
+Última coleta: 2026-12-20T22:22:44.042970+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
-  🇨🇳 China          865
-  🇹🇼 Taiwan         317
+  🇨🇳 China          867
+  🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [china] Shenzhen CVA Innovation Designs AI Chips for Consumer Electronics, Cars
   - [japan] [Additional interest rate hike by the Bank of Japan] What will happen to those who borrowed home loans with "f
   - [japan] Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner
   - [japan] [Exclusive] ``Retail will die if it stops'' ``Restructuring will inevitably proceed''...Donki's PPIH president
   - [japan] A consumption tax increase is equivalent to an "elegant tax on the wealthy"...Why it's so much better than the
   - [japan] IBIDEN's president predicts a 20% annual increase in demand for package substrates, whether the semiconductor 
+  - [china] US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China
   - [taiwan] TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Half a point of interest rate hike Xinyi Housing: Optimistic about three major loosening restrictions that wil
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
-  - [korea] The Bank of Korea reveals its base interest rate projections for next year… Should we start with ‘austerity’?
-  - [korea] BIS responds to controversy over the Bank of Korea relocation to Sejong, saying, “Central bank independence pr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T22:12:53+00:00",
+      "published_utc": "2026-12-20T22:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
