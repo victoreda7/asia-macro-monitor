@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-20T06:43:04.923599+00:00",
- "collected_at_utc": "2026-12-20T06:43:04.923599+00:00",
+ "generated_at_utc": "2026-12-20T06:52:46.440709+00:00",
+ "collected_at_utc": "2026-12-20T06:52:46.440709+00:00",
  "degraded": false,
- "sources_ok": 39,
+ "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,24 +11,8 @@
   "taiwan": 315,
   "korea": 722
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 28.8,
  "sources": [
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -190,6 +174,22 @@
    "newest": "2026-12-18T11:29:52+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-20T14:14:09+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-20T15:21:02+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T06:41:27+00:00"
+   "newest": "2026-12-20T06:48:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -342,11 +342,43 @@
    "newest": "2026-12-20T05:52:00+00:00"
   }
  ],
- "falhas_seguidas": {
-  "nhk_politics": 1,
-  "nhk_economy": 1
- },
+ "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+   "published_utc": "2026-12-20T06:52:44.355501+00:00",
+   "title_original": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0d0ae81e2f8851d7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's coal imports from Australia and Russia fall in November from recent highs",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T0EB:0-china-s-coal-imports-from-australia-and-russia-fall-in-november-from-recent-highs/",
+   "published_utc": "2026-12-20T06:48:32+00:00",
+   "title_original": "China's coal imports from Australia and Russia fall in November from recent highs",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "08beb2a951b61b2a"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -453,7 +485,7 @@
   {
    "source_id": "gn_kr_bok",
    "source_name": "YTN",
-   "title_en": "'위험 프리미엄' 경고장…한은 이전 예고에 통화정책 부실 우려 '긴장 최고조' [지금이뉴스]",
+   "title_en": "‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 'tensions at their peak' [Now E News]",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95WjV5a1BicVlPR3NxcFg1Nmg3eTMybGNIMmhPckNzdDI1dzhuRjI3TXV5NDBnQ1EyZDNsLXd1UXVvZ0xFaF9KWGMtUjhmS25DZjlNMUtwekhBc3k1eS1oMW9VWTc2M3llVjdvRHJmYWhIWk1LS3c?oc=5",
    "published_utc": "2026-12-20T04:35:00+00:00",
    "title_original": "'위험 프리미엄' 경고장…한은 이전 예고에 통화정책 부실 우려 '긴장 최고조' [지금이뉴스]",
@@ -463,7 +495,7 @@
     "signaling"
    ],
    "lang_original": "ko",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "98329ed1afa4eb0c"
@@ -51984,41 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "031cf94d3845ecd7"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Meituan Returns to Profit as Food Delivery Subsidy Competition Eases",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1hJV2JKSzZyczZDSzBCWFQ0N3VmeXBoTEZTYlZwYXVGcnVnRnc2ZXdhYVBRd3Z1dDJ0SUJkSHpfb2FGeUJ5V0tCNmNUN1VSS1FpMWhtWVJpbmpyTXdMNGd0QzZzOWVfLWwzS0FXampIVlczZnRWU3FZeFpQZkt1ZTN5eXBOZ2JPUnBOSHotcVU5YlhvbG0tOXd3SF84UzhWb1ROV1lZWkFBUDF1Z3JKeU5nak0xR1dCUkU5NDI4YTE?oc=5",
-   "published_utc": "2026-11-27T18:20:00+00:00",
-   "title_original": "Meituan Returns to Profit as Food Delivery Subsidy Competition Eases",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6a92e79a9602ab5b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Week Ahead: October Factory Output, Retail Sales Likely to Show Solid Start to Final Quarter of 2026",
-   "url": "https://www.tradingview.com/news/macenews:311e37de9094b:0-japan-week-ahead-october-factory-output-retail-sales-likely-to-show-solid-start-to-final-quarter-of-2026/",
-   "published_utc": "2026-11-27T18:17:00+00:00",
-   "title_original": "Japan Week Ahead: October Factory Output, Retail Sales Likely to Show Solid Start to Final Quarter of 2026",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cfce80c723a200f3"
   },
   {
    "source_id": "manual_ia",

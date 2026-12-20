@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T06:43:04.923599+00:00
+Última coleta: 2026-12-20T06:52:46.440709+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1100
@@ -17,13 +17,15 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
+  - [china] China's coal imports from Australia and Russia fall in November from recent highs
   - [korea] BOK relocation plan draws international concern
   - [china] China fuel oil imports soften in November while exports for bunkering fall
   - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
   - [japan] Western confectionery shop has decided to close due to high prices
-  - [korea] '위험 프리미엄' 경고장…한은 이전 예고에 통화정책 부실 우려 '긴장 최고조' [지금이뉴스]
+  - [korea] ‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 't
   - [japan] Three Japanese companies are included in the new US entity export control list | International
   - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
   - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Stable flow around 1,300 won/dollar in 2027... Bank of Korea base interest rate 3.5%
   - [japan] FY2017 budget has a deficit of 2.6 billion yen Japan Football Association (Jiji Press)
   - [taiwan] Experts on the U.S.'s addition of export control lists: It may increase shipment delays of components and serv
-  - [china] Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved
-  - [china] Kevin O’Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips t
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T06:43:05+00:00",
+      "published_utc": "2026-12-20T06:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
