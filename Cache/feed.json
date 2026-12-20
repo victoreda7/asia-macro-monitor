@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-20T02:52:45.984698+00:00",
- "collected_at_utc": "2026-12-20T02:52:45.984698+00:00",
+ "generated_at_utc": "2026-12-20T03:02:48.557135+00:00",
+ "collected_at_utc": "2026-12-20T03:02:48.557135+00:00",
  "degraded": false,
- "sources_ok": 41,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,8 +11,16 @@
   "taiwan": 312,
   "korea": 721
  },
- "elapsed_s": 27.6,
+ "elapsed_s": 33.0,
  "sources": [
+  {
+   "source_id": "kantei_jnews",
+   "name": "Kantei 首相官邸",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
@@ -75,7 +83,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-20T02:32:32+00:00"
+   "newest": "2026-12-20T02:45:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -116,14 +124,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-18T18:17:00+00:00"
-  },
-  {
-   "source_id": "kantei_jnews",
-   "name": "Kantei 首相官邸",
-   "ok": true,
-   "count": 25,
-   "error": "",
-   "newest": "2026-12-18T18:00:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -342,7 +342,9 @@
    "newest": "2026-12-20T02:30:17+00:00"
   }
  ],
- "falhas_seguidas": {},
+ "falhas_seguidas": {
+  "kantei_jnews": 1
+ },
  "items": [
   {
    "source_id": "yahoo_business",
@@ -6939,8 +6941,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -6954,7 +6956,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
