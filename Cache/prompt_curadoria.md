@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T09:02:44.824747+00:00
+Última coleta: 2026-12-20T09:12:54.520657+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
   - [china] China taps more copper concentrate from Russia even as total imports fall
   - [china] China's November soybean imports from Brazil fall amid weak demand
   - [korea] Bank of Korea relocation to regional areas raises issue of ‘central bank independence’
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest rate hike decision: home buyers ``unexpected''
   - [taiwan] Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny
   - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
-  - [korea] Sejong Chamber of Commerce, “We actively welcome discussions on relocating the Bank of Korea’s headquarters to
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T09:02:45+00:00",
+      "published_utc": "2026-12-20T09:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
