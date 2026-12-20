@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T01:42:45.508682+00:00
+Última coleta: 2026-12-20T01:52:44.569924+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1099
-  🇨🇳 China          870
+  🇨🇳 China          869
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  720
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
   - [japan] Bank of Japan's policy interest rate hike affects scholarships by ``7 times more interest rate'' Students in N
+  - [korea] The Bank of Korea reveals its base interest rate projections for next year… Should we start with ‘austerity’?
   - [japan] Hiroyuki says of the Bank of Japan's decision to raise interest rates, ``It's not stagflation: recession + sus
   - [japan] The “defense bond” trap hidden in the Takaichi administration’s “disarmament budget” (weekly pre-NEWS)
   - [china] China’s mine-to-port supply chain in Peru opens direct channel for major minerals
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BIS responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary pol
   - [taiwan] Taiwan sea bream ghost head knife exports decline Fisheries Administration: US importers have large inventorie
   - [china] Local finance in China is “short of money” and “land finance” is disappearing (Kota Takaguchi) - Expert
-  - [korea] Trump warns of troop withdrawal if South Korea fails to reach trade deal
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T01:42:46+00:00",
+      "published_utc": "2026-12-20T01:52:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
