@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-20T01:52:44.569924+00:00",
- "collected_at_utc": "2026-12-20T01:52:44.569924+00:00",
+ "generated_at_utc": "2026-12-20T02:02:47.540209+00:00",
+ "collected_at_utc": "2026-12-20T02:02:47.540209+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1099,
-  "china": 869,
+  "japan": 1100,
+  "china": 868,
   "taiwan": 311,
   "korea": 721
  },
- "elapsed_s": 28.0,
+ "elapsed_s": 30.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-20T01:31:28+00:00"
+   "newest": "2026-12-20T02:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T01:30:21+00:00"
+   "newest": "2026-12-20T01:57:18+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-20T01:08:34+00:00"
+   "newest": "2026-12-20T01:57:18+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:00:04+00:00"
+   "newest": "2026-12-19T05:26:38+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -344,6 +344,23 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Bank of Japan raises interest rates, dismay over increased scholarship burden",
+   "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+   "published_utc": "2026-12-20T01:57:18+00:00",
+   "title_original": "日銀利上げ 奨学金負担増にがく然",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7da40263e4a02157"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -3008,10 +3025,10 @@
   {
    "source_id": "gn_kr_bok",
    "source_name": "천지일보",
-   "title_en": "[National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarters”… Strengthening coordination of fiscal, financial, and monetary policies",
+   "title_en": "[National Focus] Sejong Mayor Cho Sang-ho says, “Sejong is the best location for the Bank of Korea headquarters”... Strengthening coordination of fiscal, financial, and monetary policies vs. Labor and management protest at the Bank of Korea",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GeDlPVTNobzU4MUp4YTFORFVobEtPWnZhWEZIcVdIaEJ0TWNMV3pCNVBpXzZpbzJGWjU3bVFwNnpHN0RFS3JKbmxhN3lmazZ4X0hYV3dmOXYxLW1Nd1JDMGo5Wnl0M0ozTWc?oc=5",
    "published_utc": "2026-12-18T08:53:10+00:00",
-   "title_original": "[전국포커스] 조상호 세종시장 “한국은행 본점, 세종이 최적지”… 재정·금융·통화정책 공조 강화",
+   "title_original": "[전국포커스] 조상호 세종시장 “한국은행 본점, 세종이 최적지”… 재정·금융·통화정책 공조 강화 vs. 한은 노사 반발",
    "region": "korea",
    "topics": [
     "monetary",
@@ -3022,7 +3039,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "38c592fd315033e4"
+   "id": "40d055941d524077"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51999,24 +52016,6 @@
    "live_wire": true,
    "manual": false,
    "id": "dd60b5393a2f4ec6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's central bank pledges flexible and effective use of monetary policy tools",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46F03D:0-china-s-central-bank-pledges-flexible-and-effective-use-of-monetary-policy-tools/",
-   "published_utc": "2026-11-27T12:07:49+00:00",
-   "title_original": "China's central bank pledges flexible and effective use of monetary policy tools",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8744f4a6119dee8d"
   },
   {
    "source_id": "manual_ia",
