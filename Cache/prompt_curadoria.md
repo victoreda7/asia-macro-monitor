@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T08:42:44.714972+00:00
+Última coleta: 2026-12-20T08:52:45.001474+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1098
-  🇨🇳 China          865
+  🇯🇵 Japão          1097
+  🇨🇳 China          866
   🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [china] China taps more copper concentrate from Russia even as total imports fall
   - [china] China's November soybean imports from Brazil fall amid weak demand
   - [korea] Bank of Korea relocation to regional areas raises issue of ‘central bank independence’
   - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny
   - [china] Reliance Industries dissolves China-based subsidiary Radisys Shanghai
   - [korea] Sejong Chamber of Commerce, “We actively welcome discussions on relocating the Bank of Korea’s headquarters to
-  - [taiwan] Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T08:42:45+00:00",
+      "published_utc": "2026-12-20T08:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
