@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T20:22:42.760272+00:00
+Última coleta: 2026-12-20T20:32:46.276370+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1090
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] IBIDEN's president predicts a 20% annual increase in demand for package substrates, whether the semiconductor 
   - [taiwan] TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The “defense bond” trap hidden in the Takaichi administration’s “disarmament budget” (weekly pre-NEWS)
   - [china] China’s mine-to-port supply chain in Peru opens direct channel for major minerals
   - [japan] [Additional interest rate hike by the Bank of Japan] What are the “unexpected assets” that people who will win
-  - [korea] North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T20:22:43+00:00",
+      "published_utc": "2026-12-20T20:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
