@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T13:23:12.928304+00:00",
- "collected_at_utc": "2026-12-21T13:23:12.928304+00:00",
+ "generated_at_utc": "2026-12-21T13:32:58.199268+00:00",
+ "collected_at_utc": "2026-12-21T13:32:58.199268+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1091,
-  "china": 876,
+  "china": 877,
   "taiwan": 311,
-  "korea": 722
+  "korea": 721
  },
- "elapsed_s": 41.1,
+ "elapsed_s": 41.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 47,
+   "count": 48,
    "error": "",
-   "newest": "2026-12-21T19:50:40+08:00"
+   "newest": "2026-12-21T20:44:43+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T13:21:02+00:00"
+   "newest": "2026-12-21T13:29:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T12:54:23+00:00"
+   "newest": "2026-12-21T13:24:06+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T12:12:49+00:00"
+   "newest": "2026-12-21T13:25:58+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T22:16:10+09:00"
+   "newest": "2026-12-21T22:30:53+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:19:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 32
+  "ked_global": 33
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kS0h3Slprb3pNSTdsTXZlVk1VaEJ4S1BURHZObUs3S3lkQ3BQcE12RUxOaWVZY08wUk5ydmxuOGNiZHU3Q2RrNVJLWGYwQWNaS2xrVTNVdkxkQmViSHJmN3Q5eU05cElj?oc=5",
+   "published_utc": "2026-12-21T13:25:58+00:00",
+   "title_original": "South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0a5f17f851ff0b30"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+   "published_utc": "2026-12-21T13:24:19+00:00",
+   "title_original": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f881f109d1d29e6f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -466,23 +500,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ce78d6fa560f6ce3"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
-   "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
-   "published_utc": "2026-12-21T10:48:46+00:00",
-   "title_original": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f881f109d1d29e6f"
   },
   {
    "source_id": "tradingview_live",
@@ -1001,23 +1018,6 @@
    "live_wire": false,
    "manual": false,
    "id": "84d774e67889b326"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kS0h3Slprb3pNSTdsTXZlVk1VaEJ4S1BURHZObUs3S3lkQ3BQcE12RUxOaWVZY08wUk5ydmxuOGNiZHU3Q2RrNVJLWGYwQWNaS2xrVTNVdkxkQmViSHJmN3Q5eU05cElj?oc=5",
-   "published_utc": "2026-12-21T07:25:58+00:00",
-   "title_original": "South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0a5f17f851ff0b30"
   },
   {
    "source_id": "investing_econ",
@@ -1938,6 +1938,24 @@
    "live_wire": false,
    "manual": false,
    "id": "41e8e1c79f1a96cd"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "第一财经",
+   "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
+   "published_utc": "2026-12-21T01:24:55+00:00",
+   "title_original": "央行今日开展3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "40f431561772d3bf"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -16878,6 +16896,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c38bca03f0f5463d"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -16891,23 +16926,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52001,23 +52019,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a0b5a1787610b01d"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Foreign currency deposits up for 7th month to new record high in Oct.",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UjZQREtoS1owZlRha2hWZmR5SUFSRjVVOF9YMDc3Y3dXdFNOSXdha19Gbkp3SXpGSU1qTmJ2UjBxSGVST0N6QUQ1Q3N6UmZrang2Qi1rNnJsUQ?oc=5",
-   "published_utc": "2026-11-30T03:00:17+00:00",
-   "title_original": "Foreign currency deposits up for 7th month to new record high in Oct.",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6756972d8d69c5f8"
   },
   {
    "source_id": "manual_ia",
