@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T18:32:50.652026+00:00",
- "collected_at_utc": "2026-12-21T18:32:50.652026+00:00",
+ "generated_at_utc": "2026-12-21T18:42:53.732761+00:00",
+ "collected_at_utc": "2026-12-21T18:42:53.732761+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1088,
+  "japan": 1089,
   "china": 880,
-  "taiwan": 311,
+  "taiwan": 310,
   "korea": 721
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 219,
+   "count": 220,
    "error": "",
-   "newest": "2026-12-21T15:29:39+00:00"
+   "newest": "2026-12-21T17:23:49+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T18:24:37+00:00"
+   "newest": "2026-12-21T18:22:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T18:30:00+00:00"
+   "newest": "2026-12-21T18:39:43+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:19:29+00:00"
+   "newest": "2026-12-21T09:27:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 63
+  "ked_global": 64
  },
  "items": [
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Argentina taps China facility to ease debt repayment concerns",
+   "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b",
+   "published_utc": "2026-12-21T17:23:49+00:00",
+   "title_original": "Argentina taps China facility to ease debt repayment concerns",
+   "region": "china",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f0408a7783f13021"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -15861,6 +15878,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16054,23 +16088,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -20674,6 +20691,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ef15df78d86a4a30"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMlFjN1d5RF9QYnNhLVVQbEYxQ2o1NXBDTHJ6LWhxVjdQcHZFc2xrd3gydV8wc0Q1c2JVbF9aOHZTSW9uTEZMUTFHQk1NSTcyM2pTWHp0dEIwMUR2OURXVFEzRQ?oc=5",
+   "published_utc": "2026-12-13T12:23:00+00:00",
+   "title_original": "Japan's Diet passes bill to cut consumption tax on food | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eda6cb24cd205723"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -51982,40 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8f012be437976812"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "China factory output returns to growth, but demand remains weak in November",
-   "url": "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809",
-   "published_utc": "2026-11-30T04:38:57+00:00",
-   "title_original": "China factory output returns to growth, but demand remains weak in November",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d20e271dc7316c3f"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
-   "url": "https://www.investing.com/news/stock-market-news/taiwans-gigabyte-slides-amid-row-over-banned-nvidia-ai-chips-in-china-5054896",
-   "published_utc": "2026-11-30T04:37:42+00:00",
-   "title_original": "Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "391cc40ad32d786d"
   },
   {
    "source_id": "manual_ia",

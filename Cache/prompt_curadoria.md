@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T18:32:50.652026+00:00
+Última coleta: 2026-12-21T18:42:53.732761+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
+  🇯🇵 Japão          1089
   🇨🇳 China          880
-  🇹🇼 Taiwan         311
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [china] Argentina taps China facility to ease debt repayment concerns
   - [taiwan] TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape
   - [china] Putin praise for giant Arctic gasfield once slated for exports to China
   - [china] Chip-equipment stocks slide as House readies vote on Senate’s China chip bill
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] KEXIM Bank's Supply Chain Fund Surpasses 10 Trillion Won ... Support for SMR and Offshore Wind Projects
   - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
-  - [china] China Warns of ‘Silicon Curtain’ as US Moves on Export Controls
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T18:32:50+00:00",
+      "published_utc": "2026-12-21T18:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
