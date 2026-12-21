@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T23:32:49.857724+00:00",
- "collected_at_utc": "2026-12-21T23:32:49.857724+00:00",
+ "generated_at_utc": "2026-12-21T23:42:51.889980+00:00",
+ "collected_at_utc": "2026-12-21T23:42:51.889980+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,17 +8,17 @@
  "by_region": {
   "japan": 1084,
   "china": 882,
-  "taiwan": 311,
-  "korea": 723
+  "taiwan": 312,
+  "korea": 722
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 35.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T23:24:20+00:00"
+   "newest": "2026-12-21T23:31:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T23:31:55+00:00"
+   "newest": "2026-12-21T23:40:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T16:59:21+00:00"
+   "newest": "2026-12-21T20:00:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T22:24:00+00:00"
+   "newest": "2026-12-21T23:24:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T08:00:00+09:00"
+   "newest": "2026-12-22T08:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,32 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:19:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 94
+  "ked_global": 95
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Good Morning World》The U.S. House of Representatives passed the chip export control bill to tighten the export of chips and equipment to China | Life",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SRDNNSDJfMTBscDlfZW9rN2hDbHVCTmt3Vjg1YVRienZZV1ZyYjdYcWhnekNhVzcxWDZEbE1PUC1aSEd0dzZRQUExUFRyWWxEbTBDUTVCV1VheXZ0a2tZ?oc=5",
+   "published_utc": "2026-12-21T23:24:00+00:00",
+   "title_original": "早安世界》美眾院通過晶片出口管制法案擬收緊對中晶片與設備出口| 生活",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cea6bcac7023d7d9"
+  },
   {
    "source_id": "ft",
    "source_name": "Financial Times",
@@ -51999,23 +52018,6 @@
    "live_wire": true,
    "manual": false,
    "id": "53009c1f35aed4b2"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is Samsung Electronics stock surging today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-surging-today-93CH-5054924",
-   "published_utc": "2026-11-30T05:28:49+00:00",
-   "title_original": "Why is Samsung Electronics stock surging today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "368437f3aaeceea7"
   },
   {
    "source_id": "manual_ia",
