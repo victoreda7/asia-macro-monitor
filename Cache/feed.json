@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-21T16:23:04.727151+00:00",
- "collected_at_utc": "2026-12-21T16:23:04.727151+00:00",
+ "generated_at_utc": "2026-12-21T16:32:52.988469+00:00",
+ "collected_at_utc": "2026-12-21T16:32:52.988469+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 720
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T11:16:42+00:00"
+   "newest": "2026-12-21T14:55:20+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T16:21:00+00:00"
+   "newest": "2026-12-21T16:30:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-20T01:48:20+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T22:30:53+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-22T00:14:08+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T15:42:49+00:00"
+   "newest": "2026-12-21T16:17:25+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T15:42:49+00:00"
+   "newest": "2026-12-21T12:52:52+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T16:22:27+00:00"
+   "newest": "2026-12-21T16:31:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:58:10+00:00"
+   "newest": "2026-12-21T13:58:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 50,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 51
  },
  "items": [
   {
@@ -17003,23 +17001,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -17033,6 +17014,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -47905,6 +47903,23 @@
    "id": "428c81b54a96e020"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan ruling bloc to demand increase in proposed 5-yr defense spending",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yTmhrMU9BOEpINzA5NXh4VG1fVU0xQUVQd2ZseVR3YVJxT0VoaGo2MzlxQzFZTEhDVEhncjI2MDV2WU9XZ3V6WUptS25wdll2bnZJX2Z4ZnUwQQ?oc=5",
+   "published_utc": "2026-12-01T08:00:00+00:00",
+   "title_original": "Japan ruling bloc to demand increase in proposed 5-yr defense spending",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "992fa33f6dde3cf4"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth rate next year will be 6.48%",
@@ -48264,23 +48279,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b8b4d2e88a3b49a5"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan ruling bloc to demand increase in proposed 5-yr defense spending",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yTmhrMU9BOEpINzA5NXh4VG1fVU0xQUVQd2ZseVR3YVJxT0VoaGo2MzlxQzFZTEhDVEhncjI2MDV2WU9XZ3V6WUptS25wdll2bnZJX2Z4ZnUwQQ?oc=5",
-   "published_utc": "2026-12-01T05:54:00+00:00",
-   "title_original": "Japan ruling bloc to demand increase in proposed 5-yr defense spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "992fa33f6dde3cf4"
   },
   {
    "source_id": "tradingview_live",
