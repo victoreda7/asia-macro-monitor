@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T09:33:49.155514+00:00
+Última coleta: 2026-12-21T09:42:59.098143+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
-  🇨🇳 China          872
+  🇯🇵 Japão          1094
+  🇨🇳 China          871
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen market price falls due to interest rate difference between Japan and the US
   - [korea] S.Korean battery supply chain faces wave of bankruptcies as boom-era debt comes due
   - [korea] Falling Chip Prices Could Weigh on South Korean Exports — Market Talk
   - [japan] JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVIN
@@ -26,6 +27,7 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
   - [china] China Warns of ‘Silicon Curtain’ as US Moves on Export Controls
+  - [china] Shipments of Chinese hybrid vehicles to EU surge ahead of new import quotas
   - [taiwan] Central bank warns of growing risks facing Taiwan's AI sector
   - [japan] Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks
   - [japan] Stock prices rise; buy orders spread for semiconductor and export-related stocks
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com
   - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
   - [china] Tim Scott Questions Whether Howard Lutnick Told ‘The Whole Truth’ in Nvidia-China Chip Hearing
-  - [korea] Exports up 83.5 pct in first 20 days of Dec. on strong chip demand
-  - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T09:33:49+00:00",
+      "published_utc": "2026-12-21T09:42:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
