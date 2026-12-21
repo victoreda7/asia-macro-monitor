@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-21T22:42:50.049496+00:00",
- "collected_at_utc": "2026-12-21T22:42:50.049496+00:00",
+ "generated_at_utc": "2026-12-21T22:53:06.323262+00:00",
+ "collected_at_utc": "2026-12-21T22:53:06.323262+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1085,
-  "china": 881,
+  "japan": 1084,
+  "china": 882,
   "taiwan": 311,
   "korea": 723
  },
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 165,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-21T22:39:10+00:00"
+   "newest": "2026-12-21T22:46:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T22:24:22+00:00"
+   "newest": "2026-12-21T22:42:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T17:05:37+00:00"
+   "newest": "2026-12-21T19:56:56+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T22:31:02+00:00"
+   "newest": "2026-12-21T22:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:19:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 89
+  "ked_global": 90
  },
  "items": [
   {
@@ -2145,6 +2145,23 @@
    "live_wire": false,
    "manual": false,
    "id": "371469a30e5ae243"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "中国央行：今日开展3960亿元隔夜逆回购操作，投标量3960亿元，中标量3960亿元，操作利率为1.25%，与此前持平。",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEZPTjNjSUdWYy1nUGZ2VEJfNUQ1SUY3N3djVVRTaWxuSDg4MDNnNmxwRk5ucUxQd0NHWFN3UUVPLUZMQ3JGV2RQcHc0dWRDenBrRWRJU19PMnlrYWQtMm8wcHIxRXlfMWwtNDZhQl9sQzd0SzVVZWI5R3ZYdEY0RHVXNzdCYnlfTV9FLXBEWVMyZWJBTHY0?oc=5",
+   "published_utc": "2026-12-21T01:41:32+00:00",
+   "title_original": "中国央行：今日开展3960亿元隔夜逆回购操作，投标量3960亿元，中标量3960亿元，操作利率为1.25%，与此前持平。",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "45624aeceadcbf54"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51998,25 +52015,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bfc1b2e3fbe14e22"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "``We must remain vigilant'' as prices rise, says Bank of Japan governor (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfdDFnMmdQRzFfZEVWQVcydk1pZV9pd3NYOHZRd3EzOTF0eENyX2VveUhrRS1ibWJLUGVjYzdSN0xsMFE3WldreEU5bEwwMVNkWEJhNG9lUERaN3h0TTV3eUQ2Vzl1aFpMTlhma1c5V2JqSVhQZTFvblNibTEwQU0?oc=5",
-   "published_utc": "2026-11-30T05:08:14+00:00",
-   "title_original": "物価上昇「警戒怠れない」と日銀総裁（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8ed7c2bb5cdedf45"
   },
   {
    "source_id": "manual_ia",
