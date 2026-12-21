@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-20T23:52:45.513889+00:00
+Última coleta: 2026-12-21T00:02:46.560668+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
-  🇨🇳 China          867
-  🇹🇼 Taiwan         315
+  🇨🇳 China          868
+  🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [china] Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain
   - [taiwan] Weekly Recap: TSMC confirms Texas investment and announces $265 billion U.S. commitments
   - [china] Shenzhen CVA Innovation Designs AI Chips for Consumer Electronics, Cars
   - [japan] [Additional interest rate hike by the Bank of Japan] What will happen to those who borrowed home loans with "f
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Three Japanese companies are included in the new US entity export control list | International
   - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
   - [taiwan] Half a point of interest rate hike Xinyi Housing: Optimistic about three major loosening restrictions that wil
-  - [japan] Bank of Japan raises interest rates, dismay over increased scholarship burden
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-20T23:52:45+00:00",
+      "published_utc": "2026-12-21T00:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
