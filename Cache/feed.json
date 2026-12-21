@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T13:32:58.199268+00:00",
- "collected_at_utc": "2026-12-21T13:32:58.199268+00:00",
+ "generated_at_utc": "2026-12-21T13:42:58.052352+00:00",
+ "collected_at_utc": "2026-12-21T13:42:58.052352+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 877,
+  "japan": 1090,
+  "china": 878,
   "taiwan": 311,
   "korea": 721
  },
- "elapsed_s": 41.6,
+ "elapsed_s": 42.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T13:29:18+00:00"
+   "newest": "2026-12-21T13:41:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T14:43:12+00:00"
+   "newest": "2026-12-19T13:21:13+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T11:24:40+00:00"
+   "newest": "2026-12-21T13:30:13+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T13:22:11+00:00"
+   "newest": "2026-12-21T13:41:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:19:29+00:00"
+   "newest": "2026-12-21T07:16:31+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 33
+  "ked_global": 34
  },
  "items": [
   {
@@ -11227,6 +11227,24 @@
    "live_wire": false,
    "manual": false,
    "id": "40823ea4e0723d2c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "腾讯新闻",
+   "title_en": "The central bank launches 262.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EbUdRQUtzS2prdDlBaEJHYVNtcS0tYjNDbnpuMkVNdkpOZ1hDSGZnZXJFMWo3M2tuUW1sS2pDWVo1N0U3MHcyTXFkckpxam0zc1ZwT0pB?oc=5",
+   "published_utc": "2026-12-17T01:37:14+00:00",
+   "title_original": "央行开展2625亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4a6a7425fa86f848"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52001,24 +52019,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5f522085d4e043d6"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda says that further interest rate hikes will be ``appropriately determined, including at the next meeting''...``The crucial moment now'' regarding the price stability target (Yomiuri Shimbun Online)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OQXV5LUdtb3V1YV9NTjVwWU1KYjUtMXVhRnpoUVAyMkZMVUNRbGJHaEhBa1M1RnpmUGNoaVFhZllyUFoydzJNVlZvc3dkckdGaUZlWlRyandQcy1pS29Dank2NHdzT2g4U0dKVjFsNDR6WFh2LVNHdHFWdF84Q0E?oc=5",
-   "published_utc": "2026-11-30T03:12:25+00:00",
-   "title_original": "日銀・植田総裁、追加利上げは「次回の会合を含め適切に判断」…物価安定目標巡り「これからが正念場」（読売新聞オンライン）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a0b5a1787610b01d"
   },
   {
    "source_id": "manual_ia",
