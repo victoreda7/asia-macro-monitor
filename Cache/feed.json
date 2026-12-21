@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T21:12:50.404405+00:00",
- "collected_at_utc": "2026-12-21T21:12:50.404405+00:00",
+ "generated_at_utc": "2026-12-21T21:22:53.617372+00:00",
+ "collected_at_utc": "2026-12-21T21:22:53.617372+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1087,
-  "china": 881,
+  "china": 880,
   "taiwan": 310,
-  "korea": 722
+  "korea": 723
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T05:25:12+09:00"
+   "newest": "2026-12-22T06:16:12+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T21:12:04+00:00"
+   "newest": "2026-12-21T21:22:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:19:29+00:00"
+   "newest": "2026-12-21T05:00:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 80
+  "ked_global": 81
  },
  "items": [
   {
@@ -1155,6 +1155,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c0960d26c777d80e"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "KEPCO Has 200 Trillion Won in Debt, Yet Electricity Rates Are Frozen Again... Who Will Invest in the Power Grid? [Editorial]",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84b0RRZGlvS1QwLVBBTmhHRHNXWldlTlNFdkQ3VEtiMWlkVmpvcHQ1TXgtSkpuRm96Q3cyVkZSa0JOcW1tX3Y3ZFlqRVVTcHVsdlJIZw?oc=5",
+   "published_utc": "2026-12-21T08:15:32+00:00",
+   "title_original": "KEPCO Has 200 Trillion Won in Debt, Yet Electricity Rates Are Frozen Again... Who Will Invest in the Power Grid? [Editorial]",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a41ca12caaa423da"
   },
   {
    "source_id": "tradingview_live",
@@ -15964,6 +15981,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16157,23 +16191,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51999,23 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e510a74d1f2d2529"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Asian stocks caught between U.S. export controls and China localisation",
-   "url": "https://www.investing.com/news/stock-market-news/asian-stocks-caught-between-us-export-controls-and-china-localisation-93CH-5054902",
-   "published_utc": "2026-11-30T04:57:55+00:00",
-   "title_original": "Asian stocks caught between U.S. export controls and China localisation",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "32a3e34bfb34aa98"
   },
   {
    "source_id": "manual_ia",
