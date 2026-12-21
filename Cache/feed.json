@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T00:22:44.350850+00:00",
- "collected_at_utc": "2026-12-21T00:22:44.350850+00:00",
+ "generated_at_utc": "2026-12-21T00:33:14.362523+00:00",
+ "collected_at_utc": "2026-12-21T00:33:14.362523+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1093,
-  "china": 866,
+  "japan": 1092,
+  "china": 867,
   "taiwan": 314,
   "korea": 727
  },
- "elapsed_s": 27.5,
+ "elapsed_s": 59.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T00:02:01+00:00"
+   "newest": "2026-12-21T00:28:12+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T02:47:00+00:00"
+   "newest": "2026-12-20T12:47:55+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-18T09:30:00+09:00"
+   "newest": "2026-12-21T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T00:19:53+00:00"
+   "newest": "2026-12-21T00:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T19:53:50+00:00"
+   "newest": "2026-12-20T22:54:11+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 18 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-21T00:30:00+00:00",
+   "title_original": "Interest Rate (December 18 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c02ef46e4ca24c3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W00N:0-long-yuan-construction-says-to-halt-trade-on-dec-21-pending-statement/",
+   "published_utc": "2026-12-21T00:23:00+00:00",
+   "title_original": "Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2a0f28e2fdbb0288"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -470,7 +504,7 @@
    "source_name": "Yahoo!ニュース",
    "title_en": "[Additional interest rate hike by the Bank of Japan] What will happen to those who borrowed home loans with \"floating interest rates\" (Diamond Online)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ZjNtM1ctT2VHc3Azd0t1bTFCamZ6VXNfZGFOeHA0Vy13MzhQUVg0SFFOWHB0ZGNxWmp3OURTTk50dEZfWDh0c1gyemJ3RHhqU21FWlpRV1FiYjQ1akJDTHN6T25hNWVPT1JhRGppNmhMWXhKcWwtSnpvekVOdDQ?oc=5",
-   "published_utc": "2026-12-20T21:24:16+00:00",
+   "published_utc": "2026-12-20T21:21:17+00:00",
    "title_original": "【日銀追加利上げ】住宅ローンを「変動金利」で借りた人に、これから起きること（ダイヤモンド・オンライン）",
    "region": "japan",
    "topics": [
@@ -6259,23 +6293,6 @@
    "id": "5aec21aa797061e7"
   },
   {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 17 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-18T00:30:00+00:00",
-   "title_original": "Interest Rate (December 17 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "261c6768f73e9731"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
@@ -7958,8 +7975,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7973,7 +7990,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52002,24 +52019,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ff714d91aaa548c2"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "The Bank of Japan meeting will be held from December 17th to 18th, and due to the previous interest rate hike, Mitsubishi UFJ Bank's ordinary deposit rate will drop to 0.50% per year. If it is 10 million yen, the annual interest is 39,843 yen.",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45SXdPQTQ1WXp2cXh1N0NxU2tMQktXSUJYaDA3YWpQNXVYZk5iSkxEUkpPU0VwUjkxX21Dd0ZMMFItcmlrVFFUSmZXajFvYnItV3VJYzFBeFl0Smpjbm92a2RObllvQW9vMHBXakV6ZkVReVg2emlCVk1Vc0FFcEU?oc=5",
-   "published_utc": "2026-11-28T22:05:33+00:00",
-   "title_original": "日銀会合は12月17〜18日、前回の利上げで三菱UFJ銀行の普通預金は年0.50％に。1000万円なら利息は年3万9843円",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "137aace9cec9533f"
   },
   {
    "source_id": "manual_ia",
