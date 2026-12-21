@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T12:13:03.358661+00:00
+Última coleta: 2026-12-21T12:23:18.922902+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
   🇨🇳 China          873
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  723
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [korea] Coinbase, Kakao Pay partner on Korean won stablecoin business
   - [china] Shenzhen Kinwong Electronic Plans To Raise Up To 4.5 Billion Yuan Via Bond Issue
   - [japan] Yomiuri: Japan, South Korea Sign Memorandum on LNG Supply Chain Cooperation
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] [Contribution] Balanced regional development and the role of the Bank of Korea
   - [china] Bank Indonesia, Hong Kong Monetary Authority launch framework to promote use of rupiah and offshore yuan
   - [korea] '200 Trillion Won' National Growth Fund Takes Root ... Expands South Korea's Growth Potential Through AI, Semi
-  - [japan] Next fiscal year budget proposal adjusted to total over 150 trillion yen Budget request exceeds 143 trillion y
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T12:13:03+00:00",
+      "published_utc": "2026-12-21T12:23:19+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
