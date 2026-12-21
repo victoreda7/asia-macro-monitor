@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T09:42:59.098143+00:00",
- "collected_at_utc": "2026-12-21T09:42:59.098143+00:00",
+ "generated_at_utc": "2026-12-21T09:52:59.921365+00:00",
+ "collected_at_utc": "2026-12-21T09:52:59.921365+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1094,
-  "china": 871,
+  "japan": 1095,
+  "china": 869,
   "taiwan": 314,
-  "korea": 721
+  "korea": 722
  },
- "elapsed_s": 40.9,
+ "elapsed_s": 42.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T08:05:12+00:00"
+   "newest": "2026-12-21T08:23:54+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T09:37:27+00:00"
+   "newest": "2026-12-21T09:50:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:25:00+00:00"
+   "newest": "2026-12-21T09:45:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T18:29:04+09:00"
+   "newest": "2026-12-21T18:49:10+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T09:31:49+00:00"
+   "newest": "2026-12-21T09:51:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 10
+  "ked_global": 11
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Japan's rate-hike push faces political test in 2027",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W06X:0-bank-of-japan-s-rate-hike-push-faces-political-test-in-2027/",
+   "published_utc": "2026-12-21T09:45:38+00:00",
+   "title_original": "Bank of Japan's rate-hike push faces political test in 2027",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "43103720e22c1a64"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzZocVctVTFza1IzMmVSeVZuNGV0RTZUNDNZdTJ6SkZTWkpWWFg1TmR4RzhWNUJDYXNyRERQU1RQa2QzV3FkNlFxdW5xTE1Kc1VpbXNXbGVBU2tFNy1pek1NaVhsTFZYTHFZbmI0MllMWTgtVE16UGJzdVZRVHphN3c0dw?oc=5",
+   "published_utc": "2026-12-21T09:45:00+00:00",
+   "title_original": "Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3afc2a5f459d30a0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan PM urges firms to maintain strong wage growth, outpace inflation",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W06U:0-japan-pm-urges-firms-to-maintain-strong-wage-growth-outpace-inflation/",
+   "published_utc": "2026-12-21T09:32:52+00:00",
+   "title_original": "Japan PM urges firms to maintain strong wage growth, outpace inflation",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7f7c994cd2c67404"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1612,40 +1663,6 @@
    "live_wire": false,
    "manual": false,
    "id": "371469a30e5ae243"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY396 BLN VIA O/N REVERSE REPO MON",
-   "url": "https://www.tradingview.com/news/dpa_afx:b3483ab31f4a3:0-china-pboc-conducts-cny396-bln-via-o-n-reverse-repo-mon/",
-   "published_utc": "2026-12-21T01:56:33+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY396 BLN VIA O/N REVERSE REPO MON",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a44a6aa215595497"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "BusinessWire",
-   "title_en": "Omdia: Mainland China PC Shipments Fall 9% in 3Q26 as Market Faces a Further 14% Decline in 2027",
-   "url": "https://www.tradingview.com/news/business_wire:d16ce5d00d798:0-omdia-mainland-china-pc-shipments-fall-9-in-3q26-as-market-faces-a-further-14-decline-in-2027/",
-   "published_utc": "2026-12-21T01:48:00+00:00",
-   "title_original": "Omdia: Mainland China PC Shipments Fall 9% in 3Q26 as Market Faces a Further 14% Decline in 2027",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8e0602f53fb974ed"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52005,23 +52022,6 @@
    "live_wire": false,
    "manual": false,
    "id": "04cf31e71ea31af2"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says",
-   "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
-   "published_utc": "2026-11-30T01:48:53+00:00",
-   "title_original": "BOJ will make ’appropriate’ rate decision including at next meeting, Ueda says",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a4f0f0c39f1f5476"
   },
   {
    "source_id": "manual_ia",

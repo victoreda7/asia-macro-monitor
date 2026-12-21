@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T09:42:59.098143+00:00
+Última coleta: 2026-12-21T09:52:59.921365+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          871
+  🇯🇵 Japão          1095
+  🇨🇳 China          869
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan's rate-hike push faces political test in 2027
+  - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
+  - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
   - [korea] S.Korean battery supply chain faces wave of bankruptcies as boom-era debt comes due
   - [korea] Falling Chip Prices Could Weigh on South Korean Exports — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Qualitas Semiconductor Wins 664 Million Won Order
   - [china] Chinese chip players seek Japan expansion despite risks on both sides
   - [japan] Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback
-  - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com
-  - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
-  - [china] Tim Scott Questions Whether Howard Lutnick Told ‘The Whole Truth’ in Nvidia-China Chip Hearing
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T09:42:59+00:00",
+      "published_utc": "2026-12-21T09:53:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
