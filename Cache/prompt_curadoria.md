@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T13:13:10.566595+00:00
+Última coleta: 2026-12-21T13:23:12.928304+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          875
+  🇯🇵 Japão          1091
+  🇨🇳 China          876
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
   - [japan] PharmAla Reports First Profitable Fiscal Year, Return Of U.S. Rights To Ala-002 And Japanese Patent Grant
+  - [china] China's exports of rare earth magnets to the United States increased by 20% in November, while exports to Japa
   - [japan] The Bank of Japan faces a political test to raise interest rates in 2027 and may remain on hold after the summ
   - [japan] Yomiuri: Japan Eyes 1.9 Trillion Yen Budget Boost for Homegrown Chips and AI
   - [korea] Coinbase, Kakao Pay partner on Korean won stablecoin business
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Ministry of Health, Labor and Welfare adjusts new investment framework in next fiscal year's budget proposal t
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [japan] BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says
-  - [japan] Dollar's Bias Against Yen Remains Upward, Technical Analysis Suggests — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T13:13:10+00:00",
+      "published_utc": "2026-12-21T13:23:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
