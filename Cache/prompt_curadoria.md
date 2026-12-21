@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T23:42:51.889980+00:00
+Última coleta: 2026-12-21T23:52:51.537751+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
-  🇨🇳 China          882
+  🇯🇵 Japão          1085
+  🇨🇳 China          881
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen May Weaken Vs. Some Currencies Amid Risk Appetite — Market Talk
+  - [china] Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal
   - [taiwan] Good Morning World》The U.S. House of Representatives passed the chip export control bill to tighten the export
   - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [china] THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
   - [japan] Analysis-Bank of Japan’s rate-hike push faces political test in 2027
   - [japan] Kitahiroshima City, Hokkaido, home of Nippon Ham, undergoes financial reform and freezes some related expendit
-  - [japan] Bank of Japan will raise interest rates, carefully monitoring the impact of interest rates on the real economy
-  - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T23:42:52+00:00",
+      "published_utc": "2026-12-21T23:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
