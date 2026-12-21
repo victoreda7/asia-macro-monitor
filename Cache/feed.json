@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T06:52:55.350483+00:00",
- "collected_at_utc": "2026-12-21T06:52:55.350483+00:00",
+ "generated_at_utc": "2026-12-21T07:02:46.458295+00:00",
+ "collected_at_utc": "2026-12-21T07:02:46.458295+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
+  "japan": 1091,
   "china": 875,
   "taiwan": 314,
-  "korea": 721
+  "korea": 720
  },
- "elapsed_s": 37.5,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:21:52+00:00"
+   "newest": "2026-12-19T03:25:09+00:00"
   },
   {
    "source_id": "ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T06:47:25+00:00"
+   "newest": "2026-12-21T07:02:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T06:03:53+00:00"
+   "newest": "2026-12-21T06:11:07+00:00"
   },
   {
    "source_id": "ked_global",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T06:23:15+00:00"
+   "newest": "2026-12-21T06:56:42+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T14:48:33+09:00"
+   "newest": "2026-12-21T15:59:15+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T05:14:24+00:00"
+   "newest": "2026-12-21T05:33:38+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T06:50:39+00:00"
+   "newest": "2026-12-21T07:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T06:14:19+00:00"
+   "newest": "2026-12-21T06:24:48+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -344,6 +344,24 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Next fiscal year budget proposal adjusted to total over 150 trillion yen Budget request exceeds 143 trillion yen, highest ever",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95062",
+   "published_utc": "2026-12-21T06:59:15+00:00",
+   "title_original": "来年度予算案 総額150兆円超で調整 概算要求143兆円超過去最大",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dae7d67517050605"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -377,6 +395,23 @@
    "live_wire": true,
    "manual": false,
    "id": "1b8eca0fd120ee8c"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Hyundai Motor Company Jumps 14% on CES Hopes, Prompting Profit-Taking; SK hynix Back in the Shopping Cart [What Top Stock Investors Are Buying Now]",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMeVhxanBLTUJydnM4LU5aT250QnY5UjhJaGUwbEdKbF9aZzZxTloxN0wtQ0trZXNtOXE5Vk9KNHlPX0xnLS1VN3VDbnp1OUE?oc=5",
+   "published_utc": "2026-12-21T06:24:48+00:00",
+   "title_original": "Hyundai Motor Company Jumps 14% on CES Hopes, Prompting Profit-Taking; SK hynix Back in the Shopping Cart [What Top Stock Investors Are Buying Now]",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0a7f85800ef71721"
   },
   {
    "source_id": "tradingview_live",
@@ -9069,8 +9104,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -9084,7 +9119,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "979b0fe521ccaecf"
+   "id": "e45f43bcdc56b403"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51985,43 +52020,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf0a8d9278427135"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "KB Think",
-   "title_en": "The Bank of Korea's strong growth outlook also has a strong impact on the won.",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VRUNMU0Q5eWQ1TzY2bGRZN2NGWXptLW9DQW9xSWVyd3Z2V0RLajFfV3RzWjdwOWlORlBGLWI3NmptdURzODZSRUxWa2IzSnJqZUdSdEF6N1BFRzRaaDhoOS1B?oc=5",
-   "published_utc": "2026-11-30T00:04:01+00:00",
-   "title_original": "한국은행의 강한 성장 전망, 원화에도 강세 영향",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5e16a61b4a241454"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴닉",
-   "title_en": "With the increase in the base interest rate, bank deposit interest rates are rising one after another, and products with annual rates in the 4% range are appearing one after another 💰",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdlNsZXh2dE42OFlCNko5azFOZHNDNFNHV1VFQzVmZS1pcGlvZGdkSGNoMWRXWkJLWDdEcmpWM0tCNjZsR3h3ZWpjSm82a2ZfRHBr?oc=5",
-   "published_utc": "2026-11-30T00:01:01+00:00",
-   "title_original": "기준금리 인상에 은행 예금금리 줄줄이 오른다, 연 4%대 상품 속속 등장 💰",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "603f4f5c86ad5775"
   },
   {
    "source_id": "manual_ia",
