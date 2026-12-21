@@ -1,40 +1,24 @@
 {
- "generated_at_utc": "2026-12-21T15:02:57.962489+00:00",
- "collected_at_utc": "2026-12-21T15:02:57.962489+00:00",
+ "generated_at_utc": "2026-12-21T15:12:53.108207+00:00",
+ "collected_at_utc": "2026-12-21T15:12:53.108207+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1087,
-  "china": 880,
+  "japan": 1088,
+  "china": 879,
   "taiwan": 311,
   "korea": 722
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -97,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-21T14:58:45+00:00"
+   "newest": "2026-12-21T15:03:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T14:18:20+00:00"
+   "newest": "2026-12-21T14:49:31+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -190,6 +174,22 @@
    "newest": "2026-12-20T01:48:20+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T22:30:53+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T22:16:10+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T15:02:05+00:00"
+   "newest": "2026-12-21T15:12:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,11 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 42,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 43
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Rising Inflation",
+   "url": "https://www.tradingview.com/news/macenews:a33698c16094b:0-japan-week-ahead-after-boj-s-7th-rate-hike-in-current-cycle-markets-are-already-eyeing-march-move-amid-rising-inflation/",
+   "published_utc": "2026-12-21T15:01:00+00:00",
+   "title_original": "Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Rising Inflation",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4ba8c760992f1cb0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -1765,24 +1781,6 @@
    "live_wire": true,
    "manual": false,
    "id": "04eb465bd0b9b1d5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yuan steady after China holds lending rates, investors await US inflation data",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W060:0-yuan-steady-after-china-holds-lending-rates-investors-await-us-inflation-data/",
-   "published_utc": "2026-12-21T03:42:23+00:00",
-   "title_original": "Yuan steady after China holds lending rates, investors await US inflation data",
-   "region": "china",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b5e0ec311d23e9b1"
   },
   {
    "source_id": "gn_jp_yahoo",
