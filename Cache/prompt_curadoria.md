@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T08:41:22.908918+00:00
+Última coleta: 2026-12-21T08:42:56.643236+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Fed Rate-Rise Bets Keep Yen Weak — Market Talk
   - [korea] Kakao Pay and Coinbase to explore Korean won stablecoin
   - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Trade Agency Names AI, Power Grids, Shipbuilding, Defense as 2027 Export Bets
   - [korea] Asian currencies mixed as dollar retreats; Korean won remains under pressure
   - [japan] Balance of the Fiscal Loan Fund (End of November 2026)
-  - [korea] Kakao Pay, Coinbase To Collaborate On KRW Stablecoin Business To Enhance Tech And Global Reach
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T08:41:23+00:00",
+      "published_utc": "2026-12-21T08:42:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
