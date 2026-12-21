@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T03:22:45.416765+00:00
+Última coleta: 2026-12-21T03:32:45.881305+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
-  🇨🇳 China          873
+  🇯🇵 Japão          1097
+  🇨🇳 China          872
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  717
 
@@ -24,6 +24,7 @@ Total: 3000 manchetes
   - [korea] South Korea presidential office sees no link between central bank relocation and creditworthiness
   - [taiwan] TSMC Rises 3.1%; Foxconn Technology Up 1.35%
   - [japan] Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner
+  - [japan] Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs
   - [japan] Marubeni To Establish Real Estate Fund In India Of Up To 73 Billion Yen, Nikkei Reports
   - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
   - [japan] Japan Chip-Gear Stocks Fall on Concern Over US Export Controls
@@ -49,14 +50,13 @@ Total: 3000 manchetes
   - [korea] Exports up 83.5% in first 20 days of Dec. on strong chip demand
   - [korea] KEPCO to keep electricity rates frozen for Q1 despite rising costs
   - [japan] JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk
+  - [china] Retail sales in China’s tech hubs contract as workers fear job cuts
   - [korea] [Obituary] Kim Yong-bok Dies
   - [china] Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain
   - [taiwan] Weekly Recap: TSMC confirms Texas investment and announces $265 billion U.S. commitments
   - [china] Shenzhen CVA Innovation Designs AI Chips for Consumer Electronics, Cars
   - [japan] [Additional interest rate hike by the Bank of Japan] What will happen to those who borrowed home loans with "f
   - [japan] Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner
-  - [japan] [Exclusive] ``Retail will die if it stops'' ``Restructuring will inevitably proceed''...Donki's PPIH president
-  - [japan] A consumption tax increase is equivalent to an "elegant tax on the wealthy"...Why it's so much better than the
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T03:22:45+00:00",
+      "published_utc": "2026-12-21T03:32:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
