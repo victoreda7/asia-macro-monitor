@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T19:23:36.146298+00:00
+Última coleta: 2026-12-21T19:32:50.954002+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1088
+  🇯🇵 Japão          1087
   🇨🇳 China          882
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung Stock Jumps 4.2% as Korea's December Chip Exports Surge 237%
+  - [korea] SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029
+  - [china] AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales
+  - [china] Nvidia Stock Edges Lower as House Votes on China Chip Curbs
   - [china] Russia’s Putin praises giant Arctic gas field once intended for exports to China
   - [china] Argentina taps China facility to ease debt repayment concerns
   - [taiwan] TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China GDP set to grow 4.5 to 4.6% in 2027, top state think tank says
   - [japan] SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says
   - [japan] Fed Rate-Rise Bets Keep Yen Weak — Market Talk
-  - [korea] Kakao Pay and Coinbase to explore Korean won stablecoin
-  - [korea] [Table] Posted Foreign Exchange Rates
-  - [korea] KEXIM Bank's Supply Chain Fund Surpasses 10 Trillion Won ... Support for SMR and Offshore Wind Projects
-  - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T19:23:36+00:00",
+      "published_utc": "2026-12-21T19:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
