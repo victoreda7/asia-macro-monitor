@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T05:52:45.059500+00:00
+Última coleta: 2026-12-21T06:02:46.193220+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          871
-  🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  720
+  🇯🇵 Japão          1096
+  🇨🇳 China          870
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung, SK hynix eye 60% jump in chip spending amid memory crunch
+  - [korea] Qualitas Semiconductor Wins 664 Million Won Order
   - [china] Chinese chip players seek Japan expansion despite risks on both sides
+  - [japan] Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback
   - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
   - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com
   - [korea] Exports up 83.5 pct in first 20 days of Dec. on strong chip demand
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan bond yields steady after BOJ hike and ahead of inflation reports
   - [japan] (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Networ
   - [japan] (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria
-  - [china] CHINA PBOC CONDUCTS CNY396 BLN VIA O/N REVERSE REPO MON
-  - [china] Omdia: Mainland China PC Shipments Fall 9% in 3Q26 as Market Faces a Further 14% Decline in 2027
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T05:52:45+00:00",
+      "published_utc": "2026-12-21T06:02:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

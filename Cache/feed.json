@@ -1,23 +1,23 @@
 {
- "generated_at_utc": "2026-12-21T05:52:45.059500+00:00",
- "collected_at_utc": "2026-12-21T05:52:45.059500+00:00",
+ "generated_at_utc": "2026-12-21T06:02:46.193220+00:00",
+ "collected_at_utc": "2026-12-21T06:02:46.193220+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1095,
-  "china": 871,
-  "taiwan": 314,
-  "korea": 720
+  "japan": 1096,
+  "china": 870,
+  "taiwan": 313,
+  "korea": 721
  },
- "elapsed_s": 27.7,
+ "elapsed_s": 27.4,
  "sources": [
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 45,
+   "count": 44,
    "error": "",
    "newest": "2026-12-21T11:00:00+09:00"
   },
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T03:58:00+00:00"
+   "newest": "2026-12-21T04:27:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T05:50:51+00:00"
+   "newest": "2026-12-21T05:55:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T05:42:08+00:00"
+   "newest": "2026-12-21T06:00:36+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T05:00:48+00:00"
+   "newest": "2026-12-21T05:12:52+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T05:51:35+00:00"
+   "newest": "2026-12-21T06:01:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T22:54:11+00:00"
+   "newest": "2026-12-21T01:54:52+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-21T14:30:00+09:00"
+   "newest": "2026-12-21T15:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -345,6 +345,40 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch",
+   "url": "https://www.koreaherald.com/article/10976134",
+   "published_utc": "2026-12-21T06:00:36+00:00",
+   "title_original": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e2b87034f9420ada"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Qualitas Semiconductor Wins 664 Million Won Order",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0CF:0-qualitas-semiconductor-wins-664-million-won-order/",
+   "published_utc": "2026-12-21T06:00:04+00:00",
+   "title_original": "Qualitas Semiconductor Wins 664 Million Won Order",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "52b85036810d043f"
+  },
+  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "Chinese chip players seek Japan expansion despite risks on both sides",
@@ -360,6 +394,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d8c18d2b2ee84c68"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback",
+   "url": "https://www.investing.com/news/stock-market-news/activist-palliser-says-hirose-electric-undervalued-seeks-200-billion-yen-buyback-93CH-5097489",
+   "published_utc": "2026-12-21T05:51:56+00:00",
+   "title_original": "Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c90a7dd02950b232"
   },
   {
    "source_id": "nhk_economy",
@@ -51969,58 +52020,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8d5f36b7cc4df2ee"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机新浪网",
-   "title_en": "China's central bank reverse repurchase and..._7x24 news_Sina Finance",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zdUtJaUJtUHlOR08tNzl4ejY1SFRycUhOcFEzeHM1bW45S0FmUkRveC1CSU5IY0gtbXh5WFlZUmpNMmlWMTBCd1RwUQ?oc=5",
-   "published_utc": "2026-11-29T23:47:47+00:00",
-   "title_original": "中国央行本周逆回购和......_7x24快讯_新浪财经",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "14963fba6d21ae4b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스인스페이스",
-   "title_en": "The Bank of Korea raised the base interest rate to 3.25%... Growth prospects have increased, but the price burden has also increased.",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqUWlaM2M2SW95TldwdTRLdTJIWXl0OFdMU0xMS2gxaUlzR0xPZ3hSUEFBTHVfSGNLOHdETkJOOGRkTm1PT2R5RVB0b3BCaTFCV2c0TTl3a0VzdWNPcDVoRUhhWDNnb1BfdkF3?oc=5",
-   "published_utc": "2026-11-29T23:17:53+00:00",
-   "title_original": "한은, 기준금리 3.25%로 올렸다…성장 전망은 높였지만 물가 부담도 커져",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "caa240fe645aa88f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause",
-   "url": "https://www.tradingview.com/news/tradingview:345585a0a0cb9:0-weekly-recap-tsmc-october-revenue-and-q4-forecast-and-china-delivery-pause/",
-   "published_utc": "2026-11-29T23:00:00+00:00",
-   "title_original": "Weekly Recap: TSMC October revenue and Q4 forecast and China delivery pause",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7da4a3eb5fd50e0f"
   },
   {
    "source_id": "manual_ia",
