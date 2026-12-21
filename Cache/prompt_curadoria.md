@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T19:42:54.038296+00:00
+Última coleta: 2026-12-21T19:52:52.038539+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1087
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales
   - [china] Nvidia Stock Edges Lower as House Votes on China Chip Curbs
   - [china] Russia’s Putin praises giant Arctic gas field once intended for exports to China
+  - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [china] Argentina taps China facility to ease debt repayment concerns
   - [taiwan] TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape
   - [china] Putin praise for giant Arctic gasfield once slated for exports to China
@@ -29,7 +30,6 @@ Total: 3000 manchetes
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Risin
   - [china] Bundesbank: China's global competition has become a hindrance to German export growth | International
   - [japan] Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027
-  - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [japan] PharmAla Reports First Profitable Fiscal Year, Return Of U.S. Rights To Ala-002 And Japanese Patent Grant
   - [china] China's exports of rare earth magnets to the United States increased by 20% in November, while exports to Japa
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T19:42:54+00:00",
+      "published_utc": "2026-12-21T19:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
