@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T03:02:47.317138+00:00
+Última coleta: 2026-12-21T03:13:02.258170+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
+  🇯🇵 Japão          1091
   🇨🇳 China          875
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  717
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock price rise Buy orders for semiconductor-related stocks
+  - [korea] South Korea presidential office sees no link between central bank relocation and creditworthiness
   - [taiwan] TSMC Rises 3.1%; Foxconn Technology Up 1.35%
   - [japan] Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner
   - [japan] Marubeni To Establish Real Estate Fund In India Of Up To 73 Billion Yen, Nikkei Reports
   - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
+  - [china] Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block
   - [japan] BOJ Likely to Continue to Raise Rates in March 2027 — Market Talk
   - [japan] Japan bond yields steady after BOJ hike and ahead of inflation reports
   - [japan] (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Networ
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
   - [china] China's GDP scale estimated to reach new height in 2026: official
   - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
-  - [korea] Bank of Korea researchers say it will take about 10 quarters for prices to return to 2%... Expected second hal
-  - [korea] LG Electronics breaks into custom chip design with Meta’s Instagram deal
-  - [china] China taps more copper concentrate from Russia even as total imports fall
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T03:02:47+00:00",
+      "published_utc": "2026-12-21T03:13:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

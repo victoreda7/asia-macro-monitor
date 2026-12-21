@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-21T03:02:47.317138+00:00",
- "collected_at_utc": "2026-12-21T03:02:47.317138+00:00",
+ "generated_at_utc": "2026-12-21T03:13:02.258170+00:00",
+ "collected_at_utc": "2026-12-21T03:13:02.258170+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
+  "japan": 1091,
   "china": 875,
   "taiwan": 316,
-  "korea": 717
+  "korea": 718
  },
  "elapsed_s": 27.7,
  "sources": [
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T10:19:00+00:00"
+   "newest": "2026-12-20T13:19:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-21T02:36:20+00:00"
+   "newest": "2026-12-21T03:10:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T11:01:31+09:00"
+   "newest": "2026-12-21T12:04:54+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T01:40:06+00:00"
+   "newest": "2026-12-21T02:51:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-21T01:30:40+00:00"
+   "newest": "2026-12-21T03:01:02+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -344,6 +344,40 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Stock price rise Buy orders for semiconductor-related stocks",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de94942",
+   "published_utc": "2026-12-21T03:02:38+00:00",
+   "title_original": "株価 値上がり 半導体関連の銘柄に買い注文",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "886ba0b573dd0c21"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea presidential office sees no link between central bank relocation and creditworthiness",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46R0BV:0-south-korea-presidential-office-sees-no-link-between-central-bank-relocation-and-creditworthiness/",
+   "published_utc": "2026-12-21T02:59:52+00:00",
+   "title_original": "South Korea presidential office sees no link between central bank relocation and creditworthiness",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "919ceedd4043e569"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -412,6 +446,23 @@
    "live_wire": true,
    "manual": false,
    "id": "189b7c1546295cb0"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block China Chip Access",
+   "url": "https://www.tradingview.com/news/benzinga:b57e2af90094b:0-jensen-huang-nvidia-should-put-american-security-before-profits-says-chuck-schumer-as-house-moves-to-block-china-chip-access/",
+   "published_utc": "2026-12-21T02:10:08+00:00",
+   "title_original": "Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block China Chip Access",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ff99f3e17dd6bee4"
   },
   {
    "source_id": "tradingview_live",
@@ -15365,6 +15416,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c38bca03f0f5463d"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -15378,23 +15446,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -20447,23 +20498,6 @@
    "id": "911b81a6578493fc"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to spend 66.3 trillion yen on defense over 5 years | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QcklMdkdMa292Y2o4UURGQVB2ZGNxQWp0R0p3ZFJJXzFQM2JOSjlwcHkyUXFwcHpuXzNVcFVyRThva0diOWpqMC1QanF6cHJYNVEwRWJyczJTZHh3cW96dDZ3Yw?oc=5",
-   "published_utc": "2026-12-11T14:15:06+00:00",
-   "title_original": "Japan to spend 66.3 trillion yen on defense over 5 years | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ecf7de43bee926cf"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Japanese Forex Intervention Less Likely For Now, Commerzbank Says — Market Talk",
@@ -21466,6 +21500,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d7aa2dd5f5a13f7c"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to spend 66.3 trillion yen on defense over 5 years | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QcklMdkdMa292Y2o4UURGQVB2ZGNxQWp0R0p3ZFJJXzFQM2JOSjlwcHkyUXFwcHpuXzNVcFVyRThva0diOWpqMC1QanF6cHJYNVEwRWJyczJTZHh3cW96dDZ3Yw?oc=5",
+   "published_utc": "2026-12-11T08:00:00+00:00",
+   "title_original": "Japan to spend 66.3 trillion yen on defense over 5 years | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ecf7de43bee926cf"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51971,58 +52022,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2038fa9ae311ee11"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hubei Zhenhua Chemical Says To Repurchase Shares For Up To 200 Mln Yuan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47A01E:0-hubei-zhenhua-chemical-says-to-repurchase-shares-for-up-to-200-mln-yuan/",
-   "published_utc": "2026-11-29T08:01:32+00:00",
-   "title_original": "Hubei Zhenhua Chemical Says To Repurchase Shares For Up To 200 Mln Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b55f83f9922639d1"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vc3RzREFpdGpGNUpWTldxdnZRR2N0NmRkempEcnhfSG9PbjBRd0VXZnRDRGk4WW53aDZvWnE3T3JZTUtGVmIxMTUtNmNzQ0FuR0cwMVQ1ZWRoUQ?oc=5",
-   "published_utc": "2026-11-29T08:00:00+00:00",
-   "title_original": "Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "52d2dfda5a68b71f"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "With the Republican Party's crushing defeat and the \"consumer revolt\" against tariffs, the Democratic Party returns to the tug-of-war between national and local interests, with no hope of restoring free trade | Politics, Economy, and Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965924?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-29T07:00:00+00:00",
-   "title_original": "共和党大敗､関税への｢消費者の反乱｣で民主党は全米の利益と地域の利害の綱引きに回帰､自由貿易の復権は見通せず | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "28e3c295b49bde81"
   },
   {
    "source_id": "manual_ia",
