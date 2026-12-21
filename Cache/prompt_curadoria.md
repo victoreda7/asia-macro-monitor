@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T07:12:46.925918+00:00
+Última coleta: 2026-12-21T07:22:58.073344+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1093
-  🇨🇳 China          875
-  🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  718
+  🇯🇵 Japão          1092
+  🇨🇳 China          876
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Dollar's Bias Against Yen Remains Upward, Technical Analysis Suggests — Market Talk
+  - [korea] South Korean shares surge over 2% as chipmakers rally on strong export data
+  - [china] Bank Indonesia, Hong Kong Monetary Authority launch framework to promote use of rupiah and offshore yuan
   - [japan] BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says
   - [japan] Next fiscal year budget proposal adjusted to total over 150 trillion yen Budget request exceeds 143 trillion y
   - [china] Asia markets rise on Wall Street momentum; China keeps LPRs unchanged
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea says central bank move will not undermine BOK's creditworthiness or independence
   - [china] Yuan steady after China holds lending rates, investors await US inflation data
   - [japan] Bank of Japan Governor Ueda's true thoughts in ``Wages not answered'' and ``AI not asked'' at press conference
-  - [japan] Japan Chip-Related Stocks May Have Been Oversold — Market Talk
-  - [japan] Palliser Capital Proposes Hirose Electric Execute JPY 200B Share Buyback Over Next Two Financial Years
-  - [japan] Stock price rise Buy orders for semiconductor-related stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T07:12:47+00:00",
+      "published_utc": "2026-12-21T07:22:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
