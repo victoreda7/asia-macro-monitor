@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T09:22:57.918211+00:00
+Última coleta: 2026-12-21T09:33:49.155514+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
-  🇨🇳 China          874
+  🇨🇳 China          872
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [korea] S.Korean battery supply chain faces wave of bankruptcies as boom-era debt comes due
+  - [korea] Falling Chip Prices Could Weigh on South Korean Exports — Market Talk
   - [japan] JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVIN
   - [japan] SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says
   - [japan] Fed Rate-Rise Bets Keep Yen Weak — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Tim Scott Questions Whether Howard Lutnick Told ‘The Whole Truth’ in Nvidia-China Chip Hearing
   - [korea] Exports up 83.5 pct in first 20 days of Dec. on strong chip demand
   - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports
-  - [korea] Samsung forecast to overtake SK hynix in global HBM market in 2027
-  - [japan] December 2026 Bank of Japan Policy Meeting Review - Summary of this meeting and future market outlook [Sumitom
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T09:22:58+00:00",
+      "published_utc": "2026-12-21T09:33:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
