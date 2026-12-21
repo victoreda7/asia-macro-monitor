@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T08:12:46.067211+00:00
+Última coleta: 2026-12-21T08:23:01.818105+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          878
+  🇯🇵 Japão          1091
+  🇨🇳 China          877
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
   - [taiwan] Central bank warns of growing risks facing Taiwan's AI sector
   - [japan] Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks
   - [japan] Stock prices rise; buy orders spread for semiconductor and export-related stocks
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan eyes combined budgets of over 150 trillion yen, TBS says
   - [china] U.S., China Likely to Extend Trade Truce Ahead of January Deadline — Market Talk
   - [japan] [Original] Next year's budget proposal and this year's supplementary budget proposal will be adjusted to a com
-  - [japan] Japan's Marubeni to launch real estate fund in India
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T08:12:46+00:00",
+      "published_utc": "2026-12-21T08:23:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
