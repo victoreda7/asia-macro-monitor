@@ -7,22 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T03:13:02.258170+00:00
+Última coleta: 2026-12-21T03:22:45.416765+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          875
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  718
+  🇯🇵 Japão          1096
+  🇨🇳 China          873
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Governor Ueda's true thoughts in ``Wages not answered'' and ``AI not asked'' at press conference
+  - [japan] Japan Chip-Related Stocks May Have Been Oversold — Market Talk
+  - [japan] Palliser Capital Proposes Hirose Electric Execute JPY 200B Share Buyback Over Next Two Financial Years
   - [japan] Stock price rise Buy orders for semiconductor-related stocks
   - [korea] South Korea presidential office sees no link between central bank relocation and creditworthiness
   - [taiwan] TSMC Rises 3.1%; Foxconn Technology Up 1.35%
   - [japan] Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner
   - [japan] Marubeni To Establish Real Estate Fund In India Of Up To 73 Billion Yen, Nikkei Reports
   - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
+  - [japan] Japan Chip-Gear Stocks Fall on Concern Over US Export Controls
   - [china] Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block
   - [japan] BOJ Likely to Continue to Raise Rates in March 2027 — Market Talk
   - [japan] Japan bond yields steady after BOJ hike and ahead of inflation reports
@@ -31,6 +35,7 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY396 BLN VIA O/N REVERSE REPO MON
   - [china] Omdia: Mainland China PC Shipments Fall 9% in 3Q26 as Market Faces a Further 14% Decline in 2027
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060
+  - [japan] "The Bank of Japan's interest rate hike is still on its way" Today's Bonds by Cow and Bear (Column) December 2
   - [china] The central bank launched a 396 billion yuan overnight reverse repurchase operation with an interest rate of 1
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [china] On December 21, the central bank launched a 396 billion yuan overnight reverse repurchase operation.
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner
   - [japan] [Exclusive] ``Retail will die if it stops'' ``Restructuring will inevitably proceed''...Donki's PPIH president
   - [japan] A consumption tax increase is equivalent to an "elegant tax on the wealthy"...Why it's so much better than the
-  - [japan] IBIDEN's president predicts a 20% annual increase in demand for package substrates, whether the semiconductor 
-  - [china] US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China
-  - [taiwan] TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
-  - [china] China's GDP scale estimated to reach new height in 2026: official
-  - [japan] [Breaking news] Saga prefecture gubernatorial election exit poll results
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T03:13:02+00:00",
+      "published_utc": "2026-12-21T03:22:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
