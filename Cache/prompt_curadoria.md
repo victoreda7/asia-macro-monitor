@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T00:33:14.362523+00:00
+Última coleta: 2026-12-21T00:42:41.844022+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -19,7 +19,7 @@ Total: 3000 manchetes
 
   - [japan] Interest Rate (December 18 2026)
   - [china] Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement
-  - [korea] Exports up 83.5% in first 20 days of Dec.
+  - [korea] Exports up 83.5% in first 20 days of Dec. on strong chip demand
   - [korea] KEPCO to keep electricity rates frozen for Q1 despite rising costs
   - [japan] JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk
   - [korea] [Obituary] Kim Yong-bok Dies
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T00:33:14+00:00",
+      "published_utc": "2026-12-21T00:42:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
