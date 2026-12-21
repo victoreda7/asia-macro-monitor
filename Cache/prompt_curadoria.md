@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T02:22:44.791036+00:00
+Última coleta: 2026-12-21T02:32:59.444114+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
   - [japan] BOJ Likely to Continue to Raise Rates in March 2027 — Market Talk
   - [japan] Japan bond yields steady after BOJ hike and ahead of inflation reports
   - [japan] (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Networ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Saga prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news
   - [china] China resumes gallium shipments to U.S. after more than three years
   - [china] China records first shipment of gallium to the US since 2023
-  - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T02:22:45+00:00",
+      "published_utc": "2026-12-21T02:32:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
