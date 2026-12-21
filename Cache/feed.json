@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T22:22:56.680105+00:00",
- "collected_at_utc": "2026-12-21T22:22:56.680105+00:00",
+ "generated_at_utc": "2026-12-21T22:32:50.313787+00:00",
+ "collected_at_utc": "2026-12-21T22:32:50.313787+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1085,
-  "china": 882,
+  "china": 881,
   "taiwan": 311,
-  "korea": 722
+  "korea": 723
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-21T22:20:14+00:00"
+   "newest": "2026-12-21T22:27:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T22:00:28+00:00"
+   "newest": "2026-12-21T22:24:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T22:21:50+00:00"
+   "newest": "2026-12-21T22:31:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T16:59:21+00:00"
+   "newest": "2026-12-21T20:00:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T07:00:00+09:00"
+   "newest": "2026-12-22T07:15:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:19:29+00:00"
+   "newest": "2026-12-21T07:16:31+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 87
+  "ked_global": 88
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT TO CHINA; NOW NEEDS TRUMP SIGNATURE",
+   "url": "https://www.tradingview.com/news/macenews:3b13df0ee094b:0-the-unanimity-of-the-us-house-vote-on-export-controls-331-0-shows-congressional-intent-to-sever-chip-conduit-to-china-now-needs-trump-signature/",
+   "published_utc": "2026-12-21T22:26:00+00:00",
+   "title_original": "THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT TO CHINA; NOW NEEDS TRUMP SIGNATURE",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9e53f34597ce36f7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -415,6 +433,23 @@
    "live_wire": false,
    "manual": false,
    "id": "67b46e1153d24ed5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Weekly Recap: SK hynix Q3 revenue rises 32% and HBM supply booked through 2029",
+   "url": "https://www.tradingview.com/news/tradingview:e4fa2df956b92:0-weekly-recap-sk-hynix-q3-revenue-rises-32-and-hbm-supply-booked-through-2029/",
+   "published_utc": "2026-12-21T22:00:00+00:00",
+   "title_original": "Weekly Recap: SK hynix Q3 revenue rises 32% and HBM supply booked through 2029",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "60dc9c40752783f6"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1522,23 +1557,6 @@
    "id": "b31baf4f3ebefd8c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Global Steel Demand Likely Supported Despite Weaker Chinese Consumption — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261221000258:0-global-steel-demand-likely-supported-despite-weaker-chinese-consumption-market-talk/",
-   "published_utc": "2026-12-21T06:43:00+00:00",
-   "title_original": "Global Steel Demand Likely Supported Despite Weaker Chinese Consumption — Market Talk",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1b8eca0fd120ee8c"
-  },
-  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News",
@@ -1588,23 +1606,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0a7f85800ef71721"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China to resume sulphuric acid exports from 2027, consultancy SMM says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W07X:0-china-to-resume-sulphuric-acid-exports-from-2027-consultancy-smm-says/",
-   "published_utc": "2026-12-21T06:10:22+00:00",
-   "title_original": "China to resume sulphuric acid exports from 2027, consultancy SMM says",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "46c5c5e06026f34f"
   },
   {
    "source_id": "korea_herald_biz",

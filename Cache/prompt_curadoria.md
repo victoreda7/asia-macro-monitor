@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T22:22:56.680105+00:00
+Última coleta: 2026-12-21T22:32:50.313787+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1085
-  🇨🇳 China          882
+  🇨🇳 China          881
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [china] THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside
   - [japan] Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside
   - [china] US Congress passes sweeping controls on chip exports to China
   - [china] US lawmakers vote for sweeping controls on AI chip exports to China
+  - [korea] Weekly Recap: SK hynix Q3 revenue rises 32% and HBM supply booked through 2029
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [taiwan] Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices
   - [china] Kansai business delegation meets with Chinese vice prime minister, calls for relaxation of stricter export reg
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
   - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
-  - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
-  - [japan] Yen market price falls due to interest rate difference between Japan and the US
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T22:22:57+00:00",
+      "published_utc": "2026-12-21T22:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
