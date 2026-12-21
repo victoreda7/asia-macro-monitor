@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T10:22:58.695195+00:00
+Última coleta: 2026-12-21T10:33:01.165949+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          871
+  🇯🇵 Japão          1093
+  🇨🇳 China          870
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  723
 
@@ -19,9 +19,10 @@ Total: 3000 manchetes
 
   - [korea] What lower chip prices could mean for South Korea's economy
   - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
+  - [japan] Analysis-Bank of Japan’s rate-hike push faces political test in 2027
+  - [japan] Kitahiroshima City, Hokkaido, home of Nippon Ham, undergoes financial reform and freezes some related expendit
   - [japan] Bank of Japan will raise interest rates, carefully monitoring the impact of interest rates on the real economy
   - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
-  - [japan] Analysis-Bank of Japan’s rate-hike push faces political test in 2027
   - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
   - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News
   - [korea] Hyundai Motor Company Jumps 14% on CES Hopes, Prompting Profit-Taking; SK hynix Back in the Shopping Cart [Wha
   - [china] China to resume sulphuric acid exports from 2027, consultancy SMM says
-  - [japan] Japan chip-gear stocks slump on worries over US export restrictions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T10:22:59+00:00",
+      "published_utc": "2026-12-21T10:33:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
