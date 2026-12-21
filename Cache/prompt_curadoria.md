@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T00:52:46.020610+00:00
+Última coleta: 2026-12-21T01:02:46.957814+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
   🇨🇳 China          867
-  🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  727
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  726
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Key facts: TSMC plans $22.6B Texas site; gets over $261M in grants; November revenue up about 63.5%
   - [japan] Interest Rate (December 18 2026)
   - [china] Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement
   - [korea] Exports up 83.5% in first 20 days of Dec. on strong chip demand
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea to Provide Record KRW 94.9 Billion in Export Vouchers to SMEs
   - [china] China to Adopt More Proactive Fiscal Policy in 2027, CCTV Reports
   - [japan] Western confectionery shop has decided to close due to high prices
-  - [korea] The Bank of Korea's Daegu-Gyeongbuk headquarters also opposed the head office relocation... Hang a banner and 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T00:52:46+00:00",
+      "published_utc": "2026-12-21T01:02:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
