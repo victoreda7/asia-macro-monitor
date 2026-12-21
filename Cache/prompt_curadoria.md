@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T05:22:43.283253+00:00
+Última coleta: 2026-12-21T05:32:44.532411+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
-  🇨🇳 China          872
+  🇯🇵 Japão          1096
+  🇨🇳 China          870
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [korea] Exports up 83.5 pct in first 20 days of Dec. on strong chip demand
+  - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports
   - [korea] Samsung forecast to overtake SK hynix in global HBM market in 2027
+  - [japan] December 2026 Bank of Japan Policy Meeting Review - Summary of this meeting and future market outlook [Sumitom
+  - [korea] South Korea Trade Agency Names AI, Power Grids, Shipbuilding, Defense as 2027 Export Bets
   - [korea] Asian currencies mixed as dollar retreats; Korean won remains under pressure
   - [japan] Balance of the Fiscal Loan Fund (End of November 2026)
   - [korea] Kakao Pay, Coinbase To Collaborate On KRW Stablecoin Business To Enhance Tech And Global Reach
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] "The Bank of Japan's interest rate hike is still on its way" Today's Bonds by Cow and Bear (Column) December 2
   - [china] The central bank launched a 396 billion yuan overnight reverse repurchase operation with an interest rate of 1
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
-  - [china] On December 21, the central bank launched a 396 billion yuan overnight reverse repurchase operation.
-  - [china] The central bank conducts 396 billion yuan of overnight reverse repurchase operations today
-  - [china] Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation
-  - [japan] Nikkei average rose last week; focus on US Fed-oriented price index (TV Asahi (ANN))
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T05:22:43+00:00",
+      "published_utc": "2026-12-21T05:32:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
