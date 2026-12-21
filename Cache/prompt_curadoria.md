@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T06:42:43.472136+00:00
+Última coleta: 2026-12-21T06:52:55.350483+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          873
+  🇯🇵 Japão          1090
+  🇨🇳 China          875
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [china] Asia markets rise on Wall Street momentum; China keeps LPRs unchanged
+  - [china] Global Steel Demand Likely Supported Despite Weaker Chinese Consumption — Market Talk
   - [china] China to resume sulphuric acid exports from 2027, consultancy SMM says
   - [japan] Japan chip-gear stocks slump on worries over US export restrictions
   - [korea] Presidential office rebukes BOK over relocation opposition, questions independence concerns
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Rises 3.1%; Foxconn Technology Up 1.35%
   - [japan] Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner
   - [japan] Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs
-  - [japan] Marubeni To Establish Real Estate Fund In India Of Up To 73 Billion Yen, Nikkei Reports
-  - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T06:42:43+00:00",
+      "published_utc": "2026-12-21T06:52:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
