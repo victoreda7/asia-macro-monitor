@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-21T22:12:49.341468+00:00",
- "collected_at_utc": "2026-12-21T22:12:49.341468+00:00",
+ "generated_at_utc": "2026-12-21T22:22:56.680105+00:00",
+ "collected_at_utc": "2026-12-21T22:22:56.680105+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1084,
+  "japan": 1085,
   "china": 882,
   "taiwan": 311,
-  "korea": 723
+  "korea": 722
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-21T22:04:34+00:00"
+   "newest": "2026-12-21T22:20:14+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T06:39:04+09:00"
+   "newest": "2026-12-22T06:39:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T22:06:19+00:00"
+   "newest": "2026-12-21T16:51:59+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T22:12:00+00:00"
+   "newest": "2026-12-21T22:21:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-21T12:04:39+00:00"
+   "newest": "2026-12-21T22:17:19+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 86
+  "ked_global": 87
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside",
+   "url": "https://www.tradingview.com/news/tradingview:7bab11f4cfc4d:0-nissan-motor-co-ltd-stock-12-month-price-target-cut-to-jpy-325-93-implies-43-upside/",
+   "published_utc": "2026-12-21T22:20:00+00:00",
+   "title_original": "Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fdafc5148d5963f1"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside",
+   "url": "https://www.tradingview.com/news/tradingview:7a1ead429b062:0-toyota-motor-corp-stock-12-month-price-target-cut-to-jpy-3-941-48-implies-19-upside/",
+   "published_utc": "2026-12-21T22:20:00+00:00",
+   "title_original": "Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ca131c75eb854b13"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -1573,24 +1607,6 @@
    "id": "46c5c5e06026f34f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Japan chip-gear stocks slump on worries over US export restrictions",
-   "url": "https://www.tradingview.com/news/cnbctv:de3b695b0094b:0/",
-   "published_utc": "2026-12-21T06:06:55+00:00",
-   "title_original": "Japan chip-gear stocks slump on worries over US export restrictions",
-   "region": "japan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "44aa6d1d14cfa6cf"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "Presidential office rebukes BOK over relocation opposition, questions independence concerns",
@@ -1658,23 +1674,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e2b87034f9420ada"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Qualitas Semiconductor Wins 664 Million Won Order",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0CF:0-qualitas-semiconductor-wins-664-million-won-order/",
-   "published_utc": "2026-12-21T06:00:04+00:00",
-   "title_original": "Qualitas Semiconductor Wins 664 Million Won Order",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "52b85036810d043f"
   },
   {
    "source_id": "nikkei_asia",
@@ -16034,6 +16033,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16227,23 +16243,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -17383,7 +17382,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OTXpsYmdBbVFWcDAyT0xpQlFkYTJDLTBuLUNvUU9RcUE3MDRvOUxSWTJUbTE0aU1kazZSZFZOV2tlb0ZDVHpBdGlNeTloWGtsdVNMb1Z2MWZLX1dPa3AzR0t5anYzWEpQNzdka3lmaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NNkhXeHF1dFVKS1dCR1dGdnBXdHotQVpLdmZVYm5sWFpjUURZbWppV21oNXdFc09EQWJZT0NOOEFTVzMxQ2dsa0c4QzE4X215NFRvaTFPYlRYWjRObE9TVUU1Z1MtZ2FSQk5jRDBkZHR1MW8?oc=5",
    "published_utc": "2026-12-15T01:30:00+00:00",
    "title_original": "2026年11月份70个大中城市商品住宅销售价格变动情况",
    "region": "china",
@@ -17394,7 +17393,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "db672f49ff95dc9d"
+   "id": "16fd6cc639b2c551"
   },
   {
    "source_id": "gn_cn_pboc",

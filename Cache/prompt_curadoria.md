@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T22:12:49.341468+00:00
+Última coleta: 2026-12-21T22:22:56.680105+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
+  🇯🇵 Japão          1085
   🇨🇳 China          882
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  723
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside
+  - [japan] Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside
   - [china] US Congress passes sweeping controls on chip exports to China
   - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
   - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
-  - [korea] S.Korean battery supply chain faces wave of bankruptcies as boom-era debt comes due
-  - [korea] [Base interest rate freeze] “Taking a breather after consecutive increases”… Bank of Korea freezes base intere
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T22:12:49+00:00",
+      "published_utc": "2026-12-21T22:22:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
