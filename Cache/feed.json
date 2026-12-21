@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T11:32:59.005658+00:00",
- "collected_at_utc": "2026-12-21T11:32:59.005658+00:00",
+ "generated_at_utc": "2026-12-21T11:42:58.480837+00:00",
+ "collected_at_utc": "2026-12-21T11:42:58.480837+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
+  "japan": 1092,
   "china": 872,
   "taiwan": 313,
-  "korea": 724
+  "korea": 723
  },
- "elapsed_s": 42.1,
+ "elapsed_s": 41.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T11:30:41+00:00"
+   "newest": "2026-12-21T11:39:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:42:00+00:00"
+   "newest": "2026-12-21T11:39:49+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T20:05:03+09:00"
+   "newest": "2026-12-21T20:38:13+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T11:22:39+00:00"
+   "newest": "2026-12-21T11:42:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T04:56:59+00:00"
+   "newest": "2026-12-21T07:56:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:59:01+00:00"
+   "newest": "2026-12-21T11:15:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 21
+  "ked_global": 22
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Japan, South Korea Sign Memorandum on LNG Supply Chain Cooperation",
+   "url": "https://www.tradingview.com/news/DJN_DN20261221001636:0-yomiuri-japan-south-korea-sign-memorandum-on-lng-supply-chain-cooperation/",
+   "published_utc": "2026-12-21T11:28:00+00:00",
+   "title_original": "Yomiuri: Japan, South Korea Sign Memorandum on LNG Supply Chain Cooperation",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ce78d6fa560f6ce3"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1764,23 +1781,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cd386f1bf4b731ef"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hnk Machine Tool Wins 6.4 Billion Won Order",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0EQ:0-hnk-machine-tool-wins-6-4-billion-won-order/",
-   "published_utc": "2026-12-21T02:24:12+00:00",
-   "title_original": "Hnk Machine Tool Wins 6.4 Billion Won Order",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "189b7c1546295cb0"
   },
   {
    "source_id": "gn_asia_bloomberg",
