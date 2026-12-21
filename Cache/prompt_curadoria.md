@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T02:42:45.237794+00:00
+Última coleta: 2026-12-21T02:52:54.812381+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
+  🇯🇵 Japão          1092
   🇨🇳 China          875
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner
   - [japan] Marubeni To Establish Real Estate Fund In India Of Up To 73 Billion Yen, Nikkei Reports
   - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
   - [japan] BOJ Likely to Continue to Raise Rates in March 2027 — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] LG Electronics breaks into custom chip design with Meta’s Instagram deal
   - [china] China taps more copper concentrate from Russia even as total imports fall
   - [japan] Saga prefecture gubernatorial election vote counting and exit poll election information is here [Breaking news
-  - [china] China resumes gallium shipments to U.S. after more than three years
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T02:42:45+00:00",
+      "published_utc": "2026-12-21T02:52:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
