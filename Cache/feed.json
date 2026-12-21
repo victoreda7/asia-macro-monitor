@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T08:53:16.989063+00:00",
- "collected_at_utc": "2026-12-21T08:53:16.989063+00:00",
+ "generated_at_utc": "2026-12-21T09:03:20.459313+00:00",
+ "collected_at_utc": "2026-12-21T09:03:20.459313+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
-  "china": 875,
+  "japan": 1092,
+  "china": 874,
   "taiwan": 315,
   "korea": 719
  },
- "elapsed_s": 39.3,
+ "elapsed_s": 41.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T08:46:50+00:00"
+   "newest": "2026-12-21T09:01:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T17:31:50+09:00"
+   "newest": "2026-12-21T17:53:07+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T08:52:39+00:00"
+   "newest": "2026-12-21T09:00:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 5
+  "ked_global": 6
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S0CJ:0-smfg-to-increase-jgb-buying-in-2027-sees-one-more-rate-hike-before-summer-ceo-says/",
+   "published_utc": "2026-12-21T09:00:00+00:00",
+   "title_original": "SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dc5ef893961833ac"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1252,7 +1270,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor Ueda's true thoughts in ``Wages not answered'' and ``AI not asked'' at press conference (TBS CROSS DIG with Bloomberg)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjdaTld0alRTZlVLeVZjTjN0bjJQeHA0RGFGS3NTYTFod2hKVE9uakNvZW1KNGJaYmR3cDdoMy12MFJZOWxEYk1LeVNJS3REZ0NXUEJHT2J2OWNRd3ZIRUp0THplOXp4MzNQbHFlVm5QU3BLRDc1Qm5qaC1EVlJER1Z6NVMzbWhO?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0J4QlpvYWt2RTc2cVJFNk1YeHVsa081ZFJ0Z2ZlSHR3YWx2MjEyQlpEWUFvX1BhTE1KeVotMlJoSldkdERGNG9CQlY1WUJGYjZJOEJRX3JHUHdvZ1B0QUc2YmJ2V09NMzg1dWg4RHFuMFlvc2FCcUNhVkwwa0VhZkpocFpZU1Mz?oc=5",
    "published_utc": "2026-12-21T03:18:17+00:00",
    "title_original": "日銀・植田総裁会見の「答えなかった賃金」と「聞かれていないAI」にみえた本音（TBS CROSS DIG with Bloomberg）",
    "region": "japan",
@@ -1263,7 +1281,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "bf78ed7619d60683"
+   "id": "724cae57092e8440"
   },
   {
    "source_id": "tradingview_live",
@@ -1750,23 +1768,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3c02ef46e4ca24c3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W00N:0-long-yuan-construction-says-to-halt-trade-on-dec-21-pending-statement/",
-   "published_utc": "2026-12-21T00:23:00+00:00",
-   "title_original": "Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2a0f28e2fdbb0288"
   },
   {
    "source_id": "korea_herald_biz",

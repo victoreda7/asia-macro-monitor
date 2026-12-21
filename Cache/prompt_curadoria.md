@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T08:53:16.989063+00:00
+Última coleta: 2026-12-21T09:03:20.459313+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1091
-  🇨🇳 China          875
+  🇯🇵 Japão          1092
+  🇨🇳 China          874
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says
   - [japan] Fed Rate-Rise Bets Keep Yen Weak — Market Talk
   - [korea] Kakao Pay and Coinbase to explore Korean won stablecoin
   - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung forecast to overtake SK hynix in global HBM market in 2027
   - [japan] December 2026 Bank of Japan Policy Meeting Review - Summary of this meeting and future market outlook [Sumitom
   - [korea] South Korea Trade Agency Names AI, Power Grids, Shipbuilding, Defense as 2027 Export Bets
-  - [korea] Asian currencies mixed as dollar retreats; Korean won remains under pressure
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T08:53:17+00:00",
+      "published_utc": "2026-12-21T09:03:21+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
