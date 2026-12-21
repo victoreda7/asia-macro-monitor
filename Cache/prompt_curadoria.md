@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T15:12:53.108207+00:00
+Última coleta: 2026-12-21T15:22:51.977606+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1088
-  🇨🇳 China          879
+  🇨🇳 China          880
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
+  - [china] Chip-equipment stocks slide as House readies vote on Senate’s China chip bill
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Risin
+  - [china] Bundesbank: China's global competition has become a hindrance to German export growth | International
   - [japan] Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Warns of ‘Silicon Curtain’ as US Moves on Export Controls
   - [china] Shipments of Chinese hybrid vehicles to EU surge ahead of new import quotas
   - [taiwan] Central bank warns of growing risks facing Taiwan's AI sector
-  - [japan] Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks
-  - [japan] Stock prices rise; buy orders spread for semiconductor and export-related stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T15:12:53+00:00",
+      "published_utc": "2026-12-21T15:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T15:12:53.108207+00:00",
- "collected_at_utc": "2026-12-21T15:12:53.108207+00:00",
+ "generated_at_utc": "2026-12-21T15:22:51.977606+00:00",
+ "collected_at_utc": "2026-12-21T15:22:51.977606+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1088,
-  "china": 879,
+  "china": 880,
   "taiwan": 311,
-  "korea": 722
+  "korea": 721
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-21T15:03:40+00:00"
+   "newest": "2026-12-21T15:18:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T22:16:10+09:00"
+   "newest": "2026-12-22T00:14:08+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T15:12:06+00:00"
+   "newest": "2026-12-21T15:21:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:56:08+00:00"
+   "newest": "2026-12-21T10:58:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T14:49:00+00:00"
+   "newest": "2026-12-21T14:58:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 43
+  "ked_global": 44
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+   "url": "https://www.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-5098550",
+   "published_utc": "2026-12-21T15:05:54+00:00",
+   "title_original": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "39a8b12982e9d496"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -363,6 +380,24 @@
    "live_wire": true,
    "manual": false,
    "id": "4ba8c760992f1cb0"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Bundesbank: China's global competition has become a hindrance to German export growth | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85anJ1OHVGcHZfV21tT2VleWVZamdLMzl0N09sYTl2Qk1zT25pT3NlOW1DTnRJV2ZaVUN3dnUxRjVZci1fUG1lR1JmVE42TjRLX0k0VU9pcHpVRlJlY2lJ?oc=5",
+   "published_utc": "2026-12-21T14:58:00+00:00",
+   "title_original": "德國央行：中國全球競爭成阻力拖累德出口成長| 國際",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb85714151f522ba"
   },
   {
    "source_id": "tradingview_live",
@@ -16966,23 +17001,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -16996,6 +17014,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51982,41 +52017,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf05c25ebd9d7619"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新浪财经_金融信息服务商",
-   "title_en": "The central bank launched a 1.0835 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZNRUFOendUUFJiU09BOWR6d0hGT3VwQXN4QjBtSEYzLTFFQmFtU1pqMkU3Y1RYbFpRc0J0Y3lwTF9iQm9lcXFoSDV6ekdJWWxIY0E5ZUFNcDhMcUk0Y2pIZjZPUEFYU1Z3dU9ISmhMN2NzbkZqV2I3a2ZyelVOR0xVa2FFUQ?oc=5",
-   "published_utc": "2026-11-30T04:07:30+00:00",
-   "title_original": "央行今日开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b826726eee6deaf"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung foundry could land Amazon, Google server CPU orders",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSVhXR0lOdXJGYXVqdnV4SmV6b3ExdDE2d2t0RWdST2VOWWdSYWNCNGJBNmxyVWJYeGlVOW5vcUlDMW1IZmNIM2FwN2ctX21LcHZCUEMyTXdQck96UHpmdmh6ZXdWX1YtU0lRNXFxNnBhQjByUmdabEJrdWZyU2hFaUc3eWhZQ3FHVF9n?oc=5",
-   "published_utc": "2026-11-30T03:54:51+00:00",
-   "title_original": "Samsung foundry could land Amazon, Google server CPU orders",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f89401e5aac01457"
   },
   {
    "source_id": "manual_ia",
