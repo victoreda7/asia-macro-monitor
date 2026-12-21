@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T23:13:10.127988+00:00",
- "collected_at_utc": "2026-12-21T23:13:10.127988+00:00",
+ "generated_at_utc": "2026-12-21T23:22:51.542681+00:00",
+ "collected_at_utc": "2026-12-21T23:22:51.542681+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 311,
   "korea": 723
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T19:35:08+00:00"
+   "newest": "2026-12-21T22:51:55+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T23:07:02+00:00"
+   "newest": "2026-12-21T23:15:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T06:15:53+00:00"
+   "newest": "2026-12-21T06:33:05+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T12:47:55+00:00"
+   "newest": "2026-12-21T08:35:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T02:29:22+00:00"
+   "newest": "2026-12-21T11:06:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T16:51:59+00:00"
+   "newest": "2026-12-21T22:04:54+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T12:52:52+00:00"
+   "newest": "2026-12-21T22:04:54+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T23:10:57+00:00"
+   "newest": "2026-12-21T23:22:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T22:30:22+00:00"
+   "newest": "2026-12-21T23:11:24+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 92
+  "ked_global": 93
  },
  "items": [
   {
@@ -864,6 +864,23 @@
    "live_wire": true,
    "manual": false,
    "id": "ce78d6fa560f6ce3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "国际金融报",
+   "title_en": "LPR has remained unchanged for 19 consecutive months. Is it expected to cut interest rates next year?",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yQ3h0OVNxbTcwMVJ6anpCMFNTblFSQjFnLXJJT09ZdFNjVTlUVWxNT3Fzb0NfaTZyZ3hUamtqM1p4UUNLWTVpcWFiUHMwY2ZKVVFEMnhyOEZOUFZlYkttNTd2VQ?oc=5",
+   "published_utc": "2026-12-21T11:06:00+00:00",
+   "title_original": "LPR连续19个月按兵不动，明年有望降息？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d8f907259a77536c"
   },
   {
    "source_id": "tradingview_live",
@@ -17210,23 +17227,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -17240,6 +17240,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51999,23 +52016,6 @@
    "live_wire": true,
    "manual": false,
    "id": "368437f3aaeceea7"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "China's CXMT to showcase next-gen DRAM research alongside SK hynix",
-   "url": "https://www.koreaherald.com/article/10954029",
-   "published_utc": "2026-11-30T05:20:41+00:00",
-   "title_original": "China's CXMT to showcase next-gen DRAM research alongside SK hynix",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bfc1b2e3fbe14e22"
   },
   {
    "source_id": "manual_ia",

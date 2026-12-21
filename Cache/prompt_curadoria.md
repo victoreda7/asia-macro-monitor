@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T23:13:10.127988+00:00
+Última coleta: 2026-12-21T23:22:51.542681+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1084
@@ -47,6 +47,7 @@ Total: 3000 manchetes
   - [korea] Coinbase, Kakao Pay partner on Korean won stablecoin business
   - [china] Shenzhen Kinwong Electronic Plans To Raise Up To 4.5 Billion Yuan Via Bond Issue
   - [japan] Yomiuri: Japan, South Korea Sign Memorandum on LNG Supply Chain Cooperation
+  - [china] LPR has remained unchanged for 19 consecutive months. Is it expected to cut interest rates next year?
   - [china] China to resume sulphuric acid exports from 2027, consultancy says
   - [korea] Kakao Pay and Coinbase Want to Move Korean Won Across Borders in Seconds
   - [korea] What lower chip prices could mean for South Korea's economy
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan will raise interest rates, carefully monitoring the impact of interest rates on the real economy
   - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
-  - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T23:13:10+00:00",
+      "published_utc": "2026-12-21T23:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
