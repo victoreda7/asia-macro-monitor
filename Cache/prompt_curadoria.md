@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T10:03:01.084812+00:00
+Última coleta: 2026-12-21T10:12:59.848541+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1095
+  🇯🇵 Japão          1094
   🇨🇳 China          870
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan will raise interest rates, carefully monitoring the impact of interest rates on the real economy
   - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
-  - [japan] Bank of Japan's rate-hike push faces political test in 2027
+  - [japan] Analysis-Bank of Japan’s rate-hike push faces political test in 2027
   - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
   - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
@@ -29,6 +30,7 @@ Total: 3000 manchetes
   - [japan] SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says
   - [japan] Fed Rate-Rise Bets Keep Yen Weak — Market Talk
   - [korea] Kakao Pay and Coinbase to explore Korean won stablecoin
+  - [korea] [Table] Posted Foreign Exchange Rates
   - [korea] KEXIM Bank's Supply Chain Fund Surpasses 10 Trillion Won ... Support for SMR and Offshore Wind Projects
   - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan chip-gear stocks slump on worries over US export restrictions
   - [korea] Presidential office rebukes BOK over relocation opposition, questions independence concerns
   - [japan] Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback By Investing.com
-  - [china] Opinion: China Has a Prudent Blueprint for Consumption Tax Reform
-  - [korea] Samsung, SK hynix eye 60% jump in chip spending amid memory crunch
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T10:03:01+00:00",
+      "published_utc": "2026-12-21T10:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
