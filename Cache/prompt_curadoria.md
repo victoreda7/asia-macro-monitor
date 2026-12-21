@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T10:42:59.555704+00:00
+Última coleta: 2026-12-21T10:52:59.735818+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China to resume sulphuric acid exports from 2027, consultancy says
+  - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [korea] Kakao Pay and Coinbase Want to Move Korean Won Across Borders in Seconds
   - [korea] What lower chip prices could mean for South Korea's economy
   - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Asia markets rise on Wall Street momentum; China keeps LPRs unchanged
   - [japan] Interview: Will the Bank of Japan raise interest rates to 2% in the first half of next year, then wait and see
   - [china] Global Steel Demand Likely Supported Despite Weaker Chinese Consumption — Market Talk
-  - [japan] Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News
-  - [korea] Hyundai Motor Company Jumps 14% on CES Hopes, Prompting Profit-Taking; SK hynix Back in the Shopping Cart [Wha
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T10:42:59+00:00",
+      "published_utc": "2026-12-21T10:53:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

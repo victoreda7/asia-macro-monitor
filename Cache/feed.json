@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T10:42:59.555704+00:00",
- "collected_at_utc": "2026-12-21T10:42:59.555704+00:00",
+ "generated_at_utc": "2026-12-21T10:52:59.735818+00:00",
+ "collected_at_utc": "2026-12-21T10:52:59.735818+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 314,
   "korea": 724
  },
- "elapsed_s": 41.3,
+ "elapsed_s": 41.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-21T10:42:09+00:00"
+   "newest": "2026-12-21T10:46:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T10:25:15+00:00"
+   "newest": "2026-12-21T10:36:52+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T08:12:48+00:00"
+   "newest": "2026-12-21T10:42:09+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:45:00+00:00"
+   "newest": "2026-12-21T10:42:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T19:31:51+09:00"
+   "newest": "2026-12-21T19:46:56+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T19:27:33+09:00"
+   "newest": "2026-12-21T19:48:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T01:30:00+00:00"
+   "newest": "2026-12-21T02:29:22+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:48:30+00:00"
+   "newest": "2026-12-21T09:19:51+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T10:40:42+00:00"
+   "newest": "2026-12-21T10:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 16
+  "ked_global": 17
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China to resume sulphuric acid exports from 2027, consultancy says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W084:0-china-to-resume-sulphuric-acid-exports-from-2027-consultancy-says/",
+   "published_utc": "2026-12-21T10:47:10+00:00",
+   "title_original": "China to resume sulphuric acid exports from 2027, consultancy says",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d7001f6bba1d6e04"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+   "published_utc": "2026-12-21T10:42:26+00:00",
+   "title_original": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f881f109d1d29e6f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "NewsBTC",
@@ -1748,23 +1782,6 @@
    "live_wire": false,
    "manual": false,
    "id": "46ed2c40b149dc58"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block China Chip Access",
-   "url": "https://www.tradingview.com/news/benzinga:b57e2af90094b:0-jensen-huang-nvidia-should-put-american-security-before-profits-says-chuck-schumer-as-house-moves-to-block-china-chip-access/",
-   "published_utc": "2026-12-21T02:10:08+00:00",
-   "title_original": "Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block China Chip Access",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ff99f3e17dd6bee4"
   },
   {
    "source_id": "boj_whatsnew",
@@ -11070,6 +11087,24 @@
    "live_wire": false,
    "manual": false,
    "id": "40823ea4e0723d2c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "The central bank conducts RMB 262.5 billion overnight reverse repurchase operations today",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QV0pfdkJxYlY4a25RWW9rbW0xQjlOZ2JqMGpMdndvWVJtRWs0UEJlWk5xa2dfVmRSRmwzSGhKT1BmN19WQnpGZVJxVFQ?oc=5",
+   "published_utc": "2026-12-17T01:34:33+00:00",
+   "title_original": "央行今日进行2625亿元人民币隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6265a3bb57151602"
   },
   {
    "source_id": "mof_jp",
@@ -21002,23 +21037,6 @@
    "id": "14f14a33c3c11870"
   },
   {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
-   "published_utc": "2026-12-12T08:00:00+00:00",
-   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20a0b7a5df4825f4"
-  },
-  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal Democratic Party? Path to the 2% price target ① | Politics, Economy, Investment | Toyo Keizai Online",
@@ -21035,6 +21053,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0e24b29d6fbc8080"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
+   "published_utc": "2026-12-12T06:19:29+00:00",
+   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20a0b7a5df4825f4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51981,41 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f0f3704415348fb8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launches 1.0835 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EcDE4d291RjA2R2pBNEJJajlWSy1BY3lzeERVMmZuSHZBVjlPSVlTWXJpZVZEVlVfUkwwYUNzMlpfWW1weXgtbE9tTmpZVHpGcGxpZWYySmw?oc=5",
-   "published_utc": "2026-11-30T02:08:00+00:00",
-   "title_original": "央行开展10835亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2918397657d550a3"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
-   "published_utc": "2026-11-30T02:07:00+00:00",
-   "title_original": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "75c640bc5040f4f1"
   },
   {
    "source_id": "manual_ia",
