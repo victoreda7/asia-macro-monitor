@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-21T13:53:11.760512+00:00",
- "collected_at_utc": "2026-12-21T13:53:11.760512+00:00",
+ "generated_at_utc": "2026-12-21T14:02:52.759091+00:00",
+ "collected_at_utc": "2026-12-21T14:02:52.759091+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,30 +11,14 @@
   "taiwan": 311,
   "korea": 721
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T13:51:01+00:00"
+   "newest": "2026-12-21T13:54:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-19T13:21:13+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T22:30:53+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-21T22:16:10+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T13:52:00+00:00"
+   "newest": "2026-12-21T14:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:27:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 35,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 36
  },
  "items": [
   {
@@ -6833,7 +6831,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMWRyeVEzdnRZcTMyOTk3NFBpNDQzZGFqMFhjdlFpRWdxWGU4bTZBM1VfaUIyT1ZrejB1bDlYWEgzV3otbUI0U1ctZnIweHlnTFh0UktuN3VBMXkwUGhJRTd3enhXeG1YMXB3VFI5djZhTWJEanplVVQ2U2Z2eXYxSDhLZGhaWlhNdUZJbzlEVFRMLVJObnpaRmpnd0pFaG1ZR0RFeHRITE1VakdmVGxRWQ?oc=5",
    "published_utc": "2026-12-18T05:55:00+00:00",
@@ -16187,16 +16185,17 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "手机网易网",
-   "title_en": "央行重磅！今日操作5000亿元+4000亿元，分析称资金面有望平稳跨年｜宅男财经",
+   "title_en": "Central bank hits hard! Today’s operation is 500 billion yuan + 400 billion yuan. Analysis says that the capital is expected to be stable for the New Year | Otaku Finance",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5cHB6S3ItMGZoNXI5eVFwbUhBQjZUOGd5ZkJkN0RyTzJRbFpqYWdCbFJGcmc2cWZZblFQOS1vY2lITVdUOHlXV2drUkVfSmlkZ2Q5eVJJY0lnYlBOQWp5UGRB?oc=5",
    "published_utc": "2026-12-15T05:49:30+00:00",
    "title_original": "央行重磅！今日操作5000亿元+4000亿元，分析称资金面有望平稳跨年｜宅男财经",
    "region": "china",
    "topics": [
-    "monetary"
+    "monetary",
+    "fx"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "4de281618b6a6593"
