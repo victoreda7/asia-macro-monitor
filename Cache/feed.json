@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T12:53:21.263696+00:00",
- "collected_at_utc": "2026-12-21T12:53:21.263696+00:00",
+ "generated_at_utc": "2026-12-21T13:03:01.971812+00:00",
+ "collected_at_utc": "2026-12-21T13:03:01.971812+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 722
  },
- "elapsed_s": 41.4,
+ "elapsed_s": 43.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 216,
+   "count": 217,
    "error": "",
    "newest": "2026-12-21T12:31:02+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T12:52:03+00:00"
+   "newest": "2026-12-21T12:54:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T11:18:57+00:00"
+   "newest": "2026-12-21T12:54:49+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T12:52:25+00:00"
+   "newest": "2026-12-21T13:02:21+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:56:08+00:00"
+   "newest": "2026-12-21T10:58:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T11:56:00+00:00"
+   "newest": "2026-12-21T12:41:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 29
+  "ked_global": 30
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The Bank of Japan faces a political test to raise interest rates in 2027 and may remain on hold after the summer | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rWENEaTJqcEtweHRSdnYzelZ1c0VPRHRVQWoxTFBGRl8tQUdydW9Jc01HMHZkU1VVeHNTY1J5WjZPU1pOVml4ODBacGp4TXBKS1VKYzNiOGdyZ3YwUEFr?oc=5",
+   "published_utc": "2026-12-21T12:41:00+00:00",
+   "title_original": "日本央行2027年升息面臨政治考驗夏季後可能按兵不動| 國際",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6cfb10107dd07e0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -655,6 +672,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2ce693850dd80f0c"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "CBC뉴스",
+   "title_en": "[Base interest rate freeze] “Taking a breather after consecutive increases”… Bank of Korea freezes base interest rate at 3.00% per annum",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WNzRYVHRoWHNaeXdXYW1YV2VqZ3Fjdzc5T2VVNnJwQzIxVHpEZV83VTBkeWx0R1NuMjgtYnR6Z2czVUxERlVpTzFOOUk5QklyNG5NVDJQd1VDRWhwZDBZbzBsVQ?oc=5",
+   "published_utc": "2026-12-21T09:19:29+00:00",
+   "title_original": "[기준금리 동결] \"연속 인상 뒤 숨고르기\"…한은, 기준금리 연 3.00% 동결",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7df3129e14113542"
   },
   {
    "source_id": "tradingview_live",
@@ -3665,6 +3699,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7c970b8a26e2d723"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
+   "published_utc": "2026-12-19T02:21:33+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c500cfe10b7ebb5a"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -13057,16 +13108,17 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "手机新浪网",
-   "title_en": "央行 535 亿元隔夜逆回购落地，利率 1.25%，需求全额满足|中国人民银行",
+   "title_en": "The central bank's 53.5 billion yuan overnight reverse repurchase was launched, with an interest rate of 1.25% and the demand was fully met | People's Bank of China",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0QzZMLUc4akJURXh2RHh0MG5uVXdIVW91ZmdaUExvNTJVWTNnVUhqZ3JKR0N6UXVHQkFPbk1yTHJXNTl1X0dCakc0MHB6TVFRT3dWSTBGUjZLTG9DT2ZxWVZUQQ?oc=5",
    "published_utc": "2026-12-16T06:20:00+00:00",
    "title_original": "央行 535 亿元隔夜逆回购落地，利率 1.25%，需求全额满足|中国人民银行",
    "region": "china",
    "topics": [
-    "monetary"
+    "monetary",
+    "fx"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "8ce2bbb37c227e88"
@@ -16809,23 +16861,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -16839,6 +16874,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51966,58 +52018,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cc1fdd9a10420fb2"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "167 items with price hikes in December There will be a rush to raise prices next year before the consumption tax cut",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83487",
-   "published_utc": "2026-11-30T02:43:00+00:00",
-   "title_original": "12月の値上げ167品目 来年は消費税減税前に値上げラッシュも",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c66903ea5dc93799"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Profits of industrial enterprises above designated size maintain rapid growth",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDdhWWNjM1BXc0sxTWJMZXFXMlRxX092cGxTcG11Y19hRlIzUUdycVN3MnVQX1lyVE9PSDBjY1NMNmI1R1dKVG0ya0pjMk1OZ0FjTnhLWjhzTV9VazMzMmI4YUxYQWNOamRMcTljc181Zkl3VHdWM01MZDhka2VGczNQcnByT3Bxa3c?oc=5",
-   "published_utc": "2026-11-30T02:39:31+00:00",
-   "title_original": "规模以上工业企业利润保持较快增长",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3aa24eedf569de6f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "ER 이코노믹리뷰",
-   "title_en": "Bank deposit interest rates ‘falter’ due to the Bank of Korea’s base interest rate hike… There is also upward pressure on loan interest rates.",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZUJWUXJwTlJmSF9vd2s0Y195MF9zRnFrRFNSUmxfT01IZ1I0T3ZELWdheDE3VUMwSXFNTl9qOXNSSU1YYjFlUzY3MXNaWkgxQldHY1J4MkUwZzZHcUVPUlhPdnN3RHZoR0t6Ug?oc=5",
-   "published_utc": "2026-11-30T02:38:07+00:00",
-   "title_original": "한은 기준금리 인상에 은행 예금금리 '꿈틀'…대출금리도 상승 압력",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "72a7d60fdb7da1b8"
   },
   {
    "source_id": "manual_ia",

@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T12:53:21.263696+00:00
+Última coleta: 2026-12-21T13:03:01.971812+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] The Bank of Japan faces a political test to raise interest rates in 2027 and may remain on hold after the summ
   - [japan] Yomiuri: Japan Eyes 1.9 Trillion Yen Budget Boost for Homegrown Chips and AI
   - [korea] Coinbase, Kakao Pay partner on Korean won stablecoin business
   - [china] Shenzhen Kinwong Electronic Plans To Raise Up To 4.5 Billion Yuan Via Bond Issue
@@ -35,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
   - [korea] S.Korean battery supply chain faces wave of bankruptcies as boom-era debt comes due
+  - [korea] [Base interest rate freeze] “Taking a breather after consecutive increases”… Bank of Korea freezes base intere
   - [korea] Falling Chip Prices Could Weigh on South Korean Exports — Market Talk
   - [japan] JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVIN
   - [china] China GDP set to grow 4.5 to 4.6% in 2027, top state think tank says
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says
   - [japan] Dollar's Bias Against Yen Remains Upward, Technical Analysis Suggests — Market Talk
   - [korea] South Korean shares surge over 2% as chipmakers rally on strong export data
-  - [korea] [Contribution] Balanced regional development and the role of the Bank of Korea
-  - [china] Bank Indonesia, Hong Kong Monetary Authority launch framework to promote use of rupiah and offshore yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T12:53:21+00:00",
+      "published_utc": "2026-12-21T13:03:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
