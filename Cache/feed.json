@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T12:23:18.922902+00:00",
- "collected_at_utc": "2026-12-21T12:23:18.922902+00:00",
+ "generated_at_utc": "2026-12-21T12:32:57.728792+00:00",
+ "collected_at_utc": "2026-12-21T12:32:57.728792+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1091,
+  "japan": 1092,
   "china": 873,
   "taiwan": 312,
-  "korea": 724
+  "korea": 723
  },
- "elapsed_s": 60.8,
+ "elapsed_s": 40.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T12:20:56+00:00"
+   "newest": "2026-12-21T12:30:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T12:00:00+00:00"
+   "newest": "2026-12-21T12:25:04+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T20:46:33+09:00"
+   "newest": "2026-12-21T21:23:09+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:04:56+00:00"
+   "newest": "2026-12-21T10:03:31+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T08:30:05+00:00"
+   "newest": "2026-12-21T12:30:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T12:22:11+00:00"
+   "newest": "2026-12-21T12:31:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:56:08+00:00"
+   "newest": "2026-12-21T10:58:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,28 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 26
+  "ked_global": 27
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Japan Eyes 1.9 Trillion Yen Budget Boost for Homegrown Chips and AI",
+   "url": "https://www.tradingview.com/news/DJN_DN20261221002163:0-yomiuri-japan-eyes-1-9-trillion-yen-budget-boost-for-homegrown-chips-and-ai/",
+   "published_utc": "2026-12-21T12:22:00+00:00",
+   "title_original": "Yomiuri: Japan Eyes 1.9 Trillion Yen Budget Boost for Homegrown Chips and AI",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1d01063d440770b3"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Cointelegraph",
@@ -1711,23 +1730,6 @@
    "live_wire": true,
    "manual": false,
    "id": "34db32945d7f5419"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea presidential office sees no link between central bank relocation and creditworthiness",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46R0BV:0-south-korea-presidential-office-sees-no-link-between-central-bank-relocation-and-creditworthiness/",
-   "published_utc": "2026-12-21T02:59:52+00:00",
-   "title_original": "South Korea presidential office sees no link between central bank relocation and creditworthiness",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "919ceedd4043e569"
   },
   {
    "source_id": "nikkei_asia",
@@ -16772,23 +16774,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -16802,6 +16787,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -21071,6 +21073,23 @@
    "id": "14f14a33c3c11870"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
+   "published_utc": "2026-12-12T08:00:00+00:00",
+   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20a0b7a5df4825f4"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal Democratic Party? Path to the 2% price target ① | Politics, Economy, Investment | Toyo Keizai Online",
@@ -21087,23 +21106,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0e24b29d6fbc8080"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
-   "published_utc": "2026-12-12T06:19:29+00:00",
-   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20a0b7a5df4825f4"
   },
   {
    "source_id": "gn_cn_xinhua",
