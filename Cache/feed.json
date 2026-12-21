@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-21T22:02:49.230045+00:00",
- "collected_at_utc": "2026-12-21T22:02:49.230045+00:00",
+ "generated_at_utc": "2026-12-21T22:12:49.341468+00:00",
+ "collected_at_utc": "2026-12-21T22:12:49.341468+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1085,
+  "japan": 1084,
   "china": 882,
-  "taiwan": 310,
+  "taiwan": 311,
   "korea": 723
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 220,
    "error": "",
-   "newest": "2026-12-21T21:40:20+00:00"
+   "newest": "2026-12-21T22:02:24+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-21T21:57:01+00:00"
+   "newest": "2026-12-21T22:04:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T21:44:32+00:00"
+   "newest": "2026-12-21T22:00:28+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T16:51:59+00:00"
+   "newest": "2026-12-21T22:06:19+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T21:37:21+00:00"
+   "newest": "2026-12-21T22:07:13+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T22:02:20+00:00"
+   "newest": "2026-12-21T22:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T06:46:00+09:00"
+   "newest": "2026-12-22T07:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:19:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 85
+  "ked_global": 86
  },
  "items": [
   {
@@ -369,7 +369,7 @@
    "source_name": "Financial Times",
    "title_en": "US lawmakers vote for sweeping controls on AI chip exports to China",
    "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae",
-   "published_utc": "2026-12-21T21:40:20+00:00",
+   "published_utc": "2026-12-21T22:02:24+00:00",
    "title_original": "US lawmakers vote for sweeping controls on AI chip exports to China",
    "region": "china",
    "topics": [
@@ -9301,6 +9301,23 @@
   {
    "source_id": "gn_tw_taipeitimes",
    "source_name": "Taipei Times",
+   "title_en": "TSMC acquires land, starts off-site prep for Texas fab",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dG9BZWFra2E5Wk5CMHVUOHFGbmVJUU5rRnhodWV6bU5zRjFPYXBhQ040My1FNXhFMWZfWDUxM3dfbjVJZ3ZucEJDTGowXzNsLWFaMTBHVFBZLWhIVzBzYmdnTW8zTWdHcnltM21pc2RKUkFkOVE?oc=5",
+   "published_utc": "2026-12-17T16:00:00+00:00",
+   "title_original": "TSMC acquires land, starts off-site prep for Texas fab",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1a9d19dac9427777"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "source_name": "Taipei Times",
    "title_en": "US Senate bans import of Chinese cars for 15 years",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MSkIzRHYtWW9pR2w3cnpub2hOSFRsZmRtZmpwcS13dUEzY3huNVBYSU02eWhkRG1vaHFmbW51NEtpaHFzLUc5Nk9palRZejViMXhZWWZBR0VIQ0xaeHNTWmVoLXpISldrUFRDVWVoLXprYXg3aEs1eA?oc=5",
    "published_utc": "2026-12-17T16:00:00+00:00",
@@ -16017,23 +16034,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16227,6 +16227,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52000,23 +52017,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8ed7c2bb5cdedf45"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "BOJ’s Ueda signals possible rate hike at December meeting By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1F3cmVVbDU4elZ5M3otWnpFb3M4Q0pmS1F3cXE2SFpOSlB1dWxzUjVQOGYxNFdhczFWVWVOcGlwbmxOb21KN0tDTFpyMXlCVUY1UGdXaURiUG9ZTG9UYXdVN0N6dHhxMGN6RS12OUdwNUpJelpIVEVoSUpGV0pYcHgzM0M2X1RyU3RRTElGX2R5UmFGMlBvV2tiLXk1UHo3NER0UUt0ekpyby1Bb1hXeHJHS01aX0pG?oc=5",
-   "published_utc": "2026-11-30T05:04:04+00:00",
-   "title_original": "BOJ’s Ueda signals possible rate hike at December meeting By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0b040f8fff12fc91"
   },
   {
    "source_id": "manual_ia",
