@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T21:32:53.052658+00:00",
- "collected_at_utc": "2026-12-21T21:32:53.052658+00:00",
+ "generated_at_utc": "2026-12-21T21:42:50.315876+00:00",
+ "collected_at_utc": "2026-12-21T21:42:50.315876+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 310,
   "korea": 723
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-21T21:30:23+00:00"
+   "newest": "2026-12-21T21:42:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T06:27:19+09:00"
+   "newest": "2026-12-22T06:39:04+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T18:51:56+00:00"
+   "newest": "2026-12-21T17:05:37+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T20:48:24+00:00"
+   "newest": "2026-12-21T21:37:21+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T21:32:03+00:00"
+   "newest": "2026-12-21T21:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T06:15:00+09:00"
+   "newest": "2026-12-22T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:19:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 82
+  "ked_global": 83
  },
  "items": [
   {
@@ -15981,23 +15981,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16191,6 +16174,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -17330,7 +17330,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Changes in sales prices of commercial housing in 70 large and medium-sized cities in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NNkhXeHF1dFVKS1dCR1dGdnBXdHotQVpLdmZVYm5sWFpjUURZbWppV21oNXdFc09EQWJZT0NOOEFTVzMxQ2dsa0c4QzE4X215NFRvaTFPYlRYWjRObE9TVUU1Z1MtZ2FSQk5jRDBkZHR1MW8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OTXpsYmdBbVFWcDAyT0xpQlFkYTJDLTBuLUNvUU9RcUE3MDRvOUxSWTJUbTE0aU1kazZSZFZOV2tlb0ZDVHpBdGlNeTloWGtsdVNMb1Z2MWZLX1dPa3AzR0t5anYzWEpQNzdka3lmaw?oc=5",
    "published_utc": "2026-12-15T01:30:00+00:00",
    "title_original": "2026年11月份70个大中城市商品住宅销售价格变动情况",
    "region": "china",
@@ -17341,7 +17341,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "16fd6cc639b2c551"
+   "id": "db672f49ff95dc9d"
   },
   {
    "source_id": "gn_cn_pboc",
