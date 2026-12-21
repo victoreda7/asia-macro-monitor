@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T10:12:59.848541+00:00",
- "collected_at_utc": "2026-12-21T10:12:59.848541+00:00",
+ "generated_at_utc": "2026-12-21T10:22:58.695195+00:00",
+ "collected_at_utc": "2026-12-21T10:22:58.695195+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1094,
-  "china": 870,
+  "japan": 1092,
+  "china": 871,
   "taiwan": 314,
-  "korea": 722
+  "korea": 723
  },
- "elapsed_s": 40.3,
+ "elapsed_s": 42.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T10:11:36+00:00"
+   "newest": "2026-12-21T10:19:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-21T11:00:00+09:00"
+   "newest": "2026-12-21T17:40:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T18:53:57+09:00"
+   "newest": "2026-12-21T19:16:06+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T19:07:28+09:00"
+   "newest": "2026-12-21T19:20:28+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T01:30:00+00:00"
+   "newest": "2026-12-21T02:29:22+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T08:14:54+00:00"
+   "newest": "2026-12-21T10:10:34+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T10:12:15+00:00"
+   "newest": "2026-12-21T10:22:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:57:44+00:00"
+   "newest": "2026-12-21T10:08:56+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T08:39:44+00:00"
+   "newest": "2026-12-21T08:43:50+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:27:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 13
+  "ked_global": 14
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "What lower chip prices could mean for South Korea's economy",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W0JC:0-what-lower-chip-prices-could-mean-for-south-korea-s-economy/",
+   "published_utc": "2026-12-21T10:22:15+00:00",
+   "title_original": "What lower chip prices could mean for South Korea's economy",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7ee72bcbf3494d14"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95317",
+   "published_utc": "2026-12-21T10:16:06+00:00",
+   "title_original": "高市首相 来年度予算案 今週閣議決定の方針明らかに",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "448af460b60fd1c0"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -1628,6 +1662,23 @@
    "live_wire": true,
    "manual": false,
    "id": "7ef784626d5a5b8d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "LPR has remained unchanged for the 19th consecutive month. Is there more room for RRR cuts in 2027 than room for interest rate cuts? #LPR #central bank #requirement reduction #interest rate cut #economy",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2dtdlN5RW5CeGlxOC1URzhIenBTVkZVMk5rTHJuQmxjYnJqOEs5eXZwXzRNa25DcDh2elJWSUxVZWdOUV95djBLcXc3VWJqQXdjRE9YYS1vakJKRExGNHF5ekdJTHdZODNpYWd3OEJ3NUJnM3pZb09fMHRYWWpMNkEwYUktWlFfOHlFaQ?oc=5",
+   "published_utc": "2026-12-21T02:29:22+00:00",
+   "title_original": "LPR连续第19个月维持不变， 2027年降准空间大于降息空间？ #LPR #央行 #降准 #降息 #经济",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd386f1bf4b731ef"
   },
   {
    "source_id": "tradingview_live",
@@ -20934,6 +20985,23 @@
    "id": "14f14a33c3c11870"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
+   "published_utc": "2026-12-12T08:00:00+00:00",
+   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20a0b7a5df4825f4"
+  },
+  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal Democratic Party? Path to the 2% price target ① | Politics, Economy, Investment | Toyo Keizai Online",
@@ -20950,23 +21018,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0e24b29d6fbc8080"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
-   "published_utc": "2026-12-12T06:19:29+00:00",
-   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20a0b7a5df4825f4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51965,60 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b498a6aabc99a248"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor does not say when to raise interest rates; financial environment ``remains accommodative'' (Mainichi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTU14ZG5BWEFhNGRBOVBLWEN5bENmal9wcFJqZXBiakdncXJtRFFlc1hvaUF5LUx2d0thank1cEllOWNnZUJQVVFIdnNjdGVIX3N1WjdWUmtZWU9idVBJSlFDQk9PODNrLUM3U1FCaXdRazNQR0VQN3pYQjhXUFU?oc=5",
-   "published_utc": "2026-11-30T01:58:40+00:00",
-   "title_original": "日銀総裁、利上げ時期明言せず 金融環境は「引き続き緩和的」（毎日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "71cbe1d922425aa4"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
-   "published_utc": "2026-11-30T01:58:29+00:00",
-   "title_original": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a985fb8112c4ef13"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor says price rise will be included in December interest rate hike: ``We must remain vigilant'' (Kyodo News)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4X21fT1d4bjRqR3RBVGVMaTVraDY5MlpGQzRvWmRtdzVBUFdfeWJKdkFydVhhZUVmN010ckotVlByNWhBbFd1NG94dFFFMFN3VmRuMlFWaTRZUjZNUllVR1kwMWtIRG5CVDh0NVFpMVdlakgtMEp6QU9lbFhqTHc?oc=5",
-   "published_utc": "2026-11-30T01:57:01+00:00",
-   "title_original": "日銀総裁、12月の利上げに含み 物価上昇「警戒怠れない」（共同通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7519e5eb7edb0b88"
   },
   {
    "source_id": "manual_ia",

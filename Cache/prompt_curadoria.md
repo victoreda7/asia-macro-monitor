@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T10:12:59.848541+00:00
+Última coleta: 2026-12-21T10:22:58.695195+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1094
-  🇨🇳 China          870
+  🇯🇵 Japão          1092
+  🇨🇳 China          871
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  722
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [korea] What lower chip prices could mean for South Korea's economy
+  - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
   - [japan] Bank of Japan will raise interest rates, carefully monitoring the impact of interest rates on the real economy
   - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
   - [japan] Analysis-Bank of Japan’s rate-hike push faces political test in 2027
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Hyundai Motor Company Jumps 14% on CES Hopes, Prompting Profit-Taking; SK hynix Back in the Shopping Cart [Wha
   - [china] China to resume sulphuric acid exports from 2027, consultancy SMM says
   - [japan] Japan chip-gear stocks slump on worries over US export restrictions
-  - [korea] Presidential office rebukes BOK over relocation opposition, questions independence concerns
-  - [japan] Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback By Investing.com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T10:13:00+00:00",
+      "published_utc": "2026-12-21T10:22:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
