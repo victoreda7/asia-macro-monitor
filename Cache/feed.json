@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T11:02:58.830849+00:00",
- "collected_at_utc": "2026-12-21T11:02:58.830849+00:00",
+ "generated_at_utc": "2026-12-21T11:12:59.794698+00:00",
+ "collected_at_utc": "2026-12-21T11:12:59.794698+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1092,
-  "china": 870,
-  "taiwan": 314,
+  "china": 871,
+  "taiwan": 313,
   "korea": 724
  },
- "elapsed_s": 40.7,
+ "elapsed_s": 40.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-21T10:59:27+00:00"
+   "newest": "2026-12-21T11:04:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T10:36:52+00:00"
+   "newest": "2026-12-21T11:03:42+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T19:46:56+09:00"
+   "newest": "2026-12-21T20:05:03+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:25:46+00:00"
+   "newest": "2026-12-21T10:36:42+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T11:01:33+00:00"
+   "newest": "2026-12-21T11:12:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 18
+  "ked_global": 19
  },
  "items": [
   {
@@ -499,6 +499,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f344f952fe09e1d0"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
+   "published_utc": "2026-12-21T09:47:49+00:00",
+   "title_original": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "683935d77160fa13"
   },
   {
    "source_id": "gn_kr_ked",
@@ -16738,23 +16755,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -16768,6 +16768,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -21037,23 +21054,6 @@
    "id": "14f14a33c3c11870"
   },
   {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
-   "published_utc": "2026-12-12T08:00:00+00:00",
-   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "20a0b7a5df4825f4"
-  },
-  {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
    "title_en": "The 10-minute meeting that decided the fate of the Bank of Japan: Why did Governor Shirakawa go to the Liberal Democratic Party? Path to the 2% price target ① | Politics, Economy, Investment | Toyo Keizai Online",
@@ -21070,6 +21070,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0e24b29d6fbc8080"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHBmaU04QTM3eGhfRFlqU1Z0ckdyVGxMSF9heUUtdnppV3Jsck1GZVVKeF80YVJ2aWxkTFVhYWJCS3V5NG5tYUk1NFhpUzFRMmtFcFdSYmF3S0RQbnJEb0tiUDdXQzE3d1I3dnZHRjNOb0ctZmljUXh4RFhMUHNGLXBreDR1RVVEdE8xcl9jNA?oc=5",
+   "published_utc": "2026-12-12T06:19:29+00:00",
+   "title_original": "Samsung, TSMC, Tesla compete for engineers in Texas",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "20a0b7a5df4825f4"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51998,24 +52015,6 @@
    "live_wire": false,
    "manual": false,
    "id": "891ba8a38f6e4766"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQajJQbjJDTE1GSTFHM2VTZUlyazNxRWljc2pJLWRBampGY1ZVaG4xR1hscmlST2lrcUJrU2dHN1piUDdzdTNXLWdGZE9mcVh3NFd5ZkV1S2FQUkE2Y3RzTHl1NkRTd0YxaDhIWTQwMDRSUGVWZkdGNFlZeE9yVWdoTkhyRzJMNmVT?oc=5",
-   "published_utc": "2026-11-30T02:10:15+00:00",
-   "title_original": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f0f3704415348fb8"
   },
   {
    "source_id": "manual_ia",

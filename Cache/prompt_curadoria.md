@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T11:02:58.830849+00:00
+Última coleta: 2026-12-21T11:12:59.794698+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
-  🇨🇳 China          870
-  🇹🇼 Taiwan         314
+  🇨🇳 China          871
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [japan] Kitahiroshima City, Hokkaido, home of Nippon Ham, undergoes financial reform and freezes some related expendit
   - [japan] Bank of Japan will raise interest rates, carefully monitoring the impact of interest rates on the real economy
   - [japan] Modest Short Yen Positions Could Limit Recovery — Market Talk
+  - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
   - [korea] Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers
   - [japan] Japan PM urges firms to maintain strong wage growth, outpace inflation
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Next fiscal year budget proposal adjusted to total over 150 trillion yen Budget request exceeds 143 trillion y
   - [china] Asia markets rise on Wall Street momentum; China keeps LPRs unchanged
   - [japan] Interview: Will the Bank of Japan raise interest rates to 2% in the first half of next year, then wait and see
-  - [china] Global Steel Demand Likely Supported Despite Weaker Chinese Consumption — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T11:02:59+00:00",
+      "published_utc": "2026-12-21T11:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
