@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T19:02:53.020331+00:00",
- "collected_at_utc": "2026-12-21T19:02:53.020331+00:00",
+ "generated_at_utc": "2026-12-21T19:12:51.275727+00:00",
+ "collected_at_utc": "2026-12-21T19:12:51.275727+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
-  "china": 880,
-  "taiwan": 310,
+  "japan": 1088,
+  "china": 882,
+  "taiwan": 309,
   "korea": 721
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T19:00:54+00:00"
+   "newest": "2026-12-21T19:10:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T18:30:23+00:00"
+   "newest": "2026-12-21T19:00:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T18:44:35+00:00"
+   "newest": "2026-12-21T19:06:10+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T19:02:17+00:00"
+   "newest": "2026-12-21T19:11:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:27:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 67
+  "ked_global": 68
  },
  "items": [
+  {
+   "source_id": "scmp_business",
+   "source_name": "SCMP Business",
+   "title_en": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
+   "published_utc": "2026-12-21T19:06:10+00:00",
+   "title_original": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4ab595192ee9adf6"
+  },
   {
    "source_id": "ft",
    "source_name": "Financial Times",
@@ -1329,6 +1346,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d7877d817faf7899"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China’s rare earth exports to Japan plunge as US, EU shipments jump",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDE5LUxrQzR5dzJHTERDR193d0lQZ3llVWF6VWhJZXVnNWdoZGxNQklxSlFWREE0QnpDb0llcTVaaTRuRjlqV09sU0dwV2FYeG4yZUlkOUN5SDZFc0MtM3VHcWNZdjAyZkJsaV9TZlJvZXF0c0NxbEVLMnU0cUUyX1YyVnl3bmFfS05JWGlUUlo2UEYwaXpYS3JoWnZ0ckN4ZFVVaVNuMEkzU2kyMm81Z0hZd1RMUdIBtgFBVV95cUxNZENrdkFvZUdldk1UZVlJOGd4Rlh3QV9iTHo5eVpYRGdRbjRkbUl3eTMxN2ZxQzZCSkpEYnZFZW9jZTc4X2NOZGZ0dTZaLWdzN1ptbDJvU1dfb3hEemI0cmpKVTdiYlN6ZmZNUVR1d2E0bTBBTVdpNVpDT2VlRlpuQTh2WGFoT3pXTlZhdGxBNDdKWFd3OV9WcHcwZWNIZUo2YlJuQkJacHBpb05rVkVlTlh0a0JYQQ?oc=5",
+   "published_utc": "2026-12-21T06:30:20+00:00",
+   "title_original": "China’s rare earth exports to Japan plunge as US, EU shipments jump",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ccb38a1479bf4c38"
   },
   {
    "source_id": "gn_kr_mk",
@@ -15878,23 +15912,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16088,6 +16105,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51981,41 +52015,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6ed36cc31571b04e"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Chief Cabinet Secretary Kihara: “Defense spending will be considered during the budget formulation process, including consumption tax reduction”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83591",
-   "published_utc": "2026-11-30T04:48:07+00:00",
-   "title_original": "木原官房長官“防衛費は消費税減税含め予算編成過程で検討”",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6e52595c8e07267a"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
-   "url": "https://focustaiwan.tw/business/202611300006",
-   "published_utc": "2026-11-30T04:44:46+00:00",
-   "title_original": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f012be437976812"
   },
   {
    "source_id": "manual_ia",
