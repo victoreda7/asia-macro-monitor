@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T08:32:57.097195+00:00
+Última coleta: 2026-12-21T08:41:22.908918+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1091
-  🇨🇳 China          877
+  🇨🇳 China          875
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  717
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [korea] Kakao Pay and Coinbase to explore Korean won stablecoin
+  - [japan] Prime Minister Takaichi says next year's spring labor union will “increase the base to keep up with price incr
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
   - [taiwan] Central bank warns of growing risks facing Taiwan's AI sector
   - [japan] Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks
@@ -26,6 +28,7 @@ Total: 3000 manchetes
   - [japan] BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says
   - [japan] Dollar's Bias Against Yen Remains Upward, Technical Analysis Suggests — Market Talk
   - [korea] South Korean shares surge over 2% as chipmakers rally on strong export data
+  - [korea] [Contribution] Balanced regional development and the role of the Bank of Korea
   - [china] Bank Indonesia, Hong Kong Monetary Authority launch framework to promote use of rupiah and offshore yuan
   - [korea] '200 Trillion Won' National Growth Fund Takes Root ... Expands South Korea's Growth Potential Through AI, Semi
   - [japan] Next fiscal year budget proposal adjusted to total over 150 trillion yen Budget request exceeds 143 trillion y
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Asian currencies mixed as dollar retreats; Korean won remains under pressure
   - [japan] Balance of the Fiscal Loan Fund (End of November 2026)
   - [korea] Kakao Pay, Coinbase To Collaborate On KRW Stablecoin Business To Enhance Tech And Global Reach
-  - [japan] Japan eyes combined budgets of over 150 trillion yen, TBS says
-  - [china] U.S., China Likely to Extend Trade Truce Ahead of January Deadline — Market Talk
-  - [japan] [Original] Next year's budget proposal and this year's supplementary budget proposal will be adjusted to a com
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T08:32:57+00:00",
+      "published_utc": "2026-12-21T08:41:23+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
