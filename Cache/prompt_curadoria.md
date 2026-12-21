@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T04:52:45.054185+00:00
+Última coleta: 2026-12-21T05:02:44.790328+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1097
@@ -17,6 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Balance of the Fiscal Loan Fund (End of November 2026)
+  - [korea] Kakao Pay, Coinbase To Collaborate On KRW Stablecoin Business To Enhance Tech And Global Reach
+  - [japan] Japan eyes combined budgets of over 150 trillion yen, TBS says
+  - [china] U.S., China Likely to Extend Trade Truce Ahead of January Deadline — Market Talk
+  - [japan] [Original] Next year's budget proposal and this year's supplementary budget proposal will be adjusted to a com
   - [japan] Japan's Marubeni to launch real estate fund in India
   - [china] The central bank reveals five major risks in the development of AI. China’s expansion into non-U.S. markets ma
   - [china] The central bank reveals risks in the development of AI. China’s expansion into non-U.S. markets may crowd out
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Nikkei average rose last week; focus on US Fed-oriented price index (TV Asahi (ANN))
   - [china] China to move towards more aggressive fiscal policy in 2027 - maintain necessary spending and improve efficien
   - [taiwan] Key facts: TSMC plans $22.6B Texas site; gets over $261M in grants; November revenue up about 63.5%
-  - [japan] Interest Rate (December 18 2026)
-  - [china] Long Yuan Construction Says To Halt Trade On Dec 21, Pending Statement
-  - [korea] Exports up 83.5% in first 20 days of Dec. on strong chip demand
-  - [korea] KEPCO to keep electricity rates frozen for Q1 despite rising costs
-  - [japan] JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T04:52:45+00:00",
+      "published_utc": "2026-12-21T05:02:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
