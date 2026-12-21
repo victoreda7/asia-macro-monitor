@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T00:12:45.589804+00:00",
- "collected_at_utc": "2026-12-21T00:12:45.589804+00:00",
+ "generated_at_utc": "2026-12-21T00:22:44.350850+00:00",
+ "collected_at_utc": "2026-12-21T00:22:44.350850+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1093,
-  "china": 868,
+  "china": 866,
   "taiwan": 314,
-  "korea": 725
+  "korea": 727
  },
- "elapsed_s": 27.8,
+ "elapsed_s": 27.5,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-20T23:46:04+00:00"
+   "newest": "2026-12-21T00:02:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-20T08:01:37+00:00"
+   "newest": "2026-12-21T00:17:40+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T14:21:13+00:00"
+   "newest": "2026-12-20T05:48:51+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T00:10:00+00:00"
+   "newest": "2026-12-21T00:19:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,58 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Exports up 83.5% in first 20 days of Dec.",
+   "url": "https://www.koreaherald.com/article/10975513",
+   "published_utc": "2026-12-21T00:17:40+00:00",
+   "title_original": "Exports up 83.5% in first 20 days of Dec.",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "21a391079dbba7d4"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "KEPCO to keep electricity rates frozen for Q1 despite rising costs",
+   "url": "https://www.koreaherald.com/article/10975507",
+   "published_utc": "2026-12-21T00:14:59+00:00",
+   "title_original": "KEPCO to keep electricity rates frozen for Q1 despite rising costs",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "79149b6423e51d56"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261220000621:0-jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-market-talk/",
+   "published_utc": "2026-12-21T00:13:00+00:00",
+   "title_original": "JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "df9185812b5811be"
+  },
   {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
@@ -7906,8 +7958,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -7921,7 +7973,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -51968,57 +52020,6 @@
    "live_wire": false,
    "manual": false,
    "id": "137aace9cec9533f"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Opinion | Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0xuSG1lUVVldFJwWnhNVHltdlFHa3hMM0k0cTJfMnJfRU1sS3VMdEZJLWEtVWp0QU9lcTl3SnRZcm1yZ0ozT1YwMTFyQS1Hdy0xNkUySVJITUZZbjE3U3g2LUtfVHJNUEgxR21naHBrYmdWbk83Vk94OWNhcm5YZnRHN2taYmVfWXA3YzVqSVdYVWEwd0kyRDd0c2pROEU5Wms3UzZHZ2FhT1pPdy1fOC1iZ1ZPTTNXMWR2dDJkV1RSRjh1U3QtVm9B0gHKAUFVX3lxTE5wS081RTh6dFRES3A0UlNBTjFyeG5CTWR0Wm5rRnRscmd3c3dBeHp5Ti1UenR5S3NUN001MkxlTk1hTC1IWXdhRjk1eVZGTjRLd19hOFpJNGtZcHlWRi1hbXRhQzZuSXhkTnJwdklKWVNRRmE5d1dMWHdtOEZoSkNzeG1EeGZOQzh4aE1uemJteWtEc3FJeDNZQUhqUkdhRFA0MU5nNTJEWVNNaFJQeS1SNU1US1lndzViX09EV1k4bG5OSUdzakR4UkE?oc=5",
-   "published_utc": "2026-11-28T21:30:07+00:00",
-   "title_original": "Opinion | Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "784cbc10a5e72078"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Although he received a great response by revealing the ``47 million unemployed'' who had disappeared from China's statistics, he suddenly passed away at the young age of 55... The legacy of Dr. Zenwen Gao, an ``economist of conscience'' | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/963554?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-28T21:30:00+00:00",
-   "title_original": "中国の統計から消えた｢4700万人の失業者｣を暴き大反響も､55歳の若さで急逝…｢良心の経済学者｣高善文博士が遺したもの | ライフ | 東洋経済オンライン",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d86d823f836f22fc"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "How did a small village with a population of only 110 become a \"coveted luxury residential area\"? \"Unexpected roots\" discovered while walking around Oyamadai, next to Denenchofu | Life | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966088?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-28T21:15:00+00:00",
-   "title_original": "人口わずか110人の小さな村が､なぜ｢羨望の高級住宅地｣に？田園調布の隣･尾山台を歩いてわかった\"意外なルーツ\" | ライフ | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9188a2bee594dba6"
   },
   {
    "source_id": "manual_ia",

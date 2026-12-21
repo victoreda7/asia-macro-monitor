@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T00:12:45.589804+00:00
+Última coleta: 2026-12-21T00:22:44.350850+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1093
-  🇨🇳 China          868
+  🇨🇳 China          866
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  725
+  🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [korea] Exports up 83.5% in first 20 days of Dec.
+  - [korea] KEPCO to keep electricity rates frozen for Q1 despite rising costs
+  - [japan] JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk
   - [korea] [Obituary] Kim Yong-bok Dies
   - [china] Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain
   - [taiwan] Weekly Recap: TSMC confirms Texas investment and announces $265 billion U.S. commitments
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea's Daegu-Gyeongbuk headquarters also opposed the head office relocation... Hang a banner and 
   - [china] China Plans More Proactive Fiscal Policy for 2027, CCTV Says
   - [korea] ‘Risk premium’ warning letter… Concerns about poor monetary policy at the Bank of Korea's relocation notice 't
-  - [korea] Sejong business community: “Economic policy cooperation must be strengthened by relocating the Bank of Korea”
-  - [japan] Three Japanese companies are included in the new US entity export control list | International
-  - [korea] Bank of Korea relocation controversy: Is it the address that needs to be moved, or is it the national trust th
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T00:12:45+00:00",
+      "published_utc": "2026-12-21T00:22:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
