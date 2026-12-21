@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T06:02:46.193220+00:00
+Última coleta: 2026-12-21T06:12:45.295394+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
-  🇨🇳 China          870
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  721
+  🇯🇵 Japão          1092
+  🇨🇳 China          872
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [china] China to resume sulphuric acid exports from 2027, consultancy SMM says
+  - [japan] Japan chip-gear stocks slump on worries over US export restrictions
+  - [korea] Presidential office rebukes BOK over relocation opposition, questions independence concerns
+  - [japan] Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback By Investing.com
+  - [china] Opinion: China Has a Prudent Blueprint for Consumption Tax Reform
   - [korea] Samsung, SK hynix eye 60% jump in chip spending amid memory crunch
   - [korea] Qualitas Semiconductor Wins 664 Million Won Order
   - [china] Chinese chip players seek Japan expansion despite risks on both sides
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Marubeni To Establish Real Estate Fund In India Of Up To 73 Billion Yen, Nikkei Reports
   - [korea] Hnk Machine Tool Wins 6.4 Billion Won Order
   - [japan] Japan Chip-Gear Stocks Fall on Concern Over US Export Controls
-  - [china] Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block
-  - [japan] BOJ Likely to Continue to Raise Rates in March 2027 — Market Talk
-  - [japan] Japan bond yields steady after BOJ hike and ahead of inflation reports
-  - [japan] (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Networ
-  - [japan] (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T06:02:46+00:00",
+      "published_utc": "2026-12-21T06:12:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
