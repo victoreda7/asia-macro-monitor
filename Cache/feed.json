@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T14:02:52.759091+00:00",
- "collected_at_utc": "2026-12-21T14:02:52.759091+00:00",
+ "generated_at_utc": "2026-12-21T14:12:55.535408+00:00",
+ "collected_at_utc": "2026-12-21T14:12:55.535408+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 721
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 35.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T13:54:57+00:00"
+   "newest": "2026-12-21T14:10:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T13:24:06+00:00"
+   "newest": "2026-12-21T13:48:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T13:21:13+00:00"
+   "newest": "2026-12-19T19:46:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T14:02:00+00:00"
+   "newest": "2026-12-21T14:12:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T13:42:43+00:00"
+   "newest": "2026-12-21T13:55:50+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 36
+  "ked_global": 37
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027",
+   "url": "https://www.tradingview.com/news/tradingview:d11b8dd037738:0-trust-stamp-targets-japan-commercial-rollout-in-fiscal-2027/",
+   "published_utc": "2026-12-21T14:00:00+00:00",
+   "title_original": "Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4f64fb5bd57bbdb8"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -1764,23 +1781,6 @@
    "live_wire": false,
    "manual": false,
    "id": "724cae57092e8440"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Chip-Related Stocks May Have Been Oversold — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261220000844:0-japan-chip-related-stocks-may-have-been-oversold-market-talk/",
-   "published_utc": "2026-12-21T03:18:00+00:00",
-   "title_original": "Japan Chip-Related Stocks May Have Been Oversold — Market Talk",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "96799a921e2e0abf"
   },
   {
    "source_id": "nikkei_asia",

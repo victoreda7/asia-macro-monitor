@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T14:02:52.759091+00:00
+Última coleta: 2026-12-21T14:12:55.535408+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1089
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [japan] PharmAla Reports First Profitable Fiscal Year, Return Of U.S. Rights To Ala-002 And Japanese Patent Grant
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks
   - [japan] Stock prices rise; buy orders spread for semiconductor and export-related stocks
   - [japan] Ministry of Health, Labor and Welfare adjusts new investment framework in next fiscal year's budget proposal t
-  - [japan] BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T14:02:53+00:00",
+      "published_utc": "2026-12-21T14:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
