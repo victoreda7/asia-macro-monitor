@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T21:52:51.239296+00:00
+Última coleta: 2026-12-21T22:02:49.230045+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1086
-  🇨🇳 China          881
+  🇯🇵 Japão          1085
+  🇨🇳 China          882
   🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [china] US Congress passes sweeping controls on chip exports to China
   - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [taiwan] Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen market price falls due to interest rate difference between Japan and the US
   - [korea] S.Korean battery supply chain faces wave of bankruptcies as boom-era debt comes due
   - [korea] [Base interest rate freeze] “Taking a breather after consecutive increases”… Bank of Korea freezes base intere
-  - [korea] Falling Chip Prices Could Weigh on South Korean Exports — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T21:52:51+00:00",
+      "published_utc": "2026-12-21T22:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
