@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T01:53:03.552097+00:00",
- "collected_at_utc": "2026-12-21T01:53:03.552097+00:00",
+ "generated_at_utc": "2026-12-21T01:56:41.336057+00:00",
+ "collected_at_utc": "2026-12-21T01:56:41.336057+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1090,
-  "china": 873,
+  "japan": 1089,
+  "china": 874,
   "taiwan": 315,
   "korea": 722
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-20T18:15:01+00:00"
+   "newest": "2026-12-21T00:40:10+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-21T01:44:56+00:00"
+   "newest": "2026-12-21T01:36:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T15:20:00+00:00"
+   "newest": "2026-12-20T06:49:56+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T01:27:27+00:00"
+   "newest": "2026-12-21T01:30:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T01:52:07+00:00"
+   "newest": "2026-12-21T01:55:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T22:54:11+00:00"
+   "newest": "2026-12-20T19:53:50+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T01:04:44+00:00"
+   "newest": "2026-12-21T01:48:04+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -377,6 +377,24 @@
    "live_wire": true,
    "manual": false,
    "id": "35a5cfd313f298f5"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation with an interest rate of 1.25%, the same as before_Company News_Finance",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSk1OOWlMYmI1X0FlMGhkZ2lOTURNa3gyVDFKSlFFQ0pLZ3JsenZJbTdhTzduWFdGQlpudTQyQzNEWVpNbnRzVzVjU1BSS2lzb05SZ2cyVklabHI2LTF0UA?oc=5",
+   "published_utc": "2026-12-21T01:30:00+00:00",
+   "title_original": "央行开展3960亿元隔夜逆回购操作利率1.25%与此前持平_公司新闻_财经",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fe554791158df617"
   },
   {
    "source_id": "gn_kr_ked",
@@ -8133,8 +8151,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -8148,7 +8166,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52005,23 +52023,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5bd1fa778a9ded9d"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Semiconductor design firm Arm's licensing revenue has increased by 50%; AI demand is \"not slowing down at all\"; in-house chip sales forecast to reach up to $2 billion | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965066?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-29T02:30:00+00:00",
-   "title_original": "半導体設計のアームはライセンス収入5割増 AI需要は｢まったく減速していない｣ 自社チップ売上見通し最大20億ドルへ | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2aeab257e789a3e3"
   },
   {
    "source_id": "manual_ia",

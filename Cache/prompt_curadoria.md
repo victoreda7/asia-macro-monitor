@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T01:53:03.552097+00:00
+Última coleta: 2026-12-21T01:56:41.336057+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
-  🇨🇳 China          873
+  🇯🇵 Japão          1089
+  🇨🇳 China          874
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  722
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] Omdia: Mainland China PC Shipments Fall 9% in 3Q26 as Market Faces a Further 14% Decline in 2027
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060
+  - [china] The central bank launched a 396 billion yuan overnight reverse repurchase operation with an interest rate of 1
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [china] On December 21, the central bank launched a 396 billion yuan overnight reverse repurchase operation.
   - [china] The central bank conducts 396 billion yuan of overnight reverse repurchase operations today
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Honors Three Innovators, Including Developer of Disability Care Vest
   - [korea] Bank of Korea relocation to regional areas raises issue of ‘central bank independence’
   - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
-  - [china] China's coal imports from Australia and Russia fall in November from recent highs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T01:53:03+00:00",
+      "published_utc": "2026-12-21T01:56:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
