@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T07:32:45.618794+00:00
+Última coleta: 2026-12-21T07:42:43.270039+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          876
+  🇯🇵 Japão          1091
+  🇨🇳 China          877
   🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks
+  - [japan] Stock prices rise; buy orders spread for semiconductor and export-related stocks
   - [japan] Ministry of Health, Labor and Welfare adjusts new investment framework in next fiscal year's budget proposal t
   - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
   - [japan] BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says
@@ -29,6 +31,7 @@ Total: 3000 manchetes
   - [japan] Interview: Will the Bank of Japan raise interest rates to 2% in the first half of next year, then wait and see
   - [china] Global Steel Demand Likely Supported Despite Weaker Chinese Consumption — Market Talk
   - [korea] Hyundai Motor Company Jumps 14% on CES Hopes, Prompting Profit-Taking; SK hynix Back in the Shopping Cart [Wha
+  - [japan] Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News
   - [china] China to resume sulphuric acid exports from 2027, consultancy SMM says
   - [japan] Japan chip-gear stocks slump on worries over US export restrictions
   - [korea] Presidential office rebukes BOK over relocation opposition, questions independence concerns
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] [Original] Next year's budget proposal and this year's supplementary budget proposal will be adjusted to a com
   - [japan] Japan's Marubeni to launch real estate fund in India
   - [china] The central bank reveals five major risks in the development of AI. China’s expansion into non-U.S. markets ma
-  - [china] The central bank reveals risks in the development of AI. China’s expansion into non-U.S. markets may crowd out
-  - [taiwan] Luxury home lines raised by tens of millions! Yongqing Housing: Transaction volume of mid- to high-priced resi
-  - [china] U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T07:32:45+00:00",
+      "published_utc": "2026-12-21T07:42:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T07:32:45.618794+00:00",
- "collected_at_utc": "2026-12-21T07:32:45.618794+00:00",
+ "generated_at_utc": "2026-12-21T07:42:43.270039+00:00",
+ "collected_at_utc": "2026-12-21T07:42:43.270039+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 876,
+  "japan": 1091,
+  "china": 877,
   "taiwan": 313,
   "korea": 719
  },
- "elapsed_s": 28.7,
+ "elapsed_s": 28.0,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T00:21:52+00:00"
+   "newest": "2026-12-19T03:25:09+00:00"
   },
   {
    "source_id": "ft",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T07:25:17+00:00"
+   "newest": "2026-12-21T07:32:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T20:33:31+00:00"
+   "newest": "2026-12-21T06:11:48+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T15:59:00+09:00"
+   "newest": "2026-12-21T16:38:21+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T22:54:11+00:00"
+   "newest": "2026-12-21T04:56:59+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Today's Oha Biz December 21st (Monday) Understanding Bank of Japan Governor Ueda's remarks",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de94839",
+   "published_utc": "2026-12-21T07:38:21+00:00",
+   "title_original": "きょうのおはBiz 12月21日(月) 日銀 植田総裁発言を読み解く",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "67f7fb3b0a870105"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Stock prices rise; buy orders spread for semiconductor and export-related stocks",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de94942",
+   "published_utc": "2026-12-21T07:36:58+00:00",
+   "title_original": "株価値上がり 半導体や輸出関連の銘柄に買い注文広がる",
+   "region": "japan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b746cb2e1c1ab449"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -551,6 +586,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0a7f85800ef71721"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GeHhPUVU1Y2k0SWt4NW14Qk1QLVk0cE0zdWFkYXEwc2EtQ1d1VGVvUWJRTlBscUk5STFzcjRseVJuYjk5eGFVMWs5NEZrOTZkR0ZsbmEzWUF2ZEtRYzdjMmtNTQ?oc=5",
+   "published_utc": "2026-12-21T06:11:48+00:00",
+   "title_original": "Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d7877d817faf7899"
   },
   {
    "source_id": "tradingview_live",
@@ -1124,23 +1176,6 @@
    "live_wire": true,
    "manual": false,
    "id": "34db32945d7f5419"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock price rise Buy orders for semiconductor-related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de94942",
-   "published_utc": "2026-12-21T03:02:38+00:00",
-   "title_original": "株価 値上がり 半導体関連の銘柄に買い注文",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "886ba0b573dd0c21"
   },
   {
    "source_id": "tradingview_live",
@@ -1732,6 +1767,24 @@
    "live_wire": true,
    "manual": false,
    "id": "fb843136f8483e3b"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Chip Export Controls Aimed at China Pass US Senate",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1czejBKRXAzTFM3aVhQNngzT1BzekowNTFYbHZfY0hJeVpWUDZzOTloMFhhMEtfZHRvNEI1OUp4NTVfeVc3TERZMjVCZTZNcG16UXVpT2duMXl4MVVjT3BBSExXeTlZVzdRSXJnbGI3SmZXX1R0ZmdGNDZaeERiZm83TnZqN3l5N0d3SFQyR2pNZjdMcTZ6Smd5a3BoVEZreWo0OVM5bw?oc=5",
+   "published_utc": "2026-12-20T21:30:47+00:00",
+   "title_original": "Chip Export Controls Aimed at China Pass US Senate",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae03d217c69bff87"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51971,58 +52024,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e752793b4760b8d9"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: BOJ to consider rate hike at every meeting, including next one: Ueda",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05Y1puRVlwOWx0OEJNN2VlYlNpRzAtLUNRR1VuWHZ1QlpFSW9hWXFQckR4WEZjX09JWUdoYUdfb3BDb2EwV2NaUXI0ZnNmdnVGb09mS2wzajRNUQ?oc=5",
-   "published_utc": "2026-11-30T01:14:00+00:00",
-   "title_original": "BREAKING NEWS: BOJ to consider rate hike at every meeting, including next one: Ueda",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4c42340eef2232ba"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-   "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-   "published_utc": "2026-11-30T01:05:00+00:00",
-   "title_original": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0dc3545a4dcef82d"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Asahi Shimbun stops publishing articles related to the Prime Minister's press conference and apologizes",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83442",
-   "published_utc": "2026-11-30T01:00:00+00:00",
-   "title_original": "朝日新聞社が総理会見関連の記事を公開停止しおわび",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fe3bd57b10c1d1a0"
   },
   {
    "source_id": "manual_ia",
