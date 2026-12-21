@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T09:03:20.459313+00:00",
- "collected_at_utc": "2026-12-21T09:03:20.459313+00:00",
+ "generated_at_utc": "2026-12-21T09:12:59.662173+00:00",
+ "collected_at_utc": "2026-12-21T09:12:59.662173+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
+  "japan": 1093,
   "china": 874,
-  "taiwan": 315,
+  "taiwan": 314,
   "korea": 719
  },
- "elapsed_s": 41.8,
+ "elapsed_s": 40.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T09:01:37+00:00"
+   "newest": "2026-12-21T09:09:33+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T07:18:20+00:00"
+   "newest": "2026-12-21T08:58:48+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T00:11:28+00:00"
+   "newest": "2026-12-21T06:15:53+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T17:37:28+09:00"
+   "newest": "2026-12-21T18:09:21+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T09:00:01+00:00"
+   "newest": "2026-12-21T09:11:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 6
+  "ked_global": 7
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVING CONFIDENCE IN MANY SECTORS",
+   "url": "https://www.tradingview.com/news/macenews:d6a505a6c094b:0-japan-s-government-upgrades-its-view-on-business-sentiment-after-boj-dec-quarter-tankan-survey-showed-improving-confidence-in-many-sectors/",
+   "published_utc": "2026-12-21T09:08:00+00:00",
+   "title_original": "JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVING CONFIDENCE IN MANY SECTORS",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d4c6da1728c603b0"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -900,6 +918,24 @@
    "id": "c90a7dd02950b232"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXBWUjZfVG9MdExwUXdzX083WEsxUk9UNnBEa0VmUGlvSFY4eGpYTFpFd2ZuRDVDNGlmb014LTNNc0xGMlVXaGVIZDlMYkRPQVRLWFNoWUFwSnVDVG9MRldTbjJzTklJVU5sVEZSWXlLWW9WQllYYnN1Qlp0UXhwZ3Y5M0FfTlpZY3dnQzhCaWNrckV3dHFNNGNaWjdaWlhkaGZkLTNJbkhlWmlyUkpvT3UtckFYYTdWRkY5cElVWTR0SC1lV3c?oc=5",
+   "published_utc": "2026-12-21T05:49:12+00:00",
+   "title_original": "Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1374591e5b881bc1"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions",
@@ -915,24 +951,6 @@
    "live_wire": false,
    "manual": false,
    "id": "57208f96c337b0d9"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXBWUjZfVG9MdExwUXdzX083WEsxUk9UNnBEa0VmUGlvSFY4eGpYTFpFd2ZuRDVDNGlmb014LTNNc0xGMlVXaGVIZDlMYkRPQVRLWFNoWUFwSnVDVG9MRldTbjJzTklJVU5sVEZSWXlLWW9WQllYYnN1Qlp0UXhwZ3Y5M0FfTlpZY3dnQzhCaWNrckV3dHFNNGNaWjdaWlhkaGZkLTNJbkhlWmlyUkpvT3UtckFYYTdWRkY5cElVWTR0SC1lV3c?oc=5",
-   "published_utc": "2026-12-21T05:42:44+00:00",
-   "title_original": "Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1374591e5b881bc1"
   },
   {
    "source_id": "tradingview_live",
@@ -1734,23 +1752,6 @@
    "live_wire": false,
    "manual": false,
    "id": "53e24f5aeda4c29d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: TSMC plans $22.6B Texas site; gets over $261M in grants; November revenue up about 63.5%",
-   "url": "https://www.tradingview.com/news/tradingview:1f0e42f205543:0-key-facts-tsmc-plans-22-6b-texas-site-gets-over-261m-in-grants-november-revenue-up-about-63-5/",
-   "published_utc": "2026-12-21T01:00:00+00:00",
-   "title_original": "Key facts: TSMC plans $22.6B Texas site; gets over $261M in grants; November revenue up about 63.5%",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6adb6e0eb5a8653f"
   },
   {
    "source_id": "mof_jp",
@@ -17724,6 +17725,24 @@
    "id": "e15b69e633ef6610"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社",
+   "title_en": "500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to avoid excessive liquidity injection in the mid-term. The overall funding situation at the end of the year is optimistic.",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pcFV4TzBRam4xLUJBdFNpWlFGTEIwSm9MTlRxNnVlbVlja19ldEI2TlczLS1GQmdwMzJzZU1UaGJpTXdLaXBhcg?oc=5",
+   "published_utc": "2026-12-14T14:13:45+00:00",
+   "title_original": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "64c02113c5d07a59"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "China’s new yuan loans rebound more than expected on policy support",
@@ -18452,24 +18471,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9fcd5d09c3d54b0f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社",
-   "title_en": "500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to avoid excessive liquidity injection in the mid-term. The overall funding situation at the end of the year is optimistic.",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pcFV4TzBRam4xLUJBdFNpWlFGTEIwSm9MTlRxNnVlbVlja19ldEI2TlczLS1GQmdwMzJzZU1UaGJpTXdLaXBhcg?oc=5",
-   "published_utc": "2026-12-14T09:12:00+00:00",
-   "title_original": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "64c02113c5d07a59"
   },
   {
    "source_id": "gn_cn_pboc",

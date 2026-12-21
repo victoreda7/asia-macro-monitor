@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T09:03:20.459313+00:00
+Última coleta: 2026-12-21T09:12:59.662173+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
+  🇯🇵 Japão          1093
   🇨🇳 China          874
-  🇹🇼 Taiwan         315
+  🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVIN
   - [japan] SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says
   - [japan] Fed Rate-Rise Bets Keep Yen Weak — Market Talk
   - [korea] Kakao Pay and Coinbase to explore Korean won stablecoin
@@ -49,14 +50,13 @@ Total: 3000 manchetes
   - [korea] Qualitas Semiconductor Wins 664 Million Won Order
   - [china] Chinese chip players seek Japan expansion despite risks on both sides
   - [japan] Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback
-  - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
   - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com
+  - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
   - [china] Tim Scott Questions Whether Howard Lutnick Told ‘The Whole Truth’ in Nvidia-China Chip Hearing
   - [korea] Exports up 83.5 pct in first 20 days of Dec. on strong chip demand
   - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports
   - [korea] Samsung forecast to overtake SK hynix in global HBM market in 2027
   - [japan] December 2026 Bank of Japan Policy Meeting Review - Summary of this meeting and future market outlook [Sumitom
-  - [korea] South Korea Trade Agency Names AI, Power Grids, Shipbuilding, Defense as 2027 Export Bets
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T09:03:21+00:00",
+      "published_utc": "2026-12-21T09:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
