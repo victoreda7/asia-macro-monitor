@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T18:02:51.301287+00:00",
- "collected_at_utc": "2026-12-21T18:02:51.301287+00:00",
+ "generated_at_utc": "2026-12-21T18:12:49.678147+00:00",
+ "collected_at_utc": "2026-12-21T18:12:49.678147+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1088,
+  "japan": 1087,
   "china": 881,
   "taiwan": 311,
-  "korea": 720
+  "korea": 721
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T17:45:09+00:00"
+   "newest": "2026-12-21T18:06:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T18:02:00+00:00"
+   "newest": "2026-12-21T18:11:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:58:10+00:00"
+   "newest": "2026-12-21T13:58:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:27:00+00:00"
+   "newest": "2026-12-21T07:16:31+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 60
+  "ked_global": 61
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape",
+   "url": "https://www.investing.com/analysis/tsmcs-226-billion-texas-bet-could-reshape-americas-chipmaking-landscape-200694018",
+   "published_utc": "2026-12-21T17:16:38+00:00",
+   "title_original": "TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "04ab9c695c84ea14"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1660,6 +1677,24 @@
    "id": "7a808ff092114090"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "자본시장뉴스",
+   "title_en": "When the Bank of Korea maintains austerity measures... Price return to 2% in the second half of 2028",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BV3lTbHY0V000VlV0WG50MGdxWDBtUkRXZjFJRWd2cDIwdWktU2JUT0FWN29aLXdwcTdIT2toYmViX1FzX0F3S1VKUGlVZGNPTnU3cmZWUno3aEl3QVhiWHRZbGQ5eDhz?oc=5",
+   "published_utc": "2026-12-21T05:00:00+00:00",
+   "title_original": "한국은행, 긴축 유지 땐…2028년 하반기 물가 2% 복귀",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c2139aaf6922c97f"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Kakao Pay, Coinbase To Collaborate On KRW Stablecoin Business To Enhance Tech And Global Reach",
@@ -2428,23 +2463,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62cfb67c7b9604ea"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "MarketBeat",
-   "title_en": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
-   "url": "https://www.tradingview.com/news/marketbeat:abba22f18094b:0-tsmc-s-22-6-billion-texas-bet-could-reshape-america-s-chipmaking-landscape/",
-   "published_utc": "2026-12-20T15:30:00+00:00",
-   "title_original": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3ac0bd1ec3445a3d"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -51999,24 +52017,6 @@
    "live_wire": false,
    "manual": false,
    "id": "23919720ade9158f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan to raise interest rates in December: The focus of monetary policy will shift from oil prices to AI (current events commentary by NRI researchers)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HVFgyWTBSYzZ3UWNtMmFMaWJ4LUZiT00xaGdYbWlCSl9BMWZrYXJabWZrVEZOMml3NkpIbFhOM3UtcG9RSHlJbktIMXJpSUtLa3NvY2NZeC1DcDNSMHk2M25NREpLX1BUbHhzdWhiRV9haGVlajJDSm5JdzNjWVk?oc=5",
-   "published_utc": "2026-11-30T04:31:29+00:00",
-   "title_original": "日銀は12月利上げへ：金融政策の焦点は原油価格からAIに（NRI研究員の時事解説）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf05c25ebd9d7619"
   },
   {
    "source_id": "manual_ia",
