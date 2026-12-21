@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T05:42:44.683300+00:00
+Última coleta: 2026-12-21T05:52:45.059500+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
-  🇨🇳 China          870
+  🇯🇵 Japão          1095
+  🇨🇳 China          871
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese chip players seek Japan expansion despite risks on both sides
+  - [japan] U.S. Department of Commerce adds three AI-related Japanese companies to export restrictions
+  - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports By Investing.com
   - [korea] Exports up 83.5 pct in first 20 days of Dec. on strong chip demand
   - [japan] Japan targets over 150 trillion yen in combined budget proposals, TBS reports
   - [korea] Samsung forecast to overtake SK hynix in global HBM market in 2027
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA PBOC CONDUCTS CNY396 BLN VIA O/N REVERSE REPO MON
   - [china] Omdia: Mainland China PC Shipments Fall 9% in 3Q26 as Market Faces a Further 14% Decline in 2027
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060
-  - [japan] "The Bank of Japan's interest rate hike is still on its way" Today's Bonds by Cow and Bear (Column) December 2
-  - [china] The central bank launched a 396 billion yuan overnight reverse repurchase operation with an interest rate of 1
-  - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T05:42:45+00:00",
+      "published_utc": "2026-12-21T05:52:45+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
