@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T21:02:53.665815+00:00",
- "collected_at_utc": "2026-12-21T21:02:53.665815+00:00",
+ "generated_at_utc": "2026-12-21T21:12:50.404405+00:00",
+ "collected_at_utc": "2026-12-21T21:12:50.404405+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1087,
-  "china": 883,
-  "taiwan": 309,
-  "korea": 721
+  "china": 881,
+  "taiwan": 310,
+  "korea": 722
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T16:59:35+00:00"
+   "newest": "2026-12-21T19:35:08+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 165,
    "error": "",
-   "newest": "2026-12-21T20:50:02+00:00"
+   "newest": "2026-12-21T21:08:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T19:45:47+00:00"
+   "newest": "2026-12-21T20:46:01+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T20:50:45+00:00"
+   "newest": "2026-12-21T21:12:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T01:48:04+00:00"
+   "newest": "2026-12-21T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T05:45:00+09:00"
+   "newest": "2026-12-22T06:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:16:31+00:00"
+   "newest": "2026-12-21T09:19:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 79
+  "ked_global": 80
  },
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56UWJhX3BRZFl1amlWWHZySS1ac2pYS3NCbDFQUGNCMThPMjltZmM5M1dBaHZwekQ2R2RjdmZOUWlaMk9acmpvUnZraVl6eHRxeVV1Ry1tS0Vhdw?oc=5",
+   "published_utc": "2026-12-21T21:00:07+00:00",
+   "title_original": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "34d28961c04684bc"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices",
+   "url": "https://www.investing.com/analysis/nvidia-broadcom-and-tsmc-finding-growth-stocks-at-value-prices-200694030",
+   "published_utc": "2026-12-21T20:26:42+00:00",
+   "title_original": "Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "96fd427b7fddd631"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -15930,23 +15964,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16140,6 +16157,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -17088,23 +17122,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -17118,6 +17135,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51982,41 +52016,6 @@
    "live_wire": true,
    "manual": false,
    "id": "32a3e34bfb34aa98"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "China's PMI economy has shrunk for the second consecutive month Legal Person: Export growth will slow down in 2027 and there will be great pressure | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hcnVSZlQxdFVtWnFWODAzaDl6ZTZyem81RmxMaEM5c0Z2cXlaR19jNTh3ZDhKNXQ3OWNXRW5tV1psWEl1SFdGVkpYcFhoa05GMlc0RG9kUzJkZkFXTHc?oc=5",
-   "published_utc": "2026-11-30T04:55:00+00:00",
-   "title_original": "中國PMI連2月景氣收縮法人：2027出口成長趨緩壓力大| 兩岸",
-   "region": "china",
-   "topics": [
-    "activity",
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "382b1388c3e80d2f"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China LNG Imports Set to Slide in November as High Prices Bite",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0ljRWpfN3FsMWlHYXh6R25uV1ZGbVpKWVBPM0lnWDF0eUVmbDVZTGRRV0Q5TkN4Nm82ZUJZb1RiLTY2UU5tN2FGcXVHUVFHM3RRSkRfVHpRU3VXMDNaVld1UER4cUJnUWZsOWkwUGU0Vm01TGtOT1lBLTBZbTRBdXNVQXRRYVJ0RjJRTk9NSlJRaXdHRWFvZjY0RHRCVExMTFlBTmRKbWxkd25iUnZ1VExVQQ?oc=5",
-   "published_utc": "2026-11-30T04:54:00+00:00",
-   "title_original": "China LNG Imports Set to Slide in November as High Prices Bite",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f27ec5f6d353c60e"
   },
   {
    "source_id": "manual_ia",

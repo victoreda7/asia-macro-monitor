@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T21:02:53.665815+00:00
+Última coleta: 2026-12-21T21:12:50.404405+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1087
-  🇨🇳 China          883
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  721
+  🇨🇳 China          881
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
+  - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
+  - [taiwan] Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices
   - [china] Kansai business delegation meets with Chinese vice prime minister, calls for relaxation of stricter export reg
   - [korea] Samsung Stock Jumps 4.2% as Korea's December Chip Exports Surge 237%
   - [korea] SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] [Base interest rate freeze] “Taking a breather after consecutive increases”… Bank of Korea freezes base intere
   - [korea] Falling Chip Prices Could Weigh on South Korean Exports — Market Talk
   - [japan] JAPAN’S GOVERNMENT UPGRADES ITS VIEW ON BUSINESS SENTIMENT AFTER BOJ DEC QUARTER TANKAN SURVEY SHOWED IMPROVIN
-  - [china] China GDP set to grow 4.5 to 4.6% in 2027, top state think tank says
-  - [japan] SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T21:02:54+00:00",
+      "published_utc": "2026-12-21T21:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
