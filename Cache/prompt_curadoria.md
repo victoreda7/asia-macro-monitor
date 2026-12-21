@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T11:12:59.794698+00:00
+Última coleta: 2026-12-21T11:23:10.906156+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1092
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [china] China to resume sulphuric acid exports from 2027, consultancy says
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
+  - [china] China to resume sulphuric acid exports from 2027, consultancy says
   - [korea] Kakao Pay and Coinbase Want to Move Korean Won Across Borders in Seconds
   - [korea] What lower chip prices could mean for South Korea's economy
   - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T11:13:00+00:00",
+      "published_utc": "2026-12-21T11:23:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
