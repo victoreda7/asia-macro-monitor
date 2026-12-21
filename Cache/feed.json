@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T14:12:55.535408+00:00",
- "collected_at_utc": "2026-12-21T14:12:55.535408+00:00",
+ "generated_at_utc": "2026-12-21T14:22:53.779537+00:00",
+ "collected_at_utc": "2026-12-21T14:22:53.779537+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1089,
-  "china": 879,
+  "japan": 1088,
+  "china": 880,
   "taiwan": 311,
   "korea": 721
  },
- "elapsed_s": 35.2,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T14:10:05+00:00"
+   "newest": "2026-12-21T14:18:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T13:04:05+00:00"
+   "newest": "2026-12-21T14:03:45+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T19:46:00+00:00"
+   "newest": "2026-12-20T01:48:20+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:00:18+00:00"
+   "newest": "2026-12-21T12:00:07+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T14:12:05+00:00"
+   "newest": "2026-12-21T14:21:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T07:56:08+00:00"
+   "newest": "2026-12-21T10:58:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T13:55:50+00:00"
+   "newest": "2026-12-21T14:17:05+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 37
+  "ked_global": 38
  },
  "items": [
   {
@@ -1554,6 +1554,23 @@
    "live_wire": false,
    "manual": false,
    "id": "acee6a78b21b168b"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE11RHI1OUtHTlQ5eHVfaVd4bmllRVh3bnVReXRrSHVMYnNELW1JVVZBRG5uM2lSUHhNcVVOYTI5RktfNVRQMEJFZ29vdUxCbzBDdzFYUnpRSHo3Q2k0T242WFBDWjFRUXB1a0xoX01YVUpuTmlQcEhKM2FTMmtkdWZDa3NmV0hJOEJ4TWJ5OTZGbENaOXhLa3VGY3o3dERkYUxZZUx4SVgyNVk5dHNuTE03WkpfQjTSAbcBQVVfeXFMTU5HRTlicjZWNkxCUmZOdG5yMG1jbURqOWlQcTdaMEFNeERmYXl4a0R1M3ZldEpQQlJocHZSeDc1SnRULUxFWkJTbHJYT3V2aTYzMDRuSWVWYkY3bmx5SHRQR1B3bDVQd3FFQTFLbXh0UTR5Sk04RzhPMUY4aV9IclVxWEdEOXAtbElDNmN0Smx1a0J5Q3ZPd3pYaGVoNFFQdlc1OUt1UHBkRW1oYk9jVnlrT3luZXRJ?oc=5",
+   "published_utc": "2026-12-21T05:00:11+00:00",
+   "title_original": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "88811cdba6a6c36b"
   },
   {
    "source_id": "mof_jp",
@@ -16932,23 +16949,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -16962,6 +16962,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -17189,6 +17206,24 @@
    "live_wire": false,
    "manual": false,
    "id": "08144ec3b9bc06ef"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "财联社电报",
+   "title_en": "500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to avoid excessive liquidity injection in the mid-term. The overall funding situation at the end of the year is optimistic.",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tRjRkS1RQVWZiRU1CaUt0cW9jdWhlZWRrc2ZQVl83Zzk0Ykc0Q3ZaZDItYnpKdy1tazRNMFZJYzhIVFJIU1E?oc=5",
+   "published_utc": "2026-12-15T01:13:47+00:00",
+   "title_original": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6451058982c94abd"
   },
   {
    "source_id": "gn_kr_mk",
@@ -18158,24 +18193,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e15b69e633ef6610"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社",
-   "title_en": "500 billion yuan buyout reverse repurchase is coming. The central bank will continue to reduce liquidity to avoid excessive liquidity injection in the mid-term. The overall funding situation at the end of the year is optimistic.",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pcFV4TzBRam4xLUJBdFNpWlFGTEIwSm9MTlRxNnVlbVlja19ldEI2TlczLS1GQmdwMzJzZU1UaGJpTXdLaXBhcg?oc=5",
-   "published_utc": "2026-12-14T14:13:45+00:00",
-   "title_original": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "64c02113c5d07a59"
   },
   {
    "source_id": "investing_econ",
@@ -52000,25 +52017,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bfdac62d51cb22fb"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "[Tokyo Foreign Exchange] Dollar, mid-159 yen level = sluggish following Bank of Japan Governor Ueda's lecture (noon on the 30th) (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ja0h4ZWVBNDd0M0pObVZqdUNERU9vbGlLM193QmVVUFFNNGE0WGN6Z2VvQV9IQURKSUFBRnNVY00yNFc5bW1VUnZlLWY5WkF4XzZUOUJJcElXd0ZSNHBpSTJlbUJDOFhJaTlHQVdneEFsUjN5WjZCNGxOaWpXTWs?oc=5",
-   "published_utc": "2026-11-30T03:30:09+00:00",
-   "title_original": "〔東京外為〕ドル、159円台半ば＝植田日銀総裁の講演受け伸び悩み（30日正午）（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3e075855bf6c20c8"
   },
   {
    "source_id": "manual_ia",
