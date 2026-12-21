@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T01:23:04.539729+00:00
+Última coleta: 2026-12-21T01:42:46.964419+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1092
-  🇨🇳 China          868
+  🇯🇵 Japão          1091
+  🇨🇳 China          872
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  725
+  🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
-  - [japan] 先週は日経平均上昇 米FRB重視の物価指数に注目（テレビ朝日系（ANN））
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060
+  - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
+  - [china] On December 21, the central bank launched a 396 billion yuan overnight reverse repurchase operation.
+  - [china] The central bank conducts 396 billion yuan of overnight reverse repurchase operations today
+  - [china] Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation
+  - [japan] Nikkei average rose last week; focus on US Fed-oriented price index (TV Asahi (ANN))
   - [china] China to move towards more aggressive fiscal policy in 2027 - maintain necessary spending and improve efficien
   - [taiwan] Key facts: TSMC plans $22.6B Texas site; gets over $261M in grants; November revenue up about 63.5%
   - [japan] Interest Rate (December 18 2026)
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's parliament wraps up, BOJ governor speech, Thai rate decision
   - [china] China's coal imports from Australia and Russia fall in November from recent highs
   - [korea] BOK relocation plan draws international concern
-  - [china] Trump Says Top Officials Settle Dispute Over Nvidia China Chip Exports After Public Blame Game
-  - [china] China fuel oil imports soften in November while exports for bunkering fall
-  - [china] China's GDP scale estimated to reach new height in 2026: official-Xinhua
-  - [korea] Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank ind
-  - [korea] South Korea to Provide Record KRW 94.9 Billion in Export Vouchers to SMEs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T01:23:05+00:00",
+      "published_utc": "2026-12-21T01:42:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

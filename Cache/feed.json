@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T01:23:04.539729+00:00",
- "collected_at_utc": "2026-12-21T01:23:04.539729+00:00",
+ "generated_at_utc": "2026-12-21T01:42:46.964419+00:00",
+ "collected_at_utc": "2026-12-21T01:42:46.964419+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1092,
-  "china": 868,
+  "japan": 1091,
+  "china": 872,
   "taiwan": 315,
-  "korea": 725
+  "korea": 722
  },
- "elapsed_s": 28.5,
+ "elapsed_s": 30.8,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-21T00:40:10+00:00"
+   "newest": "2026-12-20T18:15:01+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 162,
    "error": "",
-   "newest": "2026-12-21T01:02:02+00:00"
+   "newest": "2026-12-21T01:36:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T00:55:03+00:00"
+   "newest": "2026-12-21T01:24:17+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T14:01:00+00:00"
+   "newest": "2026-12-21T01:25:57+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T06:49:56+00:00"
+   "newest": "2026-12-20T15:25:24+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T10:43:00+00:00"
+   "newest": "2026-12-21T01:27:27+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T01:22:01+00:00"
+   "newest": "2026-12-21T01:41:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T19:53:50+00:00"
+   "newest": "2026-12-20T22:54:11+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-21T00:34:02+00:00"
+   "newest": "2026-12-21T01:30:40+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -345,9 +345,97 @@
  "falhas_seguidas": {},
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060",
+   "url": "https://www.tradingview.com/news/dpa_afx:037d29948e1c1:0-china-sets-yuan-central-parity-at-6-7083-mon-vs-6-7060/",
+   "published_utc": "2026-12-21T01:40:18+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7083 MON VS 6.7060",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "35a5cfd313f298f5"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kS0h3Slprb3pNSTdsTXZlVk1VaEJ4S1BURHZObUs3S3lkQ3BQcE12RUxOaWVZY08wUk5ydmxuOGNiZHU3Q2RrNVJLWGYwQWNaS2xrVTNVdkxkQmViSHJmN3Q5eU05cElj?oc=5",
+   "published_utc": "2026-12-21T01:25:57+00:00",
+   "title_original": "South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0a5f17f851ff0b30"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 21, the central bank launched a 396 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11VkUzaWtic1ZTaDdNQVBkWHJnX3U0bUpaWDhfdFlPOGNiYmxZd0hSREFZTkp4VS1rMnhKNEphQTljejZuMGxmbkdrVi1ZS2dsYVRvTDdOMEQxV053empmOHJFQ1oxVk5t?oc=5",
+   "published_utc": "2026-12-21T01:23:38+00:00",
+   "title_original": "12月21日央行开展3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6a8f40e6dea63a95"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank conducts 396 billion yuan of overnight reverse repurchase operations today",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zVk9BdzYzcXdNZHh3cm94dEZzR1JpNlZoNG44WV9VVTh1czdrRzJKWVoybXQzZF95aTFKbnZ5bHMxV1g5bjVEdlRpb0YxSTZmeERJ?oc=5",
+   "published_utc": "2026-12-21T01:21:23+00:00",
+   "title_original": "央行今日进行3960亿元人民币隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e2eb2f96817b6d80"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "国际金融报",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YUzRFMndRRmpORlpFSlRPejZxQjN1YXI4YjN5UjFBMExDVER6V2V1TG1PYzNHZUNIc3hsU1VBNXNESkotc1lZNWZiMFpYNTljX2RHdlBXVVFsb3JIeDZEQWZ3TQ?oc=5",
+   "published_utc": "2026-12-21T01:21:00+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "754a2eccddd1b8fa"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
-   "title_en": "先週は日経平均上昇 米FRB重視の物価指数に注目（テレビ朝日系（ANN））",
+   "title_en": "Nikkei average rose last week; focus on US Fed-oriented price index (TV Asahi (ANN))",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZER2QUdzbXR5QWJJY1lleFdfQV9hZUVNT1QxTVRRazNxREhUaGhwM1BpbHdwUTg2cFVkZUVfSklZTmswc01SdVk1dlp2VXR4cmxDN1RTTXI2cXAyZEhQU2Mxa29PbUFTX21FQ2NybkFaazh2RTJZNXJnQVhocDg?oc=5",
    "published_utc": "2026-12-21T01:05:43+00:00",
    "title_original": "先週は日経平均上昇 米FRB重視の物価指数に注目（テレビ朝日系（ANN））",
@@ -356,7 +444,7 @@
     "inflation"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "c8a3e828af497c04"
@@ -8028,8 +8116,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -8043,7 +8131,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -15087,6 +15175,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c38bca03f0f5463d"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -15100,23 +15205,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51934,92 +52022,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9565958e6636bad9"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "[Serious Battle] Open AI vs. Apple, litigation battle over illegal use of confidential information and employment practices | Politics, Economy, Investment | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966255?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-29T01:46:00+00:00",
-   "title_original": "【深刻バトル】オープンAIvs.アップル､機密情報の不正利用や雇用慣行を巡って訴訟合戦 | 政治・経済・投資 | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d592c3108cc0666f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "The Bank of Korea raised interest rates... Economic expert: “There could be a cut in the second half of next year.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VdjgxWW9yOWFEdEdtb2pHaTNHX1U4TEJvNXliYnJtYmM0VmQyWERUSWFGM3BKVnhEMlJsMU9fbWVaZWpCRmZOZlVfblFfd28zUi1RSlprU2hOcjJWa1dJS9IBeEFVX3lxTE5kbHlacUlOTEVpQVF1Yi0zNE9Lenc0ekxYM2JjNDJFSHJnTC1nbUZPcEdTSHp0UVRhYjBwZjl4ckVMUTN2N2t1OGtHYm54a25EdHM4WVZUaVY3R1pDRzd1b0J2Mzc4TDJJMmlxNEpDYWVSREtiLWtlNg?oc=5",
-   "published_utc": "2026-11-29T01:42:10+00:00",
-   "title_original": "한국은행 금리 올렸지만…경제 전문가 \"내년 하반기 인하할 수 있다\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "309dbd2d9b4b0c02"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Hyundai E&C offers 10-year rental housing in Uijeongbu",
-   "url": "https://www.koreaherald.com/article/10952295",
-   "published_utc": "2026-11-29T01:00:00+00:00",
-   "title_original": "Hyundai E&C offers 10-year rental housing in Uijeongbu",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "12ef4f23d3ecf71a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국IT산업뉴스",
-   "title_en": "Bank of Korea raises base interest rate to 3.25%... Leave open the possibility of further increases",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96YkJvdWlULUN4WU9ONzB2anVIa0JvYUpTVUFRSC1ZTklHUldCcFRCNUlNSVRlQXlqajJhd0dhenVEX0Zaa2p4X3N4c0M?oc=5",
-   "published_utc": "2026-11-29T00:49:37+00:00",
-   "title_original": "한국은행, 기준금리 3.25%로 인상…추가 인상 가능성도 열어둬",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0d13d959f9a59769"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "네이버 프리미엄콘텐츠",
-   "title_en": "Terminology of the day: Monetary policy direction decision - paragraph order of the document left by the Monetary Policy Committee",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXA1UDBabWFqX0c4b2U1R1lXUVg0SU5yUEZUMEtDSndYamlSZXFrTXFaUTlOS0lycGRYSlVMWFFhUTNkaGdpT3YtVEg2Q01tS2NIOGQ0azQ5WUxEX1R5Q19rck0yTlB1YzEtckxXRERXSU9WS1lLbENTUUlOY0I0ekxYUnlabGl3OU5ibG95UmlXTWJVQ2pjMktUSQ?oc=5",
-   "published_utc": "2026-11-29T00:46:35+00:00",
-   "title_original": "오늘의 용어: 통화정책방향 결정문 — 금통위가 남기는 문서의 문단 순서",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "93a5636db6c3eb85"
   },
   {
    "source_id": "manual_ia",
