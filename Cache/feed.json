@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-21T04:32:48.452587+00:00",
- "collected_at_utc": "2026-12-21T04:32:48.452587+00:00",
+ "generated_at_utc": "2026-12-21T04:42:44.335904+00:00",
+ "collected_at_utc": "2026-12-21T04:42:44.335904+00:00",
  "degraded": false,
  "sources_ok": 41,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1096,
+  "japan": 1097,
   "china": 873,
-  "taiwan": 315,
+  "taiwan": 314,
   "korea": 716
  },
- "elapsed_s": 28.6,
+ "elapsed_s": 27.9,
  "sources": [
   {
    "source_id": "boj_whatsnew",
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T03:26:00+00:00"
+   "newest": "2026-12-21T03:58:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -49,9 +49,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 210,
    "error": "",
-   "newest": "2026-12-21T00:40:10+00:00"
+   "newest": "2026-12-21T03:31:09+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-21T00:34:07+00:00"
+   "newest": "2026-12-21T04:40:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T15:47:30+00:00"
+   "newest": "2026-12-21T02:36:51+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T04:31:02+00:00"
+   "newest": "2026-12-21T04:42:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -344,6 +344,41 @@
  ],
  "falhas_seguidas": {},
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan's Marubeni to launch real estate fund in India",
+   "url": "https://asia.nikkei.com/business/markets/property/japan-s-marubeni-to-launch-real-estate-fund-in-india",
+   "published_utc": "2026-12-21T04:42:43.166229+00:00",
+   "title_original": "Japan's Marubeni to launch real estate fund in India",
+   "region": "japan",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab18d70af456391a"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The central bank reveals five major risks in the development of AI. China’s expansion into non-U.S. markets may crowd out orders from Taiwanese manufacturers | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fNkZlXy1uRF8tWkdCNGUxTlFyYVhGT2xIei1wNkIzVGRyRHpPRjBIUUxwSjc4SXhHLWhEc0x4TE5lMmJJUkpTZWNPWE9WcWxNSm85aHQxOElmbERHOVE?oc=5",
+   "published_utc": "2026-12-21T04:24:00+00:00",
+   "title_original": "央行揭AI發展存5大風險中國擴張非美市場恐排擠台廠訂單| 產經",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "071d0a2ebac4290f"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -1019,6 +1054,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ed5a6a04ed5973eb"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5",
+   "published_utc": "2026-12-21T00:00:00+00:00",
+   "title_original": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "223c4cae1fc04c32"
   },
   {
    "source_id": "gn_kr_mk",
@@ -8565,8 +8618,8 @@
    "id": "79304c51afb104cd"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Liberal Democratic Taxation Research Committee approves 52% redistribution rate; tax reform outline to be decided on the 18th",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
    "published_utc": "2026-12-17T09:50:00+00:00",
@@ -8580,7 +8633,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e45f43bcdc56b403"
+   "id": "979b0fe521ccaecf"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -15624,23 +15677,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -15654,6 +15690,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51967,60 +52020,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65c9b46eea6f4898"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "U.S. to tighten chip export controls if China diversion confirmed, Trump aide says",
-   "url": "https://www.investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566",
-   "published_utc": "2026-11-29T16:48:01+00:00",
-   "title_original": "U.S. to tighten chip export controls if China diversion confirmed, Trump aide says",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d5a36592b4a84116"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "Notes from Central Taiwan: US tariff uncertainty could push Taiwanese firms to diversify production",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16bmF3RzN1N29pZ3NmdkdCYTVoNTZ5b3BuajJJRXZvTHBIazVna1NIVW5MNEQ5VTZ5a2dJZDdUNWFoZjFLQ1dJMWd6eE1hTHE3RmtVZVkySmVwaHk2LVZCWXVqazMybGxPaC1vVXgyYVhRc2ZrSDY0?oc=5",
-   "published_utc": "2026-11-29T16:00:00+00:00",
-   "title_original": "Notes from Central Taiwan: US tariff uncertainty could push Taiwanese firms to diversify production",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "10900f7a925f3903"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "강원일보",
-   "title_en": "In four months, the base interest rate has risen by 0.75%... Average mortgage interest rate: 5% Interest repayment burden",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwWGRJZTBHRlVuUzNqY1B1VUo4NWE2YjNBb1VuVVlYempQREFKb2ZnNXo5Y0VGeXFtZWRuZ0Rrc2h0RkMwZnkxWENvSmxiNFViRC1uTkZsNGp3Z2s?oc=5",
-   "published_utc": "2026-11-29T15:00:00+00:00",
-   "title_original": "넉 달 새 기준 금리 0.75% 껑충…주담대 평균 금리 5% 이자상환 부담",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1ea025f278d30e78"
   },
   {
    "source_id": "manual_ia",

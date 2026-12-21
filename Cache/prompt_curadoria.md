@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T04:32:48.452587+00:00
+Última coleta: 2026-12-21T04:42:44.335904+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
+  🇯🇵 Japão          1097
   🇨🇳 China          873
-  🇹🇼 Taiwan         315
+  🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Marubeni to launch real estate fund in India
+  - [china] The central bank reveals five major risks in the development of AI. China’s expansion into non-U.S. markets ma
   - [china] The central bank reveals risks in the development of AI. China’s expansion into non-U.S. markets may crowd out
   - [taiwan] Luxury home lines raised by tens of millions! Yongqing Housing: Transaction volume of mid- to high-priced resi
   - [china] U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Exports up 83.5% in first 20 days of Dec. on strong chip demand
   - [korea] KEPCO to keep electricity rates frozen for Q1 despite rising costs
   - [japan] JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes — Market Talk
-  - [china] Retail sales in China’s tech hubs contract as workers fear job cuts
-  - [korea] [Obituary] Kim Yong-bok Dies
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T04:32:49+00:00",
+      "published_utc": "2026-12-21T04:42:44+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
