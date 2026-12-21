@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T02:12:44.229667+00:00
+Última coleta: 2026-12-21T02:18:53.265943+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1090
+  🇯🇵 Japão          1091
   🇨🇳 China          875
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  720
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ Likely to Continue to Raise Rates in March 2027 — Market Talk
   - [japan] Japan bond yields steady after BOJ hike and ahead of inflation reports
   - [japan] (Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Networ
   - [japan] (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China resumes gallium shipments to U.S. after more than three years
   - [china] China records first shipment of gallium to the US since 2023
   - [china] China's oil imports from Saudi Arabia jump 60% y/y in November
-  - [korea] Lee: “The BOK ... Can’t It Perform Its Duties Independently in Daegu or Sejong?”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T02:12:44+00:00",
+      "published_utc": "2026-12-21T02:18:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
