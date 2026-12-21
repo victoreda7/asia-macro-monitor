@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T05:12:44.513137+00:00
+Última coleta: 2026-12-21T05:22:43.283253+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1096
+  🇯🇵 Japão          1095
   🇨🇳 China          872
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  718
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung forecast to overtake SK hynix in global HBM market in 2027
   - [korea] Asian currencies mixed as dollar retreats; Korean won remains under pressure
   - [japan] Balance of the Fiscal Loan Fund (End of November 2026)
   - [korea] Kakao Pay, Coinbase To Collaborate On KRW Stablecoin Business To Enhance Tech And Global Reach
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank conducts 396 billion yuan of overnight reverse repurchase operations today
   - [china] Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation
   - [japan] Nikkei average rose last week; focus on US Fed-oriented price index (TV Asahi (ANN))
-  - [china] China to move towards more aggressive fiscal policy in 2027 - maintain necessary spending and improve efficien
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T05:12:44+00:00",
+      "published_utc": "2026-12-21T05:22:43+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
