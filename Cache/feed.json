@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T20:02:49.796073+00:00",
- "collected_at_utc": "2026-12-21T20:02:49.796073+00:00",
+ "generated_at_utc": "2026-12-21T20:14:07.323973+00:00",
+ "collected_at_utc": "2026-12-21T20:14:07.323973+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 309,
   "korea": 722
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 87.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-21T19:48:19+00:00"
+   "newest": "2026-12-21T20:05:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T19:00:24+00:00"
+   "newest": "2026-12-21T20:01:14+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T14:10:05+00:00"
+   "newest": "2026-12-21T19:45:47+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T04:54:13+09:00"
+   "newest": "2026-12-22T05:05:27+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T20:00:58+00:00"
+   "newest": "2026-12-21T20:11:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T04:30:00+09:00"
+   "newest": "2026-12-22T05:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:19:29+00:00"
+   "newest": "2026-12-21T09:27:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 73
+  "ked_global": 74
  },
  "items": [
   {
@@ -29615,6 +29615,24 @@
    "id": "5f652bb1538769db"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55NFkySWZSc05id3B1SElLRE9WSFpIUFFDbWRCNUNRdGl4S0hSSVFPYjQ2X3FscHRJV1FTcnY0WXY2TldXY0NaSGI1WWpSdzJvcFBGWWx3UHdyQQ?oc=5",
+   "published_utc": "2026-12-09T08:00:00+00:00",
+   "title_original": "(URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "07dcde162875fb20"
+  },
+  {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Consumer prices in November 2026 increased by 0.6% year-on-year",
@@ -31089,23 +31107,6 @@
    "live_wire": true,
    "manual": false,
    "id": "18bb05b0b7944d8e"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55NFkySWZSc05id3B1SElLRE9WSFpIUFFDbWRCNUNRdGl4S0hSSVFPYjQ2X3FscHRJV1FTcnY0WXY2TldXY0NaSGI1WWpSdzJvcFBGWWx3UHdyQQ?oc=5",
-   "published_utc": "2026-12-08T23:00:04+00:00",
-   "title_original": "(URGENT) Korean economy grows faster than expected at 1.1 pct rate in Q3: BOK",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "07dcde162875fb20"
   },
   {
    "source_id": "tradingview_live",
