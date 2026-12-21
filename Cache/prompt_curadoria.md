@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-21T16:02:51.688308+00:00
+Última coleta: 2026-12-21T16:12:53.606048+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1088
-  🇨🇳 China          880
+  🇨🇳 China          881
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [china] Putin praise for giant Arctic gasfield once slated for exports to China
   - [china] Chip-equipment stocks slide as House readies vote on Senate’s China chip bill
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Risin
   - [china] Bundesbank: China's global competition has become a hindrance to German export growth | International
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eying March Move amid Rising
   - [china] China Warns of ‘Silicon Curtain’ as US Moves on Export Controls
   - [china] Shipments of Chinese hybrid vehicles to EU surge ahead of new import quotas
-  - [taiwan] Central bank warns of growing risks facing Taiwan's AI sector
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-21T16:02:51+00:00",
+      "published_utc": "2026-12-21T16:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

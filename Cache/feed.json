@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-21T16:02:51.688308+00:00",
- "collected_at_utc": "2026-12-21T16:02:51.688308+00:00",
+ "generated_at_utc": "2026-12-21T16:12:53.606048+00:00",
+ "collected_at_utc": "2026-12-21T16:12:53.606048+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1088,
-  "china": 880,
+  "china": 881,
   "taiwan": 311,
-  "korea": 721
+  "korea": 720
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T15:48:27+00:00"
+   "newest": "2026-12-21T16:04:29+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T15:41:31+00:00"
+   "newest": "2026-12-21T16:00:27+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T15:51:20+00:00"
+   "newest": "2026-12-21T16:11:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:58:10+00:00"
+   "newest": "2026-12-21T13:58:08+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 48
+  "ked_global": 49
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Putin praise for giant Arctic gasfield once slated for exports to China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W0FH:0-putin-praise-for-giant-arctic-gasfield-once-slated-for-exports-to-china/",
+   "published_utc": "2026-12-21T16:04:54+00:00",
+   "title_original": "Putin praise for giant Arctic gasfield once slated for exports to China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7272c08bde272541"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1799,23 +1816,6 @@
    "live_wire": false,
    "manual": false,
    "id": "da932ae8406e2cd6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea says central bank move will not undermine BOK's creditworthiness or independence",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W01Z:0-south-korea-says-central-bank-move-will-not-undermine-bok-s-creditworthiness-or-independence/",
-   "published_utc": "2026-12-21T03:47:13+00:00",
-   "title_original": "South Korea says central bank move will not undermine BOK's creditworthiness or independence",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "04eb465bd0b9b1d5"
   },
   {
    "source_id": "gn_jp_yahoo",
