@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-21T14:53:01.683856+00:00",
- "collected_at_utc": "2026-12-21T14:53:01.683856+00:00",
+ "generated_at_utc": "2026-12-21T15:02:57.962489+00:00",
+ "collected_at_utc": "2026-12-21T15:02:57.962489+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 311,
   "korea": 722
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "sem resposta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-21T14:48:51+00:00"
+   "newest": "2026-12-21T14:58:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-20T01:48:20+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-21T22:30:53+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-21T22:16:10+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T14:42:00+00:00"
+   "newest": "2026-12-21T15:02:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-20T12:11:15+00:00"
+   "newest": "2026-12-20T14:08:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T13:04:00+00:00"
+   "newest": "2026-12-21T14:49:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 41
+  "ked_global": 42,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
