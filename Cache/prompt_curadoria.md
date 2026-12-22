@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T12:52:54.584355+00:00
+Última coleta: 2026-12-22T13:02:53.636703+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK research does not back relocation to Sejong, report authors say
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
   - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi received an offer from the Liberal Democratic Party and the League of Diet Members Pro
   - [japan] The U.S. will pass the chip export control bill, Tokyo Vitron Technology and Nikon may be affected | Technolog
   - [taiwan] Taiwan's export orders in November reached a record level, with the fastest pace of growth on record, driven b
-  - [taiwan] Taiwan November export orders hit record level at fastest pace on record from solid AI demand
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T12:52:54+00:00",
+      "published_utc": "2026-12-22T13:02:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
