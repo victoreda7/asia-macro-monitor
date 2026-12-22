@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T13:52:49.495550+00:00
+Última coleta: 2026-12-22T14:03:04.946717+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -26,6 +26,7 @@ Total: 3000 manchetes
   - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
   - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
+  - [korea] Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
   - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
   - [china] What to Know About the New Bill to Block China's Access to U.S. Chips — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese automakers gain market share in Europe ahead of import cap
   - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
-  - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T13:52:49+00:00",
+      "published_utc": "2026-12-22T14:03:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
