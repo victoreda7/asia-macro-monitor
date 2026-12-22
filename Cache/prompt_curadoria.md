@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T10:12:52.461412+00:00
+Última coleta: 2026-12-22T10:22:51.804550+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          897
+  🇯🇵 Japão          1064
+  🇨🇳 China          896
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [japan] Government revise infrastructure export strategy “2030 order value target to 50 trillion yen”
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says
   - [japan] Bank of Japan Likely to Raise Rate in March — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4
   - [japan] Oasis Active Value Two Says Launched Tender Offer For Tokyu REIT Inc For 203,000 Yen Per Investment Unit
   - [china] Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions
-  - [china] Financial Times: China convenes chip manufacturers to assess the impact of the new US chip export control law 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T10:12:52+00:00",
+      "published_utc": "2026-12-22T10:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
