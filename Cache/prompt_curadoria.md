@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T08:33:00.783140+00:00
+Última coleta: 2026-12-22T08:42:53.521219+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          898
+  🇯🇵 Japão          1063
+  🇨🇳 China          899
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
   - [korea] Samsung, SK Hynix shares fall as US House passes China AI chip export controls
+  - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
   - [taiwan] Taiwan November export orders jump 79.4% year-on-year
   - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
   - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
@@ -41,7 +43,6 @@ Total: 3000 manchetes
   - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
   - [japan] Mitsui Matsushima Holdings Co Ltd - To Buy Back Up To 5.3% Own Shares Worth 5 Billion Yen
   - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
-  - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
   - [korea] [KH Explains] BOK, other nonpublic institutions face relocation uncertainty
   - [china] NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Ren
   - [china] China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years
   - [china] China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's le
   - [korea] “Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real
-  - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T08:33:01+00:00",
+      "published_utc": "2026-12-22T08:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T08:33:00.783140+00:00",
- "collected_at_utc": "2026-12-22T08:33:00.783140+00:00",
+ "generated_at_utc": "2026-12-22T08:42:53.521219+00:00",
+ "collected_at_utc": "2026-12-22T08:42:53.521219+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 898,
+  "japan": 1063,
+  "china": 899,
   "taiwan": 308,
   "korea": 730
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 35.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:41:00+00:00"
+   "newest": "2026-12-22T08:15:37+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T08:27:03+00:00"
+   "newest": "2026-12-22T08:40:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T07:42:53+00:00"
+   "newest": "2026-12-22T08:30:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-22T09:40:00+09:00"
+   "newest": "2026-12-22T14:30:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T17:30:28+09:00"
+   "newest": "2026-12-22T17:40:51+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:34:36+00:00"
+   "newest": "2026-12-22T05:16:12+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:11:56+00:00"
+   "newest": "2026-12-22T08:12:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T08:32:02+00:00"
+   "newest": "2026-12-22T08:40:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:33:45+00:00"
+   "newest": "2026-12-22T00:26:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:12:19+00:00"
+   "newest": "2026-12-22T08:33:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 150
+  "ked_global": 151
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X0IN:0-shanghai-pharmaceuticals-holding-partners-to-set-up-innovation-industry-investment-fund/",
+   "published_utc": "2026-12-22T08:40:33+00:00",
+   "title_original": "Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8de55bd49157ab03"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -363,6 +380,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b2f804cbd1dd7143"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpTb1E5bXpiMHA2NGZNS3BZWnFFUkxyU3NTaG1tWUVTTkt4OTg3MmFBNVlSYVlrR1k4NnBNY1poTGxPQU44dFJnZGtuTURVblU3MEpNUUlmT0QwZjJXSUYtNXVHSVJ1bXhEcXlXOGFOaVVpc1BVN1JoYmp3b3d4Ui1EOGhoX0FGckhKc0hEUnVjNGx5Y21IUkZjSTNKVDBYNWRRMWY2U0Z2a2VCdGNBZTlR?oc=5",
+   "published_utc": "2026-12-22T08:15:37+00:00",
+   "title_original": "Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c014a7adb4e8365c"
   },
   {
    "source_id": "investing_live",
@@ -759,23 +793,6 @@
    "live_wire": true,
    "manual": false,
    "id": "85dd5f2d519681ee"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpTb1E5bXpiMHA2NGZNS3BZWnFFUkxyU3NTaG1tWUVTTkt4OTg3MmFBNVlSYVlrR1k4NnBNY1poTGxPQU44dFJnZGtuTURVblU3MEpNUUlmT0QwZjJXSUYtNXVHSVJ1bXhEcXlXOGFOaVVpc1BVN1JoYmp3b3d4Ui1EOGhoX0FGckhKc0hEUnVjNGx5Y21IUkZjSTNKVDBYNWRRMWY2U0Z2a2VCdGNBZTlR?oc=5",
-   "published_utc": "2026-12-22T06:56:00+00:00",
-   "title_original": "Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c014a7adb4e8365c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1423,6 +1440,23 @@
    "id": "644b26ea00f550aa"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
+   "published_utc": "2026-12-22T04:02:00+00:00",
+   "title_original": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "683935d77160fa13"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's yuan holds steady as investors eye US inflation",
@@ -1706,6 +1740,24 @@
    "id": "fb32a7ec0343bf00"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank launched a 247 billion yuan overnight reverse repurchase operation today",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWkFsbzVDenRvUUtFbEF5ZTV4MnY4SGUyRmhJT2JyVHJUOXMtWFlPaF9abmo4Vml5MGo0aFlpRXU0YnZZNHlZVTQ0ZkFaa1Ewd2lkUVpjR3pqOW90Vk9OWVM5WV9fTDFGbUwwX012NUhZeVRlVzlHSUk1bGpTdkl5U0NVbHNtTHpXal80RQ?oc=5",
+   "published_utc": "2026-12-22T02:01:13+00:00",
+   "title_original": "央行今日开展2470亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fda0e9037ce2834b"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027",
@@ -1721,23 +1773,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1d53187bd3bf4afc"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E05B:0-oasis-management-to-launch-tender-offers-for-three-japanese-reits-worth-up-to-about-274-billion-yen-nikkei-says/",
-   "published_utc": "2026-12-22T01:56:29+00:00",
-   "title_original": "Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Says",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d1cf46734b8d77e4"
   },
   {
    "source_id": "ft",
@@ -1829,6 +1864,24 @@
    "id": "6b891db47b12f4db"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "조선일보",
+   "title_en": "Byeong-do Han said, “The Bank of Korea has to be in Seoul to protect its monetary policy independence.”",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0s4YmRkVTh0c0Y5QkVpS2hxdkpiNXJvZGNVQU0wclZXalBOTVp3WlVRTWxFLUdueFM4eW1YM0lCaGhoZkczMERmZXdmbjBNU2lYU2dSMFFMMkJvVXZCa2ZFX3NYdnhNZmRTNTJWRXJraFJ3cFZ0OFB1el9PdTdUWm40aVd5UQ?oc=5",
+   "published_utc": "2026-12-22T01:29:45+00:00",
+   "title_original": "한병도 \"한은, 서울에 있어야만 통화정책 독립성 지켜지는 건 아냐\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "17836e96309e14ce"
+  },
+  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound",
@@ -1898,24 +1951,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5049ba2698812a26"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "조선일보",
-   "title_en": "Byeong-do Han said, “The Bank of Korea has to be in Seoul to protect its monetary policy independence.”",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0s4YmRkVTh0c0Y5QkVpS2hxdkpiNXJvZGNVQU0wclZXalBOTVp3WlVRTWxFLUdueFM4eW1YM0lCaGhoZkczMERmZXdmbjBNU2lYU2dSMFFMMkJvVXZCa2ZFX3NYdnhNZmRTNTJWRXJraFJ3cFZ0OFB1el9PdTdUWm40aVd5UQ?oc=5",
-   "published_utc": "2026-12-22T01:21:00+00:00",
-   "title_original": "한병도 \"한은, 서울에 있어야만 통화정책 독립성 지켜지는 건 아냐\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "17836e96309e14ce"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2834,23 +2869,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f344f952fe09e1d0"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
-   "published_utc": "2026-12-21T09:47:49+00:00",
-   "title_original": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "683935d77160fa13"
   },
   {
    "source_id": "gn_kr_ked",
@@ -52016,23 +52034,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e0f41c57a2a50092"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFM2STRjZnYzZGk5cHJsOXZsWjNQZnItSVV1OVpXLUpHWk9HYklUT3J5ODAwLTNGWnJDRW9SRHZFTTJodmxjaXFuZC12YzdrVGhfSzNuSVFlLVRrcFRQX19fUXcwOWxmMEJMNXVkeUdkNkFrYkJvRjhUQTFDbUhEQXluVngtQUJsMlV1NHBtRFNoS2JXYzhtVHBCcWRMd2c5eFY0V01FcVpuem42eFFRU19uQ3VNbVJtXzBn?oc=5",
-   "published_utc": "2026-11-30T17:22:00+00:00",
-   "title_original": "Athens Trial Opens in $895 Million Chinese Import Tax Fraud Probe",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d9d3f21167fd94db"
   },
   {
    "source_id": "manual_ia",
