@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T21:12:55.196304+00:00
+Última coleta: 2026-12-22T21:20:33.115359+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          904
+  🇯🇵 Japão          1059
+  🇨🇳 China          903
   🇹🇼 Taiwan         320
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] Nomura Real Estate Hidden Income Additional Taxation
   - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
   - [japan] Elon Musk's huge semiconductor factory "TerraFab" with a total construction cost of 20 trillion yen starts, an
   - [japan] Will the Bank of Japan's interest rate hike change the way we buy cars without losing money? Half of the peopl
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
   - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
   - [china] China’s yuan expected to strengthen in 2027 after rallying against US dollar
-  - [china] What to Know About the New Bill to Block China's Access to U.S. Chips — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T21:12:55+00:00",
+      "published_utc": "2026-12-22T21:20:33+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
