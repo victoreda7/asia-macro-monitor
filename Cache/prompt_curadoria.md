@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T10:32:51.316870+00:00
+Última coleta: 2026-12-22T10:42:52.411801+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          896
+  🇯🇵 Japão          1062
+  🇨🇳 China          898
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curb
+  - [china] Intel lands China AI chip commitments potentially worth over $20 billion - report
   - [china] Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG
   - [japan] Government revise infrastructure export strategy “2030 order value target to 50 trillion yen”
   - [taiwan] U.S. chip export control raises concerns about AI, stocks tumble as Taiwan dollar ends 2-year rise
@@ -36,6 +38,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan November export orders hit record level at fastest pace on record from solid AI demand
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
   - [taiwan] Taiex ends down as U.S. House passes chip export control bill
+  - [korea] South Korea's K-Bio Technology Exports Fall for First Time in Four Years
   - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
   - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
   - [korea] Instead of Cutting Industrial Electricity Rates... Will Household Rates Be Adjusted?
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Ibiden Says US Chip Demand Leaves No Room for Chinese Customers
   - [korea] Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk
   - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
-  - [japan] Oasis Active Value Two - Launched Tender Offer For Comforia Residential REIT Inc For 99,600 Yen Per Investment
-  - [china] China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures
-  - [china] Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T10:32:52+00:00",
+      "published_utc": "2026-12-22T10:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
