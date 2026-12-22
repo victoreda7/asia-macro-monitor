@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T08:53:04.342601+00:00
+Última coleta: 2026-12-22T09:02:50.668818+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
+  - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
   - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
   - [korea] Samsung, SK Hynix shares fall as US House passes China AI chip export controls
   - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
@@ -47,7 +49,6 @@ Total: 3000 manchetes
   - [china] NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Ren
   - [china] China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports
   - [korea] Samsung chip division employees to receive 100 pct bonus in H2
-  - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
   - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
   - [japan] Japan's nominal GDP set to top 700 tril. yen for 1st time
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged
   - [japan] BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years
   - [china] China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's le
-  - [korea] “Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T08:53:04+00:00",
+      "published_utc": "2026-12-22T09:02:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
