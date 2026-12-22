@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T10:02:55.184299+00:00
+Última coleta: 2026-12-22T10:12:52.461412+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
+  🇯🇵 Japão          1063
   🇨🇳 China          897
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
@@ -36,8 +36,10 @@ Total: 3000 manchetes
   - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
   - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
   - [korea] Instead of Cutting Industrial Electricity Rates... Will Household Rates Be Adjusted?
+  - [korea] “If the Bank of Korea lowers the reserve ratio, there are concerns about a decline in trust in monetary policy
   - [korea] Samsung, SK Hynix shares fall as US House passes China AI chip export controls
   - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
+  - [japan] Japan Says US Chip Curbs Could Hurt Others’ Sovereignty
   - [taiwan] Taiwan November export orders jump 79.4% year-on-year
   - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
   - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Oasis Active Value Two Says Launched Tender Offer For Tokyu REIT Inc For 203,000 Yen Per Investment Unit
   - [china] Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions
   - [china] Financial Times: China convenes chip manufacturers to assess the impact of the new US chip export control law 
-  - [japan] Sell orders centered on semiconductor-related stocks with a decline in the Nikkei Stock Average
-  - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T10:02:55+00:00",
+      "published_utc": "2026-12-22T10:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

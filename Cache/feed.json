@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T10:02:55.184299+00:00",
- "collected_at_utc": "2026-12-22T10:02:55.184299+00:00",
+ "generated_at_utc": "2026-12-22T10:12:52.461412+00:00",
+ "collected_at_utc": "2026-12-22T10:12:52.461412+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
+  "japan": 1063,
   "china": 897,
   "taiwan": 311,
-  "korea": 728
+  "korea": 729
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T09:55:58+00:00"
+   "newest": "2026-12-22T10:06:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T09:16:01+00:00"
+   "newest": "2026-12-22T10:00:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T18:51:00+09:00"
+   "newest": "2026-12-22T19:01:19+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:26:35+00:00"
+   "newest": "2026-12-22T09:14:56+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:24:02+00:00"
+   "newest": "2026-12-22T09:58:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:34:00+00:00"
+   "newest": "2026-12-22T09:46:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:58:59+00:00"
+   "newest": "2026-12-22T08:45:54+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:00:01+00:00"
+   "newest": "2026-12-22T08:31:32+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 159
+  "ked_global": 160
  },
  "items": [
   {
@@ -351,7 +351,7 @@
    "source_name": "Investing.com",
    "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
    "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-   "published_utc": "2026-12-22T09:55:01+00:00",
+   "published_utc": "2026-12-22T10:00:20+00:00",
    "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
    "region": "china",
    "topics": [
@@ -677,6 +677,24 @@
    "id": "44d414a8f9a87069"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "이데일리",
+   "title_en": "“If the Bank of Korea lowers the reserve ratio, there are concerns about a decline in trust in monetary policy.” The National Assembly pointed out this even 5 years ago",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWp5VVJaUnJWVkJ5eUFST3ViSGtpVVVYRnRyZTRPQThPaERJR01OZl9odnNmVGNDXzdGdUNxZURYd2Fld0V1N0JmbmJSaXBydFA5YzdJeWZkbVRPbGlQajRFTlR0REFIa0tPS19oWk9Ea09kYW5mcHA1RDFoRmR6Rg?oc=5",
+   "published_utc": "2026-12-22T08:31:32+00:00",
+   "title_original": "\"한은 적립률 낮추면 통화정책 신뢰 저하 우려\"…국회, 5년 전에도 지적",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "59f53f043fd226e1"
+  },
+  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Samsung, SK Hynix shares fall as US House passes China AI chip export controls",
@@ -710,6 +728,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c014a7adb4e8365c"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpTb1E5bXpiMHA2NGZNS3BZWnFFUkxyU3NTaG1tWUVTTkt4OTg3MmFBNVlSYVlrR1k4NnBNY1poTGxPQU44dFJnZGtuTURVblU3MEpNUUlmT0QwZjJXSUYtNXVHSVJ1bXhEcXlXOGFOaVVpc1BVN1JoYmp3b3d4Ui1EOGhoX0FGckhKc0hEUnVjNGx5Y21IUkZjSTNKVDBYNWRRMWY2U0Z2a2VCdGNBZTlR?oc=5",
+   "published_utc": "2026-12-22T08:15:37+00:00",
+   "title_original": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f2d4439c0061c1d1"
   },
   {
    "source_id": "investing_live",
@@ -51999,40 +52034,6 @@
    "live_wire": false,
    "manual": false,
    "id": "26d1bb72633fb774"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "Iwaki Credit Union, which has been rocked by scandals, faces a headwind from rising interest rates, and is at a critical moment to rebuild its independence...Direct interview with Chairman Shigeru Kane, a native of Japan | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966269?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-30T21:00:00+00:00",
-   "title_original": "不祥事に揺れた｢いわき信組｣に金利上昇の逆風､自立再建へ正念場…生え抜きの金成茂理事長に直撃インタビュー | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "82c3b728716fe605"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "“Are employment support businesses really evil?” Companies that use them, experts, and businesses engage in heated debate, and how to think about the future of working disabled people | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965165?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-30T21:00:00+00:00",
-   "title_original": "｢雇用支援ビジネスは本当に悪なのか｣利用企業と有識者､業者が激論､働く障害者の未来をどう考えるか | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1d33eef07ff111f"
   },
   {
    "source_id": "manual_ia",
