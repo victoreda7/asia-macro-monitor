@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T18:04:07.046506+00:00",
- "collected_at_utc": "2026-12-22T18:04:07.046506+00:00",
+ "generated_at_utc": "2026-12-22T18:12:52.290331+00:00",
+ "collected_at_utc": "2026-12-22T18:12:52.290331+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 906,
-  "taiwan": 320,
+  "china": 905,
+  "taiwan": 321,
   "korea": 718
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T17:42:56+00:00"
+   "newest": "2026-12-22T18:02:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T13:06:48+00:00"
+   "newest": "2026-12-22T12:00:08+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T18:03:00+00:00"
+   "newest": "2026-12-22T18:11:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T15:01:32+00:00"
+   "newest": "2026-12-22T13:57:16+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T15:16:26+00:00"
+   "newest": "2026-12-22T17:50:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 209
+  "ked_global": 210
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain",
+   "url": "https://www.tradingview.com/news/stocktwits:5b0936163094b:0-dan-ives-warns-us-chip-curbs-could-trigger-chinese-rare-earth-retaliation-mp-crml-usar-stocks-gain/",
+   "published_utc": "2026-12-22T18:03:27+00:00",
+   "title_original": "Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "861e810b6d2218f6"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securities",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yQnRKTnpXR213UWNaSTREcG9FWFYxQ01oRldIVXd5Y1RNYVlkTEJSc1dJcC0zVWxwcGo1OTBhY0VWT1d1b0M5WFRwOU82NTJkbXJUU0hEMFlnUUFCVkE?oc=5",
+   "published_utc": "2026-12-22T17:50:00+00:00",
+   "title_original": "美祭出口管制重燃晶片戰疑慮歐股收高不受影響| 證券",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "06a652c3c3b636bb"
+  },
   {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
@@ -500,23 +535,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8880447a654cc92f"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
-   "published_utc": "2026-12-22T15:01:32+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "923f5cc931b1cd9b"
   },
   {
    "source_id": "investing_econ",
@@ -705,6 +723,23 @@
    "live_wire": true,
    "manual": false,
    "id": "368e0a9a832e44e6"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
+   "published_utc": "2026-12-22T12:18:15+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4261ae6834c75bd1"
   },
   {
    "source_id": "gn_kr_ked",
@@ -1609,23 +1644,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1b9424bca13815c5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie",
-   "url": "https://www.tradingview.com/news/tradingview:42cc98b561a18:0-key-facts-gsk-gets-eu-bexsero-approval-names-keyuan-for-shingrix-agrees-to-end-potential-china-rsv-tie/",
-   "published_utc": "2026-12-22T08:00:00+00:00",
-   "title_original": "Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9e6889e2e33e7e24"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52021,24 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "df8dc6e7ff054ab9"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "www.mrjjxw.com",
-   "title_en": "The central bank conducted an overnight reverse repurchase operation of RMB 1.397 billion, with an interest rate of 1.25%.",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92dGlnWDdBS1g2VlRxcVEtTGNxOEQwTG5ObWZmOGx3N1gxN0JSczZDSEdwMkpJRUFZWHB4eS05REk3UFJIbUdsRGhyblEzRHFMVXFXYXRzb0tGUkpnUjYyOFlrT0JuQQ?oc=5",
-   "published_utc": "2026-12-01T01:22:07+00:00",
-   "title_original": "央行进行13970亿元人民币隔夜逆回购操作，操作利率为1.25%",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2bbda890245a29e5"
   },
   {
    "source_id": "manual_ia",

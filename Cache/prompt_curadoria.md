@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T18:04:07.046506+00:00
+Última coleta: 2026-12-22T18:12:52.290331+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
-  🇨🇳 China          906
-  🇹🇼 Taiwan         320
+  🇨🇳 China          905
+  🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
+  - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
   - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] China Chip Crackdown Sends Coherent Stock Tumbling
   - [china] Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths
@@ -26,7 +28,6 @@ Total: 3000 manchetes
   - [taiwan] Modernizing Export Controls Act | Keyword News
   - [china] Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund
   - [china] China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease
-  - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
   - [china] Chinese semiconductor body calls for countermeasures against US action
   - [china] Shenghe Resources Says To Sell Stakes In Four Firms For Total 1.8 Billion Yuan
   - [china] Chinese automakers are over 10% of the European market for 2026
@@ -38,6 +39,7 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's November unemployment rate lowest in 26 years
   - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
+  - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
   - [korea] Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
   - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
   - [china] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ
   - [china] FirstFT: US Congress passes strong curbs on AI chip exports to China
-  - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curbs
-  - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curb
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T18:04:07+00:00",
+      "published_utc": "2026-12-22T18:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
