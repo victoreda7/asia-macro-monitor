@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T05:22:49.214873+00:00
+Última coleta: 2026-12-22T05:32:54.354827+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          891
+  🇯🇵 Japão          1069
+  🇨🇳 China          892
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  729
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
+  - [china] FirstFT: US lawmakers back curbs on AI chip exports to China
+  - [korea] EU trade talks leave Korean automakers in limbo
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
+  - [china] China summons its chipmakers over threat from new US export controls
   - [japan] Indicators for Core CPI
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] Chinese Chip Equipment Stocks Broadly Higher
   - [china] CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES
-  - [china] On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7060 TUES VS 6.7083
-  - [japan] Japan Inc's $160bn overseas borrowing binge runs into a sliding yen
-  - [korea] South Korea Creates 4.5% Emergency Credit, Eases Youth Housing Loan Rules [2027 Economic Policy Direction]
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T05:22:49+00:00",
+      "published_utc": "2026-12-22T05:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
