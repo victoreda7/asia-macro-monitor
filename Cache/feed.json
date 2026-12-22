@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T05:32:54.354827+00:00",
- "collected_at_utc": "2026-12-22T05:32:54.354827+00:00",
+ "generated_at_utc": "2026-12-22T05:42:49.691686+00:00",
+ "collected_at_utc": "2026-12-22T05:42:49.691686+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 892,
+  "japan": 1067,
+  "china": 893,
   "taiwan": 309,
-  "korea": 730
+  "korea": 731
  },
- "elapsed_s": 35.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 219,
+   "count": 215,
    "error": "",
    "newest": "2026-12-22T05:30:58+00:00"
   },
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T05:25:24+00:00"
+   "newest": "2026-12-22T05:38:46+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T05:31:00+00:00"
+   "newest": "2026-12-22T05:41:39+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:23:13+00:00"
+   "newest": "2026-12-22T05:31:48+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 131
+  "ked_global": 132
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+   "url": "https://www.koreaherald.com/article/10977332",
+   "published_utc": "2026-12-22T05:34:33+00:00",
+   "title_original": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ecd0e2cf915afc62"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister",
+   "url": "https://www.koreaherald.com/article/10977329",
+   "published_utc": "2026-12-22T05:34:15+00:00",
+   "title_original": "Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister",
+   "region": "korea",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "15e3c60df299f607"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -398,6 +432,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d9a262d4152fbdb9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China vows to safeguard development interests after US chip export curbs",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N468079:0-china-vows-to-safeguard-development-interests-after-us-chip-export-curbs/",
+   "published_utc": "2026-12-22T05:24:04+00:00",
+   "title_original": "China vows to safeguard development interests after US chip export curbs",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "307ff5d913eb69ec"
   },
   {
    "source_id": "tradingview_live",
@@ -1637,23 +1689,6 @@
    "live_wire": true,
    "manual": false,
    "id": "60dc9c40752783f6"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56UWJhX3BRZFl1amlWWHZySS1ac2pYS3NCbDFQUGNCMThPMjltZmM5M1dBaHZwekQ2R2RjdmZOUWlaMk9acmpvUnZraVl6eHRxeVV1Ry1tS0Vhdw?oc=5",
-   "published_utc": "2026-12-21T21:00:07+00:00",
-   "title_original": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34d28961c04684bc"
   },
   {
    "source_id": "investing_live",
@@ -51991,40 +52026,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6a4802a44a6aba95"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda shows recognition of continuing interest rate hikes, plans to make decisions including next meeting Speech in Nagoya (Chukyo TV NEWS)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Cdm02c1pIVThrYUhnTERHYWtkUXBpQUxmNGEzZG5XYTVxSVRxeHBDZ3JPX2FjTldqdU1ldElGbEQ5UWs2dElWM2hoVmpyMFI5VVBEdHZpUXA2T2ZwWHVlVHF0TDZ3U1RERGp6NEYtNTUwbElxTFA1YnBibEJNbms?oc=5",
-   "published_utc": "2026-11-30T10:08:00+00:00",
-   "title_original": "日銀・植田総裁 引き続き利上げを進める認識を示す 次回会合含め判断へ 名古屋で講演（中京テレビＮＥＷＳ）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "74888fd617849eff"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)",
-   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261130e.html",
-   "published_utc": "2026-11-30T10:00:00+00:00",
-   "title_original": "Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026)",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c3c1e317ce52330e"
   },
   {
    "source_id": "manual_ia",

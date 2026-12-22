@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T05:32:54.354827+00:00
+Última coleta: 2026-12-22T05:42:49.691686+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          892
+  🇯🇵 Japão          1067
+  🇨🇳 China          893
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  730
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
+  - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
   - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
   - [china] FirstFT: US lawmakers back curbs on AI chip exports to China
   - [korea] EU trade talks leave Korean automakers in limbo
+  - [china] China vows to safeguard development interests after US chip export curbs
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
   - [china] China summons its chipmakers over threat from new US export controls
   - [japan] Indicators for Core CPI
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea’s central bank hits out at government over possible relocation
   - [korea] South Korean shares edge down after US approves chip control bill
   - [korea] South Korea sees stronger economic growth next year, aims to target inequality
-  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
-  - [china] Chinese Chip Equipment Stocks Broadly Higher
-  - [china] CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T05:32:54+00:00",
+      "published_utc": "2026-12-22T05:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
