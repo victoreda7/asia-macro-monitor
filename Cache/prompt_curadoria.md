@@ -7,23 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T07:43:01.627916+00:00
+Última coleta: 2026-12-22T07:52:49.663318+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
+  🇯🇵 Japão          1062
   🇨🇳 China          899
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  732
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
+  - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
+  - [japan] Oasis Active Value Two - Launched Tender Offer For Comforia Residential REIT Inc For 99,600 Yen Per Investment
+  - [china] Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4
   - [japan] Oasis Active Value Two Says Launched Tender Offer For Tokyu REIT Inc For 203,000 Yen Per Investment Unit
   - [china] Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions
-  - [china] Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4
   - [china] Financial Times: China convenes chip manufacturers to assess the impact of the new US chip export control law 
   - [japan] Sell orders centered on semiconductor-related stocks with a decline in the Nikkei Stock Average
   - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
-  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
   - [japan] Mitsui Matsushima Holdings Co Ltd - To Buy Back Up To 5.3% Own Shares Worth 5 Billion Yen
   - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China's central bank launches 247 billion yuan reverse repurchase operation
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
   - [china] China summons its chipmakers over threat from new US export controls
-  - [china] Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round
-  - [korea] Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T07:43:02+00:00",
+      "published_utc": "2026-12-22T07:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
