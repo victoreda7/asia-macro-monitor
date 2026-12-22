@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T11:12:52.095289+00:00
+Última coleta: 2026-12-22T11:22:47.597889+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
+  🇯🇵 Japão          1061
   🇨🇳 China          899
-  🇹🇼 Taiwan         312
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [china] Intel wins China purchase commitments for AI chips worth up to $22B: report
+  - [taiwan] November export orders hit record, soaring nearly 80% year-on-year
   - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
   - [china] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ
   - [china] FirstFT: US Congress passes strong curbs on AI chip exports to China
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japanese Government Bonds Held by the Bank of Japan
   - [japan] JGB Monthly Newsletter (December 2026)
   - [china] Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie
-  - [china] Key facts: Intel's China chip orders pending; deposits may fund plants; Seeking Alpha keeps Buy
-  - [china] Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T11:12:52+00:00",
+      "published_utc": "2026-12-22T11:22:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
