@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T19:52:50.994009+00:00",
- "collected_at_utc": "2026-12-22T19:52:50.994009+00:00",
+ "generated_at_utc": "2026-12-22T20:02:50.379429+00:00",
+ "collected_at_utc": "2026-12-22T20:02:50.379429+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1057,
+  "japan": 1056,
   "china": 904,
-  "taiwan": 321,
+  "taiwan": 322,
   "korea": 718
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T19:45:47+00:00"
+   "newest": "2026-12-22T19:51:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T10:45:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T17:42:26+00:00"
+   "newest": "2026-12-22T19:52:41+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T19:51:53+00:00"
+   "newest": "2026-12-22T20:01:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 220
+  "ked_global": 221
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver",
+   "url": "https://www.tradingview.com/news/gurufocus:cda6cb58c094b:0-intel-s-20-billion-in-china-ai-chip-commitments-could-take-years-to-deliver/",
+   "published_utc": "2026-12-22T19:49:14+00:00",
+   "title_original": "Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "29a18b04888b4756"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -554,6 +571,23 @@
    "id": "8880447a654cc92f"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
+   "published_utc": "2026-12-22T15:01:32+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "923f5cc931b1cd9b"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Chinese semiconductor body calls for countermeasures against US action",
@@ -740,23 +774,6 @@
    "live_wire": true,
    "manual": false,
    "id": "368e0a9a832e44e6"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
-   "published_utc": "2026-12-22T12:18:15+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4261ae6834c75bd1"
   },
   {
    "source_id": "gn_kr_ked",
@@ -1592,23 +1609,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2ae04b3a016491c6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wednesday",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X00U:0-kurabo-industries-ltd-to-buy-back-up-to-5-0-of-own-shares-worth-8-2-billion-yen-before-market-open-on-wednesday/",
-   "published_utc": "2026-12-22T08:06:32+00:00",
-   "title_original": "Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wednesday",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "eea177bef0c4f65c"
   },
   {
    "source_id": "gn_kr_bok",
@@ -3993,6 +3993,23 @@
    "live_wire": false,
    "manual": false,
    "id": "84d774e67889b326"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "AI investment to underpin global growth, Taiwan's exports set to stay strong in 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTcyLVdZTldrdjM0X29sVGVHcll3RVprUjNOU2pJczBHX0tKTE1UWUxiNkthZGlFaGQwQTlJaFVzMEZTNHdqUXUxcENyRmF2RDkxRDFLZDFYZXhmOHFXNWZfVTVWY2FWS3dPQVZ6NHFVb2sxcDVpX0ttdVgyUFJSWWI2bmhYWHFueW01LWZ6dEdlWEFvekE?oc=5",
+   "published_utc": "2026-12-21T07:24:50+00:00",
+   "title_original": "AI investment to underpin global growth, Taiwan's exports set to stay strong in 2027",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e544acc6d7887dfe"
   },
   {
    "source_id": "investing_econ",
@@ -52021,24 +52038,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1c66a6b6147434c2"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 1, it launched an overnight reverse repurchase operation of 1.397 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wek1lenA3M095eGpVamNlemRSWENlc3p5SlhST1FnRHBGb3djVml5eGVfdGh3VUtqN19iLU01em95RVZHeXUyVEpuY0xtVGdxT0VIVElIanh3R2NRQ0E?oc=5",
-   "published_utc": "2026-12-01T01:26:06+00:00",
-   "title_original": "央行：12月1日开展了13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b2ee3f9b0d51237"
   },
   {
    "source_id": "manual_ia",
