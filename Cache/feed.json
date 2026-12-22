@@ -1,40 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T03:23:07.484308+00:00",
- "collected_at_utc": "2026-12-22T03:23:07.484308+00:00",
+ "generated_at_utc": "2026-12-22T03:32:50.160201+00:00",
+ "collected_at_utc": "2026-12-22T03:32:50.160201+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 888,
+  "japan": 1070,
+  "china": 889,
   "taiwan": 312,
-  "korea": 731
+  "korea": 729
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -73,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 218,
+   "count": 219,
    "error": "",
-   "newest": "2026-12-22T00:55:14+00:00"
+   "newest": "2026-12-22T01:52:42+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T03:18:23+00:00"
+   "newest": "2026-12-22T03:25:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-19T13:21:13+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-22T12:30:20+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-22T12:25:49+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T03:21:32+00:00"
+   "newest": "2026-12-22T03:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T20:00:33+00:00"
+   "newest": "2026-12-22T02:01:16+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,15 +339,50 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:21:00+00:00"
+   "newest": "2026-12-22T03:30:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 118,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 119
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "KBC광주방송",
+   "title_en": "Do-Geol Ahn \"Bonk relocation to regional areas is separate from damage to monetary policy independence\"",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0waF9pOVlIdUN4cHhUMjlhcUFhM3NVNWRVX00tOTlHNVlCZWU1d3dGU01Ed29kMW4zZWllWjVIdnlRSGxldExjZ255M0JyS1Z4eEJOdU9INl82MjhMY0Q0aw?oc=5",
+   "published_utc": "2026-12-22T03:30:01+00:00",
+   "title_original": "안도걸 \"한은 지방 이전, 통화정책 독립성 훼손과 별개\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "792f09a2fc488ea1"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+   "published_utc": "2026-12-22T03:20:30+00:00",
+   "title_original": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dcacf9a90b200e24"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -369,16 +404,17 @@
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
-   "title_en": "生産者物価4カ月ぶり鈍化も…韓国銀行「物価上昇圧力は変わらず」（中央日報日本語版）",
+   "title_en": "Producer prices slow for the first time in four months...Bank of Korea: ``Price upward pressure remains unchanged'' (JoongAng Ilbo Japanese version)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iM1duam1xQ1dzeHVqN29tOE50aldaQVYxNUxQa3FycHlNbjIwVG1ZODV1U1dsUEkxaHdmQzlQOTY1TUM5ZzBuZThMN1dXZ1kwWlFkQ2JmSFpaODV5VXU2Nm9YeWJldU9iR0NtVWVfWFhsQkFEaHkxcDRpMlhoeHc?oc=5",
    "published_utc": "2026-12-22T03:06:41+00:00",
    "title_original": "生産者物価4カ月ぶり鈍化も…韓国銀行「物価上昇圧力は変わらず」（中央日報日本語版）",
    "region": "korea",
    "topics": [
+    "monetary",
     "inflation"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "2b0087c1ede1c522"
@@ -16891,23 +16927,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -17101,6 +17120,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -27234,6 +27270,24 @@
    "live_wire": false,
    "manual": false,
    "id": "a5107a037a1df817"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's finance minister warns market over yen moves | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83X3dGNkJLeVc4RXBmNy1DQmZLNlBReE13QWh1WnhuUW9LZHk0ejFiTFhHbFFTUk1md3FvTmNjNjlSUm1SSmVRbTZsR3RmQ09oT1pxdUVPRUVKVWg4bTBlclJ1dw?oc=5",
+   "published_utc": "2026-12-10T08:00:00+00:00",
+   "title_original": "Japan's finance minister warns market over yen moves | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6ac761e421f6c871"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51972,58 +52026,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7185076a26bc44ea"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "[Exclusive] Chey Tae-won's SK hynix Eyes Ohio Fab to Meet AI Demand, Avoid Tariffs",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HM1dsckRJc3dEX0Z5TGJBWlB1LUhOdXBnY1p3WFhXSFdKSHFKTl9LcjF2STRjNFBrLXdFeVhIaFptOENEVVlINkhhUHp1bWZGMC1V?oc=5",
-   "published_utc": "2026-11-30T08:40:35+00:00",
-   "title_original": "[Exclusive] Chey Tae-won's SK hynix Eyes Ohio Fab to Meet AI Demand, Avoid Tariffs",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e1d1fadd11fab0f8"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04dHc2aWE0Y2xFOTdrcl9vZTZoNElGVzltNUd1blhPQ0djMU9CRkhtdHdweTZsMkE4eWFVRlk3bGkzMW9JYURhYzhVcFEzWWpIN3c?oc=5",
-   "published_utc": "2026-11-30T08:36:25+00:00",
-   "title_original": "National tax revenue exceeded 400 trillion won for the first time this year. It is analyzed that cor..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "95f282e43fb71d51"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81c0gwYkNWYWNSbmxKOTM4Skxtc2tyaGc2N0NoXzRQam1feUtVcGJxMGF3ZDIza2V2dXphUlFzSWthVlV5Z1U0RmlWTnFzT2ptUVE?oc=5",
-   "published_utc": "2026-11-30T08:36:24+00:00",
-   "title_original": "With the largest government budget ever worth 821 trillion won set for final deliberation by the Nat..",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cf8da3a723755a1b"
   },
   {
    "source_id": "manual_ia",

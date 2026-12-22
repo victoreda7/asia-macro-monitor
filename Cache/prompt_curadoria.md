@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T03:23:07.484308+00:00
+Última coleta: 2026-12-22T03:32:50.160201+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          888
+  🇯🇵 Japão          1070
+  🇨🇳 China          889
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [korea] Do-Geol Ahn "Bonk relocation to regional areas is separate from damage to monetary policy independence"
+  - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
   - [japan] Finance Minister Katayama and other cabinet ministers hold talks to formulate budget for next year
-  - [korea] 生産者物価4カ月ぶり鈍化も…韓国銀行「物価上昇圧力は変わらず」（中央日報日本語版）
+  - [korea] Producer prices slow for the first time in four months...Bank of Korea: ``Price upward pressure remains unchan
   - [japan] Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estat
   - [china] Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LR
   - [china] Chip Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pu
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [japan] Japan bond yields rise with US rates on tightening bets
   - [korea] Bank of Korea, “Price stability in the second half of 2028”… With a base interest rate of 3.25%, the loan inte
-  - [japan] Interest Rate (December 21 2026)
-  - [korea] Lee Yeon-bok, Lu Ching Lai Join 160-Chef Restaurant Team Battle in Culinary Class Wars 3
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T03:23:07+00:00",
+      "published_utc": "2026-12-22T03:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
