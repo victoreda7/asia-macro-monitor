@@ -7,17 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T01:42:55.297508+00:00
+Última coleta: 2026-12-22T01:53:22.284725+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1079
-  🇨🇳 China          885
+  🇯🇵 Japão          1075
+  🇨🇳 China          886
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  725
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean shares edge down after US approves chip control bill
+  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
+  - [korea] South Korea sees stronger economic growth next year, aims to target inequality
+  - [china] Chinese Chip Equipment Stocks Broadly Higher
+  - [china] CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES
   - [china] On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7060 TUES VS 6.7083
+  - [japan] Japan Inc's $160bn overseas borrowing binge runs into a sliding yen
+  - [korea] South Korea Creates 4.5% Emergency Credit, Eases Youth Housing Loan Rules [2027 Economic Policy Direction]
   - [china] Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Mark
   - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
   - [china] The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a
@@ -49,14 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices
   - [china] Kansai business delegation meets with Chinese vice prime minister, calls for relaxation of stricter export reg
   - [korea] Samsung Stock Jumps 4.2% as Korea's December Chip Exports Surge 237%
-  - [korea] SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029
-  - [china] AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales
-  - [china] Nvidia Stock Edges Lower as House Votes on China Chip Curbs
-  - [china] Russia’s Putin praises giant Arctic gas field once intended for exports to China
-  - [korea] South Korea freezes Q1 2027 electricity rates, mulls doubling fuel-cost cap
-  - [china] Argentina taps China facility to ease debt repayment concerns
-  - [taiwan] TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape
-  - [china] Putin praise for giant Arctic gasfield once slated for exports to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T01:42:55+00:00",
+      "published_utc": "2026-12-22T01:53:22+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

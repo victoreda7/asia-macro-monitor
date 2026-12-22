@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T01:42:55.297508+00:00",
- "collected_at_utc": "2026-12-22T01:42:55.297508+00:00",
+ "generated_at_utc": "2026-12-22T01:53:22.284725+00:00",
+ "collected_at_utc": "2026-12-22T01:53:22.284725+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1079,
-  "china": 885,
+  "japan": 1075,
+  "china": 886,
   "taiwan": 311,
-  "korea": 725
+  "korea": 728
  },
- "elapsed_s": 37.3,
+ "elapsed_s": 42.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T22:51:55+00:00"
+   "newest": "2026-12-21T23:00:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T01:15:52+00:00"
+   "newest": "2026-12-22T01:45:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T01:12:20+00:00"
+   "newest": "2026-12-22T01:42:36+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T10:29:00+09:00"
+   "newest": "2026-12-22T10:52:13+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T01:30:55+00:00"
+   "newest": "2026-12-22T01:52:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:05:52+00:00"
+   "newest": "2026-12-22T01:40:02+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T01:20:38+00:00"
+   "newest": "2026-12-22T01:48:19+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T00:50:19+00:00"
+   "newest": "2026-12-22T01:33:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,14 +343,99 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 108
+  "ked_global": 109
  },
  "items": [
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korean shares edge down after US approves chip control bill",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X019:0-south-korean-shares-edge-down-after-us-approves-chip-control-bill/",
+   "published_utc": "2026-12-22T01:49:40+00:00",
+   "title_original": "South Korean shares edge down after US approves chip control bill",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8f22c02ace295b6d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X02H:0-chinese-regulator-to-penalise-fintech-company-over-how-it-disclosed-nvidia-chip-purchase/",
+   "published_utc": "2026-12-22T01:42:42+00:00",
+   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "557103bb6a06ae07"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "South Korea sees stronger economic growth next year, aims to target inequality",
+   "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
+   "published_utc": "2026-12-22T01:42:36+00:00",
+   "title_original": "South Korea sees stronger economic growth next year, aims to target inequality",
+   "region": "korea",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5f34af2c08dad9c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Chinese Chip Equipment Stocks Broadly Higher",
+   "url": "https://www.tradingview.com/news/DJN_DN20261221007301_20261221007301:0-chinese-chip-equipment-stocks-broadly-higher/",
+   "published_utc": "2026-12-22T01:41:00+00:00",
+   "title_original": "Chinese Chip Equipment Stocks Broadly Higher",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c6ed9deaaab35802"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES",
+   "url": "https://www.tradingview.com/news/dpa_afx:0409fe38a83cb:0-china-pboc-conducts-cny247-bln-via-o-n-reverse-repo-tues/",
+   "published_utc": "2026-12-22T01:39:12+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3fd4f1833f3af96a"
+  },
+  {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTFhHZklaV0pHWW1lM21MdTNFcmZxbjVpVTZzaktJWl9YblZyZFZQWWZkNXB0TjdnZnpOUnkySWhzX3lXR3BKTnR5Y09sclFIcjl0M1ZCcGJWTnNxNFhaV0VNdFdHcnVM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3RmN3E4SUNSU3ZtWE43TVBSaW40Q0lFZXJnUXVuTXhrWExPeVR4Z0k0bHNEWnRZZklrTFl3bVg1NE9leGN1aHVuQjhDTlUyOTdubGlqTHBBd1hmVV9vdWNPaEhDcC1vT05Hd0RmeGpNWFJ2YXBSSTUySFFvUkhibENVNm5GbTR4?oc=5",
    "published_utc": "2026-12-22T01:36:38+00:00",
    "title_original": "12月22日央行开展2470亿元隔夜逆回购操作",
    "region": "china",
@@ -362,7 +447,59 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "6f4d3007e9cf0c34"
+   "id": "3759fffdf075ba0c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 TUES VS 6.7083",
+   "url": "https://www.tradingview.com/news/dpa_afx:9507135a43ca0:0-china-sets-yuan-central-parity-at-6-7060-tues-vs-6-7083/",
+   "published_utc": "2026-12-22T01:34:33+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 TUES VS 6.7083",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0ef22041c149bb91"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "bne Intellinews",
+   "title_en": "Japan Inc's $160bn overseas borrowing binge runs into a sliding yen",
+   "url": "https://www.tradingview.com/news/moodys:621d304a0e4c5:0-japan-inc-s-160bn-overseas-borrowing-binge-runs-into-a-sliding-yen/",
+   "published_utc": "2026-12-22T01:34:32+00:00",
+   "title_original": "Japan Inc's $160bn overseas borrowing binge runs into a sliding yen",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c321ddf271076b5f"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "South Korea Creates 4.5% Emergency Credit, Eases Youth Housing Loan Rules [2027 Economic Policy Direction]",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zbHEzOXRsbDMtSmFkTjMyVlVqSFBvbFNmUWN5TFctTklVd21WU3p3UDczRy1DN2NaMmpDUV9XQ2IxemNTVGZnWUczd09qVmk3cWc?oc=5",
+   "published_utc": "2026-12-22T01:33:44+00:00",
+   "title_original": "South Korea Creates 4.5% Emergency Credit, Eases Youth Housing Loan Rules [2027 Economic Policy Direction]",
+   "region": "korea",
+   "topics": [
+    "property",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cb16ed22c1a0495c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -51877,145 +52014,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a82366cf216a5bd5"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Kazuo Ueda gives a speech in Nagoya, reiterating his intention to raise the policy interest rate (Me-Tele (Nagoya TV))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zSGlJRVRCZll6LXFfMm5lbTEzdnBlcHEtQ0VucjhsdHRMRUdQZXBDakVhaGVMQXh1YkZSSDlkbC1HaVBsWm05bmlsQXFnbEo3SHJGNzFEcFhjaEJWYVNxb0wwU3hGc3pOSjFhOEpFRVlpWkhGWTM5VmpJQlktMlE?oc=5",
-   "published_utc": "2026-11-30T07:58:01+00:00",
-   "title_original": "日銀の植田和男総裁が名古屋で講演 政策金利を引き上げる考えを改めて示す （メ〜テレ（名古屋テレビ））",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a7e0808dfb96ee1"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Gigabyte says it followed export rules after Shanghai server report",
-   "url": "https://focustaiwan.tw/business/202611300010",
-   "published_utc": "2026-11-30T07:56:58+00:00",
-   "title_original": "Gigabyte says it followed export rules after Shanghai server report",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fa1a19e81441b560"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "US shuts China's Singapore-Malaysia GPU route; provinces offer up to 40% subsidies for homegrown AI compute",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdU5kb3o4VXJ3dWs1VlhoN0pqY0RvMUs5UG00dVptdkJBWDlQTHlFbFBTUHNKbWF6QUZodkEwRVBoUjR5N2pWdUluTmU3b0h6Y1d4TVRtMlhCWVBiaUUxbFhPMUtKZGFhdnAyaUhLRjBhMHhSd0hzWFNZYkRiN2JWbVltOTloMkZGUHN6RVRjR0M2Rjg0SVg3SGZ6N0lpdw?oc=5",
-   "published_utc": "2026-11-30T07:54:45+00:00",
-   "title_original": "US shuts China's Singapore-Malaysia GPU route; provinces offer up to 40% subsidies for homegrown AI compute",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "69627b1ae18bf62a"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Bank of Japan chief Ueda says stock slump won't deter rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
-   "published_utc": "2026-11-30T07:44:10+00:00",
-   "title_original": "Bank of Japan chief Ueda says stock slump won't deter rate hikes",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "462da5fddb8d7703"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Commentary: AI’s Weak Link Is Infrastructure, Not Chips",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnNRcDB5MEdMWjQ1SV9qZ1hPSHQyR2doVHlDaGxnQTFPX29nNnEwdlNSVzJVYmxGVkkyZGk2V3Vqc2t0cUtCMEVsb0p0QlFTSjhBUkZYekdXdEhIemJvUy14SlY4TzNoN3Y0WVFjUGM2djJnT2xrdFN1Z1U4M1Q0ZzlDSzhtVURzUzM4dEhvWmdBZGhYZ1FSN20wUlhGZzJNb1JkZ0piNVhvTms?oc=5",
-   "published_utc": "2026-11-30T07:41:00+00:00",
-   "title_original": "Commentary: AI’s Weak Link Is Infrastructure, Not Chips",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "07fd33d1f42de032"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Bank of Japan Governor Ueda: Interest rate hikes will be “appropriately determined at every meeting, including the next”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83490",
-   "published_utc": "2026-11-30T07:22:24+00:00",
-   "title_original": "日銀 植田総裁 利上げは“次回含め毎回の会合で適切に判断”",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "57c4d57588f70d93"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock price rose by more than 1,300 yen, recovered to the 60,000 yen level, bought orders for AI and semiconductors",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83540",
-   "published_utc": "2026-11-30T07:16:43+00:00",
-   "title_original": "株価 1300円以上値上がり 6万円台を回復 AIや半導体に買い注文",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a63aaa5e0edb54a7"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor says he will make an appropriate decision at every meeting, including the next one, to raise interest rates, also mentioning the risk of upside in prices (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Sa0VOekpFcF9Mai1nemVuNnYtTDU5RUVOYUNTa1VHSE9UUDNyUjBuWWZFYjRRek12UHVUVUVnNlNQWG4xeHNWRHMzUWwtdjRTOV81cHFUYkJFZGpyV1hJMjE5WmlzUDJfbGoyWnVkZjRvajMxejlHWUFSV3lCOU0?oc=5",
-   "published_utc": "2026-11-30T07:13:32+00:00",
-   "title_original": "日銀総裁 利上げ「次回含め毎会合で適切に判断」 物価の上振れリスクにも言及（テレビ朝日系（ANN））",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "167c38af2d6a61cf"
   },
   {
    "source_id": "manual_ia",
