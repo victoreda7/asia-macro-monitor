@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T11:03:10.234694+00:00
+Última coleta: 2026-12-22T11:12:52.095289+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          898
+  🇯🇵 Japão          1062
+  🇨🇳 China          899
   🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  727
 
@@ -20,6 +20,7 @@ Total: 3000 manchetes
   - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
   - [china] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ
   - [china] FirstFT: US Congress passes strong curbs on AI chip exports to China
+  - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curbs
   - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curb
   - [china] Intel lands China AI chip commitments potentially worth over $20 billion - report
   - [china] Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG
@@ -33,7 +34,6 @@ Total: 3000 manchetes
   - [china] Chinese automakers gain market share in Europe ahead of import cap
   - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
-  - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
   - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
   - [japan] The Bank of Japan made the right decision to raise interest rates, and the overall impact will be neutral - Ke
   - [japan] The U.S. will pass the chip export control bill, Tokyo Vitron Technology and Nikon may be affected | Technolog
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T11:03:10+00:00",
+      "published_utc": "2026-12-22T11:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

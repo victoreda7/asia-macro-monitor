@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T11:03:10.234694+00:00",
- "collected_at_utc": "2026-12-22T11:03:10.234694+00:00",
+ "generated_at_utc": "2026-12-22T11:12:52.095289+00:00",
+ "collected_at_utc": "2026-12-22T11:12:52.095289+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1063,
-  "china": 898,
+  "japan": 1062,
+  "china": 899,
   "taiwan": 312,
   "korea": 727
  },
- "elapsed_s": 32.5,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T11:02:04+00:00"
+   "newest": "2026-12-22T11:04:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T10:30:54+00:00"
+   "newest": "2026-12-22T10:54:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T08:29:49+00:00"
+   "newest": "2026-12-22T11:07:49+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:24:52+00:00"
+   "newest": "2026-12-22T09:57:19+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:50:52+00:00"
+   "newest": "2026-12-22T05:34:49+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T10:54:15+00:00"
+   "newest": "2026-12-22T11:11:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:27:24+00:00"
+   "newest": "2026-12-22T10:57:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 165
+  "ked_global": 166
  },
  "items": [
   {
@@ -398,6 +398,25 @@
    "live_wire": false,
    "manual": false,
    "id": "636a43ed7e02863d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Chip, AI stocks slide as Congress advances bill to tighten China export curbs",
+   "url": "https://www.tradingview.com/news/seekingalpha:3b940ee1d094b:0-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curbs/",
+   "published_utc": "2026-12-22T10:37:20+00:00",
+   "title_original": "Chip, AI stocks slide as Congress advances bill to tighten China export curbs",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e70ddaae753b4eb3"
   },
   {
    "source_id": "tradingview_live",
@@ -625,24 +644,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ffe6de54a728a729"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures will be taken | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVlVWbFhYUTUwQUxVREhEaUVEQ1NfYk9Wa0N5VWhHc2ZtUGFEamtJdGd3a2dMbVRWOHhCVXl6ZGJOcmZ1clNFeTQxMFhuVHo1T1BvRkZqYkdVN0c2dVE?oc=5",
-   "published_utc": "2026-12-22T09:11:00+00:00",
-   "title_original": "美國會通過AI晶片出口管制法案中國商務部：將採取反制措施| 兩岸",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0706a09cca78363"
   },
   {
    "source_id": "nhk_politics",
@@ -1388,6 +1389,24 @@
    "id": "23b15d0c8adfaf40"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures will be taken | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVlVWbFhYUTUwQUxVREhEaUVEQ1NfYk9Wa0N5VWhHc2ZtUGFEamtJdGd3a2dMbVRWOHhCVXl6ZGJOcmZ1clNFeTQxMFhuVHo1T1BvRkZqYkdVN0c2dVE?oc=5",
+   "published_utc": "2026-12-22T06:22:00+00:00",
+   "title_original": "美國會通過AI晶片出口管制法案中國商務部：將採取反制措施| 兩岸",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0706a09cca78363"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Japan's nominal GDP set to top 700 tril. yen for 1st time",
@@ -1686,23 +1705,6 @@
    "id": "4957c26c87792e5a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Chinese Cars Keep Surging in Europe as Import Cap Starts",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222000030:0-chinese-cars-keep-surging-in-europe-as-import-cap-starts/",
-   "published_utc": "2026-12-22T05:14:00+00:00",
-   "title_original": "Chinese Cars Keep Surging in Europe as Import Cap Starts",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7370db2369085ade"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "China summons its chipmakers over threat from new US export controls",
@@ -1719,6 +1721,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a584258064680dc3"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "How China is manufacturing a new world order",
+   "url": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26",
+   "published_utc": "2026-12-22T05:00:05+00:00",
+   "title_original": "How China is manufacturing a new world order",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "641404e35f7456df"
   },
   {
    "source_id": "boj_whatsnew",
@@ -52020,23 +52039,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a9f811a5d5273358"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT",
-   "url": "https://www.tradingview.com/news/macenews:db713517e094b:0-japan-oct-employment-up-350-000-y-y-at-69-00-million-for-3rd-straight-rise-after-rising-330-000-in-sept/",
-   "published_utc": "2026-11-30T23:33:00+00:00",
-   "title_original": "JAPAN OCT EMPLOYMENT UP 350,000 Y/Y AT 69.00 MILLION FOR 3RD STRAIGHT RISE, AFTER RISING 330,000 IN SEPT",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "19545e9832e08285"
   },
   {
    "source_id": "manual_ia",
