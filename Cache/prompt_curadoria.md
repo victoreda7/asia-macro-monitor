@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T01:23:11.752075+00:00
+Última coleta: 2026-12-22T01:32:54.522723+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1081
-  🇨🇳 China          881
-  🇹🇼 Taiwan         313
+  🇯🇵 Japão          1080
+  🇨🇳 China          883
+  🇹🇼 Taiwan         312
   🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
+  - [china] The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a
+  - [china] The central bank launches 247 billion yuan overnight reverse repurchase operation
   - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
   - [japan] Bank of Japan Accounts (December 20)
   - [korea] Coway Co., Ltd. Reports BEREX Revenue of KRW 720.6B, Expands Globally
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Risin
   - [china] Bundesbank: China's global competition has become a hindrance to German export growth | International
   - [japan] Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027
-  - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
-  - [japan] PharmAla Reports First Profitable Fiscal Year, Return Of U.S. Rights To Ala-002 And Japanese Patent Grant
-  - [china] China's exports of rare earth magnets to the United States increased by 20% in November, while exports to Japa
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T01:23:12+00:00",
+      "published_utc": "2026-12-22T01:32:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

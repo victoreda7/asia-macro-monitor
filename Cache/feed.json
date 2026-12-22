@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T01:23:11.752075+00:00",
- "collected_at_utc": "2026-12-22T01:23:11.752075+00:00",
+ "generated_at_utc": "2026-12-22T01:32:54.522723+00:00",
+ "collected_at_utc": "2026-12-22T01:32:54.522723+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1081,
-  "china": 881,
-  "taiwan": 313,
+  "japan": 1080,
+  "china": 883,
+  "taiwan": 312,
   "korea": 725
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T01:15:43+00:00"
+   "newest": "2026-12-22T01:15:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-21T23:30:31+00:00"
+   "newest": "2026-12-22T01:12:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T09:06:27+09:00"
+   "newest": "2026-12-22T10:29:42+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T11:06:00+00:00"
+   "newest": "2026-12-22T01:21:14+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T01:10:55+00:00"
+   "newest": "2026-12-22T01:30:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,66 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:01:00+00:00"
+   "newest": "2026-12-22T01:13:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 106
+  "ked_global": 107
  },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95458",
+   "published_utc": "2026-12-22T01:25:59+00:00",
+   "title_original": "「薬価改定」全体の48％引き下げ調整 物価高で一部引き上げも",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "396e559ba4e2c0c0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a bidding volume of 247 billion yuan and a winning bid of 247 billion yuan. The operating interest rate was 1.25%, the same as before.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVEyaWlZeUZ4TTdIU21OejRHMXRTNEZaSTNXVU9nYk1KUHlINmkwWno0WUtXTUlLU2FWUkdza19lS3FtR3Fuc2RZZlBmX3M4ZHItdzZUVjhULWZPS0FTbVJMM2lsUHRxbmFncUgxQWlCVjNid252ZDRkd1l0SHVFVHpsY2plT3lPdnlYVjhaOWE0ZHBzSHc?oc=5",
+   "published_utc": "2026-12-22T01:21:14+00:00",
+   "title_original": "中国央行：今日开展2470亿元隔夜逆回购操作，投标量2470亿元，中标量2470亿元，操作利率为1.25%，与此前持平。",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5049ba2698812a26"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "The central bank launches 247 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Y2cxazhweGU2M3lLOVFfdjhJY04xVmlkeGJRVkV3WGFoaWRFaFMzZmxPTTFJRjItMjMzYTBWNThvNzJleWpRNXFadXJ2clpIbnY4?oc=5",
+   "published_utc": "2026-12-22T01:21:00+00:00",
+   "title_original": "央行开展2470亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cdce0d3d6154bbcd"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "OhmyNews",
@@ -16294,23 +16347,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16504,6 +16540,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51963,58 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0dd64f0ec9fe032c"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Stock prices “will rise significantly in the long run” Bank of Japan Governor Ueda (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Rd25ZRkR6akNyNlN4V3lTYWlUTEw1RFBFWEpKWEpoRVduS052c2ROZUtUaXdBamtCYzhrVEQyWUJ0Ump2SEJxa3hiTmRCRFV6cGczRW9PcmZhYmlGenZTWDVJTnlJSHJ6Zzh1OGx3MWtDOHNRcXhMNmp3eUhxWE0?oc=5",
-   "published_utc": "2026-11-30T06:37:45+00:00",
-   "title_original": "株価「長い目で見れば大きく上昇」 植田日銀総裁（時事通信）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "25f756a0b7be039b"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Micron warns of tighter DRAM supply in 2027 and 2028",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTVFU0Vyd1lDRlEteWV4NWkyOE5iVTlpSnNNVjItaVh2RGFFXzdVTXJSUG40eDkyWG4wYjYyenVXN2s1aGFnd2lsSkE3QzNVdkhjTWlIeTR0bGJubUM0YURibk1NZVFyYmpNSEdaNHI4ZDM0dHBjNjJ5QW12WERDVkZR?oc=5",
-   "published_utc": "2026-11-30T06:36:20+00:00",
-   "title_original": "Micron warns of tighter DRAM supply in 2027 and 2028",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4a469ec0e5b5f0e"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Director Kamiyama emphasizes the role of central bank money in tokenized finance (new economy)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzNDNktsc2c3ZWRYdk5pa1hyYV81VWdyd3BYNGx0YktWWFRWYXdaRUFRT04zZzBYX21FQktfRG9vSGhnaVFFempnd09TY1ZKXzlGVDFCVE5EUDVScXpPYV82dDk2anhnSlBiS2Z4U1J6aTJvTzY5SWN5WXFSaTFKNTczNmtLQ0NnX0szM3RR?oc=5",
-   "published_utc": "2026-11-30T06:34:35+00:00",
-   "title_original": "日銀・神山理事、トークン化金融で中央銀行マネーの役割を強調 (あたらしい経済)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "27d36841dc0f5a50"
   },
   {
    "source_id": "manual_ia",
