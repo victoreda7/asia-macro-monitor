@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T23:32:51.497751+00:00
+Última coleta: 2026-12-22T23:42:53.677705+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
+  🇯🇵 Japão          1060
   🇨🇳 China          905
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  715
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [korea] From supporting low-income finance to the Bank of Korea’s ticketing power… Bank of Korea is reluctant to revie
   - [japan] Bank Of Japan Minutes On Tap For Wednesday
+  - [korea] Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months
   - [japan] Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade
+  - [china] China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips
   - [japan] The final stages of next year's budget draft today's second day of ministerial negotiations
   - [japan] Nomura Real Estate Hidden Income Additional Taxation
   - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese automakers are over 10% of the European market for 2026
   - [china] Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support
   - [china] Applied Materials vs. SanDisk: AMAT seen as better hold amid China export risk
-  - [korea] BOK research does not back relocation to Sejong, report authors say
-  - [korea] ASML vs SK Hynix: which holds up better amid sector volatility
-  - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T23:32:51+00:00",
+      "published_utc": "2026-12-22T23:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

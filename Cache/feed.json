@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T23:32:51.497751+00:00",
- "collected_at_utc": "2026-12-22T23:32:51.497751+00:00",
+ "generated_at_utc": "2026-12-22T23:42:53.677705+00:00",
+ "collected_at_utc": "2026-12-22T23:42:53.677705+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1059,
+  "japan": 1060,
   "china": 905,
   "taiwan": 321,
-  "korea": 715
+  "korea": 714
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 35.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T19:56:08+00:00"
+   "newest": "2026-12-22T22:00:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:09:09+00:00"
+   "newest": "2026-12-22T20:29:19+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T23:31:53+00:00"
+   "newest": "2026-12-22T23:42:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 243
+  "ked_global": 244
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222006567:0-nikkei-may-decline-amid-concerns-about-higher-energy-costs-market-talk/",
+   "published_utc": "2026-12-22T23:42:00+00:00",
+   "title_original": "Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "70286475b9851c95"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -415,6 +432,23 @@
    "id": "b4504b6304a5cd10"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스로드",
+   "title_en": "Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52MDZUT01xSUhLYUt5WlU4VjJvSm9zM3d2ZUJqU2Z3WmlkR2I5NVhLSmRjNVlRalZRZkdubGZUZW5KX09yQ2VLcTBRQ2ZreUdjUnRQZHpUVmVVNEVyTzkxVVFBc2dIRXFIcFh30gFvQVVfeXFMTjEtS0hnVFRVY2pnTEItVFEzOElLbWo0VEx2WW8wMHk0QmNZZWd4OUF4emI3cVBsQnVCQURoRjFvNXZ0b2FDeHc3b0tMVG45SHVRZ3ljM21JQlNqUnpkaElnSXBLNUhPblZHcFNCN204?oc=5",
+   "published_utc": "2026-12-22T22:27:27+00:00",
+   "title_original": "한국은행 금리전망 21개 점… 6개월 뒤 달라진 기준금리",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a93e899823e1645a"
+  },
+  {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
    "title_en": "Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade",
@@ -430,6 +464,23 @@
    "live_wire": false,
    "manual": false,
    "id": "153ad4dde2c06eb6"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
+   "published_utc": "2026-12-22T22:00:00+00:00",
+   "title_original": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6bb259b82e6fbb70"
   },
   {
    "source_id": "nhk_politics",
@@ -1395,25 +1446,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e70ddaae753b4eb3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Chip, AI stocks slide as Congress advances bill to tighten China export curb",
-   "url": "https://www.tradingview.com/news/seekingalpha:3b940ee1d094b:0-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curb/",
-   "published_utc": "2026-12-22T10:37:20+00:00",
-   "title_original": "Chip, AI stocks slide as Congress advances bill to tighten China export curb",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "120bd6a11040a256"
   },
   {
    "source_id": "investing_live",
@@ -52002,40 +52034,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf3b6509ec036564"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합뉴스",
-   "title_en": "Morgan Stanley: “The Bank of Korea will raise interest rates two more times next year… up to 3.75%.”",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZQTFEMGJDZ1RqcnNUNTAycU5yRFVITGs2TWU3LXFxVzBOb1N3QnFSTi1IOWlpLUlvZHNjWElYQ2ZBN0FEOExwamhSM0JQbFJrRkpGcllOVTFlblXSAWBBVV95cUxOYVI1c3Z3RUM0R1E0eDl6cVMyQzJreldneV9Zcl9sNkJjNjFnaEVYZExfLU1KejkwbDBEVmFObDJJQnpPMGRkRUtVajlCVWJrakdIaXVyTEMzOXYzbWotejI?oc=5",
-   "published_utc": "2026-12-01T01:50:46+00:00",
-   "title_original": "모건스탠리 \"한은 내년 금리 2번 더 인상…3.75%까지 올릴 것\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b3db1b595e43dffb"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Tens of Trillions of Won Waiting to Buy the KOSPI Dip? All Eyes on Where Samsung Electronics and SK Hynix’s 44 Trillion Won in Dividends Will Go",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LWE0ySFBIQ0I0eGxJMzB6ek1ZdkNVSDVSckNLemc5T2NXMXZud2h2NzRZd1V6bjFzTkVMQVFMaVZpRDZ2c3V5RUpBYU1WZGM?oc=5",
-   "published_utc": "2026-12-01T01:49:56+00:00",
-   "title_original": "Tens of Trillions of Won Waiting to Buy the KOSPI Dip? All Eyes on Where Samsung Electronics and SK Hynix’s 44 Trillion Won in Dividends Will Go",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "21e9f815b57d139a"
   },
   {
    "source_id": "manual_ia",
