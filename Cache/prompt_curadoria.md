@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T09:13:02.471202+00:00
+Última coleta: 2026-12-22T09:22:53.575458+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1065
-  🇨🇳 China          897
-  🇹🇼 Taiwan         310
+  🇨🇳 China          896
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
   - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
+  - [japan] The U.S. will pass the chip export control bill, Tokyo Vitron Technology and Nikon may be affected | Technolog
   - [taiwan] Taiwan's export orders in November reached a record level, with the fastest pace of growth on record, driven b
   - [taiwan] Taiwan November export orders hit record level at fastest pace on record from solid AI demand
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports
   - [korea] Samsung chip division employees to receive 100 pct bonus in H2
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
-  - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
-  - [japan] Japan's nominal GDP set to top 700 tril. yen for 1st time
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T09:13:02+00:00",
+      "published_utc": "2026-12-22T09:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

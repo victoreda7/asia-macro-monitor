@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T09:13:02.471202+00:00",
- "collected_at_utc": "2026-12-22T09:13:02.471202+00:00",
+ "generated_at_utc": "2026-12-22T09:22:53.575458+00:00",
+ "collected_at_utc": "2026-12-22T09:22:53.575458+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1065,
-  "china": 897,
-  "taiwan": 310,
+  "china": 896,
+  "taiwan": 311,
   "korea": 728
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:52:00+00:00"
+   "newest": "2026-12-22T09:13:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T09:03:51+00:00"
+   "newest": "2026-12-22T09:20:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T08:55:00+00:00"
+   "newest": "2026-12-22T09:06:43+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:26:00+00:00"
+   "newest": "2026-12-22T09:16:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:41:27+00:00"
+   "newest": "2026-12-22T04:26:02+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:16:12+00:00"
+   "newest": "2026-12-22T02:34:36+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:24:45+00:00"
+   "newest": "2026-12-22T08:26:35+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:00:36+00:00"
+   "newest": "2026-12-22T05:01:46+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:00:01+00:00"
+   "newest": "2026-12-22T09:01:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:41:00+00:00"
+   "newest": "2026-12-22T09:05:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 154
+  "ked_global": 155
  },
  "items": [
+  {
+   "source_id": "gn_tw_focus",
+   "source_name": "Focus Taiwan",
+   "title_en": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VeC1HZDdBZ19wR1JrUTFpdVJYQTFoZGVxXzFaWTB5eWhlZ1pncDB1aEpmSU9lTDB1Y1hJdUZCbnhnbVBBaWlqR0NkTVdiQVZzdDVUWTBoYw?oc=5",
+   "published_utc": "2026-12-22T09:13:00+00:00",
+   "title_original": "Taiwan firms to comply with new U.S. chip export rules: Ministry",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "39207adf008044fd"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -379,6 +397,24 @@
    "live_wire": false,
    "manual": false,
    "id": "450a3c00b39c2607"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The U.S. will pass the chip export control bill, Tokyo Vitron Technology and Nikon may be affected | Technology",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44S1VUSUNVaVBRcXA5SkpUckF0TEhFdmJkZ3BLR0dmWGJta01uWkNJeHh6WndJdzEzQkpUVWctQnpUcTAwUENVcHhaVFlSNDJUQ2tHMDNHR2JzbVVWV1E?oc=5",
+   "published_utc": "2026-12-22T09:05:00+00:00",
+   "title_original": "美國會通過晶片出口管制法案東京威力科創、尼康恐受波及| 科技",
+   "region": "japan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "66e1e086bc257714"
   },
   {
    "source_id": "tradingview_live",
@@ -52000,40 +52036,6 @@
    "live_wire": true,
    "manual": false,
    "id": "8a8d055389da8747"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "China controls export of ‘legged’ robots with possible military use",
-   "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19",
-   "published_utc": "2026-11-30T18:06:24+00:00",
-   "title_original": "China controls export of ‘legged’ robots with possible military use",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b677afef11955069"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000",
-   "url": "https://www.tradingview.com/news/gurufocus:8df25758c094b:0-advantest-stocks-jump-6-00-as-chip-test-leader-helps-push-nikkei-above-60-000/",
-   "published_utc": "2026-11-30T18:06:09+00:00",
-   "title_original": "Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c5f2447a8cfd2092"
   },
   {
    "source_id": "manual_ia",
