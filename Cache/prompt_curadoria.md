@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T06:42:51.749963+00:00
+Última coleta: 2026-12-22T06:52:51.501137+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
@@ -17,8 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] [KH Explains] BOK, other nonpublic institutions face relocation uncertainty
+  - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
+  - [china] NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Ren
   - [korea] Samsung chip division employees to receive 100 pct bonus in H2
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
+  - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
   - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
   - [japan] Japan's nominal GDP set to top 700 tril. yen for 1st time
   - [japan] BREAKING NEWS: Japan ranks 23rd in OECD in nominal GDP per capita in 2025: gov't
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
   - [china] China's yuan holds steady as investors eye US inflation
   - [japan] Result of Liquidity Enhancement Auction on December 22, 2026(For JGB Market Special Participants)
-  - [korea] Do-Geol Ahn "Bonk relocation to regional areas is separate from damage to monetary policy independence"
-  - [japan] Finance Minister Katayama and other cabinet ministers hold talks to formulate budget for next year
-  - [korea] Producer prices slow for the first time in four months...Bank of Korea: ``Price upward pressure remains unchan
-  - [japan] Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estat
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T06:42:52+00:00",
+      "published_utc": "2026-12-22T06:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T06:42:51.749963+00:00",
- "collected_at_utc": "2026-12-22T06:42:51.749963+00:00",
+ "generated_at_utc": "2026-12-22T06:52:51.501137+00:00",
+ "collected_at_utc": "2026-12-22T06:52:51.501137+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 734
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 42,
+   "count": 45,
    "error": "",
-   "newest": "2026-12-22T12:29:17+08:00"
+   "newest": "2026-12-22T14:17:25+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T06:37:37+00:00"
+   "newest": "2026-12-22T06:36:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T06:35:49+00:00"
+   "newest": "2026-12-22T06:51:19+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:17:56+00:00"
+   "newest": "2026-12-22T06:24:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T15:36:23+09:00"
+   "newest": "2026-12-22T15:50:05+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T06:42:00+00:00"
+   "newest": "2026-12-22T06:51:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T21:00:07+00:00"
+   "newest": "2026-12-22T01:29:18+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 138
+  "ked_global": 139
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "[KH Explains] BOK, other nonpublic institutions face relocation uncertainty",
+   "url": "https://www.koreaherald.com/article/10977504",
+   "published_utc": "2026-12-22T06:51:19+00:00",
+   "title_original": "[KH Explains] BOK, other nonpublic institutions face relocation uncertainty",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "13d23a1c54d8822d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Threatens to Retaliate Against U.S. Export Controls — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222000249:0-china-threatens-to-retaliate-against-u-s-export-controls-update/",
+   "published_utc": "2026-12-22T06:48:00+00:00",
+   "title_original": "China Threatens to Retaliate Against U.S. Export Controls — Update",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0f7d0d477d425bba"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+   "url": "https://www.tradingview.com/news/stocktwits:917e3e17b094b:0-nvda-mu-sndk-apld-slide-overnight-china-reportedly-weighs-pushback-against-us-chip-bill-targeting-gpu-rentals/",
+   "published_utc": "2026-12-22T06:45:07+00:00",
+   "title_original": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "40883e569a145a7a"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -381,6 +432,23 @@
    "live_wire": false,
    "manual": false,
    "id": "dcacf9a90b200e24"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qTXFYbnJIWkthd0RxOWZrV3hBYWE5Tl9oajhjeHJaOWk2UTBBb00tUEc1NjVBWDJLbkJvNWpFZm1uR1RFRzJrZmthT0tmX3dQNlRCVFBXeXNJZw?oc=5",
+   "published_utc": "2026-12-22T06:24:00+00:00",
+   "title_original": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "23b15d0c8adfaf40"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1449,6 +1517,24 @@
    "id": "6b891db47b12f4db"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92d1paNUE2SmxxMC1kRUdMYm9TMDVtaUlUTG1jTnl1UmdLLXdKS3hLOHZidHZCb0NEN2wydjNKRDQtalNrQk8taGU4UW1wdnVEZ1VzdDJuRXEtR0RQVm5PSy1Kc0VKZUpLeTFnRWxRR2pwcjhBckxYUVFZQkc?oc=5",
+   "published_utc": "2026-12-22T01:29:18+00:00",
+   "title_original": "S. Korean economy to grow 3.9 pct in 2027 on chip boom, consumption rebound",
+   "region": "korea",
+   "topics": [
+    "activity",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e3020456d53e7330"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Market Direct",
@@ -1536,24 +1622,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cdce0d3d6154bbcd"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is located in Seoul.”",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WOXV1Yk1JaW15dC14c3NxRjliSVZQSi1FckliOHZfVkZ5bXR6ZkZmYklzWXhmY1lrcVVYc09WMW50eUdxWVByMUxrUFpNNVJfLTBBM0R1eWFsWF85?oc=5",
-   "published_utc": "2026-12-22T01:13:00+00:00",
-   "title_original": "한병도 \"한국은행 통화정책 독립성, 서울에 있어야만 지켜지는 것 아냐\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5a19533397daae0b"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1676,6 +1744,24 @@
    "live_wire": false,
    "manual": false,
    "id": "67b46e1153d24ed5"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합인포맥스",
+   "title_en": "Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is located in Seoul.”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSWZqaGljQ1p5QUhuU3p3S2pheXpsaGtJU3JDamNleHNmMUtXR0tYYjBPQ0pQOGx1YzNENkhDWDQ2VW9zRENreGJUNEI1dUpHZnplOFplOWZKUE9nWEgwU3I2T29vZmtlR2NuNzB1UlA?oc=5",
+   "published_utc": "2026-12-22T00:55:00+00:00",
+   "title_original": "한병도 \"한은 통화정책 독립성, 서울에 있어야만 지켜지는 것 아냐\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "497621f7bf43d245"
   },
   {
    "source_id": "tradingview_live",
@@ -17555,6 +17641,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -17748,23 +17851,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51945,92 +52031,6 @@
    "live_wire": false,
    "manual": false,
    "id": "705f6e9aca0b787c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "유스연합",
-   "title_en": "Korean economy facing high growth and high interest rates... Bank of Korea hints at possibility of further interest rate hike",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MWmhIYWZvdmJ3Nmx1YlNwb1ZUUkdfNVptZ0w2N2EzeENuU2xWU1N3TkszUVlyYk9ndFR3Sno4SUtHUGpjekprRVBTaXNwRl9IY0Ew?oc=5",
-   "published_utc": "2026-11-30T13:02:19+00:00",
-   "title_original": "고성장, 고금리 국면 맞은 韓 경제…한국은행, 추가 금리 인상 가능성 시사",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a2de7508004ef50f"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Floating mortgage interest rates raised by two banks",
-   "url": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
-   "published_utc": "2026-11-30T12:50:23+00:00",
-   "title_original": "住宅ローン変動金利 2行引き上げ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7120850309fce083"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report",
-   "url": "https://www.tradingview.com/news/stocktwits:160107a41094b:0-sk-hynix-plans-ohio-chip-fab-potentially-putting-intel-s-delayed-campus-to-use-report/",
-   "published_utc": "2026-11-30T12:20:22+00:00",
-   "title_original": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6b56453c859393a1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "NZ Dollar Falls After Chinese PMI Data",
-   "url": "https://www.tradingview.com/news/dpa_afx:a522b1ee33b16:0-nz-dollar-falls-after-chinese-pmi-data/",
-   "published_utc": "2026-11-30T12:16:02+00:00",
-   "title_original": "NZ Dollar Falls After Chinese PMI Data",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "42d6d9bf9124045d"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "China imposes export controls on certain robots, Unitree shares plunge",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
-   "published_utc": "2026-11-30T12:11:00+00:00",
-   "title_original": "China imposes export controls on certain robots, Unitree shares plunge",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "57f277b438b080d2"
   },
   {
    "source_id": "manual_ia",
