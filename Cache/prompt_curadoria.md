@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T04:12:48.476713+00:00
+Última coleta: 2026-12-22T04:22:49.246951+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
+  🇯🇵 Japão          1069
   🇨🇳 China          891
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  727
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea to cut industrial electricity rates, with bigger cuts away from Seoul
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
   - [china] China's yuan holds steady as investors eye US inflation
   - [japan] Result of Liquidity Enhancement Auction on December 22, 2026(For JGB Market Special Participants)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
   - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - An additional 0.25% interest rate hike decided as expe
   - [japan] Bank of Japan Accounts (December 20)
-  - [korea] Coway Co., Ltd. Reports BEREX Revenue of KRW 720.6B, Expands Globally
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T04:12:48+00:00",
+      "published_utc": "2026-12-22T04:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
