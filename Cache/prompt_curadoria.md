@@ -7,22 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T07:12:50.951263+00:00
+Última coleta: 2026-12-22T07:22:50.991352+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
-  🇨🇳 China          899
+  🇯🇵 Japão          1062
+  🇨🇳 China          898
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [japan] Sell orders centered on semiconductor-related stocks with a decline in the Nikkei Stock Average
   - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
+  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
   - [japan] Mitsui Matsushima Holdings Co Ltd - To Buy Back Up To 5.3% Own Shares Worth 5 Billion Yen
   - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
   - [korea] [KH Explains] BOK, other nonpublic institutions face relocation uncertainty
-  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Ren
   - [china] China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports
   - [korea] Samsung chip division employees to receive 100 pct bonus in H2
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
   - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
-  - [korea] North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T07:12:51+00:00",
+      "published_utc": "2026-12-22T07:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
