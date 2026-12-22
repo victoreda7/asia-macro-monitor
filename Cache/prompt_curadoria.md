@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T09:42:51.154960+00:00
+Última coleta: 2026-12-22T09:52:51.860095+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          897
+  🇯🇵 Japão          1065
+  🇨🇳 China          896
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says
+  - [japan] Bank of Japan Likely to Raise Rate in March — Market Talk
   - [korea] Korea to cut industrial electricity rates outside Seoul as incentives to non-capital regions
   - [china] Wilmar International Appoints Kuok Meng Yuan As Deputy COO
   - [china] Chinese automakers gain market share in Europe ahead of import cap
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Financial Times: China convenes chip manufacturers to assess the impact of the new US chip export control law 
   - [japan] Sell orders centered on semiconductor-related stocks with a decline in the Nikkei Stock Average
   - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
-  - [china] First Light News: China Chip Curb Weighs on Sentiment
-  - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T09:42:51+00:00",
+      "published_utc": "2026-12-22T09:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

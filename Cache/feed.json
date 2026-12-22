@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T09:42:51.154960+00:00",
- "collected_at_utc": "2026-12-22T09:42:51.154960+00:00",
+ "generated_at_utc": "2026-12-22T09:52:51.860095+00:00",
+ "collected_at_utc": "2026-12-22T09:52:51.860095+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 897,
+  "japan": 1065,
+  "china": 896,
   "taiwan": 311,
   "korea": 728
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:06:53+00:00"
+   "newest": "2026-12-22T04:22:10+00:00"
   },
   {
    "source_id": "ft",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:13:00+00:00"
+   "newest": "2026-12-22T09:40:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T09:31:06+00:00"
+   "newest": "2026-12-22T09:47:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T18:40:17+09:00"
+   "newest": "2026-12-22T18:49:05+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T18:11:14+09:00"
+   "newest": "2026-12-22T18:44:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:11:56+00:00"
+   "newest": "2026-12-22T08:29:57+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:11:56+00:00"
+   "newest": "2026-12-22T08:29:57+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T09:32:01+00:00"
+   "newest": "2026-12-22T09:51:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:29:18+00:00"
+   "newest": "2026-12-21T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:11:00+00:00"
+   "newest": "2026-12-22T09:34:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 157
+  "ked_global": 158
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X0KO:0-nissan-labour-union-to-ask-for-base-salary-increase-of-15-000-yen-or-more-per-month-for-2027-nikkei-says/",
+   "published_utc": "2026-12-22T09:47:08+00:00",
+   "title_original": "Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ce110d4d88358921"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Bank of Japan Likely to Raise Rate in March — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222000957:0-bank-of-japan-likely-to-raise-rate-in-march-market-talk/",
+   "published_utc": "2026-12-22T09:44:00+00:00",
+   "title_original": "Bank of Japan Likely to Raise Rate in March — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b10a649d7552498a"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -1786,41 +1820,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2b0087c1ede1c522"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estate Investment Corp Units",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47W0M1:0-tokyu-reit-oasis-active-value-two-and-japan-active-value-fund-one-commence-tender-offer-for-tokyu-real-estate-investment-corp-units/",
-   "published_utc": "2026-12-22T03:04:14+00:00",
-   "title_original": "Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estate Investment Corp Units",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "08c8319864342383"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
-   "url": "https://www.tradingview.com/news/stocktwits:4472be9df094b:0-chip-equipment-stocks-are-falling-on-new-china-export-rules-but-retail-traders-are-turning-bullish-on-amat-lrcx-eu-pushes-back-over-potential-asml-impact/",
-   "published_utc": "2026-12-22T02:49:37+00:00",
-   "title_original": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5e883e6f873acd6a"
   },
   {
    "source_id": "gn_asia_bloomberg",
