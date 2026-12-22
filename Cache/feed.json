@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T14:22:50.655732+00:00",
- "collected_at_utc": "2026-12-22T14:22:50.655732+00:00",
+ "generated_at_utc": "2026-12-22T14:33:08.482509+00:00",
+ "collected_at_utc": "2026-12-22T14:33:08.482509+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1060,
-  "china": 901,
+  "japan": 1059,
+  "china": 902,
   "taiwan": 317,
   "korea": 722
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 52.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 212,
    "error": "",
-   "newest": "2026-12-22T12:34:06+00:00"
+   "newest": "2026-12-22T14:30:49+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T14:15:10+00:00"
+   "newest": "2026-12-22T14:27:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T13:54:30+00:00"
+   "newest": "2026-12-22T14:24:42+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:06:45+00:00"
+   "newest": "2026-12-22T13:27:55+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:36:00+00:00"
+   "newest": "2026-12-22T12:17:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T14:22:03+00:00"
+   "newest": "2026-12-22T14:32:36+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 185
+  "ked_global": 186
  },
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Chinese semiconductor body calls for countermeasures against US action",
+   "url": "https://www.investing.com/news/economy-news/chinese-semiconductor-body-calls-for-countermeasures-against-us-action-5100472",
+   "published_utc": "2026-12-22T14:24:42+00:00",
+   "title_original": "Chinese semiconductor body calls for countermeasures against US action",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c7f49290abd4b1da"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -1992,6 +2009,23 @@
    "live_wire": false,
    "manual": false,
    "id": "549870a4319d8a4a"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVFmek5RMmhmcWhyT3hia2w4MEZSSVZPVUh3VGY1OGVBWnpVX1hhQTFuSWw2YVMwYXdXeUU3S053eTFMWGJzQ21mRTk2enBwM0J1NmFFZHIxTmdIZlNmWDhGdk9lYy1YVTB3TWRNTy1qdWx1cUV4aVlEZjRqLVNxMHZickhtTk1VRExxcmt6dnhtbWNSWGZpT0t2T0hYR2FHVS1zc2N4YjBaRzhWeVJpSU1hOURBczFDWXpIdTkzSmh4ak0?oc=5",
+   "published_utc": "2026-12-22T04:57:10+00:00",
+   "title_original": "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d4e61227ab752e64"
   },
   {
    "source_id": "gn_tw_cna",
@@ -52001,42 +52035,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4530c7ac996e95b7"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Japan manufacturing growth picks up in November, PMI shows",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGoxZWtkeXlBUWNDR1NWWUVZVzFZZUdpUFNPanFrUjJEZVpSME94dG1JeFRkQmVacVdZTUVLWjRIRkxKdjE4OC1hd2VGUGNwa21zdnRYSUJpT1lvOU5FaUxaaThhVEFzcWdxX2FtN0xkeXlLOG5wNTVjMmZXdlRoQ3lEN3NDbHEzVlR3eVQxbW1MNkJfYmV2eDhOWHo2cVRf?oc=5",
-   "published_utc": "2026-12-01T00:33:00+00:00",
-   "title_original": "Japan manufacturing growth picks up in November, PMI shows",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f31b18b85b1c2b2"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "팍스경제TV",
-   "title_en": "[Weekend News FULL] The Bank of Korea raised both the base interest rate and the growth rate... 10 cases including \"Continued austerity despite strong growth\"",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LZUtFSVZaSjcta3plZ05abnJ0emhVcnRNX0tZWjFTcVF6Z1VfRno1c1FoMU5rbHNfRklDVWZfNmhxeGdRYjRxUncteWZ3dHdjakxzWXdXZWZBSGlkM0NpOUEtVHlDYnR3?oc=5",
-   "published_utc": "2026-12-01T00:32:50+00:00",
-   "title_original": "[주말뉴스 FULL] 한은, 기준금리·성장률 모두 높였다... \"강한 성장세에 긴축 지속\" 外 10건",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b5fcaea317fb103f"
   },
   {
    "source_id": "manual_ia",
