@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T13:02:53.636703+00:00",
- "collected_at_utc": "2026-12-22T13:02:53.636703+00:00",
+ "generated_at_utc": "2026-12-22T13:12:56.456745+00:00",
+ "collected_at_utc": "2026-12-22T13:12:56.456745+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1060,
-  "china": 899,
-  "taiwan": 315,
-  "korea": 726
+  "china": 900,
+  "taiwan": 316,
+  "korea": 724
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 56,
    "error": "",
-   "newest": "2026-12-22T17:40:43+08:00"
+   "newest": "2026-12-22T20:39:55+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T12:45:03+00:00"
+   "newest": "2026-12-22T13:02:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T10:24:09+00:00"
+   "newest": "2026-12-22T12:53:27+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T10:45:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T13:02:16+00:00"
+   "newest": "2026-12-22T13:12:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:38:16+00:00"
+   "newest": "2026-12-22T12:33:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 177
+  "ked_global": 178
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Applied Materials vs. SanDisk: AMAT seen as better hold amid China export risk",
+   "url": "https://www.investing.com/news/stock-market-news/applied-materials-vs-sandisk-amat-seen-as-better-hold-amid-china-export-risk-93CH-5100142",
+   "published_utc": "2026-12-22T12:56:07+00:00",
+   "title_original": "Applied Materials vs. SanDisk: AMAT seen as better hold amid China export risk",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c52534952ebbed9c"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -364,6 +381,23 @@
    "id": "44bb7ed905470d27"
   },
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "ASML vs SK Hynix: which holds up better amid sector volatility",
+   "url": "https://www.investing.com/news/stock-market-news/asml-vs-sk-hynix-which-holds-up-better-amid-sector-volatility-93CH-5100139",
+   "published_utc": "2026-12-22T12:53:32+00:00",
+   "title_original": "ASML vs SK Hynix: which holds up better amid sector volatility",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e7321dbc2cb4b713"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
@@ -379,6 +413,23 @@
    "live_wire": false,
    "manual": false,
    "id": "23b15d0c8adfaf40"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Taiwan's November unemployment rate lowest in 26 years",
+   "url": "https://focustaiwan.tw/business/202612220022",
+   "published_utc": "2026-12-22T12:39:55+00:00",
+   "title_original": "Taiwan's November unemployment rate lowest in 26 years",
+   "region": "taiwan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "514da65ef92b7c0b"
   },
   {
    "source_id": "gn_tw_cna",
@@ -623,11 +674,11 @@
    "id": "f881f109d1d29e6f"
   },
   {
-   "source_id": "gn_tw_focus",
-   "source_name": "Focus Taiwan",
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
    "title_en": "November export orders hit record, soaring nearly 80% year-on-year",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2d0VWYWY0RGFPTm5TRnprZWx3ZTFBeGluNmdOdXVhblRLWHRxVUpYcTFIY0VCRkdjbmU4RDFOcW8yWjB3X190WkF1UkxyaXdtWElkU2hnSQ?oc=5",
-   "published_utc": "2026-12-22T11:07:00+00:00",
+   "url": "https://focustaiwan.tw/business/202612220020",
+   "published_utc": "2026-12-22T11:07:49+00:00",
    "title_original": "November export orders hit record, soaring nearly 80% year-on-year",
    "region": "taiwan",
    "topics": [
@@ -637,7 +688,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "24ae824c7f7cc779"
+   "id": "7a678dc5b05accc7"
   },
   {
    "source_id": "tradingview_live",
@@ -51986,58 +52037,6 @@
    "live_wire": false,
    "manual": false,
    "id": "982063c3d29e72bc"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "S. Korea Exports Extend Robust Growth Despite AI Market Rout",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmdCN3ZSV2JfOEdabk1VTm1iWDloVmtsSFoxbUM0OXNLWXJwYVRwN0RWZkRYSGRLX1RJSG96WDRDNGp6WG82YzFDNjhyRVBRUDB0eUtnUkdRdTlwVnZoUmw0TFNmMEJTOFg2SHBfQ19keGJOVnRsVzNwdVZVVm9BX3d6TjhxTFYxY24wWVlwWFg2ODNnd192ODBQbUN1ZUpxczBwWl9RaHVwOFRyYUYwdVlsSnI?oc=5",
-   "published_utc": "2026-12-01T00:19:00+00:00",
-   "title_original": "S. Korea Exports Extend Robust Growth Despite AI Market Rout",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e721d6daee4fe1b0"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴데일리 경제",
-   "title_en": "Raising the base interest rate and ‘releasing malicious money’, putting pressure on prices again… Double hardship for ordinary people due to ‘populist poison’",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEYWVJNnFCUDdvMFMyajBZWHRKU0w3Z2ZnNjVCQnFwQVROZUF4dGpabElCeFVzcTdYdXczc3h3RkE5eF91cFFOVm02WWlGWUVvaXlLaVRRWGdJbHdWZGhSQ3AtcjRNU1RNZFRUZVN4ckwtTmc1ZlJVVmVuUdIBgAFBVV95cUxNRnBsRnd2cE4wVjU3eWtJMXVmZUNMU3Z4RDFNN3E1NHRPWm5RUnJvY0xMN2FNTFJYT0ZWdUFlQTBYcVY3VXNHM2IzS0ozNkpVTE50YWI5VWxUdVVEQ2k5UDUxSEdDNFZOa1ZTYVg1Sm9Zc1NyMnhUWDZ3RkRnc0xsQQ?oc=5",
-   "published_utc": "2026-12-01T00:17:00+00:00",
-   "title_original": "기준금리 올려놓고 與 '악성 돈 풀기', 또 물가 압박 … '포퓰리즘 독약'에 서민 이중고",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "aca4fe885004529c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "팝콘뉴스",
-   "title_en": "Woori Bank raises deposit and savings interest rates to reflect base interest rate increase",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9scjRTUE5xblBzZVI3MldyZ3lTVVZyQ0pTbW9SNlJwVWhWSDdneTVzUmJYY205bkVvcGxGRkV5YUFWd3kzV1NzXzIzUzJoZERlMUZuQVY2emtJaUFwNjUzNUtGRWVSSzBhamdVYUF1QdIBckFVX3lxTE9Gbld0RmVIaGpyblNqMUo4a1AxbTVFS2hfWEluYlBHb29qY3k5bTFEcThIT0pLcXU3a05ISHowOWpsZ3lBMm55NmpHN2wxU21BY2tFdHJFZGFCck4weDQ5Y2pySElkNDFUM3czbGtuZjI2UQ?oc=5",
-   "published_utc": "2026-12-01T00:15:32+00:00",
-   "title_original": "우리은행, 기준금리 인상 반영해 예·적금 금리 상향",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "25aafb192a2148bc"
   },
   {
    "source_id": "manual_ia",
