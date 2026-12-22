@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T23:42:53.677705+00:00
+Última coleta: 2026-12-22T23:52:51.564729+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
-  🇨🇳 China          905
+  🇯🇵 Japão          1061
+  🇨🇳 China          904
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [japan] Minutes of the Monetary Policy Meeting on October 29 and 30, 2026
   - [japan] Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Shenghe Resources Says To Sell Stakes In Four Firms For Total 1.8 Billion Yuan
   - [china] Chinese automakers are over 10% of the European market for 2026
   - [china] Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support
-  - [china] Applied Materials vs. SanDisk: AMAT seen as better hold amid China export risk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T23:42:53+00:00",
+      "published_utc": "2026-12-22T23:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
