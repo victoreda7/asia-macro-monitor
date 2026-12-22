@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-21T23:52:51.537751+00:00",
- "collected_at_utc": "2026-12-21T23:52:51.537751+00:00",
+ "generated_at_utc": "2026-12-22T00:03:11.707564+00:00",
+ "collected_at_utc": "2026-12-22T00:03:11.707564+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 312,
   "korea": 722
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -174,22 +190,6 @@
    "newest": "2026-12-19T19:46:00+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-22T05:05:00+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-22T07:38:37+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-21T23:51:00+00:00"
+   "newest": "2026-12-22T00:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T23:24:00+00:00"
+   "newest": "2026-12-21T23:42:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,28 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 96
+  "ked_global": 97,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned",
+   "url": "https://www.tradingview.com/news/tradingview:d708eaee044a7:0-key-facts-sk-hynix-q3-net-profit-falls-58-supply-booked-to-2029-2026-returns-planned/",
+   "published_utc": "2026-12-22T00:00:00+00:00",
+   "title_original": "Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "72eb1083770ebbdd"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -3004,9 +3023,9 @@
    "source_id": "gn_kr_bok",
    "source_name": "Chosunbiz",
    "title_en": "Bank for International Settlements responds to controversy over relocation of Bank of Korea: “Central bank independence protects monetary policy”",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRENhZmQ4RWFfZW1mLVRIaDJvTVJJQVBhLTF5ZVZLV1JYSTVtQ0dIUVFteF9kMGEyNC1oOXk3TE5OczFFN3ZWa1FYWTZNR1lKSnI4SVhCd0FERGFqUnMxTWxHTFBYNG9wdW5TMm1HSVUxa0ZFS0g5TkNRUHJYX0p6aGxMTklfdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRENhZmQ4RWFfZW1mLVRIaDJvTVJJQVBhLTF5ZVZLV1JYSTVtQ0dIUVFteF9kMGEyNC1oOXk3TE5OczFFN3ZWa1FYWTZNR1lKSnI4SVhCd0FERGFqUnMxTWxHTFBYNG9wdW5TMm1HSVUxa0ZFS0g5TkNRUHJYX0p6aGxMTklfd9IBmgFBVV95cUxQZ1RxdUxMTmdOMzFOZ3B0MWc5ZWdmVlBubjB4VVc2UnppeUVEZXFyT1ZiMjlBZ05URk9nMVVzSGxYbXZEV3YzdTJiX2lXMV9TNE1iaXlKXzJUMVNBQ29xVU5uamNhMkRuV2NObC0zWjVsQVBGQzhFcnZUeXFmZTZWZkhrelppQlJ4UEt1QlZCT2lVY1FURmdlOHdn?oc=5",
    "published_utc": "2026-12-20T05:52:00+00:00",
-   "title_original": "국제결제은행, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+   "title_original": "국제결제은행, 한은 이전 논란에 “중앙은행 독립성이 통화정책 보호”",
    "region": "korea",
    "topics": [
     "monetary",
@@ -3016,7 +3035,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e66922009fb1a841"
+   "id": "8e2924bf63c0104d"
   },
   {
    "source_id": "tradingview_live",
@@ -16088,6 +16107,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16281,23 +16317,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -17246,6 +17265,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c38bca03f0f5463d"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -17259,23 +17295,6 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52001,23 +52020,6 @@
    "live_wire": false,
    "manual": false,
    "id": "41db014184f837cf"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is SK Hynix stock surging today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-surging-today-93CH-5054925",
-   "published_utc": "2026-11-30T05:28:54+00:00",
-   "title_original": "Why is SK Hynix stock surging today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "53009c1f35aed4b2"
   },
   {
    "source_id": "manual_ia",
