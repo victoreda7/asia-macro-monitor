@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T16:32:51.346725+00:00
+Última coleta: 2026-12-22T16:42:53.857900+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
   🇨🇳 China          906
-  🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  719
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths
   - [china] Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curb
   - [china] Intel lands China AI chip commitments potentially worth over $20 billion - report
   - [china] Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG
-  - [japan] Government revise infrastructure export strategy “2030 order value target to 50 trillion yen”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T16:32:51+00:00",
+      "published_utc": "2026-12-22T16:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

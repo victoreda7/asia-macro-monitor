@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T16:32:51.346725+00:00",
- "collected_at_utc": "2026-12-22T16:32:51.346725+00:00",
+ "generated_at_utc": "2026-12-22T16:42:53.857900+00:00",
+ "collected_at_utc": "2026-12-22T16:42:53.857900+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,17 +8,17 @@
  "by_region": {
   "japan": 1056,
   "china": 906,
-  "taiwan": 319,
-  "korea": 719
+  "taiwan": 320,
+  "korea": 718
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:22:10+00:00"
+   "newest": "2026-12-22T04:06:53+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T16:28:31+00:00"
+   "newest": "2026-12-22T16:33:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T16:32:02+00:00"
+   "newest": "2026-12-22T16:41:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 199
+  "ked_global": 200
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
+   "url": "https://www.tradingview.com/news/seekingalpha:deaaa0617094b:0-rare-earth-stocks-rise-as-house-passes-ai-export-controls-china-could-retaliate-against-rare-earths/",
+   "published_utc": "2026-12-22T16:33:19+00:00",
+   "title_original": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ac3fbc0c92d3921b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
@@ -1592,23 +1609,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9424414aff59bc66"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales",
-   "url": "https://www.tradingview.com/news/tradingview:ef7ac5b34393c:0-key-facts-amd-revenue-rises-45-guides-about-17-billion-act-could-bar-china-chip-sales/",
-   "published_utc": "2026-12-22T08:00:00+00:00",
-   "title_original": "Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f249b9533bdd0297"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -8847,6 +8847,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2be342abd76e2120"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrRFV0R2lETnc5U29meG1Zd2VxODQwUVladHNvWm1oTS1pcVJrNFQ2ZGlaVExfXzdyQXlBSVFjN2M0cXgzNUJaV09RdXVlWUhrT245ZHNkVU1rNzhpcVk0?oc=5",
+   "published_utc": "2026-12-18T08:00:00+00:00",
+   "title_original": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "65eb0115b7356b31"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -19824,7 +19841,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
    "region": "china",
@@ -19835,7 +19852,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "953e92676e46077c"
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52022,23 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2bbda890245a29e5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "주간한국",
-   "title_en": "The era of high interest rates has opened again... Woori Bank raises deposit and savings interest rates",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTW93NTRWSFp6WWtQQ1ZvS1o5Mjc4enJCdllNNzY0VVNXdl9TUEJ3cHNvNldsVzllbW13R19jR1NrRE5RQnJYbzlLYVVlbVVKZUZwU0puS1ZJSERkbkdOeU1YQ3pqRWdidWlIcWhnNGzSAXRBVV95cUxOUGRZTEVaa0RFMGNuaDhwelE0WnUtdjBtdzd6bXpEMlROTGRUNUZjZTZUbGdQOVVLdUh5WkRQSTg1c2xralZiOFBIYnlNMEtnSjV4R0N2Yzc2bzBPcC1KUjVIRXN4MkNmVnVBVjk5WUN3dmI5Zw?oc=5",
-   "published_utc": "2026-12-01T01:11:09+00:00",
-   "title_original": "다시 열린 고금리 시대…우리은행, 예·적금 금리 인상",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8344945fc012d108"
   },
   {
    "source_id": "manual_ia",
