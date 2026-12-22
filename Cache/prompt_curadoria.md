@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T09:32:57.523204+00:00
+Última coleta: 2026-12-22T09:42:51.154960+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
@@ -17,10 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea to cut industrial electricity rates outside Seoul as incentives to non-capital regions
   - [china] Wilmar International Appoints Kuok Meng Yuan As Deputy COO
   - [china] Chinese automakers gain market share in Europe ahead of import cap
   - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
+  - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
   - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
   - [japan] The Bank of Japan made the right decision to raise interest rates, and the overall impact will be neutral - Ke
   - [japan] The U.S. will pass the chip export control bill, Tokyo Vitron Technology and Nikon may be affected | Technolog
@@ -41,6 +43,7 @@ Total: 3000 manchetes
   - [china] Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie
   - [china] Key facts: Intel's China chip orders pending; deposits may fund plants; Seeking Alpha keeps Buy
   - [china] Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales
+  - [china] Ibiden Says US Chip Demand Leaves No Room for Chinese Customers
   - [korea] Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
   - [china] First Light News: China Chip Curb Weighs on Sentiment
   - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
-  - [japan] Mitsui Matsushima Holdings Co Ltd - To Buy Back Up To 5.3% Own Shares Worth 5 Billion Yen
-  - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
-  - [korea] [KH Explains] BOK, other nonpublic institutions face relocation uncertainty
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T09:32:58+00:00",
+      "published_utc": "2026-12-22T09:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
