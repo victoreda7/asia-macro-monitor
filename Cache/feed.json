@@ -1,24 +1,40 @@
 {
- "generated_at_utc": "2026-12-22T03:13:12.256760+00:00",
- "collected_at_utc": "2026-12-22T03:13:12.256760+00:00",
+ "generated_at_utc": "2026-12-22T03:23:07.484308+00:00",
+ "collected_at_utc": "2026-12-22T03:23:07.484308+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 886,
+  "japan": 1069,
+  "china": 888,
   "taiwan": 312,
-  "korea": 732
+  "korea": 731
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T03:06:26+00:00"
+   "newest": "2026-12-22T03:18:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-19T13:21:13+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-22T11:56:20+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-22T12:10:00+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T02:54:18+00:00"
+   "newest": "2026-12-22T03:13:26+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T03:04:14+00:00"
+   "newest": "2026-12-22T03:21:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:37:21+00:00"
+   "newest": "2026-12-22T03:06:41+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T02:08:57+00:00"
+   "newest": "2026-12-22T03:18:21+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 117
+  "ked_global": 118,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -365,6 +367,23 @@
    "id": "0c73381177589ec6"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "生産者物価4カ月ぶり鈍化も…韓国銀行「物価上昇圧力は変わらず」（中央日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iM1duam1xQ1dzeHVqN29tOE50aldaQVYxNUxQa3FycHlNbjIwVG1ZODV1U1dsUEkxaHdmQzlQOTY1TUM5ZzBuZThMN1dXZ1kwWlFkQ2JmSFpaODV5VXU2Nm9YeWJldU9iR0NtVWVfWFhsQkFEaHkxcDRpMlhoeHc?oc=5",
+   "published_utc": "2026-12-22T03:06:41+00:00",
+   "title_original": "生産者物価4カ月ぶり鈍化も…韓国銀行「物価上昇圧力は変わらず」（中央日報日本語版）",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2b0087c1ede1c522"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estate Investment Corp Units",
@@ -380,6 +399,24 @@
    "live_wire": true,
    "manual": false,
    "id": "08c8319864342383"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+   "url": "https://www.tradingview.com/news/stocktwits:4472be9df094b:0-chip-equipment-stocks-are-falling-on-new-china-export-rules-but-retail-traders-are-turning-bullish-on-amat-lrcx-eu-pushes-back-over-potential-asml-impact/",
+   "published_utc": "2026-12-22T02:49:37+00:00",
+   "title_original": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5e883e6f873acd6a"
   },
   {
    "source_id": "tradingview_live",
@@ -487,6 +524,23 @@
    "live_wire": true,
    "manual": false,
    "id": "d88be7d6ca81f1a7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+   "url": "https://www.tradingview.com/news/benzinga:8cfdd6d24094b:0-congress-unanimously-passes-sweeping-china-chip-crackdown-drawing-europe-s-ire-unnecessary-and-ill-advised/",
+   "published_utc": "2026-12-22T02:07:42+00:00",
+   "title_original": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fb32a7ec0343bf00"
   },
   {
    "source_id": "tradingview_live",
@@ -16837,6 +16891,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -17030,23 +17101,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51970,57 +52024,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cf8da3a723755a1b"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea Customs Service steps up war against drugs",
-   "url": "https://www.koreaherald.com/article/10954372",
-   "published_utc": "2026-11-30T08:32:21+00:00",
-   "title_original": "Korea Customs Service steps up war against drugs",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "abfba851bc073f00"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea Customs Service expands global cooperation amid trade uncertainties",
-   "url": "https://www.koreaherald.com/article/10954370",
-   "published_utc": "2026-11-30T08:30:19+00:00",
-   "title_original": "Korea Customs Service expands global cooperation amid trade uncertainties",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "df68b7b9672367dc"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda gives speech in Nagoya: ``We will make an appropriate decision, including next month's meeting'' regarding the next interest rate hike (Tokai TV)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zaFRJWjBEbzZ5bzJvQkJENlo2Wm5xNF9JWUVDY1JTVHNLSmJXRF9kSU5aNUVhUWRLR3J5cFhPeUR6Y0RzbGl0TXN0VEJXNWJpV3p4UjhIdllnZHVPZWdhcU1EQXhzenVpS2RyR0g4UlhaRzRSUXlJSnZ5MDJ4MWc?oc=5",
-   "published_utc": "2026-11-30T08:21:56+00:00",
-   "title_original": "日銀・植田総裁が名古屋で講演 次の利上げについて「来月の会合含めて適切に判断」（東海テレビ）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "16cd9888259b3663"
   },
   {
    "source_id": "manual_ia",

@@ -7,24 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T03:13:12.256760+00:00
+Última coleta: 2026-12-22T03:23:07.484308+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          886
+  🇯🇵 Japão          1069
+  🇨🇳 China          888
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  732
+  🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
   - [japan] Finance Minister Katayama and other cabinet ministers hold talks to formulate budget for next year
+  - [korea] 生産者物価4カ月ぶり鈍化も…韓国銀行「物価上昇圧力は変わらず」（中央日報日本語版）
   - [japan] Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estat
+  - [china] Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LR
   - [china] Chip Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pu
   - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
   - [taiwan] TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027
   - [korea] Bank of Korea staff cry foul over proposed move out of Seoul
   - [korea] South Korea upgrades 2027 growth outlook as AI chip demand surges
   - [korea] Most Asian currencies rangebound; South Korean won leads losses
+  - [china] Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’
   - [korea] South Korea Raises Growth, Inflation Forecasts for 2026, 2027
   - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
   - [korea] South Korea’s central bank hits out at government over possible relocation
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea, “Price stability in the second half of 2028”… With a base interest rate of 3.25%, the loan inte
   - [japan] Interest Rate (December 21 2026)
   - [korea] Lee Yeon-bok, Lu Ching Lai Join 160-Chef Restaurant Team Battle in Culinary Class Wars 3
-  - [japan] Yen Consolidates, But May Weaken Amid Risk-on Sentiment — Market Talk
-  - [china] China is strengthening the plumbing for global use of the renminbi
-  - [korea] Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T03:13:12+00:00",
+      "published_utc": "2026-12-22T03:23:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
