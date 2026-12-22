@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T17:43:09.879087+00:00",
- "collected_at_utc": "2026-12-22T17:43:09.879087+00:00",
+ "generated_at_utc": "2026-12-22T17:53:07.511886+00:00",
+ "collected_at_utc": "2026-12-22T17:53:07.511886+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 320,
   "korea": 718
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 212,
+   "count": 211,
    "error": "",
    "newest": "2026-12-22T17:11:00+00:00"
   },
@@ -73,7 +73,7 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 56,
+   "count": 45,
    "error": "",
    "newest": "2026-12-22T20:39:55+08:00"
   },
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-22T17:20:05+00:00"
+   "newest": "2026-12-22T17:42:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T17:12:21+00:00"
+   "newest": "2026-12-22T17:42:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:06:45+00:00"
+   "newest": "2026-12-22T13:21:15+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T16:30:17+00:00"
+   "newest": "2026-12-22T17:42:26+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:00:08+00:00"
+   "newest": "2026-12-22T13:06:48+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T17:41:00+00:00"
+   "newest": "2026-12-22T17:50:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T14:04:18+00:00"
+   "newest": "2026-12-22T11:06:43+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:00:01+00:00"
+   "newest": "2026-12-22T08:31:32+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 206
+  "ked_global": 207
  },
  "items": [
   {
@@ -19841,7 +19841,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
    "region": "china",
@@ -19852,7 +19852,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "953e92676e46077c"
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -21332,23 +21332,6 @@
    "id": "217af7c698a7b259"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ldTc4bmphNFppLVItTzBJZC1fS3RDSFdiM1BOSkU0Rnk3Q3l2MnV3WkJsVXBTdEY5azdZSkN2YU9RbmFzMHpvbHJaTGdEZDlRUW9Ma3JwT3c0Zw?oc=5",
-   "published_utc": "2026-12-14T12:21:45+00:00",
-   "title_original": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a5b72e6f29415f31"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: Will launch 500 billion yuan buyout reverse repurchase operation on December 15_Financial Reports_Finance",
@@ -22183,6 +22166,23 @@
    "live_wire": false,
    "manual": false,
    "id": "1f6a952ff478dae4"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ldTc4bmphNFppLVItTzBJZC1fS3RDSFdiM1BOSkU0Rnk3Q3l2MnV3WkJsVXBTdEY5azdZSkN2YU9RbmFzMHpvbHJaTGdEZDlRUW9Ma3JwT3c0Zw?oc=5",
+   "published_utc": "2026-12-14T08:00:00+00:00",
+   "title_original": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a5b72e6f29415f31"
   },
   {
    "source_id": "gn_tw_digitimes",
