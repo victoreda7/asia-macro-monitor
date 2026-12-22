@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T15:22:52.735899+00:00",
- "collected_at_utc": "2026-12-22T15:22:52.735899+00:00",
+ "generated_at_utc": "2026-12-22T15:32:52.813563+00:00",
+ "collected_at_utc": "2026-12-22T15:32:52.813563+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 906,
-  "taiwan": 318,
+  "china": 905,
+  "taiwan": 319,
   "korea": 720
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T15:14:00+00:00"
+   "newest": "2026-12-22T15:25:42+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T14:27:30+00:00"
+   "newest": "2026-12-22T15:25:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T15:21:32+00:00"
+   "newest": "2026-12-22T15:31:47+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:00:36+00:00"
+   "newest": "2026-12-22T11:06:43+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 191
+  "ked_global": 192
  },
  "items": [
   {
@@ -28992,6 +28992,25 @@
    "id": "6ac761e421f6c871"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Why Taiwan's economy grows over 3x faster despite strong chip exports",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE1BREV4UlVsVEdfTkNJcXhMVFBUODUwT013bEZoa09fMnN4SlJkRzZmWTFORERYQmdTQjAwSTdNcXRVaGZyQlZOanN0WHJBa1Vna09xYTBsQm9CT0liVzFnWVU3TVZ0V1BzX0k0ZmtiVXIzTDJZTzJmdW5reWpKM3ktV1pfdVM1a2tqVDRUN2RlM0ZtbjEtMA?oc=5",
+   "published_utc": "2026-12-10T08:00:00+00:00",
+   "title_original": "Why Taiwan's economy grows over 3x faster despite strong chip exports",
+   "region": "taiwan",
+   "topics": [
+    "activity",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1ca90663b625b01c"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "Commentary: Better Lives Are China’s Best Economic Stimulus",
@@ -52019,23 +52038,6 @@
    "live_wire": false,
    "manual": false,
    "id": "675605b90811af64"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmxfUHVfeFRjc2hjeFQ5Tjdfa2o3Y0JMUzVmalJQODZ1d3ZDQ1o5akxHRDM3Y0lrTU1ySGZ2ZlUxbUdOdmNFc1dIRzBFS1ZrSnpVU0NsWjlwX1JaWWUyc1VSSmlBeG1reVVWVWxiUUU2N0QxdENyWUtWSF9DM0FlZXhkOFU1RXhQY0hVc2VURG1YdTd1WDg3clBHS0pDeGltMDZBSndycy0wZnFlUFQ3czh0LTJsR0RHVW5wM3VB?oc=5",
-   "published_utc": "2026-12-01T01:00:00+00:00",
-   "title_original": "CX Daily: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6bea0ab4af61c4b0"
   },
   {
    "source_id": "manual_ia",
