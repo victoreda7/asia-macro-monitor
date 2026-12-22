@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T20:12:51.835139+00:00
+Última coleta: 2026-12-22T20:23:11.552195+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
   - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
+  - [china] How the US Is Tightening Its Squeeze on China’s Chip Access
   - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
   - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
   - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Intel wins China purchase commitments for AI chips worth up to $22B: report
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [taiwan] November export orders hit record, soaring nearly 80% year-on-year
-  - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T20:12:52+00:00",
+      "published_utc": "2026-12-22T20:23:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
