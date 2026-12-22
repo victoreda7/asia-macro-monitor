@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T04:43:46.455032+00:00
+Última coleta: 2026-12-22T04:52:49.395183+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          891
-  🇹🇼 Taiwan         310
-  🇰🇷 Coreia do Sul  729
+  🇯🇵 Japão          1071
+  🇨🇳 China          890
+  🇹🇼 Taiwan         311
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
   - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
-  - [korea] North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
+  - [korea] North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's
   - [taiwan] Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand
   - [korea] Samsung unveils optical engine to challenge TSMC
   - [korea] South Korea to cut industrial electricity rates, with bigger cuts away from Seoul
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand
   - [china] Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Mark
   - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
-  - [china] The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T04:43:46+00:00",
+      "published_utc": "2026-12-22T04:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

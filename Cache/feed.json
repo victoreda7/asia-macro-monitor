@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T04:43:46.455032+00:00",
- "collected_at_utc": "2026-12-22T04:43:46.455032+00:00",
+ "generated_at_utc": "2026-12-22T04:52:49.395183+00:00",
+ "collected_at_utc": "2026-12-22T04:52:49.395183+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 891,
-  "taiwan": 310,
-  "korea": 729
+  "japan": 1071,
+  "china": 890,
+  "taiwan": 311,
+  "korea": 728
  },
- "elapsed_s": 87.1,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T09:08:00+00:00"
+   "newest": "2026-12-22T02:45:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:06:53+00:00"
+   "newest": "2026-12-22T04:22:10+00:00"
   },
   {
    "source_id": "ft",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 38,
+   "count": 42,
    "error": "",
-   "newest": "2026-12-22T10:13:06+08:00"
+   "newest": "2026-12-22T12:29:17+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T04:34:03+00:00"
+   "newest": "2026-12-22T04:46:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T04:24:32+00:00"
+   "newest": "2026-12-22T04:42:31+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T13:23:07+09:00"
+   "newest": "2026-12-22T13:50:48+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T04:41:57+00:00"
+   "newest": "2026-12-22T04:50:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T04:32:49+00:00"
+   "newest": "2026-12-22T04:50:41+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:14:45+00:00"
+   "newest": "2026-12-22T04:40:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,13 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:21:00+00:00"
+   "newest": "2026-12-22T03:30:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 126
+  "ked_global": 127
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of Representatives approves export controls on AI chips | The Ukrainian army’s counterattack is successful! Recover 100 square kilometers of land on the eastern frontline｜Iranian projectiles attack U.S. military base in Kuwait｜2026/12/22 Central News Agency Global Noon Express",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZc3p4MzNvVFc2MDRJWEl5OVllSFRDd2NVMFEtcnRNTmU5US1NUGMwR0p5Qm55T3NiX21fbktRbTVsMkk5M3NkbDg1TXA4LVNpSEhMVDBXa29EVms?oc=5",
+   "published_utc": "2026-12-22T04:40:00+00:00",
+   "title_original": "川普宣布加徵100%無煙煤關稅！台灣稅率曝光｜全票通過！美眾院批准AI晶片出口管制｜烏軍反攻告捷！再收復東前線100平方公里土地｜伊朗射彈攻擊科威特美軍基地｜2026/12/22 中央社全球午間快報",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9b83cc51107c6178"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -364,6 +382,23 @@
    "id": "ca7cabc60c2a3685"
   },
   {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+   "published_utc": "2026-12-22T04:30:25+00:00",
+   "title_original": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f881f109d1d29e6f"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's",
@@ -379,23 +414,6 @@
    "live_wire": false,
    "manual": false,
    "id": "00faf2e97803b3b0"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
-   "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
-   "published_utc": "2026-12-22T04:18:43+00:00",
-   "title_original": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f881f109d1d29e6f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -1099,6 +1117,23 @@
    "id": "74531ee5608fa65f"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan has raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long way to go (Hiroyuki Kubota) List of comments",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRU5sWnFkdUpJcjNkZHhLaTR2WXRReW5UcENpaHhodnJkQzk5Y1h3c1NTTnVidmgwWDBpWHJkY2pHcjBOcE44anJ6OWQyTDNzWmdqRmwwZUdxUW45cXVhZjl4Q0xMNE9IM3o0RDI0b0hMd0gzalQ0WGY0SlI5ckhfZzB1RTlubEl1R19Lb2I2MlFaYXJl?oc=5",
+   "published_utc": "2026-12-22T01:05:00+00:00",
+   "title_original": "日銀は政策金利を1.5%に引き上げ、それでも日銀の利上げはまだ道半ば（久保田博幸）のコメント一覧",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "48ea7b24f8551e3b"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "OhmyNews",
    "title_en": "Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank",
@@ -1169,24 +1204,6 @@
    "id": "e341e8b9e920a89a"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "연합인포맥스",
-   "title_en": "Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is located in Seoul.”",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSWZqaGljQ1p5QUhuU3p3S2pheXpsaGtJU3JDamNleHNmMUtXR0tYYjBPQ0pQOGx1YzNENkhDWDQ2VW9zRENreGJUNEI1dUpHZnplOFplOWZKUE9nWEgwU3I2T29vZmtlR2NuNzB1UlA?oc=5",
-   "published_utc": "2026-12-22T00:55:23+00:00",
-   "title_original": "한병도 \"한은 통화정책 독립성, 서울에 있어야만 지켜지는 것 아냐\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "497621f7bf43d245"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "US lawmakers vote for sweeping controls on AI chip exports to China",
@@ -1203,6 +1220,24 @@
    "live_wire": false,
    "manual": false,
    "id": "67b46e1153d24ed5"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합인포맥스",
+   "title_en": "Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is located in Seoul.”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSWZqaGljQ1p5QUhuU3p3S2pheXpsaGtJU3JDamNleHNmMUtXR0tYYjBPQ0pQOGx1YzNENkhDWDQ2VW9zRENreGJUNEI1dUpHZnplOFplOWZKUE9nWEgwU3I2T29vZmtlR2NuNzB1UlA?oc=5",
+   "published_utc": "2026-12-22T00:55:00+00:00",
+   "title_original": "한병도 \"한은 통화정책 독립성, 서울에 있어야만 지켜지는 것 아냐\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "497621f7bf43d245"
   },
   {
    "source_id": "tradingview_live",
@@ -17082,23 +17117,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -17292,6 +17310,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51992,40 +52027,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5f367164acc9aa3f"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "After $1tr export milestone, Korea Customs Service turns to small exporters",
-   "url": "https://www.koreaherald.com/article/10954413",
-   "published_utc": "2026-11-30T09:30:43+00:00",
-   "title_original": "After $1tr export milestone, Korea Customs Service turns to small exporters",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "28ad14dcfea197ac"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia",
-   "url": "https://www.tradingview.com/news/DJN_DN20261130001404:0-gigabyte-traces-banned-nvidia-chips-reportedly-found-in-china-to-customer-in-malaysia/",
-   "published_utc": "2026-11-30T09:28:00+00:00",
-   "title_original": "Gigabyte Traces Banned Nvidia Chips Reportedly Found in China to Customer in Malaysia",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "78831865ee55e81f"
   },
   {
    "source_id": "manual_ia",
