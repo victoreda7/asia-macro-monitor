@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T06:52:51.501137+00:00
+Última coleta: 2026-12-22T07:02:50.106786+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          895
+  🇯🇵 Japão          1062
+  🇨🇳 China          897
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  734
+  🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
   - [korea] [KH Explains] BOK, other nonpublic institutions face relocation uncertainty
+  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
   - [china] NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Ren
+  - [china] China summons CXMT, YMTC over US chip equipment curbs, Financial Times reports
   - [korea] Samsung chip division employees to receive 100 pct bonus in H2
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Samsung unveils optical engine to challenge TSMC
   - [korea] South Korea to cut industrial electricity rates, with bigger cuts away from Seoul
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
-  - [china] China's yuan holds steady as investors eye US inflation
-  - [japan] Result of Liquidity Enhancement Auction on December 22, 2026(For JGB Market Special Participants)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T06:52:52+00:00",
+      "published_utc": "2026-12-22T07:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

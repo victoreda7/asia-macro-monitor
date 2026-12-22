@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T06:52:51.501137+00:00",
- "collected_at_utc": "2026-12-22T06:52:51.501137+00:00",
+ "generated_at_utc": "2026-12-22T07:02:50.106786+00:00",
+ "collected_at_utc": "2026-12-22T07:02:50.106786+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1063,
-  "china": 895,
+  "japan": 1062,
+  "china": 897,
   "taiwan": 308,
-  "korea": 734
+  "korea": 733
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:27:00+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T06:36:23+00:00"
+   "newest": "2026-12-22T07:01:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T06:12:21+00:00"
+   "newest": "2026-12-22T06:48:09+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:36:41+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T15:25:52+09:00"
+   "newest": "2026-12-22T15:54:17+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T06:06:27+00:00"
+   "newest": "2026-12-22T06:56:56+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:31:23+00:00"
+   "newest": "2026-12-22T06:49:05+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 139
+  "ked_global": 140
  },
  "items": [
   {
@@ -362,6 +362,23 @@
    "live_wire": false,
    "manual": false,
    "id": "13d23a1c54d8822d"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+   "published_utc": "2026-12-22T06:48:19+00:00",
+   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "859063940f8c3c84"
   },
   {
    "source_id": "tradingview_live",
@@ -396,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "40883e569a145a7a"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China summons CXMT, YMTC over US chip equipment curbs, Financial Times reports",
+   "url": "https://www.investing.com/news/stock-market-news/china-summons-cxmt-ymtc-over-us-chip-equipment-curbs-financial-times-reports-5099564",
+   "published_utc": "2026-12-22T06:40:01+00:00",
+   "title_original": "China summons CXMT, YMTC over US chip equipment curbs, Financial Times reports",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0c06dd03b5a2afd8"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51995,42 +52029,6 @@
    "live_wire": false,
    "manual": false,
    "id": "72e3d8f47b740297"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stock Story",
-   "title_en": "SK hynix shares skyrocket, what you need to know",
-   "url": "https://www.tradingview.com/news/stockstory:db5b9e4e2094b:0-sk-hynix-shares-skyrocket-what-you-need-to-know/",
-   "published_utc": "2026-11-30T13:15:36+00:00",
-   "title_original": "SK hynix shares skyrocket, what you need to know",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c252decdb86fa84f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda includes additional interest rate hikes at next policy meeting... wary of upward trend in inflation rate (Yomiuri Shimbun Online)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XQ19xaW1GemF5a1hxUUN3blJoSlhyaDVfRTF5d1BBbW0zd0NKLTdBMU9hZmRDVEE2MmpwYmJfRXF0dU5nSHdPYzJLRXNQMk5wMHNsTVJGb2tEeTRDSHFSS0RHZWt2U1hVMzBFSEN5SkRyaXFTMW5lbEtKTlJDbkE?oc=5",
-   "published_utc": "2026-11-30T13:08:32+00:00",
-   "title_original": "日銀・植田総裁、次回の政策決定会合での追加利上げに含み…物価上昇率の上振れに警戒感（読売新聞オンライン）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "705f6e9aca0b787c"
   },
   {
    "source_id": "manual_ia",
