@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T17:33:03.852210+00:00
+Última coleta: 2026-12-22T17:43:09.879087+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] China Chip Crackdown Sends Coherent Stock Tumbling
   - [china] Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths
   - [china] Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] FirstFT: US Congress passes strong curbs on AI chip exports to China
   - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curbs
   - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curb
-  - [china] Intel lands China AI chip commitments potentially worth over $20 billion - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T17:33:04+00:00",
+      "published_utc": "2026-12-22T17:43:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
