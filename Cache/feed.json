@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T12:02:57.983690+00:00",
- "collected_at_utc": "2026-12-22T12:02:57.983690+00:00",
+ "generated_at_utc": "2026-12-22T12:12:49.313409+00:00",
+ "collected_at_utc": "2026-12-22T12:12:49.313409+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
-  "china": 898,
-  "taiwan": 314,
+  "japan": 1063,
+  "china": 896,
+  "taiwan": 315,
   "korea": 726
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:06:00+00:00"
+   "newest": "2026-12-22T12:06:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T12:02:02+00:00"
+   "newest": "2026-12-22T12:12:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T11:36:21+00:00"
+   "newest": "2026-12-22T12:02:59+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T12:02:00+00:00"
+   "newest": "2026-12-22T12:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 171
+  "ked_global": 172
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "London Stock Exchange",
+   "title_en": "REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity",
+   "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_RSV3669Ia:0-reg-hon-hai-prec-ind-co-subsidiary-s-acquisition-of-equity/",
+   "published_utc": "2026-12-22T12:11:46+00:00",
+   "title_original": "REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity",
+   "region": "taiwan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4c9490ade83a8d16"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222001740:0-yomiuri-japan-aims-to-deter-foreign-remote-access-via-cloud-to-advanced-semiconductors/",
+   "published_utc": "2026-12-22T12:03:00+00:00",
+   "title_original": "Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5e3fe0236a8e3c2d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1458,23 +1492,6 @@
    "id": "c6dbaed2cc1f52c4"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Threatens to Retaliate Against U.S. Export Controls — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222000326:0-china-threatens-to-retaliate-against-u-s-export-controls-update/",
-   "published_utc": "2026-12-22T07:03:00+00:00",
-   "title_original": "China Threatens to Retaliate Against U.S. Export Controls — Update",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "85dd5f2d519681ee"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "[KH Explains] BOK, other nonpublic institutions face relocation uncertainty",
@@ -1490,23 +1507,6 @@
    "live_wire": false,
    "manual": false,
    "id": "13d23a1c54d8822d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-   "url": "https://www.tradingview.com/news/stocktwits:917e3e17b094b:0-nvda-mu-sndk-apld-slide-overnight-china-reportedly-weighs-pushback-against-us-chip-bill-targeting-gpu-rentals/",
-   "published_utc": "2026-12-22T06:45:07+00:00",
-   "title_original": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "40883e569a145a7a"
   },
   {
    "source_id": "investing_live",
