@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T04:32:51.472835+00:00
+Última coleta: 2026-12-22T04:43:46.455032+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
+  🇯🇵 Japão          1070
   🇨🇳 China          891
-  🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  728
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
   - [korea] North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
+  - [taiwan] Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand
+  - [korea] Samsung unveils optical engine to challenge TSMC
   - [korea] South Korea to cut industrial electricity rates, with bigger cuts away from Seoul
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
   - [china] China's yuan holds steady as investors eye US inflation
@@ -30,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estat
   - [china] Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LR
   - [china] Chip Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pu
+  - [japan] Japan Said to See $22 Billion Forex Windfall to Fund Budget
   - [china] China’s Rare-Earth Magnet Exports to US Highest Since Early 2025
   - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
   - [taiwan] TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Mark
   - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
   - [china] The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a
-  - [korea] Byeong-do Han said, “The Bank of Korea has to be in Seoul to protect its monetary policy independence.”
-  - [china] The central bank launches 247 billion yuan overnight reverse repurchase operation
-  - [japan] The Bank of Japan raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long 
-  - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T04:32:51+00:00",
+      "published_utc": "2026-12-22T04:43:46+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

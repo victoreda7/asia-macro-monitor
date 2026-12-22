@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T04:32:51.472835+00:00",
- "collected_at_utc": "2026-12-22T04:32:51.472835+00:00",
+ "generated_at_utc": "2026-12-22T04:43:46.455032+00:00",
+ "collected_at_utc": "2026-12-22T04:43:46.455032+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
+  "japan": 1070,
   "china": 891,
-  "taiwan": 312,
-  "korea": 728
+  "taiwan": 310,
+  "korea": 729
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 87.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:23:39+00:00"
+   "newest": "2026-12-22T04:06:53+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T04:30:25+00:00"
+   "newest": "2026-12-22T04:34:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T04:26:02+00:00"
+   "newest": "2026-12-22T04:32:36+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T04:32:03+00:00"
+   "newest": "2026-12-22T04:41:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T03:51:40+00:00"
+   "newest": "2026-12-22T04:32:49+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 125
+  "ked_global": 126
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
+   "url": "https://www.investing.com/news/stock-market-news/china-fines-fintech-firm-tansun-over-nvidia-chip-purchase-disclosure-5099464",
+   "published_utc": "2026-12-22T04:34:03+00:00",
+   "title_original": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ca7cabc60c2a3685"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -379,6 +396,40 @@
    "live_wire": true,
    "manual": false,
    "id": "f881f109d1d29e6f"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM09OYUlZRGFrQVBscGJWQ2xYRFB2LXBqOVVUOV83WXRfZ1oyYUtydGdZZ1Z6R1YxWWZlZXkxVEp2Q01mSWktaHRIQk5SSFc5d1BDOFVaaEp2UmhvanVycVB4WFhTOUd1dUVaQnhDX0pPVmJ6MFdNLTNHT3hJVUFNVUgtYzBDdURZSDJwRjQ0aUh6UkotZ2Z6bWp5YW0?oc=5",
+   "published_utc": "2026-12-22T04:06:53+00:00",
+   "title_original": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "18c4f37b990a78cc"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung unveils optical engine to challenge TSMC",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHJ2cHVBNjdwY2lMUGREcnlSbE5qVDM5aUtXdVZFUEhSYkxwcmdKS2E3bXV3YlltVko1SWRTMXU5MUk0ZW9wNmtKZUdXZ1dUa0xjR3dSM2x1Sk5lMXJCSzluTmNyTUx3RmxBWWZDR3V2Q1IxNVVBUFRWTkpEVWNac09vY1EwN0hpZkEwc09Wcw?oc=5",
+   "published_utc": "2026-12-22T04:06:24+00:00",
+   "title_original": "Samsung unveils optical engine to challenge TSMC",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fd6692476fcb3d64"
   },
   {
    "source_id": "tradingview_live",
@@ -574,6 +625,24 @@
    "live_wire": true,
    "manual": false,
    "id": "e092061292c78fc6"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlDU2lTeGc1SmFrUG9NRVd2eEZDclhOUWVpVUg1dU9PQzhsRUFGaGtxVzNNY3ByRXlCTDNnVkprMkdNamxoeFJ5V1h1aUFyY1JCelgzLV91Z3pubGxWU0JBaC1ZMWlGeGNzWjl1NW9VaXNxeWNSZUVnZU04UjYteHBfa21hUXpPRlZpaFVLMEtGUEZ6NVJvdmtqUzhlWmxDUGZGakk2X25keGtjU2c?oc=5",
+   "published_utc": "2026-12-22T02:40:00+00:00",
+   "title_original": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d73469d8823e60c6"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -17013,6 +17082,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -17206,23 +17292,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51957,75 +52026,6 @@
    "live_wire": true,
    "manual": false,
    "id": "78831865ee55e81f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "金融界",
-   "title_en": "The central bank invested a net 289.5 billion yuan at the end of the month, and the seven-day funding rate rose by 5.2 basis points across the month.",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DT0lhT1VxMWc0OGx1MFJZYy1XQnBrbnhIeG5iQ3hhWVNHN1c1dTl0eEJVQXd6ZHo3bmsyZWowMjFhTVlTVU85RnJfemlGNldtY2l1dWRrQkQ2TzY2VFNwTTF3?oc=5",
-   "published_utc": "2026-11-30T09:25:03+00:00",
-   "title_original": "央行月末净投放2895亿元 跨月7天资金利率上行5.2个基点",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7c0c58776bdccb3f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão - Bloomberg News",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B080:0/",
-   "published_utc": "2026-11-30T09:20:35+00:00",
-   "title_original": "A MediaTek, empresa de desenvolvimento de chips de IA apoiada pela Nvidia, busca empréstimo de US$ 1,4 bilhão - Bloomberg News",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3f99b058e58d3040"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Does Taiwan's local election map say anything about its chip heartland?",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaTZPNDlkcmJBSHVBRXJYTTlDVGMwbmVRcnl0am1pVmNlQzJXZTZ5ajl1MDlnQ3RzRlBFZ0V0VjRqaGc4d21hd3VQMmd4X3pIdUVOV3dPUUNTa2tRQUwxWGdwRXNQMDg0WDEtbnJyODhiLW9Ndl8wc2hQOWdRSThuNzh3?oc=5",
-   "published_utc": "2026-11-30T09:10:43+00:00",
-   "title_original": "Does Taiwan's local election map say anything about its chip heartland?",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7103c355a6657489"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2F0b19mZml2Q1FQVjZvR2ZYajhmVzRIcnRROWpSeHdhS3FaVUFrZWRYQnFUUHpvbHNHN1pISG5faGVMXzlxWS03QXprSzVXV0pEMXBYN3hVVFZYRkswREhJeXphczVURmUzc2dmTFE0RU1KcVhzOHphM2dQWDRyN3h3aDI3VDRibVpURlcwMW1kSDh3bkpXb2FTaWRxZFU4NzBmMTFES25GS1FlWE5LMXRMdw?oc=5",
-   "published_utc": "2026-11-30T09:02:55+00:00",
-   "title_original": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "85fb31ffba9076f3"
   },
   {
    "source_id": "manual_ia",
