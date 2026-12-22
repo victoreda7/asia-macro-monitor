@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T14:42:53.508138+00:00
+Última coleta: 2026-12-22T14:53:08.331502+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          902
+  🇯🇵 Japão          1058
+  🇨🇳 China          903
   🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  722
 
 ## O que já está no feed (não repita)
 
   - [china] Chinese semiconductor body calls for countermeasures against US action
+  - [china] Shenghe Resources Says To Sell Stakes In Four Firms For Total 1.8 Billion Yuan
   - [china] Chinese automakers are over 10% of the European market for 2026
   - [china] Applied Materials vs. SanDisk: AMAT seen as better hold amid China export risk
   - [korea] BOK research does not back relocation to Sejong, report authors say
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Wilmar International Appoints Kuok Meng Yuan As Deputy COO
   - [china] Ações de chips caem à medida que Washington aperta o cerco ao acesso da China à tecnologia
   - [china] Chinese automakers gain market share in Europe ahead of import cap
-  - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T14:42:53+00:00",
+      "published_utc": "2026-12-22T14:53:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
