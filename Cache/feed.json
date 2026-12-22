@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T11:32:52.290292+00:00",
- "collected_at_utc": "2026-12-22T11:32:52.290292+00:00",
+ "generated_at_utc": "2026-12-22T11:42:51.280434+00:00",
+ "collected_at_utc": "2026-12-22T11:42:51.280434+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 314,
   "korea": 727
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:32:00+00:00"
+   "newest": "2026-12-22T10:36:00+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T11:16:30+00:00"
+   "newest": "2026-12-22T11:34:35+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T20:31:40+09:00"
+   "newest": "2026-12-22T20:36:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T11:32:00+00:00"
+   "newest": "2026-12-22T11:41:40+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:01:46+00:00"
+   "newest": "2026-12-22T08:00:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 168
+  "ked_global": 169
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China warns of retaliation as Congress chips away at semiconductor access",
+   "url": "https://www.tradingview.com/news/seekingalpha:43a62db40094b:0-china-warns-of-retaliation-as-congress-chips-away-at-semiconductor-access/",
+   "published_utc": "2026-12-22T11:33:03+00:00",
+   "title_original": "China warns of retaliation as Congress chips away at semiconductor access",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ba4981663c80fe12"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1559,24 +1576,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2c3703e07f605e2d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
-   "url": "https://www.tradingview.com/news/seekingalpha:69a8bb2be094b:0-world-bank-raises-china-s-2026-gdp-growth-forecast-to-4-5-keeps-2027-2028-unchanged/",
-   "published_utc": "2026-12-22T06:08:38+00:00",
-   "title_original": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
-   "region": "china",
-   "topics": [
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5769cd0ccb2564cf"
   },
   {
    "source_id": "toyo_keizai",

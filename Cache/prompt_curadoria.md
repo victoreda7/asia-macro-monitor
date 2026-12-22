@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T11:32:52.290292+00:00
+Última coleta: 2026-12-22T11:42:51.280434+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] China warns of retaliation as Congress chips away at semiconductor access
   - [china] China vows to protect its development interests after US curbs on chip exports
   - [japan] Yen, Franc Outperform on Safe-Haven Demand — Market Talk
   - [taiwan] Exploring Art Through Children’s Eyes: Taoyuan Museum of Fine Arts Director Lin Yung-Neng Encourages Creative 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
   - [japan] Japan Says US Chip Curbs Could Hurt Others’ Sovereignty
   - [taiwan] Taiwan November export orders jump 79.4% year-on-year
-  - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T11:32:52+00:00",
+      "published_utc": "2026-12-22T11:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
