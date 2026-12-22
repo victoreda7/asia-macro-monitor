@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T15:04:55.416587+00:00
+Última coleta: 2026-12-22T15:13:07.107397+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          904
+  🇯🇵 Japão          1057
+  🇨🇳 China          906
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [china] Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund
+  - [china] China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease
+  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] Chinese semiconductor body calls for countermeasures against US action
   - [china] Shenghe Resources Says To Sell Stakes In Four Firms For Total 1.8 Billion Yuan
   - [china] Chinese automakers are over 10% of the European market for 2026
@@ -51,12 +54,9 @@ Total: 3000 manchetes
   - [china] Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG
   - [japan] Government revise infrastructure export strategy “2030 order value target to 50 trillion yen”
   - [taiwan] U.S. chip export control raises concerns about AI, stocks tumble as Taiwan dollar ends 2-year rise
-  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says
   - [japan] Bank of Japan Likely to Raise Rate in March — Market Talk
   - [korea] Korea to cut industrial electricity rates outside Seoul as incentives to non-capital regions
-  - [china] Wilmar International Appoints Kuok Meng Yuan As Deputy COO
-  - [china] Ações de chips caem à medida que Washington aperta o cerco ao acesso da China à tecnologia
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T15:04:55+00:00",
+      "published_utc": "2026-12-22T15:13:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

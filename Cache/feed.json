@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T15:04:55.416587+00:00",
- "collected_at_utc": "2026-12-22T15:04:55.416587+00:00",
+ "generated_at_utc": "2026-12-22T15:13:07.107397+00:00",
+ "collected_at_utc": "2026-12-22T15:13:07.107397+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1058,
-  "china": 904,
+  "japan": 1057,
+  "china": 906,
   "taiwan": 317,
-  "korea": 721
+  "korea": 720
  },
- "elapsed_s": 157.7,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:06:00+00:00"
+   "newest": "2026-12-22T15:04:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T14:55:23+00:00"
+   "newest": "2026-12-22T15:12:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T15:03:44+00:00"
+   "newest": "2026-12-22T15:11:25+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:25:00+00:00"
+   "newest": "2026-12-22T14:49:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 189
+  "ked_global": 190
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X03P:0-shanghai-pharmaceuticals-holdings-says-board-approves-participation-in-innovation-industry-investment-fund/",
+   "published_utc": "2026-12-22T15:09:54+00:00",
+   "title_original": "Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f91f7c834cd31700"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeHV2STg3NE1tWFNNTjNwMk5mbjJoTTVfd21ydEtJYVVUTk85czFQejAyRXpTUjZLZzROWXZyazE0SVVadDJ6RU5uajF0ZlBJbVhBdWNMTVluWmxsdndZMnlxdE1wMnBJRS1QNGlDWi1GRHRGUWU2X0JKVThIekowS21iQ1E3X3VrZ2FYc0pua2ZGOHpHbFBJdnBrRXlXWEVIbkNZbjhqOUdiY2EycWdCdl83MjJFQ19yWlctQm9qNWw?oc=5",
+   "published_utc": "2026-12-22T15:04:00+00:00",
+   "title_original": "China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease",
+   "region": "china",
+   "topics": [
+    "inflation",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8880447a654cc92f"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+   "published_utc": "2026-12-22T15:00:40+00:00",
+   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "859063940f8c3c84"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -935,23 +987,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9ee23cb86384245d"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-   "published_utc": "2026-12-22T10:00:20+00:00",
-   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "859063940f8c3c84"
   },
   {
    "source_id": "tradingview_live",
@@ -1556,23 +1591,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2fb381be0258b56b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Oasis Active Value Two - Launched Tender Offer For Comforia Residential REIT Inc For 99,600 Yen Per Investment Unit, Filing Shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X00O:0-oasis-active-value-two-launched-tender-offer-for-comforia-residential-reit-inc-for-99-600-yen-per-investment-unit-filing-shows/",
-   "published_utc": "2026-12-22T07:43:37+00:00",
-   "title_original": "Oasis Active Value Two - Launched Tender Offer For Comforia Residential REIT Inc For 99,600 Yen Per Investment Unit, Filing Shows",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7b3133e90cf41b4e"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2341,6 +2359,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2b69f43ecbedbde5"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+   "published_utc": "2026-12-22T02:05:22+00:00",
+   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f870e967b92c83b3"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12622,7 +12657,7 @@
    "id": "979b0fe521ccaecf"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_kr_reuters",
    "source_name": "Reuters",
    "title_en": "China and US will work to extend trade truce, Chinese ministry says",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
@@ -12636,7 +12671,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "49ae97b2591c248b"
+   "id": "19608f13b3b0bacb"
   },
   {
    "source_id": "investing_fx",
@@ -52001,40 +52036,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4ebb7616caa6eceb"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaVJwV3BpRHRGT2gzS0hqX2Q5NHVvVVM0eFpVOWhlbkdTcEdLZVo5VlVEWlM5TXRRTXNQbWl4N21ZZlNmOWJoVk1KZlNYOXpDVXRMY25KU25iSVNxWXlFRFBpcG5rRFliRFNMZU5nVmM?oc=5",
-   "published_utc": "2026-12-01T00:51:56+00:00",
-   "title_original": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6516336e04da8528"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Why China Wants to Slow Down the Yuan’s Rise",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczByNjdtQ0lsQ3U4dEZTWTVlOHhUN01SaHRsaUgtMDdzSno5eUxHRXFCdk1JMGRtY1JMOTNMdXJOZnNEMkI2cTFhMVV1UjhTbl9haDdBMm55ZWdRUzc5NzU2YWhUMkladEFzc1ZyTXBZSU9NbXFfeHkxN0RiNWh3cmo0QXFNUXNGemItRG5yZmhTLUhMcG5mdkFZTlVqTDAxVGNkTGY0RHZDUDBzQmZBYzlPMjM3ZVZH?oc=5",
-   "published_utc": "2026-12-01T00:49:00+00:00",
-   "title_original": "Why China Wants to Slow Down the Yuan’s Rise",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "45b6e1e36cb00b4b"
   },
   {
    "source_id": "manual_ia",
