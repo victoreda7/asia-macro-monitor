@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T13:12:56.456745+00:00",
- "collected_at_utc": "2026-12-22T13:12:56.456745+00:00",
+ "generated_at_utc": "2026-12-22T13:22:53.632246+00:00",
+ "collected_at_utc": "2026-12-22T13:22:53.632246+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1060,
-  "china": 900,
+  "china": 901,
   "taiwan": 316,
-  "korea": 724
+  "korea": 723
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T13:02:08+00:00"
+   "newest": "2026-12-22T13:20:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T20:36:00+09:00"
+   "newest": "2026-12-22T22:15:54+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T13:12:34+00:00"
+   "newest": "2026-12-22T13:22:23+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:50:00+00:00"
+   "newest": "2026-12-22T13:12:29+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:46:21+00:00"
+   "newest": "2026-12-22T12:49:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 178
+  "ked_global": 179
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Chinese automakers are over 10% of the European market for 2026",
+   "url": "https://www.tradingview.com/news/seekingalpha:fa1950633094b:0-chinese-automakers-are-over-10-of-the-european-market-for-2026/",
+   "published_utc": "2026-12-22T13:13:02+00:00",
+   "title_original": "Chinese automakers are over 10% of the European market for 2026",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f730a510f01a4e86"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1540,24 +1557,6 @@
    "live_wire": true,
    "manual": false,
    "id": "65b1f8e574ba4dad"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222000526:0-chinese-semiconductor-stocks-fall-after-u-s-house-passes-new-chip-export-restrictions/",
-   "published_utc": "2026-12-22T07:37:00+00:00",
-   "title_original": "Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "69e2d3c4936afe7d"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5144,6 +5143,24 @@
    "live_wire": false,
    "manual": false,
    "id": "eb308df6736f1804"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Dosya Haber",
+   "title_en": "The People's Bank of China launched 396 billion yuan of overnight reverse repos to fully meet the needs of traders",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzY3ZoZWRTaldPNnh0R3QxSTY2VWVWQzVRdmRHNXlISVlYMnJobGZ1R2tCYVYtYnk0V1MzbGFyaVJGQTNVbDU5UTFlRVhnS0hWVllCMk9Kc3FlbnZaOUV2Q0pQZ2MxZnc?oc=5",
+   "published_utc": "2026-12-20T09:48:00+00:00",
+   "title_original": "中国央行开展3960亿元隔夜逆回购 全额满足交易商需求",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "69f631382d0d983c"
   },
   {
    "source_id": "investing_econ",
@@ -52019,24 +52036,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6d85baf09c41382b"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korea's monthly exports hit $121.6b in Nov. on record chip sales",
-   "url": "https://www.koreaherald.com/article/10954753",
-   "published_utc": "2026-12-01T00:20:42+00:00",
-   "title_original": "S. Korea's monthly exports hit $121.6b in Nov. on record chip sales",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "982063c3d29e72bc"
   },
   {
    "source_id": "manual_ia",

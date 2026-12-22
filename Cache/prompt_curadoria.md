@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T13:12:56.456745+00:00
+Última coleta: 2026-12-22T13:22:53.632246+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
-  🇨🇳 China          900
+  🇨🇳 China          901
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  724
+  🇰🇷 Coreia do Sul  723
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese automakers are over 10% of the European market for 2026
   - [china] Applied Materials vs. SanDisk: AMAT seen as better hold amid China export risk
   - [korea] BOK research does not back relocation to Sejong, report authors say
   - [korea] ASML vs SK Hynix: which holds up better amid sector volatility
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
   - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
-  - [japan] The Bank of Japan made the right decision to raise interest rates, and the overall impact will be neutral - Ke
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T13:12:56+00:00",
+      "published_utc": "2026-12-22T13:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
