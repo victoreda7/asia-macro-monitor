@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T08:22:50.807593+00:00
+Última coleta: 2026-12-22T08:33:00.783140+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1065
+  🇯🇵 Japão          1064
   🇨🇳 China          898
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  729
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung, SK Hynix shares fall as US House passes China AI chip export controls
   - [taiwan] Taiwan November export orders jump 79.4% year-on-year
   - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
   - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's le
   - [korea] “Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
-  - [japan] Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T08:22:51+00:00",
+      "published_utc": "2026-12-22T08:33:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
