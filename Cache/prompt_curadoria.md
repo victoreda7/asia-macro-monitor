@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T12:12:49.313409+00:00
+Última coleta: 2026-12-22T12:23:07.933916+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          896
+  🇯🇵 Japão          1062
+  🇨🇳 China          897
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  726
 
@@ -42,6 +42,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Likely to Raise Rate in March — Market Talk
   - [korea] Korea to cut industrial electricity rates outside Seoul as incentives to non-capital regions
   - [china] Wilmar International Appoints Kuok Meng Yuan As Deputy COO
+  - [china] Ações de chips caem à medida que Washington aperta o cerco ao acesso da China à tecnologia
   - [china] Chinese automakers gain market share in Europe ahead of import cap
   - [taiwan] Taiwan firms to comply with new U.S. chip export rules: Ministry
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea's K-Bio Technology Exports Fall for First Time in Four Years
   - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
   - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
-  - [korea] Instead of Cutting Industrial Electricity Rates... Will Household Rates Be Adjusted?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T12:12:49+00:00",
+      "published_utc": "2026-12-22T12:23:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
