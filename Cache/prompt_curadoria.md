@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T00:23:11.831512+00:00
+Última coleta: 2026-12-22T00:35:07.435768+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1085
-  🇨🇳 China          881
+  🇯🇵 Japão          1084
+  🇨🇳 China          883
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (December 21 2026)
+  - [japan] Yen Consolidates, But May Weaken Amid Risk-on Sentiment — Market Talk
+  - [china] China is strengthening the plumbing for global use of the renminbi
   - [korea] Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned
   - [taiwan] Fees fell 0.67%. Investment advisory: Taiwan stocks focus on volume and US inflation data | Securities
   - [japan] Yen May Weaken Vs. Some Currencies Amid Risk Appetite — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japan, South Korea Sign Memorandum on LNG Supply Chain Cooperation
   - [china] LPR has remained unchanged for 19 consecutive months. Is it expected to cut interest rates next year?
   - [china] China to resume sulphuric acid exports from 2027, consultancy says
-  - [korea] Kakao Pay and Coinbase Want to Move Korean Won Across Borders in Seconds
-  - [korea] What lower chip prices could mean for South Korea's economy
-  - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T00:23:12+00:00",
+      "published_utc": "2026-12-22T00:35:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

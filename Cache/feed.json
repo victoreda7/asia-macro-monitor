@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T00:23:11.831512+00:00",
- "collected_at_utc": "2026-12-22T00:23:11.831512+00:00",
+ "generated_at_utc": "2026-12-22T00:35:07.435768+00:00",
+ "collected_at_utc": "2026-12-22T00:35:07.435768+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1085,
-  "china": 881,
+  "japan": 1084,
+  "china": 883,
   "taiwan": 313,
-  "korea": 721
+  "korea": 720
  },
- "elapsed_s": 36.8,
+ "elapsed_s": 171.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 220,
+   "count": 219,
    "error": "",
-   "newest": "2026-12-21T23:11:12+00:00"
+   "newest": "2026-12-22T00:01:02+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T00:08:56+00:00"
+   "newest": "2026-12-22T00:18:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-21T14:00:00+09:00"
+   "newest": "2026-12-22T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T00:10:00+00:00"
+   "newest": "2026-12-22T00:32:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T23:01:07+00:00"
+   "newest": "2026-12-21T20:00:33+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T23:05:37+00:00"
+   "newest": "2026-12-22T00:22:12+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 99
+  "ked_global": 100
  },
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 21 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-22T00:30:00+00:00",
+   "title_original": "Interest Rate (December 21 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1964c64178ecde4e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yen Consolidates, But May Weaken Amid Risk-on Sentiment — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261221007168:0-yen-consolidates-but-may-weaken-amid-risk-on-sentiment-market-talk/",
+   "published_utc": "2026-12-22T00:20:00+00:00",
+   "title_original": "Yen Consolidates, But May Weaken Amid Risk-on Sentiment — Market Talk",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9d3fde2599d7dcd7"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "China is strengthening the plumbing for global use of the renminbi",
+   "url": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+   "published_utc": "2026-12-22T00:01:02+00:00",
+   "title_original": "China is strengthening the plumbing for global use of the renminbi",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7196a0ccf89546e2"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -2410,23 +2461,6 @@
    "live_wire": false,
    "manual": false,
    "id": "53e24f5aeda4c29d"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 18 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-21T00:30:00+00:00",
-   "title_original": "Interest Rate (December 18 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3c02ef46e4ca24c3"
   },
   {
    "source_id": "korea_herald_biz",
@@ -15577,6 +15611,23 @@
    "id": "a5ed1491b3fdafd8"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "재경일보",
+   "title_en": "The central bank released financial data for November: the stock of social financing increased by 7%, and the proportion of direct financing rose to about 54%.",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ETHZnWUU1NS1tNXY0RGhXMUtJd0tWYmRyQlNEdkw1aDh1Y2VScFZ6TTM3eDhjTTlud2ZydzIzbW42V2w5WnFNVDl1YndOZGgtbmw2UWdub01lUEdrb2xIek53?oc=5",
+   "published_utc": "2026-12-15T11:03:29+00:00",
+   "title_original": "央行发布11月金融数据：社融存量增7% 直接融资占比升至约54%",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b4c90774fb5db8d0"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Lutnick blames Biden as US senators scrutinize his China chip record",
@@ -16122,23 +16173,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16332,6 +16366,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -17037,6 +17088,24 @@
    "id": "114431ecdd290950"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "재경일보",
+   "title_en": "The central bank launched a 900 billion yuan reverse repurchase operation, and the long-term and short-term combination stabilized the funding level at the end of the year",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Z2J6cGEyYUVyOWh3T1VKT2VrUkFIcEFLMVBuZnM1WHRlUGFJY1NYdlJCdVRwLXdhQl9DTFZscE92cVllaUptUkhhaUg2UXFHNkliUGZwRGNPVmxDc3ZqZUhn?oc=5",
+   "published_utc": "2026-12-15T03:02:59+00:00",
+   "title_original": "央行开展9000亿元逆回购操作 长短组合平稳年末资金面",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "794b2eea585c21d0"
+  },
+  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs",
@@ -17280,23 +17349,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国房地产市场基本情况",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c38bca03f0f5463d"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
@@ -17310,6 +17362,23 @@
    "live_wire": false,
    "manual": false,
    "id": "65a0eade92c38b99"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of the national real estate market from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国房地产市场基本情况",
+   "region": "china",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cf3604db27a4f24"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51947,76 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fcdd9559d15e34ca"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Prime Minister Takaichi “aims to pass the remaining bills during the session” with consumption tax reduction bill in mind",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83616",
-   "published_utc": "2026-11-30T06:08:00+00:00",
-   "title_original": "高市首相“残る法案の会期内成立を”消費税減税法案など念頭に",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "499360cc1e65cbd4"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "Even though the interest rate went down, I paid more interest... Furniture indebted to re-improvement 'nervous'",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBadV9ZVzZRak5IaEh5dV80RjktSFVqN3c5bW1Lb0poUGhLWmlpOEExTEFrTVVIWmNhVlU1MDRqd2lFX0NfZ010YmhFWjNUeFhsM2JfS2NNaEhkQ2p2WFpMLdIBeEFVX3lxTFBoN1AtaWo2Q1ppdzNjdXJrN3lsdUZhbHJmMTBMVC1HSDdyTnRUMFJ6RmZCeGdfTVdoeGlvTVdyMTdvdEM0RmU4bzVHM1FobzUtMnN6VmZPNWxLb2FtaHRNT0djNG9WTjd6WmlyTFpodktuejBkYVJCOQ?oc=5",
-   "published_utc": "2026-11-30T06:00:00+00:00",
-   "title_original": "금리 내려도 이자 더 냈는데…재인상에 빚 있는 가구 '긴장'",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "efcf2aa62af316b8"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese banks to cut rate on interbank demand deposits, sources say",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVlNMUdHV3FNOTF4M3gzeV9ZRHNKT2hzemd3UnVRendUUFlqMzV5Tk9fUmpXMjhXdGpZc0x0WlNMcDN5S3o4c09tVENJY0ZEcWFUTk0yVmF1QkxESTZJU2Z3eUdUUFlLYzRJYVlIYzIxYUR2Y2NHcGY0Z1M4Tnc1a2Rpa1RhakRsMzZKZnZla0lCblZ6bG9VM0F6OXNHSlIzakVGOA?oc=5",
-   "published_utc": "2026-11-30T05:45:00+00:00",
-   "title_original": "Chinese banks to cut rate on interbank demand deposits, sources say",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "42e2cf5f3b7eebce"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor makes policy decisions at every meeting ``including the next'', mentions raising interest rates amid falling stock prices (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2Zl8yNXM0N043ejM4dGxaRk1tQVJOVmhpQTNrV2VhM28yUDVFNXV2bUhlSGlIdnZQaEFLS2NRNlljeWliWmdKaVViOVhfNzl5T3pJbVZOWExVaHNNOTJWdFFlelBNRVNxS3RiY3g3dUotaS1WZmxiOVZDckRNWm8?oc=5",
-   "published_utc": "2026-11-30T05:39:48+00:00",
-   "title_original": "日銀総裁、「次回含め」毎会合で政策判断 株安局面の利上げに言及（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "478ec5cb1aaee7b8"
   },
   {
    "source_id": "manual_ia",
