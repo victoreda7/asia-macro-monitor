@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T07:32:49.044041+00:00
+Última coleta: 2026-12-22T07:43:01.627916+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          898
+  🇯🇵 Japão          1061
+  🇨🇳 China          899
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [japan] Oasis Active Value Two Says Launched Tender Offer For Tokyu REIT Inc For 203,000 Yen Per Investment Unit
+  - [china] Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions
+  - [china] Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4
+  - [china] Financial Times: China convenes chip manufacturers to assess the impact of the new US chip export control law 
   - [japan] Sell orders centered on semiconductor-related stocks with a decline in the Nikkei Stock Average
   - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China summons its chipmakers over threat from new US export controls
   - [china] Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round
   - [korea] Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role
-  - [japan] Indicators for Core CPI
-  - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
-  - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
-  - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T07:32:49+00:00",
+      "published_utc": "2026-12-22T07:43:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
