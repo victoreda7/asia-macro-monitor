@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T08:12:53.316704+00:00
+Última coleta: 2026-12-22T08:22:50.807593+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1065
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Taiwan November export orders jump 79.4% year-on-year
   - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
   - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
   - [japan] Japanese Government Bonds Held by the Bank of Japan
@@ -39,6 +40,7 @@ Total: 3000 manchetes
   - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
   - [japan] Mitsui Matsushima Holdings Co Ltd - To Buy Back Up To 5.3% Own Shares Worth 5 Billion Yen
   - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
+  - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
   - [korea] [KH Explains] BOK, other nonpublic institutions face relocation uncertainty
   - [china] NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Ren
   - [china] China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] “Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [japan] Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues
-  - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
-  - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T08:12:53+00:00",
+      "published_utc": "2026-12-22T08:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

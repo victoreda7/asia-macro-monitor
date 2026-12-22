@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T08:12:53.316704+00:00",
- "collected_at_utc": "2026-12-22T08:12:53.316704+00:00",
+ "generated_at_utc": "2026-12-22T08:22:50.807593+00:00",
+ "collected_at_utc": "2026-12-22T08:22:50.807593+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 308,
   "korea": 729
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,13 +59,13 @@
    "ok": true,
    "count": 213,
    "error": "",
-   "newest": "2026-12-22T05:30:58+00:00"
+   "newest": "2026-12-22T08:14:55+00:00"
   },
   {
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-22T02:13:00+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T08:01:02+00:00"
+   "newest": "2026-12-22T08:19:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T16:53:00+09:00"
+   "newest": "2026-12-22T17:20:28+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:16:12+00:00"
+   "newest": "2026-12-22T02:34:36+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T08:12:07+00:00"
+   "newest": "2026-12-22T08:21:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:10:01+00:00"
+   "newest": "2026-12-22T08:12:19+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T06:56:56+00:00"
+   "newest": "2026-12-22T08:13:35+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 148
+  "ked_global": 149
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Taiwan November export orders jump 79.4% year-on-year",
+   "url": "https://www.investing.com/news/economic-indicators/taiwan-november-export-orders-jump-794-yearonyear-93CH-5099656",
+   "published_utc": "2026-12-22T08:15:22+00:00",
+   "title_original": "Taiwan November export orders jump 79.4% year-on-year",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2ae04b3a016491c6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -724,6 +741,23 @@
    "live_wire": true,
    "manual": false,
    "id": "85dd5f2d519681ee"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpTb1E5bXpiMHA2NGZNS3BZWnFFUkxyU3NTaG1tWUVTTkt4OTg3MmFBNVlSYVlrR1k4NnBNY1poTGxPQU44dFJnZGtuTURVblU3MEpNUUlmT0QwZjJXSUYtNXVHSVJ1bXhEcXlXOGFOaVVpc1BVN1JoYmp3b3d4Ui1EOGhoX0FGckhKc0hEUnVjNGx5Y21IUkZjSTNKVDBYNWRRMWY2U0Z2a2VCdGNBZTlR?oc=5",
+   "published_utc": "2026-12-22T06:56:00+00:00",
+   "title_original": "Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c014a7adb4e8365c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -3370,6 +3404,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0a7f85800ef71721"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BlackRock's chip stock selling adds to won volatility",
+   "url": "https://www.koreaherald.com/article/10976149",
+   "published_utc": "2026-12-21T06:05:39+00:00",
+   "title_original": "BlackRock's chip stock selling adds to won volatility",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c3291389bf57cf94"
   },
   {
    "source_id": "korea_herald_biz",
@@ -51982,57 +52033,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a0eb8e13a0ad15e2"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JOTlBanJwd1JhZ1pKOEFnLVhITHNqVGt5UHkzVUZfMExoODZPUDJicXBMUDQ3RFlDZ1pTd3libTFuUDl2dW1nR2ZXUUtaYUo0N3ZYQ3ZPR2Ixdw?oc=5",
-   "published_utc": "2026-11-30T16:56:07+00:00",
-   "title_original": "Samsung faces possible export ban of certain Galaxy S25 smartphones to U.S. over patent infringement",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cb6d6df3a98cb9b1"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan to extend autonomous vehicle recalls to AI developers",
-   "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
-   "published_utc": "2026-11-30T16:52:41.879044+00:00",
-   "title_original": "Japan to extend autonomous vehicle recalls to AI developers",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "07906b9d513be11b"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "MediaTek seeks loan amid custom AI chip push",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FTi1NbXF3aGR6ZU9FNkZmcVdsZWpLZEZsVS01MU10TE9Ecl9xejJySjMzZmJCU05BdG5HQ1A0a2E0eFZjZ3dnTDhSN2xtaFUwcFpmWHJibjNkRXpKVW52c29fX0FlMkRGYVU0alpYUW1CUDVZa0E?oc=5",
-   "published_utc": "2026-11-30T16:00:00+00:00",
-   "title_original": "MediaTek seeks loan amid custom AI chip push",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "23127ad4d3c0f659"
   },
   {
    "source_id": "manual_ia",
