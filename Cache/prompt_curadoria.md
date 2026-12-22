@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T22:02:50.559347+00:00
+Última coleta: 2026-12-22T22:12:52.135664+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
+  🇯🇵 Japão          1060
   🇨🇳 China          903
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  717
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [japan] Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade
   - [japan] The final stages of next year's budget draft today's second day of ministerial negotiations
   - [japan] Nomura Real Estate Hidden Income Additional Taxation
   - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
   - [korea] Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year
-  - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T22:02:50+00:00",
+      "published_utc": "2026-12-22T22:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
