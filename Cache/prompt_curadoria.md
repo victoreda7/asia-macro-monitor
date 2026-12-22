@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T21:53:03.980445+00:00
+Última coleta: 2026-12-22T22:02:50.559347+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
@@ -17,7 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] 来年度予算案の編成大詰め きょう閣僚折衝2日目
+  - [japan] The final stages of next year's budget draft today's second day of ministerial negotiations
   - [japan] Nomura Real Estate Hidden Income Additional Taxation
   - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
   - [japan] Elon Musk's huge semiconductor factory "TerraFab" with a total construction cost of 20 trillion yen starts, an
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T21:53:04+00:00",
+      "published_utc": "2026-12-22T22:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
