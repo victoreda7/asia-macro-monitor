@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T01:02:54.610571+00:00
+Última coleta: 2026-12-22T01:12:50.514220+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1082
+  🇯🇵 Japão          1081
   🇨🇳 China          881
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  724
+  🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
   - [japan] Bank of Japan Accounts (December 20)
   - [korea] Coway Co., Ltd. Reports BEREX Revenue of KRW 720.6B, Expands Globally
-  - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [korea] Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is
+  - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [japan] Japan bond yields rise with US rates on tightening bets
   - [korea] Bank of Korea, “Price stability in the second half of 2028”… With a base interest rate of 3.25%, the loan inte
   - [japan] Interest Rate (December 21 2026)
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [japan] PharmAla Reports First Profitable Fiscal Year, Return Of U.S. Rights To Ala-002 And Japanese Patent Grant
   - [china] China's exports of rare earth magnets to the United States increased by 20% in November, while exports to Japa
-  - [japan] The Bank of Japan faces a political test to raise interest rates in 2027 and may remain on hold after the summ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T01:02:55+00:00",
+      "published_utc": "2026-12-22T01:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
