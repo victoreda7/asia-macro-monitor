@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T16:03:13.231183+00:00",
- "collected_at_utc": "2026-12-22T16:03:13.231183+00:00",
+ "generated_at_utc": "2026-12-22T16:12:51.603474+00:00",
+ "collected_at_utc": "2026-12-22T16:12:51.603474+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 319,
   "korea": 720
  },
- "elapsed_s": 52.5,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T15:59:02+00:00"
+   "newest": "2026-12-22T16:08:29+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T15:43:14+00:00"
+   "newest": "2026-12-22T15:54:41+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T12:53:27+00:00"
+   "newest": "2026-12-22T16:02:09+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T13:27:55+00:00"
+   "newest": "2026-12-22T13:21:15+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T12:26:17+00:00"
+   "newest": "2026-12-22T16:03:45+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:29:18+00:00"
+   "newest": "2026-12-21T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 196
+  "ked_global": 197
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+   "published_utc": "2026-12-22T16:07:14+00:00",
+   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "859063940f8c3c84"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
@@ -431,23 +448,6 @@
    "live_wire": false,
    "manual": false,
    "id": "923f5cc931b1cd9b"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-   "published_utc": "2026-12-22T15:00:40+00:00",
-   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "859063940f8c3c84"
   },
   {
    "source_id": "investing_econ",

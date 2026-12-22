@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T16:03:13.231183+00:00
+Última coleta: 2026-12-22T16:12:51.603474+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -17,12 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs
   - [taiwan] Modernizing Export Controls Act | Keyword News
   - [china] Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund
   - [china] China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease
   - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
-  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] Chinese semiconductor body calls for countermeasures against US action
   - [china] Shenghe Resources Says To Sell Stakes In Four Firms For Total 1.8 Billion Yuan
   - [china] Chinese automakers are over 10% of the European market for 2026
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T16:03:13+00:00",
+      "published_utc": "2026-12-22T16:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
