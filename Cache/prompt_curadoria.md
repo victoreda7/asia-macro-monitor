@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T08:03:08.337627+00:00
+Última coleta: 2026-12-22T08:12:53.316704+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          897
+  🇯🇵 Japão          1065
+  🇨🇳 China          898
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  732
+  🇰🇷 Coreia do Sul  729
 
 ## O que já está no feed (não repita)
 
+  - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
   - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
   - [japan] Japanese Government Bonds Held by the Bank of Japan
   - [japan] JGB Monthly Newsletter (December 2026)
   - [china] Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie
+  - [china] Key facts: Intel's China chip orders pending; deposits may fund plants; Seeking Alpha keeps Buy
+  - [china] Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales
   - [korea] Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
@@ -32,6 +35,7 @@ Total: 3000 manchetes
   - [china] Financial Times: China convenes chip manufacturers to assess the impact of the new US chip export control law 
   - [japan] Sell orders centered on semiconductor-related stocks with a decline in the Nikkei Stock Average
   - [china] US chip crackdown tests China trade truce ahead of Jan. 10 deadline
+  - [china] First Light News: China Chip Curb Weighs on Sentiment
   - [china] Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reut
   - [japan] Mitsui Matsushima Holdings Co Ltd - To Buy Back Up To 5.3% Own Shares Worth 5 Billion Yen
   - [china] China Threatens to Retaliate Against U.S. Export Controls — Update
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
-  - [korea] S. Korea raises 2027 growth outlook to 3.9 pct on chip boom spillover
-  - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
-  - [china] FirstFT: US lawmakers back curbs on AI chip exports to China
-  - [china] China summons chipmakers over threat from new US export controls, FT reports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T08:03:08+00:00",
+      "published_utc": "2026-12-22T08:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

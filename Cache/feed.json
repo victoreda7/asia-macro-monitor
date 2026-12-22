@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T08:03:08.337627+00:00",
- "collected_at_utc": "2026-12-22T08:03:08.337627+00:00",
+ "generated_at_utc": "2026-12-22T08:12:53.316704+00:00",
+ "collected_at_utc": "2026-12-22T08:12:53.316704+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1063,
-  "china": 897,
+  "japan": 1065,
+  "china": 898,
   "taiwan": 308,
-  "korea": 732
+  "korea": 729
  },
- "elapsed_s": 49.7,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T07:48:15+00:00"
+   "newest": "2026-12-22T08:01:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T16:53:42+09:00"
+   "newest": "2026-12-22T16:53:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:34:36+00:00"
+   "newest": "2026-12-22T05:16:12+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:31:30+00:00"
+   "newest": "2026-12-22T07:50:52+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T08:02:26+00:00"
+   "newest": "2026-12-22T08:12:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:29:18+00:00"
+   "newest": "2026-12-21T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:29:00+00:00"
+   "newest": "2026-12-22T08:01:28+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T15:00:00+09:00"
+   "newest": "2026-12-22T17:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:34:11+00:00"
+   "newest": "2026-12-22T07:57:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 147
+  "ked_global": 148
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wednesday",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X00U:0-kurabo-industries-ltd-to-buy-back-up-to-5-0-of-own-shares-worth-8-2-billion-yen-before-market-open-on-wednesday/",
+   "published_utc": "2026-12-22T08:06:32+00:00",
+   "title_original": "Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wednesday",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eea177bef0c4f65c"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "KBC광주방송",
@@ -414,6 +431,40 @@
    "live_wire": true,
    "manual": false,
    "id": "9e6889e2e33e7e24"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: Intel's China chip orders pending; deposits may fund plants; Seeking Alpha keeps Buy",
+   "url": "https://www.tradingview.com/news/tradingview:522864cf6030f:0-key-facts-intel-s-china-chip-orders-pending-deposits-may-fund-plants-seeking-alpha-keeps-buy/",
+   "published_utc": "2026-12-22T08:00:00+00:00",
+   "title_original": "Key facts: Intel's China chip orders pending; deposits may fund plants; Seeking Alpha keeps Buy",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9424414aff59bc66"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales",
+   "url": "https://www.tradingview.com/news/tradingview:ef7ac5b34393c:0-key-facts-amd-revenue-rises-45-guides-about-17-billion-act-could-bar-china-chip-sales/",
+   "published_utc": "2026-12-22T08:00:00+00:00",
+   "title_original": "Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f249b9533bdd0297"
   },
   {
    "source_id": "tradingview_live",
@@ -605,6 +656,23 @@
    "live_wire": false,
    "manual": false,
    "id": "85cf285aac8d2b5a"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "First Light News: China Chip Curb Weighs on Sentiment",
+   "url": "https://www.investing.com/analysis/first-light-news-china-chip-curb-weighs-on-sentiment-200694057",
+   "published_utc": "2026-12-22T07:12:11+00:00",
+   "title_original": "First Light News: China Chip Curb Weighs on Sentiment",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e9e0f0959fedf8f9"
   },
   {
    "source_id": "tradingview_live",
@@ -1341,7 +1409,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "KBC광주방송",
    "title_en": "Do-Geol Ahn \"Bonk relocation to regional areas is separate from damage to monetary policy independence\"",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0waF9pOVlIdUN4cHhUMjlhcUFhM3NVNWRVX00tOTlHNVlCZWU1d3dGU01Ed29kMW4zZWllWjVIdnlRSGxldExjZ255M0JyS1Z4eEJOdU9INl82MjhMY0Q0aw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JMFhxT0VXN3pLQWtwY3lpTFhjcE95bnVoQUFCQXY2SG51bHF0OHhwajRnaGVuRnNpRWMyYUtTWV9zSmpfVEh2djFvN2Q1eWpQbkRaZElhWnNBR1Q1S2FKQmNyNzdDREVfUG9pNnNROUZMa2RNZi1ndUhB?oc=5",
    "published_utc": "2026-12-22T03:30:01+00:00",
    "title_original": "안도걸 \"한은 지방 이전, 통화정책 독립성 훼손과 별개\"",
    "region": "korea",
@@ -1353,7 +1421,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "792f09a2fc488ea1"
+   "id": "ddeb4b9fe1bcbcab"
   },
   {
    "source_id": "nhk_economy",
@@ -1637,23 +1705,6 @@
    "id": "2b2bf31279d5fdff"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korean shares edge down after US approves chip control bill",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X019:0-south-korean-shares-edge-down-after-us-approves-chip-control-bill/",
-   "published_utc": "2026-12-22T01:49:40+00:00",
-   "title_original": "South Korean shares edge down after US approves chip control bill",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8f22c02ace295b6d"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "South Korea sees stronger economic growth next year, aims to target inequality",
@@ -1669,40 +1720,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a5f34af2c08dad9c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X02H:0-chinese-regulator-to-penalise-fintech-company-over-how-it-disclosed-nvidia-chip-purchase/",
-   "published_utc": "2026-12-22T01:42:42+00:00",
-   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "557103bb6a06ae07"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Chinese Chip Equipment Stocks Broadly Higher",
-   "url": "https://www.tradingview.com/news/DJN_DN20261221007301_20261221007301:0-chinese-chip-equipment-stocks-broadly-higher/",
-   "published_utc": "2026-12-22T01:41:00+00:00",
-   "title_original": "Chinese Chip Equipment Stocks Broadly Higher",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c6ed9deaaab35802"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -10106,6 +10123,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e27746aaa04e72f7"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023 By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWRVNWNtbHZfUVBTbXZmSnp1azgxdVNvcW1KOG1LYXpXNXdMNkpDa0tSNWZuamd2NU9EQjVqWERVTXdqLWo5emJEYnRXaXloYTJKa09HbXVCY1ByRHJfcjBJWkJpQlFZZ2pNMkxsVHF1T2ZkTjhVbVJ2clZjdFFqbi1TelNDd0hxbndKeEEzWkRfRFlDYVFYNGNIWjF1TGNrRm9Kb2xGSU1KUWc5eklYU21YU0VqWXVpZ0hFQ0tMSQ?oc=5",
+   "published_utc": "2026-12-18T01:12:24+00:00",
+   "title_original": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023 By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3ce814b197a6851"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51998,40 +52033,6 @@
    "live_wire": false,
    "manual": false,
    "id": "23127ad4d3c0f659"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Why did Micron, SK Hynix and SanDisk shares rise on Monday?",
-   "url": "https://www.tradingview.com/news/invezz:48597ffa7bc81:0/",
-   "published_utc": "2026-11-30T15:48:12+00:00",
-   "title_original": "Por que as ações da Micron, SK Hynix e SanDisk subiram na segunda-feira?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "92d55b40f85a541f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?",
-   "url": "https://www.tradingview.com/news/invezz:a08e4200b094b:0-why-are-micron-sk-hynix-and-sandisk-stocks-rallying-on-monday/",
-   "published_utc": "2026-11-30T15:45:55+00:00",
-   "title_original": "Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "314ed069f1488ccf"
   },
   {
    "source_id": "manual_ia",
