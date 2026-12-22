@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T05:12:51.834477+00:00
+Última coleta: 2026-12-22T05:22:49.214873+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Indicators for Core CPI
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
+  - [japan] Indicators for Core CPI
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
   - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T05:12:52+00:00",
+      "published_utc": "2026-12-22T05:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
