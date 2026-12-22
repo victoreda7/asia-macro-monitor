@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T10:42:52.411801+00:00",
- "collected_at_utc": "2026-12-22T10:42:52.411801+00:00",
+ "generated_at_utc": "2026-12-22T10:55:41.302066+00:00",
+ "collected_at_utc": "2026-12-22T10:55:41.302066+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
+  "japan": 1063,
   "china": 898,
   "taiwan": 312,
-  "korea": 728
+  "korea": 727
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:18:10+00:00"
+   "newest": "2026-12-22T09:42:21+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 213,
+   "count": 214,
    "error": "",
-   "newest": "2026-12-22T08:56:04+00:00"
+   "newest": "2026-12-22T10:46:15+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T09:40:00+00:00"
+   "newest": "2026-12-22T10:37:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T10:36:26+00:00"
+   "newest": "2026-12-22T10:46:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T10:18:42+00:00"
+   "newest": "2026-12-22T10:30:54+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T10:41:00+00:00"
+   "newest": "2026-12-22T10:54:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T08:13:35+00:00"
+   "newest": "2026-12-22T10:46:53+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,62 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 163
+  "ked_global": 164
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222001221:0-yomiuri-smfg-to-spend-100-billion-yen-on-cybersecurity-ceo-says/",
+   "published_utc": "2026-12-22T10:49:00+00:00",
+   "title_original": "Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "068b1464c110880e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222001219:0-congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-wsj/",
+   "published_utc": "2026-12-22T10:48:00+00:00",
+   "title_original": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "25fbec11a8a8d9ee"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+   "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643",
+   "published_utc": "2026-12-22T10:46:15+00:00",
+   "title_original": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "636a43ed7e02863d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -1562,25 +1615,6 @@
    "id": "efbd956c1f52f03e"
   },
   {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "FirstFT: US lawmakers back curbs on AI chip exports to China",
-   "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643",
-   "published_utc": "2026-12-22T05:30:58+00:00",
-   "title_original": "FirstFT: US lawmakers back curbs on AI chip exports to China",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "636a43ed7e02863d"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
@@ -1685,40 +1719,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a584258064680dc3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round",
-   "url": "https://www.tradingview.com/news/binance_news:6dd3ff4b5094b:0-ranyuan-technology-completes-two-funding-rounds-exceeding-300-million-yuan-with-ant-group-leading-angel-round/",
-   "published_utc": "2026-12-22T05:05:58+00:00",
-   "title_original": "Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d0625e4c262cfa46"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Binance News",
-   "title_en": "Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role",
-   "url": "https://www.tradingview.com/news/binance_news:0c3e63520094b:0-samsung-electronics-co-ceo-roh-tae-moon-ai-should-play-a-supporting-role/",
-   "published_utc": "2026-12-22T05:03:50+00:00",
-   "title_original": "Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aca559cf2ff2c5d0"
   },
   {
    "source_id": "boj_whatsnew",

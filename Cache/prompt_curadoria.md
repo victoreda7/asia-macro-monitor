@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T10:42:52.411801+00:00
+Última coleta: 2026-12-22T10:55:41.302066+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
+  🇯🇵 Japão          1063
   🇨🇳 China          898
   🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
+  - [china] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ
+  - [china] FirstFT: US Congress passes strong curbs on AI chip exports to China
   - [china] Chip, AI stocks slide as Congress advances bill to tighten China export curb
   - [china] Intel lands China AI chip commitments potentially worth over $20 billion - report
   - [china] Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie
   - [china] Key facts: Intel's China chip orders pending; deposits may fund plants; Seeking Alpha keeps Buy
   - [china] Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales
-  - [china] Ibiden Says US Chip Demand Leaves No Room for Chinese Customers
-  - [korea] Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk
-  - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T10:42:53+00:00",
+      "published_utc": "2026-12-22T10:55:41+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
