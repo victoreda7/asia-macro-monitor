@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T11:22:47.597889+00:00
+Última coleta: 2026-12-22T11:32:52.290292+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
+  🇯🇵 Japão          1060
   🇨🇳 China          899
-  🇹🇼 Taiwan         313
+  🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  727
 
 ## O que já está no feed (não repita)
 
+  - [china] China vows to protect its development interests after US curbs on chip exports
+  - [japan] Yen, Franc Outperform on Safe-Haven Demand — Market Talk
+  - [taiwan] Exploring Art Through Children’s Eyes: Taoyuan Museum of Fine Arts Director Lin Yung-Neng Encourages Creative 
   - [china] Intel wins China purchase commitments for AI chips worth up to $22B: report
+  - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [taiwan] November export orders hit record, soaring nearly 80% year-on-year
   - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
   - [china] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Says US Chip Curbs Could Hurt Others’ Sovereignty
   - [taiwan] Taiwan November export orders jump 79.4% year-on-year
   - [japan] Kurabo Industries Ltd. - To Buy Back Up To 5.0% Of Own Shares Worth 8.2 Billion Yen Before Market Open On Wedn
-  - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
-  - [japan] Japanese Government Bonds Held by the Bank of Japan
-  - [japan] JGB Monthly Newsletter (December 2026)
-  - [china] Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T11:22:47+00:00",
+      "published_utc": "2026-12-22T11:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
