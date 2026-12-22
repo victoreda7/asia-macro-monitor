@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T20:23:11.552195+00:00
+Última coleta: 2026-12-22T20:32:49.595457+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
-  🇨🇳 China          904
-  🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  718
+  🇨🇳 China          905
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [china] Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
+  - [china] Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast
+  - [china] Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+  - [china] China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
+  - [korea] SK hynix Finishes a 20 Trillion Won Stock Buyback Six Weeks Early
+  - [china] ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%
   - [china] Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
   - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
   - [china] How the US Is Tightening Its Squeeze on China’s Chip Access
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] China warns of retaliation as Congress chips away at semiconductor access
   - [taiwan] When questioned about suppressing the exchange rate and disagreeing with the sovereign fund, the central bank 
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
-  - [china] China vows to protect its development interests after US curbs on chip exports
-  - [japan] Yen, Franc Outperform on Safe-Haven Demand — Market Talk
-  - [taiwan] Exploring Art Through Children’s Eyes: Taoyuan Museum of Fine Arts Director Lin Yung-Neng Encourages Creative 
-  - [china] Intel wins China purchase commitments for AI chips worth up to $22B: report
-  - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
-  - [taiwan] November export orders hit record, soaring nearly 80% year-on-year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T20:23:11+00:00",
+      "published_utc": "2026-12-22T20:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
