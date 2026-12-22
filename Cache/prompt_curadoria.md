@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T21:42:52.750089+00:00
+Última coleta: 2026-12-22T21:53:03.980445+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
   🇨🇳 China          903
-  🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  718
+  🇹🇼 Taiwan         321
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] 来年度予算案の編成大詰め きょう閣僚折衝2日目
   - [japan] Nomura Real Estate Hidden Income Additional Taxation
   - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
   - [japan] Elon Musk's huge semiconductor factory "TerraFab" with a total construction cost of 20 trillion yen starts, an
@@ -31,6 +32,7 @@ Total: 3000 manchetes
   - [china] Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
   - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
   - [china] How the US Is Tightening Its Squeeze on China’s Chip Access
+  - [taiwan] Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus
   - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
   - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
   - [china] China Chip Crackdown Sends Coherent Stock Tumbling
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
   - [korea] Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
-  - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
-  - [china] China’s yuan expected to strengthen in 2027 after rallying against US dollar
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T21:42:53+00:00",
+      "published_utc": "2026-12-22T21:53:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
