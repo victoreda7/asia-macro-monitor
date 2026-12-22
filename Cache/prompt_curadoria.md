@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T04:52:49.395183+00:00
+Última coleta: 2026-12-22T05:03:12.316013+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
-  🇨🇳 China          890
-  🇹🇼 Taiwan         311
+  🇨🇳 China          891
+  🇹🇼 Taiwan         310
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Indicators for Core CPI
+  - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
   - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
   - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Inc's $160bn overseas borrowing binge runs into a sliding yen
   - [korea] South Korea Creates 4.5% Emergency Credit, Eases Youth Housing Loan Rules [2027 Economic Policy Direction]
   - [korea] Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand
-  - [china] Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Mark
-  - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T04:52:49+00:00",
+      "published_utc": "2026-12-22T05:03:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
