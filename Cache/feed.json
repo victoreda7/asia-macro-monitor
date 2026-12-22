@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T02:12:48.403173+00:00",
- "collected_at_utc": "2026-12-22T02:12:48.403173+00:00",
+ "generated_at_utc": "2026-12-22T02:22:51.257105+00:00",
+ "collected_at_utc": "2026-12-22T02:22:51.257105+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1075,
-  "china": 886,
+  "japan": 1074,
+  "china": 885,
   "taiwan": 311,
-  "korea": 728
+  "korea": 730
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T08:16:00+00:00"
+   "newest": "2026-12-22T02:13:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 25,
    "error": "",
-   "newest": "2026-12-21T17:40:00+09:00"
+   "newest": "2026-12-22T09:40:00+09:00"
   },
   {
    "source_id": "gn_kr_herald",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-19T19:46:00+00:00"
+   "newest": "2026-12-19T13:21:13+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T19:56:56+00:00"
+   "newest": "2026-12-22T01:07:30+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T02:12:12+00:00"
+   "newest": "2026-12-22T02:21:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:03:35+00:00"
+   "newest": "2026-12-22T02:05:44+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 111
+  "ked_global": 112
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Bank of Korea staff cry foul over proposed move out of Seoul",
+   "url": "https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul",
+   "published_utc": "2026-12-22T02:22:50.337229+00:00",
+   "title_original": "Bank of Korea staff cry foul over proposed move out of Seoul",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "74613ecbfb88af14"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Most Asian currencies rangebound; South Korean won leads losses",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X01K:0-most-asian-currencies-rangebound-south-korean-won-leads-losses/",
+   "published_utc": "2026-12-22T02:15:10+00:00",
+   "title_original": "Most Asian currencies rangebound; South Korean won leads losses",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d88be7d6ca81f1a7"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -467,9 +501,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "中国新闻网",
    "title_en": "On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3RmN3E4SUNSU3ZtWE43TVBSaW40Q0lFZXJnUXVuTXhrWExPeVR4Z0k0bHNEWnRZZklrTFl3bVg1NE9leGN1aHVuQjhDTlUyOTdubGlqTHBBd1hmVV9vdWNPaEhDcC1vT05Hd0RmeGpNWFJ2YXBSSTUySFFvUkhibENVNm5GbTR4?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTFhHZklaV0pHWW1lM21MdTNFcmZxbjVpVTZzaktJWl9YblZyZFZQWWZkNXB0TjdnZnpOUnkySWhzX3lXR3BKTnR5Y09sclFIcjl0M1ZCcGJWTnNxNFhaV0VNdFdHcnVM?oc=5",
    "published_utc": "2026-12-22T01:36:38+00:00",
    "title_original": "12月22日央行开展2470亿元隔夜逆回购操作",
    "region": "china",
@@ -481,7 +515,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3759fffdf075ba0c"
+   "id": "6f4d3007e9cf0c34"
   },
   {
    "source_id": "tradingview_live",
@@ -1436,6 +1470,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d8f907259a77536c"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah transactions",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHBSeC11NHJDdC1kaEM0djRBdnh6WElFRzJkTWNHNUhUbHh2dFdqbjhwTllfRk1jRm9kb1pBbm1SOG5UQ1BmQ0hXVzhZdnhCTVFWMzZCS0VxTFg4bzVoRjBpTGlvWkE5QTB2WXlRN1BfQWRCRExLa2VUMXNSZ0RCUHVvU1h0QXg4NlhITk9YQzR2RVd4VUFnNHd6UnRic3Y2bWJYamJWVG9yUjdXWGloWjl3d0lic3E1a09lT1ZXRVJxOTZlMTl1alJFOXJWdjVLcXpqdtIB1AFBVV95cUxPTm9zNGFsT0RlcU92dVd5dk9xMVZOSGllS1NGVXF2TXNIS3ZVUHVieGk5VHJmcjRLZUNiVDdOTWNsU1AwYlVkRWZ4eTBJNC1KZ21paVYtV3lIcEpVSUZJOEhFekQ2ZEticVVMcXIwSVh6YThxcTlZczFNaWRaV2tPYkJ2YXl3VjNWWnVvX0tpb2tqQnBDVUF3SmlaY0lKVnRqaDVpV0VuOFFOcm1hQno0alk1cHdreFdZWi1ULV9FMXlzbnFvQmpUa2RzY19OUzlObERCYg?oc=5",
+   "published_utc": "2026-12-21T11:00:10+00:00",
+   "title_original": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah transactions",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a9a4dd90f9beebc7"
   },
   {
    "source_id": "tradingview_live",
@@ -16590,6 +16641,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16783,23 +16851,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51963,57 +52014,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8d19361c8c22e47c"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUMEZJQlBZR1hJLWVpQXIydzRqOU1pa1IyeGp0eG5zYldVLVVFVXlCZTlGMEY0bVZ0OHVGQmlNeFFjRGNOVGNVTGpKMTBXZTVYVnBheFZrMjdVTjAtMU95aXhqbw?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "BOJ's Ueda suggests further rate hikes likely | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5662c84c72d763b2"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Operation status of China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQVhIT1pGOENSZXI1ZTNaQVoxQWxveWtmVDRIRTJjRWdvZGczM0pVajBMMWhKUnk1c2gxNkNtdnNPNFJDdU02Vm0xVEpRaWZnTnE3bTVVVUQzTFRQYWhuamVRY2VZSE5aTk9iaEVEWQ?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "2026年11月中国采购经理指数运行情况",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc878dad82f35759"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2o4cWRWNTJscXVZTE1ZUlJIU1MzclM1Wk1xRXhsRE83NXp0WWdUUjVpd1Z1UUdQaVpGNU14Rk1aZHpsbVpvSTBqNVpzSkdzRTRldktmMjJlQy02RHA0ekF0aWtBWXdOU3lqYWRhN3RnazU1VUtuYURyN3pNUlNmRXRTMnNEaDRvZnFvWXp4Q0JGQnVVcXB5NDdPQ0tJUGt0anlISW1MVXZESzRqZGVxSFhNSElqdl8tLVJCOA?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook",
-   "region": "china",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1e690866cf5310f0"
   },
   {
    "source_id": "manual_ia",

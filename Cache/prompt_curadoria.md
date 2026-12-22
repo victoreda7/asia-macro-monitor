@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T02:12:48.403173+00:00
+Última coleta: 2026-12-22T02:22:51.257105+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1075
-  🇨🇳 China          886
+  🇯🇵 Japão          1074
+  🇨🇳 China          885
   🇹🇼 Taiwan         311
-  🇰🇷 Coreia do Sul  728
+  🇰🇷 Coreia do Sul  730
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea staff cry foul over proposed move out of Seoul
+  - [korea] Most Asian currencies rangebound; South Korean won leads losses
   - [korea] South Korea Raises Growth, Inflation Forecasts for 2026, 2027
   - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
   - [korea] South Korean shares edge down after US approves chip control bill
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside
   - [china] US Congress passes sweeping controls on chip exports to China
   - [korea] Weekly Recap: SK hynix Q3 revenue rises 32% and HBM supply booked through 2029
-  - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
-  - [taiwan] Nvidia, Broadcom and TSMC: Finding Growth Stocks at Value Prices
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T02:12:48+00:00",
+      "published_utc": "2026-12-22T02:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
