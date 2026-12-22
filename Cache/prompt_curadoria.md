@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T02:52:48.928584+00:00
+Última coleta: 2026-12-22T03:06:34.798984+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          885
+  🇯🇵 Japão          1072
+  🇨🇳 China          886
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [japan] Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estat
+  - [china] Chip Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pu
   - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
   - [korea] Bank of Korea staff cry foul over proposed move out of Seoul
   - [korea] South Korea upgrades 2027 growth outlook as AI chip demand surges
   - [korea] Most Asian currencies rangebound; South Korean won leads losses
   - [korea] South Korea Raises Growth, Inflation Forecasts for 2026, 2027
   - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
+  - [korea] South Korea’s central bank hits out at government over possible relocation
   - [korea] South Korean shares edge down after US approves chip control bill
   - [korea] South Korea sees stronger economic growth next year, aims to target inequality
   - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen May Weaken Vs. Some Currencies Amid Risk Appetite — Market Talk
   - [china] Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal
   - [taiwan] Good Morning World》The U.S. House of Representatives passed the chip export control bill to tighten the export
-  - [china] THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT
-  - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside
-  - [japan] Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T02:52:49+00:00",
+      "published_utc": "2026-12-22T03:06:35+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
