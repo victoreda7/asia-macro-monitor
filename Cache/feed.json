@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T06:22:54.254579+00:00",
- "collected_at_utc": "2026-12-22T06:22:54.254579+00:00",
+ "generated_at_utc": "2026-12-22T06:32:49.283305+00:00",
+ "collected_at_utc": "2026-12-22T06:32:49.283305+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1063,
-  "china": 896,
+  "china": 895,
   "taiwan": 308,
-  "korea": 733
+  "korea": 734
  },
- "elapsed_s": 34.6,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 215,
+   "count": 213,
    "error": "",
    "newest": "2026-12-22T05:30:58+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T06:12:35+00:00"
+   "newest": "2026-12-22T06:24:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T06:20:56+00:00"
+   "newest": "2026-12-22T06:27:28+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:35:00+00:00"
+   "newest": "2026-12-22T06:17:56+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-18T11:29:35+00:00"
+   "newest": "2026-12-22T06:20:06+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T13:12:33+09:00"
+   "newest": "2026-12-22T15:25:52+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:16:12+00:00"
+   "newest": "2026-12-22T02:34:36+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T06:21:54+00:00"
+   "newest": "2026-12-22T06:31:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T00:26:45+00:00"
+   "newest": "2026-12-22T05:33:45+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:52:41+00:00"
+   "newest": "2026-12-22T05:59:09+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,80 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 136
+  "ked_global": 137
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "Samsung chip division employees to receive 100 pct bonus in H2",
+   "url": "https://www.koreaherald.com/article/10977445",
+   "published_utc": "2026-12-22T06:26:13+00:00",
+   "title_original": "Samsung chip division employees to receive 100 pct bonus in H2",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1529dae1618bbc2"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
+   "published_utc": "2026-12-22T06:25:52+00:00",
+   "title_original": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "dcacf9a90b200e24"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's nominal GDP set to top 700 tril. yen for 1st time",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSEZJMldEZjRJT3RDbkZTLU95WFJHbGZhdkJad2ZuMUJHSVJiSUhaVnE3NDM1M1poYlZIQ1BDbHFJOUl4UEJPZk1ncDdoN3RxM01aQ1pfYzVkRDk3VVVySWZ4QQ?oc=5",
+   "published_utc": "2026-12-22T06:20:06+00:00",
+   "title_original": "Japan's nominal GDP set to top 700 tril. yen for 1st time",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf4c097d8181a826"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Japan ranks 23rd in OECD in nominal GDP per capita in 2025: gov't",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KWlNoRnVTVlQ4LUNPTEExeEVXNlVQMGVlS0FWc1lmb3phS3BRMGVzeUNfOGJ6QlMzaDNwdWdsNDZtOVFEbGlFZS1WcjUxMXp2b0ZYMWVaWEl6Zw?oc=5",
+   "published_utc": "2026-12-22T06:17:56+00:00",
+   "title_original": "BREAKING NEWS: Japan ranks 23rd in OECD in nominal GDP per capita in 2025: gov't",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bff9d8d8fe33b5b5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -501,6 +572,25 @@
    "live_wire": false,
    "manual": false,
    "id": "15e3c60df299f607"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "S. Korea raises 2027 growth outlook to 3.9 pct on chip boom spillover",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wMlJwYW9aNDhOQzl6RkNXTHdxSzBvclRjNEV0NEpMYWZOT2p6NzRQNHlwV05FNC1PamhsVHR0VXh3ZnJ1SUtUdUpZY3I2emZNZ1dGMUhZWUx4U0RhWjdOXzNlQjZkeGxmbk90RE5CNmJYVk5CZWhadzNsNXY?oc=5",
+   "published_utc": "2026-12-22T05:33:45+00:00",
+   "title_original": "S. Korea raises 2027 growth outlook to 3.9 pct on chip boom spillover",
+   "region": "korea",
+   "topics": [
+    "activity",
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0ade66b29e2cadec"
   },
   {
    "source_id": "tradingview_live",
@@ -884,25 +974,6 @@
    "live_wire": false,
    "manual": false,
    "id": "792f09a2fc488ea1"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
-   "published_utc": "2026-12-22T03:20:00+00:00",
-   "title_original": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dcacf9a90b200e24"
   },
   {
    "source_id": "nhk_economy",
@@ -51959,75 +52030,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3241e4b2018a3cb9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter",
-   "url": "https://www.tradingview.com/news/DJN_DN20261130002449:0-the-logistics-report-new-tariffs-test-u-s-china-trade-truce-wsj-newsletter/",
-   "published_utc": "2026-11-30T11:56:00+00:00",
-   "title_original": "The Logistics Report: New Tariffs Test U.S.-China Trade Truce — WSJ Newsletter",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f76c7239d0bd012e"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zUEdHd3JPMjR0aHlxVGV2RllwXzV6R0ZDNGJ3YkhmN2U4Z3c5QkIzclAtQ05FUU12Q0QtQmhfcHJydWZXNnlqUS0tYTZXLWNyWDdV?oc=5",
-   "published_utc": "2026-11-30T11:50:28+00:00",
-   "title_original": "There will be a wider way to reduce the burden of comprehensive real estate taxes on couples who own..",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "edf2abf578e1cfaa"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ's Ueda suggests further rate hikes likely",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUMEZJQlBZR1hJLWVpQXIydzRqOU1pa1IyeGp0eG5zYldVLVVFVXlCZTlGMEY0bVZ0OHVGQmlNeFFjRGNOVGNVTGpKMTBXZTVYVnBheFZrMjdVTjAtMU95aXhqbw?oc=5",
-   "published_utc": "2026-11-30T11:38:28+00:00",
-   "title_original": "BOJ's Ueda suggests further rate hikes likely",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e5976387ac07ce40"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor says he will raise interest rates “appropriately, including at the December meeting”, no impact on stock market decline (Mainichi Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMVW1hZG15Ulc5LVgyOGNnOGJpdkY5UjF5RjJibDQxUTMwQXVLdF9wbG9lZ2JXWjB3NTFFZ1FmbWw3eldjbG5faHFISTNRNmhuT3V6ellwRlRhQUk0Y2pIM0s1aVY2bnRMV2VIaF83WmhNZE9jcnFqancwVC1xUlE?oc=5",
-   "published_utc": "2026-11-30T11:31:47+00:00",
-   "title_original": "日銀総裁、利上げ「12月会合含め適切に判断」 株安影響せず（毎日新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cf795558e1e42856"
   },
   {
    "source_id": "manual_ia",

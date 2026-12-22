@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T06:22:54.254579+00:00
+Última coleta: 2026-12-22T06:32:49.283305+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
-  🇨🇳 China          896
+  🇨🇳 China          895
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  733
+  🇰🇷 Coreia do Sul  734
 
 ## O que já está no feed (não repita)
 
+  - [korea] Samsung chip division employees to receive 100 pct bonus in H2
+  - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
+  - [japan] Japan's nominal GDP set to top 700 tril. yen for 1st time
+  - [japan] BREAKING NEWS: Japan ranks 23rd in OECD in nominal GDP per capita in 2025: gov't
   - [china] China Threatens to Retaliate Against U.S. Export Controls
   - [china] World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged
   - [japan] BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years
@@ -26,6 +30,7 @@ Total: 3000 manchetes
   - [japan] Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
+  - [korea] S. Korea raises 2027 growth outlook to 3.9 pct on chip boom spillover
   - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
   - [china] FirstFT: US lawmakers back curbs on AI chip exports to China
   - [china] China summons chipmakers over threat from new US export controls, FT reports
@@ -48,15 +53,10 @@ Total: 3000 manchetes
   - [china] China's yuan holds steady as investors eye US inflation
   - [japan] Result of Liquidity Enhancement Auction on December 22, 2026(For JGB Market Special Participants)
   - [korea] Do-Geol Ahn "Bonk relocation to regional areas is separate from damage to monetary policy independence"
-  - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
   - [japan] Finance Minister Katayama and other cabinet ministers hold talks to formulate budget for next year
   - [korea] Producer prices slow for the first time in four months...Bank of Korea: ``Price upward pressure remains unchan
   - [japan] Tokyu REIT - Oasis Active Value Two And Japan Active Value Fund One Commence Tender Offer For Tokyu Real Estat
   - [china] Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LR
-  - [china] Chip Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pu
-  - [japan] Japan Said to See $22 Billion Forex Windfall to Fund Budget
-  - [china] China’s Rare-Earth Magnet Exports to US Highest Since Early 2025
-  - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T06:22:55+00:00",
+      "published_utc": "2026-12-22T06:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
