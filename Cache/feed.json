@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T12:42:54.551666+00:00",
- "collected_at_utc": "2026-12-22T12:42:54.551666+00:00",
+ "generated_at_utc": "2026-12-22T12:52:54.584355+00:00",
+ "collected_at_utc": "2026-12-22T12:52:54.584355+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 315,
   "korea": 726
  },
- "elapsed_s": 37.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-22T12:38:02+00:00"
+   "newest": "2026-12-22T12:45:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:24:00+00:00"
+   "newest": "2026-12-22T12:45:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:34:36+00:00"
+   "newest": "2026-12-22T05:16:12+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T12:31:51+00:00"
+   "newest": "2026-12-22T12:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 175
+  "ked_global": 176
  },
  "items": [
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qTXFYbnJIWkthd0RxOWZrV3hBYWE5Tl9oajhjeHJaOWk2UTBBb00tUEc1NjVBWDJLbkJvNWpFZm1uR1RFRzJrZmthT0tmX3dQNlRCVFBXeXNJZw?oc=5",
+   "published_utc": "2026-12-22T12:45:00+00:00",
+   "title_original": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "23b15d0c8adfaf40"
+  },
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
@@ -1611,23 +1628,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f1529dae1618bbc2"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qTXFYbnJIWkthd0RxOWZrV3hBYWE5Tl9oajhjeHJaOWk2UTBBb00tUEc1NjVBWDJLbkJvNWpFZm1uR1RFRzJrZmthT0tmX3dQNlRCVFBXeXNJZw?oc=5",
-   "published_utc": "2026-12-22T06:24:00+00:00",
-   "title_original": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "23b15d0c8adfaf40"
   },
   {
    "source_id": "gn_tw_cna",
@@ -12451,7 +12451,7 @@
    "id": "979b0fe521ccaecf"
   },
   {
-   "source_id": "gn_kr_reuters",
+   "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "China and US will work to extend trade truce, Chinese ministry says",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
@@ -12465,7 +12465,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "19608f13b3b0bacb"
+   "id": "49ae97b2591c248b"
   },
   {
    "source_id": "investing_fx",
