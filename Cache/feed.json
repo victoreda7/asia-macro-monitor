@@ -1,40 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T22:52:55.804039+00:00",
- "collected_at_utc": "2026-12-22T22:52:55.804039+00:00",
+ "generated_at_utc": "2026-12-22T23:02:54.044718+00:00",
+ "collected_at_utc": "2026-12-22T23:02:54.044718+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1060,
-  "china": 904,
+  "japan": 1059,
+  "china": 905,
   "taiwan": 321,
   "korea": 715
  },
- "elapsed_s": 36.8,
+ "elapsed_s": 34.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resultados) — tenta de novo na próxima coleta",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-22T22:43:29+00:00"
+   "newest": "2026-12-22T22:49:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -158,6 +142,14 @@
    "newest": "2026-12-22T12:53:32+00:00"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T12:46:36+00:00"
+  },
+  {
    "source_id": "mof_jp",
    "name": "MOF Japan",
    "ok": true,
@@ -187,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T06:43:16+09:00"
+   "newest": "2026-12-23T06:43:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -211,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:34:36+00:00"
+   "newest": "2026-12-22T05:16:12+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:29:19+00:00"
+   "newest": "2026-12-22T20:09:09+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T16:00:49+00:00"
+   "newest": "2026-12-22T17:18:48+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -262,12 +254,20 @@
    "newest": "2026-12-22T13:06:48+00:00"
   },
   {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T03:50:02+00:00"
+  },
+  {
    "source_id": "tradingview_live",
    "name": "TradingView (ao vivo)",
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T22:51:41+00:00"
+   "newest": "2026-12-22T23:00:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T21:30:50+00:00"
+   "newest": "2026-12-22T22:52:17+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -339,15 +339,64 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:31:32+00:00"
+   "newest": "2026-12-22T22:50:12+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 239,
-  "gn_jp_kyodo": 1,
-  "gn_tw_taipeitimes": 1
+  "ked_global": 240
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X0SR:0/",
+   "published_utc": "2026-12-22T23:00:51+00:00",
+   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "e7b33ceb274aa49f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0Z2:0-major-chip-gear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china/",
+   "published_utc": "2026-12-22T23:00:18+00:00",
+   "title_original": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0dd81cb9f8a0ac69"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "전남일보|진일보",
+   "title_en": "From supporting low-income finance to the Bank of Korea’s ticketing power… Bank of Korea is reluctant to review government review",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRlNfU2YtbGpycnluWklaVDNSVDhjZmNzODAzZlB5V1BGQTVRT2UwM183MzVjbVF3MXlMd1BmdHlzMEZuR3NDdFQzNUd6ZVplMFRuVUUwejRDTTMta0RYc29Hc2NRUjIyQUdqeXM3aw?oc=5",
+   "published_utc": "2026-12-22T22:50:12+00:00",
+   "title_original": "서민금융 지원에 한국은행 발권력까지…정부 검토에 한은 난색",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "076b89e586db9abb"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -387,7 +436,7 @@
    "source_name": "NHK 政治",
    "title_en": "The final stages of next year's budget draft today's second day of ministerial negotiations",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
-   "published_utc": "2026-12-22T21:43:16+00:00",
+   "published_utc": "2026-12-22T21:43:00+00:00",
    "title_original": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
    "region": "japan",
    "topics": [
@@ -1384,23 +1433,6 @@
    "id": "24a1543261819b9f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222001078_20261222001093:0-wilmar-international-kuok-meng-yuan-to-be-deputy-coo-from-jan-1-2027-f34-sg/",
-   "published_utc": "2026-12-22T10:22:00+00:00",
-   "title_original": "Wilmar International: Kuok Meng Yuan to Be Deputy COO From Jan. 1, 2027 >F34.SG",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cc7bf5248ff33e27"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Government revise infrastructure export strategy “2030 order value target to 50 trillion yen”",
@@ -1436,23 +1468,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9ee23cb86384245d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X0KO:0-nissan-labour-union-to-ask-for-base-salary-increase-of-15-000-yen-or-more-per-month-for-2027-nikkei-says/",
-   "published_utc": "2026-12-22T09:47:08+00:00",
-   "title_original": "Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ce110d4d88358921"
   },
   {
    "source_id": "gn_kr_ked",
@@ -1825,7 +1840,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXp3MVo4d3RpaTlIRi12eEpsekh6T3FtdHFuaHFkanpaMjQyMDlQU09MMzdSUDBKd3dKQWRRd3JCd1lDNVNXNGM4ejdVMVdQaHNFUXhBelZsY1hMcW43R0l6TW8yc2gxNFl4a09hbVQ0cjJTU1YxRUVLWjFvQkhIMzFmYXZkaHEyWm5wNVpGYWRmVkEzNkl6bm1laklnSHdmd3R1TUxIcmcyZXAyQnRYVklmWmVDS2RkUTczYXZaaExWZ2xkc3F1Mg?oc=5",
-   "published_utc": "2026-12-22T07:41:00+00:00",
+   "published_utc": "2026-12-22T07:41:12+00:00",
    "title_original": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "region": "china",
    "topics": [
@@ -52021,23 +52036,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21e9f815b57d139a"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics and SK Hynix are paying more than 44 trillion won in cash dividends by year-end",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LWE0ySFBIQ0I0eGxJMzB6ek1ZdkNVSDVSckNLemc5T2NXMXZud2h2NzRZd1V6bjFzTkVMQVFMaVZpRDZ2c3V5RUpBYU1WZGM?oc=5",
-   "published_utc": "2026-12-01T01:49:56+00:00",
-   "title_original": "Samsung Electronics and SK Hynix are paying more than 44 trillion won in cash dividends by year-end",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9c1531e196d0ca8b"
   },
   {
    "source_id": "manual_ia",

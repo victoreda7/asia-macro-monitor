@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T22:52:55.804039+00:00
+Última coleta: 2026-12-22T23:02:54.044718+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
-  🇨🇳 China          904
+  🇯🇵 Japão          1059
+  🇨🇳 China          905
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
+  - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
+  - [korea] From supporting low-income finance to the Bank of Korea’s ticketing power… Bank of Korea is reluctant to revie
   - [japan] Bank Of Japan Minutes On Tap For Wednesday
   - [japan] Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade
   - [japan] The final stages of next year's budget draft today's second day of ministerial negotiations
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK research does not back relocation to Sejong, report authors say
   - [korea] ASML vs SK Hynix: which holds up better amid sector volatility
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
-  - [taiwan] Taiwan's November unemployment rate lowest in 26 years
-  - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
-  - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T22:52:56+00:00",
+      "published_utc": "2026-12-22T23:02:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
