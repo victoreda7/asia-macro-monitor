@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T02:02:52.147912+00:00
+Última coleta: 2026-12-22T02:12:48.403173+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1075
@@ -20,8 +20,8 @@ Total: 3000 manchetes
   - [korea] South Korea Raises Growth, Inflation Forecasts for 2026, 2027
   - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
   - [korea] South Korean shares edge down after US approves chip control bill
-  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [korea] South Korea sees stronger economic growth next year, aims to target inequality
+  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] Chinese Chip Equipment Stocks Broadly Higher
   - [china] CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES
   - [china] On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.
@@ -32,12 +32,12 @@ Total: 3000 manchetes
   - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
   - [china] The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a
   - [china] The central bank launches 247 billion yuan overnight reverse repurchase operation
-  - [korea] Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is
   - [japan] The Bank of Japan raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long 
   - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
   - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - An additional 0.25% interest rate hike decided as expe
   - [japan] Bank of Japan Accounts (December 20)
   - [korea] Coway Co., Ltd. Reports BEREX Revenue of KRW 720.6B, Expands Globally
+  - [korea] Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is
   - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [japan] Japan bond yields rise with US rates on tightening bets
   - [korea] Bank of Korea, “Price stability in the second half of 2028”… With a base interest rate of 3.25%, the loan inte
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T02:02:52+00:00",
+      "published_utc": "2026-12-22T02:12:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
