@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T13:22:53.632246+00:00",
- "collected_at_utc": "2026-12-22T13:22:53.632246+00:00",
+ "generated_at_utc": "2026-12-22T13:32:54.583926+00:00",
+ "collected_at_utc": "2026-12-22T13:32:54.583926+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1060,
   "china": 901,
-  "taiwan": 316,
-  "korea": 723
+  "taiwan": 317,
+  "korea": 722
  },
- "elapsed_s": 34.6,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 213,
+   "count": 212,
    "error": "",
    "newest": "2026-12-22T12:34:06+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T13:20:24+00:00"
+   "newest": "2026-12-22T13:32:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T12:20:13+00:00"
+   "newest": "2026-12-22T13:18:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T13:22:23+00:00"
+   "newest": "2026-12-22T13:32:14+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 179
+  "ked_global": 180
  },
  "items": [
   {
@@ -2487,6 +2487,24 @@
    "live_wire": false,
    "manual": false,
    "id": "cdce0d3d6154bbcd"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTklqMkNYZnd3dTRaZElnaG9EWFdQMURCY2RxMXFaSWNub2pURDRrSVJ4ejBnNk5pUUNEaklYdXRMVm85T1A0eUlIdzY2NmpqcjdFS1NlX08wNWJ0OURuQUs2dWxvZFNuR2ZyVzUxbFNKSFlWYTNoZkV5UC16ME03YnUzMW1BaDhLWWNBUlJaMWk5Zw?oc=5",
+   "published_utc": "2026-12-22T01:20:58+00:00",
+   "title_original": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e4fe6a56c215a1ae"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52019,23 +52037,6 @@
    "live_wire": false,
    "manual": false,
    "id": "93478877884c7235"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "현대경제신문",
-   "title_en": "Woori Bank raises deposit and savings interest rates by up to 0.25%p in response to the base interest rate increase",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2LWFET2J6Um9JanlZUDdROUVvU1lRUk1qQzAyaXJSbmR3WlRuZm9KV1d2QTdYM3lpcTNVNHJBNTZIdjl2bDdCaUM0QnEwWHl6V0FOUjhKN2hsZTdhZmhIRE83d0xkUUHSAWtBVV95cUxQdVpKVDBJMlpQSi1URlh0S3I4SkMzV1c3OW1GYXBnQ08zOFFLSmhHbDhwc3poTHpWN2J5a0toMkhvb3pPSHFGNFlaMGhBUHItUVNmNm1taTNIVEk1NVJscGd2ZWlsQnpDTGw2MA?oc=5",
-   "published_utc": "2026-12-01T00:28:23+00:00",
-   "title_original": "우리은행, 기준금리 인상에 예·적금 금리 최대 0.25%p 인상",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6d85baf09c41382b"
   },
   {
    "source_id": "manual_ia",
