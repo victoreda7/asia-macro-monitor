@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T02:47:20.249503+00:00
+Última coleta: 2026-12-22T02:52:48.928584+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1073
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
   - [korea] Bank of Korea staff cry foul over proposed move out of Seoul
   - [korea] South Korea upgrades 2027 growth outlook as AI chip demand surges
   - [korea] Most Asian currencies rangebound; South Korean won leads losses
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside
   - [japan] Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside
-  - [china] US Congress passes sweeping controls on chip exports to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T02:47:20+00:00",
+      "published_utc": "2026-12-22T02:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
