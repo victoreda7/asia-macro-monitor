@@ -1,33 +1,33 @@
 {
- "generated_at_utc": "2026-12-22T07:53:37.937102+00:00",
- "collected_at_utc": "2026-12-22T07:53:37.937102+00:00",
+ "generated_at_utc": "2026-12-22T08:03:08.337627+00:00",
+ "collected_at_utc": "2026-12-22T08:03:08.337627+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
-  "china": 899,
+  "japan": 1063,
+  "china": 897,
   "taiwan": 308,
-  "korea": 731
+  "korea": 732
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 49.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 44,
+   "count": 45,
    "error": "",
-   "newest": "2026-12-22T14:00:00+09:00"
+   "newest": "2026-12-22T17:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T07:41:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T07:28:09+00:00"
+   "newest": "2026-12-22T07:42:53+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T12:35:00+09:00"
+   "newest": "2026-12-22T17:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T16:26:39+09:00"
+   "newest": "2026-12-22T16:53:42+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:16:12+00:00"
+   "newest": "2026-12-22T02:34:36+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T07:51:34+00:00"
+   "newest": "2026-12-22T08:02:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:49:05+00:00"
+   "newest": "2026-12-22T07:34:11+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,99 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T03:30:01+00:00"
+   "newest": "2026-12-22T08:00:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 146
+  "ked_global": 147
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "KBC광주방송",
+   "title_en": "“Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary policy independence is being undermined are exaggerated” [Park Young-hwan’s Current Affairs No. 1]",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sQ0lVclBOV3l0M25rNTh0UkxWclFWczVJQW8wZUVubUR4enFycVdmOEZ3b3EyV2RyMmg2YUNEeDVGTzJSdmt3bnhIQzFlYldCY05sMFE0Vy04QTJJbEZIR3p3?oc=5",
+   "published_utc": "2026-12-22T08:00:01+00:00",
+   "title_original": "\"한은 이전, 사전 협의·공론화 필요…통화정책 독립성 훼손 주장은 과장\"[박영환의 시사1번지]",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "58c763610d669d3f"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Japanese Government Bonds Held by the Bank of Japan",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+   "published_utc": "2026-12-22T08:00:00+00:00",
+   "title_original": "Japanese Government Bonds Held by the Bank of Japan",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f5a130fdf323c5cf"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "JGB Monthly Newsletter (December 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/publication/newsletter/jgb2026_12e.pdf",
+   "published_utc": "2026-12-22T08:00:00+00:00",
+   "title_original": "JGB Monthly Newsletter (December 2026)",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1b9424bca13815c5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie",
+   "url": "https://www.tradingview.com/news/tradingview:42cc98b561a18:0-key-facts-gsk-gets-eu-bexsero-approval-names-keyuan-for-shingrix-agrees-to-end-potential-china-rsv-tie/",
+   "published_utc": "2026-12-22T08:00:00+00:00",
+   "title_original": "Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9e6889e2e33e7e24"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222000576:0-samsung-likely-to-overtake-sk-hynix-as-world-s-largest-hbm-vendor-in-2027-market-talk/",
+   "published_utc": "2026-12-22T07:59:00+00:00",
+   "title_original": "Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "176c2054bb8d9c13"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -396,6 +482,23 @@
    "live_wire": true,
    "manual": false,
    "id": "7b3133e90cf41b4e"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXp3MVo4d3RpaTlIRi12eEpsekh6T3FtdHFuaHFkanpaMjQyMDlQU09MMzdSUDBKd3dKQWRRd3JCd1lDNVNXNGM4ejdVMVdQaHNFUXhBelZsY1hMcW43R0l6TW8yc2gxNFl4a09hbVQ0cjJTU1YxRUVLWjFvQkhIMzFmYXZkaHEyWm5wNVpGYWRmVkEzNkl6bm1laklnSHdmd3R1TUxIcmcyZXAyQnRYVklmWmVDS2RkUTczYXZaaExWZ2xkc3F1Mg?oc=5",
+   "published_utc": "2026-12-22T07:41:00+00:00",
+   "title_original": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0b80fab8c12574d8"
   },
   {
    "source_id": "investing_live",
@@ -627,7 +730,7 @@
    "source_name": "NHK 経済",
    "title_en": "U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries",
    "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507",
-   "published_utc": "2026-12-22T06:25:52+00:00",
+   "published_utc": "2026-12-22T06:25:00+00:00",
    "title_original": "アメリカ議会 中国などへの半導体輸出 規制強化の法案可決",
    "region": "china",
    "topics": [
@@ -675,23 +778,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b0706a09cca78363"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXp3MVo4d3RpaTlIRi12eEpsekh6T3FtdHFuaHFkanpaMjQyMDlQU09MMzdSUDBKd3dKQWRRd3JCd1lDNVNXNGM4ejdVMVdQaHNFUXhBelZsY1hMcW43R0l6TW8yc2gxNFl4a09hbVQ0cjJTU1YxRUVLWjFvQkhIMzFmYXZkaHEyWm5wNVpGYWRmVkEzNkl6bm1laklnSHdmd3R1TUxIcmcyZXAyQnRYVklmWmVDS2RkUTczYXZaaExWZ2xkc3F1Mg?oc=5",
-   "published_utc": "2026-12-22T06:21:00+00:00",
-   "title_original": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0b80fab8c12574d8"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1217,23 +1303,6 @@
    "id": "644b26ea00f550aa"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
-   "published_utc": "2026-12-22T04:02:00+00:00",
-   "title_original": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "683935d77160fa13"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China's yuan holds steady as investors eye US inflation",
@@ -1636,23 +1705,6 @@
    "id": "c6ed9deaaab35802"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES",
-   "url": "https://www.tradingview.com/news/dpa_afx:0409fe38a83cb:0-china-pboc-conducts-cny247-bln-via-o-n-reverse-repo-tues/",
-   "published_utc": "2026-12-22T01:39:12+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY247 BLN VIA O/N REVERSE REPO TUES",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3fd4f1833f3af96a"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.",
@@ -1669,23 +1721,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6f4d3007e9cf0c34"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 TUES VS 6.7083",
-   "url": "https://www.tradingview.com/news/dpa_afx:9507135a43ca0:0-china-sets-yuan-central-parity-at-6-7060-tues-vs-6-7083/",
-   "published_utc": "2026-12-22T01:34:33+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7060 TUES VS 6.7083",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0ef22041c149bb91"
   },
   {
    "source_id": "gn_kr_mk",
@@ -2730,6 +2765,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f344f952fe09e1d0"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
+   "published_utc": "2026-12-21T09:47:49+00:00",
+   "title_original": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "683935d77160fa13"
   },
   {
    "source_id": "gn_kr_ked",
@@ -21283,23 +21335,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1f6a952ff478dae4"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-   "published_utc": "2026-12-14T08:00:00+00:00",
-   "title_original": "Japanese Government Bonds Held by the Bank of Japan",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f2c08f76f7609a1f"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51997,40 +52032,6 @@
    "live_wire": true,
    "manual": false,
    "id": "314ed069f1488ccf"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia Faces Fresh Scrutiny Over China Chip Sales",
-   "url": "https://www.tradingview.com/news/gurufocus:a5ea65372094b:0-nvidia-faces-fresh-scrutiny-over-china-chip-sales/",
-   "published_utc": "2026-11-30T14:43:33+00:00",
-   "title_original": "Nvidia Faces Fresh Scrutiny Over China Chip Sales",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "68096404d21e20d3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Businessworld",
-   "title_en": "TLH, Advocates & Solicitors Advises Government of Andhra Pradesh on Kia India’s Second Manufacturing Facility",
-   "url": "https://www.tradingview.com/news/moodys:60f2539d96939:0-tlh-advocates-solicitors-advises-government-of-andhra-pradesh-on-kia-india-s-second-manufacturing-facility/",
-   "published_utc": "2026-11-30T14:41:31+00:00",
-   "title_original": "TLH, Advocates & Solicitors Advises Government of Andhra Pradesh on Kia India’s Second Manufacturing Facility",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a57f883f46cf92ad"
   },
   {
    "source_id": "manual_ia",

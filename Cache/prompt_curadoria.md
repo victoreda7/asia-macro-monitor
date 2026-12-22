@@ -7,19 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T07:53:37.937102+00:00
+Última coleta: 2026-12-22T08:03:08.337627+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          899
+  🇯🇵 Japão          1063
+  🇨🇳 China          897
   🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [korea] “Relocation of the Bank of Korea requires prior consultation and public discussion… Claims that monetary polic
+  - [japan] Japanese Government Bonds Held by the Bank of Japan
+  - [japan] JGB Monthly Newsletter (December 2026)
+  - [china] Key facts: GSK gets EU Bexsero approval; names Keyuan for Shingrix; agrees to end potential China RSV tie
+  - [korea] Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
   - [japan] Oasis Active Value Two - Launched Tender Offer For Comforia Residential REIT Inc For 99,600 Yen Per Investment
+  - [china] China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures
   - [china] Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4
   - [japan] Oasis Active Value Two Says Launched Tender Offer For Tokyu REIT Inc For 203,000 Yen Per Investment Unit
   - [china] Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions
@@ -36,7 +42,6 @@ Total: 3000 manchetes
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
   - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
-  - [china] China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures
   - [japan] Japan's nominal GDP set to top 700 tril. yen for 1st time
   - [japan] BREAKING NEWS: Japan ranks 23rd in OECD in nominal GDP per capita in 2025: gov't
   - [china] China Threatens to Retaliate Against U.S. Export Controls
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
   - [china] FirstFT: US lawmakers back curbs on AI chip exports to China
   - [china] China summons chipmakers over threat from new US export controls, FT reports
-  - [korea] EU trade talks leave Korean automakers in limbo
-  - [china] China vows to safeguard development interests after US chip export curbs
-  - [china] China's central bank launches 247 billion yuan reverse repurchase operation
-  - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
-  - [china] China summons its chipmakers over threat from new US export controls
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T07:53:38+00:00",
+      "published_utc": "2026-12-22T08:03:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
