@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T12:23:07.933916+00:00
+Última coleta: 2026-12-22T12:32:54.102449+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1062
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
   - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
   - [china] What to Know About the New Bill to Block China's Access to U.S. Chips — WSJ
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiex ends down as U.S. House passes chip export control bill
   - [korea] South Korea's K-Bio Technology Exports Fall for First Time in Four Years
   - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
-  - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T12:23:08+00:00",
+      "published_utc": "2026-12-22T12:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
