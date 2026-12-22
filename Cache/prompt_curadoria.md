@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T15:13:07.107397+00:00
+Última coleta: 2026-12-22T15:22:52.735899+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
+  🇯🇵 Japão          1056
   🇨🇳 China          906
-  🇹🇼 Taiwan         317
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  720
 
 ## O que já está no feed (não repita)
 
+  - [china] US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs
+  - [taiwan] Modernizing Export Controls Act | Keyword News
   - [china] Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund
   - [china] China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease
+  - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] Chinese semiconductor body calls for countermeasures against US action
   - [china] Shenghe Resources Says To Sell Stakes In Four Firms For Total 1.8 Billion Yuan
@@ -31,7 +34,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's November unemployment rate lowest in 26 years
   - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
-  - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
   - [korea] Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
   - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Government revise infrastructure export strategy “2030 order value target to 50 trillion yen”
   - [taiwan] U.S. chip export control raises concerns about AI, stocks tumble as Taiwan dollar ends 2-year rise
   - [japan] Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says
-  - [japan] Bank of Japan Likely to Raise Rate in March — Market Talk
-  - [korea] Korea to cut industrial electricity rates outside Seoul as incentives to non-capital regions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T15:13:07+00:00",
+      "published_utc": "2026-12-22T15:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
