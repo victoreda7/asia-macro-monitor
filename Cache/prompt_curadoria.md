@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T19:32:51.159060+00:00
+Última coleta: 2026-12-22T19:43:08.322903+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
+  🇯🇵 Japão          1057
   🇨🇳 China          904
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
   - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
   - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
   - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] November export orders hit record, soaring nearly 80% year-on-year
   - [japan] Yomiuri: SMFG to Spend 100 Billion Yen on Cybersecurity, CEO Says
   - [china] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know — WSJ
-  - [china] FirstFT: US Congress passes strong curbs on AI chip exports to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T19:32:51+00:00",
+      "published_utc": "2026-12-22T19:43:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
