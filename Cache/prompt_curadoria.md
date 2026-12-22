@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T04:22:49.246951+00:00
+Última coleta: 2026-12-22T04:32:51.472835+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's
+  - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
   - [korea] South Korea to cut industrial electricity rates, with bigger cuts away from Seoul
   - [china] How China Can Hit Back at US Over Incoming AI Chip Restrictions
   - [china] China's yuan holds steady as investors eye US inflation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launches 247 billion yuan overnight reverse repurchase operation
   - [japan] The Bank of Japan raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long 
   - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
-  - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - An additional 0.25% interest rate hike decided as expe
-  - [japan] Bank of Japan Accounts (December 20)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T04:22:49+00:00",
+      "published_utc": "2026-12-22T04:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
