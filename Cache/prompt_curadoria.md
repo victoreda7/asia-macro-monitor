@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T00:14:00.353421+00:00
+Última coleta: 2026-12-22T00:23:11.831512+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1085
@@ -18,7 +18,7 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [korea] Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned
-  - [taiwan] 費半跌0.67% 投顧：台股聚焦量能與美通膨數據| 證券
+  - [taiwan] Fees fell 0.67%. Investment advisory: Taiwan stocks focus on volume and US inflation data | Securities
   - [japan] Yen May Weaken Vs. Some Currencies Amid Risk Appetite — Market Talk
   - [china] Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal
   - [taiwan] Good Morning World》The U.S. House of Representatives passed the chip export control bill to tighten the export
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T00:14:00+00:00",
+      "published_utc": "2026-12-22T00:23:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
