@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T09:52:51.860095+00:00
+Última coleta: 2026-12-22T10:02:55.184299+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1065
-  🇨🇳 China          896
+  🇯🇵 Japão          1064
+  🇨🇳 China          897
   🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Nissan Labour Union To Ask For Base Salary Increase Of 15,000 Yen Or More Per Month For 2027, Nikkei Says
   - [japan] Bank of Japan Likely to Raise Rate in March — Market Talk
   - [korea] Korea to cut industrial electricity rates outside Seoul as incentives to non-capital regions
@@ -47,7 +48,6 @@ Total: 3000 manchetes
   - [china] Key facts: AMD revenue rises 45%, guides about $17 billion; Act could bar China chip sales
   - [china] Ibiden Says US Chip Demand Leaves No Room for Chinese Customers
   - [korea] Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk
-  - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [japan] Oasis Active Value Two Launched Tender Offer For Fukuoka REIT Corp At 187,600 Yen Per Investment Unit, Filing 
   - [japan] Oasis Active Value Two - Launched Tender Offer For Comforia Residential REIT Inc For 99,600 Yen Per Investment
   - [china] China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T09:52:52+00:00",
+      "published_utc": "2026-12-22T10:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

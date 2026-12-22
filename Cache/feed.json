@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T09:52:51.860095+00:00",
- "collected_at_utc": "2026-12-22T09:52:51.860095+00:00",
+ "generated_at_utc": "2026-12-22T10:02:55.184299+00:00",
+ "collected_at_utc": "2026-12-22T10:02:55.184299+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1065,
-  "china": 896,
+  "japan": 1064,
+  "china": 897,
   "taiwan": 311,
   "korea": 728
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T09:47:15+00:00"
+   "newest": "2026-12-22T09:55:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T18:49:05+09:00"
+   "newest": "2026-12-22T18:51:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:24:45+00:00"
+   "newest": "2026-12-22T09:47:48+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T09:51:56+00:00"
+   "newest": "2026-12-22T10:01:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T21:00:07+00:00"
+   "newest": "2026-12-22T01:29:18+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:39:14+00:00"
+   "newest": "2026-12-22T09:58:59+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 158
+  "ked_global": 159
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+   "published_utc": "2026-12-22T09:55:01+00:00",
+   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "859063940f8c3c84"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -864,23 +881,6 @@
    "live_wire": true,
    "manual": false,
    "id": "176c2054bb8d9c13"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
-   "published_utc": "2026-12-22T07:48:15+00:00",
-   "title_original": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "859063940f8c3c84"
   },
   {
    "source_id": "tradingview_live",
@@ -1731,6 +1731,23 @@
    "live_wire": false,
    "manual": false,
    "id": "683935d77160fa13"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "How China Can Hit Back at US Over New AI Chip Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
+   "published_utc": "2026-12-22T04:02:00+00:00",
+   "title_original": "How China Can Hit Back at US Over New AI Chip Restrictions",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f124cd773993974e"
   },
   {
    "source_id": "tradingview_live",
@@ -52016,23 +52033,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e1d33eef07ff111f"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "How will food tax cuts affect supermarkets? Why President Life asserts that \"opportunistic price increases will not occur\" | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/965953?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-11-30T21:00:00+00:00",
-   "title_original": "食料品減税はスーパーにどう影響？ ライフ社長が｢便乗値上げなんか起こらない｣と断言する理由 | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a43c734552d08a72"
   },
   {
    "source_id": "manual_ia",
