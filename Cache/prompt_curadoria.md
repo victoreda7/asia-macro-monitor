@@ -7,22 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T12:32:54.102449+00:00
+Última coleta: 2026-12-22T12:42:54.551666+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          897
+  🇯🇵 Japão          1060
+  🇨🇳 China          899
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  726
 
 ## O que já está no feed (não repita)
 
+  - [japan] The Bank of Japan's inflation trend indicator hit a new high in more than three years, further adding to press
   - [china] Intel Stock Dips Even as China AI Chip Pledges Top 2 Million
+  - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
   - [taiwan] REG - Hon Hai Prec.Ind.Co - Subsidiary's Acquisition of Equity
   - [japan] Yomiuri: Japan Aims to Deter Foreign Remote Access Via Cloud to Advanced Semiconductors
   - [china] What to Know About the New Bill to Block China's Access to U.S. Chips — WSJ
   - [china] China warns of retaliation as Congress chips away at semiconductor access
   - [taiwan] When questioned about suppressing the exchange rate and disagreeing with the sovereign fund, the central bank 
+  - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [china] China vows to protect its development interests after US curbs on chip exports
   - [japan] Yen, Franc Outperform on Safe-Haven Demand — Market Talk
   - [taiwan] Exploring Art Through Children’s Eyes: Taoyuan Museum of Fine Arts Director Lin Yung-Neng Encourages Creative 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Taiwan's export orders in November reached a record level, with the fastest pace of growth on record, driven b
   - [taiwan] Taiwan November export orders hit record level at fastest pace on record from solid AI demand
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
-  - [taiwan] Taiex ends down as U.S. House passes chip export control bill
-  - [korea] South Korea's K-Bio Technology Exports Fall for First Time in Four Years
-  - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T12:32:54+00:00",
+      "published_utc": "2026-12-22T12:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
