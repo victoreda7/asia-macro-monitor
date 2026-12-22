@@ -7,28 +7,29 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T20:47:23.982210+00:00
+Última coleta: 2026-12-22T20:53:09.510733+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
+  🇯🇵 Japão          1057
   🇨🇳 China          905
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] 日銀また利上げで「損しないクルマの買い方」が変わる？ 半数が選ぶ残クレは負担増が通常ローンの1.4倍！（ベストカーWeb）
   - [china] Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
   - [china] Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast
   - [china] Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
   - [china] China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
   - [korea] SK hynix Finishes a 20 Trillion Won Stock Buyback Six Weeks Early
   - [china] ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%
+  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
   - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
   - [china] How the US Is Tightening Its Squeeze on China’s Chip Access
   - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
   - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
-  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] China Chip Crackdown Sends Coherent Stock Tumbling
   - [china] Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths
   - [china] Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] What to Know About the New Bill to Block China's Access to U.S. Chips — WSJ
   - [china] China warns of retaliation as Congress chips away at semiconductor access
   - [taiwan] When questioned about suppressing the exchange rate and disagreeing with the sovereign fund, the central bank 
-  - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T20:47:24+00:00",
+      "published_utc": "2026-12-22T20:53:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
