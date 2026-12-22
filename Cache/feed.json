@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T18:42:50.576122+00:00",
- "collected_at_utc": "2026-12-22T18:42:50.576122+00:00",
+ "generated_at_utc": "2026-12-22T18:52:51.817346+00:00",
+ "collected_at_utc": "2026-12-22T18:52:51.817346+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 905,
+  "china": 904,
   "taiwan": 321,
-  "korea": 718
+  "korea": 719
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T18:34:01+00:00"
+   "newest": "2026-12-22T18:42:39+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T17:42:21+00:00"
+   "newest": "2026-12-22T18:42:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:45:00+00:00"
+   "newest": "2026-12-22T12:46:36+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:07:39+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T18:42:00+00:00"
+   "newest": "2026-12-22T18:51:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T08:31:32+00:00"
+   "newest": "2026-12-22T08:00:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 213
+  "ked_global": 214
  },
  "items": [
   {
@@ -677,7 +677,7 @@
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qTXFYbnJIWkthd0RxOWZrV3hBYWE5Tl9oajhjeHJaOWk2UTBBb00tUEc1NjVBWDJLbkJvNWpFZm1uR1RFRzJrZmthT0tmX3dQNlRCVFBXeXNJZw?oc=5",
-   "published_utc": "2026-12-22T12:45:00+00:00",
+   "published_utc": "2026-12-22T12:46:36+00:00",
    "title_original": "Japan ranks 23rd in OECD in nominal GDP per capita in 2025",
    "region": "japan",
    "topics": [
@@ -2251,6 +2251,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f124cd773993974e"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea to Reduce Power Rates to Spur Regional Investment",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDZSYktmVXBNZjg3N3dzNGpTLTF3THBKR042Tkoxak9BUkdsV09ZZERCb0llSHlNNVA2NzhKWG9zc2xJcjhDNm01WW1sNl9VMkp1djFITnBLWHRrTGZacU1LT3JqdFFla0YzeFNOb3NyNTBTc3BIWUNKTEc5OW5vSWFRSVEwUWc4dTRVUmVhOVVZTGVBU0FTWFp4NEFUeWR3SDJqSzJTUG84VVYzXzE1WmtR?oc=5",
+   "published_utc": "2026-12-22T03:45:00+00:00",
+   "title_original": "South Korea to Reduce Power Rates to Spur Regional Investment",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "efb4aff1a00719cf"
   },
   {
    "source_id": "mof_jp",
@@ -52022,23 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7b449b070c29e817"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US Warns on Rising Risks as China Rules Target Supply Chains",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
-   "published_utc": "2026-12-01T01:25:00+00:00",
-   "title_original": "US Warns on Rising Risks as China Rules Target Supply Chains",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "df8dc6e7ff054ab9"
   },
   {
    "source_id": "manual_ia",
