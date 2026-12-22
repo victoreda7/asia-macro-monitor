@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T16:22:49.870358+00:00",
- "collected_at_utc": "2026-12-22T16:22:49.870358+00:00",
+ "generated_at_utc": "2026-12-22T16:32:51.346725+00:00",
+ "collected_at_utc": "2026-12-22T16:32:51.346725+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 905,
+  "china": 906,
   "taiwan": 319,
-  "korea": 720
+  "korea": 719
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 212,
    "error": "",
-   "newest": "2026-12-22T16:20:50+00:00"
+   "newest": "2026-12-22T16:25:12+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T16:08:29+00:00"
+   "newest": "2026-12-22T16:28:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T16:03:45+00:00"
+   "newest": "2026-12-22T16:30:17+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:00:08+00:00"
+   "newest": "2026-12-22T12:00:08+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T16:21:00+00:00"
+   "newest": "2026-12-22T16:32:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:29:18+00:00"
+   "newest": "2026-12-21T21:00:07+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 198
+  "ked_global": 199
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China",
+   "url": "https://www.tradingview.com/news/cnbctv:5ccdd0ed6094b:0/",
+   "published_utc": "2026-12-22T16:22:48+00:00",
+   "title_original": "Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1a95f14f698845cf"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -687,6 +705,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5e3fe0236a8e3c2d"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China’s yuan expected to strengthen in 2027 after rallying against US dollar",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTV2VlNKS0JoMkhVLU0wYWVvX2VFcXl0MTlBRkNDbGk5M3JwdDU5aXRsTGZtb3lSYnhPWDN0TVRWbnBpdnZ6aEVhZHl4dlZTMUZlRndjSzFZZWxtSFN5QWlXZDFuNGI1dExvd0VHLWhMek91NEN0VTVuQzRoUUNKOUNQSTFBUDNCMDlhOWV5OHJqMEk1Sl9KREFGVjZUQWVydDdnLWZ5a09TSDgtcjZrOXl1OEVhcVFpZXMwX1RIdGJqYS1zRW5DeHlGeELSAcwBQVVfeXFMT01KN0VDUXFLcmg4RTBKemY4aEh0RlZxMVRDNzM1Y3huS2VoQ3haWjE5RnNIalJITkVOeDhLbWZDbGt1RHY4VHB6YVV5S0FEX0w3ZjdUTnZzbmNweEdRYjUzZjR0YVAzYXJwVEZwai10RUpQdTRtVUhxTm1LcjFqVjZiQ1RCbVFUUEhkUERLOXV2UmZIdDdVb2ozeWI5cTF3R0l4ZmlqRDdBSlkwU1l5dndXTkljTm05OVpISDR1VGtfcE5EaWlHYzVNVjdN?oc=5",
+   "published_utc": "2026-12-22T12:00:08+00:00",
+   "title_original": "China’s yuan expected to strengthen in 2027 after rallying against US dollar",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8a69e44997f252a9"
   },
   {
    "source_id": "tradingview_live",
@@ -1591,23 +1626,6 @@
    "live_wire": false,
    "manual": false,
    "id": "01bcbbd5b2eba720"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222000576:0-samsung-likely-to-overtake-sk-hynix-as-world-s-largest-hbm-vendor-in-2027-market-talk/",
-   "published_utc": "2026-12-22T07:59:00+00:00",
-   "title_original": "Samsung Likely to Overtake SK Hynix as World's Largest HBM Vendor in 2027 — Market Talk",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "176c2054bb8d9c13"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52021,23 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8344945fc012d108"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "China is imposing export controls on key technologies, including walking robots and robotic arms, th..",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWRW5TUjVMd0FwMWN3QXBLWGI3TmZ0R09OOVN4d0hxSzFDUXdTakR0VFR6djJ1SHh4UUxfVHFDUHRybTJqRWlwWWVPNXZ4SHM?oc=5",
-   "published_utc": "2026-12-01T01:06:19+00:00",
-   "title_original": "China is imposing export controls on key technologies, including walking robots and robotic arms, th..",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "675605b90811af64"
   },
   {
    "source_id": "manual_ia",
