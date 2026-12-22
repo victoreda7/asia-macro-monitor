@@ -7,20 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T01:32:54.522723+00:00
+Última coleta: 2026-12-22T01:42:55.297508+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
-  🇨🇳 China          883
-  🇹🇼 Taiwan         312
+  🇯🇵 Japão          1079
+  🇨🇳 China          885
+  🇹🇼 Taiwan         311
   🇰🇷 Coreia do Sul  725
 
 ## O que já está no feed (não repita)
 
+  - [china] On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.
+  - [china] Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Mark
   - [japan] 48% reduction adjustment for the entire “Drug Price Revision”, with some hikes due to high prices
   - [china] The Central Bank of China: Today it launched a 247 billion yuan overnight reverse repurchase operation, with a
   - [china] The central bank launches 247 billion yuan overnight reverse repurchase operation
+  - [japan] The Bank of Japan raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long 
   - [korea] Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank
+  - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - An additional 0.25% interest rate hike decided as expe
   - [japan] Bank of Japan Accounts (December 20)
   - [korea] Coway Co., Ltd. Reports BEREX Revenue of KRW 720.6B, Expands Globally
   - [korea] Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Argentina taps China facility to ease debt repayment concerns
   - [taiwan] TSMC’s $22.6 Billion Texas Bet Could Reshape America’s Chipmaking Landscape
   - [china] Putin praise for giant Arctic gasfield once slated for exports to China
-  - [china] Chip-equipment stocks slide as House readies vote on Senate’s China chip bill
-  - [japan] Japan Week Ahead: After BOJ’s 7th Rate Hike in Current Cycle, Markets Are Already Eyeing March Move amid Risin
-  - [china] Bundesbank: China's global competition has become a hindrance to German export growth | International
-  - [japan] Trust Stamp Targets Japan Commercial Rollout In Fiscal 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T01:32:55+00:00",
+      "published_utc": "2026-12-22T01:42:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

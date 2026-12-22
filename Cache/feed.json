@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T01:32:54.522723+00:00",
- "collected_at_utc": "2026-12-22T01:32:54.522723+00:00",
+ "generated_at_utc": "2026-12-22T01:42:55.297508+00:00",
+ "collected_at_utc": "2026-12-22T01:42:55.297508+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1080,
-  "china": 883,
-  "taiwan": 312,
+  "japan": 1079,
+  "china": 885,
+  "taiwan": 311,
   "korea": 725
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 37.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T17:14:24+00:00"
+   "newest": "2026-12-21T19:07:30+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T00:39:07+00:00"
+   "newest": "2026-12-22T01:41:27+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T10:29:42+09:00"
+   "newest": "2026-12-22T10:29:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:21:14+00:00"
+   "newest": "2026-12-22T01:36:38+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T00:50:29+00:00"
+   "newest": "2026-12-22T01:05:52+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T23:58:00+00:00"
+   "newest": "2026-12-22T01:25:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 107
+  "ked_global": 108
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 22, the central bank launched a 247 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTFhHZklaV0pHWW1lM21MdTNFcmZxbjVpVTZzaktJWl9YblZyZFZQWWZkNXB0TjdnZnpOUnkySWhzX3lXR3BKTnR5Y09sclFIcjl0M1ZCcGJWTnNxNFhaV0VNdFdHcnVM?oc=5",
+   "published_utc": "2026-12-22T01:36:38+00:00",
+   "title_original": "12月22日央行开展2470亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "6f4d3007e9cf0c34"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Market Direct",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uWEZLeVhWRDRiRUdZRU1jYzRuZDNUNjEzaEQ3el8yQTJlcHBPbFhiUDZyeXFXa1dvZFNHVGJMT0V0M0pzU2pOck1qcnZQS0FqenV0eXNTQnVCT0hVbnRCX2p3?oc=5",
+   "published_utc": "2026-12-22T01:26:28+00:00",
+   "title_original": "央行：12月22日开展了2470亿元隔夜逆回购操作_股市直击",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f83ff854ca466bb2"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -400,6 +436,23 @@
    "id": "cdce0d3d6154bbcd"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long way to go (Hiroyuki Kubota) - Expert",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGZOamxnNU1MQU84RmcwQ2diWFZqTUtwQVRMTmVHbjluaTF3WVFnblBYWWtMRlRpTzhYbFBkTENMXzFzYjc2blV3VzhUMzJzZ2FLYkI0ZUdfR2lGd3NZT01yLW02Vkw1el9FekVOcldwYnFLaWtqeU9GaVNfWFcxMnJYTERkcDk4?oc=5",
+   "published_utc": "2026-12-22T01:05:52+00:00",
+   "title_original": "日銀は政策金利を1.5%に引き上げ、それでも日銀の利上げはまだ道半ば（久保田博幸） - エキスパート",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74531ee5608fa65f"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "OhmyNews",
    "title_en": "Bank of Korea relocation to regional areas, moving towards ‘spatial decentralization’ of the central bank",
@@ -415,6 +468,25 @@
    "live_wire": false,
    "manual": false,
    "id": "2cb70c93c47a0370"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Monetary Policy Meeting (December 2026) - An additional 0.25% interest rate hike decided as expected to keep inflation at 2% [Commentary: Tokio Marine Asset Management] (THE GOLD ONLINE)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01dG5XVUdHQWRyMmtBYkdSZUlxUWhReTAzRVZIZWF6Z3R0Q3B0WlZ5UFR5YVVSa2RiQ1Rna0dlSVA4aGZXZlYxeHNWc0dpM21BRU51Y2dZRExvQ3lMMlRRU01mNmRVR1hka3ppaXo3NkZKZ2NWTUk2TkhlLUtJZE0?oc=5",
+   "published_utc": "2026-12-22T01:00:37+00:00",
+   "title_original": "日銀金融政策決定会合（2026年12月）～物価2％の定着へ、予想通り0.25％の追加利上げを決定【解説：東京海上アセットマネジメント】（THE GOLD ONLINE（ゴールドオンライン））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "731f6ef9f7c64f92"
   },
   {
    "source_id": "boj_whatsnew",
@@ -16347,6 +16419,23 @@
    "id": "e80b3893ae0f9aab"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9a0644f454e51f15"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16540,23 +16629,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
-   "published_utc": "2026-12-15T06:49:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51944,78 +52016,6 @@
    "live_wire": false,
    "manual": false,
    "id": "167c38af2d6a61cf"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXA5dTEyTGlMaTZXZTZPcFlYRnNFM2dxQTZmM3JlVnYwUEJzdEU5ZUowREhMdnBHUWxlWm5fZXJhbDFINWJyQ0ZTTzRQTGtLdXdraXZqYjNab2lObkhQU0c5dEJmcDhOQ015a182MG1EcEdXU1Z4OVFPZUt5RzVNdE51eG03djdES2J5YTFpeUR6WjBLekNKeldxYVBUenB6NGFZS2U4b3NvSnlq?oc=5",
-   "published_utc": "2026-11-30T07:06:00+00:00",
-   "title_original": "USD/JPY Weekly Outlook: Fed Hikes, AI Volatility and a Sleeping Yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e2ba8054e1850a35"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor says he will raise interest rates “appropriate decisions will be made at every meeting including the next meeting” Also mentions the risk of upside in prices (TV Asahi (ANN))",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWJKS3l3eXUxYUJmRmN2TTM4ZUY3MzFLZTQ0b1lpNnFRMWF6eml1MzdYMzU0N3VrX2pLWDI3ellsVzhSYWFSXzhPYkZyWFR1LWlJTy1BU1pTZXJ5QnJxcm9fbTg4eWhyeUJ5R2VSdDY3SkVrSzJ5NS1aZVZHR0tzMTZjYTBKSUhSbUlOVGRB?oc=5",
-   "published_utc": "2026-11-30T06:58:36+00:00",
-   "title_original": "日銀総裁 利上げ「次回含め毎会合で適切に判断」 物価の上振れリスクにも言及 (テレビ朝日系（ANN）)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "58f820960f1c95fa"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Micron's Taoyuan fab faces uncertain future as labor dispute deepens; Tongluo facility ramps up",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0paYW9pWXJXejFBcjI5UVB0Z09oSk9fc3VhcmRENXZkTjNsUnlnWmRiZTVJVmFkTU1DWjFYUDZ2T005cmxEai1WZHM3Z3JtVlJOZ1JrVmlldXZRbEQ0enA0V3dONVpjTUUzcWU1dE9SY3lHX2tTRWctN203cV90ZmRNekdHYnc1UHoxWGY1XzUtUQ?oc=5",
-   "published_utc": "2026-11-30T06:55:11+00:00",
-   "title_original": "Micron's Taoyuan fab faces uncertain future as labor dispute deepens; Tongluo facility ramps up",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "dfdd189e54596a54"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "“Two-year government bond auctions are weak, fluctuating due to Bank of Japan governor's remarks” Ushi-san Kuma-san's bond today (after closing) November 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXY0RkJ0bDBFM3lSRUZIaFQtVzVsREtLUXFCckJHR2VmbDh2bEFUclVrZW9WZXh5M0xHek9DNXAxUlVPRFRabjQtaWdRQ2JQZ3A3RHNKLVZhbFhSLUZ0OEZWNmRoOFk3T0QtbW5KNWxZQ19xQmdXaThxRERnOUhPSHFoRWJyc284?oc=5",
-   "published_utc": "2026-11-30T06:38:53+00:00",
-   "title_original": "「2年国債入札は低調、日銀総裁発言で乱高下」牛さん熊さんの本日の債券（引け後）2026年11月30日",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0dd64f0ec9fe032c"
   },
   {
    "source_id": "manual_ia",
