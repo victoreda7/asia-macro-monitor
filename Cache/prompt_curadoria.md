@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T11:52:50.609244+00:00
+Última coleta: 2026-12-22T12:02:57.983690+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
+  🇯🇵 Japão          1062
   🇨🇳 China          898
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  727
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  726
 
 ## O que já está no feed (não repita)
 
+  - [china] What to Know About the New Bill to Block China's Access to U.S. Chips — WSJ
   - [china] China warns of retaliation as Congress chips away at semiconductor access
   - [taiwan] When questioned about suppressing the exchange rate and disagreeing with the sovereign fund, the central bank 
   - [china] China vows to protect its development interests after US curbs on chip exports
@@ -44,6 +45,7 @@ Total: 3000 manchetes
   - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
   - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
   - [japan] The Bank of Japan made the right decision to raise interest rates, and the overall impact will be neutral - Ke
+  - [japan] Prime Minister Takaichi received an offer from the Liberal Democratic Party and the League of Diet Members Pro
   - [japan] The U.S. will pass the chip export control bill, Tokyo Vitron Technology and Nikon may be affected | Technolog
   - [taiwan] Taiwan's export orders in November reached a record level, with the fastest pace of growth on record, driven b
   - [taiwan] Taiwan November export orders hit record level at fastest pace on record from solid AI demand
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Instead of Cutting Industrial Electricity Rates... Will Household Rates Be Adjusted?
   - [korea] “If the Bank of Korea lowers the reserve ratio, there are concerns about a decline in trust in monetary policy
   - [korea] Samsung, SK Hynix shares fall as US House passes China AI chip export controls
-  - [japan] Japan Says US Chip Curbs Could Hurt Other Nations’ Sovereignty
-  - [japan] Japan Says US Chip Curbs Could Hurt Others’ Sovereignty
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T11:52:50+00:00",
+      "published_utc": "2026-12-22T12:02:58+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
