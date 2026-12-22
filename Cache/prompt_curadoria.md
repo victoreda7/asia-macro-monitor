@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T05:53:16.415166+00:00
+Última coleta: 2026-12-22T06:03:14.731328+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          894
+  🇯🇵 Japão          1064
+  🇨🇳 China          895
   🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  731
+  🇰🇷 Coreia do Sul  732
 
 ## O que já está no feed (não repita)
 
+  - [china] China Threatens to Retaliate Against U.S. Export Controls
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea Raises Growth, Inflation Forecasts for 2026, 2027
   - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
   - [korea] South Korea’s central bank hits out at government over possible relocation
-  - [korea] South Korean shares edge down after US approves chip control bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T05:53:16+00:00",
+      "published_utc": "2026-12-22T06:03:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
