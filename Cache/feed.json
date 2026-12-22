@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T20:53:09.510733+00:00",
- "collected_at_utc": "2026-12-22T20:53:09.510733+00:00",
+ "generated_at_utc": "2026-12-22T21:02:56.997306+00:00",
+ "collected_at_utc": "2026-12-22T21:02:56.997306+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 320,
   "korea": 718
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 37.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T18:42:57+00:00"
+   "newest": "2026-12-22T19:56:08+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-22T20:46:34+00:00"
+   "newest": "2026-12-22T20:59:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:47:22+00:00"
+   "newest": "2026-12-22T20:48:23+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,13 +343,13 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 226
+  "ked_global": 227
  },
  "items": [
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
-   "title_en": "日銀また利上げで「損しないクルマの買い方」が変わる？ 半数が選ぶ残クレは負担増が通常ローンの1.4倍！（ベストカーWeb）",
+   "title_en": "Will the Bank of Japan's interest rate hike change the way we buy cars without losing money? Half of the people choose the remaining loan, which costs 1.4 times more than a regular loan! (Best Car Web)",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNeFZrTWg4MmZiQW5CbDN1cl9JdEttRm5iZnpEVFFSeDk4Y29sbEVqTDlPcTVLMUZTbGk5VUVpaHFHbXBxMDVKaGNjclNnMkRHZHZUcEhjVGRzd0RzTGhZSHc1WXZwUUEtZ24tR3ZpZWdMV19hZ3NXMG5JaDVTZmM?oc=5",
    "published_utc": "2026-12-22T20:43:20+00:00",
    "title_original": "日銀また利上げで「損しないクルマの買い方」が変わる？ 半数が選ぶ残クレは負担増が通常ローンの1.4倍！（ベストカーWeb）",
@@ -358,7 +358,7 @@
     "monetary"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "94f32e632ddac9cd"
@@ -708,23 +708,6 @@
    "id": "8880447a654cc92f"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
-   "published_utc": "2026-12-22T15:01:32+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "923f5cc931b1cd9b"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Chinese semiconductor body calls for countermeasures against US action",
@@ -911,6 +894,23 @@
    "live_wire": true,
    "manual": false,
    "id": "368e0a9a832e44e6"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
+   "published_utc": "2026-12-22T12:18:15+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4261ae6834c75bd1"
   },
   {
    "source_id": "gn_kr_ked",
