@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T00:52:50.500706+00:00
+Última coleta: 2026-12-22T01:02:54.610571+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1083
-  🇨🇳 China          883
+  🇯🇵 Japão          1082
+  🇨🇳 China          881
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  721
+  🇰🇷 Coreia do Sul  724
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Accounts (December 20)
+  - [korea] Coway Co., Ltd. Reports BEREX Revenue of KRW 720.6B, Expands Globally
+  - [china] US lawmakers vote for sweeping controls on AI chip exports to China
+  - [korea] Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is
+  - [japan] Japan bond yields rise with US rates on tightening bets
+  - [korea] Bank of Korea, “Price stability in the second half of 2028”… With a base interest rate of 3.25%, the loan inte
   - [japan] Interest Rate (December 21 2026)
   - [korea] Lee Yeon-bok, Lu Ching Lai Join 160-Chef Restaurant Team Battle in Culinary Class Wars 3
   - [japan] Yen Consolidates, But May Weaken Amid Risk-on Sentiment — Market Talk
@@ -26,7 +32,6 @@ Total: 3000 manchetes
   - [japan] Yen May Weaken Vs. Some Currencies Amid Risk Appetite — Market Talk
   - [china] Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal
   - [taiwan] Good Morning World》The U.S. House of Representatives passed the chip export control bill to tighten the export
-  - [china] US lawmakers vote for sweeping controls on AI chip exports to China
   - [china] THE UNANIMITY OF THE US HOUSE VOTE ON EXPORT CONTROLS, 331-0, SHOWS CONGRESSIONAL INTENT TO SEVER CHIP CONDUIT
   - [japan] Nissan Motor Co., Ltd. Stock 12‑Month Price Target Cut to JPY 325.93, Implies 43% Upside
   - [japan] Toyota Motor Corp. Stock 12‑Month Price Target Cut to JPY 3,941.48, Implies 19% Upside
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] PharmAla Reports First Profitable Fiscal Year, Return Of U.S. Rights To Ala-002 And Japanese Patent Grant
   - [china] China's exports of rare earth magnets to the United States increased by 20% in November, while exports to Japa
   - [japan] The Bank of Japan faces a political test to raise interest rates in 2027 and may remain on hold after the summ
-  - [japan] Yomiuri: Japan Eyes 1.9 Trillion Yen Budget Boost for Homegrown Chips and AI
-  - [korea] Coinbase, Kakao Pay partner on Korean won stablecoin business
-  - [china] Shenzhen Kinwong Electronic Plans To Raise Up To 4.5 Billion Yuan Via Bond Issue
-  - [japan] Yomiuri: Japan, South Korea Sign Memorandum on LNG Supply Chain Cooperation
-  - [china] LPR has remained unchanged for 19 consecutive months. Is it expected to cut interest rates next year?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T00:52:50+00:00",
+      "published_utc": "2026-12-22T01:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
