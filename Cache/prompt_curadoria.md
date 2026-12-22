@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T09:02:50.668818+00:00
+Última coleta: 2026-12-22T09:13:02.471202+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          899
-  🇹🇼 Taiwan         308
-  🇰🇷 Coreia do Sul  730
+  🇯🇵 Japão          1065
+  🇨🇳 China          897
+  🇹🇼 Taiwan         310
+  🇰🇷 Coreia do Sul  728
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen market: Small price movements, cautious trading due to concerns about foreign exchange intervention
+  - [japan] Japan-Palau Summit Meeting: President of Palau “supports Japan’s decision on three security documents”
+  - [taiwan] Taiwan's export orders in November reached a record level, with the fastest pace of growth on record, driven b
+  - [taiwan] Taiwan November export orders hit record level at fastest pace on record from solid AI demand
   - [china] U.S. Congress passes bill to tighten regulations on semiconductor exports to China and other countries
+  - [taiwan] Taiex ends down as U.S. House passes chip export control bill
   - [japan] The United States passes the chip export control bill and Japan worries about damaging the independent decisio
   - [china] Shanghai Pharmaceuticals Holding, Partners To Set Up Innovation Industry Investment Fund
   - [korea] Samsung, SK Hynix shares fall as US House passes China AI chip export controls
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan ranks 23rd in OECD in nominal GDP per capita in 2025
   - [china] The United States will pass the AI ​​chip export control bill. China’s Ministry of Commerce: Countermeasures w
   - [japan] Japan's nominal GDP set to top 700 tril. yen for 1st time
-  - [japan] BREAKING NEWS: Japan ranks 23rd in OECD in nominal GDP per capita in 2025: gov't
-  - [china] China Threatens to Retaliate Against U.S. Export Controls
-  - [china] World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged
-  - [japan] BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years
-  - [china] China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's le
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T09:02:51+00:00",
+      "published_utc": "2026-12-22T09:13:02+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
