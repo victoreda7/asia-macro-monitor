@@ -7,18 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T06:03:14.731328+00:00
+Última coleta: 2026-12-22T06:13:08.692678+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
   🇨🇳 China          895
-  🇹🇼 Taiwan         309
-  🇰🇷 Coreia do Sul  732
+  🇹🇼 Taiwan         308
+  🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
+  - [china] World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged
+  - [japan] BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years
+  - [china] China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's le
   - [china] China Threatens to Retaliate Against U.S. Export Controls
+  - [korea] “Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
+  - [japan] Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
   - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
@@ -28,6 +33,8 @@ Total: 3000 manchetes
   - [china] China vows to safeguard development interests after US chip export curbs
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
   - [china] China summons its chipmakers over threat from new US export controls
+  - [china] Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round
+  - [korea] Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role
   - [japan] Indicators for Core CPI
   - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
   - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
@@ -50,13 +57,6 @@ Total: 3000 manchetes
   - [china] China’s Rare-Earth Magnet Exports to US Highest Since Early 2025
   - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
   - [taiwan] TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027
-  - [korea] Bank of Korea staff cry foul over proposed move out of Seoul
-  - [korea] South Korea upgrades 2027 growth outlook as AI chip demand surges
-  - [korea] Most Asian currencies rangebound; South Korean won leads losses
-  - [china] Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’
-  - [korea] South Korea Raises Growth, Inflation Forecasts for 2026, 2027
-  - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
-  - [korea] South Korea’s central bank hits out at government over possible relocation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T06:03:14+00:00",
+      "published_utc": "2026-12-22T06:13:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

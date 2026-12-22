@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-22T06:03:14.731328+00:00",
- "collected_at_utc": "2026-12-22T06:03:14.731328+00:00",
+ "generated_at_utc": "2026-12-22T06:13:08.692678+00:00",
+ "collected_at_utc": "2026-12-22T06:13:08.692678+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1064,
   "china": 895,
-  "taiwan": 309,
-  "korea": 732
+  "taiwan": 308,
+  "korea": 733
  },
- "elapsed_s": 59.1,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 215,
+   "count": 218,
    "error": "",
    "newest": "2026-12-22T05:30:58+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T05:54:36+00:00"
+   "newest": "2026-12-22T06:06:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T05:42:20+00:00"
+   "newest": "2026-12-22T05:52:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T05:46:05+00:00"
+   "newest": "2026-12-22T06:06:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T10:50:00+00:00"
+   "newest": "2026-12-22T05:35:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T06:02:21+00:00"
+   "newest": "2026-12-22T06:11:02+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-22T04:50:41+00:00"
+   "newest": "2026-12-22T06:06:27+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T12:00:00+09:00"
+   "newest": "2026-12-22T15:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:30:52+00:00"
+   "newest": "2026-12-22T05:52:41+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,63 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 134
+  "ked_global": 135
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
+   "url": "https://www.tradingview.com/news/seekingalpha:69a8bb2be094b:0-world-bank-raises-china-s-2026-gdp-growth-forecast-to-4-5-keeps-2027-2028-unchanged/",
+   "published_utc": "2026-12-22T06:08:38+00:00",
+   "title_original": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged",
+   "region": "china",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5769cd0ccb2564cf"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years",
+   "url": "https://www.tradingview.com/news/binance_news:f68ff059c094b:0-boj-inflation-gauge-rises-at-fastest-pace-in-more-than-three-years/",
+   "published_utc": "2026-12-22T06:00:27+00:00",
+   "title_original": "BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b12e15ca101011ef"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's leadership has clearly deteriorated due to the ``privatized G20'' | Politics, Economy, Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968056?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-22T06:00:00+00:00",
+   "title_original": "中国が｢雰囲気も成果も想定以上｣と語る米中首脳会談､｢私物化されたG20｣で鮮明になったアメリカの指導力の失墜 | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "03d36f28e4b1d796"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -364,6 +418,23 @@
    "id": "307f1cbb7e192fa2"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real Estate Holding Tax Said to Rise by More Than 5 Trillion Won Over Five Years",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkMFE0ajN2TVJCNEZwTlJwazNhdWR2LVI0cWpSbWpLckdCUnV4TEFSWTljbHo0M0pXTkxpcjA5dGpjaDZmVk11Vi1ScUNYWUVDenc?oc=5",
+   "published_utc": "2026-12-22T05:52:41+00:00",
+   "title_original": "“Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real Estate Holding Tax Said to Rise by More Than 5 Trillion Won Over Five Years",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6600b61cb2412e1e"
+  },
+  {
    "source_id": "investing_fx",
    "source_name": "Investing Forex",
    "title_en": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
@@ -379,6 +450,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2f8c2502c893fba7"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vYXNjWHRrMWpiaVhSTjQ2U0didjh0TFg0eThSMl9zOW1MWGZ2Z0FNMHJWd2JSbjdzd1lIbGh0eEhPSk8ySUUtSTlWUUFmYjlBLUpTZmoyT3ZuZw?oc=5",
+   "published_utc": "2026-12-22T05:35:00+00:00",
+   "title_original": "Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "48192f6bc92836e0"
   },
   {
    "source_id": "korea_herald_biz",
@@ -537,6 +625,40 @@
    "live_wire": false,
    "manual": false,
    "id": "a584258064680dc3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round",
+   "url": "https://www.tradingview.com/news/binance_news:6dd3ff4b5094b:0-ranyuan-technology-completes-two-funding-rounds-exceeding-300-million-yuan-with-ant-group-leading-angel-round/",
+   "published_utc": "2026-12-22T05:05:58+00:00",
+   "title_original": "Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d0625e4c262cfa46"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Binance News",
+   "title_en": "Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role",
+   "url": "https://www.tradingview.com/news/binance_news:0c3e63520094b:0-samsung-electronics-co-ceo-roh-tae-moon-ai-should-play-a-supporting-role/",
+   "published_utc": "2026-12-22T05:03:50+00:00",
+   "title_original": "Samsung Electronics Co-CEO Roh Tae-moon: AI Should Play a Supporting Role",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aca559cf2ff2c5d0"
   },
   {
    "source_id": "boj_whatsnew",
@@ -890,9 +1012,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
+   "source_name": "挖贝网",
    "title_en": "The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest scale of the 30-year treasury bond ETF Pengyang (511090) was 44.164 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4LW50Y3BwNU56U2F5OFVYd2FHaHduX19WREFodE1DWnZiMW16Wm1iNFJ0RFE2THd4TW4yWnZpN0t5Rk1penBMNXR6VEI4cUx2SHR4bXFqLTdXV3JYd0tEWA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BWmNJTzFJMVB0dVh5TVhsNi1OT2c4RjNWaGpBUy1OWloyZ3RybkxCN2tCYm9rYkJ4eG1lZ0RfbS1JT0ZueENDSU5hZS10Zw?oc=5",
    "published_utc": "2026-12-22T02:34:36+00:00",
    "title_original": "央行今日开展2470亿元隔夜逆回购操作，30年国债ETF鹏扬（511090）最新规模441.64亿元",
    "region": "china",
@@ -905,7 +1027,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64a156bb3327e59e"
+   "id": "706143697e94c70b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -51905,128 +52027,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e5c9235afd3c6cc0"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZlVrTlJ3RTU2bTYtcllUcExpSW1JU0JQRjlUVGktREVCWW1oRlo0TktLWElmaWJLa3BCMkIyY0lSTkhpeEpxMUFrNlV3RTlObV8zOTZWTm8xenVCczlWWGlGb3dKajViaXdoQ093M3JGZjFIMEpaZ1dzRkRJVkdQQnRjQW1wVXpkR3E2VXBhekJXeDZZV1FrSnZJMEp5ZnNVMVNrTm1fbmdzVm5XcE1JQnUzcnA3blkwRzd4a1NqMG9sY0JpTkHSAcYBQVVfeXFMTjItdjNMa2xRb0tMc0pSMUlKUm8yaXNkTWZqUDdDZGJIUVJ0Ni00QkNjUHdmaml1aTRpel83TDFuZ1hySktubnFpN094dG9leWNLUWtUUlJCS09XWUdxdnZxY1NDUjdzQXJ6Z1poU2M1eUVGRFdyXzhwVUo5RFlmaTB2NzNyUGdZTUp3UHZHcVdaUjh2UlZNS0xVN2FwbTdaRHV0Y1ZOTlptamdPcHJDLVFmYzhhNGRhWVVlRWxXSGFKNW0zQ19B?oc=5",
-   "published_utc": "2026-11-30T11:30:09+00:00",
-   "title_original": "Are US AI chip curbs backfiring? China’s self-reliance push forecast to speed up",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "71b76b3cf297e86b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B0PC:0-hubei-heyuan-gas-plans-to-invest-about-530-million-yuan-in-project/",
-   "published_utc": "2026-11-30T11:04:49+00:00",
-   "title_original": "Hubei Heyuan Gas Plans To Invest About 530 Million Yuan In Project",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1871a06602df9fb2"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix eyes year-end start for Ohio DRAM fab",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1M4LWw2a244bmtmbGJRTndqRnpNd1duci02TzgwQWE0ZUF6Nml5V241R1JLQXJoLTlHOGdKbE1SUzY0aU0tYVFwLVEyWEc5QVVCTWdFQjdUNGFuQklaOFVQNHhoS1ZwWmRyU29IUWFoN0hCUDFEZ1ItQWhEU25oekphNXJlUEhZdER4d2lpcw?oc=5",
-   "published_utc": "2026-11-30T11:03:39+00:00",
-   "title_original": "SK Hynix eyes year-end start for Ohio DRAM fab",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0cd39e7bb6ff0cd0"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter",
-   "url": "https://www.tradingview.com/news/DJN_DN20261130001929:0-the-10-point-xi-jinping-s-tightening-grip-immobilizes-china-s-government-wsj-newsletter/",
-   "published_utc": "2026-11-30T10:54:00+00:00",
-   "title_original": "The 10-Point: Xi Jinping's Tightening Grip Immobilizes China's Government — WSJ Newsletter",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f3bd36a7f796415"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The New Taiwan dollar depreciated by 4.68 cents in November. Central Bank: The depreciation is not due to the interest rate differential between Taiwan and the United States | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xNjJodjhlNzVxOWtXSnlmbzI3UVVEVHVSclF1bndKeUJSOWotOEtCTlFWajI2d0k1NGxNSVoyZzVjVVV5d3ZFSGktX01jeVVhcWxheFZ3cjNIMzdiSVE?oc=5",
-   "published_utc": "2026-11-30T10:51:00+00:00",
-   "title_original": "新台幣11月累計重貶4.68角央行：貶值非台美利差因素| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e32659349cfd5ee8"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "\"The economy is recovering moderately.\" Bank of Japan Governor shares his views on the Tokai region's economy. Future risk is \"the future of AI-related demand\" (CBC TV)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sVUZaamVDNWhSQjExeThKMDcyQ25YOGtrSTBIZVNVLUpnTUlFaDcxMWxTTFdMWGRoRzlWX19kbDZEYWlXQ3RjdUxBRVFpREc0S1BJVmJUWFRVZVM1THBXelJLdUczN3NnSkNMVzU1MmNwZ3JRZVFlOE5MTmpHRWM?oc=5",
-   "published_utc": "2026-11-30T10:44:13+00:00",
-   "title_original": "「景気は緩やかに回復している」 日銀総裁が東海地方の景気への見解示す 今後のリスクは“AI関連需要の先行き”（CBCテレビ）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9933ef0e1e0349bc"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B0A4:0-kkr-announces-tender-offer-to-acquire-coco-ichibanya-for-offer-price-set-at-jpy-1-250-share/",
-   "published_utc": "2026-11-30T10:28:12+00:00",
-   "title_original": "KKR Announces Tender Offer To Acquire CoCo Ichibanya For Offer Price Set At JPY 1,250/Share",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dce78b002f8c0461"
   },
   {
    "source_id": "manual_ia",
