@@ -7,20 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T06:13:08.692678+00:00
+Última coleta: 2026-12-22T06:22:54.254579+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          895
+  🇯🇵 Japão          1063
+  🇨🇳 China          896
   🇹🇼 Taiwan         308
   🇰🇷 Coreia do Sul  733
 
 ## O que já está no feed (não repita)
 
+  - [china] China Threatens to Retaliate Against U.S. Export Controls
   - [china] World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged
   - [japan] BOJ Inflation Gauge Rises at Fastest Pace in More Than Three Years
   - [china] China says ``the atmosphere and results were better than expected'' at the U.S.-China summit, and America's le
-  - [china] China Threatens to Retaliate Against U.S. Export Controls
   - [korea] “Home Prices Are Unchanged, but Taxes Are Higher—Am I the Only One Getting a Raw Deal?” ... Comprehensive Real
   - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [japan] Yamanashi to charge over 10,000 yen per 5 min. for Mt. Fuji heli rescues
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [china] China summons chipmakers over threat from new US export controls, FT reports
   - [korea] EU trade talks leave Korean automakers in limbo
   - [china] China vows to safeguard development interests after US chip export curbs
+  - [china] China's central bank launches 247 billion yuan reverse repurchase operation
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
   - [china] China summons its chipmakers over threat from new US export controls
   - [china] Ranyuan Technology Completes Two Funding Rounds Exceeding 300 Million Yuan, With Ant Group Leading Angel Round
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Said to See $22 Billion Forex Windfall to Fund Budget
   - [china] China’s Rare-Earth Magnet Exports to US Highest Since Early 2025
   - [china] The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest 
-  - [taiwan] TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T06:13:09+00:00",
+      "published_utc": "2026-12-22T06:22:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

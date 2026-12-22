@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T06:13:08.692678+00:00",
- "collected_at_utc": "2026-12-22T06:13:08.692678+00:00",
+ "generated_at_utc": "2026-12-22T06:22:54.254579+00:00",
+ "collected_at_utc": "2026-12-22T06:22:54.254579+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 895,
+  "japan": 1063,
+  "china": 896,
   "taiwan": 308,
   "korea": 733
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:45:00+00:00"
+   "newest": "2026-12-22T06:15:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 218,
+   "count": 215,
    "error": "",
    "newest": "2026-12-22T05:30:58+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T06:06:56+00:00"
+   "newest": "2026-12-22T06:12:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T06:06:05+00:00"
+   "newest": "2026-12-22T06:20:56+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:34:36+00:00"
+   "newest": "2026-12-22T05:16:12+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T06:11:02+00:00"
+   "newest": "2026-12-22T06:21:54+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 135
+  "ked_global": 136
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Threatens to Retaliate Against U.S. Export Controls",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222000172:0-china-threatens-to-retaliate-against-u-s-export-controls/",
+   "published_utc": "2026-12-22T06:14:00+00:00",
+   "title_original": "China Threatens to Retaliate Against U.S. Export Controls",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2c3703e07f605e2d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -399,23 +416,6 @@
    "live_wire": false,
    "manual": false,
    "id": "03d36f28e4b1d796"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China Threatens to Retaliate Against U.S. Export Controls",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222000050:0-china-threatens-to-retaliate-against-u-s-export-controls/",
-   "published_utc": "2026-12-22T05:59:00+00:00",
-   "title_original": "China Threatens to Retaliate Against U.S. Export Controls",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "307f1cbb7e192fa2"
   },
   {
    "source_id": "gn_kr_mk",
@@ -590,6 +590,24 @@
    "live_wire": true,
    "manual": false,
    "id": "307ff5d913eb69ec"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "币界网",
+   "title_en": "China's central bank launches 247 billion yuan reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pYkwwdjBPM3Q3MmlleGN3Q3NLa19xd3FKa3d5clZ6TW5lZlAwNnFqU09ZTEc0YmJUaWN5enFWbkJxbmU2NHZMdXBnZmdNOEIw?oc=5",
+   "published_utc": "2026-12-22T05:16:12+00:00",
+   "title_original": "中国央行开展2470亿元逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4957c26c87792e5a"
   },
   {
    "source_id": "tradingview_live",
@@ -1012,9 +1030,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "挖贝网",
+   "source_name": "证券之星",
    "title_en": "The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest scale of the 30-year treasury bond ETF Pengyang (511090) was 44.164 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BWmNJTzFJMVB0dVh5TVhsNi1OT2c4RjNWaGpBUy1OWloyZ3RybkxCN2tCYm9rYkJ4eG1lZ0RfbS1JT0ZueENDSU5hZS10Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4LW50Y3BwNU56U2F5OFVYd2FHaHduX19WREFodE1DWnZiMW16Wm1iNFJ0RFE2THd4TW4yWnZpN0t5Rk1penBMNXR6VEI4cUx2SHR4bXFqLTdXV3JYd0tEWA?oc=5",
    "published_utc": "2026-12-22T02:34:36+00:00",
    "title_original": "央行今日开展2470亿元隔夜逆回购操作，30年国债ETF鹏扬（511090）最新规模441.64亿元",
    "region": "china",
@@ -1027,7 +1045,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "706143697e94c70b"
+   "id": "64a156bb3327e59e"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52010,23 +52028,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cf795558e1e42856"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's October oil imports rise 4.4%, helped by higher US supplies",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B0LK:0-japan-s-october-oil-imports-rise-4-4-helped-by-higher-us-supplies/",
-   "published_utc": "2026-11-30T11:30:51+00:00",
-   "title_original": "Japan's October oil imports rise 4.4%, helped by higher US supplies",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e5c9235afd3c6cc0"
   },
   {
    "source_id": "manual_ia",
