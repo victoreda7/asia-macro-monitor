@@ -1,216 +1,24 @@
 {
- "generated_at_utc": "2026-12-22T03:06:34.798984+00:00",
- "collected_at_utc": "2026-12-22T03:06:34.798984+00:00",
+ "generated_at_utc": "2026-12-22T03:13:12.256760+00:00",
+ "collected_at_utc": "2026-12-22T03:13:12.256760+00:00",
  "degraded": false,
- "sources_ok": 16,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
+  "japan": 1070,
   "china": 886,
-  "taiwan": 311,
-  "korea": 731
+  "taiwan": 312,
+  "korea": 732
  },
- "elapsed_s": 238.6,
+ "elapsed_s": 33.7,
  "sources": [
-  {
-   "source_id": "gn_asia_bloomberg",
-   "name": "Bloomberg Asia",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "name": "Caixin",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "name": "DIGITIMES",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_focus",
-   "name": "Focus Taiwan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "name": "Investing Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "name": "KED Global",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "name": "Korea Herald",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "name": "Kyodo News EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "name": "NBS 国家统计局",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "name": "NHK World EN",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "name": "PBoC 中文",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "name": "Reuters China",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "name": "Reuters Japan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "name": "Reuters Korea",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_reuters",
-   "name": "Reuters Taiwan",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "name": "SCMP Economy",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "name": "Taipei Times",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_udn",
-   "name": "UDN / 經濟日報",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "name": "Xinhua / 新华",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "name": "Yahoo! JP News",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "name": "Yonhap",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "name": "中央社 CNA",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "name": "매일경제",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "name": "한국은행",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -222,12 +30,44 @@
    "newest": "2026-12-22T10:00:00+09:00"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "name": "Bloomberg Asia",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:53:00+00:00"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "name": "Caixin",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T09:08:00+00:00"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "name": "DIGITIMES",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:23:39+00:00"
+  },
+  {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
    "count": 218,
    "error": "",
-   "newest": "2026-12-22T01:52:42+00:00"
+   "newest": "2026-12-22T00:55:14+00:00"
+  },
+  {
+   "source_id": "gn_tw_focus",
+   "name": "Focus Taiwan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:13:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -243,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T02:45:55+00:00"
+   "newest": "2026-12-22T03:06:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T02:16:41+00:00"
+   "newest": "2026-12-22T03:06:39+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -262,12 +102,36 @@
    "newest": "2026-12-21T20:46:01+00:00"
   },
   {
+   "source_id": "gn_jp_investing",
+   "name": "Investing Japan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T19:07:30+00:00"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "name": "KED Global",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:30:43+00:00"
+  },
+  {
    "source_id": "kantei_jnews",
    "name": "Kantei 首相官邸",
    "ok": true,
    "count": 25,
    "error": "",
    "newest": "2026-12-22T09:40:00+09:00"
+  },
+  {
+   "source_id": "gn_kr_herald",
+   "name": "Korea Herald",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T06:33:05+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -278,12 +142,36 @@
    "newest": "2026-12-22T01:58:45+00:00"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "name": "Kyodo News EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T08:35:00+00:00"
+  },
+  {
    "source_id": "mof_jp",
    "name": "MOF Japan",
    "ok": true,
    "count": 60,
    "error": "",
    "newest": "2026-12-22T09:30:00+09:00"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "name": "NBS 国家统计局",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T01:08:00+00:00"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "name": "NHK World EN",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-19T13:21:13+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -299,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T07:38:37+09:00"
+   "newest": "2026-12-22T12:10:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -310,12 +198,68 @@
    "newest": ""
   },
   {
+   "source_id": "gn_cn_pboc",
+   "name": "PBoC 中文",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:34:36+00:00"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "name": "Reuters China",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T00:16:25+00:00"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "name": "Reuters Japan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T01:07:30+00:00"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "name": "Reuters Korea",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:55:09+00:00"
+  },
+  {
+   "source_id": "gn_tw_reuters",
+   "name": "Reuters Taiwan",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T00:30:12+00:00"
+  },
+  {
    "source_id": "scmp_business",
    "name": "SCMP Business",
    "ok": true,
    "count": 50,
    "error": "",
    "newest": "2026-12-22T02:54:18+00:00"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "name": "SCMP Economy",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T12:00:07+00:00"
+  },
+  {
+   "source_id": "gn_tw_taipeitimes",
+   "name": "Taipei Times",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -326,6 +270,30 @@
    "newest": "2026-12-22T03:04:14+00:00"
   },
   {
+   "source_id": "gn_tw_udn",
+   "name": "UDN / 經濟日報",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T20:00:33+00:00"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "name": "Xinhua / 新华",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T00:26:45+00:00"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "name": "Yahoo! JP News",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:37:21+00:00"
+  },
+  {
    "source_id": "yahoo_business",
    "name": "Yahoo! ニュース 経済",
    "ok": true,
@@ -334,42 +302,68 @@
    "newest": "2026-12-22T02:08:57+00:00"
   },
   {
+   "source_id": "gn_kr_yonhap",
+   "name": "Yonhap",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-21T21:00:07+00:00"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "name": "中央社 CNA",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:35:00+00:00"
+  },
+  {
    "source_id": "toyo_keizai",
    "name": "東洋経済オンライン",
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-22T11:30:00+09:00"
+   "newest": "2026-12-22T12:00:00+09:00"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "name": "매일경제",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T02:22:51+00:00"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "name": "한국은행",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "newest": "2026-12-22T01:21:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "gn_asia_bloomberg": 1,
-  "gn_cn_caixin": 1,
-  "gn_tw_digitimes": 1,
-  "gn_tw_focus": 1,
-  "gn_jp_investing": 1,
-  "ked_global": 116,
-  "gn_kr_ked": 1,
-  "gn_kr_herald": 1,
-  "gn_jp_kyodo": 1,
-  "gn_cn_nbs": 1,
-  "gn_jp_nhkworld": 1,
-  "gn_cn_pboc": 1,
-  "gn_cn_reuters": 1,
-  "gn_jp_reuters": 1,
-  "gn_kr_reuters": 1,
-  "gn_tw_reuters": 1,
-  "gn_cn_scmp": 1,
-  "gn_tw_taipeitimes": 1,
-  "gn_tw_udn": 1,
-  "gn_cn_xinhua": 1,
-  "gn_jp_yahoo": 1,
-  "gn_kr_yonhap": 1,
-  "gn_tw_cna": 1,
-  "gn_kr_mk": 1,
-  "gn_kr_bok": 1
+  "ked_global": 117
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Finance Minister Katayama and other cabinet ministers hold talks to formulate budget for next year",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
+   "published_utc": "2026-12-22T03:10:00+00:00",
+   "title_original": "来年度予算案編成 片山財務相と各閣僚が折衝へ",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0c73381177589ec6"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -423,6 +417,23 @@
    "live_wire": false,
    "manual": false,
    "id": "64a156bb3327e59e"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVF2bGg1N2JGS3ZoaUl5SWJOb3RpVFZjZGVRN2R0b3ZidTF6ZmNTcjZZakV6bENtVWgwekFDMWlEcEhJN3ZNZ0UtVVdVejV0OE9QeHRxLWlpVmhRUnQzNTJ2ODdIeXU3eGxSekpBYnpnUkI4cmlJWHRfREIxUHFCSlZFN3ZQcGRiZkhobTdSaTVqZWVYTXBsWWt5QjlFNkNh?oc=5",
+   "published_utc": "2026-12-22T02:23:39+00:00",
+   "title_original": "TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "40fb48618bba6c69"
   },
   {
    "source_id": "nikkei_asia",
@@ -684,6 +695,25 @@
    "id": "cb16ed22c1a0495c"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3kwY1VSWE9nSmhkVzNJYWl4bWktbWp2d3BYNjlMYzM2aXFQLTFMQWtpZEZhUk1ZcnFQSnFqYkZwT1hqX3ktU1dibzlldGRwOEEtcU5XUTFWeHpqd0lqSjFoa05ESGMwcGY5dmhhSEVCTzRILXFqN1REamtCMzl4dVJPaEx4UGNHbVEzdm51eW12eExVOWNxQTVYSGp2MHJWTFJEd3dhbVhjTENRaWFna1BZNXI?oc=5",
+   "published_utc": "2026-12-22T01:30:00+00:00",
+   "title_original": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand",
+   "region": "korea",
+   "topics": [
+    "activity",
+    "industrial",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6b891db47b12f4db"
+  },
+  {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Market Direct",
@@ -735,6 +765,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5049ba2698812a26"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "조선일보",
+   "title_en": "Byeong-do Han said, “The Bank of Korea has to be in Seoul to protect its monetary policy independence.”",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0s4YmRkVTh0c0Y5QkVpS2hxdkpiNXJvZGNVQU0wclZXalBOTVp3WlVRTWxFLUdueFM4eW1YM0lCaGhoZkczMERmZXdmbjBNU2lYU2dSMFFMMkJvVXZCa2ZFX3NYdnhNZmRTNTJWRXJraFJ3cFZ0OFB1el9PdTdUWm40aVd5UQ?oc=5",
+   "published_utc": "2026-12-22T01:21:00+00:00",
+   "title_original": "한병도 \"한은, 서울에 있어야만 통화정책 독립성 지켜지는 건 아냐\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "17836e96309e14ce"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1772,6 +1820,23 @@
    "live_wire": false,
    "manual": false,
    "id": "3afc2a5f459d30a0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "The central bank invested 396 billion in overnight funds, with a net investment of 149.5 billion",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjaHJNeVhsUTVteV9GNTY3R000cjVIbUNTdUIxdksweGI2ZTAwSGRPekljLTFxNUlYOUpjUk1leGh0YklJTGRyVHE1Z0M?oc=5",
+   "published_utc": "2026-12-21T09:40:12+00:00",
+   "title_original": "央行投放3960亿隔夜资金，净投放1495亿",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4744744ef800ed70"
   },
   {
    "source_id": "tradingview_live",
@@ -3043,6 +3108,23 @@
    "live_wire": false,
    "manual": false,
    "id": "53e24f5aeda4c29d"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Korean pension investors shift from bonds to semiconductor ETFs",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrSEg3V1NHU3Vyc2pZLTVPZmhtNWtQWFlVQWpGazNxeEJMcGx6b3NSSmoxeGJLRlJ0SXBEZ0dzMHB1Qy1SX3VhRURVX1FqTjZlclZJLTFGQQ?oc=5",
+   "published_utc": "2026-12-21T00:54:13+00:00",
+   "title_original": "Korean pension investors shift from bonds to semiconductor ETFs",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1441da29a5e552de"
   },
   {
    "source_id": "korea_herald_biz",
@@ -16755,23 +16837,6 @@
    "id": "e80b3893ae0f9aab"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "21财经",
-   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW1Ic3NQY0tOOG03dGc5U2FnMTdubDNBUmpybHhER0pMeVBwbThETm1DX19ERXlULTNJcHlGcEEySUREX0hLenlIRXh4NGZyOGdhZTYyV1ZRMGpZanVnRlc3UVg4VEZXYWp2VXU1M2QyWnZJMnBnMGttVkl1ZkNRbTY1dWJqXzhpVUtGcTVyWnBqZXJ1?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9a0644f454e51f15"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "진주인터넷뉴스",
    "title_en": "Bank of Korea base interest rate hike by 3.25%... The crisis of the people's economy hidden behind the semiconductor boom",
@@ -16965,6 +17030,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ad5729f170ab44fc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "21财经",
+   "title_en": "After 3 months, the central bank rarely restarted 14-day reverse repurchase! DR001 fell below the key position, what do you think?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1ZaS01vQ2ZQeFBRcVI5VjZweEdDbVhKWUlfdUJvb3Fwdmp0Q21pUVV2cnltOEhQUGdHWVFxaXQtWFdzV3V0RndNaW1VUjRxNDg1Nno2clJZNlJTdnQyUGc4aW9PdVdrN2thNjNaZzJ5NGg4SmN1dVY0WEwxOFd0SFlTc3hmWU5FU2h4WA?oc=5",
+   "published_utc": "2026-12-15T06:49:00+00:00",
+   "title_original": "时隔3个月，央行罕见重启14天逆回购！DR001跌破关键位置，怎么看待？",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f1f4379d647ff458"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51939,108 +52021,6 @@
    "live_wire": false,
    "manual": false,
    "id": "16cd9888259b3663"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "The Korean economy is expected to record a high real growth rate of nearly 4% this year and next yea..",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04UHYzRFRYX0IyWXR5T3hNcVNXQjNDTkxIeDlzR19yUnJJcUpMMGEyQWhacnA2RGI1MmFzQlREUGNhX1hhNy10OFctbTdWSkNnOU1oNy11TTE?oc=5",
-   "published_utc": "2026-11-30T08:18:00+00:00",
-   "title_original": "The Korean economy is expected to record a high real growth rate of nearly 4% this year and next yea..",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9c2694d9e6bc3f5f"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan Governor Ueda decides to raise interest rates, including at December meeting; caution about stock market and AI investment is limited (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vWC1WY3FRNExHUEsxV3M0cDFyZ0ZueDFLLXZMZkZraFliRU1kaU5wRXkyNHE4SlUzaEVpV0xxeDRaQjRUQ0tLUjg1TnRYUDM3Q2ZyZEFudVB2aGVCOWt5dWVqLU5va0Z3NVZVQ0dhZkM1Nkd2OVRlMTRwNWNMSjA?oc=5",
-   "published_utc": "2026-11-30T08:14:05+00:00",
-   "title_original": "日銀植田総裁、12月会合含め利上げ判断 株式市場・AI投資への警戒感は限定的（TBS NEWS DIG Powered by JNN）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0990f20fb416f4af"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Huo Lihui, chief statistician of the Service Industry Survey Center of the National Bureau of Statistics, interprets the China Purchasing Managers Index in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42azdpNVRWSkxzRkxSV1N6eE1UVE9LemZPWURsa2c4NGp5RU14WkVBQmhsem93QmtsM0dGajNnNEM2TTM3YXFvWk9WVEg5a1JPeGJpQUdsRExpWmpnVVpqRmhITEJUbXZfR1UyalVBY0VVM1U?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "565009a5bee7f163"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "Japan industrial production unexpectedly eases in Oct; retail sales rise By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXFtZ21qVy1FOXFRQlduNl9GLTlRSGROWjFJd3YwVV9tSnJGZ043cDVJV25JUWVHZUJTVXdUY3Z0dkxMX0tUa1FkREtsdUd0UklxN3ktcmQ3azhnYlQ2Z2JFdW9GWVJyYkwwQVRBeWtXS2JkYWtyMWprTXJiX21uXzdweWJ6STdoNlR6Z3dmS1J2anREZm02bDhWQnVIY3hGUmEtOW9kMlFnRnF6N05kR3F6ejlsaXdubXZjNU14cTg4bzNyMEFocg?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "Japan industrial production unexpectedly eases in Oct; retail sales rise By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c924331469e5f9f7"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: AI demand strong, stock market volatility likely to persist: BOJ's Ueda",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWW9ZR1Y3X0h0YlJabHY4R2dQMEZ0bXkzeW9zVVlEMXNBZEpCQXdaUDRpTUhJWkNMTm1HeXZpTzBvTTVyNHotTmVXT2VrRmtwWjhldjJWU3BnZw?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "BREAKING NEWS: AI demand strong, stock market volatility likely to persist: BOJ's Ueda",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ea868a4620568260"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK to serve as vice chair at global central banks network for green financial system",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91aGZPVjdEZkNLUzlEcVNuNHZUYjlDblI3NnM5bk1vNWZ1ckNSLVFaTS00djhtVnA2NW5MWlBEVTR2VkVKcVQyRFdNcjJXX2dDemdPZnZodlpDZw?oc=5",
-   "published_utc": "2026-11-30T08:00:00+00:00",
-   "title_original": "BOK to serve as vice chair at global central banks network for green financial system",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "822f1e130b33db71"
   },
   {
    "source_id": "manual_ia",
