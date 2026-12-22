@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T14:53:08.331502+00:00",
- "collected_at_utc": "2026-12-22T14:53:08.331502+00:00",
+ "generated_at_utc": "2026-12-22T15:04:55.416587+00:00",
+ "collected_at_utc": "2026-12-22T15:04:55.416587+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1058,
-  "china": 903,
+  "china": 904,
   "taiwan": 317,
-  "korea": 722
+  "korea": 721
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 157.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T14:42:56+00:00"
+   "newest": "2026-12-22T14:55:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T11:07:39+00:00"
+   "newest": "2026-12-22T14:58:25+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T14:52:00+00:00"
+   "newest": "2026-12-22T15:03:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 188
+  "ked_global": 189
  },
  "items": [
   {
@@ -396,6 +396,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f730a510f01a4e86"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support",
+   "url": "https://www.investing.com/analysis/silver-outlook-darkens-as-uschina-chip-tensions-threaten-40-support-200694096",
+   "published_utc": "2026-12-22T13:05:06+00:00",
+   "title_original": "Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2e00c914f7faabe0"
   },
   {
    "source_id": "investing_live",
@@ -52018,23 +52035,6 @@
    "live_wire": false,
    "manual": false,
    "id": "45b6e1e36cb00b4b"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "South Korea factory activity expands for 12th straight month, PMI shows",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmc5YWt2d1hDNmc1b3p3QnExcmJOeEVpTmpZalM5OWhkZFVEQUUwVGtBcU9yUDI4dXFmYWdsN002VkthWnhOSGplblY1ck1aWmlfUWcwUVgzRktOM2p1cDhjdlV1R1hVc2MwWlV0U1d4Z2ZVZ3VGY1U5WXZtR1I4M2xaS0RZdnpzYTBIamxydVdLM1JScHBDQkVxZkdRLUFyblBENW9nNUtqR2VYOGRXU3YwaTdYRVRkRVUyb1ZB?oc=5",
-   "published_utc": "2026-12-01T00:36:00+00:00",
-   "title_original": "South Korea factory activity expands for 12th straight month, PMI shows",
-   "region": "korea",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4530c7ac996e95b7"
   },
   {
    "source_id": "manual_ia",
