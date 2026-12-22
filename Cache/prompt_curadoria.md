@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T00:03:11.707564+00:00
+Última coleta: 2026-12-22T00:14:00.353421+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1085
   🇨🇳 China          881
-  🇹🇼 Taiwan         312
-  🇰🇷 Coreia do Sul  722
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  721
 
 ## O que já está no feed (não repita)
 
   - [korea] Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned
+  - [taiwan] 費半跌0.67% 投顧：台股聚焦量能與美通膨數據| 證券
   - [japan] Yen May Weaken Vs. Some Currencies Amid Risk Appetite — Market Talk
   - [china] Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal
   - [taiwan] Good Morning World》The U.S. House of Representatives passed the chip export control bill to tighten the export
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Kakao Pay and Coinbase Want to Move Korean Won Across Borders in Seconds
   - [korea] What lower chip prices could mean for South Korea's economy
   - [japan] Prime Minister Takaichi's next fiscal year budget plan revealed this week's cabinet decision policy
-  - [japan] Analysis-Bank of Japan’s rate-hike push faces political test in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T00:03:11+00:00",
+      "published_utc": "2026-12-22T00:14:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
