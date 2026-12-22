@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-22T05:42:49.691686+00:00",
- "collected_at_utc": "2026-12-22T05:42:49.691686+00:00",
+ "generated_at_utc": "2026-12-22T05:53:16.415166+00:00",
+ "collected_at_utc": "2026-12-22T05:53:16.415166+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 893,
+  "japan": 1066,
+  "china": 894,
   "taiwan": 309,
   "korea": 731
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 42.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:02:00+00:00"
+   "newest": "2026-12-22T05:11:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 215,
+   "count": 220,
    "error": "",
    "newest": "2026-12-22T05:30:58+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-22T05:28:36+00:00"
+   "newest": "2026-12-22T05:48:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T05:24:22+00:00"
+   "newest": "2026-12-22T05:42:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T04:54:24+00:00"
+   "newest": "2026-12-22T05:41:44+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T05:38:46+00:00"
+   "newest": "2026-12-22T05:46:05+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T02:55:09+00:00"
+   "newest": "2026-12-22T04:21:34+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T00:30:12+00:00"
+   "newest": "2026-12-22T04:21:34+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-22T05:41:39+00:00"
+   "newest": "2026-12-22T05:51:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 132
+  "ked_global": 133
  },
  "items": [
+  {
+   "source_id": "investing_fx",
+   "source_name": "Investing Forex",
+   "title_en": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
+   "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
+   "published_utc": "2026-12-22T05:41:44+00:00",
+   "title_original": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2f8c2502c893fba7"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -415,6 +432,24 @@
    "live_wire": false,
    "manual": false,
    "id": "636a43ed7e02863d"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China summons chipmakers over threat from new US export controls, FT reports",
+   "url": "https://www.investing.com/news/economic-indicators/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports-5099513",
+   "published_utc": "2026-12-22T05:30:37+00:00",
+   "title_original": "China summons chipmakers over threat from new US export controls, FT reports",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2b5c336aa577f16c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -502,23 +537,6 @@
    "live_wire": false,
    "manual": false,
    "id": "549870a4319d8a4a"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
-   "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
-   "published_utc": "2026-12-22T04:54:24+00:00",
-   "title_original": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2f8c2502c893fba7"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1274,24 +1292,6 @@
    "id": "cdce0d3d6154bbcd"
   },
   {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴스핌",
-   "title_en": "Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is located in Seoul.”",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WOXV1Yk1JaW15dC14c3NxRjliSVZQSi1FckliOHZfVkZ5bXR6ZkZmYklzWXhmY1lrcVVYc09WMW50eUdxWVByMUxrUFpNNVJfLTBBM0R1eWFsWF85?oc=5",
-   "published_utc": "2026-12-22T01:13:00+00:00",
-   "title_original": "한병도 \"한국은행 통화정책 독립성, 서울에 있어야만 지켜지는 것 아냐\"",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5a19533397daae0b"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "The Bank of Japan raised its policy interest rate to 1.5%, but the Bank of Japan's rate hike still has a long way to go (Hiroyuki Kubota) - Expert",
@@ -1412,6 +1412,24 @@
    "live_wire": false,
    "manual": false,
    "id": "67b46e1153d24ed5"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합인포맥스",
+   "title_en": "Byeong-do Han said, “The independence of the Bank of Korea’s monetary policy cannot be maintained unless it is located in Seoul.”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSWZqaGljQ1p5QUhuU3p3S2pheXpsaGtJU3JDamNleHNmMUtXR0tYYjBPQ0pQOGx1YzNENkhDWDQ2VW9zRENreGJUNEI1dUpHZnplOFplOWZKUE9nWEgwU3I2T29vZmtlR2NuNzB1UlA?oc=5",
+   "published_utc": "2026-12-22T00:55:00+00:00",
+   "title_original": "한병도 \"한은 통화정책 독립성, 서울에 있어야만 지켜지는 것 아냐\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "497621f7bf43d245"
   },
   {
    "source_id": "tradingview_live",
@@ -33644,6 +33662,23 @@
    "id": "5347f30b3a55a31d"
   },
   {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Ym1ubFNLSmtvYzRnWVBpdTBxby15eUxRU2pYcFZXY0hYQ1M1TVRQLVVaN244NWtwTVF3QXhWeUdSc1RvWEZQdTh5b1lQZHUyVHFwM3lZZ0NrUy1CNWlOSENVaTNjbjBxY1lj?oc=5",
+   "published_utc": "2026-12-08T08:00:00+00:00",
+   "title_original": "Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d9df4bc34ced1a27"
+  },
+  {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
    "title_en": "China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges",
@@ -33678,23 +33713,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62122cdb719512d8"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Ym1ubFNLSmtvYzRnWVBpdTBxby15eUxRU2pYcFZXY0hYQ1M1TVRQLVVaN244NWtwTVF3QXhWeUdSc1RvWEZQdTh5b1lQZHUyVHFwM3lZZ0NrUy1CNWlOSENVaTNjbjBxY1lj?oc=5",
-   "published_utc": "2026-12-08T07:35:00+00:00",
-   "title_original": "Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d9df4bc34ced1a27"
   },
   {
    "source_id": "focus_taiwan",
@@ -52009,23 +52027,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c359410993420159"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "USD JPY | US Dollar to Yen Live Rate",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50cGl6WGVUa2w0bWY1NDBHUjFENElkTTZXay1OY1RQRlRHc2dubFNaZmtSLW1BV1V5LWtJOXI3YnlDMHFvbFh5dEwxakt2Wld3Z0hnbWdKZw?oc=5",
-   "published_utc": "2026-11-30T10:21:16+00:00",
-   "title_original": "USD JPY | US Dollar to Yen Live Rate",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6a4802a44a6aba95"
   },
   {
    "source_id": "manual_ia",

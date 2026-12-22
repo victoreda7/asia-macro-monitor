@@ -7,26 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-22T05:42:49.691686+00:00
+Última coleta: 2026-12-22T05:53:16.415166+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          893
+  🇯🇵 Japão          1066
+  🇨🇳 China          894
   🇹🇼 Taiwan         309
   🇰🇷 Coreia do Sul  731
 
 ## O que já está no feed (não repita)
 
+  - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [korea] Producer prices drop in Nov. on cheaper agricultural, chemical products
   - [korea] Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister
   - [china] China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commer
   - [china] FirstFT: US lawmakers back curbs on AI chip exports to China
+  - [china] China summons chipmakers over threat from new US export controls, FT reports
   - [korea] EU trade talks leave Korean automakers in limbo
   - [china] China vows to safeguard development interests after US chip export curbs
   - [china] Chinese Cars Keep Surging in Europe as Import Cap Starts
   - [china] China summons its chipmakers over threat from new US export controls
   - [japan] Indicators for Core CPI
-  - [korea] Asian currencies mixed as dollar holds near 21-month high; won reverses gains
   - [taiwan] Trump announces 100% anthracite coal tariff! Taiwan’s tax rate exposed | Passed unanimously! The U.S. House of
   - [china] China fines fintech firm Tansun over Nvidia chip purchase disclosure
   - [china] Explainer-How a new US bill aims to limit chip access for China’s AI giants
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Oasis Management To Launch Tender Offers For Three Japanese Reits Worth Up To About 274 Billion Yen, Nikkei Sa
   - [korea] South Korea’s central bank hits out at government over possible relocation
   - [korea] South Korean shares edge down after US approves chip control bill
-  - [korea] South Korea sees stronger economic growth next year, aims to target inequality
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-22T05:42:49+00:00",
+      "published_utc": "2026-12-22T05:53:16+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
