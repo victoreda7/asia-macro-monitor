@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T01:38:34.311402+00:00",
- "collected_at_utc": "2026-12-23T01:38:34.311402+00:00",
+ "generated_at_utc": "2026-12-23T01:42:53.955512+00:00",
+ "collected_at_utc": "2026-12-23T01:42:53.955512+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1069,
-  "china": 903,
+  "china": 902,
   "taiwan": 324,
-  "korea": 704
+  "korea": 705
  },
- "elapsed_s": 34.9,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 210,
    "error": "",
-   "newest": "2026-12-23T01:07:43+00:00"
+   "newest": "2026-12-23T00:01:01+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T01:26:13+00:00"
+   "newest": "2026-12-23T01:33:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T10:45:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:25:39+00:00"
+   "newest": "2026-12-23T01:40:59+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 256
+  "ked_global": 257
  },
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04Z2ZzMzYwY0VfQzlqNFFsM3lxMEswYmJqWFRPQ19WZ3ViQVBIdEdGY21pWllWcmFmRWtoVXVhM2JpbFVCMEs3TFZGUGRScmtWQWxFZnNvaE9hQQ?oc=5",
+   "published_utc": "2026-12-23T01:40:59+00:00",
+   "title_original": "(2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a3626a55d9e54e86"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -2998,6 +3015,24 @@
    "id": "2b0087c1ede1c522"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "US chip export bill turns foundry capacity into a legal test for H200 sales to China",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0RLOHlEX21BcHRUSXpjYmFHU205N3RiaGs5RV9yaWZXWVFJS0l2VkNLQUw4anBqemZuUzdHNE0tMkFiYm1Wai1uNHNxMzZEazBxUGFaWlBNV1Q5U3JMeVNUSGxDWlc2TVpCTTlFU1FaWkp1VmpGY2tIWFU4Q3ZnYWRTNHBWeWtLSG1z?oc=5",
+   "published_utc": "2026-12-22T03:00:38+00:00",
+   "title_original": "US chip export bill turns foundry capacity into a legal test for H200 sales to China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "da86fe4172cddd04"
+  },
+  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
@@ -3121,6 +3156,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fda0e9037ce2834b"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "EU and Netherlands reject US chip tool rules as Japan and South Korea weigh exposure",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2MzdDRTVjRINWpscDlUa28zUV9jbGIxdU1uZVlsa2NOOHdRVEt0QWx5a0ZrOVhQaHZ5dHM4WEJSLTNVdHV5cWN2MFl2eG1uejE5dVg5REI4ek0yREFSMC1sd1FsUkR2aUp0QzdTRVNUei1UaHhOVy1HU0p0R2RsNEVjam9hNDRTdmZGenBqM1dVM1plVkxqZTJXb1FKVFB3QzZJZXVkVEMtMG8?oc=5",
+   "published_utc": "2026-12-22T01:57:07+00:00",
+   "title_original": "EU and Netherlands reject US chip tool rules as Japan and South Korea weigh exposure",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0eeb8411944d81cf"
   },
   {
    "source_id": "ft",
@@ -4356,6 +4408,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b485195cba6bb1ed"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung's US HBM push stops short of DRAM fab",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEFlbC1FMnk5RUpSMEVlOWVuNlRnMDZlSVpvV0NQM2M3aGNTSFdCZzB5bG5kOVNibjI4NERzT3lneC1jNndKQjFOYU8xbXdTZklFLVN0WHA4OC03YXdZSDgwWUY0NHdVTDZMaVdDTWp5bl9fSENhYnlmMmo3QlMyT3F3NmxmbGkzOGNwX1ZfWQ?oc=5",
+   "published_utc": "2026-12-21T09:15:27+00:00",
+   "title_original": "Samsung's US HBM push stops short of DRAM fab",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "349ba37533b32ef3"
   },
   {
    "source_id": "tradingview_live",
@@ -51968,77 +52037,6 @@
    "live_wire": true,
    "manual": false,
    "id": "22e64cfeaaf8f849"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand",
-   "url": "https://www.tradingview.com/news/seekingalpha:2de5ddc05094b:0-s-p-global-japan-manufacturing-pmi-climbs-to-53-6-in-november-on-export-surge-and-resilient-demand/",
-   "published_utc": "2026-12-01T05:42:49+00:00",
-   "title_original": "S&P Global Japan Manufacturing PMI climbs to 53.6 in November on export surge and resilient demand",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5218fa633a3bfc7c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201000062:0-china-s-trade-surplus-less-exposed-to-ai-capex-slowdown-market-talk/",
-   "published_utc": "2026-12-01T05:37:00+00:00",
-   "title_original": "China's Trade Surplus Less Exposed to AI Capex Slowdown — Market Talk",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e9d9de94bce0f304"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "에너지경제신문",
-   "title_en": "Woori Bank increases deposit and savings interest rates by up to 0.25%p",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmMlFSWXdQem5VY2lxLThBR0JpdEc1ejgwclB4ZG5QYkkwTGZQZmkyQmw1TGdFd2x0OUxQZjZRZkpBMElRb2piUDFnLUFCNFhWbXA4SEpaU1AwdG8?oc=5",
-   "published_utc": "2026-12-01T05:35:58+00:00",
-   "title_original": "우리은행, 예·적금 금리 최대 0.25%p 인상",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e8e2c44ce9a6e19b"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "As fiscal pressures bite, China’s public sector urged to go second-hand",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2JQeklEQ2RpdUZHSVcyQ29vLUpjNWlhQjhlRlBxbEhBcTRIUG8xOE1DVEZxam5xWUp4T1NWWDZVMTdvVzNtSXRjaHVCSldqVlBCRVFubEdXaVpFdW1PVlZ4YmJvNWhIV1UyczRndFlSY1RyLTNxeThyN1l0c2ZuVmlwSDRONWVhYy03aVE3d1dNQVI3QTZIX1ZKN05MVHN4S0MwZFdZU2thdDA4Smk3eDh5clVrZXN3RXRKUmpLc2NyVnRmZXZN0gHHAUFVX3lxTE81RGhvMHIxVFlWZ1RyaHlzQnNRM1ZvYzl4U3BsdnpqaE1jMjBmVUp4Y1hUcDZ1RWE0cHU2MlU3LTRCUndDaE5QdGVkNTBvQllQcWVZcC1abFpEbkxkc0FGZ2tCSHhNLUVwb2gwdkh3NzhJNU5sUGlUd2NLaG5JYkxxTEdEYlptZXh3Y0lraF9scWVfNGs2RDAxMXo4akR0bU5XUW9LUFcwQVdLYkxFNlRuemZGRERTc0NlNGh3akRRYkFYa2xXdzg?oc=5",
-   "published_utc": "2026-12-01T05:35:00+00:00",
-   "title_original": "As fiscal pressures bite, China’s public sector urged to go second-hand",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c52362d3841966f5"
   },
   {
    "source_id": "manual_ia",

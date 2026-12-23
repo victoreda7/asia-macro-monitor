@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T01:38:34.311402+00:00
+Última coleta: 2026-12-23T01:42:53.955512+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          903
+  🇨🇳 China          902
   🇹🇼 Taiwan         324
-  🇰🇷 Coreia do Sul  704
+  🇰🇷 Coreia do Sul  705
 
 ## O que já está no feed (não repita)
 
+  - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [taiwan] TSMC Falls 1.9%; Foxconn Drops 0.9%
   - [china] On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.
   - [korea] South Korea to move central bank outside Seoul in relocation drive
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
   - [japan] Elon Musk's huge semiconductor factory "TerraFab" with a total construction cost of 20 trillion yen starts, an
   - [japan] Will the Bank of Japan's interest rate hike change the way we buy cars without losing money? Half of the peopl
-  - [china] Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T01:38:34+00:00",
+      "published_utc": "2026-12-23T01:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
