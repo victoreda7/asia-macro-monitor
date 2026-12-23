@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T15:12:51.518526+00:00
+Última coleta: 2026-12-23T15:27:04.121858+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          911
+  🇨🇳 China          912
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  700
+  🇰🇷 Coreia do Sul  699
 
 ## O que já está no feed (não repita)
 
+  - [china] China Tian Yuan Healthcare Says Tian Yuan Manganese Transferred 62.54% Stake In Co
+  - [china] Wei Yuan Says Unit Commits S$3.9 Million To QBD Project
   - [china] Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill
   - [china] JHT Design To Issue 850 Million Yuan Convertible Bond
   - [japan] Bank of Japan to stick with quarterly rate rises for now
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [japan] Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session,
   - [china] Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company
-  - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
-  - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T15:12:51+00:00",
+      "published_utc": "2026-12-23T15:27:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
