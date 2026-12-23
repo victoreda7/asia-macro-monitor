@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T11:42:49.724261+00:00
+Última coleta: 2026-12-23T11:52:52.047262+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          908
-  🇹🇼 Taiwan         313
+  🇯🇵 Japão          1072
+  🇨🇳 China          906
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Qnity to acquire Taiwan campus for $38M to expand chip capacity
+  - [taiwan] Qnity Electronics: $38M Strategic Investment to Expand Co's Advanced Semiconductor Manufacturing and R&D Capab
+  - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet Accelerating AI Demand For Advanced Chips And Advanced
   - [korea] BOK union marches toward presidential office after head-shaving protest
   - [china] China fines two Japanese firms over gallium exports
   - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
@@ -46,6 +49,7 @@ Total: 3000 manchetes
   - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
   - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
+  - [korea] Future Fund Deployment Helps KOSPI Weather Semiconductor Headwinds
   - [china] Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War— WSJ
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] “Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”
   - [korea] “When interest rates rise by 0.75%, Seoul housing prices drop by 11%.”
   - [japan] FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue
-  - [japan] Japan sees 1.4% economic growth in FY 2027 on tax cut boost
-  - [korea] 70 former members of the Monetary Policy Committee also oppose the relocation of the Bank of Korea to Sejong… 
-  - [china] China fines Japanese rare-earth companies over export violations
-  - [japan] Everyone shares the idea of ​​continuing to raise interest rates. Minutes of the October meeting of the Bank o
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T11:42:50+00:00",
+      "published_utc": "2026-12-23T11:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
