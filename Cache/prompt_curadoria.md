@@ -7,19 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T05:07:03.775674+00:00
+Última coleta: 2026-12-23T05:12:52.628427+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          899
+  🇯🇵 Japão          1071
+  🇨🇳 China          898
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  708
+  🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
+  - [china] Asia rare earth stocks jump as China retaliation fears grow over U.S. chip curbs
+  - [japan] Japan unveils record 151.7 trillion yen budget for fiscal 2027
   - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
   - [japan] Japan's new government debt for next fiscal year will total $244 billion
+  - [japan] 2027 budget proposal of 151.7 trillion yen announced by Prime Minister Takaichi, national debt of 39.5 trillio
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
+  - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
+  - [korea] South Korean plan to move central bank out of Seoul sparks union protest
   - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
   - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
   - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
@@ -40,7 +46,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
-  - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
   - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
   - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] The government tends to be optimistic in its economic forecasts, but can a private think tank make the right p
   - [korea] The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase hou
   - [korea] Sejong, embraced by the Bank of Korea, leaps forward as an ‘economic and administrative capital’
-  - [korea] Bank of Korea warns of potential risks in stabilizing the financial system... Beware of household loans and re
-  - [japan] Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports
-  - [korea] Bank of Korea union responds to confirmation of relocation to Sejong, “Now it’s war…all-out war with the gover
-  - [japan] Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk
-  - [japan] BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T05:07:04+00:00",
+      "published_utc": "2026-12-23T05:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
