@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T12:22:52.387863+00:00
+Última coleta: 2026-12-23T12:32:50.692644+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          905
-  🇹🇼 Taiwan         318
+  🇯🇵 Japão          1069
+  🇨🇳 China          904
+  🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
+  - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
+  - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
+  - [taiwan] Qnity Electronics to Invest $38 Million in Taiwan Semiconductor Expansion
   - [taiwan] Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan
   - [taiwan] Qnity to acquire Taiwan campus for $38M to expand chip capacity
   - [taiwan] Qnity Electronics: $38M Strategic Investment to Expand Co's Advanced Semiconductor Manufacturing and R&D Capab
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
   - [korea] Future Fund Deployment Helps KOSPI Weather Semiconductor Headwinds
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say By Reuters
-  - [china] Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War— WSJ
-  - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
-  - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
-  - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T12:22:52+00:00",
+      "published_utc": "2026-12-23T12:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
