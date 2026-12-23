@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T20:42:49.946819+00:00",
- "collected_at_utc": "2026-12-23T20:42:49.946819+00:00",
+ "generated_at_utc": "2026-12-23T20:52:52.155638+00:00",
+ "collected_at_utc": "2026-12-23T20:52:52.155638+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 915,
-  "taiwan": 321,
-  "korea": 696
+  "china": 913,
+  "taiwan": 322,
+  "korea": 697
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-23T17:17:07+00:00"
+   "newest": "2026-12-23T19:28:30+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T20:17:14+00:00"
+   "newest": "2026-12-23T20:42:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:09:55+00:00"
+   "newest": "2026-12-22T06:20:06+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T20:32:00+00:00"
+   "newest": "2026-12-23T20:51:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T05:30:00+09:00"
+   "newest": "2026-12-24T05:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,12 +343,63 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 373
+  "ked_global": 374
  },
  "items": [
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint",
+   "url": "https://www.tradingview.com/news/gurufocus:bc6bf8f2e094b:0-tsmc-needs-about-17-billion-in-december-to-reach-its-forecast-midpoint/",
+   "published_utc": "2026-12-23T20:33:54+00:00",
+   "title_original": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "eca494772500c251"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter",
+   "url": "https://www.tradingview.com/news/gurufocus:475962a59094b:0-sk-hynix-stock-trades-near-4-5-times-earnings-after-an-80-margin-quarter/",
+   "published_utc": "2026-12-23T20:29:52+00:00",
+   "title_original": "SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1a80cc8893d43087"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
+   "url": "https://www.tradingview.com/news/gurufocus:e75755d63094b:0-trump-questions-the-chip-bill-but-nvidia-s-130-billion-forecast-already-excludes-china/",
+   "published_utc": "2026-12-23T20:21:44+00:00",
+   "title_original": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "998d6dd5b504317f"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -361,7 +412,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -1347,24 +1398,6 @@
    "id": "203120d608b0e4f2"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Trump warns China chip export bill could spark trade war - report",
-   "url": "https://www.tradingview.com/news/seekingalpha:db196bdcc094b:0-trump-warns-china-chip-export-bill-could-spark-trade-war-report/",
-   "published_utc": "2026-12-23T10:09:50+00:00",
-   "title_original": "Trump warns China chip export bill could spark trade war - report",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9627514441343d70"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
@@ -1414,40 +1447,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2c7042b922814eec"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat",
-   "url": "https://www.tradingview.com/news/tradingview:822440813d7da:0-weekly-recap-applied-materials-reports-record-revenue-and-shares-fall-on-china-export-threat/",
-   "published_utc": "2026-12-23T10:00:00+00:00",
-   "title_original": "Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "057e647ecc5ba387"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027",
-   "url": "https://www.tradingview.com/news/tradingview:ba3aeed016a56:0-weekly-recap-amd-faces-china-export-ban-proposal-and-expects-quarterly-ai-growth-in-2027/",
-   "published_utc": "2026-12-23T10:00:00+00:00",
-   "title_original": "Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "629d73d7d9d11d75"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1644,8 +1643,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1659,7 +1658,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -3051,7 +3050,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3063,7 +3062,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",

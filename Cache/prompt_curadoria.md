@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T20:42:49.946819+00:00
+Última coleta: 2026-12-23T20:52:52.155638+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          915
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  696
+  🇨🇳 China          913
+  🇹🇼 Taiwan         322
+  🇰🇷 Coreia do Sul  697
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint
+  - [korea] SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter
+  - [china] Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China
   - [japan] Budget for next year is finalized General account is at record high Tax revenue also at record high
   - [japan] Diet adjourned to decide on budget; Minister of Education, Culture, Sports, Science and Technology Seki voices
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
   - [taiwan] TSMC to issue NT$6.9 billion in green bonds
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: Takaichi
-  - [taiwan] Qnity Electronics to Invest $38 Million in Taiwan Semiconductor Expansion
-  - [taiwan] Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan
-  - [taiwan] Qnity to acquire Taiwan campus for $38M to expand chip capacity
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T20:42:50+00:00",
+      "published_utc": "2026-12-23T20:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
