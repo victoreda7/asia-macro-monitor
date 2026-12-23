@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T09:43:10.574683+00:00",
- "collected_at_utc": "2026-12-23T09:43:10.574683+00:00",
+ "generated_at_utc": "2026-12-23T09:52:49.965881+00:00",
+ "collected_at_utc": "2026-12-23T09:52:49.965881+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1081,
-  "china": 894,
+  "japan": 1080,
+  "china": 895,
   "taiwan": 314,
   "korea": 711
  },
- "elapsed_s": 53.1,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:33:00+00:00"
+   "newest": "2026-12-23T09:17:28+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 58,
+   "count": 60,
    "error": "",
-   "newest": "2026-12-23T16:10:46+08:00"
+   "newest": "2026-12-23T17:22:55+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T09:30:25+00:00"
+   "newest": "2026-12-23T09:50:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:57:58+00:00"
+   "newest": "2026-12-23T09:34:13+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:36:54+00:00"
+   "newest": "2026-12-23T09:17:40+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:29:20+00:00"
+   "newest": "2026-12-23T07:00:11+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T09:07:45+00:00"
+   "newest": "2026-12-23T09:42:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:30:25+00:00"
+   "newest": "2026-12-23T08:33:36+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 306
+  "ked_global": 307
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+   "published_utc": "2026-12-23T09:30:39+00:00",
+   "title_original": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9253af61d1a23ae9"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -365,22 +383,21 @@
    "id": "617c7c032e8f1035"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
-   "published_utc": "2026-12-23T09:00:35+00:00",
-   "title_original": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+   "published_utc": "2026-12-23T09:17:28+00:00",
+   "title_original": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
    "region": "china",
    "topics": [
-    "trade",
     "industrial"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "9253af61d1a23ae9"
+   "id": "b0ca6a3a3095ad1e"
   },
   {
    "source_id": "tradingview_live",
@@ -522,6 +539,23 @@
    "live_wire": true,
    "manual": false,
    "id": "f37c60dc3bfc30be"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02bTl1OGNwMGRWTXAxRWU1TERJMmpTZTJpaDgyUktLY3l1T2FKX0plaHlLWHhtcGluU25qTDRaRmNxX180WEVUck1ZTl85RDhrTEE?oc=5",
+   "published_utc": "2026-12-23T08:33:36+00:00",
+   "title_original": "“Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ab7977df3d614105"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52037,40 +52071,6 @@
    "live_wire": false,
    "manual": false,
    "id": "91e2f633cf8d9052"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Consumer price inflation rate 2.7% in November, lowest level in 7 months due to decline in vegetables, etc. = South Korea",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ma3ZuOFJoemp0ajJ2SmJwdmhqdGVkdmN0LXVTbEM4YTRYZmhvQ0xtbzl2TlRNeXRIQkVkQ3lwODdxVElzUndRU1BWLXNGUUY0YVpTTTlFM1NLTnZFRHVjVnVvWlpndXhXMC1LazdlWUJCSFpOYzFUWjNZanFHU2M?oc=5",
-   "published_utc": "2026-12-02T00:06:56+00:00",
-   "title_original": "11月の消費者物価上昇率2.7％ 野菜など下落で7か月ぶり低水準＝韓国",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a50c3492bd0b0567"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
-   "published_utc": "2026-12-01T23:50:00+00:00",
-   "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6afed31cf727034a"
   },
   {
    "source_id": "manual_ia",

@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T09:43:10.574683+00:00
+Última coleta: 2026-12-23T09:52:49.965881+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1081
-  🇨🇳 China          894
+  🇯🇵 Japão          1080
+  🇨🇳 China          895
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
-  - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
+  - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
+  - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
   - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
   - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
@@ -27,6 +28,7 @@ Total: 3000 manchetes
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
   - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
+  - [korea] “Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”
   - [korea] “When interest rates rise by 0.75%, Seoul housing prices drop by 11%.”
   - [japan] FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue
   - [japan] Japan sees 1.4% economic growth in FY 2027 on tax cut boost
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
   - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
   - [japan] Japan Unveils Record ¥151.7 Trillion Budget for Next Year
-  - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
-  - [korea] About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T09:43:10+00:00",
+      "published_utc": "2026-12-23T09:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
