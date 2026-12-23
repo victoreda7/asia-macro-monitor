@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T21:12:49.240598+00:00
+Última coleta: 2026-12-23T21:22:51.686330+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] U.S. and China agree to six-month trade truce extension, Bessent says
+  - [china] U.S., China agree to extend trade truce by six months
   - [china] US and China agree 6-month extension to trade truce
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly es
   - [china] Rare-Earth Stocks Rally as China Weighs Retaliation Over U.S. Chip Curbs
   - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
-  - [china] China fines two Japanese firms over gallium exports
-  - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T21:12:49+00:00",
+      "published_utc": "2026-12-23T21:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
