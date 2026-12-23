@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T15:32:50.133583+00:00
+Última coleta: 2026-12-23T15:42:53.069993+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          913
+  🇯🇵 Japão          1066
+  🇨🇳 China          914
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  699
 
 ## O que já está no feed (não repita)
 
+  - [china] USAR jumps as China eyes rare earth export ban
   - [china] China Tian Yuan Healthcare Says Tian Yuan Manganese Transferred 62.54% Stake In Co
   - [china] Wei Yuan Says Unit Commits S$3.9 Million To QBD Project
   - [china] Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [korea] (LEAD) BOK says it will explain position throughout relocation process
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
-  - [japan] Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session,
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T15:32:50+00:00",
+      "published_utc": "2026-12-23T15:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
