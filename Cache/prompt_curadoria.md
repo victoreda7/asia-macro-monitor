@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T04:32:53.259331+00:00
+Última coleta: 2026-12-23T04:42:53.180301+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
+  🇯🇵 Japão          1072
   🇨🇳 China          901
-  🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  708
+  🇹🇼 Taiwan         321
+  🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
+  - [japan] [Breaking news] Prime Minister Takaichi announces next year's budget plan to be 151.7 trillion yen, the larges
   - [japan] Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi 
   - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
   - [japan] Total expenditures in FY2017 general account budget bill expected to reach record high of 151.7 trillion yen -
   - [china] China's yuan inches higher as traders await US inflation data
+  - [taiwan] U.S. chip export control measures Shi Zhenrong: AI chips all rely on Taiwan and the impact should not be signi
   - [japan] Preliminary calculation for 2027, the highest in the past is 151 trillion yen. The Prime Minister of Takashima
   - [japan] Japan's new government debt for next fiscal year will total 39.5 trillion yen
   - [japan] Summary of the October BOJ meeting Opinion on the importance of 2% price stability
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
   - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
   - [korea] [December Financial Report] Bank of Korea, when interest rate is raised by 0.75%P, Seoul apartment prices drop
-  - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
-  - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
-  - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T04:32:53+00:00",
+      "published_utc": "2026-12-23T04:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
