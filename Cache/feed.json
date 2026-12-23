@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T21:02:50.241718+00:00",
- "collected_at_utc": "2026-12-23T21:02:50.241718+00:00",
+ "generated_at_utc": "2026-12-23T21:11:42.532009+00:00",
+ "collected_at_utc": "2026-12-23T21:11:42.532009+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 322,
   "korea": 697
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 64.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:20:46+00:00"
+   "newest": "2026-12-23T00:24:43+00:00"
   },
   {
    "source_id": "ft",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-23T20:42:05+00:00"
+   "newest": "2026-12-23T21:04:27+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T13:02:20+00:00"
+   "newest": "2026-12-23T12:14:50+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T21:01:47+00:00"
+   "newest": "2026-12-23T21:10:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T06:00:00+09:00"
+   "newest": "2026-12-24T06:05:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 375
+  "ked_global": 376
  },
  "items": [
   {
@@ -363,6 +363,40 @@
    "live_wire": false,
    "manual": false,
    "id": "c9458493543170d9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "MP Materials and USA Rare Earth Climb as China Weighs Export Ban",
+   "url": "https://www.tradingview.com/news/gurufocus:1c15bd204094b:0-mp-materials-and-usa-rare-earth-climb-as-china-weighs-export-ban/",
+   "published_utc": "2026-12-23T20:48:18+00:00",
+   "title_original": "MP Materials and USA Rare Earth Climb as China Weighs Export Ban",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4a1f314a250b9746"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Lam Research Planned for Lower Sales in China Before the Export Bill Passed",
+   "url": "https://www.tradingview.com/news/gurufocus:b0cb414d8094b:0-lam-research-planned-for-lower-sales-in-china-before-the-export-bill-passed/",
+   "published_utc": "2026-12-23T20:34:52+00:00",
+   "title_original": "Lam Research Planned for Lower Sales in China Before the Export Bill Passed",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a143b68435c7976b"
   },
   {
    "source_id": "tradingview_live",
@@ -414,6 +448,23 @@
    "live_wire": true,
    "manual": false,
    "id": "998d6dd5b504317f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline",
+   "url": "https://www.tradingview.com/news/benzinga:0e1b4ea60094b:0-almonty-indus-stock-jumps-as-china-considers-export-restrictions-before-deadline/",
+   "published_utc": "2026-12-23T20:09:08+00:00",
+   "title_original": "Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b31cabb6c868b755"
   },
   {
    "source_id": "nhk_politics",
@@ -1331,23 +1382,6 @@
    "id": "69ea73e9ba91539c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y094:0/",
-   "published_utc": "2026-12-23T11:00:40+00:00",
-   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "9f64f494dc68f5dd"
-  },
-  {
    "source_id": "kantei_jnews",
    "source_name": "Kantei 首相官邸",
    "title_en": "Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session, etc.",
@@ -1365,23 +1399,6 @@
    "id": "af093d2e5d195623"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0NF:0-shenzhen-injoinic-technology-to-obtain-65-stake-in-semiconductor-company/",
-   "published_utc": "2026-12-23T10:57:09+00:00",
-   "title_original": "Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "76d5b903586e72c9"
-  },
-  {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
    "title_en": "China Imposes Record Fines on Japan Firms Over Mineral Exports",
@@ -1397,23 +1414,6 @@
    "live_wire": false,
    "manual": false,
    "id": "990674eac20037ea"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0M0:0-china-petroleum-engineering-jan-nov-new-contracts-totalled-130-0-billion-yuan/",
-   "published_utc": "2026-12-23T10:16:37+00:00",
-   "title_original": "China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "203120d608b0e4f2"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3068,7 +3068,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3080,7 +3080,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",

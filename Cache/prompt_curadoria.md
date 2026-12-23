@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T21:02:50.241718+00:00
+Última coleta: 2026-12-23T21:11:42.532009+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -18,9 +18,12 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
+  - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
+  - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
   - [taiwan] TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint
   - [korea] SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter
   - [china] Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China
+  - [china] Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline
   - [japan] Budget for next year is finalized General account is at record high Tax revenue also at record high
   - [japan] Diet adjourned to decide on budget; Minister of Education, Culture, Sports, Science and Technology Seki voices
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China fines two Japanese firms over gallium exports
   - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
   - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
-  - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
-  - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
-  - [taiwan] TSMC to issue NT$6.9 billion in green bonds
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T21:02:50+00:00",
+      "published_utc": "2026-12-23T21:11:42+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
