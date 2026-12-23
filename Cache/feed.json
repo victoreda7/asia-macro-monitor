@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T00:02:51.085465+00:00",
- "collected_at_utc": "2026-12-23T00:02:51.085465+00:00",
+ "generated_at_utc": "2026-12-23T00:12:51.142315+00:00",
+ "collected_at_utc": "2026-12-23T00:12:51.142315+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1061,
-  "china": 905,
+  "japan": 1062,
+  "china": 904,
   "taiwan": 321,
   "korea": 713
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-22T23:53:27+00:00"
+   "newest": "2026-12-23T00:01:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:07:39+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T17:18:48+00:00"
+   "newest": "2026-12-22T07:36:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T00:01:00+00:00"
+   "newest": "2026-12-23T00:10:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-23T08:00:00+09:00"
+   "newest": "2026-12-23T09:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 246
+  "ked_global": 247
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222006639:0-nikkei-slips-0-3-dragged-by-chip-related-stocks-market-talk/",
+   "published_utc": "2026-12-23T00:10:00+00:00",
+   "title_original": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "43af7bb4ec2c624c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -379,6 +396,24 @@
    "live_wire": true,
    "manual": false,
    "id": "134bf92b4fed041d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47101G:0-boj-board-agreed-to-keep-hiking-rates-october-minutes-show/",
+   "published_utc": "2026-12-22T23:55:52+00:00",
+   "title_original": "BOJ board agreed to keep hiking rates, October minutes show",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "235ebc3d23679b9d"
   },
   {
    "source_id": "boj_whatsnew",
@@ -1496,25 +1531,6 @@
    "live_wire": false,
    "manual": false,
    "id": "636a43ed7e02863d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Chip, AI stocks slide as Congress advances bill to tighten China export curbs",
-   "url": "https://www.tradingview.com/news/seekingalpha:3b940ee1d094b:0-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curbs/",
-   "published_utc": "2026-12-22T10:37:20+00:00",
-   "title_original": "Chip, AI stocks slide as Congress advances bill to tighten China export curbs",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e70ddaae753b4eb3"
   },
   {
    "source_id": "investing_live",
@@ -52018,23 +52034,6 @@
    "live_wire": false,
    "manual": false,
    "id": "078fb0b55d4dfb17"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Unemployment rate remained flat at 2.4% in October Ministry of Internal Affairs and Communications",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84089",
-   "published_utc": "2026-12-01T01:58:34+00:00",
-   "title_original": "完全失業率 10月は2.4％で横ばい 総務省",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd0bee7052fcf59a"
   },
   {
    "source_id": "manual_ia",
