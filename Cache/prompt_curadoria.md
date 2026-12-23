@@ -7,19 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T05:42:55.074235+00:00
+Última coleta: 2026-12-23T05:52:49.965550+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          896
-  🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  714
+  🇯🇵 Japão          1072
+  🇨🇳 China          895
+  🇹🇼 Taiwan         318
+  🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
+  - [japan] BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027
+  - [japan] Prime Minister Takaichi announces FY2027 budget proposal of 151.7 trillion yen, the highest ever (TV Asahi Net
   - [korea] Former Monetary Policy Committee members oppose relocation of the Bank of Korea to regional areas... “Undermin
   - [japan] Next year's budget proposal is the largest ever at 151.7 trillion yen Prime Minister Takaichi ``responds to ne
   - [japan] BOJ October Meeting Minutes 2% price stability is important, positive/cautious opinion on interest rate hike (
+  - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] On December 18th, the Bank of Japan raised interest rates to 1.5% and also mentioned wage increases. Confirm h
   - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
   - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
-  - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
-  - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
-  - [korea] South Korea to Move Central Bank Out of Seoul
-  - [china] The central bank launches 117 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T05:42:55+00:00",
+      "published_utc": "2026-12-23T05:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
