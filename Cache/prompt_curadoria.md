@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T05:22:55.308250+00:00
+Última coleta: 2026-12-23T05:32:52.189758+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
-  🇨🇳 China          898
+  🇨🇳 China          897
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  711
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ October Meeting Minutes 2% price stability is important, positive/cautious opinion on interest rate hike (
+  - [japan] On December 18th, the Bank of Japan raised interest rates to 1.5% and also mentioned wage increases. Confirm h
+  - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
   - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
   - [korea] “The next difference of opinion may be the base interest rate”... Bank of Korea relocation to regional areas a
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Asia rare earth stocks jump as China retaliation fears grow over U.S. chip curbs
   - [japan] Japan unveils record 151.7 trillion yen budget for fiscal 2027
-  - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
   - [japan] Japan's new government debt for next fiscal year will total $244 billion
   - [japan] 2027 budget proposal of 151.7 trillion yen announced by Prime Minister Takaichi, national debt of 39.5 trillio
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
@@ -45,6 +47,7 @@ Total: 3000 manchetes
   - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
   - [korea] South Korean government says central bank to leave Seoul
   - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
+  - [korea] South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank launches 117 billion yuan overnight reverse repurchase operation
   - [korea] The Bank of Korea states, "If the base interest rate is raised by 0.75 percentage points, Seoul apartment pric
   - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
-  - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
-  - [japan] The government tends to be optimistic in its economic forecasts, but can a private think tank make the right p
-  - [korea] The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase hou
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T05:22:55+00:00",
+      "published_utc": "2026-12-23T05:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

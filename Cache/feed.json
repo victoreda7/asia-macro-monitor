@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T05:22:55.308250+00:00",
- "collected_at_utc": "2026-12-23T05:22:55.308250+00:00",
+ "generated_at_utc": "2026-12-23T05:32:52.189758+00:00",
+ "collected_at_utc": "2026-12-23T05:32:52.189758+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1071,
-  "china": 898,
+  "china": 897,
   "taiwan": 320,
-  "korea": 711
+  "korea": 712
  },
- "elapsed_s": 39.4,
+ "elapsed_s": 34.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:30:00+00:00"
+   "newest": "2026-12-23T03:37:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 208,
    "error": "",
-   "newest": "2026-12-23T04:07:40+00:00"
+   "newest": "2026-12-23T05:31:29+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T05:05:21+00:00"
+   "newest": "2026-12-23T05:30:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T03:54:25+00:00"
+   "newest": "2026-12-23T05:04:46+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T05:06:36+00:00"
+   "newest": "2026-12-23T05:25:39+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T14:14:54+09:00"
+   "newest": "2026-12-23T14:28:19+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T05:06:40+00:00"
+   "newest": "2026-12-23T05:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:59:33+00:00"
+   "newest": "2026-12-23T05:24:05+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T05:05:39+00:00"
+   "newest": "2026-12-23T05:26:25+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,62 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 279
+  "ked_global": 280
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "BOJ October Meeting Minutes 2% price stability is important, positive/cautious opinion on interest rate hike (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zNFkxQjJxSUU5SmlPT203NXYtQXBybVlVRnFtWDdPYmtzcU85b0dlTmYzcGpXQUNCakV5dWRtYjNKZkxJNXNvcmtFeE1aV0hxZ2FzRTJHWTFaUExOX0JBNlFTdDVUSGFKN0pGUk1lYzdRa1dCUHNKRG5qelo0UkE?oc=5",
+   "published_utc": "2026-12-23T05:24:05+00:00",
+   "title_original": "日銀 10月会合議事要旨 物価2％安定が重要 利上げについては前向き・慎重な意見（TBS NEWS DIG Powered by JNN）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd654209c7a2cadb"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "On December 18th, the Bank of Japan raised interest rates to 1.5% and also mentioned wage increases. Confirm how much the wage increase for the “Spring Life Struggle” sought by the coalition will increase by monthly salary (LIMO)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CZkxUM1BxMEE0dWU2ei1XN1I1NGk3dDBsLXVVcGhoSUJEN19XclA1VnJyZHkzYjlySzFWQmNZVTJKbjhQU1RDUnBkcVJLdE5VS2xIQW5HdVg2aEVLSzNEWW52ZlRydVN3Z2dnUDFLRVRzU1lDNXFXZFNlVENJa2M?oc=5",
+   "published_utc": "2026-12-23T05:17:00+00:00",
+   "title_original": "12月18日に日銀が1.5％へ利上げし、賃金上昇にも言及。連合が求める「春季生活闘争」の賃上げは月給別にいくら増えるかを確認（LIMO）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb5b20c2a187be00"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223000050:0-japan-s-takaichi-tees-up-record-budget-to-tackle-living-costs-boost-growth/",
+   "published_utc": "2026-12-23T05:16:00+00:00",
+   "title_original": "Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c39be4683247ddbe"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -416,8 +469,8 @@
    "id": "4a9b299ac88718cc"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Japan unveils record 151.7 trillion yen budget for fiscal 2027",
    "url": "https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
    "published_utc": "2026-12-23T05:04:46+00:00",
@@ -429,26 +482,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "6001bbf18ceabbc8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222007083:0-japan-s-takaichi-tees-up-record-budget-to-tackle-living-costs-boost-growth/",
-   "published_utc": "2026-12-23T05:01:00+00:00",
-   "title_original": "Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5a3d08ddf900a827"
+   "id": "08546a13725b0287"
   },
   {
    "source_id": "tradingview_live",
@@ -471,7 +507,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "2027 budget proposal of 151.7 trillion yen announced by Prime Minister Takaichi, national debt of 39.5 trillion yen (Sankei Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkdzYjZOQ1lzUm5Ha0xId0lyc3NiUXJtODNqQm9FRXNJRlJCcHlMdHB4OXV3MWFINkFpckFyU0gxOGZTMlMzdW5NZVdLTjdnNDJFdWk4dlppSzN4T1otdjFZbHY3VFdoa2ZQY21lUmZsQ05BU2FoWElGcWNtaUpQZmU0OFVTUi1YWXRsWWpR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nb29nbWJ6aVN0dVlHNEo3YmhBaHlya0ltc1Fwc25ZeTlKamk5Yi12cW54R0xpOGpmeExHRExMMWFoeTF1WHlKbUEtcGxNam5USmNTTVFBZFpmemxOOHIwZnRoQ040SDhlQVExT0RTZk5NWXRycWJnVHlrTW5QWTA?oc=5",
    "published_utc": "2026-12-23T04:59:33+00:00",
    "title_original": "令和9年度予算案151兆7000億円 高市首相が表明 国債39兆5000億円（産経新聞）",
    "region": "japan",
@@ -483,7 +519,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2da63e51cd9583d4"
+   "id": "5274e855be09b521"
   },
   {
    "source_id": "tradingview_live",
@@ -843,6 +879,23 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
+   "title_en": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnc1a19KWWRNYWU1bUxndmV0a2stb3BzRU1XQ3MwNE5NdF90MDJ5OGs5OVpZdFhyTGRHSEFGbS03UU9NNThNNXZOOW9NTnE1NXhMNTY1ejFOaFJYcE5Ka2hIWG9CLTREaGxwTUtpTmd0TnhZM3d2LXd2X1RraFVXVjd2Q2hCVVE1UUMyOUctbENDMVBWb01JbjlKQXNHVS15ek5jek5ITkJ0ZHFKQWFvOVo3Qlc1QQ?oc=5",
+   "published_utc": "2026-12-23T03:37:00+00:00",
+   "title_original": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f7f9f1d424b6d4f"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
    "published_utc": "2026-12-23T03:30:00+00:00",
@@ -966,7 +1019,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "청년일보",
    "title_en": "The Bank of Korea states, \"If the base interest rate is raised by 0.75 percentage points, Seoul apartment prices will fall by 11.3% two years later.\"",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkSVpiZnlXNlJ4cUYwQk5WSm12c2JvUUlNSGoyMW4yU2ljb2RxcWNOaEhfemxkWWdHakdfUlNHTFZDQ3dMbUdBUUpWNUFqLXFXcHl4dTFYMVBqaUtpZW1XWXBSbkFZdG1NV0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MDR3QU5FZ2d2SFlIQ3Y2OTJzNTZvWTlCSFVhM1JmcUd6MWx6V3ZuZ2hORDM5LUdkTkNYWGRYbnVXVHRNQjhzcHBSRmRfUS1YemZEUmdPWjNNTXVQNHJFM0lrZE1MTG8?oc=5",
    "published_utc": "2026-12-23T03:02:41+00:00",
    "title_original": "한은 \"기준금리 0.75%p 인상 시 2년 뒤 서울 아파트값 11.3% 하락\"",
    "region": "korea",
@@ -977,7 +1030,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3656d14c14976683"
+   "id": "c25fcea32807145d"
   },
   {
    "source_id": "tradingview_live",
@@ -21822,7 +21875,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Basic situation of the national real estate market from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvTkpkVGxmUmkwd3l4YzZPWWgtbHdFY29lam9iMjN5RWk5U3Bfam1rUjJTbF9FYXYzQmdZbjVUaGFkbWtvdFpsSjNXUHBPUGFvOGlobXZ2NzFWR2EzN1l2cVFJaFhyblJWLVVpYVFDOENqQ2M?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcXNjaVVNVFFOTTFsN2ZwZlBKcTM0QUl4ZmxVX0gybk1LMjBCelRYLVFEM3VDemZkY1UtaG9odGRwZnBVVHpFWkZFQUpYeUtDY1BSNEluay1HdHhpVENQYUhjd1NNNk1IX1JqYnZ1ZGR2ZlNN?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份全国房地产市场基本情况",
    "region": "china",
@@ -21833,7 +21886,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4cf3604db27a4f24"
+   "id": "c38bca03f0f5463d"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51997,58 +52050,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1a427fe2bae6258c"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "The United States blocks the back door of China's overseas computing power and affirms Singapore's cooperation with the new chip export regulations | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeHd2cFF1d20wQVphdVN1VVRJOHFZb0JYNEVvbWQ2Q2FBOEtmM2JyUlBydjE3c3oxTFo2SXM5ZmJfMGZkWmVLQjM3cGM2dFdkZkhFSS1JN2F2eEl4MkxF?oc=5",
-   "published_utc": "2026-12-01T11:43:00+00:00",
-   "title_original": "美國封堵中國海外算力後門肯定新加坡配合晶片出口新規| 國際",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cfc818f625ecf1e8"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan weighs 3% of GDP for defense and security | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
-   "published_utc": "2026-12-01T11:34:00+00:00",
-   "title_original": "Japan weighs 3% of GDP for defense and security | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "93a5b922003f8e6a"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan weighs 3% of GDP for defense and security",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mWXpPZWlEd3BmeGNmRTRKYWxSdU9EMWRVVWNuS0dIUWNCMmUxMTBMTlJPY01qakd6MlhLaVdFV3RMVEQzWGh3dGpWUFp4Z2E1Vk5kUW1EamhiNEhHLUJQaG9Haw?oc=5",
-   "published_utc": "2026-12-01T11:34:00+00:00",
-   "title_original": "Japan weighs 3% of GDP for defense and security",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "96461902a69c6005"
   },
   {
    "source_id": "manual_ia",
