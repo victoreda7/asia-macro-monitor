@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T02:23:03.996365+00:00
+Última coleta: 2026-12-23T02:32:52.758948+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          904
-  🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  705
+  🇯🇵 Japão          1068
+  🇨🇳 China          903
+  🇹🇼 Taiwan         321
+  🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
+  - [korea] Sejong, embraced by the Bank of Korea, leaps forward as an ‘economic and administrative capital’
+  - [korea] Bank of Korea warns of potential risks in stabilizing the financial system... Beware of household loans and re
   - [japan] Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk
+  - [japan] BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show
+  - [korea] BOK: “A 0.75-Percentage-Point Rate Hike Would Lower Seoul Apartment Prices by 11.3% After Two Years”
   - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
@@ -49,14 +54,9 @@ Total: 3000 manchetes
   - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
   - [taiwan] US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe
   - [taiwan] Intel reportedly taps TSMC for more Nova Lake chips
-  - [japan] BOJ board agreed to keep hiking rates, October minutes show
-  - [japan] BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show
   - [korea] “Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Ko
   - [japan] Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk
   - [korea] Key facts: SK hynix ends buyback early; Q3 profit 83.3 trillion won; Act may curb rivals
-  - [china] The Accidental Detective Who Discovered Banned Nvidia Chips Inside China — WSJ
-  - [japan] Minutes of the Monetary Policy Meeting on October 29 and 30, 2026
-  - [japan] Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T02:23:04+00:00",
+      "published_utc": "2026-12-23T02:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

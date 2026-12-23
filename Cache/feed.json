@@ -1,40 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T02:23:03.996365+00:00",
- "collected_at_utc": "2026-12-23T02:23:03.996365+00:00",
+ "generated_at_utc": "2026-12-23T02:32:52.758948+00:00",
+ "collected_at_utc": "2026-12-23T02:32:52.758948+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 904,
-  "taiwan": 322,
-  "korea": 705
+  "japan": 1068,
+  "china": 903,
+  "taiwan": 321,
+  "korea": 708
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 35.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T02:18:20+00:00"
+   "newest": "2026-12-23T02:24:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T01:55:08+00:00"
+   "newest": "2026-12-23T02:18:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T17:01:54+00:00"
+   "newest": "2026-12-23T02:30:24+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -155,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T02:13:20+00:00"
+   "newest": "2026-12-23T02:32:00+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T12:07:39+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -188,6 +172,22 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-22T06:20:06+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-23T10:51:30+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-23T07:01:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:15:57+00:00"
+   "newest": "2026-12-23T02:11:51+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,15 +339,65 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:02:20+00:00"
+   "newest": "2026-12-23T02:23:39+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 261,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 262
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
+   "url": "https://www.koreaherald.com/article/10978383",
+   "published_utc": "2026-12-23T02:32:00+00:00",
+   "title_original": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8c729fe9baae3749"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "충청뉴스",
+   "title_en": "Sejong, embraced by the Bank of Korea, leaps forward as an ‘economic and administrative capital’",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XMlgwMzY4dUFDbldwUUN6WGZOaS1YQVZ5aFVGejBta2ZfT2tGTndjbDhaQVZROWZyVlZWenpJV1BMZjg4S0FOLVZvYmdFX01aQm5CZVlyNDFqSFZKWmo1Z3otUkVjb3M0a0I3WA?oc=5",
+   "published_utc": "2026-12-23T02:23:39+00:00",
+   "title_original": "‘한국은행’ 품은 세종, ‘경제·행정 수도’로 도약한다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "708d5a3324aabc91"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "BBS불교방송",
+   "title_en": "Bank of Korea warns of potential risks in stabilizing the financial system... Beware of household loans and real estate PF",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41VTdYUUFCY2pMc2dINl9oY3BDNlRaY0d1Rnd4a3N5cTRLRDRzVkRJZEh1Zy0wT280WWEzNXBhRHlZVFNMMFZDdVhxdTA0c0tRX2ZDZFlpVTBocXR5WjVaeUVzMXFNcEYwUkNj?oc=5",
+   "published_utc": "2026-12-23T02:15:09+00:00",
+   "title_original": "한국은행, 금융시스템 안정 속 잠재 위험 경고…가계대출·부동산PF 주의",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7756eedcb6c8d96b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -364,6 +414,40 @@
    "live_wire": true,
    "manual": false,
    "id": "a68bb38a312959e7"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show",
+   "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+   "published_utc": "2026-12-23T02:12:36+00:00",
+   "title_original": "BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7b410d936923d745"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "BOK: “A 0.75-Percentage-Point Rate Hike Would Lower Seoul Apartment Prices by 11.3% After Two Years”",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CNUJ0VzFZQ1NleDBqQ1hmVzNIcU5UYmZfak9BT1FxdTgwamhPRktrdVJERlFkaDRPT3hkNFN0aTFERmttVlJnWU9VMlZWSC0wNXc?oc=5",
+   "published_utc": "2026-12-23T02:11:51+00:00",
+   "title_original": "BOK: “A 0.75-Percentage-Point Rate Hike Would Lower Seoul Apartment Prices by 11.3% After Two Years”",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6b8cb99d99d66b0d"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -904,41 +988,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c5b97c43e6cc92c4"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
-   "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
-   "published_utc": "2026-12-23T00:18:21+00:00",
-   "title_original": "BOJ board agreed to keep hiking rates, October minutes show",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5bf32db3bacdc541"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y003:0-boj-agreed-to-keep-raising-rates-some-want-hike-to-neutral-soon-october-minutes-show/",
-   "published_utc": "2026-12-23T00:17:05+00:00",
-   "title_original": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "08c1d2f5fd0d5bc1"
   },
   {
    "source_id": "gn_kr_mk",
@@ -51991,57 +52040,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b4e54e364e8b6806"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China May Struggle to Sustain Fuel-Export Surge Through Year-End",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYWFHY3hDWVphNzk4aU9OR01JT0ZjYzlpMTRnTVNuWjAwTmRMZWlXMGx5Z1BZWHFPb01iUUFHNTFNcUFlMWFSYm92WWI5RUlucTI1b09scWJUYTg2WXZvOUtXQkFkcnVsNEtldnIySGE0UV8ta3Q3MjhiMWMzdk90V3lBV2lQSnNleXdrSnVrU2VQeFB4c3NKbnZJaHNWOS11c252VmQ4S1BTeVlwMldEaVBjS1ByZw?oc=5",
-   "published_utc": "2026-12-01T07:22:00+00:00",
-   "title_original": "China May Struggle to Sustain Fuel-Export Surge Through Year-End",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "725f33819746c6a4"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan server makers see limited impact from US AI chip curbs",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcHg0Wjl4bW9lbFR3Z1pDVVNnLVM1OE02b3VfcUdyODBGTlN2RVFvUWl1Zzg4SS0xT1RZSHRtTG02QUZxT2ZoQWZKdUhGb3dQeXRvZHZWZjF4V0tDWmFHUkJQODJWVzdUV3pOQnJXVzV1ekY4VURUWkJ0TkdVcHN1bVZFQ1BsN0xZbzY0cW5ZOEVUWnhWU2c?oc=5",
-   "published_utc": "2026-12-01T07:05:25+00:00",
-   "title_original": "Taiwan server makers see limited impact from US AI chip curbs",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f50cd33ff498dc4d"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korea Hits $1 Trillion Export Milestone, Eyes Biotech Growth",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UVWNrT0ZVVXJiZkFXcTJTSnAydVQ4WWQtM2VVR3N0ZnRiLVJfUTJvMkFRUzZpNU03eVVxbTJ3cHJCWWtYQ25tQS1COA?oc=5",
-   "published_utc": "2026-12-01T07:03:42+00:00",
-   "title_original": "South Korea Hits $1 Trillion Export Milestone, Eyes Biotech Growth",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9f9b45a9d0ef4fba"
   },
   {
    "source_id": "manual_ia",
