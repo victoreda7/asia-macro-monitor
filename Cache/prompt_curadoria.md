@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T08:42:51.700365+00:00
+Última coleta: 2026-12-23T08:52:53.484966+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1081
-  🇨🇳 China          891
+  🇯🇵 Japão          1080
+  🇨🇳 China          892
   🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War— WSJ
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
   - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
   - [china] China weighs broader rare earth export curbs in showdown over US chip bill, sources say
+  - [korea] “When interest rates rise by 0.75%, Seoul housing prices drop by 11%.”
   - [japan] FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue
   - [japan] Japan sees 1.4% economic growth in FY 2027 on tax cut boost
   - [korea] 70 former members of the Monetary Policy Committee also oppose the relocation of the Bank of Korea to Sejong… 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi announces FY2027 budget proposal of 151.7 trillion yen, the highest ever (TV Asahi Net
   - [korea] The Bank of Korea said, “Increasing the interest rate by 0.75% will have the effect of reducing apartment pric
   - [korea] Former Monetary Policy Committee members oppose relocation of the Bank of Korea to regional areas... “Undermin
-  - [korea] The Bank of Korea said, “Increasing the base interest rate by 0.75% has the effect of reducing Seoul house pri
-  - [japan] Next year's budget proposal is the largest ever at 151.7 trillion yen Prime Minister Takaichi ``responds to ne
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T08:42:52+00:00",
+      "published_utc": "2026-12-23T08:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
