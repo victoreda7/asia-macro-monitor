@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T18:32:52.999730+00:00
+Última coleta: 2026-12-23T18:42:54.765941+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          916
+  🇯🇵 Japão          1066
+  🇨🇳 China          917
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [china] US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions
+  - [china] US rare earth miners rally after Reuters report on China export curbs
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
   - [china] Chip equipment stocks face biggest risk from tighter China export curbs
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Qnity Electronics: $38M Strategic Investment to Expand Co's Advanced Semiconductor Manufacturing and R&D Capab
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet Accelerating AI Demand For Advanced Chips And Advanced
   - [korea] BOK union marches toward presidential office after head-shaving protest
-  - [taiwan] AI drives 33rd consecutive month of industrial production growth
-  - [china] China imposes hefty fines on Japanese firms for illegal critical mineral exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T18:32:53+00:00",
+      "published_utc": "2026-12-23T18:42:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

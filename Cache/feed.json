@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T18:32:52.999730+00:00",
- "collected_at_utc": "2026-12-23T18:32:52.999730+00:00",
+ "generated_at_utc": "2026-12-23T18:42:54.765941+00:00",
+ "collected_at_utc": "2026-12-23T18:42:54.765941+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 916,
+  "japan": 1066,
+  "china": 917,
   "taiwan": 321,
   "korea": 696
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:09:55+00:00"
+   "newest": "2026-12-22T06:20:06+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T17:04:39+00:00"
+   "newest": "2026-12-23T17:08:31+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T18:32:29+00:00"
+   "newest": "2026-12-23T18:40:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 360
+  "ked_global": 361
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0LO:0/",
+   "published_utc": "2026-12-23T18:38:48+00:00",
+   "title_original": "Mineradoras norte-americanas de terras raras disparam após reportagem da Reuters sobre restrições da China às exportações",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "2fc0dee27e8da3e2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US rare earth miners rally after Reuters report on China export curbs",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y10E:0-us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
+   "published_utc": "2026-12-23T18:38:30+00:00",
+   "title_original": "US rare earth miners rally after Reuters report on China export curbs",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4979a0dc31f81d29"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -1362,41 +1396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "629d73d7d9d11d75"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0LF:0-hua-hong-grace-semiconductor-to-inject-7-5-billion-yuan-into-units/",
-   "published_utc": "2026-12-23T09:56:01+00:00",
-   "title_original": "Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units",
-   "region": "china",
-   "topics": [
-    "fx",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "de33d55fe55a48d5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223001326:0-yomiuri-japan-raises-2030-overseas-infrastructure-order-target-to-50-trillion-yen/",
-   "published_utc": "2026-12-23T09:48:00+00:00",
-   "title_original": "Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9c907716ecb79228"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3018,7 +3017,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3030,7 +3029,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
