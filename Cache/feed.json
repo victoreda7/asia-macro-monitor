@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T04:03:11.984755+00:00",
- "collected_at_utc": "2026-12-23T04:03:11.984755+00:00",
+ "generated_at_utc": "2026-12-23T04:12:54.603363+00:00",
+ "collected_at_utc": "2026-12-23T04:12:54.603363+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1066,
+  "japan": 1067,
   "china": 902,
   "taiwan": 320,
-  "korea": 712
+  "korea": 711
  },
- "elapsed_s": 54.7,
+ "elapsed_s": 35.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T03:59:20+00:00"
+   "newest": "2026-12-23T04:00:17+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T02:31:10+00:00"
+   "newest": "2026-12-23T03:54:25+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T12:17:55+09:00"
+   "newest": "2026-12-23T13:01:36+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:07:16+00:00"
+   "newest": "2026-12-23T02:15:21+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:48:21+00:00"
+   "newest": "2026-12-23T03:08:08+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T04:01:40+00:00"
+   "newest": "2026-12-23T04:11:08+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,29 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 271
+  "ked_global": 272
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Summary of the October BOJ meeting Opinion on the importance of 2% price stability",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96184",
+   "published_utc": "2026-12-23T04:01:36+00:00",
+   "title_original": "10月日銀会合の議事要旨 “物価2％安定の観点重要”の意見",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fd10f48e7bf2a35d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -796,10 +816,10 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "한국경제",
+   "source_name": "연합뉴스",
    "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices in Seoul by 11.3%.”",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VC1JeTVqNEZfeG8xUnVfdUsyS1RIQnN5bnV5SF9XM1pna0UzcG53Tk51ajFuWGtuMkdreERfRHhNclZydHdxNGhhRDNNZnBVTFJ2TlZ1NXJtZw?oc=5",
-   "published_utc": "2026-12-23T02:02:20+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
+   "published_utc": "2026-12-23T02:00:05+00:00",
    "title_original": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
    "region": "korea",
    "topics": [
@@ -809,7 +829,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "27f30854c1fa8ac9"
+   "id": "fe272c95d5b343a0"
   },
   {
    "source_id": "gn_kr_bok",
@@ -827,6 +847,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d6a331c46356f53a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "글로벌이코노믹",
+   "title_en": "[December Financial Report] Bank of Korea, when interest rate is raised by 0.75%P, Seoul apartment prices drop by 10.2%",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOEZDUlVmMTNsVmNpUGhURVE1WkI2QWVKTGJCZmhiam9pZmxJZEVoQVROWDNpX0RybEYyZ2VVMUxvd2dway1uUEVWZzk3elZJc0tJVkF6TmtiYmxwX1VwQ19NTGh6clozNkt6OFVLTHVvTmNsVFl4NERrM0VJamx1SmpaY0U?oc=5",
+   "published_utc": "2026-12-23T02:00:00+00:00",
+   "title_original": "[12월 금안보고서] 한은, 금리 0.75%P 인상 시 서울 아파트값 10.2%↓",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef93ade833f9c582"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52002,41 +52039,6 @@
    "live_wire": true,
    "manual": false,
    "id": "c814d9e3ffc2137f"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korean won weakens slightly against US dollar",
-   "url": "https://www.koreaherald.com/article/10955751",
-   "published_utc": "2026-12-01T08:31:22+00:00",
-   "title_original": "S. Korean won weakens slightly against US dollar",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0463cfa284d622ea"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "매일경제",
-   "title_en": "[Exclusive] If the interest rate is raised by 0.25%P, the house price increase rate decreases by 0.27%P",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTVpfRkVhTnRUWjNvX24xaXhSVEZkenEtSHNTRHk3VkdMMlU3N25yQUlreC01d2V4N3hGUWFMRTlzOE51Ri1GR09OalAtYXRJNFFoUw?oc=5",
-   "published_utc": "2026-12-01T08:29:26+00:00",
-   "title_original": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7997f0eda33e9df6"
   },
   {
    "source_id": "manual_ia",

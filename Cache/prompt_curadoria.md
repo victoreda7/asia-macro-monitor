@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T04:03:11.984755+00:00
+Última coleta: 2026-12-23T04:12:54.603363+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
+  🇯🇵 Japão          1067
   🇨🇳 China          902
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [japan] Summary of the October BOJ meeting Opinion on the importance of 2% price stability
   - [china] The Year Record Exports Couldn't Fix China's Broader Economic Troubles — WSJ
   - [japan] Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report
   - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
@@ -45,6 +46,7 @@ Total: 3000 manchetes
   - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
   - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
+  - [korea] [December Financial Report] Bank of Korea, when interest rate is raised by 0.75%P, Seoul apartment prices drop
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
   - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.
   - [korea] BOK union chief declares 'all-out war' on government over central bank relocation
   - [korea] South Korea to move central bank outside Seoul in relocation drive
-  - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
-  - [korea] South Korea to move central bank out of Seoul in regional push, sparking protest
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T04:03:12+00:00",
+      "published_utc": "2026-12-23T04:12:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
