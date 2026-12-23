@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T21:11:42.532009+00:00
+Última coleta: 2026-12-23T21:12:49.240598+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US and China agree 6-month extension to trade truce
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
   - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
   - [china] China fines two Japanese firms over gallium exports
   - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
-  - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T21:11:42+00:00",
+      "published_utc": "2026-12-23T21:12:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

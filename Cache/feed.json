@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T21:11:42.532009+00:00",
- "collected_at_utc": "2026-12-23T21:11:42.532009+00:00",
+ "generated_at_utc": "2026-12-23T21:12:49.240598+00:00",
+ "collected_at_utc": "2026-12-23T21:12:49.240598+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 322,
   "korea": 697
  },
- "elapsed_s": 64.1,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 207,
+   "count": 209,
    "error": "",
-   "newest": "2026-12-23T19:28:30+00:00"
+   "newest": "2026-12-23T21:04:43+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-23T21:04:27+00:00"
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T12:14:50+00:00"
+   "newest": "2026-12-23T13:02:20+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T21:10:34+00:00"
+   "newest": "2026-12-23T21:12:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 376
+  "ked_global": 377
  },
  "items": [
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "US and China agree 6-month extension to trade truce",
+   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+   "published_utc": "2026-12-23T21:04:43+00:00",
+   "title_original": "US and China agree 6-month extension to trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3d1cc22fc5b68218"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -3068,7 +3085,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3080,7 +3097,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52051,23 +52068,6 @@
    "live_wire": false,
    "manual": false,
    "id": "40c167db08ebceae"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5",
-   "published_utc": "2026-12-02T04:06:00+00:00",
-   "title_original": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "49793f4230adad63"
   },
   {
    "source_id": "manual_ia",
