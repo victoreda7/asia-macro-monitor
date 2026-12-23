@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T17:43:05.689248+00:00",
- "collected_at_utc": "2026-12-23T17:43:05.689248+00:00",
+ "generated_at_utc": "2026-12-23T17:53:10.098824+00:00",
+ "collected_at_utc": "2026-12-23T17:53:10.098824+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 321,
   "korea": 697
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T17:36:20+00:00"
+   "newest": "2026-12-23T17:47:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T16:30:24+00:00"
+   "newest": "2026-12-23T17:36:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:04:06+00:00"
+   "newest": "2026-12-23T15:09:35+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T13:30:07+00:00"
+   "newest": "2026-12-23T14:00:06+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T17:42:31+00:00"
+   "newest": "2026-12-23T17:52:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:50:00+00:00"
+   "newest": "2026-12-23T17:31:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 355
+  "ked_global": 356
  },
  "items": [
   {
@@ -571,6 +571,24 @@
    "live_wire": false,
    "manual": false,
    "id": "d8aaf54dc6218e03"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
+   "published_utc": "2026-12-23T14:00:06+00:00",
+   "title_original": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0ab1f65c6fecdab7"
   },
   {
    "source_id": "nhk_economy",
@@ -1558,8 +1576,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1573,7 +1591,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52052,24 +52070,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5311f5293287e16e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launches 706 billion yuan of overnight reverse repurchase operations_Domestic Economy",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yZVcyUzctZ1RYbEl0OGdxeXk5bU1TMnRnQmFZcEstOVNoeVF1LTV4NzB2Zk1mNjB2Zk9HRl8zQTZHaVRyQXRiUGsyYnRJODdMQ045aS1PbTJsMGZHUVVXYUlUSkc?oc=5",
-   "published_utc": "2026-12-02T03:14:04+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作_国内经济",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "21bebfc5cda1f314"
   },
   {
    "source_id": "manual_ia",

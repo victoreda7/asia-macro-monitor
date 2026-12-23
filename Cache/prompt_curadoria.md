@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T17:43:05.689248+00:00
+Última coleta: 2026-12-23T17:53:10.098824+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -30,6 +30,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan to stick with quarterly rate rises for now
   - [china] Examining China's financial market conditions and forecasting the direction of monetary policy operation in 20
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
+  - [china] ‘New Cold War’ in AI? How US chip bill could endanger trade truce with China
   - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
   - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
   - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
   - [china] AM Markets: China weighs chip curbs, Trump reviews bill, and more
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
-  - [china] Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T17:43:05+00:00",
+      "published_utc": "2026-12-23T17:53:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
