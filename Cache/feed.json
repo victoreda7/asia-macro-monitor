@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T05:52:49.965550+00:00",
- "collected_at_utc": "2026-12-23T05:52:49.965550+00:00",
+ "generated_at_utc": "2026-12-23T06:02:53.460540+00:00",
+ "collected_at_utc": "2026-12-23T06:02:53.460540+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
-  "china": 895,
-  "taiwan": 318,
-  "korea": 715
+  "japan": 1074,
+  "china": 893,
+  "taiwan": 317,
+  "korea": 716
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 208,
+   "count": 209,
    "error": "",
    "newest": "2026-12-23T05:31:29+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T05:38:48+00:00"
+   "newest": "2026-12-23T05:58:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T05:51:02+00:00"
+   "newest": "2026-12-23T05:48:36+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T14:49:37+09:00"
+   "newest": "2026-12-23T14:59:01+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T05:50:43+00:00"
+   "newest": "2026-12-23T06:02:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:40:23+00:00"
+   "newest": "2026-12-23T05:54:34+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 282
+  "ked_global": 283
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96LU5mNFB2V2c0RGJFdmE3X3VldDJOQmM5dTJQSXVpNFFuVm45YWdReVNlcjBnaWRiLWVDTXBBdnR0ZWFWOGhkeWN4SUQ3UzBzdlpoZlp4blRJV3pHQ2pUU3Rsa05mNjJiSi10b0NVbFRxUU5iUkcyN2dsYlVfVlk?oc=5",
+   "published_utc": "2026-12-23T05:54:34+00:00",
+   "title_original": "2027年度予算案 151兆7000億円に 高市総理が表明 （テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3c099fee20a39fcc"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -380,6 +398,23 @@
    "live_wire": true,
    "manual": false,
    "id": "1b54f9dd37ac3ca1"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Macroscope: Bank of Japan interest rate hike, management choices facing small and medium-sized enterprises, increasing interest burden (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZQmtuYmh6anpDOEtWRHIxakdYdFdKbVY2aUhRd3N5VTBiM3MyRzh6NTAybExlM2VpQmw2azIzOE40Rzl3d1k1Mm9yaUQxd19OeFZSMm83MmtOd0hRMVc0R2p0cHRJSlhXbXhHcW12RVVBTmpzR1M5Z0tGbEs0Ukk?oc=5",
+   "published_utc": "2026-12-23T05:43:31+00:00",
+   "title_original": "マクロスコープ：日銀利上げ、中小企業に迫る経営の選択 重み増す金利負担（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "328cde59a0088725"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4132,6 +4167,23 @@
    "live_wire": false,
    "manual": false,
    "id": "00faf2e97803b3b0"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKZ1k1YmhOTmxPSDBtQ2lDV1Vtb0x5WGxBbnhvSUVyazd4MVJFVkxQa0F2amxnTTlURlJxVFJlRENBY0NlQkxsWG1KWWp5YXFtVElwMDNZaWZCOVJEZlYtRnRvd25uclI1T1k0NUdmTl9QZVhiTG1naDJaT0dCdnZrTU5uMmhLejlpR0M5dG9CVTVPcEFwWkZLMnUzMTF0SWRMdjRlRnJsVzRsMWhudjZxdjZXVkxUS1RnT1hacU43QQ?oc=5",
+   "published_utc": "2026-12-22T04:16:21+00:00",
+   "title_original": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
+   "region": "korea",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7cdadd38d9bd691e"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52001,58 +52053,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9626dea0512286f3"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "US firms’ Chinese AI, Nvidia return, new tariffs: 7 US-China relations reads",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWFsWWpoVy1tanRCeVJhN243ZW01MUtzQ3NiVHIxOXlPWnptaGVvbzRzWXFfdXhGeWNZeTV3bmJtUzdMcXpvLW14MzlYbmh1V29Sc2NoQ3BETEtPaS0xREFmTXliMDJqMzZpUmZ2XzBkZlNkOWdQWkZSSHZicllEWkNYLTdwRmFvUWdJRjN5STlaODBMbjU4US1BTXVZeTlwaWoyUTR3NXp2OXZqOFVQVDBkUHBKMzZaaVRHSmdjc2twV1FWc1E2ZEJpWE9rLTkyQndfbDBSMnPSAdgBQVVfeXFMTkpGbE9UUHZ0bFJUSThaRTZUdzdXRjI4VlV1ZDUyVHE4bzQ1VDRoVzZYSTZQRTh4dDhxdURCWFJOV1JiZkRmUFRNS2J1VWFKRXd1Nm9zUEdFTFJfTEdZV0ZvdDVsMlU2cFlpLXVwU2xxUTF2ZnRkeVJoSVpzaUQtWDJ5MU9aSkJaRzJkb2ktSUZtZDdRYmI0OVY5eDlJdWJqcmVnX1NYWFBkeWtJSjg2OTBoa011SEVQMXhyZU5DM01Ubm95dU5VYkNwRW9EMmh4MTdyT0FmN2hI?oc=5",
-   "published_utc": "2026-12-01T14:00:14+00:00",
-   "title_original": "US firms’ Chinese AI, Nvidia return, new tariffs: 7 US-China relations reads",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "32abf175f43a227f"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Eurozone inflation fell to 3.7% in November, still above central bank target | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pS2xLd0dZWFRHYjQ4ZjZKazBPbmY4RmZvMV8yb0NZNDh4Y0NEQjBUaVQtcWVDaUlQWDFZLTctaUVFTFJSbGZ6SmFJazFIRUJYdFBGTTFMZ2lUY3hEZFVj?oc=5",
-   "published_utc": "2026-12-01T13:24:00+00:00",
-   "title_original": "歐元區11月通膨降至3.7% 仍高於央行目標| 國際",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e08e62059f4ea42e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Australian Dollar Rises After China PMI Data",
-   "url": "https://www.tradingview.com/news/dpa_afx:6cdf7b40024cb:0-australian-dollar-rises-after-china-pmi-data/",
-   "published_utc": "2026-12-01T13:08:05+00:00",
-   "title_original": "Australian Dollar Rises After China PMI Data",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a532e72653babca4"
   },
   {
    "source_id": "manual_ia",

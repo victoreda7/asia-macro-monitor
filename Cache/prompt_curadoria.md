@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T05:52:49.965550+00:00
+Última coleta: 2026-12-23T06:02:53.460540+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
-  🇨🇳 China          895
-  🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  715
+  🇯🇵 Japão          1074
+  🇨🇳 China          893
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
   - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
   - [japan] BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027
+  - [japan] Macroscope: Bank of Japan interest rate hike, management choices facing small and medium-sized enterprises, in
   - [japan] Prime Minister Takaichi announces FY2027 budget proposal of 151.7 trillion yen, the highest ever (TV Asahi Net
   - [korea] Former Monetary Policy Committee members oppose relocation of the Bank of Korea to regional areas... “Undermin
   - [japan] Next year's budget proposal is the largest ever at 151.7 trillion yen Prime Minister Takaichi ``responds to ne
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
   - [korea] South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
-  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
-  - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T05:52:50+00:00",
+      "published_utc": "2026-12-23T06:02:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
