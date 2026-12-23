@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T09:22:50.503395+00:00
+Última coleta: 2026-12-23T09:33:05.262592+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1081
-  🇨🇳 China          893
+  🇨🇳 China          894
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
   - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Unveils Record ¥151.7 Trillion Budget for Next Year
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
   - [korea] About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfe
-  - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T09:22:50+00:00",
+      "published_utc": "2026-12-23T09:33:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

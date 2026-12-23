@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T09:22:50.503395+00:00",
- "collected_at_utc": "2026-12-23T09:22:50.503395+00:00",
+ "generated_at_utc": "2026-12-23T09:33:05.262592+00:00",
+ "collected_at_utc": "2026-12-23T09:33:05.262592+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1081,
-  "china": 893,
+  "china": 894,
   "taiwan": 314,
-  "korea": 712
+  "korea": 711
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:24:43+00:00"
+   "newest": "2026-12-23T00:20:46+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T09:20:05+00:00"
+   "newest": "2026-12-23T09:30:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T08:59:08+00:00"
+   "newest": "2026-12-23T09:24:17+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T18:11:05+09:00"
+   "newest": "2026-12-23T18:29:11+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:36:54+00:00"
+   "newest": "2026-12-23T09:22:33+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T09:21:01+00:00"
+   "newest": "2026-12-23T09:32:19+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 304
+  "ked_global": 305
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96409",
+   "published_utc": "2026-12-23T09:29:11+00:00",
+   "title_original": "中国 ガリウムの無許可輸出で日系2社に罰金125億円",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "617c7c032e8f1035"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -52053,23 +52071,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6afed31cf727034a"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RDFjVlBoMW9CblBJd0hVOHhZTlo5a2p6Qm9MM1I4c01HWGNLcDE3QjhzUVBCV1QwbzkyVTFTNWxicWMzVWZrN3UxdkgwSUY2ZnZuUmxWTHE0dw?oc=5",
-   "published_utc": "2026-12-01T23:46:50+00:00",
-   "title_original": "(2nd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ffe84c4f19251178"
   },
   {
    "source_id": "manual_ia",
