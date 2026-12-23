@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T15:02:52.325427+00:00
+Última coleta: 2026-12-23T15:12:51.518526+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          910
+  🇯🇵 Japão          1068
+  🇨🇳 China          911
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  700
 
 ## O que já está no feed (não repita)
 
+  - [china] Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill
   - [china] JHT Design To Issue 850 Million Yuan Convertible Bond
   - [japan] Bank of Japan to stick with quarterly rate rises for now
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company
   - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
   - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
-  - [china] Trump warns China chip export bill could spark trade war - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T15:02:52+00:00",
+      "published_utc": "2026-12-23T15:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
