@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T17:12:51.280986+00:00",
- "collected_at_utc": "2026-12-23T17:12:51.280986+00:00",
+ "generated_at_utc": "2026-12-23T17:22:55.087733+00:00",
+ "collected_at_utc": "2026-12-23T17:22:55.087733+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 321,
   "korea": 697
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,7 +73,7 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 60,
+   "count": 42,
    "error": "",
    "newest": "2026-12-23T20:22:07+08:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T17:09:34+00:00"
+   "newest": "2026-12-23T17:16:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T16:32:38+00:00"
+   "newest": "2026-12-23T17:15:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:16:09+00:00"
+   "newest": "2026-12-22T06:20:06+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T13:49:38+00:00"
+   "newest": "2026-12-23T14:04:06+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T17:02:41+00:00"
+   "newest": "2026-12-23T17:21:38+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 352
+  "ked_global": 353
  },
  "items": [
   {
@@ -362,6 +362,41 @@
    "live_wire": false,
    "manual": false,
    "id": "bf2f1346a9ca96f8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Trump Wants Only Nvidia's Top Chips Kept From China",
+   "url": "https://www.tradingview.com/news/gurufocus:55c1c892b094b:0-trump-wants-only-nvidia-s-top-chips-kept-from-china/",
+   "published_utc": "2026-12-23T17:02:22+00:00",
+   "title_original": "Trump Wants Only Nvidia's Top Chips Kept From China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "34b4adf913849058"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Rare Earth Stocks Jump as China Threatens New Export Controls in AI Chip Battle",
+   "url": "https://www.tradingview.com/news/gurufocus:e71e46221094b:0-rare-earth-stocks-jump-as-china-threatens-new-export-controls-in-ai-chip-battle/",
+   "published_utc": "2026-12-23T16:48:03+00:00",
+   "title_original": "Rare Earth Stocks Jump as China Threatens New Export Controls in AI Chip Battle",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6e79046c5c32c7ec"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1489,40 +1524,6 @@
    "id": "0c0b4ce627a0399e"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223001080:0-table-king-yuan-electronics-3q-net-profit-nt-2-64b-vs-nt-2-30b/",
-   "published_utc": "2026-12-23T08:40:00+00:00",
-   "title_original": "Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1dcb85915d65c8b5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223001063:0-table-king-yuan-electronics-2q-net-profit-nt-2-49b-vs-nt-2-18b/",
-   "published_utc": "2026-12-23T08:38:00+00:00",
-   "title_original": "Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "42ba23070b0a4ed3"
-  },
-  {
    "source_id": "gn_kr_mk",
    "source_name": "매일경제",
    "title_en": "“Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”",
@@ -1558,8 +1559,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1573,7 +1574,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
