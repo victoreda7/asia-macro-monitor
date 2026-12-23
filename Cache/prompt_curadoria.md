@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T02:43:11.385973+00:00
+Última coleta: 2026-12-23T02:53:25.865811+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
   🇨🇳 China          902
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  708
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  709
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
+  - [korea] South Korea to Move Central Bank Out of Seoul
   - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
   - [japan] The government tends to be optimistic in its economic forecasts, but can a private think tank make the right p
   - [korea] The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase hou
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
   - [japan] Interest Rate (December 22 2026)
   - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
-  - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
-  - [taiwan] US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T02:43:11+00:00",
+      "published_utc": "2026-12-23T02:53:26+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

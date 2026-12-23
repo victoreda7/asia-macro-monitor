@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T02:43:11.385973+00:00",
- "collected_at_utc": "2026-12-23T02:43:11.385973+00:00",
+ "generated_at_utc": "2026-12-23T02:53:25.865811+00:00",
+ "collected_at_utc": "2026-12-23T02:53:25.865811+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1069,
   "china": 902,
-  "taiwan": 321,
-  "korea": 708
+  "taiwan": 320,
+  "korea": 709
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 68.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,13 +51,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:24:43+00:00"
+   "newest": "2026-12-23T00:20:46+00:00"
   },
   {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 210,
    "error": "",
    "newest": "2026-12-23T01:07:43+00:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 46,
+   "count": 48,
    "error": "",
-   "newest": "2026-12-23T09:26:12+08:00"
+   "newest": "2026-12-23T10:19:17+08:00"
   },
   {
    "source_id": "investing_live",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:07:39+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T02:42:22+00:00"
+   "newest": "2026-12-23T02:51:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 263
+  "ked_global": 264
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Nikkei retreats as drop in US chip stocks hits technology sector",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y01Y:0/",
+   "published_utc": "2026-12-23T02:49:50+00:00",
+   "title_original": "Nikkei do Japão recua à medida que queda nas ações de chips dos EUA atinge o setor de tecnologia",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "689561c5ea29fec8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea to Move Central Bank Out of Seoul",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222006917:0-south-korea-to-move-central-bank-out-of-seoul/",
+   "published_utc": "2026-12-23T02:48:00+00:00",
+   "title_original": "South Korea to Move Central Bank Out of Seoul",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "fe47c5c46361e13b"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -11853,9 +11887,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "中国新闻网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVG1KMTlPWE1rNURuTFI3Mm12bVhFQzU4aUhnckFJQXVsRnc1RVlleldnVWYxWFFFMjlab1pMSXRLd2E0Szd2ZEswTmFJbkpTOFB1S1RkOE9NR0t3TlFUMEh3b2kydTFTeFBOZlo3Qm5pcnNlQTVKdk85RlpOM3NfN0tmZjVEdXJi?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
    "published_utc": "2026-12-18T01:45:19+00:00",
    "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
    "region": "china",
@@ -11867,7 +11901,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "dca39d1bd32940d8"
+   "id": "4ff9c9593efdee0a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52005,41 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "428c81b54a96e020"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan ruling bloc to demand increase in proposed 5-yr defense spending",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yTmhrMU9BOEpINzA5NXh4VG1fVU0xQUVQd2ZseVR3YVJxT0VoaGo2MzlxQzFZTEhDVEhncjI2MDV2WU9XZ3V6WUptS25wdll2bnZJX2Z4ZnUwQQ?oc=5",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "Japan ruling bloc to demand increase in proposed 5-yr defense spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "992fa33f6dde3cf4"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "SinoPac predicts the central bank will raise interest rates by half in December, and Taiwan’s economic growth rate next year will be 6.48%",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16Wko2WjJSeC1wMENiSlp2OEkwUmF2dmVIcDJzQ0RoS1g0TkhmMmFOTlExd2luTDFjczYyZ2hnUkx6Wkk1aGxSR08wV2tZd2RHRGw0dmxZdmNJdDZvUHc?oc=5",
-   "published_utc": "2026-12-01T07:47:00+00:00",
-   "title_original": "永豐金估央行12月升息半碼 台灣明年經濟成長率6.48%",
-   "region": "taiwan",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8b62ac21f56d5823"
   },
   {
    "source_id": "manual_ia",
