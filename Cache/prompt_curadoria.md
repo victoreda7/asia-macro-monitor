@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T10:42:51.065269+00:00
+Última coleta: 2026-12-23T10:52:52.586327+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1081
-  🇨🇳 China          899
+  🇯🇵 Japão          1080
+  🇨🇳 China          901
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  707
+  🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
   - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
   - [china] Trump warns China chip export bill could spark trade war - report
+  - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
   - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
   - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
   - [china] Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat
@@ -28,7 +29,6 @@ Total: 3000 manchetes
   - [china] China mulls broader restrictions on rare earth exports: sources
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
-  - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
   - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
   - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T10:42:51+00:00",
+      "published_utc": "2026-12-23T10:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

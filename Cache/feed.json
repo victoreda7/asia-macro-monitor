@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T10:42:51.065269+00:00",
- "collected_at_utc": "2026-12-23T10:42:51.065269+00:00",
+ "generated_at_utc": "2026-12-23T10:52:52.586327+00:00",
+ "collected_at_utc": "2026-12-23T10:52:52.586327+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1081,
-  "china": 899,
+  "japan": 1080,
+  "china": 901,
   "taiwan": 313,
-  "korea": 707
+  "korea": 706
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T09:17:28+00:00"
+   "newest": "2026-12-23T10:03:27+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T10:37:27+00:00"
+   "newest": "2026-12-23T10:51:40+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T19:16:50+09:00"
+   "newest": "2026-12-23T19:48:54+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T10:41:14+00:00"
+   "newest": "2026-12-23T10:51:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:11:01+00:00"
+   "newest": "2026-12-23T05:10:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T09:27:00+00:00"
+   "newest": "2026-12-23T10:07:28+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T09:28:15+00:00"
+   "newest": "2026-12-23T07:30:25+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 312
+  "ked_global": 313
  },
  "items": [
   {
@@ -380,6 +380,23 @@
    "live_wire": true,
    "manual": false,
    "id": "9627514441343d70"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+   "published_utc": "2026-12-23T10:03:27+00:00",
+   "title_original": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0ca6a3a3095ad1e"
   },
   {
    "source_id": "investing_econ",
@@ -536,23 +553,6 @@
    "live_wire": false,
    "manual": false,
    "id": "617c7c032e8f1035"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
-   "published_utc": "2026-12-23T09:17:28+00:00",
-   "title_original": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b0ca6a3a3095ad1e"
   },
   {
    "source_id": "tradingview_live",
@@ -731,8 +731,8 @@
    "id": "7ee6bcab1a777f53"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -746,7 +746,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -2483,7 +2483,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -2495,7 +2495,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -5332,6 +5332,24 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
+   "title_en": "The central bank launched a 247 billion yuan overnight reverse repurchase operation in the open market on December 22.",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5udTBOanlRSmZrRnJZS1dUZUpuNDk1NWNobFVlaTdUYkl6S1lWX2xMNTdjRUcxQXg3RVRtM2x5Yi0wb0REZEdDVTlfaEhCeGZIQkdpUXhGT1VJS0djSDZSWmZR?oc=5",
+   "published_utc": "2026-12-22T01:26:38+00:00",
+   "title_original": "央行12月22日公开市场开展2470亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e000993187d04fa3"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
    "title_en": "Central Bank: On December 22, it launched a 247 billion yuan overnight reverse repurchase operation_Stock Market Direct",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uWEZLeVhWRDRiRUdZRU1jYzRuZDNUNjEzaEQ3el8yQTJlcHBPbFhiUDZyeXFXa1dvZFNHVGJMT0V0M0pzU2pOck1qcnZQS0FqenV0eXNTQnVCT0hVbnRCX2p3?oc=5",
    "published_utc": "2026-12-22T01:26:28+00:00",
@@ -7655,6 +7673,24 @@
    "live_wire": false,
    "manual": false,
    "id": "40f431561772d3bf"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation in the open market on December 21",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KUmtTaU5QRTJxNGxCZ1dQa2kzdkd2aDVRbU81QS1SZnVNRkpPMm5tRkRJcEVJX2Z1NUI2WG1wUjdwbFJBVmVjRDZfRlo4bFJRUlVyNnFsZFJHXy1WQnlPOERn?oc=5",
+   "published_utc": "2026-12-21T01:23:56+00:00",
+   "title_original": "央行12月21日公开市场开展3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3207ec31b94a7eff"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52038,40 +52074,6 @@
    "live_wire": false,
    "manual": false,
    "id": "00e70048cc0ae3f7"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "S. Korea to cut import duties on 88 items by an estimated W927.8b next year",
-   "url": "https://www.koreaherald.com/article/10956278",
-   "published_utc": "2026-12-02T01:01:00+00:00",
-   "title_original": "S. Korea to cut import duties on 88 items by an estimated W927.8b next year",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a3651346af7b127e"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Bank of Japan Accounts (November 30)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
-   "published_utc": "2026-12-02T01:00:00+00:00",
-   "title_original": "Bank of Japan Accounts (November 30)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "428f5ecfd7f55152"
   },
   {
    "source_id": "manual_ia",
