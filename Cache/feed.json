@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T13:52:51.916598+00:00",
- "collected_at_utc": "2026-12-23T13:52:51.916598+00:00",
+ "generated_at_utc": "2026-12-23T14:02:56.199490+00:00",
+ "collected_at_utc": "2026-12-23T14:02:56.199490+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
+  "japan": 1071,
   "china": 908,
   "taiwan": 321,
-  "korea": 699
+  "korea": 700
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 35.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T10:43:31+00:00"
+   "newest": "2026-12-23T11:54:34+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T22:28:41+09:00"
+   "newest": "2026-12-23T22:55:27+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T22:34:24+09:00"
+   "newest": "2026-12-23T23:00:02+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T13:42:09+00:00"
+   "newest": "2026-12-23T14:02:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:11:01+00:00"
+   "newest": "2026-12-23T11:13:21+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T12:45:00+00:00"
+   "newest": "2026-12-23T13:39:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,13 +339,48 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:33:36+00:00"
+   "newest": "2026-12-23T08:44:08+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 331
+  "ked_global": 332
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effect, etc.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96516",
+   "published_utc": "2026-12-23T14:00:02+00:00",
+   "title_original": "来年度経済成長率 実質+1.4％程度の見通し 消費税減税効果など",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b32c838033e478c8"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "174 public institutions in South Korea will be relocated to local central bank employees take to the streets to protest | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUjU1SHk1NGN0ZXlDWXgxUXoxSTNzVXloV3FjUGQxYzU0eWlLcFJnWVJxSzBlWEpQOFhWMWhYWGFTVzNFWkh0bWM2OG9acENCc0lnWGl6dUxIRnZIaXdv?oc=5",
+   "published_utc": "2026-12-23T13:39:00+00:00",
+   "title_original": "韓國174個公共機構將遷往地方央行員工走上街頭抗議| 國際",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4c1ff982e9c4bda7"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1263,6 +1298,23 @@
    "id": "d8f065dd4e8c2e97"
   },
   {
+   "source_id": "gn_kr_bok",
+   "source_name": "글로벌경제신문",
+   "title_en": "The Bank of Korea said, “Increasing the base interest rate by 0.75% will have the effect of reducing apartment prices in Seoul by 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZHgzYUJHSUhWekhLUnk5NUx6ZTRXaFczaUJ1U1BoRlJ4LUtrakFWZGpzWjhGMDVlSG4wTXdOUzVqTWRlR044R2g4NGYxOThiWUx6QWw0MXRZVDJUYmg0NVByM29PdkVzNl9DSNIBcEFVX3lxTE9CY2l3SEsycF9mUzAwWFZYeDZZVFJXME9TTWsydGk2ZGZZZ1YxaXVFN3B3QWdPb2QxZlZLSjFPMmtRNDF3S1htc0drbUNCUTNCa2h0VzBFWnRvWmxyTno3ajE3dGJ2aXI2dVBndG41UDc?oc=5",
+   "published_utc": "2026-12-23T08:44:08+00:00",
+   "title_original": "한은 \"기준금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과“",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0c0b4ce627a0399e"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B",
@@ -1350,8 +1402,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1365,7 +1417,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -1506,23 +1558,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6851a05fa7307f49"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "한국일보",
-   "title_en": "The Bank of Korea said, “Increasing the base interest rate by 0.75% will have the effect of reducing apartment prices in Seoul by 11%.”",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuNnBDdUtocnA3ZXU2UVBKeVVFWkhjNnU1ZHNxczRRdjBNMFBaVzdzSllUSXExMmlyT1ZvWlNocFR0SWgtMFJzaXpuRkVMc1RNbVNZZ3J2ZDlaYmJoUDRkNFZQQ1RfNEVQMy1zN1lR0gFzQVVfeXFMTm5UbVJSQ1hGMi1hVlFnTDJqVnhzMVhlakk2WXk3Y3RoVDFCMzdEWTNRYXF1UDdEdVZWNVU4LVJzMExGbk9POHZfc2FvSUs4dHRaLUxuX2hpZ1pnSDlBNE9fZTRjdENlQVBCc1AxUTQtTERkUQ?oc=5",
-   "published_utc": "2026-12-23T07:13:00+00:00",
-   "title_original": "한은 \"기준금리 0.75%p 올리면 서울 아파트값 11% 하락 효과\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "230e0b74ac1b7541"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52033,40 +52068,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e814f796d5f81221"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
-   "published_utc": "2026-12-02T02:34:00+00:00",
-   "title_original": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3823d59370af104b"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar holds near 21-month high on Fed bets as yen breaches 160",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
-   "published_utc": "2026-12-02T02:34:00+00:00",
-   "title_original": "Dollar holds near 21-month high on Fed bets as yen breaches 160",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "31d7b09aa81d09ba"
   },
   {
    "source_id": "manual_ia",

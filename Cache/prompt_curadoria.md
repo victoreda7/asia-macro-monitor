@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T13:52:51.916598+00:00
+Última coleta: 2026-12-23T14:02:56.199490+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1071
   🇨🇳 China          908
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  699
+  🇰🇷 Coreia do Sul  700
 
 ## O que já está no feed (não repita)
 
+  - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
+  - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
   - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
   - [japan] The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly es
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
   - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
   - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
-  - [china] Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat
-  - [china] Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T13:52:52+00:00",
+      "published_utc": "2026-12-23T14:02:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
