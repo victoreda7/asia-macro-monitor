@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T14:32:51.748025+00:00
+Última coleta: 2026-12-23T14:43:09.717279+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          908
+  🇯🇵 Japão          1070
+  🇨🇳 China          909
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  700
 
 ## O que já está no feed (não repita)
 
+  - [china] JHT Design To Issue 850 Million Yuan Convertible Bond
+  - [japan] Bank of Japan to stick with quarterly rate rises for now
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
   - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
   - [china] Trump warns China chip export bill could spark trade war - report
   - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
-  - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
-  - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T14:32:52+00:00",
+      "published_utc": "2026-12-23T14:43:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

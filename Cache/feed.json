@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T14:32:51.748025+00:00",
- "collected_at_utc": "2026-12-23T14:32:51.748025+00:00",
+ "generated_at_utc": "2026-12-23T14:43:09.717279+00:00",
+ "collected_at_utc": "2026-12-23T14:43:09.717279+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
-  "china": 908,
+  "japan": 1070,
+  "china": 909,
   "taiwan": 321,
   "korea": 700
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 51.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 208,
    "error": "",
-   "newest": "2026-12-23T10:38:42+00:00"
+   "newest": "2026-12-23T14:30:06+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T14:24:55+00:00"
+   "newest": "2026-12-23T14:28:28+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T14:22:09+00:00"
+   "newest": "2026-12-23T14:42:16+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:20:52+00:00"
+   "newest": "2026-12-23T14:22:59+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T13:39:00+00:00"
+   "newest": "2026-12-23T14:19:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 335
+  "ked_global": 336
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "JHT Design To Issue 850 Million Yuan Convertible Bond",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0UI:0-jht-design-to-issue-850-million-yuan-convertible-bond/",
+   "published_utc": "2026-12-23T14:31:19+00:00",
+   "title_original": "JHT Design To Issue 850 Million Yuan Convertible Bond",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "52034df44f831fc5"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Japan to stick with quarterly rate rises for now",
+   "url": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+   "published_utc": "2026-12-23T14:30:06+00:00",
+   "title_original": "Bank of Japan to stick with quarterly rate rises for now",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b431c6fbe05ceb5c"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -1593,23 +1628,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2effa3d34c79a909"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's Nikkei retreats as plunge in US chip stocks hits technology sector",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y05M:0/",
-   "published_utc": "2026-12-23T06:55:23+00:00",
-   "title_original": "Nikkei do Japão recua à medida que a queda nas ações de chips dos EUA atinge o setor de tecnologia",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "98875d46cf69e2c1"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52051,23 +52069,6 @@
    "live_wire": false,
    "manual": false,
    "id": "33245f984a1e032a"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Dollar gains on Fed expectations, yen eyed for intervention By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3dFYU1QRkZHczRvNnFsbjhPLUpkc1hyWGgtYTVVYlkwT1lucXlRNW1pUDg1VENMODgzeE1fN0FvT21KcVNic1FvQS1BbUxvY3N1NW92c3ZFa21kMWxHUXA0VHg0ci1venRoamJTb0d5emxZaUdySV9Ea2I5cmV3UmUtRExmdW1KZ3dQOFZMU0tOSXFrVjRwVEktVE8wS0gtR1RibV9sRmhReWYtY2theWFXczhBV3Vz?oc=5",
-   "published_utc": "2026-12-02T02:39:40+00:00",
-   "title_original": "Dollar gains on Fed expectations, yen eyed for intervention By Reuters",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e814f796d5f81221"
   },
   {
    "source_id": "manual_ia",
