@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T06:22:50.802638+00:00
+Última coleta: 2026-12-23T06:32:55.503770+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1074
+  🇯🇵 Japão          1076
   🇨🇳 China          891
-  🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  718
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  717
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
+  - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
+  - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
   - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's new government debt for next fiscal year will total 39.5 trillion yen
   - [japan] Summary of the October BOJ meeting Opinion on the importance of 2% price stability
   - [china] The Year Record Exports Couldn't Fix China's Broader Economic Troubles — WSJ
-  - [japan] Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report
-  - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
-  - [korea] South Korean government says central bank to leave Seoul
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T06:22:51+00:00",
+      "published_utc": "2026-12-23T06:32:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

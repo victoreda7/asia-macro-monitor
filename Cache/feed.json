@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T06:22:50.802638+00:00",
- "collected_at_utc": "2026-12-23T06:22:50.802638+00:00",
+ "generated_at_utc": "2026-12-23T06:32:55.503770+00:00",
+ "collected_at_utc": "2026-12-23T06:32:55.503770+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1074,
+  "japan": 1076,
   "china": 891,
-  "taiwan": 317,
-  "korea": 718
+  "taiwan": 316,
+  "korea": 717
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T06:14:00+00:00"
+   "newest": "2026-12-23T06:21:45+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T05:36:17+00:00"
+   "newest": "2026-12-23T06:12:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:07:07+00:00"
+   "newest": "2026-12-23T06:26:02+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T14:59:01+09:00"
+   "newest": "2026-12-23T15:29:50+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T06:11:40+00:00"
+   "newest": "2026-12-23T06:32:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T06:15:02+00:00"
+   "newest": "2026-12-23T06:21:56+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,62 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 285
+  "ked_global": 286
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
+   "url": "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn",
+   "published_utc": "2026-12-23T06:32:54.508939+00:00",
+   "title_original": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5776c9fc7cf2f8da"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UUl85bXJSYVdtYzZRZmdUZHUxYlgyQnlfWnowRUJlUEhWaHNSUWFoTGxlemlkR0l1elIyeG1HcHAtcUU1VWxLX0tPN00xZ0laX2lwZWN0TldxQjlIUF9CSEtDdmFEb0F1RWw4aV9mWHdVUGdzcExv?oc=5",
+   "published_utc": "2026-12-23T06:26:02+00:00",
+   "title_original": "S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "96c0a7457f7b2506"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y027:0-japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push/",
+   "published_utc": "2026-12-23T06:18:06+00:00",
+   "title_original": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "338ea8349c094c8b"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -52002,57 +52055,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a7f06e59530cdf85"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "뉴시스",
-   "title_en": "KOSPI barely recovered to the 5,000 mark... “The base interest rate will be maintained at 3.5-3.75%.”",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3d09CQWhFa05lWk1jb2lnNFRsMHg4T1YtcTA5WHNTRHd6RWlKQk5ORmZubVVnV1lVMUJZQVk2SUVpMW5nbVBEXzFyMlVSQUd2ZlhaLVROOUcxVGItU295WNIBeEFVX3lxTE9WTmZfZi0xdEdtRGdHZ20tVVZwdFRjX1k3ZEtPb25HdmtsWmJWVGVRd2R6elpIYml2MVdmNWUxT1ZRWW5TVmxueUt3R0p3dUlORDlhMU1Vb2ktTHBHUTBkSmlhUWdXYTFIaGxxRGdLTjViaVoxeUcxaA?oc=5",
-   "published_utc": "2026-12-01T15:00:00+00:00",
-   "title_original": "코스피 겨우 5000선 회복했는데…\"기준금리 3.5~3.75% 유지될 것\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4eb3aa2f815e1ea"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145",
-   "url": "https://www.tradingview.com/news/tradingview:22f94d68fb9fe:0-jp-morgan-maintains-bok-financial-at-neutral-lowers-price-target-to-140-from-145/",
-   "published_utc": "2026-12-01T14:52:26+00:00",
-   "title_original": "JP Morgan maintains BOK Financial at Neutral, lowers price target to $140 from $145",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "092432a9c6976767"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel",
-   "url": "https://www.tradingview.com/news/prnewswire:a035dbce57e8b:0-amtd-digital-s-subsidiary-tge-adds-uk-and-taiwan-as-newest-editions-for-l-officiel/",
-   "published_utc": "2026-12-01T14:36:00+00:00",
-   "title_original": "AMTD Digital's subsidiary TGE Adds UK and Taiwan as Newest Editions for L'Officiel",
-   "region": "taiwan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a426b30524d9da7d"
   },
   {
    "source_id": "manual_ia",
