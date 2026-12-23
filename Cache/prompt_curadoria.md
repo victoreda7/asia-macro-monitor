@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T08:23:05.290745+00:00
+Última coleta: 2026-12-23T08:33:17.790231+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1084
+  🇯🇵 Japão          1083
   🇨🇳 China          887
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  715
+  🇰🇷 Coreia do Sul  716
 
 ## O que já está no feed (não repita)
 
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [china] China to fine Japanese rare-earth companies over export violations
   - [japan] Total budget for FY2017, record high of 151 trillion yen, government bond issuance of 39 trillion yen, tax rev
   - [korea] South Korea shares end higher after Trump comments on chip export bill
+  - [korea] The Bank of Korea said, “Increasing the base interest rate by 0.75% will have the effect of reducing apartment
   - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
   - [japan] Japan's Nikkei retreats as plunge in US chip stocks hits technology sector
   - [korea] Protest against BOK relocation
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] On December 18th, the Bank of Japan raised interest rates to 1.5% and also mentioned wage increases. Confirm h
   - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
-  - [korea] “The next difference of opinion may be the base interest rate”... Bank of Korea relocation to regional areas a
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T08:23:05+00:00",
+      "published_utc": "2026-12-23T08:33:18+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
