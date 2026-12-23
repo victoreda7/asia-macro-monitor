@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T14:12:50.564824+00:00
+Última coleta: 2026-12-23T14:23:10.708703+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
   - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
   - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
   - [japan] The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly es
-  - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [china] Rare-Earth Stocks Rally as China Weighs Retaliation Over U.S. Chip Curbs
   - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
   - [china] China fines two Japanese firms over gallium exports
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T14:12:50+00:00",
+      "published_utc": "2026-12-23T14:23:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
