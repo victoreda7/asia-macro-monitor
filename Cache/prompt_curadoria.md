@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T10:32:51.209227+00:00
+Última coleta: 2026-12-23T10:42:51.065269+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1081
@@ -21,6 +21,8 @@ Total: 3000 manchetes
   - [china] Trump warns China chip export bill could spark trade war - report
   - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
   - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
+  - [china] Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat
+  - [china] Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
   - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
   - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
   - [china] China mulls broader restrictions on rare earth exports: sources
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Some BOJ policymakers called for early shift to neutral rate: Oct. minutes
   - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
   - [korea] South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest
-  - [korea] BOK-government rift deepens as union vows 'all-out war' over relocation
-  - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T10:32:51+00:00",
+      "published_utc": "2026-12-23T10:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
