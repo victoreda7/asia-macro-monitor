@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T06:32:55.503770+00:00",
- "collected_at_utc": "2026-12-23T06:32:55.503770+00:00",
+ "generated_at_utc": "2026-12-23T06:42:49.703929+00:00",
+ "collected_at_utc": "2026-12-23T06:42:49.703929+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1076,
-  "china": 891,
-  "taiwan": 316,
-  "korea": 717
+  "japan": 1077,
+  "china": 889,
+  "taiwan": 315,
+  "korea": 719
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T06:21:45+00:00"
+   "newest": "2026-12-23T06:36:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T06:21:54+00:00"
+   "newest": "2026-12-23T06:37:45+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:45:20+00:00"
+   "newest": "2026-12-23T06:30:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T15:29:50+09:00"
+   "newest": "2026-12-23T15:31:52+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:24:34+00:00"
+   "newest": "2026-12-23T04:14:10+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T06:21:56+00:00"
+   "newest": "2026-12-23T06:38:23+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:58:00+00:00"
+   "newest": "2026-12-23T06:30:52+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:34:54+00:00"
+   "newest": "2026-12-23T05:52:07+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 286
+  "ked_global": 287
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BOK-government rift deepens as union vows 'all-out war' over relocation",
+   "url": "https://www.koreaherald.com/article/10978694",
+   "published_utc": "2026-12-23T06:33:42+00:00",
+   "title_original": "BOK-government rift deepens as union vows 'all-out war' over relocation",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef7a4c4377b98716"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -362,6 +379,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5776c9fc7cf2f8da"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tby1HbFk2ZHhsYnM4ZlY1cmgxMHFESUwtRG1RWHVPbjN1eGVzMXU2eW56blZNLXVYcFhLNG1DekRYS2k4aE9KTF8wSFpZVWM0N1BwZXZKbHZGdw?oc=5",
+   "published_utc": "2026-12-23T06:30:00+00:00",
+   "title_original": "Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "10779200c724335a"
   },
   {
    "source_id": "gn_kr_ked",
@@ -433,6 +468,24 @@
    "live_wire": false,
    "manual": false,
    "id": "3c099fee20a39fcc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴데일리 경제",
+   "title_en": "About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfer will damage monetary policy efficiency.”",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41Sndxb0lWT3VCLWJWc0JIN3hFT1FfZmIxaW5FTXphOTMtVlVJLTBONXN2WWhkazMzT0JOVkVYQ0VFTkUtNXdrRzQ1MkxNcnVoLXQ2RVlQMFkybUh2MEQ4aU8tLTN4MFg0dkRteGJlWmZGTEVQM3J0cVE3VdIBgAFBVV95cUxQNVIxVk1DR3BMdjJibl9NZkZjdi02eXRsQmRmY3JGcUo0amFJTlRxcWxiRjI2ZnF2WDAxaEU1TUhScXlSYWFsNXRVWkFGSFRJNlJ3ZDFBNDZZakd2OWlCbm1EWVhqNEZndVFFX0wwZnlReTRfUl9JOWhhX2hLQ01pMg?oc=5",
+   "published_utc": "2026-12-23T05:52:07+00:00",
+   "title_original": "전직 금통위원 70여명 “한은 이전, 통화정책 효율성 훼손 우려”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a72cf397f35e705c"
   },
   {
    "source_id": "korea_herald_biz",
@@ -631,8 +684,8 @@
    "id": "c39be4683247ddbe"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T05:14:54+00:00",
@@ -646,7 +699,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0aa978612ed8f6ac"
+   "id": "446118208861b963"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2039,6 +2092,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b1ba32c166635147"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Some BOJ policymakers called for early shift to neutral rate: Oct. minutes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jN3NSeURpbndBa09mQnJqN1E1Y3B1cFkyRUxqeEwyVUEtSWVjY29qTkROWEVqTDRiZ1AyNnB5bnM4N0kwVUlUdE5yUWw2WXY5dEUxb0VDV29HZw?oc=5",
+   "published_utc": "2026-12-23T00:30:00+00:00",
+   "title_original": "BREAKING NEWS: Some BOJ policymakers called for early shift to neutral rate: Oct. minutes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "71a5493ad051a4a1"
   },
   {
    "source_id": "tradingview_live",
@@ -51987,74 +52058,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7848d05c5a5cb550"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Tech Forum 2027: HBM4 prices could nearly double in 2027, pushing AI chipmakers to rethink memory",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkh0anpWaVVYYmFBaXNBUmNmZkJlVVhSeDJXSVpJUndIT2hubmVWbVpid0dFbW1GVTN4QWZONXpmRU5FX3NOeEJyOTVfLVJCOHhObDRVMm9aUHhYNmwtQ19pQ0RSbGZRSHRER3djaVQwcjBNX3d0ZkVPM3VtZUFEby1FSE0xbUlGNlE?oc=5",
-   "published_utc": "2026-12-01T16:05:00+00:00",
-   "title_original": "Tech Forum 2027: HBM4 prices could nearly double in 2027, pushing AI chipmakers to rethink memory",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1fda1ce107931eb8"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan to set first defense export target at $6.3bn by 2035",
-   "url": "https://asia.nikkei.com/politics/defense/japan-to-set-first-defense-export-target-at-6.3bn-by-2035",
-   "published_utc": "2026-12-01T16:03:38.148297+00:00",
-   "title_original": "Japan to set first defense export target at $6.3bn by 2035",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "27665df80a332a47"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Jen-Hsun Huang declares: Huida complies with US export controls and does not believe Huang Le is a Chinese spy | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aYmF3THItZkJQVWt5bWd0Qy10YXNtZG16SGZzTVp5MzRIbVBzSlBPTGxLbWRILS1tandyRHFvX2tVYlpoQVhsbWRLVGZNU2ZTRjA5NFNXVzlSdWRCRm9r?oc=5",
-   "published_utc": "2026-12-01T16:02:00+00:00",
-   "title_original": "黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜| 國際",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "afd6fa52c67af93b"
-  },
-  {
-   "source_id": "gn_tw_taipeitimes",
-   "source_name": "Taipei Times",
-   "title_en": "US warns on risks as China retaliates against its tariffs",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxdmpXaEJ1MmdiY3czSnYteUk5aWNFUGVIWGxodl81MkJuZHJHcUtlQjFIZWNPdmVNUGlobTFZS3RwdU9GckhHVUV6WlFCRnRGcm96VDY4RjNaQlZERnRnQTA1My1oc3pyX0V5c3lHNGw1NU1pS3c?oc=5",
-   "published_utc": "2026-12-01T16:00:00+00:00",
-   "title_original": "US warns on risks as China retaliates against its tariffs",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a7f06e59530cdf85"
   },
   {
    "source_id": "manual_ia",

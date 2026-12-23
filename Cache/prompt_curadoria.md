@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T06:32:55.503770+00:00
+Última coleta: 2026-12-23T06:42:49.703929+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1076
-  🇨🇳 China          891
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  717
+  🇯🇵 Japão          1077
+  🇨🇳 China          889
+  🇹🇼 Taiwan         315
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK-government rift deepens as union vows 'all-out war' over relocation
   - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
+  - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
+  - [korea] About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfe
   - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
   - [japan] BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027
   - [japan] Macroscope: Bank of Japan interest rate hike, management choices facing small and medium-sized enterprises, in
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China's yuan inches higher as traders await US inflation data
   - [taiwan] U.S. chip export control measures Shi Zhenrong: AI chips all rely on Taiwan and the impact should not be signi
   - [japan] Preliminary calculation for 2027, the highest in the past is 151 trillion yen. The Prime Minister of Takashima
-  - [japan] Japan's new government debt for next fiscal year will total 39.5 trillion yen
-  - [japan] Summary of the October BOJ meeting Opinion on the importance of 2% price stability
-  - [china] The Year Record Exports Couldn't Fix China's Broader Economic Troubles — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T06:32:56+00:00",
+      "published_utc": "2026-12-23T06:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
