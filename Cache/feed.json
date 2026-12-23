@@ -1,24 +1,40 @@
 {
- "generated_at_utc": "2026-12-23T02:12:53.773646+00:00",
- "collected_at_utc": "2026-12-23T02:12:53.773646+00:00",
+ "generated_at_utc": "2026-12-23T02:23:03.996365+00:00",
+ "collected_at_utc": "2026-12-23T02:23:03.996365+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1069,
-  "china": 905,
+  "china": 904,
   "taiwan": 322,
-  "korea": 704
+  "korea": 705
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -59,7 +75,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-23T00:01:01+00:00"
+   "newest": "2026-12-23T01:07:43+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T02:05:29+00:00"
+   "newest": "2026-12-23T02:18:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:49:43+00:00"
+   "newest": "2026-12-23T00:19:32+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +155,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T01:49:22+00:00"
+   "newest": "2026-12-23T02:13:20+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -163,7 +179,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:07:39+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -172,22 +188,6 @@
    "count": 30,
    "error": "",
    "newest": "2026-12-22T06:20:06+00:00"
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-23T10:51:30+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-23T07:01:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T02:12:02+00:00"
+   "newest": "2026-12-23T02:21:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T23:09:26+00:00"
+   "newest": "2026-12-22T20:07:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,13 +339,32 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:53:48+00:00"
+   "newest": "2026-12-23T02:02:20+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 260
+  "ked_global": 261,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222006927:0-japan-auto-production-could-be-disrupted-by-rare-earths-shortage-market-talk/",
+   "published_utc": "2026-12-23T02:14:00+00:00",
+   "title_original": "Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a68bb38a312959e7"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -384,6 +403,23 @@
   },
   {
    "source_id": "gn_kr_bok",
+   "source_name": "한국경제",
+   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices in Seoul by 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VC1JeTVqNEZfeG8xUnVfdUsyS1RIQnN5bnV5SF9XM1pna0UzcG53Tk51ajFuWGtuMkdreERfRHhNclZydHdxNGhhRDNNZnBVTFJ2TlZ1NXJtZw?oc=5",
+   "published_utc": "2026-12-23T02:02:20+00:00",
+   "title_original": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "27f30854c1fa8ac9"
+  },
+  {
+   "source_id": "gn_kr_bok",
    "source_name": "매일일보",
    "title_en": "Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YR2FMU0VudzlqRGMyNmpGb0U1dDNqUHFEb2lDX0cwdjR4dWNpb3NUTXAtYUozRERHV3Z5ZnExektuMVE0VmZlTk5VSU4tNXY5emtQcDBVU0F6eTV2LXhzNTVMUlE?oc=5",
@@ -416,6 +452,23 @@
    "live_wire": false,
    "manual": false,
    "id": "8dc007662cc9cb50"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "신아일보",
+   "title_en": "[Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fall by 11.3% two years later",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OcXpwT09YeXNTT3E2T291VHN4Qk9Zc1pRQTJreV9vdl9OLTYwRDgwR0dscl92Rk52cVFWOTFSVWZZR3ZMTlZrQWdYRExQWFdBRWtGbUFzNTE4NjBPX2owam1oMVNYWk5FTDQ5YWt6TzI?oc=5",
+   "published_utc": "2026-12-23T01:50:19+00:00",
+   "title_original": "[한은 금안보고서] 기준금리 0.75%p 인상 시 2년 후 서울 아파트값 11.3% 하락",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fd05e269eae41c5e"
   },
   {
    "source_id": "korea_herald_biz",
@@ -11682,9 +11735,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "中国新闻网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVG1KMTlPWE1rNURuTFI3Mm12bVhFQzU4aUhnckFJQXVsRnc1RVlleldnVWYxWFFFMjlab1pMSXRLd2E0Szd2ZEswTmFJbkpTOFB1S1RkOE9NR0t3TlFUMEh3b2kydTFTeFBOZlo3Qm5pcnNlQTVKdk85RlpOM3NfN0tmZjVEdXJi?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
    "published_utc": "2026-12-18T01:45:19+00:00",
    "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
    "region": "china",
@@ -11696,7 +11749,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "dca39d1bd32940d8"
+   "id": "4ff9c9593efdee0a"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51989,57 +52042,6 @@
    "live_wire": false,
    "manual": false,
    "id": "9f9b45a9d0ef4fba"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Bond Market Survey (November 2026)",
-   "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
-   "published_utc": "2026-12-01T07:00:00+00:00",
-   "title_original": "Bond Market Survey (November 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34084cf2cb73b5e2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C0CD:0-china-s-crude-imports-to-rebound-in-2027-but-miss-peak-cnooc-think-tank-says/",
-   "published_utc": "2026-12-01T06:44:50+00:00",
-   "title_original": "China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4d45eebca252508f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak",
-   "url": "https://www.tradingview.com/news/stocktwits:36303c2e5094b:0-mu-sndk-skhy-end-november-in-the-red-but-this-analyst-favors-sk-hynix-as-memory-prices-climb-toward-a-2028-peak/",
-   "published_utc": "2026-12-01T06:41:29+00:00",
-   "title_original": "MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "13274e4383fda434"
   },
   {
    "source_id": "manual_ia",

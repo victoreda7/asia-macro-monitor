@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T02:12:53.773646+00:00
+Última coleta: 2026-12-23T02:23:03.996365+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          905
+  🇨🇳 China          904
   🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  704
+  🇰🇷 Coreia do Sul  705
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk
   - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
+  - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
   - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
+  - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [china] CHINA PBOC CONDUCTS CNY117 BLN VIA O/N REVERSE REPO WEDS
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] The Accidental Detective Who Discovered Banned Nvidia Chips Inside China — WSJ
   - [japan] Minutes of the Monetary Policy Meeting on October 29 and 30, 2026
   - [japan] Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk
-  - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
-  - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
-  - [japan] Summary of the expanding government budget for FY2027 and the first year of the Japanese version of DOGE: The 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T02:12:54+00:00",
+      "published_utc": "2026-12-23T02:23:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
