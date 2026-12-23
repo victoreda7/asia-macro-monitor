@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T23:12:50.488895+00:00
+Última coleta: 2026-12-23T23:22:51.634072+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -47,6 +47,7 @@ Total: 3000 manchetes
   - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
   - [china] Rare Earth Stocks Jump as China Threatens New Export Controls in AI Chip Battle
   - [china] Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation
+  - [china] The central bank launched an 800 billion yuan buyout reverse repurchase program and invested a net 300 billion
   - [japan] Japan Proposes Tighter Export Controls on Chips and Cloud Computing
   - [china] USAR jumps as China eyes rare earth export ban
   - [china] China Tian Yuan Healthcare Says Tian Yuan Manganese Transferred 62.54% Stake In Co
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan to stick with quarterly rate rises for now
   - [china] Examining China's financial market conditions and forecasting the direction of monetary policy operation in 20
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
-  - [china] ‘New Cold War’ in AI? How US chip bill could endanger trade truce with China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T23:12:50+00:00",
+      "published_utc": "2026-12-23T23:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
