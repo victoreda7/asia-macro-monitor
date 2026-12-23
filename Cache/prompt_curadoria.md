@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T19:53:08.424972+00:00
+Última coleta: 2026-12-23T20:02:53.000634+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
+  🇯🇵 Japão          1068
   🇨🇳 China          915
-  🇹🇼 Taiwan         322
+  🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [japan] Budget for next year is finalized General account is at record high Tax revenue also at record high
+  - [japan] Diet adjourned to decide on budget; Minister of Education, Culture, Sports, Science and Technology Seki voices
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [china] US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions
   - [china] US rare earth miners rally after Reuters report on China export curbs
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Qnity Electronics to Invest $38 Million in Taiwan Semiconductor Expansion
   - [taiwan] Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan
   - [taiwan] Qnity to acquire Taiwan campus for $38M to expand chip capacity
-  - [taiwan] Qnity Electronics: $38M Strategic Investment to Expand Co's Advanced Semiconductor Manufacturing and R&D Capab
-  - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet Accelerating AI Demand For Advanced Chips And Advanced
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T19:53:08+00:00",
+      "published_utc": "2026-12-23T20:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
