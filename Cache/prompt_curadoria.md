@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T20:52:52.155638+00:00
+Última coleta: 2026-12-23T21:02:50.241718+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [taiwan] TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint
   - [korea] SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter
   - [china] Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
   - [taiwan] TSMC to issue NT$6.9 billion in green bonds
-  - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: Takaichi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T20:52:52+00:00",
+      "published_utc": "2026-12-23T21:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
