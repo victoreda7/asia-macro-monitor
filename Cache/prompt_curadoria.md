@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T17:32:52.412718+00:00
+Última coleta: 2026-12-23T17:43:05.689248+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Trump Wants Only Nvidia's Top Chips Kept From China
+  - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
   - [china] Rare Earth Stocks Jump as China Threatens New Export Controls in AI Chip Battle
   - [japan] Japan Proposes Tighter Export Controls on Chips and Cloud Computing
   - [china] USAR jumps as China eyes rare earth export ban
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] AM Markets: China weighs chip curbs, Trump reviews bill, and more
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [china] Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports
-  - [korea] South Korean plan to move central bank out of Seoul sparks union protest
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T17:32:52+00:00",
+      "published_utc": "2026-12-23T17:43:05+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
