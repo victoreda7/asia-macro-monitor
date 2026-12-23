@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T10:52:52.586327+00:00
+Última coleta: 2026-12-23T11:03:08.353199+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
-  🇨🇳 China          901
+  🇯🇵 Japão          1079
+  🇨🇳 China          902
   🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
+  - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
+  - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
+  - [china] Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company
   - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
   - [china] Trump warns China chip export bill could spark trade war - report
   - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's Nikkei retreats as plunge in US chip stocks hits technology sector
   - [korea] Protest against BOK relocation
   - [japan] Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news
-  - [japan] Some BOJ policymakers called for early shift to neutral rate: Oct. minutes
-  - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
-  - [korea] South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T10:52:52+00:00",
+      "published_utc": "2026-12-23T11:03:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

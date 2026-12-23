@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T10:52:52.586327+00:00",
- "collected_at_utc": "2026-12-23T10:52:52.586327+00:00",
+ "generated_at_utc": "2026-12-23T11:03:08.353199+00:00",
+ "collected_at_utc": "2026-12-23T11:03:08.353199+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1080,
-  "china": 901,
+  "japan": 1079,
+  "china": 902,
   "taiwan": 313,
   "korea": 706
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 53.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T10:51:40+00:00"
+   "newest": "2026-12-23T11:02:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T19:48:54+09:00"
+   "newest": "2026-12-23T19:48:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T02:11:31+00:00"
+   "newest": "2026-12-23T11:00:06+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T10:51:35+00:00"
+   "newest": "2026-12-23T11:01:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:10:26+00:00"
+   "newest": "2026-12-23T08:11:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:30:25+00:00"
+   "newest": "2026-12-23T09:28:15+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 313
+  "ked_global": 314
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y094:0/",
+   "published_utc": "2026-12-23T11:00:40+00:00",
+   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "9f64f494dc68f5dd"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X1DU:0-major-chip-gear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china/",
+   "published_utc": "2026-12-23T11:00:00+00:00",
+   "title_original": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ef6ef534c185674f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0NF:0-shenzhen-injoinic-technology-to-obtain-65-stake-in-semiconductor-company/",
+   "published_utc": "2026-12-23T10:57:09+00:00",
+   "title_original": "Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "76d5b903586e72c9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -2033,23 +2084,6 @@
    "id": "c25fcea32807145d"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan's Nikkei retreats as drop in US chip stocks hits technology sector",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y01Y:0/",
-   "published_utc": "2026-12-23T02:49:50+00:00",
-   "title_original": "Nikkei do Japão recua à medida que queda nas ações de chips dos EUA atinge o setor de tecnologia",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "689561c5ea29fec8"
-  },
-  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
@@ -2136,24 +2170,6 @@
    "id": "7756eedcb6c8d96b"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47K009:0-japan-to-reclaim-3-5-trillion-yen-for-next-budget-tv-asahi-reports/",
-   "published_utc": "2026-12-23T02:15:00+00:00",
-   "title_original": "Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9904843a55cd20c1"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "JTBC",
    "title_en": "Bank of Korea union responds to confirmation of relocation to Sejong, “Now it’s war…all-out war with the government”",
@@ -2169,23 +2185,6 @@
    "live_wire": false,
    "manual": false,
    "id": "607f4ebe81f90b92"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222006927:0-japan-auto-production-could-be-disrupted-by-rare-earths-shortage-market-talk/",
-   "published_utc": "2026-12-23T02:14:00+00:00",
-   "title_original": "Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a68bb38a312959e7"
   },
   {
    "source_id": "investing_econ",
@@ -2792,40 +2791,6 @@
    "live_wire": true,
    "manual": false,
    "id": "00f7b388331a9e99"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X0SR:0/",
-   "published_utc": "2026-12-22T23:00:51+00:00",
-   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "e7b33ceb274aa49f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0Z2:0-major-chip-gear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china/",
-   "published_utc": "2026-12-22T23:00:18+00:00",
-   "title_original": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "0dd81cb9f8a0ac69"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52074,6 +52039,40 @@
    "live_wire": false,
    "manual": false,
    "id": "00e70048cc0ae3f7"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Bank of Japan Accounts (November 30)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "published_utc": "2026-12-02T01:00:00+00:00",
+   "title_original": "Bank of Japan Accounts (November 30)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "428f5ecfd7f55152"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+   "published_utc": "2026-12-01T23:50:00+00:00",
+   "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6afed31cf727034a"
   },
   {
    "source_id": "manual_ia",
