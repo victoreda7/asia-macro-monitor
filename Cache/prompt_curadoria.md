@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T12:42:52.066659+00:00
+Última coleta: 2026-12-23T12:52:53.025845+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
+  🇯🇵 Japão          1071
   🇨🇳 China          904
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  705
+  🇰🇷 Coreia do Sul  704
 
 ## O que já está no feed (não repita)
 
+  - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
   - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
-  - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T12:42:52+00:00",
+      "published_utc": "2026-12-23T12:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
