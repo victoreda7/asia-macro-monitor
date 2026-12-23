@@ -7,21 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T22:42:55.255350+00:00
+Última coleta: 2026-12-23T22:53:06.312426+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          915
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  695
+  🇨🇳 China          913
+  🇹🇼 Taiwan         322
+  🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [china] US-China trade truce extended 6 months to July 10, Bessent says
+  - [japan] Japan Producer Price Data Due On Thursday
+  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
+  - [china] US, China to Extend Trade Truce by Six Months, Bessent Says
   - [china] US and China agree on 6-month extension of Busan trade pact
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] US and China agree 6-month extension to trade truce
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
-  - [china] US, China to Extend Trade Truce By Six Months, Bessent Says
   - [china] U.S., China agree to extend trade truce by six months
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Examining China's financial market conditions and forecasting the direction of monetary policy operation in 20
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [china] ‘New Cold War’ in AI? How US chip bill could endanger trade truce with China
-  - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
-  - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
-  - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T22:42:55+00:00",
+      "published_utc": "2026-12-23T22:53:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

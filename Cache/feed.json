@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T22:42:55.255350+00:00",
- "collected_at_utc": "2026-12-23T22:42:55.255350+00:00",
+ "generated_at_utc": "2026-12-23T22:53:06.312426+00:00",
+ "collected_at_utc": "2026-12-23T22:53:06.312426+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1069,
-  "china": 915,
-  "taiwan": 321,
-  "korea": 695
+  "china": 913,
+  "taiwan": 322,
+  "korea": 696
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T21:17:57+00:00"
+   "newest": "2026-12-23T22:12:56+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:24:43+00:00"
+   "newest": "2026-12-23T00:20:46+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T22:40:43+00:00"
+   "newest": "2026-12-23T22:45:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T16:03:48+00:00"
+   "newest": "2026-12-23T22:29:26+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T22:41:00+00:00"
+   "newest": "2026-12-23T22:52:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T07:30:00+09:00"
+   "newest": "2026-12-24T07:45:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,77 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 386
+  "ked_global": 387
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "US-China trade truce extended 6 months to July 10, Bessent says",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+   "published_utc": "2026-12-23T22:53:05.556830+00:00",
+   "title_original": "US-China trade truce extended 6 months to July 10, Bessent says",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c34b959e2012a176"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Producer Price Data Due On Thursday",
+   "url": "https://www.tradingview.com/news/dpa_afx:8df933c38c1a6:0-japan-producer-price-data-due-on-thursday/",
+   "published_utc": "2026-12-23T22:46:52+00:00",
+   "title_original": "Japan Producer Price Data Due On Thursday",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e62d49acb8196188"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47600V:0-sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
+   "published_utc": "2026-12-23T22:38:51+00:00",
+   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cd9c8647ca5d7ea7"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "US, China to Extend Trade Truce by Six Months, Bessent Says",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+   "published_utc": "2026-12-23T22:12:56+00:00",
+   "title_original": "US, China to Extend Trade Truce by Six Months, Bessent Says",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bb64edd37c5800e4"
+  },
   {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
@@ -414,23 +482,6 @@
    "live_wire": false,
    "manual": false,
    "id": "71496a5e32fbc333"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US, China to Extend Trade Truce By Six Months, Bessent Says",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-   "published_utc": "2026-12-23T21:17:57+00:00",
-   "title_original": "US, China to Extend Trade Truce By Six Months, Bessent Says",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6665702f014d68f3"
   },
   {
    "source_id": "tradingview_live",
@@ -570,8 +621,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -584,7 +635,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -1365,40 +1416,6 @@
    "id": "816b4d2289f1aa12"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Bessent Signals Higher Limits on Nvidia H200 Exports to China",
-   "url": "https://www.tradingview.com/news/gurufocus:ea5f6b769094b:0-bessent-signals-higher-limits-on-nvidia-h200-exports-to-china/",
-   "published_utc": "2026-12-23T11:20:39+00:00",
-   "title_original": "Bessent Signals Higher Limits on Nvidia H200 Exports to China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b75e817e3b5d7db5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "AM Markets: China weighs chip curbs, Trump reviews bill, and more",
-   "url": "https://www.tradingview.com/news/seekingalpha:7205137df094b:0-am-markets-china-weighs-chip-curbs-trump-reviews-bill-and-more/",
-   "published_utc": "2026-12-23T11:16:33+00:00",
-   "title_original": "AM Markets: China weighs chip curbs, Trump reviews bill, and more",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cf505d348fba70a8"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
@@ -1763,8 +1780,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1778,7 +1795,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -17948,6 +17965,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6e45a3cd90914699"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVTHc3OFFObWdqTXpsVWI2eHhaZ3NDcmk3c3lfUVZscXp1ZHlzNWpoZFFOVU9oNHhkb09JUEhNVHo5RGdBNXYtYlJob0lJQkRtNW5ZMDFMM3FlVUI4UHR0UkFkUE1XMmly?oc=5",
+   "published_utc": "2026-12-17T00:00:00+00:00",
+   "title_original": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a0f0cb47559b4333"
   },
   {
    "source_id": "mof_jp",
@@ -34607,23 +34641,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1a03df490bf2794a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Producer Price Data Due On Thursday",
-   "url": "https://www.tradingview.com/news/dpa_afx:7d35de6554ed4:0-japan-producer-price-data-due-on-thursday/",
-   "published_utc": "2026-12-09T22:45:33+00:00",
-   "title_original": "Japan Producer Price Data Due On Thursday",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f2e0bbe734e8e3bb"
   },
   {
    "source_id": "gn_kr_ked",
@@ -52047,24 +52064,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c322f079aa838313"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
-   "url": "https://www.investing.com/news/stock-market-news/tencent-alibaba-bytedance-shift-nvidia-budgets-to-chinese-chips-reuters-report-5060340",
-   "published_utc": "2026-12-02T04:54:02+00:00",
-   "title_original": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
-   "region": "china",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "11769152f3fb0112"
   },
   {
    "source_id": "manual_ia",
