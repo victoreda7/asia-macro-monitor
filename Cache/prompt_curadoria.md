@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T03:32:49.675974+00:00
+Última coleta: 2026-12-23T03:42:53.590553+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
+  🇯🇵 Japão          1066
   🇨🇳 China          901
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  711
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korean government says central bank to leave Seoul
+  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
   - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
   - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
   - [korea] South Korea to Move Central Bank Out of Seoul
+  - [china] The central bank launches 117 billion yuan overnight reverse repurchase operation
   - [korea] The Bank of Korea states, "If the base interest rate is raised by 0.75 percentage points, Seoul apartment pric
   - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
   - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
   - [korea] (LEAD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
-  - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wai
-  - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
-  - [japan] As the underlying price index reaches 2%, some members say the policy interest rate will "quickly return to th
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T03:32:49+00:00",
+      "published_utc": "2026-12-23T03:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

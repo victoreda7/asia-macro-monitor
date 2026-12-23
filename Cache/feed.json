@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T03:32:49.675974+00:00",
- "collected_at_utc": "2026-12-23T03:32:49.675974+00:00",
+ "generated_at_utc": "2026-12-23T03:42:53.590553+00:00",
+ "collected_at_utc": "2026-12-23T03:42:53.590553+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
+  "japan": 1066,
   "china": 901,
   "taiwan": 320,
-  "korea": 711
+  "korea": 713
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:55:00+00:00"
+   "newest": "2026-12-22T11:07:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T10:45:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
-   "newest": "2026-12-23T01:51:03+00:00"
+   "newest": "2026-12-23T03:03:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T03:31:03+00:00"
+   "newest": "2026-12-23T03:42:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T23:09:26+00:00"
+   "newest": "2026-12-23T02:10:01+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:00:11+00:00"
+   "newest": "2026-12-23T03:23:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 268
+  "ked_global": 269
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "South Korean government says central bank to leave Seoul",
+   "url": "https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul",
+   "published_utc": "2026-12-23T03:42:51.277629+00:00",
+   "title_original": "South Korean government says central bank to leave Seoul",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "379a97c09f6b7c67"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
+   "published_utc": "2026-12-23T03:23:00+00:00",
+   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f325da43704263d7"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "조선일보",
@@ -414,6 +448,24 @@
    "live_wire": true,
    "manual": false,
    "id": "8b24b19a63bac87f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "海报新闻",
+   "title_en": "The central bank launches 117 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13YS1iTGc3RlZFd3JaNkt3Z2NScDAwYXBHODBRM2NwaFJJaFM1LW1JODZtbXl2a0NxNGFXUU1zQThteXNESWtiNm00ZU5fS1NH?oc=5",
+   "published_utc": "2026-12-23T03:03:00+00:00",
+   "title_original": "央行开展1170亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ea4a013e5990c3ff"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51986,57 +52038,6 @@
    "live_wire": false,
    "manual": false,
    "id": "648caba425d8e4f0"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China Imposes Export Controls on Legged Robots",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkRVWnpGTk5NaUV1RTNjZzZHZjZLT0NPbVRWZ2NPdE5uNXlnOEZ4TW55SWdSUkNRbnYxSjBoMng2RDUtX1NzbkR5WDFIZkZyRTVITTRHaDdJeEFhSjgzaDRTUVc3N3hnaHNtNHgyaURzVjNobFVzVVpRakVOZGp4bHREQkFPNW50VEJuSlQ3OXQ1R1ZCaW1TRk1QYjdRMndKQzVz?oc=5",
-   "published_utc": "2026-12-01T08:13:00+00:00",
-   "title_original": "China Imposes Export Controls on Legged Robots",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ee4be521587ce7a3"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1WO:0-japan-eyes-about-6-3-billion-in-defence-equipment-exports-by-2035-nikkei-says/",
-   "published_utc": "2026-12-01T08:08:21+00:00",
-   "title_original": "Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9539528476dfa8b6"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Main Points of the Study Group on Government Debt Management (12th Round)",
-   "url": "https://www.mof.go.jp/english/about_mof/councils/study_gov_debt_management/d20261105e.html",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "Main Points of the Study Group on Government Debt Management (12th Round)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c75af354e7d046c0"
   },
   {
    "source_id": "manual_ia",
