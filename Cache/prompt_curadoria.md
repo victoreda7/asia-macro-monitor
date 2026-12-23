@@ -7,22 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T13:02:54.515792+00:00
+Última coleta: 2026-12-23T13:12:54.227626+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
-  🇨🇳 China          905
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  702
+  🇨🇳 China          906
+  🇹🇼 Taiwan         322
+  🇰🇷 Coreia do Sul  700
 
 ## O que já está no feed (não repita)
 
   - [china] China fines two Japanese firms over gallium exports
+  - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
+  - [taiwan] TSMC to issue NT$6.9 billion in green bonds
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: Takaichi
   - [taiwan] Qnity Electronics to Invest $38 Million in Taiwan Semiconductor Expansion
   - [taiwan] Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China mulls broader restrictions on rare earth exports: sources
   - [china] Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
-  - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
-  - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T13:02:55+00:00",
+      "published_utc": "2026-12-23T13:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
