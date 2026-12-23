@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T00:42:51.943866+00:00",
- "collected_at_utc": "2026-12-23T00:42:51.943866+00:00",
+ "generated_at_utc": "2026-12-23T00:52:54.933613+00:00",
+ "collected_at_utc": "2026-12-23T00:52:54.933613+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 905,
+  "japan": 1066,
+  "china": 903,
   "taiwan": 321,
   "korea": 710
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-23T00:28:01+00:00"
+   "newest": "2026-12-23T00:48:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T00:18:21+00:00"
+   "newest": "2026-12-23T00:36:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:00:08+00:00"
+   "newest": "2026-12-22T13:06:48+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T00:39:12+00:00"
+   "newest": "2026-12-23T00:50:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T22:53:00+00:00"
+   "newest": "2026-12-23T00:30:17+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:21:28+00:00"
+   "newest": "2026-12-23T00:44:16+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 250
+  "ked_global": 251
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 23rd) (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IdVA1OVBIM1lwcUhFNUNJeVVac296dDdlQ293OFBvUHhiMmk4SXRRRHJhR3piUUcwZldGWDBXUmI4Qm44YkR1REc0cmFGS3J2dTg0SExhbjB0ekRmUUJJaHFsNEVuekxiMjExLTBmbkdRUUdLR0ZnbGhVLW1HVnc?oc=5",
+   "published_utc": "2026-12-23T00:30:17+00:00",
+   "title_original": "〔東京外為〕ドル、161円台後半＝米PCE物価控え小動き（23日午前9時）（時事通信）",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5c449c01385cfa8d"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -380,6 +398,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a7acd7998fdf9f00"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vaTdMUTBLUHFYa0RfTUwyelZJOVdEZVRLY19sZGo4Yk96OGxXZk1jcXk2eFd1LU81RUpOZkdOSTZJdFVQWUQ0eVo0czVLN1U1T2FMTHd5UU5ybURJTTZibjZKNEJ6WWU4UDZFbG5Bcnpzd2dMaTFYMUhNMTcyQTg?oc=5",
+   "published_utc": "2026-12-23T00:23:29+00:00",
+   "title_original": "複数の日銀委員から早期利上げ求める声（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "da5234620774c51f"
   },
   {
    "source_id": "investing_econ",
@@ -3282,6 +3317,23 @@
    "live_wire": true,
    "manual": false,
    "id": "74a85096a9cdba21"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdEs0cWlhbmtqTVVNRjc4VkRIbW45S25IRFZKR3hRUkxVaVV3X1oxM0VvX21ZcmJ3V2M5Z3JWb3Q5Zk53UFdsTVg3TmhiaFBITWlWT251ZVBXTzAybHZ6bE9LUzI3NVZBNWZUZHNaZm80ajFUODJ6bmV0TGZWMTB2WUMtQThnaTBuYS1nTGhaelJIcUk?oc=5",
+   "published_utc": "2026-12-21T23:27:14+00:00",
+   "title_original": "The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion",
+   "region": "taiwan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "713557001ad289eb"
   },
   {
    "source_id": "gn_tw_cna",
@@ -18464,23 +18516,6 @@
    "id": "ae9dea5e8e5ed3f6"
   },
   {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXlQTnNBUlgzdTYwblhrSFRaTHRqbzRjd01Fa0djaXNBNWpQTVlwR2hkMzhwY3BRWmppVlVrSDdRWmpwMjZWc0RkZUdudE9wZXVCaHA4RjBhSGJaemFaT1MtZE85c0VxbWJOWjk5aEh6bEV3a3ZZOHVYcFI3enZDMmpVOXNHQ0pYRXNiYVNuZXVCVzVqWFczZUx2MGphcml0WFlaUGd1RWRoQWgtOE1KaGdUbGRJdkctYXhvQ2xB?oc=5",
-   "published_utc": "2026-12-15T11:51:53+00:00",
-   "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a688af767b47b736"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Cathay Financial raises Taiwan's 2026 GDP growth forecast to 13.1%",
@@ -18720,6 +18755,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a42acace28c67e49"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com UK",
+   "title_en": "Citi sees further yen strength against the Australian dollar By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3lVWjBXZW56TU45MFNjeDNaMUtUU1ZOM1BEdVQ3ZE1vMno5b19EU1drdjNTb0pmSXFRM1pCNDRKY1N6WHc3LW8tcXIydG9NNXdDdUV4QmpUd0stOVNORjJwdkRrc0t1ZVJFaklEd3ZKdXQzU0pyVklRWjloUjlRbkRmMTk0RzR0MnM2a2tkajFjaUZLUUJJaDZkeXU4TnZoRTRnaFA3Z2UzaUx6SDFtZS1jUHE4TUVJWHdsWEtB?oc=5",
+   "published_utc": "2026-12-15T10:20:00+00:00",
+   "title_original": "Citi sees further yen strength against the Australian dollar By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "68c922d522f9e94a"
   },
   {
    "source_id": "investing_fx",
@@ -51985,58 +52037,6 @@
    "live_wire": true,
    "manual": false,
    "id": "748177b8ea372a73"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXo5QTQ4S0JJcnNaTW9kZV9oTzkxajZMVFpRWkN5ZWxRZVZBRnl4cGZyaVkycXJIbEVvbXFmVHJhNzZya3dRbUlNVVZmUzZLNXVEcmxnNFVVbjdFSG5VT3hvaWk4bGExaWR2R19ZVGFoQ09hR01rMWpMUmMxSUxJMnhGWU5hNnY2MGxfbHpBam9QQ2lrTXBEU0lZcUtuVmhxWXJQMEhQS2kyMkNYaGNReHYzMA?oc=5",
-   "published_utc": "2026-12-01T03:08:00+00:00",
-   "title_original": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "21b342dfa1f980c4"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT1dZMG96RW5WQUFoaVZoT0ZDUjdXR1g1VHY0YnFxdXVad25fMVdLajJKOHJlLXBYT1pQYVdMTk1aTG54eDlDa3RJR2p2T0J1cGxpdXQ5VGNnZDJjbW05VHFTelk3NlNLclNQVXhhUE1TSDdCaTMtbHd6c0NpcVBPZEtsYzJ2bHNsWnlqNUZTekhsdw?oc=5",
-   "published_utc": "2026-12-01T02:51:07+00:00",
-   "title_original": "Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "94169ae1d0318adc"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "经济观察网",
-   "title_en": "The central bank launched a 1.397 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hYXg0S0w5QkdQLWFlS2dqc19GcUNNM3dNdFk4Y2JXcFVNOGNmanRHUzUtZVhUMkVTdHlFbW0wR2hueUZSMTAtNmNHYm45R2tZdnBBNWlVZkU?oc=5",
-   "published_utc": "2026-12-01T02:41:00+00:00",
-   "title_original": "央行开展13970亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "88c20f6a173b886f"
   },
   {
    "source_id": "manual_ia",
