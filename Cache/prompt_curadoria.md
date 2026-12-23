@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T12:32:50.692644+00:00
+Última coleta: 2026-12-23T12:42:52.066659+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
+  🇯🇵 Japão          1070
   🇨🇳 China          904
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  706
+  🇰🇷 Coreia do Sul  705
 
 ## O que já está no feed (não repita)
 
+  - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
+  - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: Takaichi
   - [taiwan] Qnity Electronics to Invest $38 Million in Taiwan Semiconductor Expansion
   - [taiwan] Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan
   - [taiwan] Qnity to acquire Taiwan campus for $38M to expand chip capacity
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
   - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
-  - [korea] Future Fund Deployment Helps KOSPI Weather Semiconductor Headwinds
-  - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T12:32:51+00:00",
+      "published_utc": "2026-12-23T12:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
