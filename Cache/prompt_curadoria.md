@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T10:12:53.249665+00:00
+Última coleta: 2026-12-23T10:22:51.344986+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1082
-  🇨🇳 China          897
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  708
+  🇨🇳 China          899
+  🇹🇼 Taiwan         312
+  🇰🇷 Coreia do Sul  707
 
 ## O que já está no feed (não repita)
 
+  - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
+  - [china] Trump warns China chip export bill could spark trade war - report
   - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
   - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
   - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest
   - [korea] BOK-government rift deepens as union vows 'all-out war' over relocation
   - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
-  - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
-  - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T10:12:53+00:00",
+      "published_utc": "2026-12-23T10:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
