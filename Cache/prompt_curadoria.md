@@ -7,22 +7,27 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T01:03:04.180741+00:00
+Última coleta: 2026-12-23T01:12:53.341673+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
   🇨🇳 China          902
-  🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  709
+  🇹🇼 Taiwan         323
+  🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
+  - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
+  - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wai
+  - [korea] South Korea to move central bank outside Seoul in relocation drive
   - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
   - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
   - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
   - [japan] Interest Rate (December 22 2026)
   - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
   - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
+  - [taiwan] US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe
+  - [taiwan] Intel reportedly taps TSMC for more Nova Lake chips
   - [japan] BOJ board agreed to keep hiking rates, October minutes show
   - [korea] “Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Ko
   - [japan] Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
   - [china] Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
   - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
-  - [china] How the US Is Tightening Its Squeeze on China’s Chip Access
-  - [taiwan] Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus
-  - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
-  - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
-  - [china] China Chip Crackdown Sends Coherent Stock Tumbling
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T01:03:04+00:00",
+      "published_utc": "2026-12-23T01:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

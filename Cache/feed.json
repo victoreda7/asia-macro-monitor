@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T01:03:04.180741+00:00",
- "collected_at_utc": "2026-12-23T01:03:04.180741+00:00",
+ "generated_at_utc": "2026-12-23T01:12:53.341673+00:00",
+ "collected_at_utc": "2026-12-23T01:12:53.341673+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,17 +8,17 @@
  "by_region": {
   "japan": 1067,
   "china": 902,
-  "taiwan": 322,
-  "korea": 709
+  "taiwan": 323,
+  "korea": 708
  },
- "elapsed_s": 46.2,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T04:06:53+00:00"
+   "newest": "2026-12-23T00:24:43+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T00:54:34+00:00"
+   "newest": "2026-12-23T01:08:22+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T00:36:22+00:00"
+   "newest": "2026-12-23T00:48:35+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T10:45:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T01:01:52+00:00"
+   "newest": "2026-12-23T01:09:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:07:09+00:00"
+   "newest": "2026-12-22T23:09:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T18:58:15+00:00"
+   "newest": "2026-12-23T00:59:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:45:15+00:00"
+   "newest": "2026-12-23T01:00:37+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T01:29:18+00:00"
+   "newest": "2026-12-23T01:03:53+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-23T09:00:00+09:00"
+   "newest": "2026-12-23T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,13 +339,65 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T22:50:12+00:00"
+   "newest": "2026-12-23T01:08:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 252
+  "ked_global": 253
  },
  "items": [
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(URGENT) BOK to move to Sejong as part of relocation of 174 public institutions",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dmdQMHYwaWYyaHZXTW5TWHhra1ltVEotREppUGFMN0FpbGNyUUxtU2pOT0RNNFJYMjRSTmJNbmEzRjdITktod244clVXU25iUnF6ZmJ2VUtFdw?oc=5",
+   "published_utc": "2026-12-23T01:03:53+00:00",
+   "title_original": "(URGENT) BOK to move to Sejong as part of relocation of 174 public institutions",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c826795bb4b1903b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wait until it reaches 1.75% in March [Commentary: Tokio Marine Asset Management] (THE GOLD ONLINE)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UMF9mdVNzbEFOVHhFMXhVazYzZkNreXFCbHdjRHQ1YTVRSjFOOHRjSEFjZm11SFl6RG51MncyM01RX3IzUkFfdUFfbDVhR1lHczc3aThGa3BwWXRnd2w5N05ITkFYa2ZKUFduallaZElCd3ltblNXYXBTZTN5VjA?oc=5",
+   "published_utc": "2026-12-23T01:00:37+00:00",
+   "title_original": "日銀金融政策決定会合（2026年12月）～政策金利を1.5％程度へ引き上げ、3月に1.75％到達で一旦様子見へ【解説：東京海上アセットマネジメント】（THE GOLD ONLINE（ゴールドオンライン））",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "35ba4bdb4dae6842"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea to move central bank outside Seoul in relocation drive",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y01K:0-south-korea-to-move-central-bank-outside-seoul-in-relocation-drive/",
+   "published_utc": "2026-12-23T01:00:01+00:00",
+   "title_original": "South Korea to move central bank outside Seoul in relocation drive",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e081a305cb4f8f13"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -449,6 +501,40 @@
    "live_wire": false,
    "manual": false,
    "id": "da5234620774c51f"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2hxNGNtZk04bk9WWmdIM2FUbGpjQWpTUlJiMjR6UXlpQ3Zhc0E5RHhSeXdCbVNEV0JrMHlmVWZ3aGI1eXZhS3ZrcVJraU9xMjUxVV80aEJDaC1JM0kwblB5aG9fekF4VlphaExQQUtOdFppdS1fWTgzYlR2V05VXzQ3V2FfN3NuZU8zOA?oc=5",
+   "published_utc": "2026-12-23T00:21:53+00:00",
+   "title_original": "US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e325f562ece0c6c7"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Intel reportedly taps TSMC for more Nova Lake chips",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9IRWZJYVl4RFhXQ3pZNDZxNFZDVVczdWI3MHFwUVNDSFAxVUM3SmROMy1CVmh0MkxmbWRTMV82NUo3MldKMHA1OEhOUmdlRjRUUVAzSk8zal9tLVRrc1NJTlp0SnVHM2Q1Ti1mQ3E0dUxOdy1waGsxSW1Ga1RPblp2NTQ2a1dKUVJSd1FadUEtck0?oc=5",
+   "published_utc": "2026-12-23T00:20:46+00:00",
+   "title_original": "Intel reportedly taps TSMC for more Nova Lake chips",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5b97c43e6cc92c4"
   },
   {
    "source_id": "investing_econ",
@@ -51948,94 +52034,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0fdcdcf3e0096eec"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea's exports top $1tr for 1st time as November shipments hit record",
-   "url": "https://www.koreaherald.com/article/10955282",
-   "published_utc": "2026-12-01T04:28:51+00:00",
-   "title_original": "Korea's exports top $1tr for 1st time as November shipments hit record",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c176ed31fb036697"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVdCTldDUENUSmVxdHpOMlJiTUdaYmNDa01vVkx2SEZUOUk2V1BXeXIxaDZveTdxUTRBcDMyRkd4VGpZdjdHRVhqSll0cHBycUF2YTFnVTVBdkhnbzJRcm9IZk9Ud2hRTC16cWYwMDhlNHEzQ2NhRXZ3YUxWaVlGdlpUVWgwdFU3N21wLWpfOWNFQjRqbkJid1ktTF9GQ2RsN0o2Ny1XZWpOU3JncFZBU3FR?oc=5",
-   "published_utc": "2026-12-01T04:26:38+00:00",
-   "title_original": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
-   "region": "taiwan",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d1d8f8a3f05a53e2"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "South Korea's exports reached a new high in November, with semiconductor proportion exceeding 50% for the first time",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkbUVhelBoZjliZ0VpT242YjlrVk5CMFdVbXlmSGdxOGxvYUx2dzU1aUx6bFhXS3hZZUFoMDdDRVVpNEpUVWdHY0c4bEVKYkFvYjlzaURxSnZnekxzVzRB?oc=5",
-   "published_utc": "2026-12-01T04:20:00+00:00",
-   "title_original": "韓國11月出口額再創新高 半導體占比首度突破5成",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "6cb44a2ff180fb37"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Why is Samsung Electronics stock climbing today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-climbing-today-93CH-5057408",
-   "published_utc": "2026-12-01T04:09:33+00:00",
-   "title_original": "Why is Samsung Electronics stock climbing today?",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "80be76d0f82d822e"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
-   "published_utc": "2026-12-01T04:00:00+00:00",
-   "title_original": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2bdb65a28ef032cb"
   },
   {
    "source_id": "manual_ia",
