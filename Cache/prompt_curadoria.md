@@ -7,25 +7,29 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T02:32:52.758948+00:00
+Última coleta: 2026-12-23T02:43:11.385973+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          903
+  🇯🇵 Japão          1069
+  🇨🇳 China          902
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
   - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
+  - [japan] The government tends to be optimistic in its economic forecasts, but can a private think tank make the right p
+  - [korea] The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase hou
   - [korea] Sejong, embraced by the Bank of Korea, leaps forward as an ‘economic and administrative capital’
   - [korea] Bank of Korea warns of potential risks in stabilizing the financial system... Beware of household loans and re
+  - [japan] Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports
   - [japan] Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk
   - [japan] BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show
   - [korea] BOK: “A 0.75-Percentage-Point Rate Hike Would Lower Seoul Apartment Prices by 11.3% After Two Years”
   - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
+  - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
   - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
   - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
   - [taiwan] US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe
-  - [taiwan] Intel reportedly taps TSMC for more Nova Lake chips
-  - [korea] “Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Ko
-  - [japan] Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk
-  - [korea] Key facts: SK hynix ends buyback early; Q3 profit 83.3 trillion won; Act may curb rivals
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T02:32:53+00:00",
+      "published_utc": "2026-12-23T02:43:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

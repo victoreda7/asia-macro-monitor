@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T02:32:52.758948+00:00",
- "collected_at_utc": "2026-12-23T02:32:52.758948+00:00",
+ "generated_at_utc": "2026-12-23T02:43:11.385973+00:00",
+ "collected_at_utc": "2026-12-23T02:43:11.385973+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 903,
+  "japan": 1069,
+  "china": 902,
   "taiwan": 321,
   "korea": 708
  },
- "elapsed_s": 35.4,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T02:24:43+00:00"
+   "newest": "2026-12-23T02:31:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T02:32:00+00:00"
+   "newest": "2026-12-23T02:32:10+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T02:21:15+00:00"
+   "newest": "2026-12-23T02:42:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:07:09+00:00"
+   "newest": "2026-12-22T23:09:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-23T11:00:00+09:00"
+   "newest": "2026-12-23T11:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:23:39+00:00"
+   "newest": "2026-12-23T02:30:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 262
+  "ked_global": 263
  },
  "items": [
   {
@@ -362,6 +362,40 @@
    "live_wire": false,
    "manual": false,
    "id": "8c729fe9baae3749"
+  },
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "The government tends to be optimistic in its economic forecasts, but can a private think tank make the right predictions? And what are the advantages and disadvantages of the Bank of Japan, which attracts a lot of attention? | Politics/Economy/Investment | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968069?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-23T02:30:00+00:00",
+   "title_original": "政府は〈楽観的になりがち〉な経済予測､では民間シンクタンクなら当てられるのか？そして注目度高い日銀との優劣は？ | 政治・経済・投資 | 東洋経済オンライン",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b178a0f32cbde226"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "키즈맘",
+   "title_en": "The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase household burden",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nWDFzMTJNSU5qRU5UX19xSVkwSEtxU2J0R0pqdTg0cjlhRGRoR0VTTnRXQ01UczlZRTI1YS1OYmQ1c1R3UjByUGpPTzlCY2thRG51aEZJMHE4VXNlRVkteWQyWkdrNHVy?oc=5",
+   "published_utc": "2026-12-23T02:30:00+00:00",
+   "title_original": "한국은행 기준금리 인상의 두 얼굴…서울 아파트값 낮추고 가계 부담 높인다",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8935f10892f29e10"
   },
   {
    "source_id": "gn_kr_bok",
@@ -397,6 +431,24 @@
    "live_wire": false,
    "manual": false,
    "id": "7756eedcb6c8d96b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47K009:0-japan-to-reclaim-3-5-trillion-yen-for-next-budget-tv-asahi-reports/",
+   "published_utc": "2026-12-23T02:15:00+00:00",
+   "title_original": "Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9904843a55cd20c1"
   },
   {
    "source_id": "tradingview_live",
@@ -501,6 +553,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27f30854c1fa8ac9"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "국민일보",
+   "title_en": "The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall by 10.2% one year later.”",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1USW9DZ2N5c19tYWt4R1Y1UThlX3dfUWtWWGlIS2ZyTXAzS2Q1MVIzM3NDcE9tcWtrV3d6UDJScm9wLWFVT0RxZkJ5TzVtOHJIZHJ4NUJzenA?oc=5",
+   "published_utc": "2026-12-23T02:00:00+00:00",
+   "title_original": "한은 “기준금리 0.75% 포인트 오르면 1년 뒤 서울 아파트값 10.2% 하락 효과”",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d6a331c46356f53a"
   },
   {
    "source_id": "gn_kr_bok",
@@ -11784,9 +11853,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVG1KMTlPWE1rNURuTFI3Mm12bVhFQzU4aUhnckFJQXVsRnc1RVlleldnVWYxWFFFMjlab1pMSXRLd2E0Szd2ZEswTmFJbkpTOFB1S1RkOE9NR0t3TlFUMEh3b2kydTFTeFBOZlo3Qm5pcnNlQTVKdk85RlpOM3NfN0tmZjVEdXJi?oc=5",
    "published_utc": "2026-12-18T01:45:19+00:00",
    "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
    "region": "china",
@@ -11798,7 +11867,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4ff9c9593efdee0a"
+   "id": "dca39d1bd32940d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51971,75 +52040,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8b62ac21f56d5823"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "币界网",
-   "title_en": "The People's Bank of China's reverse repurchase operation net invested 313.5 billion yuan on the day",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FVzFXNXdOQ1Vub0RVOVNpXzVkTVlnR2pDaVNzbE96TVRsSnNvNzRnLTJFdDB6T1ZZSEZvUTE1UDRvcWdUYjB3ek5WbFp4UDFw?oc=5",
-   "published_utc": "2026-12-01T07:39:55+00:00",
-   "title_original": "中国央行逆回购操作当日净投放3135亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ced5118a44a4f0d1"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix denies report it plans to build DRAM chip plant in Ohio",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46S003:0-sk-hynix-denies-report-it-plans-to-build-dram-chip-plant-in-ohio/",
-   "published_utc": "2026-12-01T07:39:39+00:00",
-   "title_original": "SK Hynix denies report it plans to build DRAM chip plant in Ohio",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a2a8692030cb0f36"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Food supermarkets are in a 30% deficit in fiscal 2025",
-   "url": "https://news.yahoo.co.jp/pickup/6604687?source=rss",
-   "published_utc": "2026-12-01T07:34:55+00:00",
-   "title_original": "食品スーパー苦境 25年度3割赤字",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8074ee578ffed66c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "대전일보",
-   "title_en": "Although the base interest rate has risen... Bank deposit strategy based on liquidity",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SU1FlSWV2UnpCUGlWV0tYdWFZQXczaUI0eDRHYjI2cV9NdG41empFcXkwM1lNbWk2UllIanZrbVBsWGZjQXhyVEdqdV9HTkx0V0hjOHZwaXBiemJycDZVeEdoSm9VZWhMRWNmMGo0NNIBc0FVX3lxTE9YcEJJTU9fSnZlUndYazZDRC1aY1RndEE4SDJVaG9DYjQ2UFBwVlRtdTlSUy1kRU1yUjFLcTBiVUo2MW5YSmRUWmJPMUIyY2UwS3FRRk5JOXowZ094cG5rY0Z6MlFKWUpqUnNuTlBXMDJkY0U?oc=5",
-   "published_utc": "2026-12-01T07:25:00+00:00",
-   "title_original": "기준금리 올랐지만…유동성에 갈린 은행권 예금 전략",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b4e54e364e8b6806"
   },
   {
    "source_id": "manual_ia",
