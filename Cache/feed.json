@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T03:22:53.130123+00:00",
- "collected_at_utc": "2026-12-23T03:22:53.130123+00:00",
+ "generated_at_utc": "2026-12-23T03:32:49.675974+00:00",
+ "collected_at_utc": "2026-12-23T03:32:49.675974+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
+  "japan": 1068,
   "china": 901,
   "taiwan": 320,
-  "korea": 709
+  "korea": 711
  },
- "elapsed_s": 34.9,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 48,
+   "count": 49,
    "error": "",
-   "newest": "2026-12-23T10:19:17+08:00"
+   "newest": "2026-12-23T11:14:22+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T03:18:09+00:00"
+   "newest": "2026-12-23T03:18:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T02:18:20+00:00"
+   "newest": "2026-12-23T02:31:10+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:07:39+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T12:16:20+09:00"
+   "newest": "2026-12-23T12:26:39+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T03:19:30+00:00"
+   "newest": "2026-12-23T03:31:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,30 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:02:41+00:00"
+   "newest": "2026-12-23T03:19:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 267
+  "ked_global": 268
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "조선일보",
+   "title_en": "The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 11% after two years.”",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXB2Q1YtZlkyQ1Nsckl4R0c5YlNxbE5NRWJ6SkRuMDJ2aVVWelZEOVlnTktuLWVrclRWMVkzWjR0NnI5VHhPYjhGS3p3OS1aMEpLaU41ckJXRlk5ZF9kcmhuN0xYbWY4NldWV3oyV1B3dXh0dk50UWZ5OUlOU0hiUUx3eGtQaTZsWHJBRUp3?oc=5",
+   "published_utc": "2026-12-23T03:19:00+00:00",
+   "title_original": "한은 \"기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "78f5fdfdcd479c0d"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -863,6 +880,23 @@
    "live_wire": true,
    "manual": false,
    "id": "6b89244dddeeb583"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea to move central bank out of Seoul in regional push, sparking protest",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y00Q:0-south-korea-to-move-central-bank-out-of-seoul-in-regional-push-sparking-protest/",
+   "published_utc": "2026-12-23T01:24:53+00:00",
+   "title_original": "South Korea to move central bank out of Seoul in regional push, sparking protest",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ac304a22304bad98"
   },
   {
    "source_id": "tradingview_live",
@@ -52003,40 +52037,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c75af354e7d046c0"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Main Points of the Study Group on Government Debt Management (11th Round)",
-   "url": "https://www.mof.go.jp/english/about_mof/councils/study_gov_debt_management/d20261029e.html",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "Main Points of the Study Group on Government Debt Management (11th Round)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0410b91bbc7185c"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Key Points of the 121st Meeting of JGB Market Special Participants",
-   "url": "https://www.mof.go.jp/english/about_mof/councils/jgbsp/pd-121th.html",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "Key Points of the 121st Meeting of JGB Market Special Participants",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "62d2ebd1b2cb3ba3"
   },
   {
    "source_id": "manual_ia",

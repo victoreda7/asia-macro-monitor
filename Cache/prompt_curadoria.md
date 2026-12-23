@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T03:22:53.130123+00:00
+Última coleta: 2026-12-23T03:32:49.675974+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
+  🇯🇵 Japão          1068
   🇨🇳 China          901
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  709
+  🇰🇷 Coreia do Sul  711
 
 ## O que já está no feed (não repita)
 
+  - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
   - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
   - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
   - [korea] South Korea to Move Central Bank Out of Seoul
@@ -47,6 +48,7 @@ Total: 3000 manchetes
   - [korea] BOK union chief declares 'all-out war' on government over central bank relocation
   - [korea] South Korea to move central bank outside Seoul in relocation drive
   - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
+  - [korea] South Korea to move central bank out of Seoul in regional push, sparking protest
   - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
   - [japan] Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen
   - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wai
   - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
   - [japan] As the underlying price index reaches 2%, some members say the policy interest rate will "quickly return to th
-  - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
-  - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T03:22:53+00:00",
+      "published_utc": "2026-12-23T03:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
