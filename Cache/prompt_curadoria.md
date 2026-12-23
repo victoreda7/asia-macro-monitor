@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T07:03:08.344080+00:00
+Última coleta: 2026-12-23T07:12:55.958213+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
+  🇯🇵 Japão          1081
   🇨🇳 China          888
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
+  - [japan] Japan's Nikkei retreats as plunge in US chip stocks hits technology sector
   - [korea] Protest against BOK relocation
   - [japan] Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news
   - [japan] Some BOJ policymakers called for early shift to neutral rate: Oct. minutes
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [japan] BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027
   - [japan] Macroscope: Bank of Japan interest rate hike, management choices facing small and medium-sized enterprises, in
   - [japan] Prime Minister Takaichi announces FY2027 budget proposal of 151.7 trillion yen, the highest ever (TV Asahi Net
+  - [korea] The Bank of Korea said, “Increasing the interest rate by 0.75% will have the effect of reducing apartment pric
   - [korea] Former Monetary Policy Committee members oppose relocation of the Bank of Korea to regional areas... “Undermin
   - [korea] The Bank of Korea said, “Increasing the base interest rate by 0.75% has the effect of reducing Seoul house pri
   - [japan] Next year's budget proposal is the largest ever at 151.7 trillion yen Prime Minister Takaichi ``responds to ne
@@ -50,13 +53,10 @@ Total: 3000 manchetes
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
   - [japan] Prime Minister Takaichi announces that the total budget for next year is expected to be 151.7 trillion yen, th
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
+  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
   - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
   - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
-  - [japan] [Breaking News] Next fiscal year's budget bill will be the highest ever at 151.7 trillion yen Prime Minister T
-  - [japan] [Breaking news] Prime Minister Takaichi announces next year's budget plan to be 151.7 trillion yen, the larges
-  - [japan] Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi 
-  - [japan] Total expenditures in FY2017 general account budget bill expected to reach record high of 151.7 trillion yen -
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T07:03:08+00:00",
+      "published_utc": "2026-12-23T07:12:56+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
