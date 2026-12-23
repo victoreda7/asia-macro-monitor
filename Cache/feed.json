@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T08:36:05.286017+00:00",
- "collected_at_utc": "2026-12-23T08:36:05.286017+00:00",
+ "generated_at_utc": "2026-12-23T08:42:51.700365+00:00",
+ "collected_at_utc": "2026-12-23T08:42:51.700365+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1083,
-  "china": 887,
-  "taiwan": 314,
-  "korea": 716
+  "japan": 1081,
+  "china": 891,
+  "taiwan": 313,
+  "korea": 715
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T08:24:59+00:00"
+   "newest": "2026-12-23T08:37:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:20:06+00:00"
+   "newest": "2026-12-23T03:09:55+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T08:31:37+00:00"
+   "newest": "2026-12-23T08:41:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,83 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:13:00+00:00"
+   "newest": "2026-12-23T07:45:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 299
+  "ked_global": 300
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223001080:0-table-king-yuan-electronics-3q-net-profit-nt-2-64b-vs-nt-2-30b/",
+   "published_utc": "2026-12-23T08:40:00+00:00",
+   "title_original": "Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1dcb85915d65c8b5"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223001063:0-table-king-yuan-electronics-2q-net-profit-nt-2-49b-vs-nt-2-18b/",
+   "published_utc": "2026-12-23T08:38:00+00:00",
+   "title_original": "Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "42ba23070b0a4ed3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y070:0/",
+   "published_utc": "2026-12-23T08:35:54+00:00",
+   "title_original": "China pondera restrições mais amplas à exportação de terras raras em meio ao impasse sobre o projeto de lei dos EUA sobre chips, segundo fontes",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "f37c60dc3bfc30be"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47Y00M:0-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+   "published_utc": "2026-12-23T08:35:20+00:00",
+   "title_original": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1e2103b906adff4d"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -1205,6 +1275,23 @@
    "id": "5e8c7d675f8684e3"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
+   "published_utc": "2026-12-23T04:49:00+00:00",
+   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f325da43704263d7"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk",
@@ -1559,23 +1646,6 @@
    "live_wire": false,
    "manual": false,
    "id": "78f5fdfdcd479c0d"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
-   "published_utc": "2026-12-23T03:23:00+00:00",
-   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f325da43704263d7"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2286,23 +2356,6 @@
    "id": "35ba4bdb4dae6842"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant",
-   "url": "https://www.tradingview.com/news/tradingview:9f49a1304850f:0-key-facts-tsmc-reports-november-revenue-up-63-5-announces-22-6-billion-texas-plant/",
-   "published_utc": "2026-12-23T01:00:00+00:00",
-   "title_original": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "731bcac67de282d0"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "As the underlying price index reaches 2%, some members say the policy interest rate will \"quickly return to the neutral level\" - Summary of the Bank of Japan's October meeting (Reuters)",
@@ -2408,24 +2461,6 @@
    "id": "71a5493ad051a4a1"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "BoJ Minutes: Economy Is Stronger Buy May Need More Support",
-   "url": "https://www.tradingview.com/news/dpa_afx:b2ca9f6361853:0-boj-minutes-economy-is-stronger-buy-may-need-more-support/",
-   "published_utc": "2026-12-23T00:24:49+00:00",
-   "title_original": "BoJ Minutes: Economy Is Stronger Buy May Need More Support",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a7acd7998fdf9f00"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)",
@@ -2494,23 +2529,6 @@
    "id": "5b894a4ffbbd6c15"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222006639:0-nikkei-slips-0-3-dragged-by-chip-related-stocks-market-talk/",
-   "published_utc": "2026-12-23T00:10:00+00:00",
-   "title_original": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "43af7bb4ec2c624c"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "서울경제TV",
    "title_en": "Review of mobilizing the Bank of Korea’s issuing power for low-income finance resources… Concerns about monetary policy misalignment",
@@ -2527,23 +2545,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d1b3ef267e78f3d2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: SK hynix ends buyback early; Q3 profit 83.3 trillion won; Act may curb rivals",
-   "url": "https://www.tradingview.com/news/tradingview:1f009df17c6da:0-key-facts-sk-hynix-ends-buyback-early-q3-profit-83-3-trillion-won-act-may-curb-rivals/",
-   "published_utc": "2026-12-23T00:00:00+00:00",
-   "title_original": "Key facts: SK hynix ends buyback early; Q3 profit 83.3 trillion won; Act may curb rivals",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7c34694e69f28a8c"
   },
   {
    "source_id": "boj_whatsnew",
@@ -2702,7 +2703,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
    "published_utc": "2026-12-22T22:00:00+00:00",
@@ -2959,7 +2960,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "How the US Is Tightening Its Squeeze on China’s Chip Access",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYy1Za2I0clFubnhiMDBwNWN4QUVzOFF2WkdrRF9ZUzlTMnJkVnd1UHdjXzBnc19ySFBRbnNHZjlPZmlDb1ZQTUo4akV3ckVNcXR2cE8zTXdDal9FdVpDbkVCT1UySlRfcGVYVF9UbFlHcWhzNGpFOTFfRVF4aG84MzBReVVMa0pSV1NSZ3oxbFJMUWNvelA4NVVRZHpxWjhLUXdNaEhBT2VucUxrZmdCTlEzQzlTc2dWRWRMUVRGOUZxRlk?oc=5",
    "published_utc": "2026-12-22T18:42:57+00:00",
@@ -3166,23 +3167,6 @@
    "id": "8880447a654cc92f"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
-   "published_utc": "2026-12-22T15:01:32+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "923f5cc931b1cd9b"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Chinese semiconductor body calls for countermeasures against US action",
@@ -3387,6 +3371,23 @@
    "live_wire": true,
    "manual": false,
    "id": "368e0a9a832e44e6"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
+   "published_utc": "2026-12-22T12:18:15+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4261ae6834c75bd1"
   },
   {
    "source_id": "gn_kr_ked",
