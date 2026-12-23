@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T11:03:08.353199+00:00",
- "collected_at_utc": "2026-12-23T11:03:08.353199+00:00",
+ "generated_at_utc": "2026-12-23T11:12:49.701022+00:00",
+ "collected_at_utc": "2026-12-23T11:12:49.701022+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1079,
+  "japan": 1078,
   "china": 902,
   "taiwan": 313,
-  "korea": 706
+  "korea": 707
  },
- "elapsed_s": 53.5,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T10:03:27+00:00"
+   "newest": "2026-12-23T10:20:04+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T11:02:03+00:00"
+   "newest": "2026-12-23T11:05:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T10:24:38+00:00"
+   "newest": "2026-12-23T11:00:54+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:30:24+00:00"
+   "newest": "2026-12-23T11:07:07+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T19:48:00+09:00"
+   "newest": "2026-12-23T20:04:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T19:26:58+09:00"
+   "newest": "2026-12-23T19:26:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T11:01:46+00:00"
+   "newest": "2026-12-23T11:11:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T10:08:54+00:00"
+   "newest": "2026-12-23T11:02:25+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:51:54+00:00"
+   "newest": "2026-12-23T11:00:44+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 314
+  "ked_global": 315
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aWGt6WlFTZzR2WHY2dmUzNkotTjNBVnJmbHdkdEp0ZVdmdFJuMWE1c2lxT2hwYXdLcnJXbl9ha3RyVWMtX0VFRVRsWExqSmZxWGM2aU1CWVo4X0FmS1plUmxpb1p2cWJCUjctTE41ZFQ5TUJpUk4wcTZMRQ?oc=5",
+   "published_utc": "2026-12-23T11:07:07+00:00",
+   "title_original": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf2f1346a9ca96f8"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(LEAD) BOK says it will explain position throughout relocation process",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVEhLeHl6TzhCVU9wSWdOVWF0YzVRVktfSGYxcXQ1V1lkMU1qamlPNGd0ejNVVTkyeXNsemxLalFlMi0xUV81dUxKS1V2ZjZlR1BjLWdWMDk5UQ?oc=5",
+   "published_utc": "2026-12-23T11:00:44+00:00",
+   "title_original": "(LEAD) BOK says it will explain position throughout relocation process",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "69ea73e9ba91539c"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -364,11 +398,11 @@
    "id": "9f64f494dc68f5dd"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X1DU:0-major-chip-gear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china/",
-   "published_utc": "2026-12-23T11:00:00+00:00",
+   "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
+   "published_utc": "2026-12-23T11:00:40+00:00",
    "title_original": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
    "region": "china",
    "topics": [
@@ -378,7 +412,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "ef6ef534c185674f"
+   "id": "edc6ab3e1ce97c9f"
   },
   {
    "source_id": "tradingview_live",
@@ -396,6 +430,23 @@
    "live_wire": true,
    "manual": false,
    "id": "76d5b903586e72c9"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg",
+   "title_en": "China Imposes Record Fines on Japan Firms Over Mineral Exports",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1E5al9fcHBnZVR6NV9LUGtGSGl3T0pMSVBXQUJ4aXlwQVhTcHdvbnBhbkJPejNEeVYtcDNhdWVaN0hHZ2tsc0RHZF93VW0xSG5rUDBWX2tybUF6SmlMcE1nUG5YWnhkOUxQZE1RZVl6UzRfWFV1RjY1cjdDMnVGdXRYR0lBdHJWMXE3bVNDcmVXVFNxdVhZV1hmRWxqYnNzeWowSF9ZempFQWRmMTg5WG85RQ?oc=5",
+   "published_utc": "2026-12-23T10:20:04+00:00",
+   "title_original": "China Imposes Record Fines on Japan Firms Over Mineral Exports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "990674eac20037ea"
   },
   {
    "source_id": "tradingview_live",
@@ -1064,23 +1115,6 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg",
-   "title_en": "China Imposes Record Fines on Japan Firms Over Mineral Exports",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1E5al9fcHBnZVR6NV9LUGtGSGl3T0pMSVBXQUJ4aXlwQVhTcHdvbnBhbkJPejNEeVYtcDNhdWVaN0hHZ2tsc0RHZF93VW0xSG5rUDBWX2tybUF6SmlMcE1nUG5YWnhkOUxQZE1RZVl6UzRfWFV1RjY1cjdDMnVGdXRYR0lBdHJWMXE3bVNDcmVXVFNxdVhZV1hmRWxqYnNzeWowSF9ZempFQWRmMTg5WG85RQ?oc=5",
-   "published_utc": "2026-12-23T06:38:00+00:00",
-   "title_original": "China Imposes Record Fines on Japan Firms Over Mineral Exports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "990674eac20037ea"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
    "title_en": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnc1a19KWWRNYWU1bUxndmV0a2stb3BzRU1XQ3MwNE5NdF90MDJ5OGs5OVpZdFhyTGRHSEFGbS03UU9NNThNNXZOOW9NTnE1NXhMNTY1ejFOaFJYcE5Ka2hIWG9CLTREaGxwTUtpTmd0TnhZM3d2LXd2X1RraFVXVjd2Q2hCVVE1UUMyOUctbENDMVBWb01JbjlKQXNHVS15ek5jek5ITkJ0ZHFKQWFvOVo3Qlc1QQ?oc=5",
    "published_utc": "2026-12-23T06:36:00+00:00",
@@ -1499,23 +1533,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62d698613eb936cb"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aWGt6WlFTZzR2WHY2dmUzNkotTjNBVnJmbHdkdEp0ZVdmdFJuMWE1c2lxT2hwYXdLcnJXbl9ha3RyVWMtX0VFRVRsWExqSmZxWGM2aU1CWVo4X0FmS1plUmxpb1p2cWJCUjctTE41ZFQ5TUJpUk4wcTZMRQ?oc=5",
-   "published_utc": "2026-12-23T05:07:07+00:00",
-   "title_original": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf2f1346a9ca96f8"
   },
   {
    "source_id": "investing_live",
@@ -2084,6 +2101,23 @@
    "id": "c25fcea32807145d"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's Nikkei retreats as drop in US chip stocks hits technology sector",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y01Y:0/",
+   "published_utc": "2026-12-23T02:49:50+00:00",
+   "title_original": "Nikkei do Japão recua à medida que queda nas ações de chips dos EUA atinge o setor de tecnologia",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "689561c5ea29fec8"
+  },
+  {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
    "title_en": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
@@ -2482,7 +2516,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -2494,7 +2528,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52039,40 +52073,6 @@
    "live_wire": false,
    "manual": false,
    "id": "00e70048cc0ae3f7"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Bank of Japan Accounts (November 30)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
-   "published_utc": "2026-12-02T01:00:00+00:00",
-   "title_original": "Bank of Japan Accounts (November 30)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "428f5ecfd7f55152"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
-   "published_utc": "2026-12-01T23:50:00+00:00",
-   "title_original": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6afed31cf727034a"
   },
   {
    "source_id": "manual_ia",
