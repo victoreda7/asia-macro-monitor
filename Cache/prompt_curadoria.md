@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T05:32:52.189758+00:00
+Última coleta: 2026-12-23T05:42:55.074235+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          897
+  🇯🇵 Japão          1070
+  🇨🇳 China          896
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  714
 
 ## O que já está no feed (não repita)
 
+  - [korea] Former Monetary Policy Committee members oppose relocation of the Bank of Korea to regional areas... “Undermin
+  - [japan] Next year's budget proposal is the largest ever at 151.7 trillion yen Prime Minister Takaichi ``responds to ne
   - [japan] BOJ October Meeting Minutes 2% price stability is important, positive/cautious opinion on interest rate hike (
   - [japan] On December 18th, the Bank of Japan raised interest rates to 1.5% and also mentioned wage increases. Confirm h
   - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
   - [korea] South Korea to Move Central Bank Out of Seoul
   - [china] The central bank launches 117 billion yuan overnight reverse repurchase operation
-  - [korea] The Bank of Korea states, "If the base interest rate is raised by 0.75 percentage points, Seoul apartment pric
-  - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T05:32:52+00:00",
+      "published_utc": "2026-12-23T05:42:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
