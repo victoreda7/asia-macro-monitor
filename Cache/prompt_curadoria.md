@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T13:23:48.141490+00:00
+Última coleta: 2026-12-23T13:32:53.412980+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          906
+  🇯🇵 Japão          1070
+  🇨🇳 China          907
   🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  701
 
 ## O que já está no feed (não repita)
 
+  - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
+  - [china] Rare-Earth Stocks Rally as China Weighs Retaliation Over U.S. Chip Curbs
   - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
   - [china] China fines two Japanese firms over gallium exports
   - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
-  - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
   - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
   - [china] China mulls broader restrictions on rare earth exports: sources
-  - [china] Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T13:23:48+00:00",
+      "published_utc": "2026-12-23T13:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
