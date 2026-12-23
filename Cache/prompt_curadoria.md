@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T13:32:53.412980+00:00
+Última coleta: 2026-12-23T13:42:53.454637+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          907
-  🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  701
+  🇯🇵 Japão          1072
+  🇨🇳 China          908
+  🇹🇼 Taiwan         321
+  🇰🇷 Coreia do Sul  699
 
 ## O que já está no feed (não repita)
 
+  - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
+  - [japan] The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly es
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [china] Rare-Earth Stocks Rally as China Weighs Retaliation Over U.S. Chip Curbs
   - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
@@ -42,6 +44,7 @@ Total: 3000 manchetes
   - [china] Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
+  - [china] FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [korea] (LEAD) BOK says it will explain position throughout relocation process
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [japan] Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session,
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
   - [china] Weekly Recap: Applied Materials reports record revenue and shares fall on China export threat
   - [china] Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
-  - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
-  - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
-  - [china] China mulls broader restrictions on rare earth exports: sources
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T13:32:53+00:00",
+      "published_utc": "2026-12-23T13:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

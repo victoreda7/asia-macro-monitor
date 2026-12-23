@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T13:32:53.412980+00:00",
- "collected_at_utc": "2026-12-23T13:32:53.412980+00:00",
+ "generated_at_utc": "2026-12-23T13:42:53.454637+00:00",
+ "collected_at_utc": "2026-12-23T13:42:53.454637+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 907,
-  "taiwan": 322,
-  "korea": 701
+  "japan": 1072,
+  "china": 908,
+  "taiwan": 321,
+  "korea": 699
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T13:29:02+00:00"
+   "newest": "2026-12-23T13:39:23+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T22:31:33+09:00"
+   "newest": "2026-12-23T22:34:24+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 26,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T13:32:00+00:00"
+   "newest": "2026-12-23T13:42:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T13:00:03+00:00"
+   "newest": "2026-12-23T13:32:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 329
+  "ked_global": 330
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96518",
+   "published_utc": "2026-12-23T13:34:24+00:00",
+   "title_original": "第2次補正予算案の概要判明 ガソリン価格支援やサイバー対策",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "501ca771dc5eb3a0"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly established \"Strong and Prosperous Japan\" investment quota will be around 7.9 trillion yen.The policy decided by the Cabinet on the 25th (NTV NEWS NNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNExWUll1RE95anR4WUZQQ0ZPd25Mbnp6dGRTbTJCT1JkRzdQLU1acFc4dWp3VGxHc1NCdGNTamMxbmZpSFl2eDg0OXY0cm9zaWl0aUUzZ2dpX3NFajJCTTJHWU1lZlRnSVAxTXFNbDlzdFlYT2UwV01HTC1OXzQ?oc=5",
+   "published_utc": "2026-12-23T13:32:01+00:00",
+   "title_original": "来年度予算案の総額、過去最大151兆7000億円程度の見通し 新設の「強く豊かな日本」投資枠は7兆9000億円程度に 25日に閣議決定の方針（日テレNEWS NNN）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "38e392cf2dbbf88f"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -774,6 +810,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5e8c7d675f8684e3"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
+   "published_utc": "2026-12-23T11:06:30+00:00",
+   "title_original": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "32da632aa7ce79d4"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -1702,7 +1755,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "Japan Unveils Record ¥151.7 Trillion Budget for Next Year",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTlVRTZkODF6RmZDUGhidWVkS2M5MkphX3I5V0N4T19UTEhKUzV3X1hYR1NNbmFuTUpTQi0yRGxjNktnbW96NUlFX3lXclYybUNWTEw0bk11Q0djdm8yeWhYZkNWWXpPdUdjajhHUGFMVS00TzZDbHV6b0IwWnQ1d0p2eXZYbzRveFZuNHlfcGI5UnlfWmpPay1jRnFCTU1GZTNjVXFITEZOQjgxOWxqWkFOcWM4bzR6T0VGZk84cjI?oc=5",
-   "published_utc": "2026-12-23T06:05:38+00:00",
+   "published_utc": "2026-12-23T06:05:00+00:00",
    "title_original": "Japan Unveils Record ¥151.7 Trillion Budget for Next Year",
    "region": "japan",
    "topics": [
@@ -52014,57 +52067,6 @@
    "live_wire": false,
    "manual": false,
    "id": "31d7b09aa81d09ba"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix rise on U.S. tech rally",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EYXBQUERGenh1ZEItcDE4UEhlYmJKZDJiQ1UyZkRhVG1SLXJzRlRwYThROVpwanVQUzl4VGlvdk56VUZYYnhGWFBYV3h6RklNTkpWakZEbw?oc=5",
-   "published_utc": "2026-12-02T02:28:37+00:00",
-   "title_original": "Samsung Electronics, SK hynix rise on U.S. tech rally",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a814681e85c59e95"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Govt. to buy existing homes to expand rental housing supply",
-   "url": "https://www.koreaherald.com/article/10956539",
-   "published_utc": "2026-12-02T02:27:12+00:00",
-   "title_original": "Govt. to buy existing homes to expand rental housing supply",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b5ead603de7bf4e4"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN08wX24tR1JFek9idGZEUDdCWlpyYXJXYjNiOU5LbTJXQVhFX1ZQZG04ZldNSFVFSV9kUjFBQWVDOURKMHdqSXF5YllQNTVKbFlNczBZV0R0OGRESURUUk1qcXVjdjNRaExndFhVbnlNOWNZWkJUejJFUmJIU3JFQzM2ektZcEF5U2JtMW1ZVmc0V2x2bHc?oc=5",
-   "published_utc": "2026-12-02T02:14:28+00:00",
-   "title_original": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cb9502f313b523f6"
   },
   {
    "source_id": "manual_ia",
