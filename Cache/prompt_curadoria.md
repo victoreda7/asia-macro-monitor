@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T18:22:52.439479+00:00
+Última coleta: 2026-12-23T18:32:52.999730+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -17,7 +17,10 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
+  - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
   - [china] Chip equipment stocks face biggest risk from tighter China export curbs
+  - [china] US-China Chip Fight Spills Into Rare Earths — Why USAR Stock Is Surging
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Trump Wants Only Nvidia's Top Chips Kept From China
   - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
@@ -43,7 +46,6 @@ Total: 3000 manchetes
   - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
   - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
-  - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet AI Demand For Advanced Chips And Advanced Packaging
   - [taiwan] TSMC to issue NT$6.9 billion in green bonds
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: Takaichi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK union marches toward presidential office after head-shaving protest
   - [taiwan] AI drives 33rd consecutive month of industrial production growth
   - [china] China imposes hefty fines on Japanese firms for illegal critical mineral exports
-  - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
-  - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T18:22:52+00:00",
+      "published_utc": "2026-12-23T18:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
