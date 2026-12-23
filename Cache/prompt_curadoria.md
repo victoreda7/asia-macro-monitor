@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T07:53:10.361978+00:00
+Última coleta: 2026-12-23T08:02:49.223710+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1082
+  🇯🇵 Japão          1083
   🇨🇳 China          888
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  716
+  🇰🇷 Coreia do Sul  715
 
 ## O que já está no feed (não repita)
 
@@ -37,6 +37,7 @@ Total: 3000 manchetes
   - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
+  - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
   - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
   - [japan] Japan Unveils Record ¥151.7 Trillion Budget for Next Year
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] “The next difference of opinion may be the base interest rate”... Bank of Korea relocation to regional areas a
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Asia rare earth stocks jump as China retaliation fears grow over U.S. chip curbs
-  - [japan] Japan unveils record 151.7 trillion yen budget for fiscal 2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T07:53:10+00:00",
+      "published_utc": "2026-12-23T08:02:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
