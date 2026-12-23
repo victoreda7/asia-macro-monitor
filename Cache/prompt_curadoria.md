@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T07:32:52.663676+00:00
+Última coleta: 2026-12-23T07:43:09.943233+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
-  🇨🇳 China          888
+  🇯🇵 Japão          1079
+  🇨🇳 China          889
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] China fines Japanese rare-earth companies over export violations
+  - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
   - [china] China to fine Japanese rare-earth companies over export violations
+  - [japan] Total budget for FY2017, record high of 151 trillion yen, government bond issuance of 39 trillion yen, tax rev
   - [japan] Budget proposal for FY2027 is expected to be the largest total in history at around 151.7 trillion yen
   - [korea] South Korea shares end higher after Trump comments on chip export bill
   - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
@@ -26,6 +29,7 @@ Total: 3000 manchetes
   - [japan] Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news
   - [japan] Some BOJ policymakers called for early shift to neutral rate: Oct. minutes
   - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
+  - [korea] South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest
   - [korea] BOK-government rift deepens as union vows 'all-out war' over relocation
   - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
   - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan unveils record 151.7 trillion yen budget for fiscal 2027
   - [japan] Japan's new government debt for next fiscal year will total $244 billion
   - [japan] 2027 budget proposal of 151.7 trillion yen announced by Prime Minister Takaichi, national debt of 39.5 trillio
-  - [japan] BoJ Minutes: Economy Stronger But May Need More Support
-  - [japan] Prime Minister Takaichi announces that the total budget for next year is expected to be 151.7 trillion yen, th
-  - [korea] South Korean plan to move central bank out of Seoul sparks union protest
-  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T07:32:53+00:00",
+      "published_utc": "2026-12-23T07:43:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

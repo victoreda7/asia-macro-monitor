@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T07:32:52.663676+00:00",
- "collected_at_utc": "2026-12-23T07:32:52.663676+00:00",
+ "generated_at_utc": "2026-12-23T07:43:09.943233+00:00",
+ "collected_at_utc": "2026-12-23T07:43:09.943233+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1080,
-  "china": 888,
+  "japan": 1079,
+  "china": 889,
   "taiwan": 314,
   "korea": 718
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T07:22:55+00:00"
+   "newest": "2026-12-23T07:40:07+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T07:08:35+00:00"
+   "newest": "2026-12-23T07:40:42+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T16:26:08+09:00"
+   "newest": "2026-12-23T16:33:27+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T07:21:21+00:00"
+   "newest": "2026-12-23T07:42:33+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:54:34+00:00"
+   "newest": "2026-12-23T07:27:57+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:30:52+00:00"
+   "newest": "2026-12-23T07:30:54+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 292
+  "ked_global": 293
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "China fines Japanese rare-earth companies over export violations",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations",
+   "published_utc": "2026-12-23T07:43:08.143920+00:00",
+   "title_original": "China fines Japanese rare-earth companies over export violations",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "762426f6e74dd0de"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Stock prices fall Sell orders centered on semiconductor-related stocks",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96158",
+   "published_utc": "2026-12-23T07:33:27+00:00",
+   "title_original": "株価 値下がり 半導体関連銘柄を中心に売り注文",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0524725942637d21"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -364,8 +398,26 @@
    "id": "03312a5b85fc0589"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Total budget for FY2017, record high of 151 trillion yen, government bond issuance of 39 trillion yen, tax revenue ``approaching 100 trillion yen'' announced by Prime Minister Takaichi (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmhuTlRhMnRsdnpFV1pmV1VwRDNVQjZOZnJxYVBMRTNYSGdodkxBdFYxa3RsOFE5NGhLS3dGb0pwbkM0T2d4WWJka3BnVmJTV1JRRGFta3pudV9nQ3BpOTZENS1hTHViSHZKazRoVW1tTks2azBoVlR0a0RhMEU?oc=5",
+   "published_utc": "2026-12-23T07:27:57+00:00",
+   "title_original": "27年度予算総額、過去最大151兆円 国債発行39兆円、税収「100兆円に迫る」 高市首相表明（時事通信）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a71a894f3756a096"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget proposal for FY2027 is expected to be the largest total in history at around 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T07:26:08+00:00",
@@ -379,7 +431,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4a264f218691ef8a"
+   "id": "fab881f3effbec4b"
   },
   {
    "source_id": "tradingview_live",
@@ -502,6 +554,23 @@
    "live_wire": false,
    "manual": false,
    "id": "990674eac20037ea"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnc1a19KWWRNYWU1bUxndmV0a2stb3BzRU1XQ3MwNE5NdF90MDJ5OGs5OVpZdFhyTGRHSEFGbS03UU9NNThNNXZOOW9NTnE1NXhMNTY1ejFOaFJYcE5Ka2hIWG9CLTREaGxwTUtpTmd0TnhZM3d2LXd2X1RraFVXVjd2Q2hCVVE1UUMyOUctbENDMVBWb01JbjlKQXNHVS15ek5jek5ITkJ0ZHFKQWFvOVo3Qlc1QQ?oc=5",
+   "published_utc": "2026-12-23T06:36:00+00:00",
+   "title_original": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1f7f9f1d424b6d4f"
   },
   {
    "source_id": "korea_herald_biz",
@@ -1032,23 +1101,6 @@
    "id": "5e8c7d675f8684e3"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
-   "published_utc": "2026-12-23T04:49:00+00:00",
-   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f325da43704263d7"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk",
@@ -1372,23 +1424,6 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
-   "title_en": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnc1a19KWWRNYWU1bUxndmV0a2stb3BzRU1XQ3MwNE5NdF90MDJ5OGs5OVpZdFhyTGRHSEFGbS03UU9NNThNNXZOOW9NTnE1NXhMNTY1ejFOaFJYcE5Ka2hIWG9CLTREaGxwTUtpTmd0TnhZM3d2LXd2X1RraFVXVjd2Q2hCVVE1UUMyOUctbENDMVBWb01JbjlKQXNHVS15ek5jek5ITkJ0ZHFKQWFvOVo3Qlc1QQ?oc=5",
-   "published_utc": "2026-12-23T03:37:00+00:00",
-   "title_original": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1f7f9f1d424b6d4f"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
    "title_en": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
    "published_utc": "2026-12-23T03:30:00+00:00",
@@ -1403,6 +1438,23 @@
    "live_wire": false,
    "manual": false,
    "id": "fc894f22896a4e19"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
+   "published_utc": "2026-12-23T03:23:00+00:00",
+   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f325da43704263d7"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1420,23 +1472,6 @@
    "live_wire": false,
    "manual": false,
    "id": "78f5fdfdcd479c0d"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Stock prices fall Sell orders centered on semiconductor-related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96158",
-   "published_utc": "2026-12-23T03:17:55+00:00",
-   "title_original": "株価 値下がり 半導体関連銘柄を中心に売り注文",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0524725942637d21"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52027,40 +52062,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ba2a5d02b133c7e3"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Will the Bank of Japan take the ``narrow path'' towards financial normalization? Governor Ueda will face even more difficult steering next year",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BbFpxY1R0Y0pERUVfUlpvUGljNUFkS3JFNzktUzRqTHliMGd1b2hWd0FuNkliLTlGUmVxNS1ad1NheXg0TlNuZ0FVSVM0UXQ4d1B0ekRZOEpXTkR3MDFZUTNsMWZMX2trVWtWbklUZ3NfVVg1Vkw1d2lGUEd3Q3M?oc=5",
-   "published_utc": "2026-12-01T22:00:00+00:00",
-   "title_original": "日銀は金融正常化の「細い道」を進めるか 植田総裁、来年は一段と難しい舵取りに",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "75dacf512f24ccb4"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-ngk-to-spend-over-1.2bn-on-expanding-output-of-chip-equipment-parts",
-   "published_utc": "2026-12-01T21:22:41.674363+00:00",
-   "title_original": "Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c35a21b823769d95"
   },
   {
    "source_id": "manual_ia",
