@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T03:42:53.590553+00:00",
- "collected_at_utc": "2026-12-23T03:42:53.590553+00:00",
+ "generated_at_utc": "2026-12-23T03:52:50.478124+00:00",
+ "collected_at_utc": "2026-12-23T03:52:50.478124+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 320,
   "korea": 713
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-23T01:07:43+00:00"
+   "newest": "2026-12-23T03:42:30+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T11:07:00+00:00"
+   "newest": "2026-12-22T12:55:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T03:18:20+00:00"
+   "newest": "2026-12-23T03:45:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T12:07:39+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:48:21+00:00"
+   "newest": "2026-12-23T03:08:08+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T03:42:32+00:00"
+   "newest": "2026-12-23T03:51:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 269
+  "ked_global": 270
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "Japan Data Preview: Forecasters See Another Steady Employment Reading",
+   "url": "https://www.tradingview.com/news/macenews:d32fee7f6094b:0-japan-data-preview-forecasters-see-another-steady-employment-reading/",
+   "published_utc": "2026-12-23T03:50:00+00:00",
+   "title_original": "Japan Data Preview: Forecasters See Another Steady Employment Reading",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4a64698aa264a650"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -362,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "379a97c09f6b7c67"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
+   "url": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4",
+   "published_utc": "2026-12-23T03:42:30+00:00",
+   "title_original": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "798fd5cc2711ca85"
   },
   {
    "source_id": "gn_tw_cna",
@@ -52004,40 +52038,6 @@
    "live_wire": false,
    "manual": false,
    "id": "08f9c1e726b4483a"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "BOJ Officials Are Said to See High Chance of December Hike",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQV84cUtWX29Bb25DdGE4S2t4Z0ZHcFJ4Zkd5M0gtWldnUnBfM0FXWWxYMFVOV2RCSVZwYWJET0JkVjF1UmtkXzZCLUROVkNQc3pIdXhHbUhxNS1COFVvYlZ0eVFwSDU4cFNzenBaRVlLSkloZHpUbmJQNnFzNVgyZDh1emhNUFRLbUhYQ2h5OV9wWUdYX2p6M0FnZHN0azZfS1AyNUJKaXdDNlBCVTYwVkg5UFQ?oc=5",
-   "published_utc": "2026-12-01T08:17:29+00:00",
-   "title_original": "BOJ Officials Are Said to See High Chance of December Hike",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "02d16b9c56e032b8"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaVJwV3BpRHRGT2gzS0hqX2Q5NHVvVVM0eFpVOWhlbkdTcEdLZVo5VlVEWlM5TXRRTXNQbWl4N21ZZlNmOWJoVk1KZlNYOXpDVXRMY25KU25iSVNxWXlFRFBpcG5rRFliRFNMZU5nVmM?oc=5",
-   "published_utc": "2026-12-01T08:17:05+00:00",
-   "title_original": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
-   "region": "korea",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "648caba425d8e4f0"
   },
   {
    "source_id": "manual_ia",

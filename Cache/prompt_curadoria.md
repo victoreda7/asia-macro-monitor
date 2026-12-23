@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T03:42:53.590553+00:00
+Última coleta: 2026-12-23T03:52:50.478124+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
@@ -17,7 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
   - [korea] South Korean government says central bank to leave Seoul
+  - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
   - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
   - [japan] Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen
   - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
-  - [korea] (LEAD) BOK to move to Sejong as part of relocation of 174 public institutions
-  - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T03:42:54+00:00",
+      "published_utc": "2026-12-23T03:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
