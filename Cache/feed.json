@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T01:32:57.886652+00:00",
- "collected_at_utc": "2026-12-23T01:32:57.886652+00:00",
+ "generated_at_utc": "2026-12-23T01:38:34.311402+00:00",
+ "collected_at_utc": "2026-12-23T01:38:34.311402+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 902,
-  "taiwan": 323,
-  "korea": 708
+  "japan": 1069,
+  "china": 903,
+  "taiwan": 324,
+  "korea": 704
  },
- "elapsed_s": 40.3,
+ "elapsed_s": 34.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-23T00:01:01+00:00"
+   "newest": "2026-12-23T01:07:43+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:55:00+00:00"
+   "newest": "2026-12-23T01:26:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T12:46:36+00:00"
+   "newest": "2026-12-23T01:23:24+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T07:01:52+09:00"
+   "newest": "2026-12-23T07:01:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T05:16:12+00:00"
+   "newest": "2026-12-23T01:33:44+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T16:00:00+00:00"
+   "newest": "2026-12-22T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T01:18:00+00:00"
+   "newest": "2026-12-23T01:37:42+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,115 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 255
+  "ked_global": 256
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "TSMC Falls 1.9%; Foxconn Drops 0.9%",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222006784_20261222006786:0-tsmc-falls-1-9-foxconn-drops-0-9/",
+   "published_utc": "2026-12-23T01:34:00+00:00",
+   "title_original": "TSMC Falls 1.9%; Foxconn Drops 0.9%",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aeae80827ec22323"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WamJQQW5iQ05rWHN0Y1pQQl83YmFuMXZwY3Y1ZzZORW5lek1scHRNbUZhTjVoQkYtd1d1NnhISWx6Z05nbVNTbTI5RUNhdGlNR0FCU2pYRVprb0ZieDVESW5TaUdlZ1NC?oc=5",
+   "published_utc": "2026-12-23T01:33:44+00:00",
+   "title_original": "12月23日央行开展1170亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "30e075b09f1b2a57"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "South Korea to move central bank outside Seoul in relocation drive",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y00Y:0-south-korea-to-move-central-bank-outside-seoul-in-relocation-drive/",
+   "published_utc": "2026-12-23T01:30:40+00:00",
+   "title_original": "South Korea to move central bank outside Seoul in relocation drive",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a9c64cc71896e0d7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs",
+   "url": "https://www.tradingview.com/news/cnbctv:e5271c056094b:0/",
+   "published_utc": "2026-12-23T01:28:42+00:00",
+   "title_original": "Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs",
+   "region": "korea",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6b89244dddeeb583"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan bond yields rise as oil fuels inflation concerns ahead of budget talks",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Y01N:0-japan-bond-yields-rise-as-oil-fuels-inflation-concerns-ahead-of-budget-talks/",
+   "published_utc": "2026-12-23T01:24:15+00:00",
+   "title_original": "Japan bond yields rise as oil fuels inflation concerns ahead of budget talks",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5facfd27e561eff0"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uam52ZVVmZ1RDTWlpU2w4SW1laEgtOWZmWTRsX1ZHNmhJWDQ3TW9rYnVCbEItcENQWDEzRWFhOWdGSXQtcXhmTm01MWt3U25wOXFLNHJRb2dYUQ?oc=5",
+   "published_utc": "2026-12-23T01:23:24+00:00",
+   "title_original": "Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6a53b1ffedc2ca1f"
+  },
   {
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
@@ -415,23 +521,6 @@
    "live_wire": false,
    "manual": false,
    "id": "35ba4bdb4dae6842"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea to move central bank outside Seoul in relocation drive",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y01K:0-south-korea-to-move-central-bank-outside-seoul-in-relocation-drive/",
-   "published_utc": "2026-12-23T01:00:01+00:00",
-   "title_original": "South Korea to move central bank outside Seoul in relocation drive",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e081a305cb4f8f13"
   },
   {
    "source_id": "tradingview_live",
@@ -818,7 +907,7 @@
    "source_name": "NHK 経済",
    "title_en": "Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
-   "published_utc": "2026-12-22T22:01:52+00:00",
+   "published_utc": "2026-12-22T22:01:00+00:00",
    "title_original": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
    "region": "japan",
    "topics": [
@@ -51950,91 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c52362d3841966f5"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "테크M",
-   "title_en": "Woori Bank also increased interest rates on deposits and savings... Spreading to '4% per annum' due to rise in base interest rate",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3UmtvQk40aHpzLVZzRUprSUItLUJTM2k2XzBSMzlWNTdwcWR4MFFxZVVZbjdJcVpBdEp3RlkxWUtVREJkbmJTZFBQTi1yLXU0ai1YcHZoZldJMkxxSEJsSGFJN1BJZ9IBakFVX3lxTE03bll0N1k1dXg2emdGLTUtSHBUdVk0ZTJaRTF1cmNMZjNOdHhSTkpiVk01bXZ5eTBIZENnM09LNVljamhQUno2ZFhSRmtpbmdRMlpZZWY5SElsZzhRUEFqNE5OR1FQcmxLUEE?oc=5",
-   "published_utc": "2026-12-01T05:26:14+00:00",
-   "title_original": "우리은행도 예·적금 금리 인상...기준금리 상승에 '연 4%대' 확산",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "efe87b7d41bce41a"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "천지일보",
-   "title_en": "[Shorts] Easy to understand, base interest rate of 3.25%",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00ZThHY3V5dWNqWlphdzRhWmdLNGNrZ29rS0xFcTdqcXBjSVFZSDBXYmgxV3VJeHFqbDMxV3lsOFRvaTlKdm51dHpldnJ5RW83T0djdV9BRFBQN2psc3AzaU5HR196a1dKNVE?oc=5",
-   "published_utc": "2026-12-01T05:12:14+00:00",
-   "title_original": "[쇼츠] 쉽게 이해하는, 기준금리 3.25%",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "104a9501ac47219b"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "브릿지경제",
-   "title_en": "The base interest rate has risen, but the car installment interest rate remains the same... Capital industry maintains promotions despite procurement burden",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wRkxJTWN0RUhGaFBSMWJwX3NFTjFwS28wYXVBM3lFZXRnVUgwYmFSOTd2YUVpLThNVmM5Ml9BTExabWVPTG1PQXhBN1p0R0JjQzNTNmFVajBWZw?oc=5",
-   "published_utc": "2026-12-01T05:04:00+00:00",
-   "title_original": "기준금리 올랐지만 車 할부금리는 그대로…캐피탈업계, 조달 부담에도 프로모션 유지",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "66335b431d5d7002"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5obmpJQ0ZHTmp1dE9tcTJxQmRibFZHUFdBMkdZNXpEYm5TYi1CWnN5aHE5b3pTejQ5cXEzUnRNOGNXYS1hN1pQSjNZSG15VFo0bEE?oc=5",
-   "published_utc": "2026-12-01T04:53:09+00:00",
-   "title_original": "Park Jong-bok Takes Korea Federation of Banks Helm, Vows Trust-Based Innovation",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7f2fc7a7440709f8"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "금융소비자뉴스",
-   "title_en": "Morgan Stanley: “The Bank of Korea will raise the benchmark interest rate two more times next year to 3.75%.”",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdVR5VGVIR295S2pLRy1iN1NRQmFvTFVHT3QtcjAyM19iRFQxek5GakFqd1RHNXlseHBUNTFyUnh0TjhnZmwtRjE2YkNpeFlFbW1MN2lwWGhzZTdraHBCZUIyT3JBVDhqNnc?oc=5",
-   "published_utc": "2026-12-01T04:53:00+00:00",
-   "title_original": "모건스탠리 \"한은 내년 기준금리 2번 더 인상‥3.75%까지 올릴 것\"",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b906a306367f210e"
   },
   {
    "source_id": "manual_ia",

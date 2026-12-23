@@ -7,21 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T01:32:57.886652+00:00
+Última coleta: 2026-12-23T01:38:34.311402+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          902
-  🇹🇼 Taiwan         323
-  🇰🇷 Coreia do Sul  708
+  🇯🇵 Japão          1069
+  🇨🇳 China          903
+  🇹🇼 Taiwan         324
+  🇰🇷 Coreia do Sul  704
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] TSMC Falls 1.9%; Foxconn Drops 0.9%
+  - [china] On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.
+  - [korea] South Korea to move central bank outside Seoul in relocation drive
+  - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
+  - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
+  - [japan] Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen
   - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
   - [korea] (LEAD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
   - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wai
-  - [korea] South Korea to move central bank outside Seoul in relocation drive
   - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
   - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [japan] Elon Musk's huge semiconductor factory "TerraFab" with a total construction cost of 20 trillion yen starts, an
   - [japan] Will the Bank of Japan's interest rate hike change the way we buy cars without losing money? Half of the peopl
   - [china] Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
-  - [china] Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast
-  - [china] Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
-  - [china] China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
-  - [korea] SK hynix Finishes a 20 Trillion Won Stock Buyback Six Weeks Early
-  - [china] ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T01:32:58+00:00",
+      "published_utc": "2026-12-23T01:38:34+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
