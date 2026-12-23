@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T23:42:48.631906+00:00
+Última coleta: 2026-12-23T23:52:50.247259+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
+  - [japan] Services Producer Price Index (Nov.)
   - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
   - [china] US and China agree 6-month extension to trade truce
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
@@ -27,7 +29,7 @@ Total: 3000 manchetes
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
   - [china] U.S., China agree to extend trade truce by six months
-  - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
+  - [japan] Dark clouds hanging over Masayoshi Son's ``AI total bet investment''... Expectations and dangers of SoftBank G
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
   - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
   - [taiwan] TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Wei Yuan Says Unit Commits S$3.9 Million To QBD Project
   - [china] Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill
   - [china] JHT Design To Issue 850 Million Yuan Convertible Bond
-  - [japan] Bank of Japan to stick with quarterly rate rises for now
-  - [china] Examining China's financial market conditions and forecasting the direction of monetary policy operation in 20
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T23:42:48+00:00",
+      "published_utc": "2026-12-23T23:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
