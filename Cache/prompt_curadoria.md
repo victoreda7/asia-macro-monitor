@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T11:12:49.701022+00:00
+Última coleta: 2026-12-23T11:22:53.959953+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1078
-  🇨🇳 China          902
+  🇯🇵 Japão          1077
+  🇨🇳 China          903
   🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  707
 
 ## O que já está no feed (não repita)
 
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
+  - [korea] South Korean plan to move central bank out of Seoul sparks union protest
   - [korea] (LEAD) BOK says it will explain position throughout relocation process
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea shares end higher after Trump comments on chip export bill
   - [korea] The Bank of Korea said, “Increasing the base interest rate by 0.75% will have the effect of reducing apartment
   - [korea] The Bank of Korea said, “If the interest rate is raised by 0.75% point, housing prices in the metropolitan are
-  - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T11:12:49+00:00",
+      "published_utc": "2026-12-23T11:22:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
