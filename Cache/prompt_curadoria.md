@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T18:02:53.466164+00:00
+Última coleta: 2026-12-23T18:12:50.800941+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
-  🇨🇳 China          915
+  🇨🇳 China          916
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  697
+  🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [china] Chip equipment stocks face biggest risk from tighter China export curbs
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Trump Wants Only Nvidia's Top Chips Kept From China
   - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
   - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
   - [china] AM Markets: China weighs chip curbs, Trump reviews bill, and more
-  - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T18:02:53+00:00",
+      "published_utc": "2026-12-23T18:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
