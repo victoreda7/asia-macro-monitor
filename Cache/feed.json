@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T09:02:50.000548+00:00",
- "collected_at_utc": "2026-12-23T09:02:50.000548+00:00",
+ "generated_at_utc": "2026-12-23T09:12:52.864027+00:00",
+ "collected_at_utc": "2026-12-23T09:12:52.864027+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1080,
+  "japan": 1081,
   "china": 893,
   "taiwan": 314,
-  "korea": 713
+  "korea": 712
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 35.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:38:00+00:00"
+   "newest": "2026-12-23T07:33:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 208,
    "error": "",
-   "newest": "2026-12-23T05:31:29+00:00"
+   "newest": "2026-12-23T07:31:55+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T08:59:08+00:00"
+   "newest": "2026-12-23T09:01:31+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T08:12:37+00:00"
+   "newest": "2026-12-23T08:59:08+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T06:49:20+00:00"
+   "newest": "2026-12-23T08:49:38+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:06:45+00:00"
+   "newest": "2026-12-23T05:19:20+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T17:29:05+09:00"
+   "newest": "2026-12-23T18:11:05+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:04:55+00:00"
+   "newest": "2026-12-23T08:57:58+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T09:01:03+00:00"
+   "newest": "2026-12-23T09:12:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:56:22+00:00"
+   "newest": "2026-12-23T09:00:03+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 302
+  "ked_global": 303
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+   "published_utc": "2026-12-23T09:00:35+00:00",
+   "title_original": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9253af61d1a23ae9"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CoinMarketCal",
@@ -362,6 +380,24 @@
    "live_wire": true,
    "manual": false,
    "id": "c8e5052a2563c515"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the beginning of this fiscal year...Prime Minister Takaichi ``We were able to respond to new fiscal demands'' (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQ1QwV2k5Q0hGSTFOcFV3VDdaenBSM2YtSUJHQkhFUFROczdiYmxGZ25CVnllU3hWTXFpV3BlY1p0dE9RNVlJUktqM1hfbzBrdVN0N0VPcVV6WTFwaG9ISHdOV0FoQUdIaS1ld1ZzZWh2WEhlSWxnTTBCaVRkZnc?oc=5",
+   "published_utc": "2026-12-23T08:59:51+00:00",
+   "title_original": "来年度予算案１５１・７兆円、今年度当初から３０兆円近く増…高市首相「新しい財政需要に対応できた」（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "76a116ddec2f3959"
   },
   {
    "source_id": "gn_tw_cna",
@@ -382,8 +418,8 @@
    "id": "04a18574357e3705"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
    "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043",
    "published_utc": "2026-12-23T08:59:08+00:00",
@@ -395,9 +431,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "81a33a6e0748d474"
+   "id": "bf346691df0066a5"
   },
   {
    "source_id": "tradingview_live",
@@ -468,24 +504,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f37c60dc3bfc30be"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47Y00M:0-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
-   "published_utc": "2026-12-23T08:35:20+00:00",
-   "title_original": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1e2103b906adff4d"
   },
   {
    "source_id": "gn_kr_bok",
@@ -696,6 +714,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0d4b1b5ca4a8b0af"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴시안",
+   "title_en": "The Bank of Korea said, “If the interest rate is raised by 0.75% point, housing prices in the metropolitan area will fall by up to 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45ek5JYXhKeDAzc1RNek1FOEJKS19tMy11NmxCTnMxX1ljSTdTVU1GVFNzMFpFN1VnaXpUUUl5Zm1OYXdvQlpGWk54VTVmSE1HTDl5VFhGbjlWV0RwMk43b1Q0RFRVVDdYdTY0Yg?oc=5",
+   "published_utc": "2026-12-23T07:09:32+00:00",
+   "title_original": "한은 \"금리 0.75%p 올리면 수도권 집값 최대 11.3% 하락\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b3f65463f75f6a77"
   },
   {
    "source_id": "tradingview_live",
@@ -52034,41 +52070,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ffe84c4f19251178"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5",
-   "published_utc": "2026-12-01T23:45:23+00:00",
-   "title_original": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3121a1981a4bb5e3"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVERyYmdpTFhjbWxkNVNJdWQ5anBpUTI4bHk0d1g1Smlla1hLYUNRV0dxeTY4N1g3Sk9pSWdfZU91bnpLeWtqQ1J0WnNUR3RLODhnME9mUnpaUQ?oc=5",
-   "published_utc": "2026-12-01T23:44:59+00:00",
-   "title_original": "S. Korea to cut import duties on 88 items by an estimated 927.8 bln won next year",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b178d209a0e68751"
   },
   {
    "source_id": "manual_ia",

@@ -7,24 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T09:02:50.000548+00:00
+Última coleta: 2026-12-23T09:12:52.864027+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
+  🇯🇵 Japão          1081
   🇨🇳 China          893
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
+  - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
   - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
   - [china] Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War— WSJ
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
   - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
-  - [china] China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [korea] “When interest rates rise by 0.75%, Seoul housing prices drop by 11%.”
   - [japan] FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue
   - [japan] Japan sees 1.4% economic growth in FY 2027 on tax cut boost
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [japan] Total budget for FY2017, record high of 151 trillion yen, government bond issuance of 39 trillion yen, tax rev
   - [korea] South Korea shares end higher after Trump comments on chip export bill
   - [korea] The Bank of Korea said, “Increasing the base interest rate by 0.75% will have the effect of reducing apartment
+  - [korea] The Bank of Korea said, “If the interest rate is raised by 0.75% point, housing prices in the metropolitan are
   - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
   - [japan] Japan's Nikkei retreats as plunge in US chip stocks hits technology sector
   - [korea] Protest against BOK relocation
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
   - [korea] About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfe
   - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
-  - [japan] BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027
-  - [japan] Macroscope: Bank of Japan interest rate hike, management choices facing small and medium-sized enterprises, in
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T09:02:50+00:00",
+      "published_utc": "2026-12-23T09:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
