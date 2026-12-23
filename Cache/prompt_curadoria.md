@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T09:52:49.965881+00:00
+Última coleta: 2026-12-23T10:02:50.294773+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1080
-  🇨🇳 China          895
-  🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  711
+  🇯🇵 Japão          1081
+  🇨🇳 China          897
+  🇹🇼 Taiwan         313
+  🇰🇷 Coreia do Sul  709
 
 ## O que já está no feed (não repita)
 
+  - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
+  - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
+  - [china] China mulls broader restrictions on rare earth exports: sources
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
   - [china] China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
-  - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
-  - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
-  - [japan] Japan Unveils Record ¥151.7 Trillion Budget for Next Year
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T09:52:50+00:00",
+      "published_utc": "2026-12-23T10:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
