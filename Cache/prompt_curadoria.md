@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T12:04:52.363206+00:00
+Última coleta: 2026-12-23T12:13:13.317041+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
-  🇨🇳 China          906
-  🇹🇼 Taiwan         316
+  🇨🇳 China          905
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan
   - [taiwan] Qnity to acquire Taiwan campus for $38M to expand chip capacity
   - [taiwan] Qnity Electronics: $38M Strategic Investment to Expand Co's Advanced Semiconductor Manufacturing and R&D Capab
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet Accelerating AI Demand For Advanced Chips And Advanced
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
   - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
   - [korea] “Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”
-  - [korea] “When interest rates rise by 0.75%, Seoul housing prices drop by 11%.”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T12:04:52+00:00",
+      "published_utc": "2026-12-23T12:13:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
