@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T16:52:53.908997+00:00",
- "collected_at_utc": "2026-12-23T16:52:53.908997+00:00",
+ "generated_at_utc": "2026-12-23T17:03:53.138356+00:00",
+ "collected_at_utc": "2026-12-23T17:03:53.138356+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 321,
   "korea": 697
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 96.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:17:48+00:00"
+   "newest": "2026-12-23T16:16:59+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-23T16:46:02+00:00"
+   "newest": "2026-12-23T16:45:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T16:32:38+00:00"
+   "newest": "2026-12-23T14:19:35+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T16:34:26+00:00"
+   "newest": "2026-12-23T16:53:15+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T16:51:02+00:00"
+   "newest": "2026-12-23T17:02:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 350
+  "ked_global": 351
  },
  "items": [
   {
@@ -2351,6 +2351,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ce9af4f26250ae11"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41RldTMk5JVEJ6NkRxbjZEVTU2ZWU4cmNFMHFmc0pHSDZxNF9PM3RESlg3enJBUHJhVHJkdjR0eDFvRWVDeHE5TGRKODRORE1kRzY2REpSdXpXUQ?oc=5",
+   "published_utc": "2026-12-23T04:13:00+00:00",
+   "title_original": "BREAKING NEWS: Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2d4bed7f07961565"
   },
   {
    "source_id": "nhk_economy",
@@ -52052,23 +52070,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21bebfc5cda1f314"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Nikkei average stock price rises, buy orders centered on semiconductor-related stocks",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84892",
-   "published_utc": "2026-12-02T03:11:41+00:00",
-   "title_original": "日経平均株価 値上がり 半導体関連銘柄を中心に買い注文",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "43042eb96f6ba88c"
   },
   {
    "source_id": "manual_ia",
