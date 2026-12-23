@@ -7,19 +7,24 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T01:42:53.955512+00:00
+Última coleta: 2026-12-23T01:52:49.390460+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          902
-  🇹🇼 Taiwan         324
+  🇯🇵 Japão          1068
+  🇨🇳 China          904
+  🇹🇼 Taiwan         323
   🇰🇷 Coreia do Sul  705
 
 ## O que já está no feed (não repita)
 
+  - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
+  - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
+  - [china] CHINA PBOC CONDUCTS CNY117 BLN VIA O/N REVERSE REPO WEDS
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7060
   - [taiwan] TSMC Falls 1.9%; Foxconn Drops 0.9%
   - [china] On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.
+  - [korea] BOK union chief declares 'all-out war' on government over central bank relocation
   - [korea] South Korea to move central bank outside Seoul in relocation drive
   - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
   - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
@@ -29,6 +34,7 @@ Total: 3000 manchetes
   - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
   - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wai
   - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
+  - [japan] As the underlying price index reaches 2%, some members say the policy interest rate will "quickly return to th
   - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank Of Japan Minutes On Tap For Wednesday
   - [korea] Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months
   - [japan] Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade
-  - [china] China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips
-  - [japan] The final stages of next year's budget draft today's second day of ministerial negotiations
-  - [japan] Nomura Real Estate Hidden Income Additional Taxation
-  - [japan] In an era where everyone sells yen on their smartphones, the structural risk of a weaker yen is amplified due 
-  - [japan] Elon Musk's huge semiconductor factory "TerraFab" with a total construction cost of 20 trillion yen starts, an
-  - [japan] Will the Bank of Japan's interest rate hike change the way we buy cars without losing money? Half of the peopl
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T01:42:54+00:00",
+      "published_utc": "2026-12-23T01:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
