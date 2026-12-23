@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T22:12:49.877866+00:00
+Última coleta: 2026-12-23T22:22:51.681221+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
@@ -21,8 +21,8 @@ Total: 3000 manchetes
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] US and China agree 6-month extension to trade truce
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
-  - [china] U.S., China agree to extend trade truce by six months
   - [china] US, China to Extend Trade Truce By Six Months, Bessent Says
+  - [china] U.S., China agree to extend trade truce by six months
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
   - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T22:12:50+00:00",
+      "published_utc": "2026-12-23T22:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
