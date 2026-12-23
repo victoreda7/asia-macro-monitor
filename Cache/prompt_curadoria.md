@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T04:12:54.603363+00:00
+Última coleta: 2026-12-23T04:22:51.076704+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -17,12 +17,14 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
   - [japan] Summary of the October BOJ meeting Opinion on the importance of 2% price stability
   - [china] The Year Record Exports Couldn't Fix China's Broader Economic Troubles — WSJ
   - [japan] Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report
   - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
   - [korea] South Korean government says central bank to leave Seoul
   - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
+  - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7060
   - [taiwan] TSMC Falls 1.9%; Foxconn Drops 0.9%
   - [china] On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.
-  - [korea] BOK union chief declares 'all-out war' on government over central bank relocation
-  - [korea] South Korea to move central bank outside Seoul in relocation drive
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T04:12:55+00:00",
+      "published_utc": "2026-12-23T04:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
