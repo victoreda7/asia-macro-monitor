@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T06:42:49.703929+00:00",
- "collected_at_utc": "2026-12-23T06:42:49.703929+00:00",
+ "generated_at_utc": "2026-12-23T06:53:13.207968+00:00",
+ "collected_at_utc": "2026-12-23T06:53:13.207968+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1077,
-  "china": 889,
-  "taiwan": 315,
+  "japan": 1080,
+  "china": 888,
+  "taiwan": 313,
   "korea": 719
  },
- "elapsed_s": 34.6,
+ "elapsed_s": 55.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 52,
+   "count": 54,
    "error": "",
-   "newest": "2026-12-23T13:10:30+08:00"
+   "newest": "2026-12-23T14:18:36+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T06:36:23+00:00"
+   "newest": "2026-12-23T06:49:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T06:12:24+00:00"
+   "newest": "2026-12-23T06:36:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:30:00+00:00"
+   "newest": "2026-12-23T06:40:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T15:31:52+09:00"
+   "newest": "2026-12-23T15:49:29+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T06:32:06+00:00"
+   "newest": "2026-12-23T06:51:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 287
+  "ked_global": 288
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
+   "url": "https://www.tradingview.com/news/seekingalpha:b62a848f2094b:0-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news/",
+   "published_utc": "2026-12-23T06:42:38+00:00",
+   "title_original": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3fa5cd4961ed66da"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Some BOJ policymakers called for early shift to neutral rate: Oct. minutes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5odHhJcEo0bEJqWlAxeW8tWS02dS1HTVB1QVNQZUJHZFlyOUF3bVVoN214bU5nT3g4TU50bmZkdnZuT3FDb1lpTE5oV2RwR3Z6MjlQTU85ZkZaQQ?oc=5",
+   "published_utc": "2026-12-23T06:40:00+00:00",
+   "title_original": "Some BOJ policymakers called for early shift to neutral rate: Oct. minutes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "00fd7e2ad9516a9b"
+  },
   {
    "source_id": "korea_herald_biz",
    "source_name": "Korea Herald Business",
@@ -381,6 +417,25 @@
    "id": "5776c9fc7cf2f8da"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
+   "url": "https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
+   "published_utc": "2026-12-23T06:30:24+00:00",
+   "title_original": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3b9204cc8765df29"
+  },
+  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM",
@@ -414,25 +469,6 @@
    "live_wire": false,
    "manual": false,
    "id": "96c0a7457f7b2506"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y027:0-japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push/",
-   "published_utc": "2026-12-23T06:18:06+00:00",
-   "title_original": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "338ea8349c094c8b"
   },
   {
    "source_id": "korea_herald_biz",
@@ -839,6 +875,24 @@
    "live_wire": true,
    "manual": false,
    "id": "cc93b4ea021ea3cf"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Prime Minister Takaichi announces that the total budget for next year is expected to be 151.7 trillion yen, the largest ever (NTV NEWS NNN)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DZTktaks5cWhwYmcyaElPM05GbWZDTXR5Rk9NZEd3bjV5Z05SYmVpemIyWEVFb0FQSE1pYTBOWGx5RGpmY2ZlNkhwR29Yam8zN3FaN0EzVWlMRHpYYlpsT3hlUmFoUUMycEJXazJpa1BXaFRSRjluQkdkaEZpQTA?oc=5",
+   "published_utc": "2026-12-23T04:53:00+00:00",
+   "title_original": "高市首相、来年度予算案の総額、過去最大の151.7兆円見通しと表明（日テレNEWS NNN）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2e5aefd49690facc"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -52007,57 +52061,6 @@
    "live_wire": true,
    "manual": false,
    "id": "58e0a90b5b7171d8"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Tech Forum 2027: TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDhGM0czT0lxZ2lBZFpLYThGS21uZFdFNXNHU3BOTUY5akhQUUpNYUozX0dPOEZlU2lNeDNGV293QWN5QUplZE04VHMtQkdBVlUzVHRLb25vV19wRjN1N1pGakZFVHlnSUZ6YTlyTk9ZN2Y4a1U4VHFrckEtUVpHMEE1ZDhSM1Y1dUVMeGtkM2dUZw?oc=5",
-   "published_utc": "2026-12-01T16:30:00+00:00",
-   "title_original": "Tech Forum 2027: TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "29db2a4fb18f0016"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEV5N2s1aFpqMmZmRllzalpKNlRWSXVXeW5lLURsRWVkcHpPb0Q3UjVVZHc0bkJ2X0hZcGtYbWtwVHh1cC05S2xKTDFXWTM4Q2xFZGhQdnFIYnN0WFRLNDVpNmxyT3dWU1pUNW1VSi1pSFc1bmxpcEhvQW82bk5weE9wSlhLdzh5aTYtVElzY1QwWHc?oc=5",
-   "published_utc": "2026-12-01T16:30:00+00:00",
-   "title_original": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eb19c89300bdcf2e"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDF0eDlRMTI4eU1mbER3VHRWOEh4UmV3NEtKc1A4MkRKb0g5ZDVHemphS2ZWRk1Ebm9YckF0eWtsbS13d1FzNTNwbm9pVzNoOExDTlhLTW9ySlRheTRDMHFPUWpBbHVUTnJPQjczQ2cwTlcyYnFZd2JaRUI5Mk1XNzM0QnIxdkVzR1BqcW1PeGp6eEtGOUhHeHRwTHltRVppT19FbUlMMi1PS3kwVTJlZ3lMcmIwS0NDZTlNV0ZhSEZtaDg?oc=5",
-   "published_utc": "2026-12-01T16:07:00+00:00",
-   "title_original": "Hong Kong Plans to Pay $640 Million Annual Guangdong Water Bill in Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7848d05c5a5cb550"
   },
   {
    "source_id": "manual_ia",

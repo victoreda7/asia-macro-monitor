@@ -7,21 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T06:42:49.703929+00:00
+Última coleta: 2026-12-23T06:53:13.207968+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1077
-  🇨🇳 China          889
-  🇹🇼 Taiwan         315
+  🇯🇵 Japão          1080
+  🇨🇳 China          888
+  🇹🇼 Taiwan         313
   🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [japan] Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news
+  - [japan] Some BOJ policymakers called for early shift to neutral rate: Oct. minutes
   - [korea] BOK-government rift deepens as union vows 'all-out war' over relocation
   - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
+  - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
-  - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
   - [korea] About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfe
@@ -45,6 +47,7 @@ Total: 3000 manchetes
   - [japan] Japan's new government debt for next fiscal year will total $244 billion
   - [japan] 2027 budget proposal of 151.7 trillion yen announced by Prime Minister Takaichi, national debt of 39.5 trillio
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
+  - [japan] Prime Minister Takaichi announces that the total budget for next year is expected to be 151.7 trillion yen, th
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] [Breaking news] Prime Minister Takaichi announces next year's budget plan to be 151.7 trillion yen, the larges
   - [japan] Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi 
   - [japan] Total expenditures in FY2017 general account budget bill expected to reach record high of 151.7 trillion yen -
-  - [china] China's yuan inches higher as traders await US inflation data
-  - [taiwan] U.S. chip export control measures Shi Zhenrong: AI chips all rely on Taiwan and the impact should not be signi
-  - [japan] Preliminary calculation for 2027, the highest in the past is 151 trillion yen. The Prime Minister of Takashima
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T06:42:50+00:00",
+      "published_utc": "2026-12-23T06:53:13+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
