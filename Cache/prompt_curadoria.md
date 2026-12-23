@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T04:52:52.426728+00:00
+Última coleta: 2026-12-23T05:07:03.775674+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          901
+  🇯🇵 Japão          1073
+  🇨🇳 China          899
   🇹🇼 Taiwan         320
   🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
+  - [japan] Japan's new government debt for next fiscal year will total $244 billion
+  - [japan] BoJ Minutes: Economy Stronger But May Need More Support
+  - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
   - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
   - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
   - [japan] [Breaking News] Next fiscal year's budget bill will be the highest ever at 151.7 trillion yen Prime Minister T
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [korea] Bank of Korea union responds to confirmation of relocation to Sejong, “Now it’s war…all-out war with the gover
   - [japan] Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk
   - [japan] BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show
-  - [korea] BOK: “A 0.75-Percentage-Point Rate Hike Would Lower Seoul Apartment Prices by 11.3% After Two Years”
-  - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
-  - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
-  - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T04:52:53+00:00",
+      "published_utc": "2026-12-23T05:07:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
