@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T19:22:51.849375+00:00",
- "collected_at_utc": "2026-12-23T19:22:51.849375+00:00",
+ "generated_at_utc": "2026-12-23T19:33:08.077044+00:00",
+ "collected_at_utc": "2026-12-23T19:33:08.077044+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1066,
-  "china": 916,
+  "japan": 1067,
+  "china": 915,
   "taiwan": 322,
   "korea": 696
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T19:14:02+00:00"
+   "newest": "2026-12-23T19:24:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T19:04:38+00:00"
+   "newest": "2026-12-23T19:08:09+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:09:55+00:00"
+   "newest": "2026-12-22T06:20:06+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T19:20:00+00:00"
+   "newest": "2026-12-23T19:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,26 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 365
+  "ked_global": 366
  },
  "items": [
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "US rare earth miners rally after Reuters report on China export curbs",
-   "url": "https://www.investing.com/news/stock-market-news/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs-5102747",
-   "published_utc": "2026-12-23T18:48:22+00:00",
-   "title_original": "US rare earth miners rally after Reuters report on China export curbs",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b1aaf437aa11a515"
-  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -397,6 +380,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2fc0dee27e8da3e2"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US rare earth miners rally after Reuters report on China export curbs",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y10E:0-us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
+   "published_utc": "2026-12-23T18:38:30+00:00",
+   "title_original": "US rare earth miners rally after Reuters report on China export curbs",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4979a0dc31f81d29"
   },
   {
    "source_id": "gn_kr_ked",
@@ -1414,23 +1414,6 @@
    "live_wire": true,
    "manual": false,
    "id": "629d73d7d9d11d75"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China mulls broader restrictions on rare earth exports: sources",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Y0G5:0/",
-   "published_utc": "2026-12-23T09:46:46+00:00",
-   "title_original": "China pondera restrições mais amplas à exportação de terras raras, dizem fontes",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "8cff1fff7f5135e8"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52068,6 +52051,23 @@
    "live_wire": false,
    "manual": false,
    "id": "7d2e5c296921fbd9"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Bank of Japan Accounts (November 30)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "published_utc": "2026-12-02T01:00:00+00:00",
+   "title_original": "Bank of Japan Accounts (November 30)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "428f5ecfd7f55152"
   },
   {
    "source_id": "manual_ia",
