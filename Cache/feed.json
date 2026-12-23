@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T04:22:51.076704+00:00",
- "collected_at_utc": "2026-12-23T04:22:51.076704+00:00",
+ "generated_at_utc": "2026-12-23T04:32:53.259331+00:00",
+ "collected_at_utc": "2026-12-23T04:32:53.259331+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 902,
+  "japan": 1071,
+  "china": 901,
   "taiwan": 320,
-  "korea": 711
+  "korea": 708
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 36.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,9 +57,9 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 209,
+   "count": 210,
    "error": "",
-   "newest": "2026-12-23T03:42:30+00:00"
+   "newest": "2026-12-23T04:07:40+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-23T11:14:22+08:00"
+   "newest": "2026-12-23T11:37:25+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T04:00:17+00:00"
+   "newest": "2026-12-23T04:18:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T13:18:09+09:00"
+   "newest": "2026-12-23T13:22:24+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:48:21+00:00"
+   "newest": "2026-12-23T04:21:32+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T04:11:08+00:00"
+   "newest": "2026-12-23T04:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:21:33+00:00"
+   "newest": "2026-12-23T04:26:58+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T01:00:29+00:00"
+   "newest": "2026-12-23T04:23:07+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:38:56+00:00"
+   "newest": "2026-12-23T04:29:40+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,15 +343,33 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 273
+  "ked_global": 274
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi says, ``We will respond to fiscal needs while reducing the amount of national bond issuance'' (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcHk0amNfRF81Vmxja3BRUGloZ0N1UXZBVVYzWTZpZHJ2RW5CT05tQWw2RWlzWnl1NkE5dFdwYTlfN2pBaTVnemFrdi1jOUxsLXAtcEZ0LWo2a2N2cmxDdFNUVHVEREIyaVVERkhrYzZZRzdRU3dlMGp3YzJLTlU?oc=5",
+   "published_utc": "2026-12-23T04:26:58+00:00",
+   "title_original": "２７年度当初予算案は過去最大の１５１・７兆円、高市首相「国債発行額を減らしながら財政需要に対応」（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a78e7d2b112a88a"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
-   "published_utc": "2026-12-23T04:18:09+00:00",
+   "published_utc": "2026-12-23T04:22:24+00:00",
    "title_original": "高市首相 来年度予算案 総額151.7兆円の見込み",
    "region": "japan",
    "topics": [
@@ -363,6 +381,78 @@
    "live_wire": false,
    "manual": false,
    "id": "0aa978612ed8f6ac"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Total expenditures in FY2017 general account budget bill expected to reach record high of 151.7 trillion yen - Prime Minister Takaichi (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NM24zczNQOUR2OE5MVFB3TTZsOTlrd3JZQ0QxVmFNVmRzVGlvY29DemlzdE1FQWQ1eHBWWU5FNjMzbHVDSkNhUkZTUWY3NnJpaTJrNmZ3ajc0VE5SM2NXQWpKcXY4dHpYV1VNcDg3ZGFheFoxUXE3WWR1ZS1hQWs?oc=5",
+   "published_utc": "2026-12-23T04:20:57+00:00",
+   "title_original": "27年度一般会計予算案の歳出総額、過去最高151.7兆円の見込み＝高市首相（ロイター）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "80e2ee9c8a89894e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's yuan inches higher as traders await US inflation data",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y06G:0-china-s-yuan-inches-higher-as-traders-await-us-inflation-data/",
+   "published_utc": "2026-12-23T04:18:29+00:00",
+   "title_original": "China's yuan inches higher as traders await US inflation data",
+   "region": "china",
+   "topics": [
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3ada51be999bccd5"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Preliminary calculation for 2027, the highest in the past is 151 trillion yen. The Prime Minister of Takashima City stated that the national debt is 39 trillion yen (Jiji News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vcmhuTlRhMnRsdnpFV1pmV1VwRDNVQjZOZnJxYVBMRTNYSGdodkxBdFYxa3RsOFE5NGhLS3dGb0pwbkM0T2d4WWJka3BnVmJTV1JRRGFta3pudV9nQ3BpOTZENS1hTHViSHZKazRoVW1tTks2azBoVlR0a0RhMEU?oc=5",
+   "published_utc": "2026-12-23T04:13:31+00:00",
+   "title_original": "27年度予算案、過去最高151兆円 高市首相表明、国債発行39兆円（時事通信）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ce9af4f26250ae11"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's new government debt for next fiscal year will total 39.5 trillion yen",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45N01K:0-japan-s-new-government-debt-for-next-fiscal-year-will-total-39-5-trillion-yen/",
+   "published_utc": "2026-12-23T04:06:17+00:00",
+   "title_original": "Japan's new government debt for next fiscal year will total 39.5 trillion yen",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0438fdf6b8fcbdec"
   },
   {
    "source_id": "nhk_economy",
@@ -1282,6 +1372,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e2a15bfc67f678de"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan members to neutralize policy rate “early” October meeting summary (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoeWxDWGxUVGI5bWxJZmtiMWRBTHZQX3FFZ09oMThnQUpSODVIUHpBWktMRE8wOU41MEtBUm52czdfcHpEeG5DZDVaUU8taE9yeHZESHZtSnNiMkVHUEhoUUQ1NnlYdFFaekhzR3BpSE9KX242emlIOWNDcFRST1k?oc=5",
+   "published_utc": "2026-12-23T00:45:15+00:00",
+   "title_original": "政策金利「早く」中立に 日銀委員、10月会合要旨（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "de2d1b8e2798452f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3183,6 +3290,24 @@
    "live_wire": false,
    "manual": false,
    "id": "b0706a09cca78363"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan's nominal GDP set to top 700 tril. yen for 1st time | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSEZJMldEZjRJT3RDbkZTLU95WFJHbGZhdkJad2ZuMUJHSVJiSUhaVnE3NDM1M1poYlZIQ1BDbHFJOUl4UEJPZk1ncDdoN3RxM01aQ1pfYzVkRDk3VVVySWZ4QQ?oc=5",
+   "published_utc": "2026-12-22T06:20:06+00:00",
+   "title_original": "Japan's nominal GDP set to top 700 tril. yen for 1st time | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "fx",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "31e6869df136c725"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -51918,127 +52043,6 @@
    "live_wire": true,
    "manual": false,
    "id": "458cc020f78b8e97"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix denies report it plans to start building Ohio chip plant this year",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C09C:0-sk-hynix-denies-report-it-plans-to-start-building-ohio-chip-plant-this-year/",
-   "published_utc": "2026-12-01T09:11:30+00:00",
-   "title_original": "SK Hynix denies report it plans to start building Ohio chip plant this year",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5db7a75a7d3d5ad1"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "에너지경제신문",
-   "title_en": "“They say 3.25% is the end”...Morgan Stanley sets the Bank of Korea interest rate at 3.75%",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84Sm5WdEtEaGh4UG40ZGxnSmhmTVhoMmhtSDdFVW1jQTFDNVpjX1lZcEdwUDJJR1k1eUhZQTJWdmxFM29ocUNEWnREQVEwb09RTVBpLXRTMXA3UDQ?oc=5",
-   "published_utc": "2026-12-01T09:06:13+00:00",
-   "title_original": "“3.25%면 끝이라는데”...모건스탠리는 한은 금리 3.75% 찍었다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "613fad30985b0c63"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "China imposes export controls on some legged robots, Yushu Technology's stock price falls | Cross-Strait",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ndnNZM0RORC1XVWFsb1pFVm5BNVFWQVByQUtTOFlzX19GcEtNZnNKNk51dU4xY19zeHdEMGpHa2Z2T0dCMExNN25kVll2d3JzenZyWUlPUkxaSlFyVHc?oc=5",
-   "published_utc": "2026-12-01T09:05:00+00:00",
-   "title_original": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "42da5d73a60ad842"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Miki Watanabe, worried about the Bank of Japan's debt surplus and hyperinflation as stock prices plummet, from a manager's perspective (Sankei Shimbun)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXdlTkxTZmJ1eFVadkVCM3pweDJ5U25LeXZEbGtnMVByNVZnOGFUdzlwWXZYN1RrS3EwSmlOTC1IV0lzNXhveGJBdEQtLTFONVNnOV9pV2gtWUNYa3BGdlpZUG5qS0pJaXBHRF9Eb3VyYk5mcmFIQl95YS10X1BLSlBOX2NiSU5wRVZxR2NR?oc=5",
-   "published_utc": "2026-12-01T09:04:21+00:00",
-   "title_original": "株価急落で日銀債務超過とハイパーインフレを心配 渡邉美樹 経営者目線 (産経新聞)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "089557ba64d43ee6"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Miki Watanabe, Managers' Perspective (Sankei Shimbun): Bank of Japan is worried about excessive debt and hyperinflation due to plummeting stock prices",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yREQ0TFlPOG9wUjd2OXBkUEVXS3Y2WlN6aDJWYVpZZU5vYnJZTVJCRVlzYXBOZHBGUnA2UXNoOFFOOEl3OTB2dVB2ZzZpU3RoRlQ2cldEYVk1THNlbzg0aktGZFJ1Rk5JRVN2ZDhpWUVtS3o3Q0xCRlZNYTh4RnM?oc=5",
-   "published_utc": "2026-12-01T09:04:21+00:00",
-   "title_original": "株価急落で日銀債務超過とハイパーインフレを心配 渡邉美樹 経営者目線（産経新聞）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8e12de0a21525653"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China, Hong Kong stocks snap three-day rally as investors await more stimulus",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C08K:0-china-hong-kong-stocks-snap-three-day-rally-as-investors-await-more-stimulus/",
-   "published_utc": "2026-12-01T08:55:33+00:00",
-   "title_original": "China, Hong Kong stocks snap three-day rally as investors await more stimulus",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3b5b12aa0fb842fd"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Renault Korea's sales surge 15.5% in November on strong exports",
-   "url": "https://www.koreaherald.com/article/10955774",
-   "published_utc": "2026-12-01T08:54:17+00:00",
-   "title_original": "Renault Korea's sales surge 15.5% in November on strong exports",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6142596d7fc8ed13"
   },
   {
    "source_id": "manual_ia",

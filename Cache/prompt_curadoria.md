@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T04:22:51.076704+00:00
+Última coleta: 2026-12-23T04:32:53.259331+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
-  🇨🇳 China          902
+  🇯🇵 Japão          1071
+  🇨🇳 China          901
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  711
+  🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
+  - [japan] Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi 
   - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
+  - [japan] Total expenditures in FY2017 general account budget bill expected to reach record high of 151.7 trillion yen -
+  - [china] China's yuan inches higher as traders await US inflation data
+  - [japan] Preliminary calculation for 2027, the highest in the past is 151 trillion yen. The Prime Minister of Takashima
+  - [japan] Japan's new government debt for next fiscal year will total 39.5 trillion yen
   - [japan] Summary of the October BOJ meeting Opinion on the importance of 2% price stability
   - [china] The Year Record Exports Couldn't Fix China's Broader Economic Troubles — WSJ
   - [japan] Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
   - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
-  - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
-  - [china] CHINA PBOC CONDUCTS CNY117 BLN VIA O/N REVERSE REPO WEDS
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7081 WEDS VS 6.7060
-  - [taiwan] TSMC Falls 1.9%; Foxconn Drops 0.9%
-  - [china] On December 23, the central bank launched a 117 billion yuan overnight reverse repurchase operation.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T04:22:51+00:00",
+      "published_utc": "2026-12-23T04:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
