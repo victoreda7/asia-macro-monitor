@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T05:12:52.628427+00:00
+Última coleta: 2026-12-23T05:22:55.308250+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
+  - [korea] “The next difference of opinion may be the base interest rate”... Bank of Korea relocation to regional areas a
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Asia rare earth stocks jump as China retaliation fears grow over U.S. chip curbs
   - [japan] Japan unveils record 151.7 trillion yen budget for fiscal 2027
@@ -32,7 +34,6 @@ Total: 3000 manchetes
   - [japan] [Breaking News] Next fiscal year's budget bill will be the highest ever at 151.7 trillion yen Prime Minister T
   - [japan] [Breaking news] Prime Minister Takaichi announces next year's budget plan to be 151.7 trillion yen, the larges
   - [japan] Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi 
-  - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
   - [japan] Total expenditures in FY2017 general account budget bill expected to reach record high of 151.7 trillion yen -
   - [china] China's yuan inches higher as traders await US inflation data
   - [taiwan] U.S. chip export control measures Shi Zhenrong: AI chips all rely on Taiwan and the impact should not be signi
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
   - [japan] The government tends to be optimistic in its economic forecasts, but can a private think tank make the right p
   - [korea] The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase hou
-  - [korea] Sejong, embraced by the Bank of Korea, leaps forward as an ‘economic and administrative capital’
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T05:12:52+00:00",
+      "published_utc": "2026-12-23T05:22:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
