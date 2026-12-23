@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T07:12:55.958213+00:00
+Última coleta: 2026-12-23T07:23:06.866755+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1081
-  🇨🇳 China          888
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  718
+  🇨🇳 China          886
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  719
 
 ## O que já está no feed (não repita)
 
+  - [korea] South Korea shares end higher after Trump comments on chip export bill
   - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
   - [japan] Japan's Nikkei retreats as plunge in US chip stocks hits technology sector
   - [korea] Protest against BOK relocation
@@ -53,7 +54,6 @@ Total: 3000 manchetes
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
   - [japan] Prime Minister Takaichi announces that the total budget for next year is expected to be 151.7 trillion yen, th
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
-  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
   - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
   - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T07:12:56+00:00",
+      "published_utc": "2026-12-23T07:23:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
