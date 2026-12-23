@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T08:52:53.484966+00:00",
- "collected_at_utc": "2026-12-23T08:52:53.484966+00:00",
+ "generated_at_utc": "2026-12-23T09:02:50.000548+00:00",
+ "collected_at_utc": "2026-12-23T09:02:50.000548+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1080,
-  "china": 892,
-  "taiwan": 313,
-  "korea": 715
+  "china": 893,
+  "taiwan": 314,
+  "korea": 713
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 34.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T11:07:00+00:00"
+   "newest": "2026-12-23T08:54:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T08:38:17+00:00"
+   "newest": "2026-12-23T08:59:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T11:00:00+09:00"
+   "newest": "2026-12-23T18:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T08:52:10+00:00"
+   "newest": "2026-12-23T09:01:03+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T08:46:44+00:00"
+   "newest": "2026-12-23T08:53:55+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:06:01+00:00"
+   "newest": "2026-12-23T08:59:14+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,62 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 301
+  "ked_global": 302
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CoinMarketCal",
+   "title_en": "DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026",
+   "url": "https://www.tradingview.com/news/coinmarketcal:bf2bb7f68094b:0-dgrid-ai-bithumb-lists-dgai-for-spot-trading-in-korean-won-23-dec-2026/",
+   "published_utc": "2026-12-23T09:00:16+00:00",
+   "title_original": "DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026",
+   "region": "korea",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c8e5052a2563c515"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hikes becoming key factors",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kbGU4REUwdmNXdUJvdGJJMlpTS2NxNU9MQ3AzNDN0RXFqa0pRR1dZUGZPOXV6ZUp2TzI3eDlXdXFmcVlLSGIyWjFDVHk0bWl5WVRv?oc=5",
+   "published_utc": "2026-12-23T08:59:14+00:00",
+   "title_original": "市場看好2027年金價收復失土 通膨與升息成關鍵要素",
+   "region": "taiwan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "04a18574357e3705"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+   "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043",
+   "published_utc": "2026-12-23T08:59:08+00:00",
+   "title_original": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "81a33a6e0748d474"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -750,7 +803,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnc1a19KWWRNYWU1bUxndmV0a2stb3BzRU1XQ3MwNE5NdF90MDJ5OGs5OVpZdFhyTGRHSEFGbS03UU9NNThNNXZOOW9NTnE1NXhMNTY1ejFOaFJYcE5Ka2hIWG9CLTREaGxwTUtpTmd0TnhZM3d2LXd2X1RraFVXVjd2Q2hCVVE1UUMyOUctbENDMVBWb01JbjlKQXNHVS15ek5jek5ITkJ0ZHFKQWFvOVo3Qlc1QQ?oc=5",
    "published_utc": "2026-12-23T06:36:00+00:00",
@@ -889,7 +942,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Japan Unveils Record ¥151.7 Trillion Budget for Next Year",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTlVRTZkODF6RmZDUGhidWVkS2M5MkphX3I5V0N4T19UTEhKUzV3X1hYR1NNbmFuTUpTQi0yRGxjNktnbW96NUlFX3lXclYybUNWTEw0bk11Q0djdm8yeWhYZkNWWXpPdUdjajhHUGFMVS00TzZDbHV6b0IwWnQ1d0p2eXZYbzRveFZuNHlfcGI5UnlfWmpPay1jRnFCTU1GZTNjVXFITEZOQjgxOWxqWkFOcWM4bzR6T0VGZk84cjI?oc=5",
    "published_utc": "2026-12-23T06:05:00+00:00",
@@ -1104,9 +1157,9 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan October meeting (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmdaVG5lbHBIdUdKSkpPeDl5S0dNanM0M3dYbTRZYW9WNHN1OV93LXozV3NCSHJlRTA2XzFKNUxRSVlKT01zSk1NQUhaeGVUdFJTOUhWRGNVcWhOT3FpRUFIbzN3WHFuZDQwdjlBWnNTRG5BRFB1bGhaaGJJVjU1TUo4M3U2emxleVNhbDhR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wdGx5bkI3QWdnMGtNMVB4VUNoS2tDRHFzeTRrZ2t0SGFtWFhETWtoaFNhZXRZVE5EVmlZTmhJVVRYN3E3V05lZlVwM0d3ckJ6amJUZTRIc0t0bWNlUGJEaE1iQTN1eF92TG9rcUNMNGpISzV4cHZXcHRKWVlOQlE?oc=5",
    "published_utc": "2026-12-23T05:21:12+00:00",
-   "title_original": "物価2％定着が重要 利上げ「過度に慎重にならず」 日銀10月会合 (時事通信)",
+   "title_original": "物価2％定着が重要 利上げ「過度に慎重にならず」 日銀10月会合（時事通信）",
    "region": "japan",
    "topics": [
     "monetary",
@@ -1117,7 +1170,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "77a8962b7e15c50d"
+   "id": "8cb5396474c800c5"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2267,23 +2320,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6b89244dddeeb583"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea to move central bank out of Seoul in regional push, sparking protest",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y00Q:0-south-korea-to-move-central-bank-out-of-seoul-in-regional-push-sparking-protest/",
-   "published_utc": "2026-12-23T01:24:53+00:00",
-   "title_original": "South Korea to move central bank out of Seoul in regional push, sparking protest",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ac304a22304bad98"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -25234,24 +25270,6 @@
    "id": "2ec4ba28697d4dc2"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "BOJ: AI demand boosts sentiment at big manufacturers | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LQTlQdUZYZUVDeU4wNC1zZVYzVFZRVjZsbFo0Tl96OHNBOU1Cd0pJd29qSlJyRGlhZzdFbGdMOC0wWXNfN05Dcm91WU9PQkdlbldfMzN4N2VyUWNET1BZdnlIdw?oc=5",
-   "published_utc": "2026-12-14T03:27:05+00:00",
-   "title_original": "BOJ: AI demand boosts sentiment at big manufacturers | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "04bd0f1c0e8c1499"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "On December 14, the People's Bank of China launched a 319 billion yuan overnight reverse repurchase operation.",
@@ -26354,6 +26372,24 @@
    "live_wire": false,
    "manual": false,
    "id": "eda6cb24cd205723"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "BOJ: AI demand boosts sentiment at big manufacturers | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LQTlQdUZYZUVDeU4wNC1zZVYzVFZRVjZsbFo0Tl96OHNBOU1Cd0pJd29qSlJyRGlhZzdFbGdMOC0wWXNfN05Dcm91WU9PQkdlbldfMzN4N2VyUWNET1BZdnlIdw?oc=5",
+   "published_utc": "2026-12-13T08:00:00+00:00",
+   "title_original": "BOJ: AI demand boosts sentiment at big manufacturers | NHK WORLD-JAPAN News",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "04bd0f1c0e8c1499"
   },
   {
    "source_id": "nikkei_asia",
@@ -52033,40 +52069,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b178d209a0e68751"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea's Inflation Eases in November — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261201009581:0-south-korea-s-inflation-eases-in-november-update/",
-   "published_utc": "2026-12-01T23:38:00+00:00",
-   "title_original": "South Korea's Inflation Eases in November — Update",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d9b2ef13d2ada5fb"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "South Korea Plans EV Subsidy, Tax Credit Overhaul to Counter BYD",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzIxbUR4V2lCaVlvN2dwMl9jX1JvUmpSRVZyUzZ2VE0yT2U5dlJLY0ZlQUdUNFcwMkk4NUgtUnpubVhaVHF2cXJmNG5OXzNjSERycXV5NHVQanJ5Y1ZyY0wxbDFtdThjQjRFVVR1ckZ0Z0tGaHVrVUE2eDlwWXhUMEVBc3ZxMVFQTi1LYjhhOXFBODItNkxxcnJIMTdkU1NHMEg3VlU4QzliYUYyYU1tWU9ndG4?oc=5",
-   "published_utc": "2026-12-01T23:30:00+00:00",
-   "title_original": "South Korea Plans EV Subsidy, Tax Credit Overhaul to Counter BYD",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9ad48ab842354179"
   },
   {
    "source_id": "manual_ia",

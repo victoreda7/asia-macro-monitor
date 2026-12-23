@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T08:52:53.484966+00:00
+Última coleta: 2026-12-23T09:02:50.000548+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1080
-  🇨🇳 China          892
-  🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  715
+  🇨🇳 China          893
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  713
 
 ## O que já está no feed (não repita)
 
+  - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
+  - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
+  - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
   - [china] Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War— WSJ
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
   - [japan] BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027
   - [japan] Macroscope: Bank of Japan interest rate hike, management choices facing small and medium-sized enterprises, in
-  - [japan] Prime Minister Takaichi announces FY2027 budget proposal of 151.7 trillion yen, the highest ever (TV Asahi Net
-  - [korea] The Bank of Korea said, “Increasing the interest rate by 0.75% will have the effect of reducing apartment pric
-  - [korea] Former Monetary Policy Committee members oppose relocation of the Bank of Korea to regional areas... “Undermin
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T08:52:53+00:00",
+      "published_utc": "2026-12-23T09:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
