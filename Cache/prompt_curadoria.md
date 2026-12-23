@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T02:02:51.717303+00:00
+Última coleta: 2026-12-23T02:12:53.773646+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
+  🇯🇵 Japão          1069
   🇨🇳 China          905
   🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  705
+  🇰🇷 Coreia do Sul  704
 
 ## O que já está no feed (não repita)
 
+  - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
+  - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
   - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -45,6 +47,7 @@ Total: 3000 manchetes
   - [taiwan] US export controls disrupt Southeast Asia shipments; Taiwan server racks can be rerouted to US, Europe
   - [taiwan] Intel reportedly taps TSMC for more Nova Lake chips
   - [japan] BOJ board agreed to keep hiking rates, October minutes show
+  - [japan] BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show
   - [korea] “Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Ko
   - [japan] Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk
   - [korea] Key facts: SK hynix ends buyback early; Q3 profit 83.3 trillion won; Act may curb rivals
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [japan] Summary of the expanding government budget for FY2027 and the first year of the Japanese version of DOGE: The 
-  - [korea] From supporting low-income finance to the Bank of Korea’s ticketing power… Bank of Korea is reluctant to revie
-  - [japan] Bank Of Japan Minutes On Tap For Wednesday
-  - [korea] Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T02:02:52+00:00",
+      "published_utc": "2026-12-23T02:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
