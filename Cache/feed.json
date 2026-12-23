@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T01:52:49.390460+00:00",
- "collected_at_utc": "2026-12-23T01:52:49.390460+00:00",
+ "generated_at_utc": "2026-12-23T02:02:51.717303+00:00",
+ "collected_at_utc": "2026-12-23T02:02:51.717303+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 904,
-  "taiwan": 323,
+  "china": 905,
+  "taiwan": 322,
   "korea": 705
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 209,
    "error": "",
-   "newest": "2026-12-23T00:01:01+00:00"
+   "newest": "2026-12-23T01:07:43+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T01:48:31+00:00"
+   "newest": "2026-12-23T01:50:43+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T09:30:00+09:00"
+   "newest": "2026-12-23T11:00:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T12:07:39+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T01:51:31+00:00"
+   "newest": "2026-12-23T02:01:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:59:00+00:00"
+   "newest": "2026-12-22T18:58:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 258
+  "ked_global": 259
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan's Mercian to export affordable domestically-produced wine to Taiwan",
+   "url": "https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan",
+   "published_utc": "2026-12-23T02:02:50.896798+00:00",
+   "title_original": "Japan's Mercian to export affordable domestically-produced wine to Taiwan",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b66e0dda4f8b0573"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "富途牛牛",
@@ -5465,6 +5482,24 @@
    "live_wire": false,
    "manual": false,
    "id": "724cae57092e8440"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "World Bank raises China's 2026 growth forecast to 4.5 pct",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZWlmR0x1N0NMVHBBaldWZ3gtOF8xZDhHX285ajJ5LWxUQVdoX2E4N29iRDA3VGlaczFIT3hSeGdkR3ZUaF9kYjlpX3dNcTZTSU1iX2EzZzJBaFZnTEJubzgzLVBuX2VRS0hMNlFIQ0FQaHhZYWNIREhqeC0?oc=5",
+   "published_utc": "2026-12-21T03:15:15+00:00",
+   "title_original": "World Bank raises China's 2026 growth forecast to 4.5 pct",
+   "region": "china",
+   "topics": [
+    "activity",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "de193e80cc5d07c6"
   },
   {
    "source_id": "nikkei_asia",
@@ -11594,9 +11629,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVG1KMTlPWE1rNURuTFI3Mm12bVhFQzU4aUhnckFJQXVsRnc1RVlleldnVWYxWFFFMjlab1pMSXRLd2E0Szd2ZEswTmFJbkpTOFB1S1RkOE9NR0t3TlFUMEh3b2kydTFTeFBOZlo3Qm5pcnNlQTVKdk85RlpOM3NfN0tmZjVEdXJi?oc=5",
    "published_utc": "2026-12-18T01:45:19+00:00",
    "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
    "region": "china",
@@ -11608,7 +11643,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4ff9c9593efdee0a"
+   "id": "dca39d1bd32940d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52003,40 +52038,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ab1b598eea12ce84"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Fitch estimates that the central bank will not raise interest rates next year and the banking industry's LCR will remain at a good level | Sankei",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Id1BUbnBqN0JqaS0yMTBETElfQzdBZmdmTnNUai1yVkhaZGh1R1picVMtOWpfU21mRjlaN2YzdnRIVmNIaUZsSTdXaUp4THpDSDlwcTR1RGtHZE5qZmc?oc=5",
-   "published_utc": "2026-12-01T06:32:00+00:00",
-   "title_original": "惠譽估央行明後年不升息銀行業LCR維持良好水準| 產經",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "37ad8c773ca85d9a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Moriroku Co Ltd - To Buy Back Up To 5.56% Of Shares Worth 2.5 Billion Yen",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1QG:0-moriroku-co-ltd-to-buy-back-up-to-5-56-of-shares-worth-2-5-billion-yen/",
-   "published_utc": "2026-12-01T06:31:20+00:00",
-   "title_original": "Moriroku Co Ltd - To Buy Back Up To 5.56% Of Shares Worth 2.5 Billion Yen",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f0a23032335d6550"
   },
   {
    "source_id": "manual_ia",

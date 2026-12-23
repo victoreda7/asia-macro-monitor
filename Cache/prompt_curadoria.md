@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T01:52:49.390460+00:00
+Última coleta: 2026-12-23T02:02:51.717303+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          904
-  🇹🇼 Taiwan         323
+  🇨🇳 China          905
+  🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  705
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
   - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] From supporting low-income finance to the Bank of Korea’s ticketing power… Bank of Korea is reluctant to revie
   - [japan] Bank Of Japan Minutes On Tap For Wednesday
   - [korea] Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months
-  - [japan] Nasdaq stock index declines due to semiconductor regulations and Nvidia downgrade
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T01:52:49+00:00",
+      "published_utc": "2026-12-23T02:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
