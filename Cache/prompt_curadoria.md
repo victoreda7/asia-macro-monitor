@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T03:03:18.735461+00:00
+Última coleta: 2026-12-23T03:12:54.522009+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          902
+  🇨🇳 China          901
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  709
+  🇰🇷 Coreia do Sul  710
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
   - [korea] South Korea to Move Central Bank Out of Seoul
+  - [korea] The Bank of Korea states, "If the base interest rate is raised by 0.75 percentage points, Seoul apartment pric
+  - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
   - [korea] BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt
   - [japan] The government tends to be optimistic in its economic forecasts, but can a private think tank make the right p
   - [korea] The two faces of the Bank of Korea’s base interest rate hike… Lower apartment prices in Seoul and increase hou
@@ -33,6 +34,7 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
   - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
+  - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -45,7 +47,6 @@ Total: 3000 manchetes
   - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
   - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
   - [japan] Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen
-  - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
   - [korea] (LEAD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
   - [japan] Interest Rate (December 22 2026)
-  - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T03:03:19+00:00",
+      "published_utc": "2026-12-23T03:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

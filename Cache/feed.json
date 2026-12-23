@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T03:03:18.735461+00:00",
- "collected_at_utc": "2026-12-23T03:03:18.735461+00:00",
+ "generated_at_utc": "2026-12-23T03:12:54.522009+00:00",
+ "collected_at_utc": "2026-12-23T03:12:54.522009+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1069,
-  "china": 902,
+  "china": 901,
   "taiwan": 320,
-  "korea": 709
+  "korea": 710
  },
- "elapsed_s": 60.0,
+ "elapsed_s": 35.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:44:00+00:00"
+   "newest": "2026-12-23T03:02:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:26:00+00:00"
+   "newest": "2026-12-22T12:55:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T02:31:18+00:00"
+   "newest": "2026-12-23T03:08:29+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T10:45:38+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T07:01:00+09:00"
+   "newest": "2026-12-23T12:04:24+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:33:44+00:00"
+   "newest": "2026-12-23T01:51:03+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:48:21+00:00"
+   "newest": "2026-12-23T03:08:08+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T02:51:22+00:00"
+   "newest": "2026-12-23T03:12:20+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:49:23+00:00"
+   "newest": "2026-12-23T02:53:53+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:36:00+00:00"
+   "newest": "2026-12-23T03:00:11+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -339,13 +339,47 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:30:00+00:00"
+   "newest": "2026-12-23T03:02:41+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 265
+  "ked_global": 266
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "South Korea to Move Central Bank Out of Seoul",
+   "url": "https://www.tradingview.com/news/DJN_DN20261222007005:0-south-korea-to-move-central-bank-out-of-seoul/",
+   "published_utc": "2026-12-23T03:03:00+00:00",
+   "title_original": "South Korea to Move Central Bank Out of Seoul",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8b24b19a63bac87f"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "청년일보",
+   "title_en": "The Bank of Korea states, \"If the base interest rate is raised by 0.75 percentage points, Seoul apartment prices will fall by 11.3% two years later.\"",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkSVpiZnlXNlJ4cUYwQk5WSm12c2JvUUlNSGoyMW4yU2ljb2RxcWNOaEhfemxkWWdHakdfUlNHTFZDQ3dMbUdBUUpWNUFqLXFXcHl4dTFYMVBqaUtpZW1XWXBSbkFZdG1NV0E?oc=5",
+   "published_utc": "2026-12-23T03:02:41+00:00",
+   "title_original": "한은 \"기준금리 0.75%p 인상 시 2년 뒤 서울 아파트값 11.3% 하락\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3656d14c14976683"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,23 +396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "689561c5ea29fec8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea to Move Central Bank Out of Seoul",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222006917:0-south-korea-to-move-central-bank-out-of-seoul/",
-   "published_utc": "2026-12-23T02:48:00+00:00",
-   "title_original": "South Korea to Move Central Bank Out of Seoul",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fe47c5c46361e13b"
   },
   {
    "source_id": "korea_herald_biz",
@@ -623,6 +640,24 @@
    "id": "3b409d11c2e97511"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a bidding volume of 117 billion yuan and a winning bid of 117 billion yuan. The operating interest rate was 1.25%, the same as before.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczBoRER5YjFFM3NudGZtV3Q3WmRveUlxTXc4QjVOYTRyT0hwRUNYRUJtdTVVYk9TdFh0VlJSbkxFY0pidUJTcW5oeWpmUG05eHdhdDQ2aUE5V3hLVEFXRFBVa3JuTDR1Rk4xTDA1UVFHZF9jQS1TQW5zakhsdGxsbmktdENwa2hEXzJld1JxazR0M0xOSFhZ?oc=5",
+   "published_utc": "2026-12-23T01:51:03+00:00",
+   "title_original": "中国央行：今日开展1170亿元隔夜逆回购操作，投标量1170亿元，中标量1170亿元，操作利率为1.25%，与此前持平。",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8dc007662cc9cb50"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "신아일보",
    "title_en": "[Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fall by 11.3% two years later",
@@ -829,24 +864,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6a53b1ffedc2ca1f"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "富途牛牛",
-   "title_en": "The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a bidding volume of 117 billion yuan and a winning bid of 117 billion yuan. The operating interest rate was 1.25%, the same as before.",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczBoRER5YjFFM3NudGZtV3Q3WmRveUlxTXc4QjVOYTRyT0hwRUNYRUJtdTVVYk9TdFh0VlJSbkxFY0pidUJTcW5oeWpmUG05eHdhdDQ2aUE5V3hLVEFXRFBVa3JuTDR1Rk4xTDA1UVFHZF9jQS1TQW5zakhsdGxsbmktdENwa2hEXzJld1JxazR0M0xOSFhZ?oc=5",
-   "published_utc": "2026-12-23T01:20:50+00:00",
-   "title_original": "中国央行：今日开展1170亿元隔夜逆回购操作，投标量1170亿元，中标量1170亿元，操作利率为1.25%，与此前持平。",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8dc007662cc9cb50"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52022,23 +52039,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8d2805f9d3de543b"
-  },
-  {
-   "source_id": "gn_cn_caixin",
-   "source_name": "Caixin Global",
-   "title_en": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlF2dFFrLXVPRDdNRFNzZ21uVGlUMHdoN21YRGloeTR4MGVkZzVXWXZtUmUxRGxRdkd0M3UxTkEwcEVrRks4cU1ZMFRlNUpzMjhCeXN0WU9LV2tlNEdJNk03NzVRWnVaTW5HSnhmV0RTdkJDZzlJdzVYeklxTEdUZDlGdTdCWjRrVFdOYnFESDI3aks5WGVzLVdJRl9ob20xaWlCU2NnYkJGd2dXMDkxVzNzSS1VMlk1aWx4U2lzUnlCRndVVWlOTmE0X1A?oc=5",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "China’s Wealth Products Face Redemption Pressure as Developer Debt Fears Mount",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "428c81b54a96e020"
   },
   {
    "source_id": "manual_ia",
