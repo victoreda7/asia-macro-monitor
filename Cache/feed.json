@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T17:03:53.138356+00:00",
- "collected_at_utc": "2026-12-23T17:03:53.138356+00:00",
+ "generated_at_utc": "2026-12-23T17:12:51.280986+00:00",
+ "collected_at_utc": "2026-12-23T17:12:51.280986+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 321,
   "korea": 697
  },
- "elapsed_s": 96.9,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:20:46+00:00"
+   "newest": "2026-12-23T00:24:43+00:00"
   },
   {
    "source_id": "ft",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-23T16:45:52+00:00"
+   "newest": "2026-12-23T17:09:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:19:35+00:00"
+   "newest": "2026-12-23T16:32:38+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:30:24+00:00"
+   "newest": "2026-12-23T17:07:07+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 27,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T16:02:14+00:00"
+   "newest": "2026-12-23T16:13:27+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T16:02:37+00:00"
+   "newest": "2026-12-23T16:49:30+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T12:40:06+00:00"
+   "newest": "2026-12-23T13:49:38+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 351
+  "ked_global": 352
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aWGt6WlFTZzR2WHY2dmUzNkotTjNBVnJmbHdkdEp0ZVdmdFJuMWE1c2lxT2hwYXdLcnJXbl9ha3RyVWMtX0VFRVRsWExqSmZxWGM2aU1CWVo4X0FmS1plUmxpb1p2cWJCUjctTE41ZFQ5TUJpUk4wcTZMRQ?oc=5",
+   "published_utc": "2026-12-23T17:07:07+00:00",
+   "title_original": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
+   "region": "korea",
+   "topics": [
+    "property"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf2f1346a9ca96f8"
+  },
   {
    "source_id": "gn_cn_caixin",
    "source_name": "Caixin Global",
@@ -967,23 +984,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2e4a017924fb5987"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aWGt6WlFTZzR2WHY2dmUzNkotTjNBVnJmbHdkdEp0ZVdmdFJuMWE1c2lxT2hwYXdLcnJXbl9ha3RyVWMtX0VFRVRsWExqSmZxWGM2aU1CWVo4X0FmS1plUmxpb1p2cWJCUjctTE41ZFQ5TUJpUk4wcTZMRQ?oc=5",
-   "published_utc": "2026-12-23T11:07:07+00:00",
-   "title_original": "Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf2f1346a9ca96f8"
   },
   {
    "source_id": "gn_kr_reuters",
