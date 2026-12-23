@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T03:12:54.522009+00:00
+Última coleta: 2026-12-23T03:22:53.130123+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
+  🇯🇵 Japão          1070
   🇨🇳 China          901
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  710
+  🇰🇷 Coreia do Sul  709
 
 ## O que já está no feed (não repita)
 
+  - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
+  - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
   - [korea] South Korea to Move Central Bank Out of Seoul
   - [korea] The Bank of Korea states, "If the base interest rate is raised by 0.75 percentage points, Seoul apartment pric
   - [japan] Japan's Nikkei retreats as drop in US chip stocks hits technology sector
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] As the underlying price index reaches 2%, some members say the policy interest rate will "quickly return to th
   - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
   - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
-  - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
-  - [japan] Interest Rate (December 22 2026)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T03:12:54+00:00",
+      "published_utc": "2026-12-23T03:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

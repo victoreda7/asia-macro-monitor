@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T03:12:54.522009+00:00",
- "collected_at_utc": "2026-12-23T03:12:54.522009+00:00",
+ "generated_at_utc": "2026-12-23T03:22:53.130123+00:00",
+ "collected_at_utc": "2026-12-23T03:22:53.130123+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
+  "japan": 1070,
   "china": 901,
   "taiwan": 320,
-  "korea": 710
+  "korea": 709
  },
- "elapsed_s": 35.3,
+ "elapsed_s": 34.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T03:08:29+00:00"
+   "newest": "2026-12-23T03:18:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T12:07:39+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T10:51:30+09:00"
+   "newest": "2026-12-23T12:16:20+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T12:04:24+09:00"
+   "newest": "2026-12-23T12:17:55+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T03:12:20+00:00"
+   "newest": "2026-12-23T03:19:30+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:53:53+00:00"
+   "newest": "2026-12-23T03:12:43+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 266
+  "ked_global": 267
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Stock prices fall Sell orders centered on semiconductor-related stocks",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96158",
+   "published_utc": "2026-12-23T03:17:55+00:00",
+   "title_original": "株価 値下がり 半導体関連銘柄を中心に売り注文",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0524725942637d21"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favoring future interest rate hikes... Minutes of the meeting released (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00TEMzYWhIaER2c0FhSzUyRE96VS1TTWN4Nnp3bkN0bGZFN0o2c0FhR2UxOUd1M0hXQmhVcl9zUzZCdjgtWkljbHFfZ1JkUlBEQnFYdE9CdlFkVlpWSFRxUWE4aHBDY29fa2p2SGxhRldtM1ZmajR6eE4tM2hJWDA?oc=5",
+   "published_utc": "2026-12-23T03:12:43+00:00",
+   "title_original": "金利を据え置いた１０月の日銀の金融政策決定会合、今後の利上げに前向きな声も…議事要旨公表（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "df90d7a3a5b6eb90"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1537,23 +1572,6 @@
    "live_wire": true,
    "manual": false,
    "id": "db59bf06d0ff009b"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
-   "published_utc": "2026-12-22T20:09:09+00:00",
-   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f870e967b92c83b3"
   },
   {
    "source_id": "tradingview_live",
@@ -3534,6 +3552,23 @@
    "live_wire": false,
    "manual": false,
    "id": "2b69f43ecbedbde5"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+   "published_utc": "2026-12-22T02:05:00+00:00",
+   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f870e967b92c83b3"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52002,43 +52037,6 @@
    "live_wire": false,
    "manual": false,
    "id": "62d2ebd1b2cb3ba3"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hM2RIWE5Tc0ZOSnR2bWFWYVRvdHBfeVh0WjlIZ2RvSjBOSlh3RW1FZkIzcDFIVEYteDdzT2V5WXJPNFVwV2lLUXJCb205R25XMlE4SFl1WlQzZw?oc=5",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "N. Korea faces rising inflation, weakening currency amid tighter state control: BOK report",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "941b01d94bae2241"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlVOdTFWUFhpMzdTRWt3VDhRYWRfZjNSVDZ3U3FnU1NweVhQSjNtb1lrSDJxVHZzR2RSVXBKcWZmbk9KWmU0WjZmVzNtajFac0d4RUhSbDBoc0tpTjl3YkhIVktGUlVpdWowN0VZNTdHMjk0eElNTmt3U1FoUzFfa3R1b2ZJYXRHNjJJTWU0NWdZX1lfamtxb01mTVQ1NThsZC1tN042a2lDUDVhaElYa2djZEpEUFVHcDFYZG1fVQ?oc=5",
-   "published_utc": "2026-12-01T08:00:00+00:00",
-   "title_original": "Japan manufacturing PMI rises to 53.6 in November on AI demand By Investing.com",
-   "region": "japan",
-   "topics": [
-    "activity",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8d2805f9d3de543b"
   },
   {
    "source_id": "manual_ia",
