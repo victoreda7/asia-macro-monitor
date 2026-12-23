@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T21:22:51.686330+00:00
+Última coleta: 2026-12-23T21:32:54.057885+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,9 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US and China agree 6-month extension to trade truce
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
   - [china] U.S., China agree to extend trade truce by six months
-  - [china] US and China agree 6-month extension to trade truce
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
   - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T21:22:51+00:00",
+      "published_utc": "2026-12-23T21:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T21:22:51.686330+00:00",
- "collected_at_utc": "2026-12-23T21:22:51.686330+00:00",
+ "generated_at_utc": "2026-12-23T21:32:54.057885+00:00",
+ "collected_at_utc": "2026-12-23T21:32:54.057885+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 322,
   "korea": 697
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-23T19:28:30+00:00"
+   "newest": "2026-12-23T21:28:25+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T21:19:55+00:00"
+   "newest": "2026-12-23T21:23:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T20:06:19+00:00"
+   "newest": "2026-12-23T21:19:55+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:20:06+00:00"
+   "newest": "2026-12-23T07:37:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T18:40:07+00:00"
+   "newest": "2026-12-23T21:19:49+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T17:19:48+00:00"
+   "newest": "2026-12-23T19:43:36+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T21:22:00+00:00"
+   "newest": "2026-12-23T21:31:43+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T17:31:00+00:00"
+   "newest": "2026-12-23T21:11:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T06:15:00+09:00"
+   "newest": "2026-12-24T06:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,12 +343,29 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 378
+  "ked_global": 379
  },
  "items": [
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "US and China agree 6-month extension to trade truce",
+   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+   "published_utc": "2026-12-23T21:28:25+00:00",
+   "title_original": "US and China agree 6-month extension to trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3d1cc22fc5b68218"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "U.S. and China agree to six-month trade truce extension, Bessent says",
    "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947",
    "published_utc": "2026-12-23T21:19:55+00:00",
@@ -359,9 +376,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "c154806b3b1cfca7"
+   "id": "71496a5e32fbc333"
   },
   {
    "source_id": "tradingview_live",
@@ -379,23 +396,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e27743340bf787fa"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "US and China agree 6-month extension to trade truce",
-   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
-   "published_utc": "2026-12-23T21:04:43+00:00",
-   "title_original": "US and China agree 6-month extension to trade truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d1cc22fc5b68218"
   },
   {
    "source_id": "toyo_keizai",
