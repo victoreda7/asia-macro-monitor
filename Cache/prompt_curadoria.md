@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T00:22:52.742809+00:00
+Última coleta: 2026-12-23T00:32:50.052733+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
+  🇯🇵 Japão          1064
   🇨🇳 China          905
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  712
+  🇰🇷 Coreia do Sul  710
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (December 22 2026)
+  - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
   - [japan] BOJ board agreed to keep hiking rates, October minutes show
   - [korea] “Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Ko
   - [japan] Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk
@@ -26,6 +28,7 @@ Total: 3000 manchetes
   - [japan] Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
+  - [japan] Summary of the expanding government budget for FY2027 and the first year of the Japanese version of DOGE: The 
   - [korea] From supporting low-income finance to the Bank of Korea’s ticketing power… Bank of Korea is reluctant to revie
   - [japan] Bank Of Japan Minutes On Tap For Wednesday
   - [korea] Bank of Korea interest rate outlook 21 points... Base interest rate changed after 6 months
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China
   - [china] Exclusive-Intel wins major China AI chip commitments as Nvidia falters
   - [china] US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs
-  - [taiwan] Modernizing Export Controls Act | Keyword News
-  - [china] Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund
-  - [china] China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T00:22:53+00:00",
+      "published_utc": "2026-12-23T00:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

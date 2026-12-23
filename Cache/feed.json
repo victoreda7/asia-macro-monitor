@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T00:22:52.742809+00:00",
- "collected_at_utc": "2026-12-23T00:22:52.742809+00:00",
+ "generated_at_utc": "2026-12-23T00:32:50.052733+00:00",
+ "collected_at_utc": "2026-12-23T00:32:50.052733+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
+  "japan": 1064,
   "china": 905,
   "taiwan": 321,
-  "korea": 712
+  "korea": 710
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T00:01:40+00:00"
+   "newest": "2026-12-23T00:18:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T23:24:39+00:00"
+   "newest": "2026-12-23T00:18:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-22T12:53:32+00:00"
+   "newest": "2026-12-23T00:29:42+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-22T17:00:00+09:00"
+   "newest": "2026-12-23T09:30:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T00:20:11+00:00"
+   "newest": "2026-12-23T00:30:31+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:43:25+00:00"
+   "newest": "2026-12-22T22:53:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-21T21:00:07+00:00"
+   "newest": "2026-12-22T01:29:18+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,16 +343,33 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 248
+  "ked_global": 249
  },
  "items": [
   {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Interest Rate (December 22 2026)",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+   "published_utc": "2026-12-23T00:30:00+00:00",
+   "title_original": "Interest Rate (December 22 2026)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b1ba32c166635147"
+  },
+  {
    "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y003:0-boj-board-agreed-to-keep-hiking-rates-october-minutes-show/",
-   "published_utc": "2026-12-23T00:17:05+00:00",
-   "title_original": "BOJ board agreed to keep hiking rates, October minutes show",
+   "source_name": "dpa-AFX",
+   "title_en": "BoJ Minutes: Economy Is Stronger Buy May Need More Support",
+   "url": "https://www.tradingview.com/news/dpa_afx:b2ca9f6361853:0-boj-minutes-economy-is-stronger-buy-may-need-more-support/",
+   "published_utc": "2026-12-23T00:24:49+00:00",
+   "title_original": "BoJ Minutes: Economy Is Stronger Buy May Need More Support",
    "region": "japan",
    "topics": [
     "monetary",
@@ -362,7 +379,25 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "0281aa72d5972574"
+   "id": "a7acd7998fdf9f00"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
+   "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+   "published_utc": "2026-12-23T00:18:21+00:00",
+   "title_original": "BOJ board agreed to keep hiking rates, October minutes show",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5bf32db3bacdc541"
   },
   {
    "source_id": "gn_kr_mk",
@@ -500,6 +535,24 @@
    "live_wire": true,
    "manual": false,
    "id": "0dd81cb9f8a0ac69"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Summary of the expanding government budget for FY2027 and the first year of the Japanese version of DOGE: The results of generating financial resources through special tax measures and subsidy reductions are poor.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBISTVKbGFpWXpPMXF5T3JnRGlpUW1YZ3hyeEptTWZneXB2Qkg0OXR1UEZVRHJRX3NlUVdJbERQMGZFOGxfb2RiT2xHenZabldGT3p1U1hMVVB6Q0tYUDBMVzNUMWZOS2h3bUtOdE5wSFdtYXozM19PVUd5MGJmWlU?oc=5",
+   "published_utc": "2026-12-22T22:53:00+00:00",
+   "title_original": "膨らむ2027年度政府予算と日本版DOGE1年の総括：租税特別措置・補助金削減による財源捻出の成果は乏しい",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1af3403a9c4334dd"
   },
   {
    "source_id": "gn_kr_bok",
@@ -1992,7 +2045,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXp3MVo4d3RpaTlIRi12eEpsekh6T3FtdHFuaHFkanpaMjQyMDlQU09MMzdSUDBKd3dKQWRRd3JCd1lDNVNXNGM4ejdVMVdQaHNFUXhBelZsY1hMcW43R0l6TW8yc2gxNFl4a09hbVQ0cjJTU1YxRUVLWjFvQkhIMzFmYXZkaHEyWm5wNVpGYWRmVkEzNkl6bm1laklnSHdmd3R1TUxIcmcyZXAyQnRYVklmWmVDS2RkUTczYXZaaExWZ2xkc3F1Mg?oc=5",
-   "published_utc": "2026-12-22T07:41:12+00:00",
+   "published_utc": "2026-12-22T07:41:00+00:00",
    "title_original": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "region": "china",
    "topics": [
@@ -3144,23 +3197,6 @@
    "live_wire": false,
    "manual": false,
    "id": "47b3e33936cd7e50"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Interest Rate (December 21 2026)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-   "published_utc": "2026-12-22T00:30:00+00:00",
-   "title_original": "Interest Rate (December 21 2026)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1964c64178ecde4e"
   },
   {
    "source_id": "gn_kr_mk",
@@ -11089,9 +11125,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "On December 18, the central bank launched a 246.5 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVG1KMTlPWE1rNURuTFI3Mm12bVhFQzU4aUhnckFJQXVsRnc1RVlleldnVWYxWFFFMjlab1pMSXRLd2E0Szd2ZEswTmFJbkpTOFB1S1RkOE9NR0t3TlFUMEh3b2kydTFTeFBOZlo3Qm5pcnNlQTVKdk85RlpOM3NfN0tmZjVEdXJi?oc=5",
    "published_utc": "2026-12-18T01:45:19+00:00",
    "title_original": "12月18日央行开展2465亿元隔夜逆回购操作",
    "region": "china",
@@ -11103,7 +11139,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "4ff9c9593efdee0a"
+   "id": "dca39d1bd32940d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52001,40 +52037,6 @@
    "live_wire": false,
    "manual": false,
    "id": "88c20f6a173b886f"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "경기일보",
-   "title_en": "Regarding the base interest rate hike, President Lee said, “We must take measures to minimize the impact of high interest rates.”",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sVTdCaTVwMmVPaE85SzFLV0tfMFZIQlFxZzV2ZW1lWEMtZDlZNV8xaXV2dl9ndWFvaHNLc05qR0JJZWlKdUNmaUoxRFBFV0dBMHhlUTcxWTRQV3c?oc=5",
-   "published_utc": "2026-12-01T02:36:44+00:00",
-   "title_original": "기준금리 인상에 李대통령 “고금리 파장 최소화할 대책 강구해야”",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3eba1826e5f5775c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "www.dt.co.kr",
-   "title_en": "Morgan Stanley: “The Bank of Korea will raise the base interest rate two additional times to 3.75% next year”",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6SEpMVXBUUHI1Qzk2S3ZFTG82NXRJaDlPUHlvcW83dUVxMUJxSXRtWHZpSUw3RjBKOGE0TU9RRmZRMVA4UGtJZ2ZSaWdrUQ?oc=5",
-   "published_utc": "2026-12-01T02:26:34+00:00",
-   "title_original": "모건스탠리 “내년 한은 기준금리 3.75%까지 두 차례 추가 인상”",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ff04569077ed94d0"
   },
   {
    "source_id": "manual_ia",
