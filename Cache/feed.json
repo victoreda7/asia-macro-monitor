@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-23T00:52:54.933613+00:00",
- "collected_at_utc": "2026-12-23T00:52:54.933613+00:00",
+ "generated_at_utc": "2026-12-23T01:03:04.180741+00:00",
+ "collected_at_utc": "2026-12-23T01:03:04.180741+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1066,
-  "china": 903,
-  "taiwan": 321,
-  "korea": 710
+  "japan": 1067,
+  "china": 902,
+  "taiwan": 322,
+  "korea": 709
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 46.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T22:00:00+00:00"
+   "newest": "2026-12-22T22:00:29+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 210,
+   "count": 209,
    "error": "",
    "newest": "2026-12-23T00:01:01+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T00:48:20+00:00"
+   "newest": "2026-12-23T00:54:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T16:00:49+00:00"
+   "newest": "2026-12-22T07:36:14+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T00:50:58+00:00"
+   "newest": "2026-12-23T01:01:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T23:09:26+00:00"
+   "newest": "2026-12-22T20:07:09+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:30:17+00:00"
+   "newest": "2026-12-23T00:45:15+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T00:33:52+00:00"
+   "newest": "2026-12-23T01:00:29+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 251
+  "ked_global": 252
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "TradingView",
+   "title_en": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant",
+   "url": "https://www.tradingview.com/news/tradingview:9f49a1304850f:0-key-facts-tsmc-reports-november-revenue-up-63-5-announces-22-6-billion-texas-plant/",
+   "published_utc": "2026-12-23T01:00:00+00:00",
+   "title_original": "Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "731bcac67de282d0"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan's policy rate to be neutral \"as soon as possible\" several policy committee members at October meeting (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoeWxDWGxUVGI5bWxJZmtiMWRBTHZQX3FFZ09oMThnQUpSODVIUHpBWktMRE8wOU41MEtBUm52czdfcHpEeG5DZDVaUU8taE9yeHZESHZtSnNiMkVHUEhoUUQ1NnlYdFFaekhzR3BpSE9KX242emlIOWNDcFRST1k?oc=5",
+   "published_utc": "2026-12-23T00:45:15+00:00",
+   "title_original": "日銀の政策金利「早く」中立に 10月会合で複数の政策委員（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e2a15bfc67f678de"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -52002,41 +52036,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2bdb65a28ef032cb"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
-   "published_utc": "2026-12-01T03:42:20+00:00",
-   "title_original": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-   "region": "korea",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9213d7f5c59ed51a"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Chinese robotics stocks slide as Beijing imposes export controls",
-   "url": "https://www.investing.com/news/stock-market-news/chinese-robotics-stocks-slide-as-beijing-imposes-export-controls-5057336",
-   "published_utc": "2026-12-01T03:14:47+00:00",
-   "title_original": "Chinese robotics stocks slide as Beijing imposes export controls",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "748177b8ea372a73"
   },
   {
    "source_id": "manual_ia",

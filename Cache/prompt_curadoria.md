@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T00:52:54.933613+00:00
+Última coleta: 2026-12-23T01:03:04.180741+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          903
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  710
+  🇯🇵 Japão          1067
+  🇨🇳 China          902
+  🇹🇼 Taiwan         322
+  🇰🇷 Coreia do Sul  709
 
 ## O que já está no feed (não repita)
 
+  - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
+  - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
   - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
   - [japan] Interest Rate (December 22 2026)
   - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Dan Ives Warns US Chip Curbs Could Trigger Chinese Rare-Earth Retaliation – MP, CRML, USAR Stocks Gain
   - [taiwan] U.S. export controls reignite concerns about chip war, European stocks close higher but not affected | Securit
   - [china] China Chip Crackdown Sends Coherent Stock Tumbling
-  - [china] Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths
-  - [china] Nasdaq falls 1.1% as chip stocks slide on fresh US export curbs on China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T00:52:55+00:00",
+      "published_utc": "2026-12-23T01:03:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
