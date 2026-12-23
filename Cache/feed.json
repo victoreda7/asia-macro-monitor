@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T04:42:53.180301+00:00",
- "collected_at_utc": "2026-12-23T04:42:53.180301+00:00",
+ "generated_at_utc": "2026-12-23T04:52:52.426728+00:00",
+ "collected_at_utc": "2026-12-23T04:52:52.426728+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
+  "japan": 1071,
   "china": 901,
-  "taiwan": 321,
-  "korea": 706
+  "taiwan": 320,
+  "korea": 708
  },
- "elapsed_s": 35.0,
+ "elapsed_s": 34.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-23T04:33:49+00:00"
+   "newest": "2026-12-23T04:48:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-22T22:12:25+00:00"
+   "newest": "2026-12-23T04:33:49+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:30:24+00:00"
+   "newest": "2026-12-23T02:42:26+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:08:08+00:00"
+   "newest": "2026-12-23T04:09:26+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:48:21+00:00"
+   "newest": "2026-12-22T23:07:02+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T18:58:15+00:00"
+   "newest": "2026-12-23T00:59:00+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:30:34+00:00"
+   "newest": "2026-12-23T04:38:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,13 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:19:00+00:00"
+   "newest": "2026-12-23T04:31:48+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 275
+  "ked_global": 276
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "매일경제",
+   "title_en": "JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shaken”",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95X2xEQkRuMDNZRTdURFRockdJYy1xbFF1RXFRam5jbENubzRUYUtFT0VTMjN4Znp4ZzllaXZMeDJaTTV3ZlZjUmZqYS1UejdxTkJPMGxn?oc=5",
+   "published_utc": "2026-12-23T04:31:48+00:00",
+   "title_original": "JP모건, 한은 지방이전 갈등에 경고…“통화정책 신뢰 흔들릴수도”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c290b38530d0278c"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -363,6 +381,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0584b7f6683a2c44"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Breaking News] Next fiscal year's budget bill will be the highest ever at 151.7 trillion yen Prime Minister Takaichi announces tax revenue approaching 100 trillion yen New national bond issuance amount is 39.5 trillion yen",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nclRWQmE4QWlwMzUzTlJ6QWZDOUdBamNlLV8zUktZYjNqWVJybUdIeVlRNHlVYTMxSXVocERxQmhPNkdILVhUZG4wVnFHX0JoWDhMUXVERnJia2FVNEdlRnJYTC1DMUg2amFNMmx2T1JpSG92YUZOVHNtbjVDTDg?oc=5",
+   "published_utc": "2026-12-23T04:29:06+00:00",
+   "title_original": "【速報】来年度予算案 過去最大の151.7兆円に 高市総理が表明 税収100兆円にせまる 新規国債発行額は39.5兆円",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8b77651711165d66"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1027,6 +1063,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d6a331c46356f53a"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스핌",
+   "title_en": "The Bank of Korea said, “Increasing the interest rate by 0.75% will have the effect of reducing apartment prices in Seoul by 10.2%.”",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uZ3ZiUHk0ZlR0SGJxLVdzUU1NOUpNdXhBVENWd1lEbm5xMDk1c25qVTh1TUEwSEdNeWlfcW1zeFRRZDR6QkNyN3NZWDYyWWpwWmJOSnJjWlFlbnpx?oc=5",
+   "published_utc": "2026-12-23T02:00:00+00:00",
+   "title_original": "한은 \"금리 0.75%p 올리면 서울 아파트값 10.2% 하락 효과\"",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "95e3ca66a25a4abe"
   },
   {
    "source_id": "gn_kr_bok",
@@ -51994,58 +52047,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7934a4040dd917e9"
-  },
-  {
-   "source_id": "toyo_keizai",
-   "source_name": "東洋経済オンライン",
-   "title_en": "[Changes in the “world of interest rates”] Why are credit unions and credit unions struggling behind the scenes of megabanks doing so well? /Decreased profits and deficits...the rising risk of a \"reverse economy\" /Reason for the expansion of \"unrealized losses\" on government bonds /Severity of deposit outflows /Is restructuring beyond business types a new survival strategy? | Business | Toyo Keizai Online",
-   "url": "https://toyokeizai.net/articles/-/966468?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "published_utc": "2026-12-01T10:00:00+00:00",
-   "title_original": "【「金利ある世界」で明暗】メガバンク絶好調の裏で信金・信組はなぜ苦しい？／減益・赤字…高まる「逆ザヤ」リスク／国債の「含み損」が拡大した理由／預金流出の深刻度／業態を超えた再編が新たな生き残り策に？ | ビジネス | 東洋経済オンライン",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d87df13c50a412b2"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTdsd2Ywd2ZlR0ktN1J3OW96ZU9lTTZDRUZWeHZieGc0WUo5cnVWVldueUtPM1BNc1BvZWpDcm9xYkQ1RUFSaFNKTmFBM0JkR3JsZXg5dm5SMzRMYU9heFhJQndzSzlrVVVwcTZWYlppZjFOZm9idHRKQlFFYXVKZmdSTGpCVERfWTduTnNZdDVWUUFBbmFZYnBJWVpTU2N0OW5NRmVMRQ?oc=5",
-   "published_utc": "2026-12-01T09:39:00+00:00",
-   "title_original": "USD/JPY: Dollar’s Rate Advantage Bites Again — Yen Bears Eye 160",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c1098743b946edec"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "In line with international traceability management, the eel fry fishing traceability and export system will be launched on December 1",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16ajd1enI0NU1aRHA1ck9BQ3ItNXVZZDhOTUpjMjhiUDEtVFFUY2VOTkg1blRGdE5IVmJCQXBVV1Z5ajN5SDI0UkltcEtfQVBHeFQ5QnNn?oc=5",
-   "published_utc": "2026-12-01T09:35:34+00:00",
-   "title_original": "接軌國際溯源管理 鰻苗捕撈溯源及出口制度12月1日上路",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "686df4f5f2ecd51b"
   },
   {
    "source_id": "manual_ia",

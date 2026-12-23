@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T04:42:53.180301+00:00
+Última coleta: 2026-12-23T04:52:52.426728+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1071
   🇨🇳 China          901
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  706
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
+  - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
   - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
+  - [japan] [Breaking News] Next fiscal year's budget bill will be the highest ever at 151.7 trillion yen Prime Minister T
   - [japan] [Breaking news] Prime Minister Takaichi announces next year's budget plan to be 151.7 trillion yen, the larges
   - [japan] Initial budget proposal for fiscal year 2027 is 151.7 trillion yen, the largest ever, Prime Minister Takaichi 
   - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] Japan's Mercian to export affordable domestically-produced wine to Taiwan
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
-  - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
-  - [korea] [December Financial Report] Bank of Korea, when interest rate is raised by 0.75%P, Seoul apartment prices drop
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T04:42:53+00:00",
+      "published_utc": "2026-12-23T04:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
