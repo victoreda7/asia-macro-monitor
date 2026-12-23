@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T18:12:50.800941+00:00
+Última coleta: 2026-12-23T18:22:52.439479+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] Trump Wants Only Nvidia's Top Chips Kept From China
   - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
   - [china] Rare Earth Stocks Jump as China Threatens New Export Controls in AI Chip Battle
+  - [china] Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation
   - [japan] Japan Proposes Tighter Export Controls on Chips and Cloud Computing
   - [china] USAR jumps as China eyes rare earth export ban
   - [china] China Tian Yuan Healthcare Says Tian Yuan Manganese Transferred 62.54% Stake In Co
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China imposes hefty fines on Japanese firms for illegal critical mineral exports
   - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
   - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
-  - [china] AM Markets: China weighs chip curbs, Trump reviews bill, and more
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T18:12:51+00:00",
+      "published_utc": "2026-12-23T18:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
