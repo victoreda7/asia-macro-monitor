@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T03:52:50.478124+00:00
+Última coleta: 2026-12-23T04:03:11.984755+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
-  🇨🇳 China          901
+  🇨🇳 China          902
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [china] The Year Record Exports Couldn't Fix China's Broader Economic Troubles — WSJ
+  - [japan] Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report
   - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
   - [korea] South Korean government says central bank to leave Seoul
   - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
   - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
+  - [japan] Voices from multiple Bank of Japan members calling for early interest rate hike (Kyodo News)
   - [korea] The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 
   - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
   - [japan] The Bank of Japan's monetary policy meeting in October left interest rates unchanged, with some voices favorin
@@ -34,6 +37,7 @@ Total: 3000 manchetes
   - [korea] Sejong, embraced by the Bank of Korea, leaps forward as an ‘economic and administrative capital’
   - [korea] Bank of Korea warns of potential risks in stabilizing the financial system... Beware of household loans and re
   - [japan] Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports
+  - [korea] Bank of Korea union responds to confirmation of relocation to Sejong, “Now it’s war…all-out war with the gover
   - [japan] Japan Auto Production Could Be Disrupted by Rare Earths Shortage — Market Talk
   - [japan] BOJ agreed to keep raising rates, some want hike to neutral ’soon’, October minutes show
   - [korea] BOK: “A 0.75-Percentage-Point Rate Hike Would Lower Seoul Apartment Prices by 11.3% After Two Years”
@@ -42,7 +46,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
   - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
-  - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [korea] South Korea to move central bank outside Seoul in relocation drive
   - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
   - [korea] South Korea to move central bank out of Seoul in regional push, sparking protest
-  - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
-  - [japan] Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen
-  - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T03:52:50+00:00",
+      "published_utc": "2026-12-23T04:03:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
