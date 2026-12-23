@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T15:42:53.069993+00:00",
- "collected_at_utc": "2026-12-23T15:42:53.069993+00:00",
+ "generated_at_utc": "2026-12-23T15:52:52.257033+00:00",
+ "collected_at_utc": "2026-12-23T15:52:52.257033+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 321,
   "korea": 699
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:54:00+00:00"
+   "newest": "2026-12-23T15:42:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T15:33:46+00:00"
+   "newest": "2026-12-23T15:44:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T11:13:21+00:00"
+   "newest": "2026-12-23T14:15:25+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -339,13 +339,31 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:44:08+00:00"
+   "newest": "2026-12-23T14:28:11+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 342
+  "ked_global": 343
  },
  "items": [
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVAtZlBXZlZTcnVoa3JpckRmSXRiRjdyN2pxWEp3eWhUR1RnTTBhSmtqZVVCQjE5UWl1UWlEejh0dlpsdW9fS1ZvNk05YXFoekg4VXFxbWRoVHl4cl9VWFYzaG1SNGtGM3VfNEdfbnFDdkdvYzV5NHFfR1NfdkZzSy1yVU5CZHBEbUd0VE51VnE5N0tIQkZ6VjhFV29zLTYxRHNYdVBLeW9hQjVFamxpMHE2ZHNOelBzeXhPVUVBaw?oc=5",
+   "published_utc": "2026-12-23T15:42:00+00:00",
+   "title_original": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
+   "region": "japan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "abd90db09c996473"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -1522,8 +1540,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1537,7 +1555,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -23201,7 +23219,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
    "region": "china",
@@ -23212,24 +23230,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "953e92676e46077c"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Basic situation of national fixed asset investment from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份全国固定资产投资基本情况",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "65a0eade92c38b99"
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -23247,6 +23248,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c38bca03f0f5463d"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Basic situation of national fixed asset investment from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份全国固定资产投资基本情况",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "65a0eade92c38b99"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52050,24 +52068,6 @@
    "live_wire": false,
    "manual": false,
    "id": "16a653b62d1805c1"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Specific methods of monetary policy should be left to the Bank of Japan: Chief Cabinet Secretary at next decision meeting (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtYmR0Tmo5M1Uwd29pdWh5VXNPbktGNUpPelNtZmNuN0p0Qi1HanpDeFROZEY5SWZqMGJJbEpkMmFDc21zSjFMSVJVa0wtdmlpdVE2aVZiS0NUd0NXR05RbzRkVUtXQ3Nzc2Y3NVBpUV9kNFdMb3h2ZVRsR0JkMlk?oc=5",
-   "published_utc": "2026-12-02T02:53:25+00:00",
-   "title_original": "金融政策の具体的手法、日銀に委ねられるべき＝次回決定会合で官房長官（ロイター）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d21eae9f2392e9e2"
   },
   {
    "source_id": "manual_ia",
