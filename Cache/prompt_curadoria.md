@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T11:52:52.047262+00:00
+Última coleta: 2026-12-23T12:04:52.363206+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -50,13 +50,13 @@ Total: 3000 manchetes
   - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
   - [china] China weighs rare earth export ban in retaliation for U.S. chip bill - report
   - [korea] Future Fund Deployment Helps KOSPI Weather Semiconductor Headwinds
+  - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say By Reuters
   - [china] Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War— WSJ
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
   - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
   - [korea] “Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”
   - [korea] “When interest rates rise by 0.75%, Seoul housing prices drop by 11%.”
-  - [japan] FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T11:52:52+00:00",
+      "published_utc": "2026-12-23T12:04:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
