@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T10:02:50.294773+00:00
+Última coleta: 2026-12-23T10:12:53.249665+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1081
+  🇯🇵 Japão          1082
   🇨🇳 China          897
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  709
+  🇰🇷 Coreia do Sul  708
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
+  - [japan] [Wentz & Fujimoto's portfolio - Thorough analysis! ] Has the “seed” of money become a “bud” in 2026? / 4 NISA 
   - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
   - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
   - [china] China mulls broader restrictions on rare earth exports: sources
@@ -37,7 +39,6 @@ Total: 3000 manchetes
   - [japan] Japan sees 1.4% economic growth in FY 2027 on tax cut boost
   - [korea] 70 former members of the Monetary Policy Committee also oppose the relocation of the Bank of Korea to Sejong… 
   - [china] China fines Japanese rare-earth companies over export violations
-  - [japan] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue
   - [japan] Everyone shares the idea of ​​continuing to raise interest rates. Minutes of the October meeting of the Bank o
   - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
   - [china] China to fine Japanese rare-earth companies over export violations
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
   - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
-  - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T10:02:50+00:00",
+      "published_utc": "2026-12-23T10:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
