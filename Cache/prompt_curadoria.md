@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T23:22:51.634072+00:00
+Última coleta: 2026-12-23T23:32:50.959114+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          914
+  🇯🇵 Japão          1069
+  🇨🇳 China          913
   🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
   - [china] US and China agree 6-month extension to trade truce
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] JHT Design To Issue 850 Million Yuan Convertible Bond
   - [japan] Bank of Japan to stick with quarterly rate rises for now
   - [china] Examining China's financial market conditions and forecasting the direction of monetary policy operation in 20
-  - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T23:22:52+00:00",
+      "published_utc": "2026-12-23T23:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

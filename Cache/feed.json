@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T23:22:51.634072+00:00",
- "collected_at_utc": "2026-12-23T23:22:51.634072+00:00",
+ "generated_at_utc": "2026-12-23T23:32:50.959114+00:00",
+ "collected_at_utc": "2026-12-23T23:32:50.959114+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 914,
+  "japan": 1069,
+  "china": 913,
   "taiwan": 322,
   "korea": 696
  },
- "elapsed_s": 34.5,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-23T23:02:44+00:00"
+   "newest": "2026-12-23T23:22:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T06:47:11+09:00"
+   "newest": "2026-12-24T08:22:33+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T16:01:47+00:00"
+   "newest": "2026-12-23T06:36:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T23:21:48+00:00"
+   "newest": "2026-12-23T23:31:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T17:17:57+00:00"
+   "newest": "2026-12-23T20:16:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:04:46+00:00"
+   "newest": "2026-12-23T23:08:49+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T08:15:00+09:00"
+   "newest": "2026-12-24T08:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 390
+  "ked_global": 391
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China trade truce for six months",
+   "url": "https://www.tradingview.com/news/macenews:ada8ce70e094b:0-white-house-florida-pool-report-president-trump-q-a-with-reporters-at-made-in-america-event-extends-china-trade-truce-for-six-months/",
+   "published_utc": "2026-12-23T23:25:00+00:00",
+   "title_original": "WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China trade truce for six months",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "535d645d6941621c"
+  },
   {
    "source_id": "ft",
    "source_name": "Financial Times",
@@ -364,11 +381,11 @@
    "id": "3d1cc22fc5b68218"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
    "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
-   "published_utc": "2026-12-23T22:54:20+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0QH:0-sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
+   "published_utc": "2026-12-23T23:02:24+00:00",
    "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
    "region": "korea",
    "topics": [
@@ -378,7 +395,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "4df123a7fa7e2241"
+   "id": "c0d9b2dbad9f270f"
   },
   {
    "source_id": "nikkei_asia",
@@ -621,8 +638,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -635,7 +652,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -1417,23 +1434,6 @@
    "id": "94b1c1a0b9fd8463"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible Outright Ban",
-   "url": "https://www.tradingview.com/news/stocktwits:3f94b287c094b:0-mp-usar-crml-rise-as-china-reportedly-weighs-broader-rare-earth-curbs-over-us-chip-bill-including-possible-outright-ban/",
-   "published_utc": "2026-12-23T11:28:16+00:00",
-   "title_original": "MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible Outright Ban",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "816b4d2289f1aa12"
-  },
-  {
    "source_id": "investing_live",
    "source_name": "Investing.com",
    "title_en": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
@@ -1500,23 +1500,6 @@
    "live_wire": false,
    "manual": false,
    "id": "69ea73e9ba91539c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y094:0/",
-   "published_utc": "2026-12-23T11:00:40+00:00",
-   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "9f64f494dc68f5dd"
   },
   {
    "source_id": "kantei_jnews",
@@ -1815,8 +1798,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1830,7 +1813,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52063,6 +52046,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f6aa5c32631dab7d"
+  },
+  {
+   "source_id": "boj_whatsnew",
+   "source_name": "BOJ What's New (EN)",
+   "title_en": "Bank of Japan Accounts (November 30)",
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+   "published_utc": "2026-12-02T01:00:00+00:00",
+   "title_original": "Bank of Japan Accounts (November 30)",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "428f5ecfd7f55152"
   },
   {
    "source_id": "manual_ia",
