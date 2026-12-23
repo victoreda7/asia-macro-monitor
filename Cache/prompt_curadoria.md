@@ -7,18 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T11:33:08.657271+00:00
+Última coleta: 2026-12-23T11:42:49.724261+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1076
-  🇨🇳 China          904
+  🇯🇵 Japão          1073
+  🇨🇳 China          908
   🇹🇼 Taiwan         313
-  🇰🇷 Coreia do Sul  707
+  🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
 
+  - [korea] BOK union marches toward presidential office after head-shaving protest
+  - [china] China fines two Japanese firms over gallium exports
+  - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
+  - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
   - [china] AM Markets: China weighs chip curbs, Trump reviews bill, and more
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
+  - [china] Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
   - [korea] (LEAD) BOK says it will explain position throughout relocation process
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] 70 former members of the Monetary Policy Committee also oppose the relocation of the Bank of Korea to Sejong… 
   - [china] China fines Japanese rare-earth companies over export violations
   - [japan] Everyone shares the idea of ​​continuing to raise interest rates. Minutes of the October meeting of the Bank o
-  - [japan] Stock prices fall Sell orders centered on semiconductor-related stocks
-  - [china] China to fine Japanese rare-earth companies over export violations
-  - [japan] Total budget for FY2017, record high of 151 trillion yen, government bond issuance of 39 trillion yen, tax rev
-  - [korea] South Korea shares end higher after Trump comments on chip export bill
-  - [korea] The Bank of Korea said, “Increasing the base interest rate by 0.75% will have the effect of reducing apartment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T11:33:08+00:00",
+      "published_utc": "2026-12-23T11:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

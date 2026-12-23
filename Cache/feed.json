@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T11:33:08.657271+00:00",
- "collected_at_utc": "2026-12-23T11:33:08.657271+00:00",
+ "generated_at_utc": "2026-12-23T11:42:49.724261+00:00",
+ "collected_at_utc": "2026-12-23T11:42:49.724261+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1076,
-  "china": 904,
+  "japan": 1073,
+  "china": 908,
   "taiwan": 313,
-  "korea": 707
+  "korea": 706
  },
- "elapsed_s": 35.1,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T11:30:49+00:00"
+   "newest": "2026-12-23T11:37:50+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T07:40:42+00:00"
+   "newest": "2026-12-23T11:37:51+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +171,23 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:09:55+00:00"
+   "newest": "2026-12-22T06:20:06+00:00"
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-23T20:38:43+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-23T19:26:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T16:00:00+00:00"
+   "newest": "2026-12-23T03:58:24+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T11:32:25+00:00"
+   "newest": "2026-12-23T11:41:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T09:36:00+00:00"
+   "newest": "2026-12-23T11:24:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,11 +343,77 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 317,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 318
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BOK union marches toward presidential office after head-shaving protest",
+   "url": "https://www.koreaherald.com/article/10979024",
+   "published_utc": "2026-12-23T11:37:51+00:00",
+   "title_original": "BOK union marches toward presidential office after head-shaving protest",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "bf8d9121d3991ff4"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "China fines two Japanese firms over gallium exports",
+   "url": "https://www.koreaherald.com/article/10979021",
+   "published_utc": "2026-12-23T11:37:08+00:00",
+   "title_original": "China fines two Japanese firms over gallium exports",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d36bf483035c7ead"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible Outright Ban",
+   "url": "https://www.tradingview.com/news/stocktwits:3f94b287c094b:0-mp-usar-crml-rise-as-china-reportedly-weighs-broader-rare-earth-curbs-over-us-chip-bill-including-possible-outright-ban/",
+   "published_utc": "2026-12-23T11:28:16+00:00",
+   "title_original": "MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible Outright Ban",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "816b4d2289f1aa12"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Bessent Signals Higher Limits on Nvidia H200 Exports to China",
+   "url": "https://www.tradingview.com/news/gurufocus:ea5f6b769094b:0-bessent-signals-higher-limits-on-nvidia-h200-exports-to-china/",
+   "published_utc": "2026-12-23T11:20:39+00:00",
+   "title_original": "Bessent Signals Higher Limits on Nvidia H200 Exports to China",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b75e817e3b5d7db5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -381,6 +447,24 @@
    "live_wire": true,
    "manual": false,
    "id": "edc6ab3e1ce97c9f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
+   "url": "https://www.tradingview.com/news/gurufocus:b632cb633094b:0-nvidia-and-amd-lead-chip-stocks-sell-off-as-congress-targets-china-chip-exports/",
+   "published_utc": "2026-12-23T11:10:41+00:00",
+   "title_original": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2e4a017924fb5987"
   },
   {
    "source_id": "gn_kr_ked",
@@ -521,7 +605,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
+   "source_name": "Bloomberg.com",
    "title_en": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
    "published_utc": "2026-12-23T10:03:27+00:00",
@@ -869,8 +953,8 @@
    "id": "7ee6bcab1a777f53"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -884,7 +968,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -1930,40 +2014,6 @@
    "id": "74f517a8e655712e"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report",
-   "url": "https://www.tradingview.com/news/macenews:b953c01ca094b:0-japan-data-preview-forecasters-look-for-a-hot-tokyo-cpi-report/",
-   "published_utc": "2026-12-23T04:00:00+00:00",
-   "title_original": "Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ea9f1c682560a233"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Mace News",
-   "title_en": "Japan Data Preview: Forecasters See Another Steady Employment Reading",
-   "url": "https://www.tradingview.com/news/macenews:d32fee7f6094b:0-japan-data-preview-forecasters-see-another-steady-employment-reading/",
-   "published_utc": "2026-12-23T03:50:00+00:00",
-   "title_original": "Japan Data Preview: Forecasters See Another Steady Employment Reading",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4a64698aa264a650"
-  },
-  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "South Korean government says central bank to leave Seoul",
@@ -2066,23 +2116,6 @@
    "live_wire": false,
    "manual": false,
    "id": "df90d7a3a5b6eb90"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea to Move Central Bank Out of Seoul",
-   "url": "https://www.tradingview.com/news/DJN_DN20261222007005:0-south-korea-to-move-central-bank-out-of-seoul/",
-   "published_utc": "2026-12-23T03:03:00+00:00",
-   "title_original": "South Korea to Move Central Bank Out of Seoul",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8b24b19a63bac87f"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -22827,7 +22860,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
    "region": "china",
@@ -22838,7 +22871,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "94572ade7b9bc657"
+   "id": "953e92676e46077c"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52041,41 +52074,6 @@
    "live_wire": false,
    "manual": false,
    "id": "85302a34bdc6fcb3"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK expects core inflation to continue rising around 3 pct",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43bEpxMHJ3TVM4bVFpbDZyWjVWOVFQZjQ5cHVXU0hfZ0lXWVNYSmtjaGhJWmkxVUgxZklBVjVKTVhqaGRRaDJwRXJISS1GOEJKcTV2QVczRjh0UQ?oc=5",
-   "published_utc": "2026-12-02T01:12:40+00:00",
-   "title_original": "BOK expects core inflation to continue rising around 3 pct",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "781ed5d37e14a1ae"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Pentagon official indicates U.S. hope for greater defense spending by Japan",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsQVFQRWpsbnpWdmpVZkF6MzhLc0ZoWEVick1zZHFLNGlFV0Y4ZGxLX3NmZ3ZUNDRpU2hGLWp1TVBmSFR5Uzk1OE5PaFlabUhEN1QwZE5MNzEyUQ?oc=5",
-   "published_utc": "2026-12-02T01:07:00+00:00",
-   "title_original": "Pentagon official indicates U.S. hope for greater defense spending by Japan",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "53bf0d14ed3bf838"
   },
   {
    "source_id": "manual_ia",
