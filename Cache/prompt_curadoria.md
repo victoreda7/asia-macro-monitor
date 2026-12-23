@@ -7,28 +7,32 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T07:23:06.866755+00:00
+Última coleta: 2026-12-23T07:32:52.663676+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1081
-  🇨🇳 China          886
+  🇯🇵 Japão          1080
+  🇨🇳 China          888
   🇹🇼 Taiwan         314
-  🇰🇷 Coreia do Sul  719
+  🇰🇷 Coreia do Sul  718
 
 ## O que já está no feed (não repita)
 
+  - [china] China to fine Japanese rare-earth companies over export violations
+  - [japan] Budget proposal for FY2027 is expected to be the largest total in history at around 151.7 trillion yen
   - [korea] South Korea shares end higher after Trump comments on chip export bill
   - [japan] Japan to keep long-term and super-long bond issuance steady in fiscal 2027, sources say
   - [japan] Japan's Nikkei retreats as plunge in US chip stocks hits technology sector
   - [korea] Protest against BOK relocation
   - [japan] Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news
   - [japan] Some BOJ policymakers called for early shift to neutral rate: Oct. minutes
+  - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
   - [korea] BOK-government rift deepens as union vows 'all-out war' over relocation
   - [japan] Japan's fiscal 2027 budget to jump a quarter to record $938bn
   - [japan] Japan raises FY2027 growth outlook, banking on food tax cut, investment push
   - [japan] Japan's draft FY 2027 budget to total record-high 151.7 tril. yen: PM
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [korea] Government unveils relocation plan: BOK to leave Seoul as FSS stays
+  - [japan] Japan Unveils Record ¥151.7 Trillion Budget for Next Year
   - [japan] Prime Minister Takaichi announces 2027 budget proposal of 151.7 trillion yen (TV Asahi (ANN))
   - [korea] About 70 former members of the Monetary Policy Committee say, “We are concerned that the Bank of Korea transfe
   - [korea] Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?
@@ -43,8 +47,6 @@ Total: 3000 manchetes
   - [japan] It is important to keep inflation at 2%; interest rate hikes should not be overly cautious; Bank of Japan Octo
   - [japan] On December 18th, the Bank of Japan raised interest rates to 1.5% and also mentioned wage increases. Confirm h
   - [japan] Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth
-  - [japan] Prime Minister Takaichi's budget proposal for next year is expected to total 151.7 trillion yen
-  - [japan] Japan Unveils Record ¥151.7 Trillion Budget for Next Year
   - [korea] “The next difference of opinion may be the base interest rate”... Bank of Korea relocation to regional areas a
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Asia rare earth stocks jump as China retaliation fears grow over U.S. chip curbs
@@ -54,9 +56,7 @@ Total: 3000 manchetes
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
   - [japan] Prime Minister Takaichi announces that the total budget for next year is expected to be 151.7 trillion yen, th
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
-  - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
-  - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
-  - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
+  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T07:23:07+00:00",
+      "published_utc": "2026-12-23T07:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
