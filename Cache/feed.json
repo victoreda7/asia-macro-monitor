@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T08:02:49.223710+00:00",
- "collected_at_utc": "2026-12-23T08:02:49.223710+00:00",
+ "generated_at_utc": "2026-12-23T08:12:50.783100+00:00",
+ "collected_at_utc": "2026-12-23T08:12:50.783100+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1083,
-  "china": 888,
+  "japan": 1084,
+  "china": 887,
   "taiwan": 314,
   "korea": 715
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:20:46+00:00"
+   "newest": "2026-12-23T00:24:43+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T07:54:21+00:00"
+   "newest": "2026-12-23T08:04:35+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:06:42+00:00"
+   "newest": "2026-12-23T08:00:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T16:26:08+09:00"
+   "newest": "2026-12-23T17:11:02+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T16:33:27+09:00"
+   "newest": "2026-12-23T17:07:40+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:27:02+00:00"
+   "newest": "2026-12-23T04:50:43+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T08:02:00+00:00"
+   "newest": "2026-12-23T08:10:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -339,13 +339,67 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:52:07+00:00"
+   "newest": "2026-12-23T07:45:01+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 295
+  "ked_global": 296
  },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
+   "published_utc": "2026-12-23T08:11:02+00:00",
+   "title_original": "2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a2a12fc518d2d3e4"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan sees 1.4% economic growth in FY 2027 on tax cut boost",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qOGhaSGp6amtsSVl3ZFFfd1ZEOXZqSC16UGdyRUdIZEJfMXJvdWREZUVXYThqOTl4SUpKVjQ4czd0bWJBRGhjUmFXbXhwcVFxclZ2TlJlSlVMUQ?oc=5",
+   "published_utc": "2026-12-23T08:00:00+00:00",
+   "title_original": "Japan sees 1.4% economic growth in FY 2027 on tax cut boost",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "944cf4e07bae3138"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "더팩트",
+   "title_en": "70 former members of the Monetary Policy Committee also oppose the relocation of the Bank of Korea to Sejong… “Damaged monetary policy efficiency.”",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBraDNhZW9XeUtkOGdIeDhWcU8zVUJKekFqNlRyQkRfVU4wNGRUY1hYcHIwcUpkcVRvdWVnaFBfYU0tWGQ0U0VROXlLTEg4bzE2cEdBQTMxejg1UdIBVEFVX3lxTE1GS2R2dnpvRm9scGZCMTJYU1VxcVh1NkQ5eV9aZzMtX2xmTnNhVnhTM21ubmtRZzR0TGhjQUIzWGxhQm5Cc0p3d1htcGdERTZNcGZqMQ?oc=5",
+   "published_utc": "2026-12-23T07:45:01+00:00",
+   "title_original": "전직 금통위원 70명도 한은 세종 이전 반대…\"통화정책 효율성 훼손\"",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "3e6d9ff99b419e42"
+  },
   {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
@@ -448,24 +502,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a71a894f3756a096"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Budget proposal for FY2027 is expected to be the largest total in history at around 151.7 trillion yen",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
-   "published_utc": "2026-12-23T07:26:08+00:00",
-   "title_original": "2027年度予算案 過去最大の総額151.7兆円程度の見通し",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "4a264f218691ef8a"
   },
   {
    "source_id": "tradingview_live",
@@ -696,7 +732,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3lUNHdXWGktU3NUOXdXX0xrLXBZcHBRYmtBN29SMDkwNzR3UFpFTWN1a3NxNjRvN3NGczZOVE02dlIwQW15QjMyc0pyYjJ3QXpBdkxRSTlJcWlPOFdlaGk2XzB3R2VlWnhYeFVrbjJHcWV1YktTZFJqdVNhbm5YTVoxS3pvXzJmTGozUVh0alVfVkM0azFIWDctV3hqZXVTMXRrbHRfX3Q5WDBpZFJFaFB4ZEdEUQ?oc=5",
    "published_utc": "2026-12-23T06:22:00+00:00",
@@ -1152,23 +1188,6 @@
    "id": "5e8c7d675f8684e3"
   },
   {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
-   "published_utc": "2026-12-23T04:49:00+00:00",
-   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f325da43704263d7"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk",
@@ -1512,7 +1531,7 @@
    "source_name": "조선일보",
    "title_en": "The Bank of Korea said, “If you raise the base interest rate by 0.75%, apartment prices in Seoul will drop by 11% after two years.”",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXB2Q1YtZlkyQ1Nsckl4R0c5YlNxbE5NRWJ6SkRuMDJ2aVVWelZEOVlnTktuLWVrclRWMVkzWjR0NnI5VHhPYjhGS3p3OS1aMEpLaU41ckJXRlk5ZF9kcmhuN0xYbWY4NldWV3oyV1B3dXh0dk50UWZ5OUlOU0hiUUx3eGtQaTZsWHJBRUp3?oc=5",
-   "published_utc": "2026-12-23T03:19:00+00:00",
+   "published_utc": "2026-12-23T03:23:45+00:00",
    "title_original": "한은 \"기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
    "region": "korea",
    "topics": [
@@ -1523,6 +1542,23 @@
    "live_wire": false,
    "manual": false,
    "id": "78f5fdfdcd479c0d"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
+   "published_utc": "2026-12-23T03:23:00+00:00",
+   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f325da43704263d7"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -4067,7 +4103,7 @@
   },
   {
    "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
+   "source_name": "Bloomberg",
    "title_en": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXp3MVo4d3RpaTlIRi12eEpsekh6T3FtdHFuaHFkanpaMjQyMDlQU09MMzdSUDBKd3dKQWRRd3JCd1lDNVNXNGM4ejdVMVdQaHNFUXhBelZsY1hMcW43R0l6TW8yc2gxNFl4a09hbVQ0cjJTU1YxRUVLWjFvQkhIMzFmYXZkaHEyWm5wNVpGYWRmVkEzNkl6bm1laklnSHdmd3R1TUxIcmcyZXAyQnRYVklmWmVDS2RkUTczYXZaaExWZ2xkc3F1Mg?oc=5",
    "published_utc": "2026-12-22T07:41:00+00:00",
@@ -52029,40 +52065,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0c55ed93442d60a0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "手机网易网",
-   "title_en": "International gold and silver spot prices both rose; the scale of the central bank's overnight reverse repurchase operations hit a new high for two consecutive days | Financial Morning Participation",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wNmxHb1JFS3FMZ0VfaDk1RFJvRWZGUXRXWDFxVkdNay1oTTFDaXRjcXRKcW9vZS1BTTZ6NV90dVpvR0dTUXNNM1NJOHBPLWhMSm81UUNyZlROVmRiSnVOblZn?oc=5",
-   "published_utc": "2026-12-01T23:15:02+00:00",
-   "title_original": "国际金银现货价格双双上涨；央行隔夜逆回购操作规模连续两日创新高 | 金融早参",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "54ded423d522175c"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtLUVTSFFnc1ZxVC1abkhiUDFDeWZUMUdqWHdEcENyeGZrRWpqdXVzdkZRVkJRaFZ4NDhnU3hfalYxM05hM0lGZkZ6RE1Xajhjb0xVNHZOaHlfQQ?oc=5",
-   "published_utc": "2026-12-01T23:11:14+00:00",
-   "title_original": "(LEAD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc5c013f87b0bee6"
   },
   {
    "source_id": "manual_ia",
