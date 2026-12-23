@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T07:43:09.943233+00:00",
- "collected_at_utc": "2026-12-23T07:43:09.943233+00:00",
+ "generated_at_utc": "2026-12-23T07:53:10.361978+00:00",
+ "collected_at_utc": "2026-12-23T07:53:10.361978+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1079,
-  "china": 889,
+  "japan": 1082,
+  "china": 888,
   "taiwan": 314,
-  "korea": 718
+  "korea": 716
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 53.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 54,
+   "count": 57,
    "error": "",
-   "newest": "2026-12-23T14:18:36+08:00"
+   "newest": "2026-12-23T15:25:43+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T07:40:07+00:00"
+   "newest": "2026-12-23T07:42:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-23T06:54:22+00:00"
+   "newest": "2026-12-23T07:42:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:27:57+00:00"
+   "newest": "2026-12-23T07:36:38+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T07:04:35+00:00"
+   "newest": "2026-12-23T07:41:40+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:55:17+00:00"
+   "newest": "2026-12-23T07:30:25+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 293
+  "ked_global": 294
  },
  "items": [
   {
@@ -362,6 +362,40 @@
    "live_wire": false,
    "manual": false,
    "id": "762426f6e74dd0de"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
+   "url": "https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
+   "published_utc": "2026-12-23T07:42:20+00:00",
+   "title_original": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8713b6db245dcf89"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Everyone shares the idea of ​​continuing to raise interest rates. Minutes of the October meeting of the Bank of Japan to keep interest rates unchanged (Asahi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YeFRTb1h2LUtVQnlyb2hyNmMtTnM1cFVDaXM2QS1uV21sUm1pLTRvUUktYXk1dTNySGdRMGFPT1dRaExPaldjcXdwZml1bWIyY3VLanJUd0ZieWRrZzMxRkE5c3NGdXduOHlpMGotbHhtYXduMFF2SURjRUEwVjQ?oc=5",
+   "published_utc": "2026-12-23T07:36:38+00:00",
+   "title_original": "全員が利上げ続行の考え共有 金利据え置きの日銀10月会合議事要旨（朝日新聞）",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ecfd7ba2f4b9357d"
   },
   {
    "source_id": "nhk_economy",
@@ -804,7 +838,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "MBC 뉴스",
    "title_en": "The Bank of Korea said, “Increasing the interest rate by 0.75% will have the effect of reducing apartment prices in Seoul by 11.3%.”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVEdTYUo2VkxTcXM5N21sQWhrTGptYUYwODRTVFNSWWpHdWpCSjdaOEY4aXNMb3Z4VEg3YlZVbWh4bFk1TVFHVGtDTDdYamJxbFZ2VFVnODFXa05aemJ2QWUwUkpHZFNQaVZURkJrVDBDMlI3QnfSAXZBVV95cUxNN1RVNU0weUplbzFDQnFaWkFKMTNfRDZ4UkFQYVFTc1VDYUYta0FxVURibEQ0ZUNUcXJ4Sml1cmp1MUVZa25fb0pLTVRvOEEwX2t3OW5PR0ZQbHk3bXc4MzFfcnhzNW5Fa1I0SFNTVFRKcWx4SC1n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVEdTYUo2VkxTcXM5N21sQWhrTGptYUYwODRTVFNSWWpHdWpCSjdaOEY4aXNMb3Z4VEg3YlZVbWh4bFk1TVFHVGtDTDdYamJxbFZ2VFVnODFXa05aemJ2QWUwUkpHZFNQaVZURkJrVDBDMlI3Qnc?oc=5",
    "published_utc": "2026-12-23T05:36:42+00:00",
    "title_original": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"",
    "region": "korea",
@@ -815,7 +849,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "2d1208d5b3a4d1cc"
+   "id": "a2deddf71f4f3752"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6433,6 +6467,24 @@
    "live_wire": false,
    "manual": false,
    "id": "84d774e67889b326"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSVd0M1p2YTFnMHBtbFJBaHE0ZngwMDY2OGhMR0RSeW1GVFdiWEd0cEpoLWRFdEJEZmo2QmJST2haWlRUaDU0SHd6Z0ltbURtWjhfN0VDcXJCLThBUl9yaTI0ekVRZU5kTlkySnhUU0poRmY5a1RrTFMzUmJtLWE4REdvdHdFaldfLVR1ZVh5ZTVOY0JKY2V0cGU0bFhMWUtudUc1bnpVLTBmRDFuS0JoZGRsWHBIMVhVUTNHdnpNSER4MC0xVDlrTg?oc=5",
+   "published_utc": "2026-12-21T07:25:37+00:00",
+   "title_original": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says By Reuters",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "07314bf184e0ca5c"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -37651,6 +37703,23 @@
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
+   "title_en": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ucHczdGRtREhIdDUzWjVCRk4xRklEVVc4aEFPTmJZeFE3TW9OSlVPVVVsLWEzY3hVR3hCR2hyMG5KNjdxUEhveHhYclBoUUYtekhIYnBxZXZuTm9ITm5DQkx4UTlhdjhKWTRIRENLNmNqaTZP?oc=5",
+   "published_utc": "2026-12-08T08:00:00+00:00",
+   "title_original": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef0f282861c3f956"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
    "title_en": "Samsung, LG challenge Hyundai Motor for control of Korea's humanoid robot supply chain",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Ym1ubFNLSmtvYzRnWVBpdTBxby15eUxRU2pYcFZXY0hYQ1M1TVRQLVVaN244NWtwTVF3QXhWeUdSc1RvWEZQdTh5b1lQZHUyVHFwM3lZZ0NrUy1CNWlOSENVaTNjbjBxY1lj?oc=5",
    "published_utc": "2026-12-08T08:00:00+00:00",
@@ -37734,23 +37803,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ee6d32b79dec3694"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ucHczdGRtREhIdDUzWjVCRk4xRklEVVc4aEFPTmJZeFE3TW9OSlVPVVVsLWEzY3hVR3hCR2hyMG5KNjdxUEhveHhYclBoUUYtekhIYnBxZXZuTm9ITm5DQkx4UTlhdjhKWTRIRENLNmNqaTZP?oc=5",
-   "published_utc": "2026-12-08T07:26:00+00:00",
-   "title_original": "S.Korea to launch autonomous semi-truck route, eyeing $15 bn US export logistics market",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ef0f282861c3f956"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -52011,57 +52063,6 @@
    "live_wire": true,
    "manual": false,
    "id": "cd02871ff1d2de7c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "South Korea November inflation +2.7% y/y, below forecast",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46R0G0:0-south-korea-november-inflation-2-7-y-y-below-forecast/",
-   "published_utc": "2026-12-01T23:00:00+00:00",
-   "title_original": "South Korea November inflation +2.7% y/y, below forecast",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9275811a5d569592"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "더바이오",
-   "title_en": "Base interest rate rises 0.75%p in half a year... Concerns over ‘reduction in R&D’ in biopharmaceuticals ahead of drug price cuts",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcnUxVzA4WmcxRTd1UlFRLTMzZWptaXFrTjhFcEFNQ3N3MC1LSzBjUkQyVnFvRVhONmdYdzNTUHNtNEV5WXNpLUZoWHZqOEJxZFNLbExJVi1BMm1WenN4OFAtbElWMml4cWZjcdIBcEFVX3lxTE41YnJiakROZUZsNEY1TmoyN3FUQ3lKZEdfWFc0a0JNY0FEcjJSUnRfcWVDSGRydGdNc0RlaFlUME83QUlYZVpRUzBrWUlWNG4temRfZ3FhbVl1aWpGTDB6R3V2ZXQ5dnlueEJBMVZNM3U?oc=5",
-   "published_utc": "2026-12-01T22:35:00+00:00",
-   "title_original": "기준금리 반년 새 0.75%p↑…약가 인하 앞둔 제약바이오 ‘R&D 위축’ 우려",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8f38439995e79a58"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUM5djZQdktDMVlnSFBkaUk3aGR1TWtxenFNRHVOY1NWc3hrbi1qMjlMcWtVcXRvc3N0eFR5T2M4NVFVbk90ZDdkSjk2MU1MUTF0MHVyMnlYMncyeEVuWVFRYlhOQUpkR0Fudi1SckdKbG9aVnc3eEZOVmlmazZRZnM5Q19RWEl3SHl2ZXZMNEhpQV9JWHVBZ3M3MjJ4ZHRmSGJkakhCT1k1MlpsV1VjNXNmTERGTTczcC1nd2p0VThkMkR5VWt6dm1SYTdkS3lC0gHQAUFVX3lxTFBpSGI1RDQzcFZ6aTdhSFBFUEpyWUYwNWhPWDJyeHNmTFFwTTVkeWhqTUxRQmY5R2tJaGNsZWh1Ym1PbFhvNFVESElJMXc3Sk01bGtJTDZUZ0c3MWF6RWd5Z1hrcXlMMGtvWi1ZNmVFdE1OQ3BRdDFMcTZMMld6dGhoOEJpWGl1WTA5aHlRTzJtaHkyeFlXSkp0UEhrV2FuV0sza0MyY1dobWc5MThHeEVqbjVyc3dKTlV1cmJkWTMyaV9weDktYktKT1ZvX3BRTXg?oc=5",
-   "published_utc": "2026-12-01T22:00:17+00:00",
-   "title_original": "Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ba2a5d02b133c7e3"
   },
   {
    "source_id": "manual_ia",
