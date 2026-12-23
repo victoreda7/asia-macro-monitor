@@ -7,19 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T19:02:49.973089+00:00
+Última coleta: 2026-12-23T19:12:51.486106+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
-  🇨🇳 China          917
-  🇹🇼 Taiwan         321
+  🇨🇳 China          916
+  🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [china] US rare earth miners rally after Reuters report on China export curbs
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [china] US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions
-  - [china] US rare earth miners rally after Reuters report on China export curbs
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
   - [china] Chip equipment stocks face biggest risk from tighter China export curbs
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T19:02:50+00:00",
+      "published_utc": "2026-12-23T19:12:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
