@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T22:02:51.390038+00:00
+Última coleta: 2026-12-23T22:12:49.877866+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
-  🇨🇳 China          914
+  🇨🇳 China          915
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  696
+  🇰🇷 Coreia do Sul  695
 
 ## O que já está no feed (não repita)
 
+  - [china] US and China agree on 6-month extension of Busan trade pact
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] US and China agree 6-month extension to trade truce
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
   - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
   - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
-  - [japan] The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly es
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T22:02:51+00:00",
+      "published_utc": "2026-12-23T22:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
