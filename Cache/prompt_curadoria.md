@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T02:53:25.865811+00:00
+Última coleta: 2026-12-23T03:03:18.735461+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1069
@@ -33,7 +33,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing apartment prices 
   - [korea] The Bank of Korea said, “If the base interest rate rises by 0.75% point, apartment prices in Seoul will fall b
   - [korea] Why do you ‘must’ only focus on the Bank of Korea? Wave to Sejong
-  - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] [Bank of Korea Financial Report] When the base interest rate is raised by 0.75%p, apartment prices in Seoul fa
   - [korea] BOK set for Sejong relocation, FSS to remain in Seoul
   - [korea] (2nd LD) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -46,6 +45,7 @@ Total: 3000 manchetes
   - [korea] Kospi jumps, Nikkei falls: Asian markets mixed as Trump casts doubt on US chip export curbs
   - [japan] Japan bond yields rise as oil fuels inflation concerns ahead of budget talks
   - [japan] Japan's FY2027 budget proposal set to hit fresh high above 150 tril. yen
+  - [china] The Central Bank of China: Today it launched a 117 billion yuan overnight reverse repurchase operation, with a
   - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
   - [korea] (LEAD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T02:53:26+00:00",
+      "published_utc": "2026-12-23T03:03:19+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
