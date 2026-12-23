@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T13:12:54.227626+00:00
+Última coleta: 2026-12-23T13:23:48.141490+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1071
   🇨🇳 China          906
   🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  700
+  🇰🇷 Coreia do Sul  701
 
 ## O que já está no feed (não repita)
 
+  - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
   - [china] China fines two Japanese firms over gallium exports
   - [china] Reuters: China considers expanding rare earth export controls in retaliation for US chip bill | International
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
   - [china] China mulls broader restrictions on rare earth exports: sources
   - [china] Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender
-  - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T13:12:54+00:00",
+      "published_utc": "2026-12-23T13:23:48+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
