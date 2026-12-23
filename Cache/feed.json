@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T06:12:53.105418+00:00",
- "collected_at_utc": "2026-12-23T06:12:53.105418+00:00",
+ "generated_at_utc": "2026-12-23T06:22:50.802638+00:00",
+ "collected_at_utc": "2026-12-23T06:22:50.802638+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 317,
   "korea": 718
  },
- "elapsed_s": 35.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T06:07:24+00:00"
+   "newest": "2026-12-23T06:14:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:19:32+00:00"
+   "newest": "2026-12-23T01:45:54+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T06:07:48+00:00"
+   "newest": "2026-12-23T06:21:54+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:53:33+00:00"
+   "newest": "2026-12-23T05:24:34+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-23T06:08:36+00:00"
+   "newest": "2026-12-23T06:15:02+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:29:40+00:00"
+   "newest": "2026-12-23T05:58:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 284
+  "ked_global": 285
  },
  "items": [
   {
@@ -752,6 +752,23 @@
    "id": "5e8c7d675f8684e3"
   },
   {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
+   "published_utc": "2026-12-23T04:49:00+00:00",
+   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f325da43704263d7"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk",
@@ -1088,23 +1105,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc894f22896a4e19"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | International",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1UGg1Q1ZNUHRpQzBzR3NhbWpqMjZDbDFpVTh0NXJvUExuVDUtNFc2YmRwU1EtdVpCdm5qbFNKa1lJSEMxN2JpNmNjMGVMNmhxUmEyT2EtU1FNR1J1WFI0?oc=5",
-   "published_utc": "2026-12-23T03:23:00+00:00",
-   "title_original": "韓國推動174個公共機構遷往地方央行將赴世宗市| 國際",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f325da43704263d7"
   },
   {
    "source_id": "gn_kr_bok",
@@ -2502,6 +2502,23 @@
    "live_wire": true,
    "manual": false,
    "id": "db59bf06d0ff009b"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+   "published_utc": "2026-12-22T20:09:09+00:00",
+   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f870e967b92c83b3"
   },
   {
    "source_id": "tradingview_live",
@@ -4517,23 +4534,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2b69f43ecbedbde5"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
-   "published_utc": "2026-12-22T02:05:00+00:00",
-   "title_original": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f870e967b92c83b3"
   },
   {
    "source_id": "gn_cn_pboc",

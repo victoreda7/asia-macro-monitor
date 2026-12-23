@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T06:12:53.105418+00:00
+Última coleta: 2026-12-23T06:22:50.802638+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1074
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [japan] 2027 budget proposal of 151.7 trillion yen announced by Prime Minister Takaichi, national debt of 39.5 trillio
   - [japan] BoJ Minutes: Economy Stronger But May Need More Support
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
+  - [korea] South Korea promotes the relocation of 174 public institutions to local central banks to go to Sejong City | I
   - [china] Tighter U.S. Export Controls May Benefit China's Chip Equipment Makers — Market Talk
   - [korea] JP Morgan, Bank of Korea warn of conflict over local relocation... “Confidence in monetary policy may be shake
   - [japan] Bank of Japan's "convenient demographics" double standard of labor shortage and weak consumption (TBS CROSS DI
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Data Preview: Forecasters Look for a Hot Tokyo CPI Report
   - [japan] Japan Data Preview: Forecasters See Another Steady Employment Reading
   - [korea] South Korean government says central bank to leave Seoul
-  - [korea] Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T06:12:53+00:00",
+      "published_utc": "2026-12-23T06:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
