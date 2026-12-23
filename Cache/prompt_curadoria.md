@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T21:42:50.720623+00:00
+Última coleta: 2026-12-23T21:53:08.852480+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          913
-  🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  697
+  🇯🇵 Japão          1069
+  🇨🇳 China          914
+  🇹🇼 Taiwan         321
+  🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] US and China agree 6-month extension to trade truce
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
   - [china] U.S., China agree to extend trade truce by six months
+  - [china] US, China to Extend Trade Truce By Six Months, Bessent Says
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
   - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
   - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
   - [japan] Outline of second supplementary budget bill revealed: gasoline price support and cyber countermeasures
   - [japan] The total budget bill for next year is expected to be around 151.7 trillion yen, the highest ever.The newly es
-  - [china] Rare-Earth Stocks Rally as China Weighs Retaliation Over U.S. Chip Curbs
-  - [korea] Micron, SanDisk and SK Hynix Stocks: Why Memory Chips Are Back in Focus
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T21:42:51+00:00",
+      "published_utc": "2026-12-23T21:53:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
