@@ -7,23 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T23:02:53.601082+00:00
+Última coleta: 2026-12-23T23:12:50.488895+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          913
+  🇯🇵 Japão          1068
+  🇨🇳 China          914
   🇹🇼 Taiwan         322
   🇰🇷 Coreia do Sul  696
 
 ## O que já está no feed (não repita)
 
+  - [china] US and China agree 6-month extension to trade truce
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
   - [japan] Japan Producer Price Data Due On Thursday
   - [china] US, China to Extend Trade Truce by Six Months, Bessent Says
   - [china] US and China agree on 6-month extension of Busan trade pact
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
-  - [china] US and China agree 6-month extension to trade truce
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
   - [china] U.S., China agree to extend trade truce by six months
   - [japan] <The true nature of the 768 billion yen deficit> Dark clouds hanging over Masayoshi Son's ``AI total bet inves
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T23:02:53+00:00",
+      "published_utc": "2026-12-23T23:12:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

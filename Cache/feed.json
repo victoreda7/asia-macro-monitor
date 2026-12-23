@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T23:02:53.601082+00:00",
- "collected_at_utc": "2026-12-23T23:02:53.601082+00:00",
+ "generated_at_utc": "2026-12-23T23:12:50.488895+00:00",
+ "collected_at_utc": "2026-12-23T23:12:50.488895+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1069,
-  "china": 913,
+  "japan": 1068,
+  "china": 914,
   "taiwan": 322,
   "korea": 696
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:24:43+00:00"
+   "newest": "2026-12-23T00:20:46+00:00"
   },
   {
    "source_id": "ft",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-23T21:28:25+00:00"
+   "newest": "2026-12-23T23:07:50+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-23T22:45:55+00:00"
+   "newest": "2026-12-23T23:02:44+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T23:02:24+00:00"
+   "newest": "2026-12-23T23:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T21:48:23+00:00"
+   "newest": "2026-12-23T23:04:46+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T08:00:00+09:00"
+   "newest": "2026-12-24T08:06:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,15 +343,32 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 388
+  "ked_global": 389
  },
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "US and China agree 6-month extension to trade truce",
+   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+   "published_utc": "2026-12-23T23:07:50+00:00",
+   "title_original": "US and China agree 6-month extension to trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3d1cc22fc5b68218"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
    "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0QH:0-sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
-   "published_utc": "2026-12-23T23:02:24+00:00",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+   "published_utc": "2026-12-23T22:54:20+00:00",
    "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
    "region": "korea",
    "topics": [
@@ -361,7 +378,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "c0d9b2dbad9f270f"
+   "id": "4df123a7fa7e2241"
   },
   {
    "source_id": "nikkei_asia",
@@ -448,23 +465,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fdc6259db01b8c6a"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "US and China agree 6-month extension to trade truce",
-   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
-   "published_utc": "2026-12-23T21:28:25+00:00",
-   "title_original": "US and China agree 6-month extension to trade truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d1cc22fc5b68218"
   },
   {
    "source_id": "investing_econ",
@@ -621,8 +621,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -635,7 +635,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -1484,6 +1484,23 @@
    "id": "69ea73e9ba91539c"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y094:0/",
+   "published_utc": "2026-12-23T11:00:40+00:00",
+   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "9f64f494dc68f5dd"
+  },
+  {
    "source_id": "kantei_jnews",
    "source_name": "Kantei 首相官邸",
    "title_en": "Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session, etc.",
@@ -1780,8 +1797,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -1795,7 +1812,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52046,24 +52063,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f6aa5c32631dab7d"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan may review pledge with BOJ to fight deflation as risk fades, adviser says",
-   "url": "https://www.investing.com/news/economy-news/japan-may-review-pledge-with-boj-to-fight-deflation-as-risk-fades-adviser-says-5060355",
-   "published_utc": "2026-12-02T05:07:05+00:00",
-   "title_original": "Japan may review pledge with BOJ to fight deflation as risk fades, adviser says",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c322f079aa838313"
   },
   {
    "source_id": "manual_ia",
