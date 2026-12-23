@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T01:12:53.341673+00:00",
- "collected_at_utc": "2026-12-23T01:12:53.341673+00:00",
+ "generated_at_utc": "2026-12-23T01:23:12.252289+00:00",
+ "collected_at_utc": "2026-12-23T01:23:12.252289+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 323,
   "korea": 708
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 55.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T22:00:29+00:00"
+   "newest": "2026-12-23T00:38:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T10:45:38+00:00"
+   "newest": "2026-12-22T06:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T07:36:14+00:00"
+   "newest": "2026-12-22T09:59:20+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T01:09:00+00:00"
+   "newest": "2026-12-23T01:18:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T00:59:00+00:00"
+   "newest": "2026-12-22T18:58:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:03:53+00:00"
+   "newest": "2026-12-23T01:16:14+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,13 +339,48 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:08:01+00:00"
+   "newest": "2026-12-23T01:18:30+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 253
+  "ked_global": 254
  },
  "items": [
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "오피니언뉴스",
+   "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "published_utc": "2026-12-23T01:18:30+00:00",
+   "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "be1e5fe803d00d6f"
+  },
+  {
+   "source_id": "gn_kr_yonhap",
+   "source_name": "Yonhap News Agency",
+   "title_en": "(LEAD) BOK to move to Sejong as part of relocation of 174 public institutions",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qWGRNTXZ4SUVQajU4blB0LWo1M1FESDhXWUh5NW1Ka3BEYm9IUUVUZkNYVENxTHo1QU5ueklaWnI5NmlBak8tTmR4WXpzVkM1d3dnY0YzNkw3NFB6aE5KU19aWUJhc3FNNTdwUFRfa0psdkp2dk1aLTVIclA?oc=5",
+   "published_utc": "2026-12-23T01:16:14+00:00",
+   "title_original": "(LEAD) BOK to move to Sejong as part of relocation of 174 public institutions",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "006b016dedf59585"
+  },
   {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
@@ -431,6 +466,24 @@
    "live_wire": false,
    "manual": false,
    "id": "e2a15bfc67f678de"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
+   "published_utc": "2026-12-23T00:38:00+00:00",
+   "title_original": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc894f22896a4e19"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1243,23 +1296,6 @@
    "id": "8880447a654cc92f"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
-   "published_utc": "2026-12-22T15:01:32+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "923f5cc931b1cd9b"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Chinese semiconductor body calls for countermeasures against US action",
@@ -1448,6 +1484,23 @@
    "id": "368e0a9a832e44e6"
   },
   {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
+   "published_utc": "2026-12-22T12:18:15+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4261ae6834c75bd1"
+  },
+  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Korean chip parts makers rush to Japan for scarce components as lead times stretch to a year",
@@ -1583,24 +1636,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e74ea88783a7eb87"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
-   "published_utc": "2026-12-22T11:30:31+00:00",
-   "title_original": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "fc894f22896a4e19"
   },
   {
    "source_id": "tradingview_live",
@@ -52000,40 +52035,6 @@
    "live_wire": false,
    "manual": false,
    "id": "b906a306367f210e"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "경향신문",
-   "title_en": "The Bank of Korea’s interest rate hike is a “bold bet.” Bloomberg’s assessment, why?",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSUhZZkF4REVwWmkwTEVubXc2ZmNmcmZGa0QzallHRjlHVHM0WUtQTmxIbXR5NENNbGNiZXNBS09YTTBGQWxqeXcyZTBIOUpzNGlMM0FibVQ4UdIBX0FVX3lxTE1sX1F2OTE2ZFdoX2RLS2dWWEVjVjl0X3NTTDBPaGZRTmFPUm03WkxEZ3RVN3dYRUVsVFcwemMzY0EtRnNhWmJnSTI1Rm9ZQzY5bEppMjVwMF94QnM4TXRj?oc=5",
-   "published_utc": "2026-12-01T04:41:00+00:00",
-   "title_original": "한은 금리 인상을 “대담한 베팅”···블룸버그의 평가, 그 이유는?",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "fc8dccf23cc5704e"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung's average HBM price could jump 150% in 2027",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVk5zU18zT3QyUGVyMXZNYVJfbjVNSXg2bUllMXlQV2tiSmQxTF9Nc3RKOHpxbjRfRVRJSU0tOUhVellRbFFHd1hIMk5lbGR0UU5oR2RUa0ZjZlU2OFlMZTRDUmFFSU1SMEtOZW9VT2YyTGZyTmZ4bW5fZkdyeUhaVHNPakg?oc=5",
-   "published_utc": "2026-12-01T04:37:32+00:00",
-   "title_original": "Samsung's average HBM price could jump 150% in 2027",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0fdcdcf3e0096eec"
   },
   {
    "source_id": "manual_ia",

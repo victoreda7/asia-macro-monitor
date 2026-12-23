@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T01:12:53.341673+00:00
+Última coleta: 2026-12-23T01:23:12.252289+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
@@ -17,11 +17,14 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence
+  - [korea] (LEAD) BOK to move to Sejong as part of relocation of 174 public institutions
   - [korea] (URGENT) BOK to move to Sejong as part of relocation of 174 public institutions
   - [japan] Bank of Japan Monetary Policy Meeting (December 2026) - Raise the policy interest rate to around 1.5%, and wai
   - [korea] South Korea to move central bank outside Seoul in relocation drive
   - [taiwan] Key facts: TSMC reports November revenue up 63.5%; announces $22.6 billion Texas plant
   - [japan] Bank of Japan's policy rate to be neutral "as soon as possible" several policy committee members at October me
+  - [china] New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
   - [japan] [Tokyo Foreign Exchange] Dollar, low 161 yen level = small movement in US PCE price forecast (9:00 am on the 2
   - [japan] Interest Rate (December 22 2026)
   - [japan] BoJ Minutes: Economy Is Stronger Buy May Need More Support
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
   - [korea] SK hynix Finishes a 20 Trillion Won Stock Buyback Six Weeks Early
   - [china] ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%
-  - [china] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase
-  - [china] Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
-  - [japan] Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T01:12:53+00:00",
+      "published_utc": "2026-12-23T01:23:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
