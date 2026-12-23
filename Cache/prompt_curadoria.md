@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T00:12:51.142315+00:00
+Última coleta: 2026-12-23T00:22:52.742809+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1062
-  🇨🇳 China          904
+  🇨🇳 China          905
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  713
+  🇰🇷 Coreia do Sul  712
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ board agreed to keep hiking rates, October minutes show
+  - [korea] “Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Ko
   - [japan] Nikkei Slips 0.3%, Dragged by Chip-Related Stocks — Market Talk
   - [korea] Key facts: SK hynix ends buyback early; Q3 profit 83.3 trillion won; Act may curb rivals
   - [china] The Accidental Detective Who Discovered Banned Nvidia Chips Inside China — WSJ
-  - [japan] BOJ board agreed to keep hiking rates, October minutes show
   - [japan] Minutes of the Monetary Policy Meeting on October 29 and 30, 2026
   - [japan] Nikkei May Decline Amid Concerns About Higher Energy Costs — Market Talk
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Modernizing Export Controls Act | Keyword News
   - [china] Shanghai Pharmaceuticals Holdings Says Board Approves Participation In Innovation Industry Investment Fund
   - [china] China’s Export Growth Expected to Slow in 2027 as AI Price Gains Ease
-  - [china] Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T00:12:51+00:00",
+      "published_utc": "2026-12-23T00:22:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

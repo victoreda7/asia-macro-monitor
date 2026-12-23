@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T00:12:51.142315+00:00",
- "collected_at_utc": "2026-12-23T00:12:51.142315+00:00",
+ "generated_at_utc": "2026-12-23T00:22:52.742809+00:00",
+ "collected_at_utc": "2026-12-23T00:22:52.742809+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1062,
-  "china": 904,
+  "china": 905,
   "taiwan": 321,
-  "korea": 713
+  "korea": 712
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T06:52:00+00:00"
+   "newest": "2026-12-22T12:07:39+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T06:43:00+09:00"
+   "newest": "2026-12-23T09:15:00+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T13:06:48+00:00"
+   "newest": "2026-12-22T12:00:08+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-23T00:10:00+00:00"
+   "newest": "2026-12-23T00:20:11+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-22T20:48:23+00:00"
+   "newest": "2026-12-23T00:10:30+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 247
+  "ked_global": 248
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y003:0-boj-board-agreed-to-keep-hiking-rates-october-minutes-show/",
+   "published_utc": "2026-12-23T00:17:05+00:00",
+   "title_original": "BOJ board agreed to keep hiking rates, October minutes show",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0281aa72d5972574"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "“Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Korea Innovation Management Award",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BRUVuOXFWY1N6OU9UN3V4Q1ByMWlJQXVpTEtIY1J3U0dya1FjMHpCa3hveTdPV3pwNHRSYWxwWHJHUi0yQ0ctS1VNQVhBT2xkdGJJ?oc=5",
+   "published_utc": "2026-12-23T00:10:30+00:00",
+   "title_original": "“Will Pave the Way for the Energy Industry’s Future”... Korea Western Power President Lee Jung-bok Wins the Korea Innovation Management Award",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5b894a4ffbbd6c15"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -396,24 +431,6 @@
    "live_wire": true,
    "manual": false,
    "id": "134bf92b4fed041d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ board agreed to keep hiking rates, October minutes show",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47101G:0-boj-board-agreed-to-keep-hiking-rates-october-minutes-show/",
-   "published_utc": "2026-12-22T23:55:52+00:00",
-   "title_original": "BOJ board agreed to keep hiking rates, October minutes show",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "235ebc3d23679b9d"
   },
   {
    "source_id": "boj_whatsnew",
@@ -1602,6 +1619,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8f4436c93583c7ea"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chip stocks fall as Washington tightens crackdown on China's access to technology",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X08A:0/",
+   "published_utc": "2026-12-22T09:21:49+00:00",
+   "title_original": "Ações de chips caem à medida que Washington aperta o cerco ao acesso da China à tecnologia",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "b7dddfc2ebaf994e"
   },
   {
    "source_id": "focus_taiwan",
@@ -52000,40 +52035,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ff04569077ed94d0"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "주간한국",
-   "title_en": "President Lee “Seek measures to minimize the impact of high interest rates”… Bank of Korea raises base interest rate by 3.25%",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SM3dGNnRvN2lqemtmUFcxb044R3pRRkFYNXk4WVpId2JENkhCaUpJdG5aeWhYR3lLZ25Nbklsa1NzNGRJZEI5b0E2VHR5elRLNFB5V05fUWJDOHl1NVkzSi1LTzBKVS1ERjlEaDU4Q3fSAXRBVV95cUxQT1RNNnR3NVUtbm0wcnJTZVM1T0lRUWlFczI0eHhnelpJMlplby1VMnB0QndXUUZxZjd2S254NVE5cjYteXg3REpzMHFub0p6OEVlV0NWc2tYUUJBeThsSFpTNUNsNWpmc0lhSkJRMHJoX3ZjNg?oc=5",
-   "published_utc": "2026-12-01T02:22:36+00:00",
-   "title_original": "이 대통령 “고금리 파장 최소화할 대책 강구”…한은 기준금리 3.25% 인상",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1a371edbabd41fed"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "엠에스투데이",
-   "title_en": "Bank deposit interest rates rise again... Product expansion of 4% per year",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ESUZ1LVBjNV90c1Z3dVZLTGx5bEpoY3pRRTBlb2FyTDlKemFBdTJZUlh2WjFJcWVPQjRIMkJnbnQwUWhmcTU4dkZ5YzVpcjhtNVB3NU4zUlRQZkhONFc2aUJiVE56S2UzRXFRMNIBcEFVX3lxTE1SbHJBeUt5bTljZDREUHRtZXJCeXRUVVA2MllUQURrZ3JXV2cwajhFNllLczdRNzRXR25vZmtPcC1pN0lhbElkRmF0Zjhab25HejhXRjVGc21iei0wU3hMbl9xYjFxbVc4UTZxckJ2SzI?oc=5",
-   "published_utc": "2026-12-01T02:19:34+00:00",
-   "title_original": "은행 예금금리 다시 오른다…연 4%대 상품 확대",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "078fb0b55d4dfb17"
   },
   {
    "source_id": "manual_ia",
