@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T12:13:13.317041+00:00
+Última coleta: 2026-12-23T12:22:52.387863+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1071
   🇨🇳 China          905
-  🇹🇼 Taiwan         317
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  706
 
 ## O que já está no feed (não repita)
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet Accelerating AI Demand For Advanced Chips And Advanced
   - [korea] BOK union marches toward presidential office after head-shaving protest
   - [china] China fines two Japanese firms over gallium exports
+  - [taiwan] AI drives 33rd consecutive month of industrial production growth
   - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
   - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
   - [china] AM Markets: China weighs chip curbs, Trump reviews bill, and more
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Table: King Yuan Electronics 3Q Net Profit NT$2.64B Vs NT$2.30B
   - [china] Table: King Yuan Electronics 2Q Net Profit NT$2.49B Vs NT$2.18B
   - [china] China mulls broader export restrictions on rare earths amid impasse over US chip bill: sources
-  - [korea] “Seoul Home Prices Plunge 11% When Rates Rise by 0.75 Percentage Points”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T12:13:13+00:00",
+      "published_utc": "2026-12-23T12:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-23T12:13:13.317041+00:00",
- "collected_at_utc": "2026-12-23T12:13:13.317041+00:00",
+ "generated_at_utc": "2026-12-23T12:22:52.387863+00:00",
+ "collected_at_utc": "2026-12-23T12:22:52.387863+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
+  "japan": 1071,
   "china": 905,
-  "taiwan": 317,
+  "taiwan": 318,
   "korea": 706
  },
- "elapsed_s": 54.4,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-23T17:22:55+08:00"
+   "newest": "2026-12-23T19:32:02+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-23T12:10:51+00:00"
+   "newest": "2026-12-23T12:11:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-23T03:03:00+00:00"
   },
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 321
+  "ked_global": 322
  },
  "items": [
   {
@@ -447,6 +447,23 @@
    "live_wire": false,
    "manual": false,
    "id": "d36bf483035c7ead"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "AI drives 33rd consecutive month of industrial production growth",
+   "url": "https://focustaiwan.tw/business/202612230020",
+   "published_utc": "2026-12-23T11:32:02+00:00",
+   "title_original": "AI drives 33rd consecutive month of industrial production growth",
+   "region": "taiwan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ae3c572634a93f67"
   },
   {
    "source_id": "tradingview_live",
@@ -3464,23 +3481,6 @@
    "id": "8880447a654cc92f"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
-   "published_utc": "2026-12-22T15:01:32+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "923f5cc931b1cd9b"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Chinese semiconductor body calls for countermeasures against US action",
@@ -3685,6 +3685,23 @@
    "live_wire": true,
    "manual": false,
    "id": "368e0a9a832e44e6"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
+   "published_utc": "2026-12-22T12:18:15+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4261ae6834c75bd1"
   },
   {
    "source_id": "gn_kr_ked",
@@ -8804,6 +8821,24 @@
    "live_wire": false,
    "manual": false,
    "id": "056f949d0f77dedc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "Nvidia extended the account period, restored guarantees, Anthropic subsidized interest... AI central bank started to \"cut reserve requirements and interest rates\"?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMjVCRTZ5aExsNlBHUFFMR05weEVjai0zZlpQYmlSZVhZeFhGU0tMUlg4WUNjcXBpbmJVc2tNUF8wVm1BOUkwT1RSVnhMRGF1YUhvZzJCb1kyekM3X0dkR014bDRZNlcyNThCRWxHX01vMk5UNjRETXFyd2E2eTZqOTcwUmNGNTZUN2d4aDg1c2IxbU5IT1ZJZC1tVnVwV0s4eHRWR1FMeUxCNzdnQTdNWlJTQ256YVpWWG9FZVBkR0xMdw?oc=5",
+   "published_utc": "2026-12-20T01:16:47+00:00",
+   "title_original": "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fiscal"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0aec723ead2a500d"
   },
   {
    "source_id": "gn_kr_bok",
@@ -21661,24 +21696,6 @@
    "id": "75e4d46109a5cc2d"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36Kr",
-   "title_en": "Nvidia extended the account period, restored guarantees, Anthropic subsidized interest... AI central bank started to \"cut reserve requirements and interest rates\"?",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40SzZ6a1NPa0c1Q3RZVkRSX25FbGFqNVB6dzVxNzktT3ltQmxaNFFqNnZLel9yeTk5RElCS0xMRFVYZENuMWZiTkVuMzlMQQ?oc=5",
-   "published_utc": "2026-12-15T08:15:00+00:00",
-   "title_original": "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "5337cdf7ecb28977"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "CEO스코어데일리",
    "title_en": "‘OK 4.3%’ Savings deposit interest rate on the rise… Banks also ‘fight back’ by launching 4.2% products",
@@ -22910,7 +22927,7 @@
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
    "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
    "published_utc": "2026-12-15T02:00:00+00:00",
    "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
    "region": "china",
@@ -22921,7 +22938,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "953e92676e46077c"
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52053,24 +52070,6 @@
    "live_wire": false,
    "manual": false,
    "id": "21870d82809d99d3"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "The yen continues to weaken, at the highest level since July 31 of coordinated intervention due to expectations of US interest rate hikes.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84790",
-   "published_utc": "2026-12-02T01:35:55+00:00",
-   "title_original": "円安進行 アメリカ利上げ観測で 協調介入の7月31日以来の水準",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "01b84a16eb3712f4"
   },
   {
    "source_id": "manual_ia",
