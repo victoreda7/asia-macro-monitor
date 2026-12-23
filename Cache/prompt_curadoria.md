@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T15:27:04.121858+00:00
+Última coleta: 2026-12-23T15:32:50.133583+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          912
+  🇯🇵 Japão          1067
+  🇨🇳 China          913
   🇹🇼 Taiwan         321
   🇰🇷 Coreia do Sul  699
 
@@ -22,6 +22,7 @@ Total: 3000 manchetes
   - [china] Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill
   - [china] JHT Design To Issue 850 Million Yuan Convertible Bond
   - [japan] Bank of Japan to stick with quarterly rate rises for now
+  - [china] Examining China's financial market conditions and forecasting the direction of monetary policy operation in 20
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Next fiscal year economic growth rate expected to be around +1.4% in real terms Consumption tax reduction effe
   - [korea] 174 public institutions in South Korea will be relocated to local central bank employees take to the streets t
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] (LEAD) BOK says it will explain position throughout relocation process
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [japan] Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session,
-  - [china] Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T15:27:04+00:00",
+      "published_utc": "2026-12-23T15:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
