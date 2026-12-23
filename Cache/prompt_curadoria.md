@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-23T12:52:53.025845+00:00
+Última coleta: 2026-12-23T13:02:54.515792+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          904
+  🇯🇵 Japão          1072
+  🇨🇳 China          905
   🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  704
+  🇰🇷 Coreia do Sul  702
 
 ## O que já está no feed (não repita)
 
+  - [china] China fines two Japanese firms over gallium exports
   - [japan] Extraordinary Diet session adjourned; consumption tax reduction law, quota reduction law, etc. passed; ministe
   - [japan] Rustomjee developer Keystone Realtors joins hands with Japan's Marubeni to explore real estate investments
   - [taiwan] Qnity Electronics To Acquire Taiwan Campus For $38 Mln To Expand AI Chip Capacity
@@ -29,7 +30,6 @@ Total: 3000 manchetes
   - [taiwan] Qnity Electronics: $38M Strategic Investment to Expand Co's Advanced Semiconductor Manufacturing and R&D Capab
   - [taiwan] Qnity Enters Agreement To Acquire Taiwan Campus To Meet Accelerating AI Demand For Advanced Chips And Advanced
   - [korea] BOK union marches toward presidential office after head-shaving protest
-  - [china] China fines two Japanese firms over gallium exports
   - [taiwan] AI drives 33rd consecutive month of industrial production growth
   - [china] MP, USAR, CRML Rise As China Reportedly Weighs Broader Rare-Earth Curbs Over US Chip Bill, Including Possible 
   - [china] Bessent Signals Higher Limits on Nvidia H200 Exports to China
@@ -40,6 +40,7 @@ Total: 3000 manchetes
   - [korea] South Korean plan to move central bank out of Seoul sparks union protest
   - [korea] (LEAD) BOK says it will explain position throughout relocation process
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
+  - [japan] Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session,
   - [china] Shenzhen Injoinic Technology To Obtain 65% Stake In Semiconductor Company
   - [china] China Imposes Record Fines on Japan Firms Over Mineral Exports
   - [china] China Petroleum Engineering Jan-Nov New Contracts Totalled 130.0 Billion Yuan
@@ -52,11 +53,10 @@ Total: 3000 manchetes
   - [china] Hua Hong Grace Semiconductor To Inject 7.5 Billion Yuan Into Units
   - [japan] Yomiuri: Japan Raises 2030 Overseas Infrastructure Order Target to 50 Trillion Yen
   - [china] China mulls broader restrictions on rare earth exports: sources
+  - [china] Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [china] China fines two Japanese companies 12.5 billion yen for unauthorized export of gallium
   - [korea] DGrid AI: Bithumb lists DGAI for spot trading in Korean won - 23 Dec 2026
-  - [japan] Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the begin
-  - [taiwan] The market is optimistic that gold prices will regain lost ground in 2027, with inflation and interest rate hi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-23T12:52:53+00:00",
+      "published_utc": "2026-12-23T13:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
