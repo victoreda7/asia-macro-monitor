@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T21:13:22.750138+00:00
+Última coleta: 2026-12-24T21:22:48.558487+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1051
@@ -23,6 +23,7 @@ Total: 3000 manchetes
   - [japan] Office vacancies in the city center are doing well with a vacancy rate of 0.87%, but 2027 will be a "year of p
   - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
   - [japan] Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion y
+  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] Trump to sign China AI chip crackdown bill despite retaliation threat
   - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
   - [taiwan] Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December
@@ -31,7 +32,6 @@ Total: 3000 manchetes
   - [china] Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
-  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T21:13:23+00:00",
+      "published_utc": "2026-12-24T21:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
