@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T12:33:02.674843+00:00
+Última coleta: 2026-12-24T12:42:50.669280+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          944
+  🇯🇵 Japão          1058
+  🇨🇳 China          946
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  678
+  🇰🇷 Coreia do Sul  677
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock Futures Rise After U.S., China Extend Trade Truce — Update
+  - [china] China to Refine Trade-In Subsidies in 2027 as Spending Boost Fades
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
@@ -26,7 +28,6 @@ Total: 3000 manchetes
   - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
   - [japan] Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate 
   - [japan] Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027
-  - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [china] China is rumored to expand rare earth export controls. Ministry of Economic Affairs: Unwilling to see impact o
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [china] Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX i
   - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
   - [china] Copper climbs on Chilean mine halt, US-China trade truce
+  - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
   - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
   - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
   - [china] The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the seco
@@ -45,6 +47,7 @@ Total: 3000 manchetes
   - [china] Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project
   - [china] Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
+  - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
@@ -53,10 +56,7 @@ Total: 3000 manchetes
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
-  - [china] China urges US not to implement chip bill, confirms trade truce extension
   - [china] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
-  - [china] Total assets of China's central SOEs surpass 100 trln yuan for 1st time
-  - [japan] The mainstream budget for Christmas cakes is ``less than 5,000 yen.'' Some stores have raised prices for the s
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T12:33:03+00:00",
+      "published_utc": "2026-12-24T12:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
