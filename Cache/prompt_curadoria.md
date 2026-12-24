@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T15:53:37.491573+00:00
+Última coleta: 2026-12-24T16:03:10.693581+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
@@ -40,9 +40,9 @@ Total: 3000 manchetes
   - [china] Central Bank: 200 billion yuan of MLF operations will be carried out tomorrow
   - [china] 200 billion yuan, the central bank will operate tomorrow
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Yen Slides Against Majors
   - [japan] Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock Futures Rise After U.S., China Extend Trade Truce — Update
   - [china] China to Refine Trade-In Subsidies in 2027 as Spending Boost Fades
@@ -51,12 +51,12 @@ Total: 3000 manchetes
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
   - [china] US stock futures rise as US-China trade truce lifts sentiment
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
+  - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
   - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
   - [japan] Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate 
-  - [china] US-China trade truce gives stocks Christmas lift
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T15:53:37+00:00",
+      "published_utc": "2026-12-24T16:03:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
