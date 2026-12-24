@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T14:13:10.040065+00:00",
- "collected_at_utc": "2026-12-24T14:13:10.040065+00:00",
+ "generated_at_utc": "2026-12-24T14:22:48.272227+00:00",
+ "collected_at_utc": "2026-12-24T14:22:48.272227+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1056,
-  "china": 952,
+  "japan": 1057,
+  "china": 951,
   "taiwan": 318,
   "korea": 674
  },
- "elapsed_s": 52.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T14:08:52+00:00"
+   "newest": "2026-12-24T14:11:47+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:42:36+00:00"
+   "newest": "2026-12-24T12:51:53+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T14:11:44+00:00"
+   "newest": "2026-12-24T14:21:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T11:24:03+00:00"
+   "newest": "2026-12-24T08:21:50+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 481
+  "ked_global": 482
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "Preview: Forecasters See Slower Rise in Japan’s Retail Sales for November on Weaker Store, Auto Sales",
+   "url": "https://www.tradingview.com/news/macenews:5ba7a0194094b:0-preview-forecasters-see-slower-rise-in-japan-s-retail-sales-for-november-on-weaker-store-auto-sales/",
+   "published_utc": "2026-12-24T14:18:00+00:00",
+   "title_original": "Preview: Forecasters See Slower Rise in Japan’s Retail Sales for November on Weaker Store, Auto Sales",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7a8161fd7fc09fab"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -435,9 +452,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QQWpKdXlscXhFRWxJa0ZoQmhMV2JuZFpSeUdWOWxqWjh2cHAxU09NTy1DRG10WVJtWXIxX25ydU5UT2lmdGVhaGZWaHJrV0kwSl9xM1ZGdnY1bHZ0QWFPSV90N19aRVp5?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
    "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
@@ -449,7 +466,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06835aa8bbdbae8c"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1913,23 +1930,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5cae604a82ff0bb8"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Asian markets climb on tech rebound, six-month U.S.-China trade truce extension",
-   "url": "https://www.tradingview.com/news/seekingalpha:f3197083f094b:0-asian-markets-climb-on-tech-rebound-six-month-u-s-china-trade-truce-extension/",
-   "published_utc": "2026-12-24T05:57:48+00:00",
-   "title_original": "Asian markets climb on tech rebound, six-month U.S.-China trade truce extension",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3571932ca290eb3f"
   },
   {
    "source_id": "ft",
