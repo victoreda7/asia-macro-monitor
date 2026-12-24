@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T09:42:52.778514+00:00",
- "collected_at_utc": "2026-12-24T09:42:52.778514+00:00",
+ "generated_at_utc": "2026-12-24T09:52:48.986176+00:00",
+ "collected_at_utc": "2026-12-24T09:52:48.986176+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 943,
+  "china": 944,
   "taiwan": 319,
-  "korea": 682
+  "korea": 681
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-24T09:24:56+00:00"
+   "newest": "2026-12-24T09:42:41+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T09:24:56+00:00"
+   "newest": "2026-12-24T09:36:19+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T18:18:13+09:00"
+   "newest": "2026-12-24T18:46:51+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T18:32:59+09:00"
+   "newest": "2026-12-24T18:32:00+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 454
+  "ked_global": 455
  },
  "items": [
   {
@@ -379,6 +379,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8e818bdce96d57e7"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "url": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+   "published_utc": "2026-12-24T09:30:23+00:00",
+   "title_original": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5c2b40a69bf21410"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -468,6 +485,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f6bfa5b5f2ceb4a1"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China urges US not to implement chip bill, confirms trade truce extension",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlI4RV9CUzNJX1JqS3F0SWlQX3BkZEJEaEJtYjRVTjZ0NVFodUx4Vnd2RFZmc2pMbTdFSHNXYlhVMkp0MFV4NWJ1NWNPUWhpZk5ya2xEbkhzSkhyM21XYUxNTTgxb0JSUlk3SzZxbzRDQTUxelpSeFAyTjZRUXVuTHNpWm0wQ1hNVEJoeHYzbkJlaW1Pb0FwN1FhWlFrazFoSnRHYUdiTFoyb1hVdzBJWktQS2FuOWgtbGwzY2V5OVN4UQ?oc=5",
+   "published_utc": "2026-12-24T09:09:25+00:00",
+   "title_original": "China urges US not to implement chip bill, confirms trade truce extension",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "a9af7a846fd5a386"
   },
   {
    "source_id": "tradingview_live",
@@ -1144,23 +1179,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f496d2ec4fd9454a"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
-   "url": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
-   "published_utc": "2026-12-24T06:00:39+00:00",
-   "title_original": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5c2b40a69bf21410"
   },
   {
    "source_id": "tradingview_live",
@@ -52059,24 +52077,6 @@
    "live_wire": false,
    "manual": false,
    "id": "48ed09540f3f09bc"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "South Korea passes the 2027 budget bill with a record scale of 100 trillion yen, highest net increase and increase rate in 5 years",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQU9uWHpXSXpYeUY4RnpvQ2pTbGtsc0pCWGxQWXQ5cTRlQkVfS2JJRGVmdXJHUi1xR1ZZSEtVdkxYaUVPMzVhLTNrS0NDbG9KUE5XNjNoLWZ6STdKRW9hS0tYVVg5NXMyclhxc3BZRVlyZWlfMW5PVnJQQmVEajA?oc=5",
-   "published_utc": "2026-12-03T00:44:35+00:00",
-   "title_original": "過去最大100兆円規模の27年予算案可決 5年ぶり純増・増加率最高＝韓国",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bf1a0595f2afeb9f"
   },
   {
    "source_id": "manual_ia",

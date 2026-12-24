@@ -7,23 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T09:42:52.778514+00:00
+Última coleta: 2026-12-24T09:52:48.986176+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
-  🇨🇳 China          943
+  🇨🇳 China          944
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  682
+  🇰🇷 Coreia do Sul  681
 
 ## O que já está no feed (não repita)
 
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
   - [china] Stock futures edge higher as U.S. and China extend trade truce
+  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [china] Rare earth stocks drop as U.S.-China trade truce extension eases supply fears
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
+  - [china] China urges US not to implement chip bill, confirms trade truce extension
   - [china] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
   - [china] Total assets of China's central SOEs surpass 100 trln yuan for 1st time
   - [japan] The mainstream budget for Christmas cakes is ``less than 5,000 yen.'' Some stores have raised prices for the s
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates
   - [japan] AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Ban
   - [china] US, China trade truce lends Christmas lift to stocks
-  - [japan] Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Of
-  - [japan] Today's Oha Biz 12/24 (Thursday) Next year's budget proposal General account is the largest ever
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T09:42:53+00:00",
+      "published_utc": "2026-12-24T09:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
