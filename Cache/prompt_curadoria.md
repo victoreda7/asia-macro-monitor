@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T03:23:17.113100+00:00
+Última coleta: 2026-12-24T03:32:50.348920+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1065
-  🇨🇳 China          925
+  🇯🇵 Japão          1066
+  🇨🇳 China          924
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  692
 
@@ -26,6 +26,8 @@ Total: 3000 manchetes
   - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
   - [japan] Japan moving to new phase in digital finance, BOJ executive says
   - [korea] The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monet
+  - [china] US, China to extend trade truce for six months despite chip tensions
+  - [japan] [Topical topics on Yahoo! Comments] "Gap between minimum wage and price increases" and "Sense of crisis over J
   - [china] MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – R
   - [china] US, China trade truce lends Christmas lift to stocks
   - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
@@ -42,6 +44,7 @@ Total: 3000 manchetes
   - [china] Asian markets gain on Wall Street tech rally, US-China trade truce extension
   - [japan] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
   - [japan] Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports
+  - [china] The central bank launched a 58.5 billion yuan overnight reverse repurchase operation in the open market on Dec
   - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
   - [japan] Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News
   - [japan] Japan Said to More Than Double Retail JGB Sales to $95.8 billion
@@ -53,10 +56,7 @@ Total: 3000 manchetes
   - [japan] Interest Rate (December 23 2026)
   - [korea] SK Hynix to commit $10 billion to AI and semiconductor fund
   - [japan] Japan Producer Prices Rise 3.7% On Year
-  - [china] US, China to extend trade truce for six months despite chip tensions
   - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
-  - [japan] JAPAN NOV SERVICES PPI -0.1% M/M: OCT +1.0%
-  - [japan] MNI: JAPAN NOV SERVICES PPI +3.7% Y/Y; OCT +4.2%
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T03:23:17+00:00",
+      "published_utc": "2026-12-24T03:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
