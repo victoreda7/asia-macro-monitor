@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T03:32:50.348920+00:00
+Última coleta: 2026-12-24T03:42:52.834337+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          924
+  🇯🇵 Japão          1065
+  🇨🇳 China          925
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  692
 
 ## O que já está no feed (não repita)
 
+  - [china] Yuan set for biggest jump in a month on US-China trade truce extension
+  - [japan] Auction Result of 2-Year JGBs on December 24, 2026
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
   - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan’s key services inflation stays elevated in November
   - [japan] Interest Rate (December 23 2026)
   - [korea] SK Hynix to commit $10 billion to AI and semiconductor fund
-  - [japan] Japan Producer Prices Rise 3.7% On Year
-  - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T03:32:50+00:00",
+      "published_utc": "2026-12-24T03:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

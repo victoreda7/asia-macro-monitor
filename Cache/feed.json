@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T03:32:50.348920+00:00",
- "collected_at_utc": "2026-12-24T03:32:50.348920+00:00",
+ "generated_at_utc": "2026-12-24T03:42:52.834337+00:00",
+ "collected_at_utc": "2026-12-24T03:42:52.834337+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1066,
-  "china": 924,
+  "japan": 1065,
+  "china": 925,
   "taiwan": 318,
   "korea": 692
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T09:30:00+09:00"
+   "newest": "2026-12-24T12:35:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:16:00+00:00"
+   "newest": "2026-12-24T00:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T11:54:50+09:00"
+   "newest": "2026-12-24T12:40:13+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:29:16+00:00"
+   "newest": "2026-12-24T03:31:25+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:39:34+00:00"
+   "newest": "2026-12-24T03:31:25+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:34:15+00:00"
+   "newest": "2026-12-24T03:31:25+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:34:15+00:00"
+   "newest": "2026-12-24T03:31:25+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T22:00:13+00:00"
+   "newest": "2026-12-23T23:00:05+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T03:28:38+00:00"
+   "newest": "2026-12-24T03:38:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 416
+  "ked_global": 417
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Yuan set for biggest jump in a month on US-China trade truce extension",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z02L:0-yuan-set-for-biggest-jump-in-a-month-on-us-china-trade-truce-extension/",
+   "published_utc": "2026-12-24T03:36:53+00:00",
+   "title_original": "Yuan set for biggest jump in a month on US-China trade truce extension",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8cce2b3887255f08"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Auction Result of 2-Year JGBs on December 24, 2026",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261224.htm",
+   "published_utc": "2026-12-24T03:35:00+00:00",
+   "title_original": "Auction Result of 2-Year JGBs on December 24, 2026",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "791a502a1bf7441f"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -52022,40 +52057,6 @@
    "live_wire": true,
    "manual": false,
    "id": "cf1164f83abda8cd"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202002424:0-yomiuri-trial-holdings-taps-singapore-sovereign-wealth-fund-for-36-8-billion-yen-eyes-opening-new-stores/",
-   "published_utc": "2026-12-02T11:26:00+00:00",
-   "title_original": "Yomiuri: Trial Holdings Taps Singapore Sovereign Wealth Fund for 36.8 Billion Yen, Eyes Opening New Stores",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "44ce971df7eac721"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Falls Amid Risk-on Mood",
-   "url": "https://www.tradingview.com/news/dpa_afx:ab9139d073cfb:0-yen-falls-amid-risk-on-mood/",
-   "published_utc": "2026-12-02T11:20:21+00:00",
-   "title_original": "Yen Falls Amid Risk-on Mood",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "67770179e7e0b025"
   },
   {
    "source_id": "manual_ia",
