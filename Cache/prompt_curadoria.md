@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T16:32:51.069743+00:00
+Última coleta: 2026-12-24T16:42:57.047389+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1055
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK Hynix Takes Its AI Ambitions in an Unexpected Direction
   - [japan] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China
   - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
   - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
-  - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T16:32:51+00:00",
+      "published_utc": "2026-12-24T16:42:57+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
