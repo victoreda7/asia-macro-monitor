@@ -7,18 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T08:43:00.125403+00:00
+Última coleta: 2026-12-24T08:52:51.237955+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
-  🇨🇳 China          937
+  🇯🇵 Japão          1060
+  🇨🇳 China          936
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  684
+  🇰🇷 Coreia do Sul  686
 
 ## O que já está no feed (não repita)
 
-  - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
+  - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
   - [japan] Japan futures close at over 15-year high on US-China trade truce extension
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
@@ -31,6 +31,7 @@ Total: 3000 manchetes
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
+  - [korea] Samsung plans 1.4nm pilot line in 2027 to challenge TSMC
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
   - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
   - [china] Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have
   - [china] US and China agree 6-month extension to trade truce
-  - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T08:43:00+00:00",
+      "published_utc": "2026-12-24T08:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

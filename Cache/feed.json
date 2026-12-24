@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T08:43:00.125403+00:00",
- "collected_at_utc": "2026-12-24T08:43:00.125403+00:00",
+ "generated_at_utc": "2026-12-24T08:52:51.237955+00:00",
+ "collected_at_utc": "2026-12-24T08:52:51.237955+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1061,
-  "china": 937,
+  "japan": 1060,
+  "china": 936,
   "taiwan": 318,
-  "korea": 684
+  "korea": 686
  },
- "elapsed_s": 33.8,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T08:31:02+00:00"
+   "newest": "2026-12-24T08:49:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T04:56:55+00:00"
+   "newest": "2026-12-24T08:38:51+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T16:44:07+09:00"
+   "newest": "2026-12-24T17:49:04+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T08:42:28+00:00"
+   "newest": "2026-12-24T08:50:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T05:21:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-24T08:02:57+00:00"
+   "newest": "2026-12-24T08:44:48+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 448
+  "ked_global": 449
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224000996:0-treasury-yields-fall-eurozone-yields-steady-after-u-s-china-trade-truce/",
+   "published_utc": "2026-12-24T08:47:00+00:00",
+   "title_original": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "639aa4f181fb3191"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,23 +379,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9b3bc4a06b6b8dfc"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224000934:0-treasury-yields-fall-eurozone-yields-steady-after-u-s-china-trade-truce/",
-   "published_utc": "2026-12-24T08:32:00+00:00",
-   "title_original": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "62f255fef2c6ea6d"
   },
   {
    "source_id": "tradingview_live",
@@ -586,6 +586,23 @@
    "live_wire": true,
    "manual": false,
    "id": "a739676b7efef617"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2t2ZDR4SUppTXBSRExPQ0p6SlRQSG9DVVJVdE9JLXpzTFBZQkhKMmJYMDN0V1V0MGZKM3JKY0NRRkRDZXlpTEFJcmFZc2RSWkQ4ZmlXNFNhR04yWEw4WnprTTF6dTlUQ0hyY0xvQ1FzelZHRVBjR3hGYmNWVDZxN2xldTBBZXJkNkl4VnJn?oc=5",
+   "published_utc": "2026-12-24T07:30:01+00:00",
+   "title_original": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0b9e932143322056"
   },
   {
    "source_id": "nhk_politics",
@@ -1968,6 +1985,23 @@
    "id": "0d44f8fa826932ed"
   },
   {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+   "published_utc": "2026-12-24T00:52:20+00:00",
+   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b026c9466591cda9"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan’s key services inflation stays elevated in November",
@@ -2464,8 +2498,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2478,7 +2512,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -3624,8 +3658,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3639,7 +3673,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52040,40 +52074,6 @@
    "live_wire": false,
    "manual": false,
    "id": "19f9dc0a9e5baa1b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "BT财经",
-   "title_en": "MLF net withdrawal of 200 billion: There is no shortage of money in the market, but the pockets have changed - Capital Market",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xZDl0SzFqeVROaFhSQVI4T3JzVkE5SzQ4WkltYkF6RVBHd0F5OVhsOUM1d0RIdnYxNXhoTXc0emxCM3FWWk1RdXNNUzF4WGlxRWlVRnBEV2dEbV9o?oc=5",
-   "published_utc": "2026-12-02T23:51:08+00:00",
-   "title_original": "MLF净回笼2000亿：市场的钱没少，只是换了口袋- 资本市场",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f37e1d695a662d92"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
-   "published_utc": "2026-12-02T23:50:00+00:00",
-   "title_original": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ef17abf01ded5d86"
   },
   {
    "source_id": "manual_ia",
