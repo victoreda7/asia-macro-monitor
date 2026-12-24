@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T14:42:51.569745+00:00",
- "collected_at_utc": "2026-12-24T14:42:51.569745+00:00",
+ "generated_at_utc": "2026-12-24T14:53:05.277897+00:00",
+ "collected_at_utc": "2026-12-24T14:53:05.277897+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1057,
-  "china": 951,
+  "japan": 1055,
+  "china": 953,
   "taiwan": 318,
   "korea": 674
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T14:34:10+00:00"
+   "newest": "2026-12-24T14:42:58+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T13:24:19+00:00"
+   "newest": "2026-12-24T14:42:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T13:34:16+00:00"
+   "newest": "2026-12-24T14:41:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:21:15+00:00"
+   "newest": "2026-12-24T14:41:43+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:48:52+00:00"
+   "newest": "2026-12-24T02:13:57+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T14:31:50+00:00"
+   "newest": "2026-12-24T14:51:04+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 484
+  "ked_global": 485
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Wall Street rises on Christmas Eve as the U.S. and China extend trade truce",
+   "url": "https://www.tradingview.com/news/seekingalpha:3e14f630f094b:0-wall-street-rises-on-christmas-eve-as-the-u-s-and-china-extend-trade-truce/",
+   "published_utc": "2026-12-24T14:44:14+00:00",
+   "title_original": "Wall Street rises on Christmas Eve as the U.S. and China extend trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "426e73128cc22626"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Dollar eyes best year since 2022, yuan rises on trade truce",
+   "url": "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
+   "published_utc": "2026-12-24T14:42:24+00:00",
+   "title_original": "Dollar eyes best year since 2022, yuan rises on trade truce",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5fe1d6b99e9e10ac"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Rare-Earth Stocks Slide After U.S., China Extend Trade Truce",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224002173:0-rare-earth-stocks-slide-after-u-s-china-extend-trade-truce/",
+   "published_utc": "2026-12-24T14:41:00+00:00",
+   "title_original": "Rare-Earth Stocks Slide After U.S., China Extend Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "612784bef152f45e"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -431,6 +483,23 @@
    "live_wire": true,
    "manual": false,
    "id": "cdfd106580397cee"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)",
+   "url": "https://www.tradingview.com/news/benzinga:169c15ef5094b:0-stock-market-today-dow-s-p-500-nasdaq-futures-rise-on-trade-truce-extension-with-china-blin-spcx-ctrx-in-focus-updated/",
+   "published_utc": "2026-12-24T13:35:00+00:00",
+   "title_original": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "987b0afe61d6076a"
   },
   {
    "source_id": "tradingview_live",
@@ -1617,23 +1686,6 @@
    "id": "5567c7bffd5e149c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
-   "url": "https://www.tradingview.com/news/seekingalpha:cf6d8c2c3094b:0-china-accuses-u-s-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report/",
-   "published_utc": "2026-12-24T07:39:45+00:00",
-   "title_original": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "a739676b7efef617"
-  },
-  {
    "source_id": "gn_tw_digitimes",
    "source_name": "digitimes",
    "title_en": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
@@ -1684,23 +1736,6 @@
    "live_wire": false,
    "manual": false,
    "id": "03ee763830b8e7d6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "U.S. Extends Trade Truce With China to July — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223006122:0-u-s-extends-trade-truce-with-china-to-july-wsj/",
-   "published_utc": "2026-12-24T07:08:00+00:00",
-   "title_original": "U.S. Extends Trade Truce With China to July — WSJ",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e4a976195aafa36e"
   },
   {
    "source_id": "gn_jp_investing",
@@ -1806,23 +1841,6 @@
    "live_wire": false,
    "manual": false,
    "id": "527e1fc007c98c3d"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Offer Not Surpassing That Price By January 15, Filing Shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47F00A:0-oasis-management-signs-agreement-with-bain-that-it-will-tender-shares-in-kakaku-com-at-3-850-yen-if-counter-offer-not-surpassing-that-price-by-january-15-filing-shows/",
-   "published_utc": "2026-12-24T06:29:56+00:00",
-   "title_original": "Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Offer Not Surpassing That Price By January 15, Filing Shows",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d0590ab62555d8dc"
   },
   {
    "source_id": "nhk_economy",
@@ -52074,23 +52092,6 @@
    "live_wire": false,
    "manual": false,
    "id": "91cdc6b9eec18a01"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
-   "published_utc": "2026-12-03T04:28:00+00:00",
-   "title_original": "Japan’s Yen Defense Faces Scrutiny as Intervention Bar Rises: JPY/USD",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ffb5b6f2de4db712"
   },
   {
    "source_id": "manual_ia",
