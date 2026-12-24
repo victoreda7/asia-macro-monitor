@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T23:03:44.978165+00:00
+Última coleta: 2026-12-24T23:12:51.812454+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1049
@@ -38,7 +38,6 @@ Total: 3000 manchetes
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
   - [china] Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment
   - [korea] SK Hynix Bets $10 Billion on AI Beyond Memory Chips
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [china] Wall Street rises on Christmas Eve as the U.S. and China extend trade truce
   - [china] Dollar eyes best year since 2022, yuan rises on trade truce
   - [china] Rare-Earth Stocks Slide After U.S., China Extend Trade Truce
+  - [japan] Amid high prices, there is a movement to choose cheap second-hand items as Christmas presents
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T23:03:45+00:00",
+      "published_utc": "2026-12-24T23:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
