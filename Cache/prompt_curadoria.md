@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T10:32:53.966036+00:00
+Última coleta: 2026-12-24T10:42:51.694737+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
-  🇨🇳 China          946
+  🇯🇵 Japão          1055
+  🇨🇳 China          947
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  680
 
 ## O que já está no feed (não repita)
 
+  - [china] US stock futures edge higher as US-China trade truce lifts sentiment
+  - [china] Copper climbs on Chilean mine halt, US-China trade truce
   - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
   - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
   - [china] The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the seco
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
   - [korea] Samsung plans 1.4nm pilot line in 2027 to challenge TSMC
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
-  - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
-  - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T10:32:54+00:00",
+      "published_utc": "2026-12-24T10:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
