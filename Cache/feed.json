@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T15:12:51.021489+00:00",
- "collected_at_utc": "2026-12-24T15:12:51.021489+00:00",
+ "generated_at_utc": "2026-12-24T15:22:51.662108+00:00",
+ "collected_at_utc": "2026-12-24T15:22:51.662108+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 675
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-24T15:03:46+00:00"
+   "newest": "2026-12-24T15:17:11+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T23:39:17+09:00"
+   "newest": "2026-12-25T00:20:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T15:10:48+00:00"
+   "newest": "2026-12-24T15:22:05+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 487
+  "ked_global": 488
  },
  "items": [
   {
@@ -362,6 +362,23 @@
    "live_wire": true,
    "manual": false,
    "id": "6bd332de12124ec8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Rare earth stocks reverse gains on U.S.-China trade truce extension",
+   "url": "https://www.tradingview.com/news/seekingalpha:f635f3d75094b:0-rare-earth-stocks-reverse-gains-on-u-s-china-trade-truce-extension/",
+   "published_utc": "2026-12-24T15:10:14+00:00",
+   "title_original": "Rare earth stocks reverse gains on U.S.-China trade truce extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6635a6b0d59296e5"
   },
   {
    "source_id": "tradingview_live",
@@ -625,9 +642,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
+   "source_name": "搜狐网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QQWpKdXlscXhFRWxJa0ZoQmhMV2JuZFpSeUdWOWxqWjh2cHAxU09NTy1DRG10WVJtWXIxX25ydU5UT2lmdGVhaGZWaHJrV0kwSl9xM1ZGdnY1bHZ0QWFPSV90N19aRVp5?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
    "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
@@ -639,7 +656,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "06835aa8bbdbae8c"
+   "id": "53079260b94fdeb6"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -884,6 +901,24 @@
    "live_wire": false,
    "manual": false,
    "id": "23475072a2ed12ee"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "tradingview_live",
@@ -1355,6 +1390,24 @@
    "id": "8e818bdce96d57e7"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByRjdNMDRseDJDdUZEd1k1QjRiMTdjRTlQSkVBZGF5emZ4TnhpbVhTbmp0dHdjY2JTY2wwcUJQWURDZGo2S2EyQkFoUlE1S2xORV9JTThSTWJucGF0SFZ6QXh6dw?oc=5",
+   "published_utc": "2026-12-24T09:32:17+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8dc2abda1360e478"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the new year (TV Asahi (ANN))",
@@ -1370,24 +1423,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe830f0035f73cad"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
-   "published_utc": "2026-12-24T09:31:47+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f547044cbbb3568c"
   },
   {
    "source_id": "investing_econ",
@@ -1562,23 +1597,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5d6c4510ea625209"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Air China Cargo To Absorb Wholly-Owned Subsidiary",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0J8:0-air-china-cargo-to-absorb-wholly-owned-subsidiary/",
-   "published_utc": "2026-12-24T08:38:59+00:00",
-   "title_original": "Air China Cargo To Absorb Wholly-Owned Subsidiary",
-   "region": "china",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9b3bc4a06b6b8dfc"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -2794,24 +2812,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
