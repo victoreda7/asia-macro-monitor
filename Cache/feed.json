@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T15:33:08.976614+00:00",
- "collected_at_utc": "2026-12-24T15:33:08.976614+00:00",
+ "generated_at_utc": "2026-12-24T15:42:51.455619+00:00",
+ "collected_at_utc": "2026-12-24T15:42:51.455619+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 675
  },
- "elapsed_s": 51.5,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T15:19:08+00:00"
+   "newest": "2026-12-24T15:28:19+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 489
+  "ked_global": 490
  },
  "items": [
   {
@@ -4333,6 +4333,23 @@
    "id": "d851ebc319f525fd"
   },
   {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korean plan to move central bank out of Seoul sparks union protest",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+   "published_utc": "2026-12-23T08:51:12+00:00",
+   "title_original": "South Korean plan to move central bank out of Seoul sparks union protest",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5e8c7d675f8684e3"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say By Reuters",
@@ -5910,23 +5927,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f3413527fe7014f1"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "South Korean plan to move central bank out of Seoul sparks union protest",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
-   "published_utc": "2026-12-23T01:07:00+00:00",
-   "title_original": "South Korean plan to move central bank out of Seoul sparks union protest",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5e8c7d675f8684e3"
   },
   {
    "source_id": "gn_kr_yonhap",
