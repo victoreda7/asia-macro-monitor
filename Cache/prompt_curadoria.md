@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T04:03:12.064567+00:00
+Última coleta: 2026-12-24T04:13:08.237643+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          927
+  🇯🇵 Japão          1063
+  🇨🇳 China          926
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  691
+  🇰🇷 Coreia do Sul  693
 
 ## O que já está no feed (não repita)
 
+  - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
+  - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
+  - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
+  - [korea] [The Bank of Korea’s Warning ①] When interest rates rise… Housing prices in the metropolitan area fell 9.6%
   - [china] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer
   - [china] US, China trade truce lends Christmas lift to stocks
   - [china] Yuan set for biggest jump in a month on US-China trade truce extension
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News
   - [japan] Japan Said to More Than Double Retail JGB Sales to $95.8 billion
   - [china] Is this the end for Nvidia in China?
-  - [japan] The Bank of Japan is lagging behind in raising interest rates, and pressure on the yen to depreciate is increa
-  - [japan] Tokyo’s dying nightlife
-  - [korea] SK hynix to commit $10b to AI, chip investment fund
-  - [japan] Japan’s key services inflation stays elevated in November
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T04:03:12+00:00",
+      "published_utc": "2026-12-24T04:13:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,40 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T04:03:12.064567+00:00",
- "collected_at_utc": "2026-12-24T04:03:12.064567+00:00",
+ "generated_at_utc": "2026-12-24T04:13:08.237643+00:00",
+ "collected_at_utc": "2026-12-24T04:13:08.237643+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 927,
+  "japan": 1063,
+  "china": 926,
   "taiwan": 318,
-  "korea": 691
+  "korea": 693
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 35.0,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -51,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:30:00+00:00"
+   "newest": "2026-12-24T03:09:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T03:45:30+00:00"
+   "newest": "2026-12-24T03:54:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T03:36:57+00:00"
+   "newest": "2026-12-24T03:54:38+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -123,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T03:04:27+00:00"
+   "newest": "2026-12-24T03:54:31+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -155,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T02:29:02+00:00"
+   "newest": "2026-12-24T04:09:47+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -190,6 +174,22 @@
    "newest": "2026-12-23T07:37:00+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-24T12:42:53+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-24T12:53:00+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T04:02:30+00:00"
+   "newest": "2026-12-24T04:12:18+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:24:22+00:00"
+   "newest": "2026-12-24T00:33:02+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -339,15 +339,83 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:47:40+00:00"
+   "newest": "2026-12-24T04:03:29+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 419,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 420
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z087:0-chongqing-iron-s-chairman-proposes-company-to-repurchase-shares-for-up-to-1-bln-yuan/",
+   "published_utc": "2026-12-24T04:09:17+00:00",
+   "title_original": "Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "94840bf055879859"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "뉴스21 통신",
+   "title_en": "The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan area will fall by up to 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92LUFSbU82RVdFTm96T0cxR0s2OGd4dm9zcFA1NHZVMnpTVlR1cXJlaXRTMnhUcUEwSmRuQnVsVmdBRGJrczR3ajhrcWdxaFZCRDZwbHdn?oc=5",
+   "published_utc": "2026-12-24T04:03:29+00:00",
+   "title_original": "한은 “기준금리 0.75%p 인상 시 수도권 집값 최대 11.3% 하락”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "2e13889865872d00"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E05J:0-boj-chief-highlights-ai-as-key-factor-affecting-rate-hike-pace-timing/",
+   "published_utc": "2026-12-24T04:00:53+00:00",
+   "title_original": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9136589d234ddbd8"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "자본시장뉴스",
+   "title_en": "[The Bank of Korea’s Warning ①] When interest rates rise… Housing prices in the metropolitan area fell 9.6%",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vMjdPLWtWUHo3NE5hM1dQMG96SDJycXhWWkFqbW1rRklUUGY5VDBPc0g4bUYzeEUwNUNSMExnbi1BRGt5NV9mNzh4QTdPeGVJdHlCcEhOZlQzQXB2MXNnWGVXZExsNEZS?oc=5",
+   "published_utc": "2026-12-24T04:00:00+00:00",
+   "title_original": "[한은의 경고①] 금리 인상 땐…수도권 집값 9.6% 하락",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "225b5ce056699c54"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
@@ -1623,8 +1691,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -1637,7 +1705,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -2783,8 +2851,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2798,7 +2866,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -9312,23 +9380,6 @@
    "id": "46ed2c40b149dc58"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
-   "published_utc": "2026-12-21T02:09:00+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c500cfe10b7ebb5a"
-  },
-  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -10981,6 +11032,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
+   "published_utc": "2026-12-19T07:37:21+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -51991,74 +52059,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d4563a3097169e3a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Invezz",
-   "title_en": "Nvidia shares fall in pre-market after Jensen Huang admits diverting chips to China",
-   "url": "https://www.tradingview.com/news/invezz:5d5ba638cbc81:0/",
-   "published_utc": "2026-12-02T13:33:14+00:00",
-   "title_original": "Ações da Nvidia caem no pré-mercado após Jensen Huang admitir desvio de chips para a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "df34f9f5c16b1c2a"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "North Korean leader Kim visits China - Ask experts about the possibility of a US-North Korea summit meeting",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85304",
-   "published_utc": "2026-12-02T13:22:20+00:00",
-   "title_original": "北朝鮮キム総書記 訪中 米朝首脳会談の可能性は 専門家に聞く",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2e8f8e9fdcbe3876"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Sales of Tesla electric vehicles made in China fall 1.1% in November year-on-year",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0SC:0/",
-   "published_utc": "2026-12-02T12:46:52+00:00",
-   "title_original": "Vendas de veículos elétricos da Tesla fabricados na China caem 1,1% em novembro na comparação anual",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "cfb404fba22a76c3"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
-   "url": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
-   "published_utc": "2026-12-02T12:37:45+00:00",
-   "title_original": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0a6099bba4eea645"
   },
   {
    "source_id": "manual_ia",
