@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T16:12:50.532546+00:00",
- "collected_at_utc": "2026-12-24T16:12:50.532546+00:00",
+ "generated_at_utc": "2026-12-24T16:22:51.868511+00:00",
+ "collected_at_utc": "2026-12-24T16:22:51.868511+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1054,
-  "china": 953,
+  "japan": 1055,
+  "china": 952,
   "taiwan": 318,
   "korea": 675
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T16:09:01+00:00"
+   "newest": "2026-12-24T16:12:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T14:41:43+00:00"
+   "newest": "2026-12-24T15:13:04+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T16:08:49+00:00"
+   "newest": "2026-12-24T16:18:41+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 494
+  "ked_global": 495
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+   "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+   "published_utc": "2026-12-24T16:22:50.782911+00:00",
+   "title_original": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a073c7097594645"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -1249,8 +1266,8 @@
    "id": "8911aedd68a0a6cf"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1265,7 +1282,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3260,8 +3277,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3274,7 +3291,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -4420,8 +4437,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4435,7 +4452,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -5105,6 +5122,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2e5aefd49690facc"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "이투데이",
+   "title_en": "A high-ranking official in the Ministry of Finance and Economy said, “Monetary policy is an administrative right, so the Bank of Korea should also be the administrative capital.” [Controversy over relocation of the Bank of Korea]",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Hd05hV0IteHczbUpITm5hdzM2WkNWNm9rSS1rTXhfR1gxdHRSMUhNRjc5bzVVV245NERidkpKejVPVjlOOXdocURjS19YWHJ5MmFXcg?oc=5",
+   "published_utc": "2026-12-23T04:40:00+00:00",
+   "title_original": "재경부 고위직 \"통화정책은 행정권이니 한은도 행정수도에\" 발언 파장 [한은 이전 논란]",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5a22415cc27f7133"
   },
   {
    "source_id": "gn_kr_bok",
@@ -25169,6 +25204,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "953e92676e46077c"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -26287,23 +26339,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52058,41 +52093,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ef9a5efeaeb0093"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3ludTN5dHVSeHpOTHVGVXF2V0hBVVJsMEhFcHgzT25aSW92UE9QSng4QVBLVHd2UE1ZNEhnVjVadVAtcXNUekVobEIzSHJEbms0WllSanBldm9MYVBHb3pESUJ6M21hZl80bkJZS0VUZGNBdWRGajUwcGREU1ZUcWdPa3BxbjlKSTFxRHctaG1MbHRVOUJJVVpGY1ZoRWhvalc1dDRYTGxMR0NXclNDc2RpUHBXRzYtVHlLbkRKY9IBvwFBVV95cUxNOHVmczRDN2p6WDZkQUtSMDdnLTBTVmNxd0hkY0ROSFhGbDlpUXhDUGtJSUZEUTN0WDA5TXdoaFpKSzdUeEI4MGM5c1lKNjNWeEpSTExqeWJmbUpmWEczNjdQR0NGMTl0bmpEN2RreVBiRkJ6ekJpYzFCOXo3VlMxTzc0X2pNMTNjLUlfOXdpQ1VDM0h4SmJzWF9QalhpY2JwVzdWWGY3TEQySjBpUG1fOFBzMUpONkJfU3dNTi1Ybw?oc=5",
-   "published_utc": "2026-12-03T04:48:06+00:00",
-   "title_original": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c7a1b043c289d3bd"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Imported car sales jump 12.5 pct in Nov. on strong EV demand",
-   "url": "https://www.koreaherald.com/article/10958150",
-   "published_utc": "2026-12-03T04:39:53+00:00",
-   "title_original": "Imported car sales jump 12.5 pct in Nov. on strong EV demand",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d4a60a5a18d3a689"
   },
   {
    "source_id": "manual_ia",

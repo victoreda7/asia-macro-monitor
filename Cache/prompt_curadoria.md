@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T16:12:50.532546+00:00
+Última coleta: 2026-12-24T16:22:51.868511+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1054
-  🇨🇳 China          953
+  🇯🇵 Japão          1055
+  🇨🇳 China          952
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  675
 
 ## O que já está no feed (não repita)
 
+  - [japan] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China
   - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
   - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
-  - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T16:12:51+00:00",
+      "published_utc": "2026-12-24T16:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
