@@ -7,17 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T02:52:50.366985+00:00
+Última coleta: 2026-12-24T03:02:49.998287+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
-  🇨🇳 China          924
+  🇨🇳 China          922
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  690
+  🇰🇷 Coreia do Sul  692
 
 ## O que já está no feed (não repita)
 
+  - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
+  - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
+  - [china] Stock prices rise, positive impression of US-China trade war ``truce''
+  - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
   - [japan] Japan moving to new phase in digital finance, BOJ executive says
+  - [korea] The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monet
   - [china] MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – R
   - [china] US, China trade truce lends Christmas lift to stocks
   - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
@@ -41,6 +46,7 @@ Total: 3000 manchetes
   - [korea] SK hynix to commit $10b to AI, chip investment fund
   - [japan] Japan’s key services inflation stays elevated in November
   - [japan] Interest Rate (December 23 2026)
+  - [korea] SK Hynix to commit $10 billion to AI and semiconductor fund
   - [japan] Japan Producer Prices Rise 3.7% On Year
   - [china] US, China to extend trade truce for six months despite chip tensions
   - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms
   - [korea] SK Hynix to invest $10 billion in AI, semiconductor fund
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
-  - [japan] Services Producer Price Index (Nov.)
-  - [korea] Former Governor Lee Chang-yong’s logic for relocating the Bank of Korea… Internal line's belated rebuttal
-  - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
-  - [china] US and China agree 6-month extension to trade truce
-  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
-  - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T02:52:50+00:00",
+      "published_utc": "2026-12-24T03:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

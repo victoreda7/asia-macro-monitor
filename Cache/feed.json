@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-24T02:52:50.366985+00:00",
- "collected_at_utc": "2026-12-24T02:52:50.366985+00:00",
+ "generated_at_utc": "2026-12-24T03:02:49.998287+00:00",
+ "collected_at_utc": "2026-12-24T03:02:49.998287+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 924,
+  "china": 922,
   "taiwan": 318,
-  "korea": 690
+  "korea": 692
  },
  "elapsed_s": 33.6,
  "sources": [
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T01:38:00+00:00"
+   "newest": "2026-12-24T02:30:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T01:00:00+00:00"
+   "newest": "2026-12-24T02:51:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 206,
+   "count": 205,
    "error": "",
    "newest": "2026-12-24T01:04:15+00:00"
   },
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 42,
+   "count": 45,
    "error": "",
-   "newest": "2026-12-23T20:22:07+08:00"
+   "newest": "2026-12-24T10:11:29+08:00"
   },
   {
    "source_id": "investing_live",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T08:22:33+09:00"
+   "newest": "2026-12-24T11:54:50+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T11:34:05+09:00"
+   "newest": "2026-12-24T11:58:10+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T02:51:43+00:00"
+   "newest": "2026-12-24T03:01:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T01:45:33+00:00"
+   "newest": "2026-12-24T02:50:43+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-24T02:41:58+00:00"
+   "newest": "2026-12-24T02:53:08+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T11:30:00+09:00"
+   "newest": "2026-12-24T12:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:28:21+00:00"
+   "newest": "2026-12-24T02:51:06+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,13 +339,81 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T14:28:11+00:00"
+   "newest": "2026-12-24T02:47:40+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 412
+  "ked_global": 413
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Copper rises as Chile orders mine closure, US-China trade truce extended",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z026:0-copper-rises-as-chile-orders-mine-closure-us-china-trade-truce-extended/",
+   "published_utc": "2026-12-24T03:01:56+00:00",
+   "title_original": "Copper rises as Chile orders mine closure, US-China trade truce extended",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b8ec6c9996f81d2f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan futures rise as US-China trade truce extension lifts Shanghai market",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z01X:0-japan-futures-rise-as-us-china-trade-truce-extension-lifts-shanghai-market/",
+   "published_utc": "2026-12-24T03:01:08+00:00",
+   "title_original": "Japan futures rise as US-China trade truce extension lifts Shanghai market",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5166885369d7607a"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Stock prices rise, positive impression of US-China trade war ``truce''",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96718",
+   "published_utc": "2026-12-24T02:57:16+00:00",
+   "title_original": "株価 値上がり 米中貿易摩擦「休戦」を好感",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5e98f59ce379c2af"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1feUlrcVB1cFFhb2NZN0pVQ18zQzFKQ0VtLXVldWFBR2tzWXBBcmpJU0wtSG0tV1pBd2NzeHU4Z3pWb2tBQnB5MFJ6VGVaRzhHSDdORzBR?oc=5",
+   "published_utc": "2026-12-24T02:51:06+00:00",
+   "title_original": "Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2a0c969b65744228"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,6 +430,25 @@
    "live_wire": true,
    "manual": false,
    "id": "24ebbd551f3bb0c9"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "연합인포맥스",
+   "title_en": "The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monetary policy variable?",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPYW5YbFBaWXU2YUxsR1gtTmVTMHBIZ2ZLZEV6UlYzYkVQVXJzV3FzLWFueWN4VVlIUjFYaGNYWVRzWU5mQ0N3RDNpN094Um52eWZHMFZTZmVSeU5jZlJxaXhuV1o0ZUUtSVFnN0dYV20?oc=5",
+   "published_utc": "2026-12-24T02:47:40+00:00",
+   "title_original": "주택 하락거래 속출 속 '아직 덜 왔다'는 한은…통화정책 변수 될까",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property",
+    "signaling"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4e8bbd655885a7e9"
   },
   {
    "source_id": "tradingview_live",
@@ -760,6 +847,23 @@
    "live_wire": false,
    "manual": false,
    "id": "411a6d50abe290e0"
+  },
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "SK Hynix to commit $10 billion to AI and semiconductor fund",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBOGExOUpyYkctdV9kTDNwOHJnWGtXeUo3cEdwSFllRHNsWFBScUd4TExQdGd5NkdOSzJTamhreC1ONjJIRUZnczRhbFVYR2prZWJ5Z2N3ZUpkZkJiVlYyZHJnM2Q0RVFYVWhRYmZ4TWh1ZVlieXhr?oc=5",
+   "published_utc": "2026-12-24T00:28:57+00:00",
+   "title_original": "SK Hynix to commit $10 billion to AI and semiconductor fund",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "029149046c3cceff"
   },
   {
    "source_id": "tradingview_live",
@@ -1327,8 +1431,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -1341,7 +1445,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -2470,8 +2574,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2485,7 +2589,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -3912,7 +4016,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3924,7 +4028,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -51953,113 +52057,6 @@
    "live_wire": false,
    "manual": false,
    "id": "41652d91ee12c4f4"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "凤凰网",
-   "title_en": "Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQWpkN05FQkZlbGpWMGlBN0hkR2NVemZDZlcwa0o5eXVkWTVQd3loZFdDRV9vQ05DTHkxeHRYSURhWXZnTG45a3pZVkk?oc=5",
-   "published_utc": "2026-12-02T10:16:43+00:00",
-   "title_original": "央行：11月中期借贷便利（MLF）净回笼2000亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "dfc52a40d4db77a9"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "Central Bank: Net release of medium-term lending facility (MLF) in November - 200 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1seFJPdWt5WlEyMzZUdUhpcDE4ajJyVzFQTzdhQ25NT0VGclZXVEZiR0gyLWpxcmJzTTRpMVk1WU5yanpkckw3SV9lZlBXX19IRlE?oc=5",
-   "published_utc": "2026-12-02T10:07:43+00:00",
-   "title_original": "央行：11月中期借贷便利（MLF）净投放-2000亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "73004bc72b3df18a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "大河财立方",
-   "title_en": "Central Bank: Net investment in open market government bond sales in November was 150 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIRjJoLTEtdXZucm1vcm9neWwyWTdMbGZuc0VDVkZydDA5ODA4cTBEWi15QXhDcmRIdlZIY3VCMFdZdTZuZWpmOVpGZlZVck9LRWpON3JvalNGMG55dGdablFRblFvN0JvQVE?oc=5",
-   "published_utc": "2026-12-02T10:07:29+00:00",
-   "title_original": "央行：11月公开市场国债买卖净投放1500亿元",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7cfe6aeef918278b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社",
-   "title_en": "18:05:18 [Central Bank: Net withdrawal of 200 billion yuan from medium-term lending facility (MLF) in November]",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DeHNkSVhpNmRvcldTeHBNVl9BRFBPVEZ2WEZ6WnRqX3pvVjV5Wm1Bb2FsSVNjMDlhbGQtVzFJeEVNelcwMlF6Xw?oc=5",
-   "published_utc": "2026-12-02T10:05:18+00:00",
-   "title_original": "18:05:18【央行：11月中期借贷便利（MLF）净回笼2000亿元】",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "26b204b0b69e31b6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Falls Sharply, Putting Markets on Intervention Watch — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202001676:0-yen-falls-sharply-putting-markets-on-intervention-watch-update/",
-   "published_utc": "2026-12-02T09:58:00+00:00",
-   "title_original": "Yen Falls Sharply, Putting Markets on Intervention Watch — Update",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cd696f8e4a5db0f1"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "SK Hynix readies PCIe 6.0 SSDs for 2027",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc3ZKM29QRzJYYXpyUUVOVDh0VU1MNUZkR2dBRXJ0QjZGZmpDOHZYdEdTWkFwVVB1VVBsMkxKYzZyVmZ6bTYxd1I2djdLMUVBY2hvZGxQMThrZTNSMDloVHJQdnc5dFV0eGlaNGF5c2RGUS0tZk43U0trNzNJVzZhMEdnVC1QcGtPVUFnTQ?oc=5",
-   "published_utc": "2026-12-02T09:45:00+00:00",
-   "title_original": "SK Hynix readies PCIe 6.0 SSDs for 2027",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f347018e55d7c779"
   },
   {
    "source_id": "manual_ia",
