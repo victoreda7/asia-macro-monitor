@@ -7,18 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T00:23:02.494969+00:00
+Última coleta: 2026-12-24T00:32:53.000641+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
-  🇨🇳 China          913
+  🇨🇳 China          914
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  695
+  🇰🇷 Coreia do Sul  694
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest Rate (December 23 2026)
   - [japan] Japan's key services inflation stays elevated in November
   - [japan] Japan Producer Prices Rise 3.7% On Year
+  - [china] US, China to extend trade truce for six months despite chip tensions
   - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
   - [japan] JAPAN NOV SERVICES PPI -0.1% M/M: OCT +1.0%
   - [japan] MNI: JAPAN NOV SERVICES PPI +3.7% Y/Y; OCT +4.2%
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] US rare earth miners rally after Reuters report on China export curbs
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
   - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
-  - [china] Chip equipment stocks face biggest risk from tighter China export curbs
-  - [china] US-China Chip Fight Spills Into Rare Earths — Why USAR Stock Is Surging
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T00:23:03+00:00",
+      "published_utc": "2026-12-24T00:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
