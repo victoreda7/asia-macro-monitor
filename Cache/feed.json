@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T23:32:51.642831+00:00",
- "collected_at_utc": "2026-12-24T23:32:51.642831+00:00",
+ "generated_at_utc": "2026-12-24T23:42:51.128988+00:00",
+ "collected_at_utc": "2026-12-24T23:42:51.128988+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1049,
-  "china": 958,
-  "taiwan": 320,
-  "korea": 673
+  "japan": 1053,
+  "china": 956,
+  "taiwan": 319,
+  "korea": 672
  },
- "elapsed_s": 34.2,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 203,
+   "count": 202,
    "error": "",
    "newest": "2026-12-24T22:09:34+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T06:19:36+09:00"
+   "newest": "2026-12-25T08:38:47+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T05:00:15+00:00"
+   "newest": "2026-12-24T13:00:08+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T23:30:01+00:00"
+   "newest": "2026-12-24T23:37:43+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T08:15:00+09:00"
+   "newest": "2026-12-25T08:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,113 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 539
+  "ked_global": 540
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y18U:0-core-inflation-in-japan-s-capital-accelerates-cements-case-for-more-boj-hikes/",
+   "published_utc": "2026-12-24T23:37:43+00:00",
+   "title_original": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "66c07b2d3e9d8d86"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUMMER WATER SUBSIDES END",
+   "url": "https://www.tradingview.com/news/macenews:8677b97c2094b:0-japan-dec-tokyo-inflation-rises-further-as-national-fuel-subsidies-scaled-back-utilities-up-after-tokyo-s-summer-water-subsides-end/",
+   "published_utc": "2026-12-24T23:37:00+00:00",
+   "title_original": "JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUMMER WATER SUBSIDES END",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4026a3a1b13ed716"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (RANGE: 2.4% TO 2.4%)",
+   "url": "https://www.tradingview.com/news/macenews:23d5ae563094b:0-japan-nov-s-a-unemployment-rate-2-5-vs-2-4-in-oct-sept-2-5-in-aug-2-4-in-july-median-forecast-2-4-range-2-4-to-2-4/",
+   "published_utc": "2026-12-24T23:35:00+00:00",
+   "title_original": "JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (RANGE: 2.4% TO 2.4%)",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3091e4efc738dfab"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.5% TO +2.7%)",
+   "url": "https://www.tradingview.com/news/macenews:8e605ada5094b:0-japan-dec-tokyo-core-core-cpi-ex-fresh-food-energy-2-6-y-y-nov-2-5-median-forecast-2-6-range-2-5-to-2-7/",
+   "published_utc": "2026-12-24T23:33:00+00:00",
+   "title_original": "JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.5% TO +2.7%)",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c271113df9c3e867"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN DEC TOKYO TOTAL CPI +3.1% Y/Y (NOV +2.8%); MEDIAN FORECAST +3.1% (RANGE: +2.9% to +3.2%)",
+   "url": "https://www.tradingview.com/news/macenews:d60550fd9094b:0-japan-dec-tokyo-total-cpi-3-1-y-y-nov-2-8-median-forecast-3-1-range-2-9-to-3-2/",
+   "published_utc": "2026-12-24T23:32:00+00:00",
+   "title_original": "JAPAN DEC TOKYO TOTAL CPI +3.1% Y/Y (NOV +2.8%); MEDIAN FORECAST +3.1% (RANGE: +2.9% to +3.2%)",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "08318701efc1e4a3"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN DEC TOKYO CORE CPI (EX-FRESH FOOD) +3.1% Y/Y (NOV REVISED +2.8%), MEDIAN FORECAST +3.1% (RANGE: +3.0% TO +3.2%)",
+   "url": "https://www.tradingview.com/news/macenews:2a49ba512094b:0-japan-dec-tokyo-core-cpi-ex-fresh-food-3-1-y-y-nov-revised-2-8-median-forecast-3-1-range-3-0-to-3-2/",
+   "published_utc": "2026-12-24T23:31:00+00:00",
+   "title_original": "JAPAN DEC TOKYO CORE CPI (EX-FRESH FOOD) +3.1% Y/Y (NOV REVISED +2.8%), MEDIAN FORECAST +3.1% (RANGE: +3.0% TO +3.2%)",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ce88437440988940"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1228,6 +1332,23 @@
    "id": "d492b169177485f1"
   },
   {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China’s humanoid robot makers pivot from entertainment to manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkF2WWV6Sm1JY0FkY3RtcXZPS3FsZ3dwX2xMd3FDb2didUdHZjdZWnFGb21wcFRsaElHV0JrRTBWbFRic1FQM25weVpCcUdzWWxRNGFGd21aZ1hPb2NGLVlfYXBvc0M0Rmo5dmFZclJEVW9mbnBsUTctZXVRNHdhQjZxYlhFZjc5OFFpdFlCXzVmZmNTaWdsb1doa3dDbTM2ZUxPM3gtZWxYdy1oOF9yQzh3WXhvaDF6NGdVeHFnYzdibEYtXzBidUcwcVM1ZlFLWHZxT9IB1AFBVV95cUxQTllCOW05V0dtVTdtSW5idkdLX3Jsd2wxLXd4U3dKQzdPbVFuOUtab0NOd256QUdTd29UMXRwaXBDV0pLSnRfdzM0a0VnT0JwTDZQVEJZRi1MYkZSQ29EdDhHUzBqaWItTmY5NVVLTzJqSkRWRXBYVzJxQzM2R2JNX0s5RGxIRnduNnlhTjQ3WnY0STJWSHdWZVpVQXFfWVB6VWdMLUREeVd1TTE4ZjcyUDRzb3ZLbW5PTnZYN3BKTmJDOXc4bkFyWERMMU01dml3Yy1NYQ?oc=5",
+   "published_utc": "2026-12-24T13:00:08+00:00",
+   "title_original": "China’s humanoid robot makers pivot from entertainment to manufacturing",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "982166d8ba9131a8"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt",
@@ -1262,24 +1383,6 @@
    "id": "99cc4e9b4f97ea5c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001792:0-yen-struggles-against-dollar-ahead-of-tokyo-preliminary-cpi-data-market-talk/",
-   "published_utc": "2026-12-24T12:51:00+00:00",
-   "title_original": "Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b9ac99f3027d3dca"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”",
@@ -1295,23 +1398,6 @@
    "live_wire": false,
    "manual": false,
    "id": "6b9a929bcfb298e7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Stock Futures Rise After U.S., China Extend Trade Truce — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001759:0-stock-futures-rise-after-u-s-china-extend-trade-truce-update/",
-   "published_utc": "2026-12-24T12:32:00+00:00",
-   "title_original": "Stock Futures Rise After U.S., China Extend Trade Truce — Update",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6f56e0bdcf2212bb"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -1347,23 +1433,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8645b74158ec3091"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Services Producer Prices Rise 3.7% On Year",
-   "url": "https://www.tradingview.com/news/dpa_afx:4b5382e4f4612:0-japan-services-producer-prices-rise-3-7-on-year/",
-   "published_utc": "2026-12-24T12:26:51+00:00",
-   "title_original": "Japan Services Producer Prices Rise 3.7% On Year",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "df2b214979abc31a"
   },
   {
    "source_id": "focus_taiwan",
@@ -1418,40 +1487,6 @@
    "id": "9466ee67b42dea88"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001649:0-repeat-correct-treasury-yields-fall-after-u-s-china-trade-truce/",
-   "published_utc": "2026-12-24T12:00:00+00:00",
-   "title_original": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "186e9f8766b3b82e"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001630:0-the-logistics-report-u-s-china-extend-trade-truce-to-july-wsj-newsletter/",
-   "published_utc": "2026-12-24T11:56:00+00:00",
-   "title_original": "The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2561bd8de15aa447"
-  },
-  {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
    "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
@@ -1467,24 +1502,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0921b7006bf5446b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A Taiwan-Based Company",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z016:0-panache-digilife-ltd-enters-into-contract-manufacturing-agreement-for-projectors-with-indian-subsidiary-of-a-taiwan-based-company/",
-   "published_utc": "2026-12-24T11:46:23+00:00",
-   "title_original": "Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A Taiwan-Based Company",
-   "region": "taiwan",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4213821028dad58a"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -11509,24 +11526,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
-   "published_utc": "2026-12-21T01:27:27+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9311d73a7558cd7d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -12118,6 +12117,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CAIJING.COM.CN",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
+   "published_utc": "2026-12-20T09:37:04+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -52084,23 +52101,6 @@
    "live_wire": true,
    "manual": false,
    "id": "18caf15433db6d31"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261203000944:0-south-korea-s-tech-boom-tax-revenue-could-support-higher-2027-spending-market-talk/",
-   "published_utc": "2026-12-03T07:03:00+00:00",
-   "title_original": "South Korea's Tech-Boom Tax Revenue Could Support Higher 2027 Spending — Market Talk",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "890de7d119d791c8"
   },
   {
    "source_id": "manual_ia",

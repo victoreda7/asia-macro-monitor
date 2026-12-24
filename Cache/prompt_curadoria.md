@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T23:32:51.642831+00:00
+Última coleta: 2026-12-24T23:42:51.128988+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1049
-  🇨🇳 China          958
-  🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  673
+  🇯🇵 Japão          1053
+  🇨🇳 China          956
+  🇹🇼 Taiwan         319
+  🇰🇷 Coreia do Sul  672
 
 ## O que já está no feed (não repita)
 
+  - [japan] Core inflation in Japan's capital accelerates, cements case for more BOJ hikes
+  - [japan] JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUM
+  - [japan] JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (
+  - [japan] JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.
+  - [japan] JAPAN DEC TOKYO TOTAL CPI +3.1% Y/Y (NOV +2.8%); MEDIAN FORECAST +3.1% (RANGE: +2.9% to +3.2%)
+  - [japan] JAPAN DEC TOKYO CORE CPI (EX-FRESH FOOD) +3.1% Y/Y (NOV REVISED +2.8%), MEDIAN FORECAST +3.1% (RANGE: +3.0% TO
   - [japan] Tokyo Dec core CPI rises 3.1% yr/yr
   - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
   - [china] Trump will sign the chip export control bill, and Beijing threatens to counterattack US-China trade, which may
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
   - [china] China Isotope & Radiation Corp Says Sichuan Tongyuan Registered Capital To Increase By RMB33.7 Million
   - [china] Rare earth stocks reverse gains on U.S.-China trade truce extension
-  - [china] U.S.-China Trade Truce Extension a Relief for Grains — Market Talk
-  - [korea] Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains
-  - [china] Analysis of US chip export controls: China’s DUV manufacturing technology is still far behind | Cross-strait
-  - [china] Wall Street rises on Christmas Eve as the U.S. and China extend trade truce
-  - [china] Dollar eyes best year since 2022, yuan rises on trade truce
-  - [china] Rare-Earth Stocks Slide After U.S., China Extend Trade Truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T23:32:52+00:00",
+      "published_utc": "2026-12-24T23:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
