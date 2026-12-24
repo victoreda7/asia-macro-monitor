@@ -7,18 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T12:22:53.449520+00:00
+Última coleta: 2026-12-24T12:33:02.674843+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          945
+  🇯🇵 Japão          1059
+  🇨🇳 China          944
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  678
 
 ## O que já está no feed (não repita)
 
   - [china] Stock Futures Rise After U.S., China Extend Trade Truce — Update
-  - [china] US stock futures rise as US-China trade truce lifts sentiment
+  - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T12:22:54+00:00",
+      "published_utc": "2026-12-24T12:33:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
