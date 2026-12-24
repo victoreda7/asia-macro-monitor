@@ -7,18 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T05:02:50.183639+00:00
+Última coleta: 2026-12-24T05:13:09.163797+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1066
-  🇨🇳 China          930
-  🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  686
+  🇯🇵 Japão          1064
+  🇨🇳 China          931
+  🇹🇼 Taiwan         316
+  🇰🇷 Coreia do Sul  689
 
 ## O que já está no feed (não repita)
 
-  - [china] US and China extend trade truce by 6 months to July 10
   - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
+  - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
+  - [korea] Sebo Manufacturing Engineering Construction Wins 87.6 Billion Won Order
+  - [china] US and China extend trade truce by 6 months to July 10
+  - [china] UK imports of prefabricated Chinese steel surge to £950mn
+  - [china] China’s export curbs on mini jet engines punish Ukraine’s war effort
+  - [korea] Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead
   - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
   - [china] US, China trade truce lends Christmas lift to stocks
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] US, China to extend trade truce for six months despite chip tensions
   - [japan] [Topical topics on Yahoo! Comments] "Gap between minimum wage and price increases" and "Sense of crisis over J
   - [china] MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – R
-  - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
-  - [japan] Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina
-  - [korea] SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline
-  - [taiwan] Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic
-  - [china] US, China extend trade truce by six months to July 2027 amidst chip export row
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T05:02:50+00:00",
+      "published_utc": "2026-12-24T05:13:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
