@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T00:42:50.706536+00:00
+Última coleta: 2026-12-24T00:52:52.807969+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,8 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan’s key services inflation stays elevated in November
   - [japan] Interest Rate (December 23 2026)
-  - [japan] Japan's key services inflation stays elevated in November
   - [japan] Japan Producer Prices Rise 3.7% On Year
   - [china] US, China to extend trade truce for six months despite chip tensions
   - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T00:42:51+00:00",
+      "published_utc": "2026-12-24T00:52:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
