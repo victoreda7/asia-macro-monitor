@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T21:03:18.425234+00:00",
- "collected_at_utc": "2026-12-24T21:03:18.425234+00:00",
+ "generated_at_utc": "2026-12-24T21:12:33.618250+00:00",
+ "collected_at_utc": "2026-12-24T21:12:33.618250+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1051,
-  "china": 953,
+  "china": 954,
   "taiwan": 320,
-  "korea": 676
+  "korea": 675
  },
- "elapsed_s": 61.0,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-24T20:30:23+00:00"
+   "newest": "2026-12-24T20:51:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:42:00+00:00"
+   "newest": "2026-12-24T09:16:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T14:58:51+00:00"
+   "newest": "2026-12-24T20:41:49+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T19:41:31+00:00"
+   "newest": "2026-12-24T20:29:27+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T21:01:00+00:00"
+   "newest": "2026-12-24T21:10:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T05:45:00+09:00"
+   "newest": "2026-12-25T06:05:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 523
+  "ked_global": 524
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "The shock of China's car exports exceeding 10 million units a year...Historical level exceeding Japan's peak by more than 50%, shaking major companies in Japan, the US, and Europe | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/967929?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-24T21:00:00+00:00",
+   "title_original": "中国の自動車輸出が年1000万台突破の衝撃…日本のピーク時を5割以上も上回る歴史的水準､日米欧大手を揺さぶる | ビジネス | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d1da03d2a7a00dcc"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to raise Coast Guard budget amid security tension",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
+   "published_utc": "2026-12-24T20:41:49+00:00",
+   "title_original": "Japan to raise Coast Guard budget amid security tension",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eb9f13b98d63de99"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -398,8 +432,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -413,7 +447,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -828,23 +862,6 @@
    "id": "9cf62d82df74a7f7"
   },
   {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to raise Coast Guard budget amid security tension",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
-   "published_utc": "2026-12-24T14:58:51+00:00",
-   "title_original": "Japan to raise Coast Guard budget amid security tension",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eb9f13b98d63de99"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "GuruFocus",
    "title_en": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
@@ -1231,7 +1248,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1243,7 +1260,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "37a8a1da878f66f6"
+   "id": "8645b74158ec3091"
   },
   {
    "source_id": "tradingview_live",
@@ -1295,24 +1312,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc05ec75c583f4ea"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
-   "published_utc": "2026-12-24T12:05:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1545,7 +1544,7 @@
    "source_name": "Bloomberg.com",
    "title_en": "US-China Trade Truce Extended to Buy Time to Debate Chips Access",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mNXMxQ2xNR1VPcW14Zms4RFkzOUtNUVh3enZTOVJoajVCRkdndlVvWDNOalN3NFZzNVBubFZqN19FcFpUTWNrS2YySmZ0cEVvY1FzbFFiUklLSnQweXNMMlpjcTZFejVxSHJ0VlVLT2ZxUFpzLVl6OEFZSnVsVFk?oc=5",
-   "published_utc": "2026-12-24T10:45:01+00:00",
+   "published_utc": "2026-12-24T10:46:51+00:00",
    "title_original": "US-China Trade Truce Extended to Buy Time to Debate Chips Access",
    "region": "china",
    "topics": [
@@ -1559,8 +1558,8 @@
    "id": "40280b89899ca1f5"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1575,7 +1574,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3109,6 +3108,24 @@
    "id": "2427eac2e3df975d"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
@@ -3537,8 +3554,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3551,7 +3568,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -4663,8 +4680,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4678,7 +4695,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -11387,6 +11404,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "同花顺财经",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
+   "published_utc": "2026-12-21T01:27:27+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9311d73a7558cd7d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -11978,24 +12013,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "CAIJING.COM.CN",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
-   "published_utc": "2026-12-20T09:37:04+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -28899,6 +28916,24 @@
    "id": "1f6a952ff478dae4"
   },
   {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan big manufacturers' confidence improves to 27 in Dec. from 24: BOJ",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LbFdMTXlYVTZEcW80Z282dVZXbUVpMVhKWXptS21iR05MUi1ReDhLWEhvNWJqMWhoRlJDb09obDRvc2hWN0RVcFVoSXhGai01TVNWMi1iN25tdw?oc=5",
+   "published_utc": "2026-12-14T08:00:00+00:00",
+   "title_original": "Japan big manufacturers' confidence improves to 27 in Dec. from 24: BOJ",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0d0e1902db75b74d"
+  },
+  {
    "source_id": "gn_jp_nhkworld",
    "source_name": "NHKニュース",
    "title_en": "Consumption tax cut on food: Funding challenges | NHK WORLD-JAPAN News",
@@ -29001,24 +29036,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fbd202c9272b528c"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan big manufacturers' confidence improves to 27 in Dec. from 24: BOJ",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LbFdMTXlYVTZEcW80Z282dVZXbUVpMVhKWXptS21iR05MUi1ReDhLWEhvNWJqMWhoRlJDb09obDRvc2hWN0RVcFVoSXhGai01TVNWMi1iN25tdw?oc=5",
-   "published_utc": "2026-12-14T06:54:35+00:00",
-   "title_original": "Japan big manufacturers' confidence improves to 27 in Dec. from 24: BOJ",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0d0e1902db75b74d"
   },
   {
    "source_id": "scmp_business",
@@ -52081,23 +52098,6 @@
    "live_wire": true,
    "manual": false,
    "id": "2010c9d97229c5dc"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Korea must look beyond chips to shape AI era",
-   "url": "https://www.koreaherald.com/article/10958337",
-   "published_utc": "2026-12-03T06:29:45+00:00",
-   "title_original": "Korea must look beyond chips to shape AI era",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "16c84fdea0cf8f9c"
   },
   {
    "source_id": "manual_ia",

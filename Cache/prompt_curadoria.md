@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T21:03:18.425234+00:00
+Última coleta: 2026-12-24T21:12:33.618250+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1051
-  🇨🇳 China          953
+  🇨🇳 China          954
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  676
+  🇰🇷 Coreia do Sul  675
 
 ## O que já está no feed (não repita)
 
+  - [china] The shock of China's car exports exceeding 10 million units a year...Historical level exceeding Japan's peak b
+  - [japan] Japan to raise Coast Guard budget amid security tension
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures
   - [japan] Office vacancies in the city center are doing well with a vacancy rate of 0.87%, but 2027 will be a "year of p
   - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
@@ -45,7 +47,6 @@ Total: 3000 manchetes
   - [china] China Isotope & Radiation Corp Says Sichuan Tongyuan Registered Capital To Increase By RMB33.7 Million
   - [china] Rare earth stocks reverse gains on U.S.-China trade truce extension
   - [china] U.S.-China Trade Truce Extension a Relief for Grains — Market Talk
-  - [japan] Japan to raise Coast Guard budget amid security tension
   - [korea] Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains
   - [china] Analysis of US chip export controls: China’s DUV manufacturing technology is still far behind | Cross-strait
   - [china] Wall Street rises on Christmas Eve as the U.S. and China extend trade truce
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [china] Gazprom says gas exports to China to rise to 39.5 bcm in 2026
-  - [china] Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX i
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T21:03:18+00:00",
+      "published_utc": "2026-12-24T21:12:34+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
