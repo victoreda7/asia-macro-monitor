@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T01:52:53.601516+00:00",
- "collected_at_utc": "2026-12-24T01:52:53.601516+00:00",
+ "generated_at_utc": "2026-12-24T02:02:55.876415+00:00",
+ "collected_at_utc": "2026-12-24T02:02:55.876415+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1068,
-  "china": 922,
+  "china": 923,
   "taiwan": 319,
-  "korea": 691
+  "korea": 690
  },
- "elapsed_s": 35.2,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T00:47:14+00:00"
+   "newest": "2026-12-23T02:40:11+00:00"
   },
   {
    "source_id": "ft",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-24T01:04:15+00:00"
+   "newest": "2026-12-24T00:50:47+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T08:54:00+00:00"
+   "newest": "2026-12-24T01:50:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T01:31:15+00:00"
+   "newest": "2026-12-24T01:54:21+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T01:30:00+00:00"
+   "newest": "2026-12-24T01:34:09+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T05:28:33+00:00"
+   "newest": "2026-12-23T07:37:00+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 26,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:05:28+00:00"
+   "newest": "2026-12-24T00:52:20+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T23:35:30+00:00"
+   "newest": "2026-12-24T01:54:31+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T01:52:01+00:00"
+   "newest": "2026-12-24T02:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T10:00:00+09:00"
+   "newest": "2026-12-24T11:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,15 +343,15 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 406
+  "ked_global": 407
  },
  "items": [
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "US, China trade truce lends Christmas lift to stocks",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z013:0-us-china-trade-truce-lends-christmas-lift-to-stocks/",
-   "published_utc": "2026-12-24T01:52:01+00:00",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z01F:0-us-china-trade-truce-lends-christmas-lift-to-stocks/",
+   "published_utc": "2026-12-24T01:52:46+00:00",
    "title_original": "US, China trade truce lends Christmas lift to stocks",
    "region": "china",
    "topics": [
@@ -361,7 +361,7 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "038406c1ab0f90de"
+   "id": "111aae0f579e7864"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3356,6 +3356,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c25fcea32807145d"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "MATCH Act targets the chip tools China can't yet replace",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2dMemZlSzdHT283bU9vTGx1VVpBeTUzeDRkNDBFV1NBWVZxUWs2SFcxQ0FtQ0VYMk5rUXhONVRidHNhdzJhYW40NDNsRGVjS2xkRl9nOUd2Q09jbUFPZHVGWmZweXZ1RzFZS2pfT0R0MG1YalNRb0Q0ci1tVEIwOGoxRjdPTWo0MjJFZVdFSQ?oc=5",
+   "published_utc": "2026-12-23T02:40:11+00:00",
+   "title_original": "MATCH Act targets the chip tools China can't yet replace",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6a1fd855a0d94b9d"
   },
   {
    "source_id": "korea_herald_biz",
@@ -8827,6 +8844,23 @@
    "id": "46ed2c40b149dc58"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
+   "published_utc": "2026-12-21T02:09:00+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c500cfe10b7ebb5a"
+  },
+  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -10479,23 +10513,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
-   "published_utc": "2026-12-19T07:37:21+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -52043,23 +52060,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d9ce5644b0c40be4"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "South Korean Won-Yen Rate Hits 19-Year Low for Second Day",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GMVZweGYzMFNsYk51UjdlRHNGanpuYWQ2X3J4QmZaME5aWTRQWE5maWQ3RlhveDJmU2lKdWJxUzZNYzFjRGdwVGlRVUhhNldoNUE?oc=5",
-   "published_utc": "2026-12-02T08:05:23+00:00",
-   "title_original": "South Korean Won-Yen Rate Hits 19-Year Low for Second Day",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "60929a3f57f55db7"
   },
   {
    "source_id": "manual_ia",
