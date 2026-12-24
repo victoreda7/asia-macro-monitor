@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T21:32:49.007130+00:00
+Última coleta: 2026-12-24T21:42:53.754211+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1051
-  🇨🇳 China          954
+  🇨🇳 China          955
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  675
+  🇰🇷 Coreia do Sul  674
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures By Reuters
   - [china] The shock of China's car exports exceeding 10 million units a year...Historical level exceeding Japan's peak b
   - [japan] Japan to raise Coast Guard budget amid security tension
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Preview: Forecasters See Slower Rise in Japan’s Retail Sales for November on Weaker Store, Auto Sales
   - [japan] Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
-  - [china] Gazprom says gas exports to China to rise to 39.5 bcm in 2026
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T21:32:49+00:00",
+      "published_utc": "2026-12-24T21:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
