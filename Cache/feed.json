@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T05:33:14.884962+00:00",
- "collected_at_utc": "2026-12-24T05:33:14.884962+00:00",
+ "generated_at_utc": "2026-12-24T05:43:10.210258+00:00",
+ "collected_at_utc": "2026-12-24T05:43:10.210258+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 316,
   "korea": 689
  },
- "elapsed_s": 54.6,
+ "elapsed_s": 52.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:36:00+00:00"
+   "newest": "2026-12-24T05:04:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,13 +51,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:55:22+00:00"
+   "newest": "2026-12-24T00:47:14+00:00"
   },
   {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 203,
+   "count": 202,
    "error": "",
    "newest": "2026-12-24T05:28:15+00:00"
   },
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:37:59+00:00"
+   "newest": "2026-12-24T05:35:22+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T05:30:11+00:00"
+   "newest": "2026-12-24T05:37:26+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:42:09+00:00"
+   "newest": "2026-12-24T05:03:19+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 428
+  "ked_global": 429
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Japan services PPI rises 3.7% Y/Y in November, slowest pace since August",
+   "url": "https://www.tradingview.com/news/seekingalpha:ed67f9921094b:0-japan-services-ppi-rises-3-7-y-y-in-november-slowest-pace-since-august/",
+   "published_utc": "2026-12-24T05:37:26+00:00",
+   "title_original": "Japan services PPI rises 3.7% Y/Y in November, slowest pace since August",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "831e9e76a60368d8"
+  },
   {
    "source_id": "ft",
    "source_name": "Financial Times",
@@ -1509,23 +1526,6 @@
    "live_wire": false,
    "manual": false,
    "id": "029149046c3cceff"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Japan Producer Prices Rise 3.7% On Year",
-   "url": "https://www.tradingview.com/news/dpa_afx:4dc57a228ba33:0-japan-producer-prices-rise-3-7-on-year/",
-   "published_utc": "2026-12-24T00:20:22+00:00",
-   "title_original": "Japan Producer Prices Rise 3.7% On Year",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "57e81ffd7c8e6d20"
   },
   {
    "source_id": "korea_herald_biz",
