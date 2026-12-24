@@ -7,20 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T11:22:51.320321+00:00
+Última coleta: 2026-12-24T11:33:09.720938+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
+  🇯🇵 Japão          1057
   🇨🇳 China          946
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  680
+  🇰🇷 Coreia do Sul  679
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
+  - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
+  - [china] China is rumored to expand rare earth export controls. Ministry of Economic Affairs: Unwilling to see impact o
+  - [china] US stock futures edge higher as US-China trade truce lifts sentiment
   - [china] Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens
   - [japan] Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk
   - [china] Trump Hints He’ll Veto China Chip Export Bill
-  - [china] US stock futures edge higher as US-China trade truce lifts sentiment
   - [china] Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears
   - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
   - [china] Copper climbs on Chilean mine halt, US-China trade truce
@@ -35,6 +38,7 @@ Total: 3000 manchetes
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
+  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
@@ -50,13 +54,9 @@ Total: 3000 manchetes
   - [japan] AI-related demand and investment “Important points to check”: Bank of Japan governor decides to raise interest
   - [japan] Japan futures close at over 15-year high on US-China trade truce extension
   - [korea] Export-Import Bank Seeks to Split Hanwha Ocean's 1.3 Trillion Won Perpetual Bonds
-  - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
   - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
   - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
-  - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
-  - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
-  - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T11:22:51+00:00",
+      "published_utc": "2026-12-24T11:33:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
