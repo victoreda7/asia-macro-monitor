@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T21:52:50.699236+00:00",
- "collected_at_utc": "2026-12-24T21:52:50.699236+00:00",
+ "generated_at_utc": "2026-12-24T22:02:52.456145+00:00",
+ "collected_at_utc": "2026-12-24T22:02:52.456145+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 321,
   "korea": 674
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-24T21:42:16+00:00"
+   "newest": "2026-12-24T21:54:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T19:33:27+00:00"
+   "newest": "2026-12-24T21:52:08+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T21:51:00+00:00"
+   "newest": "2026-12-24T22:00:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 529
+  "ked_global": 530
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
+   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+   "published_utc": "2026-12-24T21:54:38+00:00",
+   "title_original": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9e631bc570cf45ee"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -430,23 +447,6 @@
    "live_wire": false,
    "manual": false,
    "id": "eb9f13b98d63de99"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-   "published_utc": "2026-12-24T20:30:23+00:00",
-   "title_original": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9e631bc570cf45ee"
   },
   {
    "source_id": "toyo_keizai",
@@ -1299,7 +1299,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1311,7 +1311,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "37a8a1da878f66f6"
+   "id": "8645b74158ec3091"
   },
   {
    "source_id": "tradingview_live",
@@ -1366,28 +1366,10 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
-   "published_utc": "2026-12-24T12:05:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0545a219481f8b6e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
-   "published_utc": "2026-12-24T12:04:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
+   "published_utc": "2026-12-24T12:04:00+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -1398,7 +1380,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9dd55c64555eef41"
+   "id": "9466ee67b42dea88"
   },
   {
    "source_id": "tradingview_live",
@@ -3140,6 +3122,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -11437,6 +11437,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "同花顺财经",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
+   "published_utc": "2026-12-21T01:27:27+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9311d73a7558cd7d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -12028,24 +12046,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "CAIJING.COM.CN",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
-   "published_utc": "2026-12-20T09:37:04+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
