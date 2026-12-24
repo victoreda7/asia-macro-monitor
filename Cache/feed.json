@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T02:02:55.876415+00:00",
- "collected_at_utc": "2026-12-24T02:02:55.876415+00:00",
+ "generated_at_utc": "2026-12-24T02:13:10.241422+00:00",
+ "collected_at_utc": "2026-12-24T02:13:10.241422+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
+  "japan": 1067,
   "china": 923,
-  "taiwan": 319,
-  "korea": 690
+  "taiwan": 318,
+  "korea": 692
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T01:54:21+00:00"
+   "newest": "2026-12-24T02:02:24+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T01:26:57+00:00"
+   "newest": "2026-12-24T02:00:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:20:53+00:00"
+   "newest": "2026-12-23T11:37:51+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T00:53:11+00:00"
+   "newest": "2026-12-24T02:07:39+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T17:51:13+00:00"
+   "newest": "2026-12-23T21:43:38+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T02:00:00+00:00"
+   "newest": "2026-12-24T02:12:34+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,17 +343,17 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 407
+  "ked_global": 408
  },
  "items": [
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
-   "title_en": "US, China trade truce lends Christmas lift to stocks",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z01F:0-us-china-trade-truce-lends-christmas-lift-to-stocks/",
-   "published_utc": "2026-12-24T01:52:46+00:00",
-   "title_original": "US, China trade truce lends Christmas lift to stocks",
-   "region": "china",
+   "title_en": "South Korean stocks rebound on tech rally amid US-China trade truce extension",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z01I:0-south-korean-stocks-rebound-on-tech-rally-amid-us-china-trade-truce-extension/",
+   "published_utc": "2026-12-24T02:10:43+00:00",
+   "title_original": "South Korean stocks rebound on tech rally amid US-China trade truce extension",
+   "region": "korea",
    "topics": [
     "trade"
    ],
@@ -361,7 +361,76 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "111aae0f579e7864"
+   "id": "2c62d633da0f5c8a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE1MJNMN:0-alpha-hpa-approves-contract-with-japanese-manufacturer-for-spherical-alumina/",
+   "published_utc": "2026-12-24T02:08:20+00:00",
+   "title_original": "Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ed76204df0f8efa9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
+   "url": "https://www.tradingview.com/news/stocktwits:b862e0526094b:0-sk-hynix-lines-up-10b-for-ai-and-chips-push-completes-15b-buyback-ahead-of-deadline/",
+   "published_utc": "2026-12-24T02:05:57+00:00",
+   "title_original": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "e403091aef120da2"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "US, China trade truce lends Christmas lift to stocks",
+   "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+   "published_utc": "2026-12-24T02:00:20+00:00",
+   "title_original": "US, China trade truce lends Christmas lift to stocks",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "266a6e42eb7477c8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "US, China extend trade truce by six months to July 2027 amidst chip export row",
+   "url": "https://www.tradingview.com/news/cnbctv:6cc9f77b2094b:0/",
+   "published_utc": "2026-12-24T01:55:20+00:00",
+   "title_original": "US, China extend trade truce by six months to July 2027 amidst chip export row",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0793b0f217f9181d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1207,8 +1276,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -1221,7 +1290,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -2003,23 +2072,6 @@
    "id": "5e8c7d675f8684e3"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
-   "published_utc": "2026-12-23T11:06:30+00:00",
-   "title_original": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "32da632aa7ce79d4"
-  },
-  {
    "source_id": "gn_kr_yonhap",
    "source_name": "Yonhap News Agency",
    "title_en": "(LEAD) BOK says it will explain position throughout relocation process",
@@ -2367,8 +2419,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2382,7 +2434,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -4101,6 +4153,23 @@
    "live_wire": true,
    "manual": false,
    "id": "00f7b388331a9e99"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
+   "published_utc": "2026-12-22T23:06:00+00:00",
+   "title_original": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "32da632aa7ce79d4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -51992,74 +52061,6 @@
    "live_wire": true,
    "manual": false,
    "id": "974eb52c885fadcd"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Meiji Restoration Co-Representative Fujita: “Resources for defense expenses should be raised through administrative and fiscal reforms rather than relying on tax increases”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85149",
-   "published_utc": "2026-12-02T08:37:03+00:00",
-   "title_original": "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "bc6f1665942c3285"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Micron says it is largely out of mobile NAND as it bets on data center SSDs",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdDNqeVRxNm1tVVNKYnUxcHNMOGZGQ3BvREFOQkNYb1NrX3RDMHRJdmc5NEUzbXFodmp3OHZCdHAwOUlXWkRBaTJ6NGw4OHNTdm1ORTFmbFNIY1lrOUlmYmhNZnFvbVNJOElzZEFPOHpvUlFhVUtLY09fN2hpOV80bUhCLUw?oc=5",
-   "published_utc": "2026-12-02T08:35:58+00:00",
-   "title_original": "Micron says it is largely out of mobile NAND as it bets on data center SSDs",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "61f1e4c3a768a6f6"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China stocks consolidate, tech shares outperform on chipmaker gains",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D09D:0-china-stocks-consolidate-tech-shares-outperform-on-chipmaker-gains/",
-   "published_utc": "2026-12-02T08:26:19+00:00",
-   "title_original": "China stocks consolidate, tech shares outperform on chipmaker gains",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d7860904ab7c143e"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Japan Plans First Annual Defense Export Target of About ¥1 Trillion by 2035",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40bTZyRFRvX2J3VGMtVzVXMXdXSEJpcXpMaGhfYkl2OGVVUnZjbDBpeU9BcnUzZUFreHNDQVR6MXozdFd1RlEwM3NYOS1jQTNGbFg0?oc=5",
-   "published_utc": "2026-12-02T08:16:42+00:00",
-   "title_original": "Japan Plans First Annual Defense Export Target of About ¥1 Trillion by 2035",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d9ce5644b0c40be4"
   },
   {
    "source_id": "manual_ia",
