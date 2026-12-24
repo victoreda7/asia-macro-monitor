@@ -7,16 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T23:42:51.128988+00:00
+Última coleta: 2026-12-24T23:52:51.109378+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1053
-  🇨🇳 China          956
+  🇯🇵 Japão          1055
+  🇨🇳 China          953
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  672
+  🇰🇷 Coreia do Sul  673
 
 ## O que já está no feed (não repita)
 
+  - [japan] Trade Statistics (First 10 Days of December 2026 [Provisional])
+  - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
+  - [japan] MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%
+  - [japan] JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT
+  - [japan] JAPAN DEC TOKYO CPI: PROCESSED FOOD +3.1% (+0.72 POINT CONTRIBUTION) VS. +3.1% (+0.73 POINT) IN NOV
+  - [japan] JAPAN DEC TOKYO CPI: ENERGY +12.9% Y/Y (+0.58 POINT CONTRIBUTION), VS. +9.5% (+0.43 POINT) IN NOV
   - [japan] Core inflation in Japan's capital accelerates, cements case for more BOJ hikes
   - [japan] JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUM
   - [japan] JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] U.S. and China extend trade truce London and Paris stock markets close higher | Securities
   - [china] USA Rare Earth Stock Volatile After US, China Extend Trade Truce
-  - [korea] SK Hynix Takes Its AI Ambitions in an Unexpected Direction
-  - [japan] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China
-  - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
-  - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
-  - [china] China Isotope & Radiation Corp Says Sichuan Tongyuan Registered Capital To Increase By RMB33.7 Million
-  - [china] Rare earth stocks reverse gains on U.S.-China trade truce extension
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T23:42:51+00:00",
+      "published_utc": "2026-12-24T23:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

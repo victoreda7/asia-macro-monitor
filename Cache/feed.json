@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T23:42:51.128988+00:00",
- "collected_at_utc": "2026-12-24T23:42:51.128988+00:00",
+ "generated_at_utc": "2026-12-24T23:52:51.109378+00:00",
+ "collected_at_utc": "2026-12-24T23:52:51.109378+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1053,
-  "china": 956,
+  "japan": 1055,
+  "china": 953,
   "taiwan": 319,
-  "korea": 672
+  "korea": 673
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T21:38:18+00:00"
+   "newest": "2026-12-24T23:30:03+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -57,7 +57,7 @@
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 202,
+   "count": 201,
    "error": "",
    "newest": "2026-12-24T22:09:34+00:00"
   },
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T17:00:00+09:00"
+   "newest": "2026-12-25T08:50:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T13:00:08+00:00"
+   "newest": "2026-12-24T05:00:15+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T23:37:43+00:00"
+   "newest": "2026-12-24T23:49:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T17:25:44+00:00"
+   "newest": "2026-12-24T20:28:36+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,111 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 540
+  "ked_global": 541
  },
  "items": [
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "Trade Statistics (First 10 Days of December 2026 [Provisional])",
+   "url": "https://www.mof.go.jp/outside_link/20261224112419.html",
+   "published_utc": "2026-12-24T23:50:00+00:00",
+   "title_original": "Trade Statistics (First 10 Days of December 2026 [Provisional])",
+   "region": "japan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f0c729085195f9c6"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%",
+   "url": "https://www.tradingview.com/news/dpa_afx:7e39c626511d2:0-japan-dec-tokyo-core-core-cpi-2-6-y-y-nov-2-5/",
+   "published_utc": "2026-12-24T23:49:34+00:00",
+   "title_original": "JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "423100b82d8d32a9"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%",
+   "url": "https://www.tradingview.com/news/dpa_afx:239734a028659:0-mni-japan-dec-tokyo-core-cpi-3-1-y-y-nov-2-8/",
+   "published_utc": "2026-12-24T23:49:29+00:00",
+   "title_original": "MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6e951463bf6b813d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT",
+   "url": "https://www.tradingview.com/news/macenews:3d17fb62e094b:0-japan-nov-employment-up-160-000-y-y-at-68-78-million-for-4th-straight-rise-after-rising-350-000-in-oct/",
+   "published_utc": "2026-12-24T23:41:00+00:00",
+   "title_original": "JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT",
+   "region": "japan",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c08c84faca2b3ae8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN DEC TOKYO CPI: PROCESSED FOOD +3.1% (+0.72 POINT CONTRIBUTION) VS. +3.1% (+0.73 POINT) IN NOV",
+   "url": "https://www.tradingview.com/news/macenews:7219b650e094b:0-japan-dec-tokyo-cpi-processed-food-3-1-0-72-point-contribution-vs-3-1-0-73-point-in-nov/",
+   "published_utc": "2026-12-24T23:41:00+00:00",
+   "title_original": "JAPAN DEC TOKYO CPI: PROCESSED FOOD +3.1% (+0.72 POINT CONTRIBUTION) VS. +3.1% (+0.73 POINT) IN NOV",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "77252930f0c535a7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "JAPAN DEC TOKYO CPI: ENERGY +12.9% Y/Y (+0.58 POINT CONTRIBUTION), VS. +9.5% (+0.43 POINT) IN NOV",
+   "url": "https://www.tradingview.com/news/macenews:0088f03f1094b:0-japan-dec-tokyo-cpi-energy-12-9-y-y-0-58-point-contribution-vs-9-5-0-43-point-in-nov/",
+   "published_utc": "2026-12-24T23:40:00+00:00",
+   "title_original": "JAPAN DEC TOKYO CPI: ENERGY +12.9% Y/Y (+0.58 POINT CONTRIBUTION), VS. +9.5% (+0.43 POINT) IN NOV",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7a08e229f8d77e31"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -676,8 +778,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -691,7 +793,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1209,58 +1311,6 @@
    "id": "b0ccc2a2d01f03ff"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Gazprom says gas exports to China to rise to 39.5 bcm in 2026",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_R4N47L01U:0-gazprom-says-gas-exports-to-china-to-rise-to-39-5-bcm-in-2026/",
-   "published_utc": "2026-12-24T13:37:07+00:00",
-   "title_original": "Gazprom says gas exports to China to rise to 39.5 bcm in 2026",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cdfd106580397cee"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)",
-   "url": "https://www.tradingview.com/news/benzinga:169c15ef5094b:0-stock-market-today-dow-s-p-500-nasdaq-futures-rise-on-trade-truce-extension-with-china-blin-spcx-ctrx-in-focus-updated/",
-   "published_utc": "2026-12-24T13:35:00+00:00",
-   "title_original": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "987b0afe61d6076a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Slides Amid BoJ Rate-hike Uncertainty",
-   "url": "https://www.tradingview.com/news/dpa_afx:de3f3010059c5:0-yen-slides-amid-boj-rate-hike-uncertainty/",
-   "published_utc": "2026-12-24T13:32:39+00:00",
-   "title_original": "Yen Slides Amid BoJ Rate-hike Uncertainty",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b5cbb8a04cfbe5e8"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "中国新闻网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
@@ -1349,40 +1399,6 @@
    "id": "982166d8ba9131a8"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0PX:0-zhuhai-huafa-properties-converts-11-billion-yuan-loans-into-perpetual-debt/",
-   "published_utc": "2026-12-24T12:59:57+00:00",
-   "title_original": "Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "58646740e023a4cf"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "Yen Slides Against Majors",
-   "url": "https://www.tradingview.com/news/dpa_afx:70764c857c4d0:0-yen-slides-against-majors/",
-   "published_utc": "2026-12-24T12:51:23+00:00",
-   "title_original": "Yen Slides Against Majors",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "99cc4e9b4f97ea5c"
-  },
-  {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
    "title_en": "Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”",
@@ -1420,7 +1436,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1432,7 +1448,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "focus_taiwan",
@@ -1467,6 +1483,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fc05ec75c583f4ea"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1626,8 +1660,25 @@
    "id": "40280b89899ca1f5"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "S.Korea’s weapons makers to benefit from eased US defense tech export rules",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiQ0FfOHV0MDd1QS1RZzkzT3VwMEwya2VvbDBZdnZjNk5RaXJBS0R4V1FUbXVhbVFfeFZoU1d6dVlsUW8zb3JoZnI1WklKdm5sQU5Zb3NzbmotZnN1bmkwMFRGT1dQSFpld2JoeTRndjQ5Mnh0Njc4?oc=5",
+   "published_utc": "2026-12-24T10:38:00+00:00",
+   "title_original": "S.Korea’s weapons makers to benefit from eased US defense tech export rules",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7087cbfabd003711"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1642,7 +1693,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3212,24 +3263,6 @@
    "id": "2427eac2e3df975d"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
@@ -3676,8 +3709,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3690,7 +3723,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -4802,8 +4835,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4817,7 +4850,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -5345,6 +5378,24 @@
    "live_wire": false,
    "manual": false,
    "id": "150b7a9404105c1f"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Japan unveils record 151.7 trillion yen budget for fiscal 2027 By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2tHTTQtWmM5RHgwNjR6Qm56Mm4xU0ItU3lXVTNMNzNIUmwyNTktX2RKc1h5N1VQREw5aDZOOHhxWWxGVTIyaldPWjU3ajdMb18zeFlnYzViNElSTWI5a0I0NjBEVTJMengzb0pBTUpFdnNfcE1HcDh0MDZud2ZVTU5GcXYzaV83NTh4OUZUcS15WU1qeXd1cVd0akVGRFpXVi0tcW9wWnNXZXNkbWhKS293?oc=5",
+   "published_utc": "2026-12-23T05:24:18+00:00",
+   "title_original": "Japan unveils record 151.7 trillion yen budget for fiscal 2027 By Investing.com",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "81829b97d8ec69ad"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52049,58 +52100,6 @@
    "live_wire": true,
    "manual": false,
    "id": "a6d3c919d2a3e6ae"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside",
-   "url": "https://www.tradingview.com/news/tradingview:82c43e26d6cbc:0-nippon-steel-corp-stock-12-month-price-target-raised-to-jpy-764-55-implies-10-upside/",
-   "published_utc": "2026-12-03T07:20:00+00:00",
-   "title_original": "NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 764.55, Implies 10% Upside",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "34a6c2878064cf41"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3dneS1GTHVZVkxOU1BlTHRUN2lBUDhzaWdDQldwMFNvQVZ2SURRMzk1SV9OWmxZWkI3Wk1qOXNMR1BqbkE4LVFTeU5LMU5ua21renJubXFSb1VoRV9ydF9uSVZOdnRQLUZYbHE1U1ZNSFphTS1tTWppUlAtLTVOYnhlUmlQWEoteFdQT1dJVnV6Z29YczJKdVV4MG1uemNEQXhzY3drMm93c0tBLUQ1blBQdHFHdw?oc=5",
-   "published_utc": "2026-12-03T07:13:10+00:00",
-   "title_original": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c25bb697cd88e715"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan’s Rapidus delays production start for some cutting-edge chips",
-   "url": "https://www.investing.com/news/stock-market-news/japans-rapidus-delays-production-start-for-some-cuttingedge-chips-5063404",
-   "published_utc": "2026-12-03T07:06:19+00:00",
-   "title_original": "Japan’s Rapidus delays production start for some cutting-edge chips",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "18caf15433db6d31"
   },
   {
    "source_id": "manual_ia",
