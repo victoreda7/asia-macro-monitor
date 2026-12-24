@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T09:22:51.781042+00:00",
- "collected_at_utc": "2026-12-24T09:22:51.781042+00:00",
+ "generated_at_utc": "2026-12-24T09:33:09.299991+00:00",
+ "collected_at_utc": "2026-12-24T09:33:09.299991+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1058,
-  "china": 939,
+  "japan": 1056,
+  "china": 942,
   "taiwan": 319,
-  "korea": 684
+  "korea": 683
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:34:28+00:00"
+   "newest": "2026-12-24T09:22:43+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T09:12:23+00:00"
+   "newest": "2026-12-24T09:24:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T09:02:51+00:00"
+   "newest": "2026-12-24T09:24:56+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
-   "newest": "2026-12-24T03:51:58+00:00"
+   "newest": "2026-12-24T09:29:58+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:46:59+00:00"
+   "newest": "2026-12-24T07:25:31+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T09:10:59+00:00"
+   "newest": "2026-12-24T09:32:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T05:21:26+00:00"
+   "newest": "2026-12-24T02:18:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,63 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 452
+  "ked_global": 453
  },
  "items": [
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRUV5a3hTZjVaeDEwbTUwTWZQckJmTTdtRGtsVERCbjBmWmp2a0RpcXE0N1BCMXR3SFY2VjRoQ2FjSFlBTHhwZl81QjhYaUNIaUk4TDBnX0I?oc=5",
+   "published_utc": "2026-12-24T09:29:58+00:00",
+   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7e8624ab51feea82"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-24T09:28:41+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Trump Hints He’ll Veto China Chip Export Bill",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdJT3lSY3VUT1lNN3ptMUc1ZzJFRkdrdnQ1TXF5NWtwTTBHdjM2Yndqd1YwcG1vWU1TMmZIVC1jQWZ4YVN3ZjFDZVBNQWQwV1Bhd05PakdWYmJ5WG9EVXQxU3dNZHh1R0dWcFZDV0R3RktrczNMcnVtak45bWFZWU9teWNjeFBoeWt1VGhmVW0wU1VZY01FWWIwQzNhUXRYZ3RWRXp2cVdZajFwd1VNa0hyZW1Idw?oc=5",
+   "published_utc": "2026-12-24T09:22:43+00:00",
+   "title_original": "Trump Hints He’ll Veto China Chip Export Bill",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "048fbdf50f9df258"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -362,6 +416,23 @@
    "live_wire": true,
    "manual": false,
    "id": "6d4d3839577432d1"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Cointelegraph",
+   "title_en": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "url": "https://www.tradingview.com/news/cointelegraph:4a3fcec9b094b:0-bitcoin-asian-stocks-find-christmas-cheer-in-us-china-trade-truce/",
+   "published_utc": "2026-12-24T09:08:08+00:00",
+   "title_original": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8478fbbbca9f198e"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -620,24 +691,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c0735fb7d513b07e"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Trump Hints He’ll Veto China Chip Export Bill",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdJT3lSY3VUT1lNN3ptMUc1ZzJFRkdrdnQ1TXF5NWtwTTBHdjM2Yndqd1YwcG1vWU1TMmZIVC1jQWZ4YVN3ZjFDZVBNQWQwV1Bhd05PakdWYmJ5WG9EVXQxU3dNZHh1R0dWcFZDV0R3RktrczNMcnVtak45bWFZWU9teWNjeFBoeWt1VGhmVW0wU1VZY01FWWIwQzNhUXRYZ3RWRXp2cVdZajFwd1VNa0hyZW1Idw?oc=5",
-   "published_utc": "2026-12-24T07:52:43+00:00",
-   "title_original": "Trump Hints He’ll Veto China Chip Export Bill",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "048fbdf50f9df258"
   },
   {
    "source_id": "tradingview_live",
@@ -1770,23 +1823,6 @@
    "live_wire": true,
    "manual": false,
    "id": "9ff71eccbffcfea5"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan futures rise as US-China trade truce extension lifts Shanghai market",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z01X:0-japan-futures-rise-as-us-china-trade-truce-extension-lifts-shanghai-market/",
-   "published_utc": "2026-12-24T03:01:08+00:00",
-   "title_original": "Japan futures rise as US-China trade truce extension lifts Shanghai market",
-   "region": "japan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5166885369d7607a"
   },
   {
    "source_id": "focus_taiwan",
@@ -52040,40 +52076,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cbebc3d12db480a8"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits",
-   "url": "https://www.koreaherald.com/article/10957595",
-   "published_utc": "2026-12-03T00:32:07+00:00",
-   "title_original": "Foreign reserves rise for 2nd month in Nov. on increased foreign currency deposits",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "acdb0715537e01d5"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg",
-   "title_en": "Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWJFLVZQd3NrT3dCcTdRWUR1THdzQ2xrZ1E1MGZWZzZNNDNxcHUwZnlCUUo3LTU0TmJ2bkRkTFpWY3paX1U3TThZX2dXQmJJd3BnbjZCeDRfaHc1aFRRR2RjUU44VnphNDhjb05fd29VN0g1a2djb2pja3g5dlZMaW9RMEtxY3hXM2JvRC1JSHV3ZVAtNWhfV2RFQ0dnWWVnanE3TDc3M1FlaXZac2JZ?oc=5",
-   "published_utc": "2026-12-03T00:32:00+00:00",
-   "title_original": "Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap",
-   "region": "japan",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8457708cc883e01b"
   },
   {
    "source_id": "manual_ia",

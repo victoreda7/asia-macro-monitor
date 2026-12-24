@@ -7,17 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T09:22:51.781042+00:00
+Última coleta: 2026-12-24T09:33:09.299991+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          939
+  🇯🇵 Japão          1056
+  🇨🇳 China          942
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  684
+  🇰🇷 Coreia do Sul  683
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
+  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
+  - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [china] Rare earth stocks drop as U.S.-China trade truce extension eases supply fears
+  - [china] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
   - [china] Total assets of China's central SOEs surpass 100 trln yuan for 1st time
   - [japan] The mainstream budget for Christmas cakes is ``less than 5,000 yen.'' Some stores have raised prices for the s
   - [china] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets
@@ -33,7 +37,6 @@ Total: 3000 manchetes
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
-  - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
   - [japan] Bank of Japan Governor Ueda: AI trends are an important factor in considering interest rate hikes
   - [japan] Auction Result of 2-Year JGBs on December 24, 2026 (For JGB Market Special Participants)
-  - [japan] At 3:00 p.m., the dollar was flat at around 161 yen, limited impact from Bank of Japan governor's remarks (Reu
-  - [japan] Budget for FY 2017 and second supplementary budget for FY 2016 to be decided tomorrow; Prime Minister Takaichi
-  - [japan] Budget for FY2017 and second supplementary budget for FY2016 to be decided tomorrow Prime Minister Takaichi: `
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T09:22:52+00:00",
+      "published_utc": "2026-12-24T09:33:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
