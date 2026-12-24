@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T17:12:53.345284+00:00
+Última coleta: 2026-12-24T17:22:52.349229+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
@@ -17,11 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] U.S. and China extend trade truce London and Paris stock markets close higher | Securities
   - [korea] SK Hynix Takes Its AI Ambitions in an Unexpected Direction
   - [japan] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
   - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
@@ -56,7 +56,7 @@ Total: 3000 manchetes
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
   - [china] US stock futures rise as US-China trade truce lifts sentiment
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
-  - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
+  - [china] The central bank will carry out 200 billion yuan MLF operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T17:12:53+00:00",
+      "published_utc": "2026-12-24T17:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
