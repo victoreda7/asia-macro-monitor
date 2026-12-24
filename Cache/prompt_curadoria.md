@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T13:23:09.959798+00:00
+Última coleta: 2026-12-24T13:32:52.376864+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
-  🇨🇳 China          947
-  🇹🇼 Taiwan         320
+  🇯🇵 Japão          1058
+  🇨🇳 China          948
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
+  - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
+  - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
   - [japan] Yen Slides Against Majors
   - [japan] Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk
@@ -28,6 +31,7 @@ Total: 3000 manchetes
   - [china] The central bank will launch 200 billion yuan MLF operation tomorrow
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
+  - [china] US stock futures rise as US-China trade truce lifts sentiment
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
@@ -35,6 +39,7 @@ Total: 3000 manchetes
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
   - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
   - [japan] Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate 
+  - [china] US-China trade truce gives stocks Christmas lift
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [china] China is rumored to expand rare earth export controls. Ministry of Economic Affairs: Unwilling to see impact o
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] US-China trade truce gives stocks Christmas lift By Reuters
   - [china] US rare earth miners fall after US-China truce deal extension
   - [china] Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project
-  - [china] Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25
-  - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
-  - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
-  - [china] Stock futures edge higher as U.S. and China extend trade truce
-  - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T13:23:10+00:00",
+      "published_utc": "2026-12-24T13:32:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
