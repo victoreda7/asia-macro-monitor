@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T18:12:52.082953+00:00",
- "collected_at_utc": "2026-12-24T18:12:52.082953+00:00",
+ "generated_at_utc": "2026-12-24T18:22:49.745330+00:00",
+ "collected_at_utc": "2026-12-24T18:22:49.745330+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1053,
-  "china": 953,
+  "japan": 1052,
+  "china": 954,
   "taiwan": 318,
   "korea": 676
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-24T18:05:13+00:00"
+   "newest": "2026-12-24T18:12:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T18:10:06+00:00"
+   "newest": "2026-12-24T18:19:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 506
+  "ked_global": 507
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+   "published_utc": "2026-12-24T18:10:46+00:00",
+   "title_original": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3100bd37c72246f6"
+  },
   {
    "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
@@ -52079,23 +52096,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c2a6b8e462d27789"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Japan services PMI slips to six-month low in November",
-   "url": "https://www.investing.com/news/economic-indicators/japan-services-pmi-slips-to-sixmonth-low-in-november-93CH-5063321",
-   "published_utc": "2026-12-03T05:47:46+00:00",
-   "title_original": "Japan services PMI slips to six-month low in November",
-   "region": "japan",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7e121c452f5cd8e3"
   },
   {
    "source_id": "manual_ia",
