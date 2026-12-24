@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T05:13:09.163797+00:00",
- "collected_at_utc": "2026-12-24T05:13:09.163797+00:00",
+ "generated_at_utc": "2026-12-24T05:23:09.367836+00:00",
+ "collected_at_utc": "2026-12-24T05:23:09.367836+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 316,
   "korea": 689
  },
- "elapsed_s": 32.5,
+ "elapsed_s": 32.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:36:00+00:00"
+   "newest": "2026-12-24T04:50:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -51,13 +51,13 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:55:22+00:00"
+   "newest": "2026-12-24T00:47:14+00:00"
   },
   {
    "source_id": "ft",
    "name": "Financial Times",
    "ok": true,
-   "count": 203,
+   "count": 204,
    "error": "",
    "newest": "2026-12-24T05:00:27+00:00"
   },
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T05:02:02+00:00"
+   "newest": "2026-12-24T05:10:36+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T05:02:52+00:00"
+   "newest": "2026-12-24T05:18:19+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T14:09:18+09:00"
+   "newest": "2026-12-24T14:12:41+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T05:11:12+00:00"
+   "newest": "2026-12-24T05:20:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 426
+  "ked_global": 427
  },
  "items": [
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "BOK relocation battle moves to Assembly as union demands parliamentary probe",
+   "url": "https://www.koreaherald.com/article/10979791",
+   "published_utc": "2026-12-24T05:18:19+00:00",
+   "title_original": "BOK relocation battle moves to Assembly as union demands parliamentary probe",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ed9cd79b258c7c3b"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -13253,6 +13270,23 @@
    "live_wire": false,
    "manual": false,
    "id": "059c65deaec2f6ca"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com South Africa",
+   "title_en": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlVOZHZtLWRGUkRRbkhIVElsVXZpTjN2RlczYVNuVFZWUkpMWFJhS2FVTDRod0oybUVybHVrdGxnY0JnQmxRSFRjZmQ3d05DaS1wUHlpZlc5UHlHUDZsajVOb0tYVk1yaG9uZHdQdUpQM3NFNjg4cTVXbThKb2FCM2tIRzEwS3daNzJQRWJYRFFMNV9LQnFlaEF6MkExREw0YXRPOGprdFpsRUZ3T2pwaDgyNlQ0U1I2U3oyMUVVWThrQQ?oc=5",
+   "published_utc": "2026-12-18T09:52:41+00:00",
+   "title_original": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high By Investing.com",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "12dfd159a35c0cca"
   },
   {
    "source_id": "investing_live",
@@ -52032,41 +52066,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b9ccfb55efe79e6b"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
-   "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
-   "published_utc": "2026-12-02T16:13:18+00:00",
-   "title_original": "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6cd699bd5c83d94c"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "정경시사 FOCUS",
-   "title_en": "The five major commercial banks report 6-month variable mortgage loan interest rates at 4.53-6.59% per annum.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rZG9YcDhKc3pPYWd3eFBvZ3psOTlEVDRraWs2Wi14MnE4akF6VW1xZEZ3dGRlUXVlTk1tS0VJNHZQVnlWdnNyRG1NcjRCMUw0WWFDLXA2Y0RaaGMwVlNwSkljY3NGMXYw?oc=5",
-   "published_utc": "2026-12-02T16:07:36+00:00",
-   "title_original": "5대 시중은행, 6개월 변동형 주택담보대출 금리 연 4.53~6.59%로 집계",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c48d6dabc1f7ab5d"
   },
   {
    "source_id": "manual_ia",
