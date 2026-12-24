@@ -7,12 +7,12 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T04:22:52.201315+00:00
+Última coleta: 2026-12-24T04:32:49.380416+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
-  🇨🇳 China          926
-  🇹🇼 Taiwan         317
+  🇨🇳 China          925
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  693
 
 ## O que já está no feed (não repita)
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [china] Stock prices rise, positive impression of US-China trade war ``truce''
+  - [taiwan] Trump walks back remarks, says chips 'all come out of Taiwan'
   - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
   - [korea] The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monet
   - [china] US, China to extend trade truce for six months despite chip tensions
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
   - [japan] Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports
   - [china] The central bank launched a 58.5 billion yuan overnight reverse repurchase operation in the open market on Dec
-  - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T04:22:52+00:00",
+      "published_utc": "2026-12-24T04:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

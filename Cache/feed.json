@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T04:22:52.201315+00:00",
- "collected_at_utc": "2026-12-24T04:22:52.201315+00:00",
+ "generated_at_utc": "2026-12-24T04:32:49.380416+00:00",
+ "collected_at_utc": "2026-12-24T04:32:49.380416+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1064,
-  "china": 926,
-  "taiwan": 317,
+  "china": 925,
+  "taiwan": 318,
   "korea": 693
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 45,
+   "count": 46,
    "error": "",
-   "newest": "2026-12-24T10:11:29+08:00"
+   "newest": "2026-12-24T10:55:33+08:00"
   },
   {
    "source_id": "investing_live",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T03:54:38+00:00"
+   "newest": "2026-12-24T04:18:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:51:06+00:00"
+   "newest": "2026-12-24T04:17:34+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,15 +343,15 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 421
+  "ked_global": 422
  },
  "items": [
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z031:0-boj-chief-highlights-ai-as-key-factor-affecting-rate-hike-pace-timing/",
-   "published_utc": "2026-12-24T04:16:21+00:00",
+   "url": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+   "published_utc": "2026-12-24T04:18:22+00:00",
    "title_original": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
    "region": "japan",
    "topics": [
@@ -359,9 +359,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "4d1a538517c6b441"
+   "id": "68fae01f9d2548bf"
   },
   {
    "source_id": "tradingview_live",
@@ -672,6 +672,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5e98f59ce379c2af"
+  },
+  {
+   "source_id": "focus_taiwan",
+   "source_name": "Focus Taiwan (CNA)",
+   "title_en": "Trump walks back remarks, says chips 'all come out of Taiwan'",
+   "url": "https://focustaiwan.tw/politics/202612240005",
+   "published_utc": "2026-12-24T02:55:33+00:00",
+   "title_original": "Trump walks back remarks, says chips 'all come out of Taiwan'",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f968c78021888422"
   },
   {
    "source_id": "gn_kr_mk",
@@ -4362,7 +4379,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -4374,7 +4391,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52043,23 +52060,6 @@
    "live_wire": true,
    "manual": false,
    "id": "854562d3ad82c02a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen Challenging In 2027",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47D1I3:0-fitch-says-china-real-estate-issuers-sector-outlook-deteriorating-office-retail-rental-market-conditions-seen-challenging-in-2027/",
-   "published_utc": "2026-12-02T13:53:59+00:00",
-   "title_original": "Fitch Says China Real Estate Issuers Sector Outlook Deteriorating Office, Retail Rental Market Conditions Seen Challenging In 2027",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "f6aabe8047e9c8ed"
   },
   {
    "source_id": "manual_ia",
