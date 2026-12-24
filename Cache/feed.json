@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T17:52:52.006432+00:00",
- "collected_at_utc": "2026-12-24T17:52:52.006432+00:00",
+ "generated_at_utc": "2026-12-24T18:02:50.387060+00:00",
+ "collected_at_utc": "2026-12-24T18:02:50.387060+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 675
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 163,
    "error": "",
-   "newest": "2026-12-24T17:44:24+00:00"
+   "newest": "2026-12-24T17:47:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T17:39:00+00:00"
+   "newest": "2026-12-24T18:01:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 504
+  "ked_global": 505
  },
  "items": [
   {
@@ -1510,6 +1510,42 @@
    "id": "ae30a1f68cf023c0"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "证券之星",
+   "title_en": "Central Bank: 200 billion yuan MLF operation will be carried out on December 25_Comprehensive Information",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sS2s0LU5kQlZCS0lNVFRGajV3endPZzVEdi1jSk9mVDlMcWtJZUNJbGVDSUJINU42alJ3VmszU042bkR1aU5zalY0ZjBBbVhrWG1CRmw2Y3ZhdDZESU5KVi1vNVc?oc=5",
+   "published_utc": "2026-12-24T09:37:27+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作_综合资讯",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "03fed5a2fe0d66f0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByRjdNMDRseDJDdUZEd1k1QjRiMTdjRTlQSkVBZGF5emZ4TnhpbVhTbmp0dHdjY2JTY2wwcUJQWURDZGo2S2EyQkFoUlE1S2xORV9JTThSTWJucGF0SFZ6QXh6dw?oc=5",
+   "published_utc": "2026-12-24T09:32:17+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8dc2abda1360e478"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the new year (TV Asahi (ANN))",
@@ -1525,24 +1561,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe830f0035f73cad"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
-   "published_utc": "2026-12-24T09:31:47+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f547044cbbb3568c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52078,23 +52096,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7e121c452f5cd8e3"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Analysis: How Washington's chip crackdown is fueling the Chinese semiconductor ecosystem it seeks to contain",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wT3NjTndMdW1yaVp3bmFqTUtaUGJzSy1CRHl1dXBQUVJFMVk1VGRRRkM2ZnZmejVZVmtHR3JTdlpQUm9naXFUZ0EzME5TYnBxRTVVMGxCS2pxd3VacHNNb2ZwQVY0cFJ5TXhhVEdaaGRydEVtYzhz?oc=5",
-   "published_utc": "2026-12-03T05:31:43+00:00",
-   "title_original": "Analysis: How Washington's chip crackdown is fueling the Chinese semiconductor ecosystem it seeks to contain",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5b867c90475cf7a0"
   },
   {
    "source_id": "manual_ia",
