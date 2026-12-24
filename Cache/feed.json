@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T08:36:18.843394+00:00",
- "collected_at_utc": "2026-12-24T08:36:18.843394+00:00",
+ "generated_at_utc": "2026-12-24T08:43:00.125403+00:00",
+ "collected_at_utc": "2026-12-24T08:43:00.125403+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
-  "china": 936,
-  "taiwan": 317,
-  "korea": 685
+  "japan": 1061,
+  "china": 937,
+  "taiwan": 318,
+  "korea": 684
  },
- "elapsed_s": 59.5,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:52:43+00:00"
+   "newest": "2026-12-24T08:34:28+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T16:47:05+09:00"
+   "newest": "2026-12-24T17:39:30+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T08:32:26+00:00"
+   "newest": "2026-12-24T08:42:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:11:00+00:00"
+   "newest": "2026-12-24T08:16:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 447
+  "ked_global": 448
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Air China Cargo To Absorb Wholly-Owned Subsidiary",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0J8:0-air-china-cargo-to-absorb-wholly-owned-subsidiary/",
+   "published_utc": "2026-12-24T08:38:59+00:00",
+   "title_original": "Air China Cargo To Absorb Wholly-Owned Subsidiary",
+   "region": "china",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9b3bc4a06b6b8dfc"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -396,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b0ccc2a2d01f03ff"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Exports of machinery and electrical products hit double highs in November before AI data center construction boom | Industrial Economics",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rT3oyVVNRNXAzTTE5WmRTeGFKZEhsdFNwRFU4Z19Sdmd2Q0M0Mms1SEpCYmJWVjNoRnF3NTQwY0FFSGFWMlNsM1JkcVh1M0pxYUp2d1VVMkdWYTBiZFE?oc=5",
+   "published_utc": "2026-12-24T08:16:00+00:00",
+   "title_original": "AI資料中心建置熱潮前11月機械及電機產品出口雙創高| 產經",
+   "region": "taiwan",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "66159b58921518eb"
   },
   {
    "source_id": "tradingview_live",
@@ -1634,23 +1668,6 @@
    "id": "5166885369d7607a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "url": "https://www.tradingview.com/news/cnbctv:926ccedfa094b:0/",
-   "published_utc": "2026-12-24T02:58:33+00:00",
-   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9f64956f28e24b0e"
-  },
-  {
    "source_id": "focus_taiwan",
    "source_name": "Focus Taiwan (CNA)",
    "title_en": "Trump walks back remarks, says chips 'all come out of Taiwan'",
@@ -2447,8 +2464,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2461,7 +2478,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -3607,8 +3624,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3622,7 +3639,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -5066,7 +5083,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -5078,7 +5095,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52057,23 +52074,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ef17abf01ded5d86"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202009034:0-nikkei-may-remain-rangebound-amid-uncertainty-over-energy-costs-market-talk/",
-   "published_utc": "2026-12-02T23:46:00+00:00",
-   "title_original": "Nikkei May Remain Rangebound Amid Uncertainty Over Energy Costs — Market Talk",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1fa62d3222102ca3"
   },
   {
    "source_id": "manual_ia",

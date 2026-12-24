@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T08:36:18.843394+00:00
+Última coleta: 2026-12-24T08:43:00.125403+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          936
-  🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  685
+  🇯🇵 Japão          1061
+  🇨🇳 China          937
+  🇹🇼 Taiwan         318
+  🇰🇷 Coreia do Sul  684
 
 ## O que já está no feed (não repita)
 
+  - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
   - [japan] Japan futures close at over 15-year high on US-China trade truce extension
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
+  - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
   - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
   - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have
   - [china] US and China agree 6-month extension to trade truce
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
-  - [china] Rare Earth Stocks Trend Overnight as US-China Trade Truce Cools Rally: USAR, UUUU, CRML in Focus
-  - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T08:36:19+00:00",
+      "published_utc": "2026-12-24T08:43:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
