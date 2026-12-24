@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T09:52:48.986176+00:00
+Última coleta: 2026-12-24T10:02:52.611277+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1056
-  🇨🇳 China          944
+  🇯🇵 Japão          1055
+  🇨🇳 China          945
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  681
 
 ## O que já está no feed (não repita)
 
+  - [china] US rare earth miners fall after US-China truce deal extension
+  - [china] Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
@@ -43,7 +46,6 @@ Total: 3000 manchetes
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
   - [korea] Samsung plans 1.4nm pilot line in 2027 to challenge TSMC
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Why has Prime Minister Takaichi avoided an "official press conference" more than a year after his "work, work.
   - [china] China, U.S. Agree to Extend Trade Truce for Six Months
   - [japan] Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates
-  - [japan] AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Ban
-  - [china] US, China trade truce lends Christmas lift to stocks
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T09:52:49+00:00",
+      "published_utc": "2026-12-24T10:02:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T09:52:48.986176+00:00",
- "collected_at_utc": "2026-12-24T09:52:48.986176+00:00",
+ "generated_at_utc": "2026-12-24T10:02:52.611277+00:00",
+ "collected_at_utc": "2026-12-24T10:02:52.611277+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1056,
-  "china": 944,
+  "japan": 1055,
+  "china": 945,
   "taiwan": 319,
   "korea": 681
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 34.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T18:32:00+09:00"
+   "newest": "2026-12-24T19:00:42+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:29:58+00:00"
+   "newest": "2026-12-24T09:52:20+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:56:16+00:00"
+   "newest": "2026-12-24T09:43:03+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T09:40:49+00:00"
+   "newest": "2026-12-24T10:01:28+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,15 +343,50 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 455
+  "ked_global": 456
  },
  "items": [
   {
    "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US rare earth miners fall after US-China truce deal extension",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z0F6:0-us-rare-earth-miners-fall-after-us-china-truce-deal-extension/",
+   "published_utc": "2026-12-24T09:52:25+00:00",
+   "title_original": "US rare earth miners fall after US-China truce deal extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2f07cb000a87025b"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "ThePaper.cn",
+   "title_en": "Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83aXhrSHJ5OXk2S1BuYkhBOEo2cTQ3WHpkaS1YcjlJRGN0MEV2UVd1MW1Hem5iTzBwSUJkNWlsdFlIVDNKMWdpVDMyU2pWeGI1ckZZai1fdFpHZFMzYXVVWg?oc=5",
+   "published_utc": "2026-12-24T09:52:20+00:00",
+   "title_original": "央行：12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c5f128d8af21c337"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001172:0-stock-futures-edge-higher-after-u-s-china-extend-trade-truce/",
-   "published_utc": "2026-12-24T09:33:00+00:00",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001217:0-stock-futures-edge-higher-after-u-s-china-extend-trade-truce/",
+   "published_utc": "2026-12-24T09:48:00+00:00",
    "title_original": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
    "region": "china",
    "topics": [
@@ -361,7 +396,25 @@
    "translated": false,
    "live_wire": true,
    "manual": false,
-   "id": "1b43c988d5ebf4ea"
+   "id": "3655f58e8c3fbd78"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "published_utc": "2026-12-24T09:38:11+00:00",
+   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd8030de996c9fbf"
   },
   {
    "source_id": "tradingview_live",
@@ -797,24 +850,6 @@
    "id": "5567c7bffd5e149c"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "published_utc": "2026-12-24T07:46:59+00:00",
-   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd8030de996c9fbf"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
@@ -1179,6 +1214,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f496d2ec4fd9454a"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Next year's budget and 2nd supplementary budget for FY2016 to be decided tomorrow; Prime Minister Takaichi: ``Sufficient budget size'' (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93WTNXbFZVbTdleVF5NEZsck94NWtlRGc1eDVnaVNBek9qODBJcWZnanp0TS1rUmZ1ZWJXbWZmWjQ1REJSV1FRdW5NRnJKTzU5aWdmM0FfRE9aZjNDVE9uNEJQNGN2VUh1LXRweHctbEZJdkxTYjNZYUhWYURQNkk?oc=5",
+   "published_utc": "2026-12-24T06:10:46+00:00",
+   "title_original": "来年度予算と26年度2次補正予算、あす決定へ 高市首相「十分な予算規模」（ロイター）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5cae604a82ff0bb8"
   },
   {
    "source_id": "tradingview_live",
@@ -1790,24 +1843,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5e3d671e0af9282b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yuan set for biggest jump in a month on US-China trade truce extension",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z02L:0-yuan-set-for-biggest-jump-in-a-month-on-us-china-trade-truce-extension/",
-   "published_utc": "2026-12-24T03:36:53+00:00",
-   "title_original": "Yuan set for biggest jump in a month on US-China trade truce extension",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8cce2b3887255f08"
   },
   {
    "source_id": "investing_econ",
@@ -10415,23 +10450,6 @@
    "id": "46ed2c40b149dc58"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
-   "published_utc": "2026-12-21T02:09:00+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c500cfe10b7ebb5a"
-  },
-  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -12084,6 +12102,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
+   "published_utc": "2026-12-19T07:37:21+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -24582,6 +24617,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "953e92676e46077c"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -25700,23 +25752,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52042,41 +52077,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8eae0baaab6b3d9c"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaVBaakQyR09YaVRZSjFGTG92bklRa0htOWFiZWtfMDIzTFQ2VEZZSUs4dGl0Qmg5czB6dnNDcU54SmFrNUx4WV8yZVZYSWpYdjd6MU1DZVRBbFZLV2lxN1ZQQVk2RzlxQjVDY2VmUERjQ0Izc2lwZDFTVHBGUHZESDIzRnNQU2d5N1MtRXg2TFJGRThnTnlhU1psVkNzcE5sTkIzUnRXR1NvcXBIRksxWGFLeEtvRXl5cENFM2JMbVYxU2JVaUVZWTJPTVJzOHhX?oc=5",
-   "published_utc": "2026-12-03T00:57:37+00:00",
-   "title_original": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps By Reuters",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "86d0d26793a6e4c5"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnJjVUZXNDZKYnVDS3AwLUxpUHJZb25LWnVaemItNGRGckJRUjBFQmtUR3ZsS0I1Nk9qYU5fb1NTZGhiZEN3MWNaY2RiRTBLb1E5X0tZREZCS19JU2lSdTFEQUhDdGFIWTBuT0l2eGpla1F4R3lQeDltV3E0SDdwUzFsZElQTmFJcTdnd0JwaWpWbUhvbzZxS002RDE5ZG9BUXdGVTBNZU5FMkY4SjVWVXJaZw?oc=5",
-   "published_utc": "2026-12-03T00:45:30+00:00",
-   "title_original": "Dollar rallies on Fed rate hike bets; holds above 160 yen By Reuters",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "48ed09540f3f09bc"
   },
   {
    "source_id": "manual_ia",
