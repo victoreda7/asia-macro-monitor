@@ -7,20 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T02:22:53.770129+00:00
+Última coleta: 2026-12-24T02:33:04.046651+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1067
-  🇨🇳 China          923
+  🇨🇳 China          924
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  692
+  🇰🇷 Coreia do Sul  691
 
 ## O que já está no feed (não repita)
 
+  - [china] MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – R
+  - [china] US, China trade truce lends Christmas lift to stocks
   - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
   - [japan] Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina
   - [korea] SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline
-  - [china] US, China trade truce lends Christmas lift to stocks
   - [china] US, China extend trade truce by six months to July 2027 amidst chip export row
   - [china] The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market
   - [china] CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
   - [japan] Japan Producer Price Data Due On Thursday
-  - [china] Fortescue ends China talks, flags stockpile build as H1 sales trail shipments
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T02:22:54+00:00",
+      "published_utc": "2026-12-24T02:33:04+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
