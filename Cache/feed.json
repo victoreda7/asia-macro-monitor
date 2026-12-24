@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T18:32:49.576694+00:00",
- "collected_at_utc": "2026-12-24T18:32:49.576694+00:00",
+ "generated_at_utc": "2026-12-24T18:42:50.937466+00:00",
+ "collected_at_utc": "2026-12-24T18:42:50.937466+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1052,
-  "china": 954,
+  "china": 955,
   "taiwan": 319,
-  "korea": 675
+  "korea": 674
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T16:57:11+00:00"
+   "newest": "2026-12-24T18:14:24+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-24T18:24:38+00:00"
   },
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T18:05:15+00:00"
+   "newest": "2026-12-24T18:40:14+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:57:32+00:00"
+   "newest": "2026-12-24T02:13:57+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T18:30:00+00:00"
+   "newest": "2026-12-24T18:40:07+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 508
+  "ked_global": 509
  },
  "items": [
   {
@@ -380,6 +380,24 @@
    "live_wire": true,
    "manual": false,
    "id": "717b199eb304a66f"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
+   "published_utc": "2026-12-24T18:14:24+00:00",
+   "title_original": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8911aedd68a0a6cf"
   },
   {
    "source_id": "investing_live",
@@ -1007,7 +1025,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1019,7 +1037,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "tradingview_live",
@@ -1317,6 +1335,24 @@
    "id": "de4ad2bf4b5e67fb"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "US-China Trade Truce Extended to Buy Time to Debate Chips Access",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mNXMxQ2xNR1VPcW14Zms4RFkzOUtNUVh3enZTOVJoajVCRkdndlVvWDNOalN3NFZzNVBubFZqN19FcFpUTWNrS2YySmZ0cEVvY1FzbFFiUklLSnQweXNMMlpjcTZFejVxSHJ0VlVLT2ZxUFpzLVl6OEFZSnVsVFk?oc=5",
+   "published_utc": "2026-12-24T10:45:01+00:00",
+   "title_original": "US-China Trade Truce Extended to Buy Time to Debate Chips Access",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "40280b89899ca1f5"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Benzinga",
    "title_en": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus",
@@ -1368,26 +1404,8 @@
    "id": "961fc600fd2e6e67"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
-   "published_utc": "2026-12-24T10:31:09+00:00",
-   "title_original": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-   "region": "china",
-   "topics": [
-    "fx",
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8911aedd68a0a6cf"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1402,7 +1420,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3399,8 +3417,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3413,7 +3431,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -4559,8 +4577,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4574,7 +4592,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -25344,23 +25362,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "953e92676e46077c"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -26479,6 +26480,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52080,23 +52098,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3718b35a6a3904a7"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44UUN1VU5TendJTVBITExvWkNjb0d3WVFtZjcwSXh5Uk9zUDBtWUY2MEtqa3I0Qm5rbWlTV3l5TVVueUhwMGM0d0JwWUV1aFprUk44?oc=5",
-   "published_utc": "2026-12-03T05:59:20+00:00",
-   "title_original": "Mega-Project and Startup Budgets to Rise Sharply ... MSS Budget Set at 18.3 Trillion Won",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "08c6cc67e32cf34a"
   },
   {
    "source_id": "manual_ia",
