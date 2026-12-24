@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T05:23:09.367836+00:00
+Última coleta: 2026-12-24T05:33:14.884962+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US and China agree 6-month extension to trade truce
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
   - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
   - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
   - [korea] The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monet
   - [china] US, China to extend trade truce for six months despite chip tensions
-  - [japan] [Topical topics on Yahoo! Comments] "Gap between minimum wage and price increases" and "Sense of crisis over J
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T05:23:09+00:00",
+      "published_utc": "2026-12-24T05:33:15+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
