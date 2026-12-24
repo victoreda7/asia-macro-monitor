@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T03:13:10.106121+00:00",
- "collected_at_utc": "2026-12-24T03:13:10.106121+00:00",
+ "generated_at_utc": "2026-12-24T03:23:17.113100+00:00",
+ "collected_at_utc": "2026-12-24T03:23:17.113100+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
-  "china": 924,
+  "japan": 1065,
+  "china": 925,
   "taiwan": 318,
-  "korea": 691
+  "korea": 692
  },
- "elapsed_s": 54.1,
+ "elapsed_s": 41.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:40:11+00:00"
+   "newest": "2026-12-23T04:55:22+00:00"
   },
   {
    "source_id": "ft",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T11:58:10+09:00"
+   "newest": "2026-12-24T12:18:49+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T03:08:29+00:00"
+   "newest": "2026-12-24T03:17:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 414
+  "ked_global": 415
  },
  "items": [
   {
@@ -1326,6 +1326,23 @@
    "live_wire": false,
    "manual": false,
    "id": "edbcd87b9f6beb28"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUG5ScUJJVlFMR2p1d2JDb001WUQ3NWtscGh4RWsxY3phVl9oNjc4UVNJV2E4SG8zYWVZR3BZMk9xMDNabU9PRmE3YjRLZURKNmNJNUdudzJxb0tVRksyemhZcFRmRk5wS3NoVFRZLXlhdlNDSjd0aXRwZ2ExVDZsQ1ZpRTNzaFE0b2FJcmE1ZmtZMnlRUk5rOVBkQndmVkp6Vjg5ODI2XzJNdXNadnNkdHc5WU1CNzlXNG5iM2xJamRtOEV6bmhV0gHHAUFVX3lxTFBLZWJqX3U0WGNwTmhIZHJXZFdjbXQ4UjBraE1tZUNjdDlwdXBJTllQNk9JT0tjRG9tWWd0c1FyOHR3U3BudUtQXzUxRFpYanBSWmNFYUp3NjlSeHY0Vkx5Mml6NXA2a2FvVHJEN0xNOUx0LW9vQmhBUktoX3pVRXFwWTdCZ0ZFMVU5bFY4dVpoQnVZWC0wQ0ZocnNrNk43bFdEY3Q2bjZQT2hXV2c1M1dkWkdKdHBPME1BVlJic096SEpnZEMtN2s?oc=5",
+   "published_utc": "2026-12-23T21:47:01+00:00",
+   "title_original": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "06196b5bef253c62"
   },
   {
    "source_id": "toyo_keizai",
@@ -3292,6 +3309,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5274e855be09b521"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZy0xRXUtbzVDay1fQ1hzMFdnVXFIdVpBWm16OEplbVlJS3pyUFVjdnYtU1Mxa010aE0wQjNpUnZPV3JEdFlnMmhSTzN6YXdJeng1X2N5UHZVb2VhcXRqanBxM1Jtc0s3UXdwY0hLMHp2ckQzeGlOMXQ2Z09oazJsNG1nenUtUzM5TXhpZWdLX1RBbU5IYk5WMw?oc=5",
+   "published_utc": "2026-12-23T04:55:22+00:00",
+   "title_original": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5d24469e54d0d860"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52021,40 +52055,6 @@
    "live_wire": true,
    "manual": false,
    "id": "be68fac169f85bd9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "On Yen-tervention Watch Again — WSJ",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202002055:0-on-yen-tervention-watch-again-wsj/",
-   "published_utc": "2026-12-02T10:54:00+00:00",
-   "title_original": "On Yen-tervention Watch Again — WSJ",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2beb72c8a4a2cfc8"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Dollar clings near 21-month peak as yen breaches Tokyo’s red line",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2pUOHVyMm9jNDJrNWMyaW5qWnNFSllkTkd4eGVFNWd3eWdhdEcxaDdYYk9RRnkwNFlJcXZLNDU5aVlIWXBKbGNfaVNhOWRBUmFrelFhYzBRazFLLXhKWWxzcHdaRGlYRVB0WUhKaVljcmpoOG5UbWMwSDFBbk96LXB6a0hLV1dBRlcyNlVsUHBKdktELU1XSkMzdU1wTHhFd1Zac1ZfWll3eTJpdTVBelVlRktjUUpZUUFHQ2JjVWd3UQ?oc=5",
-   "published_utc": "2026-12-02T10:47:58+00:00",
-   "title_original": "Dollar clings near 21-month peak as yen breaches Tokyo’s red line",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "bd602902c68f0728"
   },
   {
    "source_id": "manual_ia",
