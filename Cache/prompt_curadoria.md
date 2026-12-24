@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T10:42:51.694737+00:00
+Última coleta: 2026-12-24T10:52:53.635965+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1055
@@ -17,7 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
+  - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
   - [china] Copper climbs on Chilean mine halt, US-China trade truce
   - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
   - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
@@ -34,7 +36,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [china] Trump Hints He’ll Veto China Chip Export Bill
-  - [china] Rare earth stocks drop as U.S.-China trade truce extension eases supply fears
+  - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
   - [china] China urges US not to implement chip bill, confirms trade truce extension
   - [china] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
@@ -50,13 +52,11 @@ Total: 3000 manchetes
   - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
   - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
   - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
-  - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
   - [korea] Samsung plans 1.4nm pilot line in 2027 to challenge TSMC
-  - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T10:42:52+00:00",
+      "published_utc": "2026-12-24T10:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T10:42:51.694737+00:00",
- "collected_at_utc": "2026-12-24T10:42:51.694737+00:00",
+ "generated_at_utc": "2026-12-24T10:52:53.635965+00:00",
+ "collected_at_utc": "2026-12-24T10:52:53.635965+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 680
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 34.7,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 54,
+   "count": 56,
    "error": "",
-   "newest": "2026-12-24T17:16:57+08:00"
+   "newest": "2026-12-24T18:04:02+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T10:21:07+00:00"
+   "newest": "2026-12-24T10:47:48+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T10:06:58+00:00"
+   "newest": "2026-12-24T10:37:21+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T10:02:54+00:00"
+   "newest": "2026-12-24T10:26:00+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T10:41:00+00:00"
+   "newest": "2026-12-24T10:51:52+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T05:21:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:01:00+00:00"
+   "newest": "2026-12-24T10:30:46+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 460
+  "ked_global": 461
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears",
+   "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
+   "published_utc": "2026-12-24T10:47:03+00:00",
+   "title_original": "Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "de4ad2bf4b5e67fb"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -366,6 +383,23 @@
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
+   "title_en": "China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0MP:0-china-first-heavy-industries-plans-2-5-billion-yuan-unit-capital-boost-from-5-investors/",
+   "published_utc": "2026-12-24T10:35:33+00:00",
+   "title_original": "China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3216073a48844d85"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
    "title_en": "Copper climbs on Chilean mine halt, US-China trade truce",
    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z08K:0-copper-climbs-on-chilean-mine-halt-us-china-trade-truce/",
    "published_utc": "2026-12-24T10:33:19+00:00",
@@ -381,8 +415,8 @@
    "id": "961fc600fd2e6e67"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -397,7 +431,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -644,21 +678,21 @@
    "id": "048fbdf50f9df258"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
-   "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
-   "published_utc": "2026-12-24T09:09:34+00:00",
-   "title_original": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
-   "region": "china",
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnBqNXhWcG42aHBnYkRLSmdPMm9ockRTMW9LYWhGM2dSMlNKOHNyX1hPZ3FWaDE4QkNtOEF4WlRkVFZWN29kNF9lemo4X0F0YzVGMGFDMUFkcmhNY01EQ184MnVTOFREYjNxR3pzSnVib21jQnRHb1hJZHFncXkteFRLMzRDUW9ORU5iZXRn?oc=5",
+   "published_utc": "2026-12-24T09:15:39+00:00",
+   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
+   "region": "japan",
    "topics": [
-    "trade"
+    "monetary"
    ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
    "manual": false,
-   "id": "6d4d3839577432d1"
+   "id": "232c9906eb54ecbf"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -919,23 +953,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4b11a5802809273b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWTk0Mk1OZmhiWWo3bGtTdVdYUWkxbUtfTVIwMnNqTjZYNG5vRnZaVElpX3U3VWp6ZjRkcERtYnM4SGI1OEZoQ05iUThoN1MtV2VVaEtnQ25nM3gtMWZ5Ymp1NTNSb0NZc2VKU0FsRVZQWXFIeXdsMjdKMkZUYkU?oc=5",
-   "published_utc": "2026-12-24T08:00:38+00:00",
-   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "089cd0005570128a"
   },
   {
    "source_id": "mof_jp",
@@ -1843,23 +1860,6 @@
    "live_wire": true,
    "manual": false,
    "id": "fc92b8595c235a10"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z08B:0-shandong-iron-and-steel-says-to-repurchase-shares-for-up-to-150-mln-yuan/",
-   "published_utc": "2026-12-24T04:15:32+00:00",
-   "title_original": "Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2c6cdb6bd34719e5"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -2815,8 +2815,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2829,7 +2829,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -3975,8 +3975,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3990,7 +3990,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -4116,24 +4116,6 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "미디어스",
-   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbElnQ2NPU3B2blMtTm1xeDBtREFsRVVyY29Dd3Q5ejRRWlFIeEhZUGxRNnJEM1EwTmwtWmZZbkFZVW93T0pWVUhqNm5XVXdRNV9RYXNSUnNLUUMzUnB1SHF4YVo0aEVpSFgwWNIBcEFVX3lxTE9tZGlRSzItSE9yeTYxLTBlWnM2aXI2eU1jYVpnZ09RTWhldGFmNUptdXdYWVVsZkdseUtWOFRXN2VEazJUZHpWY19OQTlFUFM3d3hXSlRNYk5qVnNKMFFGbV8zTmlhVTlUQWo0UjBMZjc?oc=5",
-   "published_utc": "2026-12-23T07:20:00+00:00",
-   "title_original": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ec4a3841e24a83d4"
-  },
-  {
-   "source_id": "gn_kr_bok",
    "source_name": "뉴시안",
    "title_en": "The Bank of Korea said, “If the interest rate is raised by 0.75% point, housing prices in the metropolitan area will fall by up to 11.3%.”",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45ek5JYXhKeDAzc1RNek1FOEJKS19tMy11NmxCTnMxX1ljSTdTVU1GVFNzMFpFN1VnaXpUUUl5Zm1OYXdvQlpGWk54VTVmSE1HTDl5VFhGbjlWV0RwMk43b1Q0RFRVVDdYdTY0Yg?oc=5",
@@ -4166,6 +4148,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0902495d4dc56369"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "대한경제",
+   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QSDRNNzhPa2NpRHNBWEpKaGV6Y0pibmJxN3o3YUZRYmxSdFhSeVBmdmFUVWFXbkQ4dzlOa19xRE9JS05QNUZVTDlrWnBZaVRMY1hxcWJmZGlJVjBnY1RQT2xuSUUzZklBejZIMktiU3pVREU?oc=5",
+   "published_utc": "2026-12-23T06:41:24+00:00",
+   "title_original": "한은 “금리 0.75%p 인상시 서울 집값 11.3% 하락 효과”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5533e51ec7823e0"
   },
   {
    "source_id": "gn_jp_kyodo",
