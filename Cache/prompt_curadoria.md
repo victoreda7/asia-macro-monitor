@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T12:04:22.583492+00:00
+Última coleta: 2026-12-24T12:12:52.184409+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] The mainstream budget for Christmas cakes is ``less than 5,000 yen.'' Some stores have raised prices for the s
   - [china] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
-  - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T12:04:23+00:00",
+      "published_utc": "2026-12-24T12:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
