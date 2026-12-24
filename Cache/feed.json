@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T07:22:52.975590+00:00",
- "collected_at_utc": "2026-12-24T07:22:52.975590+00:00",
+ "generated_at_utc": "2026-12-24T07:32:50.194557+00:00",
+ "collected_at_utc": "2026-12-24T07:32:50.194557+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 315,
   "korea": 689
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T07:00:04+00:00"
+   "newest": "2026-12-24T07:26:54+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T03:54:31+00:00"
+   "newest": "2026-12-24T07:00:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T16:11:43+09:00"
+   "newest": "2026-12-24T16:24:20+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T03:51:58+00:00"
   },
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T06:56:13+00:00"
+   "newest": "2026-12-24T07:01:22+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,25 +343,25 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 439
+  "ked_global": 440
  },
  "items": [
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
-   "title_en": "Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 years",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
-   "published_utc": "2026-12-24T07:11:43+00:00",
-   "title_original": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
+   "title_en": "Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96919",
+   "published_utc": "2026-12-24T07:24:20+00:00",
+   "title_original": "高市首相 来年度予算案“強い経済と財政持続可能性を両立”",
    "region": "japan",
    "topics": [
-    "signaling"
+    "fiscal"
    ],
    "lang_original": "ja",
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "03ee763830b8e7d6"
+   "id": "6b9a929bcfb298e7"
   },
   {
    "source_id": "nhk_economy",
@@ -380,6 +380,23 @@
    "live_wire": false,
    "manual": false,
    "id": "99e62c5db1b3f333"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 years",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
+   "published_utc": "2026-12-24T07:11:00+00:00",
+   "title_original": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "03ee763830b8e7d6"
   },
   {
    "source_id": "tradingview_live",
@@ -465,6 +482,26 @@
    "live_wire": false,
    "manual": false,
    "id": "03a34c1cae36bf11"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Bank of Japan Governor Ueda (Jiji Press)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdmdSQ0pqSVJSX0liNkdLZE9kWURzd0ZxUnpqS21GaFEyWVZHdk50TTFLUS1BeXYxc21YdFdpSzVnb0tybERCM2ZKOEI1Z1J2MVphd1I2cTI0eXRmb0lWemVhbHNKb09pTEtoR0JxSHpoX2xuVkNDWUQxWnB6bDg?oc=5",
+   "published_utc": "2026-12-24T06:51:02+00:00",
+   "title_original": "AI動向、利上げペース検討で重要 経済、物価に影響 植田日銀総裁（時事通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "527e1fc007c98c3d"
   },
   {
    "source_id": "investing_econ",
@@ -557,7 +594,7 @@
    "source_name": "NHK 経済",
    "title_en": "Bank of Japan Governor Ueda: AI trends are an important factor in considering interest rate hikes",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96851",
-   "published_utc": "2026-12-24T06:16:47+00:00",
+   "published_utc": "2026-12-24T06:16:00+00:00",
    "title_original": "日銀植田総裁 利上げ検討にAI動向が重要な要素",
    "region": "japan",
    "topics": [
@@ -52037,40 +52074,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c9d20ea48bfd7f16"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan blue chips lost in translation as 10% make English reporting errors",
-   "url": "https://asia.nikkei.com/business/markets/equities/japan-blue-chips-lost-in-translation-as-10-make-english-reporting-errors",
-   "published_utc": "2026-12-02T21:32:45.881056+00:00",
-   "title_original": "Japan blue chips lost in translation as 10% make English reporting errors",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "68021d75f25117b9"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
-   "published_utc": "2026-12-02T21:19:42+00:00",
-   "title_original": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "112b69d34c7e0fc7"
   },
   {
    "source_id": "manual_ia",

@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T07:22:52.975590+00:00
+Última coleta: 2026-12-24T07:32:50.194557+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
@@ -17,13 +17,15 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
+  - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
+  - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
   - [china] U.S. Extends Trade Truce With China to July — WSJ
   - [taiwan] Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president
   - [japan] Why has Prime Minister Takaichi avoided an "official press conference" more than a year after his "work, work.
   - [china] China, U.S. Agree to Extend Trade Truce for Six Months
   - [japan] Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates
+  - [japan] AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Ban
   - [china] US, China trade truce lends Christmas lift to stocks
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Of
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JGB yields steady as market soothed by government's issuance plan
   - [china] Developing | China confirms 6-month US trade truce extension despite tensions over chip bill
   - [china] China confirms 6-month US trade truce extension despite tensions over chip bill
-  - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
-  - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T07:22:53+00:00",
+      "published_utc": "2026-12-24T07:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
