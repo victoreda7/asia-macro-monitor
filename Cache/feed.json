@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T02:33:04.046651+00:00",
- "collected_at_utc": "2026-12-24T02:33:04.046651+00:00",
+ "generated_at_utc": "2026-12-24T02:42:51.600665+00:00",
+ "collected_at_utc": "2026-12-24T02:42:51.600665+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1067,
+  "japan": 1068,
   "china": 924,
   "taiwan": 318,
-  "korea": 691
+  "korea": 690
  },
- "elapsed_s": 32.7,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-24T01:04:15+00:00"
+   "newest": "2026-12-24T00:50:47+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T18:26:02+00:00"
+   "newest": "2026-12-24T02:37:59+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T07:01:16+09:00"
+   "newest": "2026-12-24T11:34:05+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T00:52:20+00:00"
+   "newest": "2026-12-24T02:34:15+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:48:04+00:00"
+   "newest": "2026-12-24T02:34:15+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T02:28:55+00:00"
+   "newest": "2026-12-24T02:41:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T20:16:48+00:00"
+   "newest": "2026-12-23T23:19:42+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T21:58:28+00:00"
+   "newest": "2026-12-24T00:33:02+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:16:55+00:00"
+   "newest": "2026-12-24T02:28:21+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -339,11 +339,11 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:48:00+00:00"
+   "newest": "2026-12-23T23:01:47+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 410
+  "ked_global": 411
  },
  "items": [
   {
@@ -621,6 +621,23 @@
    "live_wire": true,
    "manual": false,
    "id": "51debc27820846e2"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXpnR09oU3A3aS1RUU1aUlBOTHdCMDBaNmpERG1rWXIzcmpiQ3doZHNnenl4aGRucnZhZlFLOXZsRlEyZTVwLUdaOUNkM01nd0NsdG54VUxLYTI1VWVzbTk3THNNbmNKUUhZMEZnMWhkaUg2NE5Id1RwRWNIVDRHUUJramJVdlhCYTBMazN2X3hhMGdNbUVEVW1hN20tb1hpUi1QV2FVUGxFTm5VcDlUV09HcGs?oc=5",
+   "published_utc": "2026-12-24T01:05:00+00:00",
+   "title_original": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0acd727d043a7ae9"
   },
   {
    "source_id": "ft",
@@ -3878,7 +3895,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3890,7 +3907,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52045,23 +52062,6 @@
    "live_wire": false,
    "manual": false,
    "id": "486d472d3b809c66"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "AASTOCKS",
-   "title_en": "S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers",
-   "url": "https://www.tradingview.com/news/moodys:b0f848b0627fe:0-s-korea-plans-reform-of-ev-subsidies-and-tax-relief-policies-to-counter-cn-carmakers/",
-   "published_utc": "2026-12-02T09:11:56+00:00",
-   "title_original": "S Korea Plans Reform of EV Subsidies and Tax Relief Policies to Counter CN Carmakers",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "999f7552d2db98f6"
   },
   {
    "source_id": "manual_ia",

@@ -7,13 +7,13 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T02:33:04.046651+00:00
+Última coleta: 2026-12-24T02:42:51.600665+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1067
+  🇯🇵 Japão          1068
   🇨🇳 China          924
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  691
+  🇰🇷 Coreia do Sul  690
 
 ## O que já está no feed (não repita)
 
@@ -33,6 +33,7 @@ Total: 3000 manchetes
   - [japan] Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports
   - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
   - [japan] Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News
+  - [japan] Japan Said to More Than Double Retail JGB Sales to $95.8 billion
   - [china] Is this the end for Nvidia in China?
   - [japan] The Bank of Japan is lagging behind in raising interest rates, and pressure on the yen to depreciate is increa
   - [japan] Tokyo’s dying nightlife
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
-  - [japan] Japan Producer Price Data Due On Thursday
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T02:33:04+00:00",
+      "published_utc": "2026-12-24T02:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
