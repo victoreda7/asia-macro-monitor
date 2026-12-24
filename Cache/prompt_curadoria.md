@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T11:02:52.426302+00:00
+Última coleta: 2026-12-24T11:12:51.605967+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -18,8 +18,9 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk
-  - [china] Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears
+  - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
+  - [china] Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears
   - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
   - [china] Copper climbs on Chilean mine halt, US-China trade truce
   - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
@@ -36,7 +37,6 @@ Total: 3000 manchetes
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
-  - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
   - [china] China urges US not to implement chip bill, confirms trade truce extension
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T11:02:52+00:00",
+      "published_utc": "2026-12-24T11:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
