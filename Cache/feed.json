@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T01:32:51.236650+00:00",
- "collected_at_utc": "2026-12-24T01:32:51.236650+00:00",
+ "generated_at_utc": "2026-12-24T01:42:53.780307+00:00",
+ "collected_at_utc": "2026-12-24T01:42:53.780307+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1073,
-  "china": 915,
-  "taiwan": 320,
-  "korea": 692
+  "japan": 1071,
+  "china": 919,
+  "taiwan": 319,
+  "korea": 691
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-24T00:50:47+00:00"
+   "newest": "2026-12-24T01:04:15+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T01:16:32+00:00"
+   "newest": "2026-12-24T01:26:57+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": "",
-   "newest": "2026-12-24T01:22:00+00:00"
+   "newest": "2026-12-24T01:32:18+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T01:32:17+00:00"
+   "newest": "2026-12-24T01:41:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T20:16:48+00:00"
+   "newest": "2026-12-23T23:19:42+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,95 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 403
+  "ked_global": 404
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS",
+   "url": "https://www.tradingview.com/news/dpa_afx:d1bef5ef49afb:0-china-pboc-conducts-cny58-5-bln-via-o-n-reverse-repo-thurs/",
+   "published_utc": "2026-12-24T01:38:54+00:00",
+   "title_original": "CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "36d6f612ffdb6089"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081",
+   "url": "https://www.tradingview.com/news/dpa_afx:6f8f5f906279d:0-china-sets-yuan-central-parity-at-6-7040-thurs-vs-6-7081/",
+   "published_utc": "2026-12-24T01:36:13+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "dc13cb39a392debb"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "SK Hynix to Begin Next Year With $10 Billion AI Bet — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223006750:0-sk-hynix-to-begin-next-year-with-10-billion-ai-bet-update/",
+   "published_utc": "2026-12-24T01:33:00+00:00",
+   "title_original": "SK Hynix to Begin Next Year With $10 Billion AI Bet — Update",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5e753ea29984a7e6"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "富途牛牛",
+   "title_en": "The Central Bank of China: Today it launched a 58.5 billion yuan overnight reverse repurchase operation, with a bidding volume of 58.5 billion yuan and a winning bid of 58.5 billion yuan. The operating interest rate was 1.25%, the same as before.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0xxMkZCSnVFTjU4WlMtOEV1VHpqWDB6MDYwYzJ2ZUxrUG5qbFMxZ3h4Qm9XT3llU0YyVm1zdGN0VlV1aHJmaVFycjlrcmYtUktZSEdIYmtVWkwwa2dUVmk2akxPcUJ3WmpFUU5OeXNnUTlTYTJYYWlXZVdWTEtGRHMzUjVxUDNONUUxajZlbzRwdzFy?oc=5",
+   "published_utc": "2026-12-24T01:32:18+00:00",
+   "title_original": "中国央行：今日开展585亿元隔夜逆回购操作，投标量585亿元，中标量585亿元，操作利率为1.25%，与此前持平。",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "8e845f093ffa3638"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "Asian markets gain on Wall Street tech rally, US-China trade truce extension",
+   "url": "https://www.tradingview.com/news/cnbctv:0038b2fe1094b:0/",
+   "published_utc": "2026-12-24T01:31:39+00:00",
+   "title_original": "Asian markets gain on Wall Street tech rally, US-China trade truce extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "06d3b0a2960a6695"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,6 +448,23 @@
    "live_wire": true,
    "manual": false,
    "id": "aae8b3a2504f09bc"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
+   "url": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
+   "published_utc": "2026-12-24T01:26:57+00:00",
+   "title_original": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c04524be039a8e25"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -383,23 +486,6 @@
   },
   {
    "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "SK Hynix to Begin Next Year With $10 Billion AI Bet — Update",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223006721:0-sk-hynix-to-begin-next-year-with-10-billion-ai-bet-update/",
-   "published_utc": "2026-12-24T01:18:00+00:00",
-   "title_original": "SK Hynix to Begin Next Year With $10 Billion AI Bet — Update",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6983725a52768e91"
-  },
-  {
-   "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News",
    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z001:0-japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion-bloomberg-news/",
@@ -414,6 +500,24 @@
    "live_wire": true,
    "manual": false,
    "id": "51debc27820846e2"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Is this the end for Nvidia in China?",
+   "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef",
+   "published_utc": "2026-12-24T01:04:15+00:00",
+   "title_original": "Is this the end for Nvidia in China?",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9e8790193dbe1dbd"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3619,7 +3723,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3631,7 +3735,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -22787,6 +22891,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "The added value of industries above designated size increased by 4.6% in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YbEJGQ0sxV0hIb3Nzby1jTGNkcjJBUnU0czFpd2xuS242cEU4OVY3SUVuakNWcXdRUG1nNUstbVVwbmNBem9Scl8td1FlRGo2aEVfZE5JWUNhWWtFWUlsVkt5dDdHV0duN0VzRHVSTQ?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年11月份规模以上工业增加值增长4.6%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "49c3829abcd413e6"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -23905,23 +24026,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "The added value of industries above designated size increased by 4.6% in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YbEJGQ0sxV0hIb3Nzby1jTGNkcjJBUnU0czFpd2xuS242cEU4OVY3SUVuakNWcXdRUG1nNUstbVVwbmNBem9Scl8td1FlRGo2aEVfZE5JWUNhWWtFWUlsVkt5dDdHV0duN0VzRHVSTQ?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年11月份规模以上工业增加值增长4.6%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "49c3829abcd413e6"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -51955,109 +52059,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3809a5f8cf176b0c"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11TU5JLU9taHJRVkpQVTRNWUdqRGFLQ1gxWDE1NmZGQlQyOFpzQWpWSDFkUGhrM01mZ2s3QVNSN0xlY1ZiZ0VVdjJwWVZNQnVkYm5VZGdybC1Fdw?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "BOK estimates S. Korea's potential growth rate at 2.4 pct for 2026-2028",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8048ffb735b9c5e0"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US expects Japan to increase defense spending | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "US expects Japan to increase defense spending | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d14a1335cd44109"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IaEhsdWR3RWUtRzllMVJpOWQyX1pKNWkwLVJsU2NlZTB5cERXUEVEckZPRlhxb0E0b0JPZG50dS1qbV9xbW1zbEk4cUR4X2lwWFc1RkxZZjZzRVI0Q05BVXF6VQ?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "Katayama, Bessent may meet amid weakening yen | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5809bc37cd085187"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "51dd5ca5fd99658b"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "US expects Japan to increase defense spending",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSmJFN1Y4WlV0d1dMRVZTcnhYQkh5NWd5UzlYcnphLU5SSUJPcG9tMTc4T1VhMHNEWU41NERxXzNrSkRjbnJhTmFQSWVGd0lpUjJpY0xvU2oteG9jOUVrVVl0WQ?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "US expects Japan to increase defense spending",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5d9fc274552a8c3c"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
-   "url": "https://focustaiwan.tw/business/202612020014",
-   "published_utc": "2026-12-02T07:50:44+00:00",
-   "title_original": "Taiwan's central bank set to raise rates twice by end Q1 2027: Fubon Financial",
-   "region": "taiwan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "241567bb96ed8d04"
   },
   {
    "source_id": "manual_ia",

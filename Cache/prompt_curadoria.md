@@ -7,20 +7,26 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T01:32:51.236650+00:00
+Última coleta: 2026-12-24T01:42:53.780307+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          915
-  🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  692
+  🇯🇵 Japão          1071
+  🇨🇳 China          919
+  🇹🇼 Taiwan         319
+  🇰🇷 Coreia do Sul  691
 
 ## O que já está no feed (não repita)
 
-  - [japan] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
-  - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
+  - [china] CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS
+  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081
   - [korea] SK Hynix to Begin Next Year With $10 Billion AI Bet — Update
+  - [china] The Central Bank of China: Today it launched a 58.5 billion yuan overnight reverse repurchase operation, with 
+  - [china] Asian markets gain on Wall Street tech rally, US-China trade truce extension
+  - [japan] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
+  - [japan] Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports
+  - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
   - [japan] Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News
+  - [china] Is this the end for Nvidia in China?
   - [japan] The Bank of Japan is lagging behind in raising interest rates, and pressure on the yen to depreciate is increa
   - [japan] Tokyo’s dying nightlife
   - [korea] SK hynix to commit $10b to AI, chip investment fund
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
   - [china] U.S., China agree to extend trade truce by six months
-  - [japan] Dark clouds hanging over Masayoshi Son's ``AI total bet investment''... Expectations and dangers of SoftBank G
-  - [china] MP Materials and USA Rare Earth Climb as China Weighs Export Ban
-  - [china] Lam Research Planned for Lower Sales in China Before the Export Bill Passed
-  - [taiwan] TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint
-  - [korea] SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter
-  - [china] Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T01:32:51+00:00",
+      "published_utc": "2026-12-24T01:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
