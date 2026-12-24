@@ -7,20 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T12:42:50.669280+00:00
+Última coleta: 2026-12-24T12:52:54.800952+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
   🇨🇳 China          946
-  🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  677
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
+  - [japan] Yen Slides Against Majors
+  - [japan] Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock Futures Rise After U.S., China Extend Trade Truce — Update
   - [china] China to Refine Trade-In Subsidies in 2027 as Spending Boost Fades
+  - [china] The central bank will launch 200 billion yuan MLF operation tomorrow
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
+  - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
+  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
@@ -51,12 +56,7 @@ Total: 3000 manchetes
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
-  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
-  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
-  - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
-  - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
-  - [china] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T12:42:51+00:00",
+      "published_utc": "2026-12-24T12:52:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
