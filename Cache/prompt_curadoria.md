@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T08:12:59.577019+00:00
+Última coleta: 2026-12-24T08:22:52.442003+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          934
-  🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  688
+  🇯🇵 Japão          1061
+  🇨🇳 China          936
+  🇹🇼 Taiwan         317
+  🇰🇷 Coreia do Sul  686
 
 ## O que já está no feed (não repita)
 
+  - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
+  - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
+  - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
   - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
   - [korea] Sebo Manufacturing Engineering Construction Wins 87.6 Billion Won Order
-  - [china] US and China extend trade truce by 6 months to July 10
-  - [china] UK imports of prefabricated Chinese steel more than doubled in 2026
-  - [china] China’s export curbs on mini jet engines punish Ukraine’s war effort
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T08:13:00+00:00",
+      "published_utc": "2026-12-24T08:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T08:12:59.577019+00:00",
- "collected_at_utc": "2026-12-24T08:12:59.577019+00:00",
+ "generated_at_utc": "2026-12-24T08:22:52.442003+00:00",
+ "collected_at_utc": "2026-12-24T08:22:52.442003+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
-  "china": 934,
-  "taiwan": 316,
-  "korea": 688
+  "japan": 1061,
+  "china": 936,
+  "taiwan": 317,
+  "korea": 686
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 34.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 49,
+   "count": 51,
    "error": "",
-   "newest": "2026-12-24T14:40:43+08:00"
+   "newest": "2026-12-24T15:30:48+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T07:59:55+00:00"
+   "newest": "2026-12-24T08:20:37+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:01:57+00:00"
+   "newest": "2026-12-24T07:44:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T08:11:48+00:00"
+   "newest": "2026-12-24T08:21:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T05:21:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:50:00+00:00"
+   "newest": "2026-12-24T08:11:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 444
+  "ked_global": 445
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-inch-towards--1month-highs-as-uschina-truce-fuels-6day-rally-5103670",
+   "published_utc": "2026-12-24T08:16:52+00:00",
+   "title_original": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b0ccc2a2d01f03ff"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027",
+   "url": "https://www.tradingview.com/news/seekingalpha:e85ff4a6a094b:0-china-simplifies-cross-border-trade-forex-settlement-starting-feb-1-2027/",
+   "published_utc": "2026-12-24T08:11:28+00:00",
+   "title_original": "China simplifies cross-border trade forex settlement starting Feb. 1, 2027",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c97c0e8f06aac651"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politics",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02TnFZMlJ6bjNJaGc3QW5ta0lVZHVkbG0yQVZweERKTlFIUzhTOVBSM0o3ZnZaMnptSElPeVVHcDJCR1ZRSW5IajV0N0E4aGZ5akpuNEJ2Zm5oTlBFOGFF?oc=5",
+   "published_utc": "2026-12-24T08:11:00+00:00",
+   "title_original": "美國會祭晶片出口管制措施經部評估對台灣經濟影響有限| 政治",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4b11a5802809273b"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -1704,23 +1756,6 @@
    "id": "2c62d633da0f5c8a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE1MJNMN:0-alpha-hpa-approves-contract-with-japanese-manufacturer-for-spherical-alumina/",
-   "published_utc": "2026-12-24T02:08:20+00:00",
-   "title_original": "Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ed76204df0f8efa9"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "36Kr",
    "title_en": "The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market",
@@ -2412,8 +2447,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2426,7 +2461,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -3589,8 +3624,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3604,7 +3639,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52039,40 +52074,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1fa62d3222102ca3"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "‘Record-High’ 825 Trillion Won Budget Bill Passes National Assembly ... 4 Trillion Won Higher Than Government Proposal",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByQ0tWUWZIekpZTHBCOFNQdy1mRUdJQ1JFeTZfVUgzRjVXcGowamx6eTgxR0ZWdEVYTVVYNjN1eU9VZjRGMEFaVThrU1dQd3d1LXRV?oc=5",
-   "published_utc": "2026-12-02T23:45:02+00:00",
-   "title_original": "‘Record-High’ 825 Trillion Won Budget Bill Passes National Assembly ... 4 Trillion Won Higher Than Government Proposal",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8215e0eae95a90da"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "South Korea's Bigger 2027 Budget May Have Limited Growth Impact — Market Talk",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202009025:0-south-korea-s-bigger-2027-budget-may-have-limited-growth-impact-market-talk/",
-   "published_utc": "2026-12-02T23:44:00+00:00",
-   "title_original": "South Korea's Bigger 2027 Budget May Have Limited Growth Impact — Market Talk",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5bec726c743279f8"
   },
   {
    "source_id": "manual_ia",
