@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T01:45:11.076976+00:00",
- "collected_at_utc": "2026-12-24T01:45:11.076976+00:00",
+ "generated_at_utc": "2026-12-24T01:52:53.601516+00:00",
+ "collected_at_utc": "2026-12-24T01:52:53.601516+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 920,
+  "japan": 1068,
+  "china": 922,
   "taiwan": 319,
   "korea": 691
  },
- "elapsed_s": 39.5,
+ "elapsed_s": 35.2,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T01:26:57+00:00"
+   "newest": "2026-12-24T01:31:15+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T00:48:23+00:00"
+   "newest": "2026-12-24T01:26:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T04:11:06+00:00"
+   "newest": "2026-12-23T06:20:53+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "error": "",
-   "newest": "2026-12-24T01:32:18+00:00"
+   "newest": "2026-12-24T01:44:43+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T06:44:46+00:00"
+   "newest": "2026-12-23T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T01:43:22+00:00"
+   "newest": "2026-12-24T01:52:01+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T01:01:16+00:00"
+   "newest": "2026-12-24T01:45:33+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -339,13 +339,48 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:01:47+00:00"
+   "newest": "2026-12-23T23:48:00+00:00"
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 405
+  "ked_global": 406
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US, China trade truce lends Christmas lift to stocks",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z013:0-us-china-trade-truce-lends-christmas-lift-to-stocks/",
+   "published_utc": "2026-12-24T01:52:01+00:00",
+   "title_original": "US, China trade truce lends Christmas lift to stocks",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "038406c1ab0f90de"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKWms5U3hBd2JXVTlTc3VkUVdldmhsbUJJdlhWTTYySkNLb0hsaG55ektaVU5UUF9UVDlFVkFRT1JJZmZ3a3ZHTXZqeHJhNGl4WGtXZmhhRnc?oc=5",
+   "published_utc": "2026-12-24T01:44:43+00:00",
+   "title_original": "央行公开市场开展585亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0deccf768017d98a"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -450,8 +485,8 @@
    "id": "aae8b3a2504f09bc"
   },
   {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
    "title_en": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
    "url": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
    "published_utc": "2026-12-24T01:26:57+00:00",
@@ -462,9 +497,9 @@
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": true,
+   "live_wire": false,
    "manual": false,
-   "id": "c04524be039a8e25"
+   "id": "b8815c3c2d3221a8"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -794,6 +829,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f4d009153b725f91"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "톱데일리",
+   "title_en": "Former Governor Lee Chang-yong’s logic for relocating the Bank of Korea… Internal line's belated rebuttal",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZRGs4WEM4ZWgwVDZMX19YMFBaSGwwcGViX0U4ZG1seFB4T0ZWY3dzTDN2QzFjc1pObmU0ZzFyMlRvVXRrZ3dQdWlQYkJtXzVz?oc=5",
+   "published_utc": "2026-12-23T23:48:00+00:00",
+   "title_original": "이창용 전 총재가 쌓은 한국은행 이전 논리…내부선 뒤늦은 반박",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0401c0e46c0de6ac"
   },
   {
    "source_id": "tradingview_live",
@@ -8775,23 +8827,6 @@
    "id": "46ed2c40b149dc58"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
-   "published_utc": "2026-12-21T02:09:00+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c500cfe10b7ebb5a"
-  },
-  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -10444,6 +10479,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
+   "published_utc": "2026-12-19T07:37:21+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -22908,6 +22960,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "The added value of industries above designated size increased by 4.6% in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YbEJGQ0sxV0hIb3Nzby1jTGNkcjJBUnU0czFpd2xuS242cEU4OVY3SUVuakNWcXdRUG1nNUstbVVwbmNBem9Scl8td1FlRGo2aEVfZE5JWUNhWWtFWUlsVkt5dDdHV0duN0VzRHVSTQ?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年11月份规模以上工业增加值增长4.6%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "49c3829abcd413e6"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -24026,23 +24095,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "The added value of industries above designated size increased by 4.6% in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YbEJGQ0sxV0hIb3Nzby1jTGNkcjJBUnU0czFpd2xuS242cEU4OVY3SUVuakNWcXdRUG1nNUstbVVwbmNBem9Scl8td1FlRGo2aEVfZE5JWUNhWWtFWUlsVkt5dDdHV0duN0VzRHVSTQ?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年11月份规模以上工业增加值增长4.6%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "49c3829abcd413e6"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52008,57 +52060,6 @@
    "live_wire": false,
    "manual": false,
    "id": "60929a3f57f55db7"
-  },
-  {
-   "source_id": "boj_whatsnew",
-   "source_name": "BOJ What's New (EN)",
-   "title_en": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0b30c8da39bdaaa3"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Key Points of the 101st Meeting of JGB Investors",
-   "url": "https://www.mof.go.jp/english/about_mof/councils/jgb_investor/investor-101st.html",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "Key Points of the 101st Meeting of JGB Investors",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "09dd47c24baa516f"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qd0hNRzA2aUhGSHJCVW5iVEcyTUJ5ZkRNeUJNYXF1U21ReWVPWlBVakxSWFVzZmRtMnZlZXdtRUk2cURhdXVDVFFQZVNqaGJzcjNRZnlGSU9odw?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "(3rd LD) Consumer prices up 2.7 pct in Nov., remain in 2 pct range for 3rd month",
-   "region": "korea",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e8b5ffc85d6c6feb"
   },
   {
    "source_id": "manual_ia",

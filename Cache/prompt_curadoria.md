@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T01:45:11.076976+00:00
+Última coleta: 2026-12-24T01:52:53.601516+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          920
+  🇯🇵 Japão          1068
+  🇨🇳 China          922
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  691
 
 ## O que já está no feed (não repita)
 
+  - [china] US, China trade truce lends Christmas lift to stocks
+  - [china] The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market
   - [china] CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081
   - [korea] SK Hynix to Begin Next Year With $10 Billion AI Bet — Update
@@ -43,6 +45,7 @@ Total: 3000 manchetes
   - [korea] SK Hynix to invest $10 billion in AI, semiconductor fund
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Services Producer Price Index (Nov.)
+  - [korea] Former Governor Lee Chang-yong’s logic for relocating the Bank of Korea… Internal line's belated rebuttal
   - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
   - [china] US and China agree 6-month extension to trade truce
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US, China to Extend Trade Truce by Six Months, Bessent Says
   - [china] US and China agree on 6-month extension of Busan trade pact
   - [china] US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended
-  - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
-  - [china] U.S. and China agree to six-month trade truce extension, Bessent says
-  - [china] U.S., China agree to extend trade truce by six months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T01:45:11+00:00",
+      "published_utc": "2026-12-24T01:52:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
