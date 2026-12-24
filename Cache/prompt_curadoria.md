@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T13:32:52.376864+00:00
+Última coleta: 2026-12-24T13:42:53.965324+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          948
+  🇯🇵 Japão          1057
+  🇨🇳 China          949
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
+  - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
@@ -31,7 +32,6 @@ Total: 3000 manchetes
   - [china] The central bank will launch 200 billion yuan MLF operation tomorrow
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
-  - [china] US stock futures rise as US-China trade truce lifts sentiment
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
@@ -40,7 +40,6 @@ Total: 3000 manchetes
   - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
   - [japan] Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate 
   - [china] US-China trade truce gives stocks Christmas lift
-  - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [china] China is rumored to expand rare earth export controls. Ministry of Economic Affairs: Unwilling to see impact o
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
   - [china] Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [china] US-China trade truce gives stocks Christmas lift By Reuters
   - [china] US rare earth miners fall after US-China truce deal extension
   - [china] Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project
+  - [china] Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T13:32:52+00:00",
+      "published_utc": "2026-12-24T13:42:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
