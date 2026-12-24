@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T11:42:52.273463+00:00",
- "collected_at_utc": "2026-12-24T11:42:52.273463+00:00",
+ "generated_at_utc": "2026-12-24T11:52:50.274922+00:00",
+ "collected_at_utc": "2026-12-24T11:52:50.274922+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1058,
-  "china": 945,
-  "taiwan": 318,
+  "china": 944,
+  "taiwan": 319,
   "korea": 679
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-24T11:19:56+00:00"
+   "newest": "2026-12-24T11:41:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T10:37:21+00:00"
+   "newest": "2026-12-24T11:24:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T11:35:22+00:00"
+   "newest": "2026-12-24T11:50:34+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
-   "newest": "2026-12-24T10:41:00+00:00"
+   "newest": "2026-12-24T10:05:43+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:27:55+00:00"
+   "newest": "2026-12-24T11:19:52+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T11:41:57+00:00"
+   "newest": "2026-12-24T11:51:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 466
+  "ked_global": 467
  },
  "items": [
+  {
+   "source_id": "gn_kr_ked",
+   "source_name": "KED Global",
+   "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5haUtXU2JIS3hyS3hya2dWdlF1Y3JjSHhWTkxQb0xVWVd6ejY5ZlZ3WHQyRHUtLXRrMHJEZE9CUmJiMEFEX2xwS0g3NHdUMkZocmJvNXZFQURMZWxCUk8zNkRIWnM1Zzgw?oc=5",
+   "published_utc": "2026-12-24T11:50:34+00:00",
+   "title_original": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "0921b7006bf5446b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A Taiwan-Based Company",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z016:0-panache-digilife-ltd-enters-into-contract-manufacturing-agreement-for-projectors-with-indian-subsidiary-of-a-taiwan-based-company/",
+   "published_utc": "2026-12-24T11:46:23+00:00",
+   "title_original": "Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A Taiwan-Based Company",
+   "region": "taiwan",
+   "topics": [
+    "fiscal",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4213821028dad58a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001583:0-repeat-correct-treasury-yields-fall-after-u-s-china-trade-truce/",
+   "published_utc": "2026-12-24T11:45:00+00:00",
+   "title_original": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9a379c44ba0da4e1"
+  },
   {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
@@ -729,24 +781,6 @@
    "id": "8e818bdce96d57e7"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByRjdNMDRseDJDdUZEd1k1QjRiMTdjRTlQSkVBZGF5emZ4TnhpbVhTbmp0dHdjY2JTY2wwcUJQWURDZGo2S2EyQkFoUlE1S2xORV9JTThSTWJucGF0SFZ6QXh6dw?oc=5",
-   "published_utc": "2026-12-24T09:32:17+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8dc2abda1360e478"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the new year (TV Asahi (ANN))",
@@ -797,6 +831,24 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-24T09:28:41+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1880,23 +1932,6 @@
    "id": "8c9175f6593d4d17"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223007027_20261223007027:0-china-u-s-agree-to-extend-trade-truce-arrangements-by-six-months-to-july-10-state-media-says/",
-   "published_utc": "2026-12-24T04:40:00+00:00",
-   "title_original": "China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "37bba4b3165c794a"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and prices (Kyodo News)",
@@ -1932,23 +1967,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2c73df40f281c7ec"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China confirms six-month extension of trade truce with US",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47000K:0-china-confirms-six-month-extension-of-trade-truce-with-us/",
-   "published_utc": "2026-12-24T04:32:31+00:00",
-   "title_original": "China confirms six-month extension of trade truce with US",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b9e138548b83743c"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -3941,23 +3959,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf346691df0066a5"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5haUtXU2JIS3hyS3hya2dWdlF1Y3JjSHhWTkxQb0xVWVd6ejY5ZlZ3WHQyRHUtLXRrMHJEZE9CUmJiMEFEX2xwS0g3NHdUMkZocmJvNXZFQURMZWxCUk8zNkRIWnM1Zzgw?oc=5",
-   "published_utc": "2026-12-23T08:59:00+00:00",
-   "title_original": "Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0921b7006bf5446b"
   },
   {
    "source_id": "gn_kr_mk",

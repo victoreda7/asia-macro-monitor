@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T11:42:52.273463+00:00
+Última coleta: 2026-12-24T11:52:50.274922+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
-  🇨🇳 China          945
-  🇹🇼 Taiwan         318
+  🇨🇳 China          944
+  🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  679
 
 ## O que já está no feed (não repita)
 
+  - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
+  - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
+  - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [japan] Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027
   - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
@@ -39,10 +42,10 @@ Total: 3000 manchetes
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
-  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
+  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
   - [china] China urges US not to implement chip bill, confirms trade truce extension
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
   - [japan] AI-related demand and investment “Important points to check”: Bank of Japan governor decides to raise interest
-  - [japan] Japan futures close at over 15-year high on US-China trade truce extension
-  - [korea] Export-Import Bank Seeks to Split Hanwha Ocean's 1.3 Trillion Won Perpetual Bonds
-  - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T11:42:52+00:00",
+      "published_utc": "2026-12-24T11:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
