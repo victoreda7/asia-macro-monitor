@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T15:22:51.662108+00:00
+Última coleta: 2026-12-24T15:33:08.976614+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
+  - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
   - [china] China Isotope & Radiation Corp Says Sichuan Tongyuan Registered Capital To Increase By RMB33.7 Million
   - [china] Rare earth stocks reverse gains on U.S.-China trade truce extension
   - [china] U.S.-China Trade Truce Extension a Relief for Grains — Market Talk
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
   - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
   - [japan] Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate 
-  - [china] US-China trade truce gives stocks Christmas lift
-  - [china] China is rumored to expand rare earth export controls. Ministry of Economic Affairs: Unwilling to see impact o
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T15:22:52+00:00",
+      "published_utc": "2026-12-24T15:33:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

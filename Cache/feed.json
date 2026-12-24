@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T15:22:51.662108+00:00",
- "collected_at_utc": "2026-12-24T15:22:51.662108+00:00",
+ "generated_at_utc": "2026-12-24T15:33:08.976614+00:00",
+ "collected_at_utc": "2026-12-24T15:33:08.976614+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 675
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 51.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T15:17:11+00:00"
+   "newest": "2026-12-24T15:19:08+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T14:42:24+00:00"
+   "newest": "2026-12-24T15:06:23+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T15:22:05+00:00"
+   "newest": "2026-12-24T15:31:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 488
+  "ked_global": 489
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z0KT:0-stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/",
+   "published_utc": "2026-12-24T15:29:29+00:00",
+   "title_original": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f1cd5ea563340790"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Stocks Advance After U.S., China Extend Trade Truce — 2nd Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224002325:0-stocks-advance-after-u-s-china-extend-trade-truce-2nd-update/",
+   "published_utc": "2026-12-24T15:28:00+00:00",
+   "title_original": "Stocks Advance After U.S., China Extend Trade Truce — 2nd Update",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c0d27117ebcfa47f"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -1390,24 +1424,6 @@
    "id": "8e818bdce96d57e7"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富",
-   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByRjdNMDRseDJDdUZEd1k1QjRiMTdjRTlQSkVBZGF5emZ4TnhpbVhTbmp0dHdjY2JTY2wwcUJQWURDZGo2S2EyQkFoUlE1S2xORV9JTThSTWJucGF0SFZ6QXh6dw?oc=5",
-   "published_utc": "2026-12-24T09:32:17+00:00",
-   "title_original": "央行：12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8dc2abda1360e478"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the new year (TV Asahi (ANN))",
@@ -1423,6 +1439,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fe830f0035f73cad"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "东方财富",
+   "title_en": "Central Bank: Will launch 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nTXlEdkpNVTB4YWd3Y0xsMzFwemRGSG1uY21UdFRWN0Z0WmVIY0tidEJ3elotejl4WXhMUmlwUlpTLVBTbjRlVU9JLVpBV3ZZM0dDaVkzN2VYZ3ZmSXpHeA?oc=5",
+   "published_utc": "2026-12-24T09:31:47+00:00",
+   "title_original": "央行：12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f547044cbbb3568c"
   },
   {
    "source_id": "investing_econ",
@@ -1495,23 +1529,6 @@
    "id": "f6bfa5b5f2ceb4a1"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Cointelegraph",
-   "title_en": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "url": "https://www.tradingview.com/news/cointelegraph:4a3fcec9b094b:0-bitcoin-asian-stocks-find-christmas-cheer-in-us-china-trade-truce/",
-   "published_utc": "2026-12-24T09:08:08+00:00",
-   "title_original": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "8478fbbbca9f198e"
-  },
-  {
    "source_id": "gn_cn_xinhua",
    "source_name": "Xinhua",
    "title_en": "Total assets of China's central SOEs surpass 100 trln yuan for 1st time",
@@ -1563,23 +1580,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8045cda42765bc84"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224000996:0-treasury-yields-fall-eurozone-yields-steady-after-u-s-china-trade-truce/",
-   "published_utc": "2026-12-24T08:47:00+00:00",
-   "title_original": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "639aa4f181fb3191"
   },
   {
    "source_id": "gn_tw_cna",
