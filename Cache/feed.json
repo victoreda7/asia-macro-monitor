@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T11:52:50.274922+00:00",
- "collected_at_utc": "2026-12-24T11:52:50.274922+00:00",
+ "generated_at_utc": "2026-12-24T12:04:22.583492+00:00",
+ "collected_at_utc": "2026-12-24T12:04:22.583492+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1058,
-  "china": 944,
+  "japan": 1059,
+  "china": 943,
   "taiwan": 319,
   "korea": 679
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 124.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -73,9 +73,9 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 56,
+   "count": 57,
    "error": "",
-   "newest": "2026-12-24T18:04:02+08:00"
+   "newest": "2026-12-24T19:14:05+08:00"
   },
   {
    "source_id": "investing_live",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T11:41:00+00:00"
+   "newest": "2026-12-24T11:49:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T11:51:44+00:00"
+   "newest": "2026-12-24T12:02:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:45:29+00:00"
+   "newest": "2026-12-24T11:44:22+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T11:17:00+00:00"
+   "newest": "2026-12-24T11:49:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 467
+  "ked_global": 468
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001649:0-repeat-correct-treasury-yields-fall-after-u-s-china-trade-truce/",
+   "published_utc": "2026-12-24T12:00:00+00:00",
+   "title_original": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "186e9f8766b3b82e"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001630:0-the-logistics-report-u-s-china-extend-trade-truce-to-july-wsj-newsletter/",
+   "published_utc": "2026-12-24T11:56:00+00:00",
+   "title_original": "The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2561bd8de15aa447"
+  },
   {
    "source_id": "gn_kr_ked",
    "source_name": "KED Global",
@@ -382,21 +416,22 @@
    "id": "4213821028dad58a"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001583:0-repeat-correct-treasury-yields-fall-after-u-s-china-trade-truce/",
-   "published_utc": "2026-12-24T11:45:00+00:00",
-   "title_original": "Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce",
-   "region": "china",
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate hikes” (Mainichi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uS0J6d1pYYU9wemhucTlMb19wY2RXOEtraFNwdlBVOFVkNnlucjNMck9MTGg4Z1g3OEFndFhfU2I5dVRhcDA1bDgwRUU1ODRoNHFMSDYtTXJ4aUJ1UG8tWUZ1T0otTF9WZzhtREtheExMbDdlUUFmTEJjeFJ5RGs?oc=5",
+   "published_utc": "2026-12-24T11:44:22+00:00",
+   "title_original": "日銀・植田総裁、AI動向は「利上げペース検討の重要なポイント」（毎日新聞）",
+   "region": "japan",
    "topics": [
+    "monetary",
     "trade"
    ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
    "manual": false,
-   "id": "9a379c44ba0da4e1"
+   "id": "76d3cb36fddba859"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -606,8 +641,8 @@
    "id": "961fc600fd2e6e67"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -622,7 +657,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1044,6 +1079,24 @@
    "id": "b2fe3d47b92d9583"
   },
   {
+   "source_id": "kantei_jnews",
+   "source_name": "Kantei 首相官邸",
+   "title_en": "Prime Minister Takaichi held the 19th Economic and Fiscal Council Joint Meeting and the 12th Japan Growth Strategy Council in 2026",
+   "url": "https://www.kantei.go.jp/jp/105/actions/202612/24kaigi.html",
+   "published_utc": "2026-12-24T08:30:00+00:00",
+   "title_original": "高市総理は令和８年第１９回経済財政諮問会議・第１２回日本成長戦略会議合同会議を開催しました",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "cab74217a7cc1e4c"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Japan futures close at over 15-year high on US-China trade truce extension",
@@ -1372,9 +1425,9 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Bank of Japan Governor Ueda (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdndaaUgzN2dnQ2JrNFJVSUptNjhsUkE2d29RcEdBT2htS0hWaFBDNlhiQ2MyQnhucmNRdUpHcGJzcmZmUlVyUUdCZFdpaHAzM0pGTEtsSDZIWHR5SWdYRTg3WFc2TWc3QmtmMnVqMWNMSEl6Y0ZSaXBNamtFdTZSZmlkNDcySW95YTVNMWp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdmdSQ0pqSVJSX0liNkdLZE9kWURzd0ZxUnpqS21GaFEyWVZHdk50TTFLUS1BeXYxc21YdFdpSzVnb0tybERCM2ZKOEI1Z1J2MVphd1I2cTI0eXRmb0lWemVhbHNKb09pTEtoR0JxSHpoX2xuVkNDWUQxWnB6bDg?oc=5",
    "published_utc": "2026-12-24T06:51:02+00:00",
-   "title_original": "AI動向、利上げペース検討で重要 経済、物価に影響 植田日銀総裁 (時事通信)",
+   "title_original": "AI動向、利上げペース検討で重要 経済、物価に影響 植田日銀総裁（時事通信）",
    "region": "japan",
    "topics": [
     "monetary",
@@ -1386,7 +1439,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ea2e4aa571605c16"
+   "id": "527e1fc007c98c3d"
   },
   {
    "source_id": "investing_econ",
@@ -1877,23 +1930,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c6565ddf6320a002"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "JGB yields steady as market soothed by government's issuance plan",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z03G:0-jgb-yields-steady-as-market-soothed-by-government-s-issuance-plan/",
-   "published_utc": "2026-12-24T04:41:59+00:00",
-   "title_original": "JGB yields steady as market soothed by government's issuance plan",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "1d649fa3628c5e6b"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -2922,8 +2958,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2936,7 +2972,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -4065,8 +4101,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4080,7 +4116,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52048,42 +52084,6 @@
    "live_wire": false,
    "manual": false,
    "id": "206138c03b333e78"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "同花顺",
-   "title_en": "Central Bank: On December 3, it launched a 451 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OSWpWd21vbmwtcEhkMklzR3BoNE5kU0hDUEdrMmIyLUhpdnAtdFhEdG81V3lWNEZpdDQ3TXBmZkNSZHRnaVJ0VWFkYURrR2ZLZFpTekNoUHlmc2RTS1E?oc=5",
-   "published_utc": "2026-12-03T02:18:42+00:00",
-   "title_original": "央行：12月3日开展了4510亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "b2fd90d43074e312"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "财联社",
-   "title_en": "The central bank will carry out 800 billion yuan of buyout reverse repurchase operations to flexibly smooth out year-end funding disturbances",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yNzJJYXBPUTJlRUJYbFhZZkdwTG9tcms5T1ZHZzJBT1ZJYlRlYU5zQU5haUhPLXdheVFDVlVLUUNxUy1icVhhZg?oc=5",
-   "published_utc": "2026-12-03T02:15:00+00:00",
-   "title_original": "央行将开展8000亿元买断式逆回购操作 灵活操作平滑年末资金面扰动",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1cf1ab5c9c4e0eeb"
   },
   {
    "source_id": "manual_ia",

@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T11:52:50.274922+00:00
+Última coleta: 2026-12-24T12:04:22.583492+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          944
+  🇯🇵 Japão          1059
+  🇨🇳 China          943
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  679
 
 ## O que já está no feed (não repita)
 
+  - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
+  - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
   - [taiwan] Panache Digilife Ltd Enters Into Contract Manufacturing Agreement For Projectors With Indian Subsidiary Of A T
-  - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
+  - [japan] Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate 
   - [japan] Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027
   - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
   - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
-  - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
-  - [japan] AI-related demand and investment “Important points to check”: Bank of Japan governor decides to raise interest
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T11:52:50+00:00",
+      "published_utc": "2026-12-24T12:04:23+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
