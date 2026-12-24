@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T06:52:47.746725+00:00
+Última coleta: 2026-12-24T07:02:54.974417+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
+  🇯🇵 Japão          1064
   🇨🇳 China          932
   🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  690
+  🇰🇷 Coreia do Sul  689
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates
   - [china] US, China trade truce lends Christmas lift to stocks
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Of
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China plans measures to stabilise property market in 2027, state media reports
   - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
-  - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T06:52:47+00:00",
+      "published_utc": "2026-12-24T07:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

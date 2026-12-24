@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T06:52:47.746725+00:00",
- "collected_at_utc": "2026-12-24T06:52:47.746725+00:00",
+ "generated_at_utc": "2026-12-24T07:02:54.974417+00:00",
+ "collected_at_utc": "2026-12-24T07:02:54.974417+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1063,
+  "japan": 1064,
   "china": 932,
   "taiwan": 315,
-  "korea": 690
+  "korea": 689
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -25,9 +25,9 @@
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "error": "",
-   "newest": "2026-12-24T12:47:00+09:00"
+   "newest": "2026-12-24T16:00:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T03:51:58+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T06:49:38+00:00"
+   "newest": "2026-12-24T07:02:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T06:15:00+00:00"
+   "newest": "2026-12-24T06:56:13+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 436
+  "ked_global": 437
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQLXdtMmRHdkNlNHBJdEFIdFVIMDFUZGhFSVlBZklBcDI0WHNmZnRmUUhtLVBtelNrbVlNdWc3bjlLdDBzLXNxQV9KMHFDNWlaaDBWd2xaYlp5MUtEdnNhU3dsRkt1bGx5aGpjWVIzdDRiSG5DZXNreHJTbw?oc=5",
+   "published_utc": "2026-12-24T06:56:13+00:00",
+   "title_original": "日銀植田総裁 利上げ判断へAI注視",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "03a34c1cae36bf11"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -2186,8 +2203,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2200,7 +2217,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -3363,8 +3380,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3378,7 +3395,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52054,23 +52071,6 @@
    "live_wire": false,
    "manual": false,
    "id": "771fe33f4df01dfb"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XR0tzTGZlNEJybkNRZjVWaHdSeW9uTmFKdHFWZVpwZUlSVmNRWlgzUE4xcWpVRnRXN3NSRDl1WkxxWElWZ1NLdGZaZzlZU1V5dDhPTE5ZS2trZw?oc=5",
-   "published_utc": "2026-12-02T20:37:27+00:00",
-   "title_original": "Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
-   "region": "korea",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "66aa49b5cc942dcd"
   },
   {
    "source_id": "manual_ia",
