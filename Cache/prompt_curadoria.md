@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T05:43:10.210258+00:00
+Última coleta: 2026-12-24T05:53:08.180345+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
@@ -24,7 +24,7 @@ Total: 3000 manchetes
   - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
   - [korea] Sebo Manufacturing Engineering Construction Wins 87.6 Billion Won Order
   - [china] US and China extend trade truce by 6 months to July 10
-  - [china] UK imports of prefabricated Chinese steel surge to £950mn
+  - [china] UK imports of prefabricated Chinese steel more than doubled in 2026
   - [china] China’s export curbs on mini jet engines punish Ukraine’s war effort
   - [korea] Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead
   - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
@@ -43,6 +43,7 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
   - [japan] AI, “key points” for deciding interest rate hikes and the Bank of Japan governor (Kyodo News)
   - [korea] [The Bank of Korea’s Warning ①] When interest rates rise… Housing prices in the metropolitan area fell 9.6%
+  - [china] China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay
   - [china] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer
   - [china] Yuan set for biggest jump in a month on US-China trade truce extension
   - [japan] Japan moving to new phase in digital finance, BOJ executive says
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Stock prices rise, positive impression of US-China trade war ``truce''
   - [taiwan] Trump walks back remarks, says chips 'all come out of Taiwan'
   - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
-  - [korea] The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monet
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T05:43:10+00:00",
+      "published_utc": "2026-12-24T05:53:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
