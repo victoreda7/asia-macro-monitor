@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T08:02:52.131057+00:00",
- "collected_at_utc": "2026-12-24T08:02:52.131057+00:00",
+ "generated_at_utc": "2026-12-24T08:12:59.577019+00:00",
+ "collected_at_utc": "2026-12-24T08:12:59.577019+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
+  "japan": 1062,
   "china": 934,
-  "taiwan": 314,
+  "taiwan": 316,
   "korea": 688
  },
- "elapsed_s": 32.9,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:01:00+00:00"
+   "newest": "2026-12-24T07:59:21+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T07:50:20+00:00"
+   "newest": "2026-12-24T07:59:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:00:00+00:00"
+   "newest": "2026-12-24T07:01:57+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:48:52+00:00"
+   "newest": "2026-12-24T04:53:04+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T08:01:55+00:00"
+   "newest": "2026-12-24T08:11:48+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T22:19:00+00:00"
+   "newest": "2026-12-24T08:06:16+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:49:19+00:00"
+   "newest": "2026-12-24T08:00:38+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-24T07:35:24+00:00"
+   "newest": "2026-12-24T08:02:57+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 443
+  "ked_global": 444
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWTk0Mk1OZmhiWWo3bGtTdVdYUWkxbUtfTVIwMnNqTjZYNG5vRnZaVElpX3U3VWp6ZjRkcERtYnM4SGI1OEZoQ05iUThoN1MtV2VVaEtnQ25nM3gtMWZ5Ymp1NTNSb0NZc2VKU0FsRVZQWXFIeXdsMjdKMkZUYkU?oc=5",
+   "published_utc": "2026-12-24T08:00:38+00:00",
+   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "089cd0005570128a"
+  },
   {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
@@ -362,6 +379,23 @@
    "live_wire": false,
    "manual": false,
    "id": "c29ffd91d142f9b3"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "G-Tech targets military drones and semiconductor equipment for growth",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalFYNUxhYXlhSXczd2g1MFpqbG4xUm1UMDFDc0hycUstelByZFFrU1lONlhqRzJoZ1NjMDNfNFEwaDItbm9WTGRCejVsODJzOVAtMmhwNG1RX2hwTC1MRWFDUGFBdnpmOWFPYVNCNElxN0hBQmFuWjg5Qk5TNW1YOHotY3MyRkJwYWVBR2cxVGRkUQ?oc=5",
+   "published_utc": "2026-12-24T07:59:21+00:00",
+   "title_original": "G-Tech targets military drones and semiconductor equipment for growth",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c0735fb7d513b07e"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -501,6 +535,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e4a976195aafa36e"
+  },
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "US, China trade truce lends Christmas lift to stocks By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaXlOcnFRdFRRYzFiM1BYSmg1T3dQQXd0WlBYenZhU3VySmlVa1lYU2d1OUNrSC1HbTF5eGdERkJnanhxc09aOTNTT3FkR2FZc1FRcEVta0tlbDdmYnc4TEhQa0hQLWYzWGpqSk1TOHdyc0x0Y0pYRE42SUZMVjRWYkNEcjBNOEtpTmpoNkQyQmFPQTRWQWI5X0NKa2RiYW9zOUxOay1n?oc=5",
+   "published_utc": "2026-12-24T07:01:57+00:00",
+   "title_original": "US, China trade truce lends Christmas lift to stocks By Reuters",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9427633f601d8cc5"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -2361,8 +2412,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2375,7 +2426,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -3538,8 +3589,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3553,7 +3604,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -7752,6 +7803,23 @@
    "live_wire": false,
    "manual": false,
    "id": "6f4d3007e9cf0c34"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Toray, Advanced Echem to set up Taiwan joint venture for semiconductor polyimide",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUMwSWp0WGlfX2x5b2xMemoxZi1mRnpqNmtzbG5ZVVFOZHI3V0tNMFdzWnBiRzVCMFVucVJObGZqS1Fjbm5QTmp4WHJ3ZEpxOUFQcWpmdjFrLVEybVVYbDgwSlU3QUlxbWNsRDhRV0dvV2hXOVZLWWttal9kRmFJeTBRRXFoRk8yQ0hYYll6WXQ5X0hmQ05EN09rVTlfMVRyVEE?oc=5",
+   "published_utc": "2026-12-22T01:35:28+00:00",
+   "title_original": "Toray, Advanced Echem to set up Taiwan joint venture for semiconductor polyimide",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e6cd1e763219a06c"
   },
   {
    "source_id": "gn_kr_mk",
@@ -52005,75 +52073,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5bec726c743279f8"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Nissan Chemical to make materials in China for local chip production",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/nissan-chemical-to-make-materials-in-china-for-local-chip-production",
-   "published_utc": "2026-12-02T22:52:41.922433+00:00",
-   "title_original": "Nissan Chemical to make materials in China for local chip production",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6eb0f6c249913321"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "Japan's Rapidus to postpone mass production of high-end AI chips",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
-   "published_utc": "2026-12-02T22:52:41.922433+00:00",
-   "title_original": "Japan's Rapidus to postpone mass production of high-end AI chips",
-   "region": "japan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3bb5b674a0708b78"
-  },
-  {
-   "source_id": "yahoo_business",
-   "source_name": "Yahoo! ニュース 経済",
-   "title_en": "Bank of Japan likely to raise interest rate further to 1.5%",
-   "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
-   "published_utc": "2026-12-02T22:41:57+00:00",
-   "title_original": "日銀が追加利上げの公算 1.5%に",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a7e565061d58b705"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Bank of Japan likely to raise interest rates further to curb price inflation to 1.5% at December meeting (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmRuLTh1MFVjMzkxTzRSVDBZRG05dllYajZ2NFhRdlgyX09Ia3dHc3ZUc2dCcEFnbldROC1oaXFqMFV0YnZqZExBWXhmM0QtVEZGRmJIcjlfc2FFQVo3dnB0Mmt5Z2hNSm9xM3dHMVNUUlNVdXZjYm4wdWkwa2dQakFrRENNTlZiZzFhUVdR?oc=5",
-   "published_utc": "2026-12-02T22:11:59+00:00",
-   "title_original": "日銀、追加利上げの公算 物価上振れ抑制、1．5％に 12月会合 (時事通信)",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0d9144c7f88f10a"
   },
   {
    "source_id": "manual_ia",

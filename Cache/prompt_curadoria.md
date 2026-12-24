@@ -7,17 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T08:02:52.131057+00:00
+Última coleta: 2026-12-24T08:12:59.577019+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
+  🇯🇵 Japão          1062
   🇨🇳 China          934
-  🇹🇼 Taiwan         314
+  🇹🇼 Taiwan         316
   🇰🇷 Coreia do Sul  688
 
 ## O que já está no feed (não repita)
 
+  - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
+  - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
   - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
   - [china] US, China agree to extend trade truce for six months despite chip tensions
@@ -26,6 +28,7 @@ Total: 3000 manchetes
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
   - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
   - [china] U.S. Extends Trade Truce With China to July — WSJ
+  - [china] US, China trade truce lends Christmas lift to stocks By Reuters
   - [taiwan] Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president
   - [japan] Why has Prime Minister Takaichi avoided an "official press conference" more than a year after his "work, work.
   - [china] China, U.S. Agree to Extend Trade Truce for Six Months
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US and China extend trade truce by 6 months to July 10
   - [china] UK imports of prefabricated Chinese steel more than doubled in 2026
   - [china] China’s export curbs on mini jet engines punish Ukraine’s war effort
-  - [korea] Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead
-  - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
-  - [china] US and China Agree to Extend Trade Truce by Another Six Months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T08:02:52+00:00",
+      "published_utc": "2026-12-24T08:13:00+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
