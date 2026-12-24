@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-24T14:22:48.272227+00:00",
- "collected_at_utc": "2026-12-24T14:22:48.272227+00:00",
+ "generated_at_utc": "2026-12-24T14:33:09.691255+00:00",
+ "collected_at_utc": "2026-12-24T14:33:09.691255+00:00",
  "degraded": false,
- "sources_ok": 40,
+ "sources_ok": 38,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 674
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 32.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,6 +19,22 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
+   "newest": ""
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 0,
+   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -83,7 +99,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T14:11:47+00:00"
+   "newest": "2026-12-24T14:23:18+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -174,22 +190,6 @@
    "newest": "2026-12-23T23:48:40+00:00"
   },
   {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-24T22:35:35+09:00"
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 60,
-   "error": "",
-   "newest": "2026-12-24T22:54:31+09:00"
-  },
-  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:51:53+00:00"
+   "newest": "2026-12-24T13:19:26+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T14:21:00+00:00"
+   "newest": "2026-12-24T14:31:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,9 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 482
+  "ked_global": 483,
+  "nhk_politics": 1,
+  "nhk_economy": 1
  },
  "items": [
   {
@@ -452,9 +454,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
+   "source_name": "中国新闻网",
    "title_en": "The People's Bank of China launched a 200 billion yuan MLF operation on the 25th",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVd3ZVhzRmI2bG1TTkxaTVNIMUZKa3AySERSa2ZVdWRaUFlrTDVBMmgwWnQxdkxyRU41czRCbk0tbnFsSDdKUE1XR0hxUzFaVVBFb1VLNjlRakQtQU9oQjUzaF9MX0lrVXBPZXpGX0hOWTVIU0YweklyYk42UnJIRFdJd2xGOTJP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QQWpKdXlscXhFRWxJa0ZoQmhMV2JuZFpSeUdWOWxqWjh2cHAxU09NTy1DRG10WVJtWXIxX25ydU5UT2lmdGVhaGZWaHJrV0kwSl9xM1ZGdnY1bHZ0QWFPSV90N19aRVp5?oc=5",
    "published_utc": "2026-12-24T13:21:42+00:00",
    "title_original": "中国央行25日开展2000亿元MLF操作",
    "region": "china",
@@ -466,7 +468,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "53079260b94fdeb6"
+   "id": "06835aa8bbdbae8c"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4159,9 +4161,9 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the beginning of this fiscal year...Prime Minister Takaichi ``We were able to respond to new fiscal demands'' (Yomiuri Shimbun Online)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDdza1FOMDBRcGVwLXl3bDVpRkFWS1lyM2kxb08wS0hicmRuYWJDV09MNG84YVZzTTgtYmJOUC1zaHZwMG43Y09PNkZGaTJuYVJ1RS1KZDQxMEVfUEtUQUxCYkNEcjltU0U2SEZRZDFWcTltSV9UYUxjMEV1VkFjV2R4R2ZnVW5h?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXZGMW1leUYtU2lZaTZJOFo0TzZzd0psTGd2S3dveTV5NjdsVjhSSE5XV1NaNVJSQjRGdGphcVBleUlxSldkWmFBdVEwU3pwZTRpZjBQZWFweEZITk1hbGdSR216VWNnc0RsLWdIRFhxX0JWM0VBWE95WHBGbVhnTkt3UU94WG5tUXNuRVN3?oc=5",
    "published_utc": "2026-12-23T08:59:51+00:00",
-   "title_original": "来年度予算案１５１・７兆円、今年度当初から３０兆円近く増…高市首相「新しい財政需要に対応できた」（読売新聞オンライン）",
+   "title_original": "来年度予算案１５１・７兆円、今年度当初から３０兆円近く増…高市首相「新しい財政需要に対応できた」 (読売新聞オンライン)",
    "region": "japan",
    "topics": [
     "fiscal",
@@ -4171,7 +4173,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "db84024a694a0cfe"
+   "id": "7e0614acba9c302b"
   },
   {
    "source_id": "gn_tw_cna",
