@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T09:33:09.299991+00:00",
- "collected_at_utc": "2026-12-24T09:33:09.299991+00:00",
+ "generated_at_utc": "2026-12-24T09:42:52.778514+00:00",
+ "collected_at_utc": "2026-12-24T09:42:52.778514+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1056,
-  "china": 942,
+  "china": 943,
   "taiwan": 319,
-  "korea": 683
+  "korea": 682
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -73,15 +73,15 @@
    "source_id": "focus_taiwan",
    "name": "Focus Taiwan (CNA)",
    "ok": true,
-   "count": 51,
+   "count": 54,
    "error": "",
-   "newest": "2026-12-24T15:30:48+08:00"
+   "newest": "2026-12-24T17:16:57+08:00"
   },
   {
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-24T09:24:56+00:00"
   },
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T18:17:01+09:00"
+   "newest": "2026-12-24T18:32:59+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:40:49+00:00"
+   "newest": "2026-12-24T09:09:25+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T09:32:32+00:00"
+   "newest": "2026-12-24T09:40:49+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T05:21:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 453
+  "ked_global": 454
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001172:0-stock-futures-edge-higher-after-u-s-china-extend-trade-truce/",
+   "published_utc": "2026-12-24T09:33:00+00:00",
+   "title_original": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1b43c988d5ebf4ea"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Stock futures edge higher as U.S. and China extend trade truce",
+   "url": "https://www.tradingview.com/news/seekingalpha:032155c47094b:0-stock-futures-edge-higher-as-u-s-and-china-extend-trade-truce/",
+   "published_utc": "2026-12-24T09:32:31+00:00",
+   "title_original": "Stock futures edge higher as U.S. and China extend trade truce",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "8e818bdce96d57e7"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "36Kr",
@@ -416,6 +450,24 @@
    "live_wire": true,
    "manual": false,
    "id": "6d4d3839577432d1"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China urges US not to implement chip bill, confirms 6-month trade truce extension",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlI4RV9CUzNJX1JqS3F0SWlQX3BkZEJEaEJtYjRVTjZ0NVFodUx4Vnd2RFZmc2pMbTdFSHNXYlhVMkp0MFV4NWJ1NWNPUWhpZk5ya2xEbkhzSkhyM21XYUxNTTgxb0JSUlk3SzZxbzRDQTUxelpSeFAyTjZRUXVuTHNpWm0wQ1hNVEJoeHYzbkJlaW1Pb0FwN1FhWlFrazFoSnRHYUdiTFoyb1hVdzBJWktQS2FuOWgtbGwzY2V5OVN4UQ?oc=5",
+   "published_utc": "2026-12-24T09:09:25+00:00",
+   "title_original": "China urges US not to implement chip bill, confirms 6-month trade truce extension",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f6bfa5b5f2ceb4a1"
   },
   {
    "source_id": "tradingview_live",
@@ -1789,40 +1841,6 @@
    "live_wire": false,
    "manual": false,
    "id": "27796e0c7fe80868"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Copper rises as Chile orders mine closure, US-China trade truce extended",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z026:0-copper-rises-as-chile-orders-mine-closure-us-china-trade-truce-extended/",
-   "published_utc": "2026-12-24T03:01:56+00:00",
-   "title_original": "Copper rises as Chile orders mine closure, US-China trade truce extended",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b8ec6c9996f81d2f"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
-   "url": "https://www.tradingview.com/news/stocktwits:36146d8c8094b:0-dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus/",
-   "published_utc": "2026-12-24T03:01:49+00:00",
-   "title_original": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9ff71eccbffcfea5"
   },
   {
    "source_id": "focus_taiwan",
@@ -5391,6 +5409,24 @@
    "live_wire": false,
    "manual": false,
    "id": "de2d1b8e2798452f"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXhPREN5S1Z2ZFpZVmFqcHR3SFU1ZkY1VW85ZVlMWV8xazJlLTVxUFA1WUNoNnpIeTN3ZGtFUGhPNHdiaGp3b1RPTkZxYlZva3hDMDkyWWxrbHowMGtwdWhHWUozMnNxQXJRRzVqVUtpWENBZFNfNGxVRERHQWdyNnc2c3RGelp1U2xPa1pqRQ?oc=5",
+   "published_utc": "2026-12-23T00:32:06+00:00",
+   "title_original": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ef52111accfad656"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52041,41 +52077,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bf1a0595f2afeb9f"
-  },
-  {
-   "source_id": "korea_herald_biz",
-   "source_name": "Korea Herald Business",
-   "title_en": "Gov't tightens oversight of cross-border crypto transfers under new FX rules",
-   "url": "https://www.koreaherald.com/article/10957622",
-   "published_utc": "2026-12-03T00:44:16+00:00",
-   "title_original": "Gov't tightens oversight of cross-border crypto transfers under new FX rules",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d4c8fc764040ce50"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "东方财富网",
-   "title_en": "The central bank announced: It will launch an 800 billion yuan buyout reverse repurchase operation with a period of 3 months.",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnZvYU5oT1BxU3E1d21fd09hYTVxdTlac0JObjBISmNMM0QyeWNFTWx4WG02aTFuS091bmxCMEtEZFdqd2dLSTJkVWVrR01McFBDelZlZDNvZnQ0MjFKWGNnMVhMVGs?oc=5",
-   "published_utc": "2026-12-03T00:32:35+00:00",
-   "title_original": "央行预告：开展8000亿元买断式逆回购操作 期限为3个月",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "cbebc3d12db480a8"
   },
   {
    "source_id": "manual_ia",
