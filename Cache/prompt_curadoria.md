@@ -7,16 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T09:02:50.497595+00:00
+Última coleta: 2026-12-24T09:12:53.898764+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          936
+  🇯🇵 Japão          1058
+  🇨🇳 China          939
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  686
+  🇰🇷 Coreia do Sul  684
 
 ## O que já está no feed (não repita)
 
+  - [china] Rare earth stocks drop as U.S.-China trade truce extension eases supply fears
+  - [china] Total assets of China's central SOEs surpass 100 trln yuan for 1st time
+  - [japan] The mainstream budget for Christmas cakes is ``less than 5,000 yen.'' Some stores have raised prices for the s
+  - [china] U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
   - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [japan] At 3:00 p.m., the dollar was flat at around 161 yen, limited impact from Bank of Japan governor's remarks (Reu
   - [japan] Budget for FY 2017 and second supplementary budget for FY 2016 to be decided tomorrow; Prime Minister Takaichi
   - [japan] Budget for FY2017 and second supplementary budget for FY2016 to be decided tomorrow Prime Minister Takaichi: `
-  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
-  - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
-  - [korea] SK hynix commits $10B to AI and semiconductor investments in 2027
-  - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T09:02:50+00:00",
+      "published_utc": "2026-12-24T09:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

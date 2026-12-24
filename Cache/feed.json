@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T09:02:50.497595+00:00",
- "collected_at_utc": "2026-12-24T09:02:50.497595+00:00",
+ "generated_at_utc": "2026-12-24T09:12:53.898764+00:00",
+ "collected_at_utc": "2026-12-24T09:12:53.898764+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1059,
-  "china": 936,
+  "japan": 1058,
+  "china": 939,
   "taiwan": 319,
-  "korea": 686
+  "korea": 684
  },
- "elapsed_s": 34.1,
+ "elapsed_s": 34.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T09:01:26+00:00"
+   "newest": "2026-12-24T09:09:34+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T06:36:21+00:00"
+   "newest": "2026-12-24T09:02:51+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T17:59:09+09:00"
+   "newest": "2026-12-24T18:02:29+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T03:51:58+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:46:59+00:00"
+   "newest": "2026-12-24T07:56:16+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T09:01:57+00:00"
+   "newest": "2026-12-24T09:10:59+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T05:21:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -283,7 +283,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:06:16+00:00"
+   "newest": "2026-12-24T09:06:15+00:00"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:00:38+00:00"
+   "newest": "2026-12-24T09:05:01+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:19:35+00:00"
+   "newest": "2026-12-24T09:01:00+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,79 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 450
+  "ked_global": 451
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
+   "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
+   "published_utc": "2026-12-24T09:09:34+00:00",
+   "title_original": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6d4d3839577432d1"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Total assets of China's central SOEs surpass 100 trln yuan for 1st time",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oUDAxVGpkRnQ2cFpTQldLR0owYnBWSWkzUDVobk4zX241MG0zS2lDSU5YeDVEZ3NKRmp1bDZPZXNSUGE3MXMzdlR3dkQzc3ZKTWZxTTQtUWRTeV9PZHl4a1I5bENPOTYyT1JJejFQRE5oZ0xyNlprb3NYN24?oc=5",
+   "published_utc": "2026-12-24T09:06:15+00:00",
+   "title_original": "Total assets of China's central SOEs surpass 100 trln yuan for 1st time",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c9ca83e198f85cb5"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The mainstream budget for Christmas cakes is ``less than 5,000 yen.'' Some stores have raised prices for the second year in a row due to soaring prices.Department stores in Fukuoka city (TNC TV West Japan)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41OHJ0bzA3alBCbjdTS3hBNldCdHB0N0stZ0I0RVdZUHo2a2V1SXlKeGk2X2JhQkU0bktFZWR1OUhvc2d3MXIycEtwTmQwUkZ4Z29kVzNOc3lsd0JhaVVMbWpTS09LRXdMd0FIRXlTREJNT1l6Mm1aWXM3WE15NEk?oc=5",
+   "published_utc": "2026-12-24T09:05:01+00:00",
+   "title_original": "クリスマスケーキの予算「5000円以下」が主流 物価高騰で2年連続値上げの店舗も 福岡市内のデパート（TNCテレビ西日本）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4c119cc6d059ec05"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
+   "url": "https://www.investing.com/news/economy-news/us-inflation-sticky-washingtonbeijing-truce-extended--whats-moving-markets-5103707",
+   "published_utc": "2026-12-24T09:02:51+00:00",
+   "title_original": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
+   "region": "china",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8045cda42765bc84"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -5151,7 +5221,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -5163,7 +5233,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52004,75 +52074,6 @@
    "live_wire": false,
    "manual": false,
    "id": "8457708cc883e01b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest rate hike?",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1MXFmQmRhM0Zad0JoekRGLUdIMWh4WnFmMEVOZkRDdHpGVEpIUnZsQnM4NkUzbXZIbVptYUJkLXpKZUd1T0plRlBQQ20?oc=5",
-   "published_utc": "2026-12-03T00:30:40+00:00",
-   "title_original": "日銀の追加利上げで、生活への影響として何に最も注目しますか？",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "08dfa83045edf57c"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Family's Budget for Next Year Set at 2.1648 Trillion Won",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sWmRfVFlvZ1lsVkFBNW5felFNZDJPU3hiTk5JY1UxX1VvTUpEZ3AzbjY1cHkzQ2xHX0dEbG9TRlBwNnEycDhfRUFHMVkxRDB6UGc?oc=5",
-   "published_utc": "2026-12-03T00:29:36+00:00",
-   "title_original": "Outreach Counseling for Stalking Victims, Expanded Childcare Services ... Ministry of Gender Equality and Family's Budget for Next Year Set at 2.1648 Trillion Won",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "145f935af00b9b38"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "KONA I Shares Hit Limit as Local Currency Budget Rises 123%",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2TXhiQ0ZsNzhhdDdYSFVpaGMtOFlrYWU0a1lBNVV5NGlPV1A3a0VkY3NtRG1ydHJlOGl3MzZDdklVUjdFRTNJRUpCRTBfaG8?oc=5",
-   "published_utc": "2026-12-03T00:28:45+00:00",
-   "title_original": "KONA I Shares Hit Limit as Local Currency Budget Rises 123%",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "236e83369b302003"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "What do you pay most attention to as the impact on your daily life of the Bank of Japan's additional interest rate hike? List of comments for (everyone's opinions)",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsWnkwc2dkUExPdnY2VU02c0JCRGN0RklrMWFyOV85RExudml1cFpudzV3R0pYdHY3TU0wcl9ZWGV3eHRqalRpSXFOQkdjeTVsLVFvWFBsWjQ?oc=5",
-   "published_utc": "2026-12-03T00:19:00+00:00",
-   "title_original": "日銀の追加利上げで、生活への影響として何に最も注目しますか？（みんなの意見）のコメント一覧",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "86205b70be0174c9"
   },
   {
    "source_id": "manual_ia",
