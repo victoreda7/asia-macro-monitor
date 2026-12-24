@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T13:12:53.237100+00:00
+Última coleta: 2026-12-24T13:23:09.959798+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1057
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
   - [japan] Yen Slides Against Majors
   - [japan] Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] Stock futures edge higher as U.S. and China extend trade truce
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
-  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T13:12:53+00:00",
+      "published_utc": "2026-12-24T13:23:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
