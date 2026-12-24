@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T06:32:52.917832+00:00",
- "collected_at_utc": "2026-12-24T06:32:52.917832+00:00",
+ "generated_at_utc": "2026-12-24T06:42:48.710108+00:00",
+ "collected_at_utc": "2026-12-24T06:42:48.710108+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 931,
+  "japan": 1063,
+  "china": 932,
   "taiwan": 315,
   "korea": 690
  },
- "elapsed_s": 35.7,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T06:05:15+00:00"
+   "newest": "2026-12-24T06:40:14+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T15:23:16+09:00"
+   "newest": "2026-12-24T15:32:48+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 29,
    "error": "",
-   "newest": "2026-12-24T01:44:43+00:00"
+   "newest": "2026-12-24T03:51:58+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T06:32:13+00:00"
+   "newest": "2026-12-24T06:40:50+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:19:42+00:00"
+   "newest": "2026-12-24T02:18:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 434
+  "ked_global": 435
  },
  "items": [
   {
@@ -536,6 +536,23 @@
    "live_wire": true,
    "manual": false,
    "id": "831e9e76a60368d8"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have Isn’t China, It’s the Fed’",
+   "url": "https://www.tradingview.com/news/benzinga:5bb423698094b:0-trump-turns-on-the-fed-again-says-us-should-have-lowest-interest-rates-in-the-world-biggest-problem-we-have-isn-t-china-it-s-the-fed/",
+   "published_utc": "2026-12-24T05:33:03+00:00",
+   "title_original": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have Isn’t China, It’s the Fed’",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "abf344ffd2bed7db"
   },
   {
    "source_id": "ft",
@@ -852,6 +869,24 @@
    "live_wire": false,
    "manual": false,
    "id": "983d0d425bbbdc5a"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China confirms 6-month US trade truce extension despite tensions over chip bill",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlI4RV9CUzNJX1JqS3F0SWlQX3BkZEJEaEJtYjRVTjZ0NVFodUx4Vnd2RFZmc2pMbTdFSHNXYlhVMkp0MFV4NWJ1NWNPUWhpZk5ya2xEbkhzSkhyM21XYUxNTTgxb0JSUlk3SzZxbzRDQTUxelpSeFAyTjZRUXVuTHNpWm0wQ1hNVEJoeHYzbkJlaW1Pb0FwN1FhWlFrazFoSnRHYUdiTFoyb1hVdzBJWktQS2FuOWgtbGwzY2V5OVN4UdIBwgFBVV95cUxQNFRhNERGeExxcWU0c2NTQURhb1pHc1JIb29kemNtVk5tcmJfUUlYaUh3VXlSUWxRN0pISDBaZVRDTEd4Znc2X2o2TGt4VGlEWlJRanBPeURkX1NpQ3ZSZmthb0JKQ2VUN0lJRDhfU0Y3eWplcFZrRG9LNFRYbmppUmZTMmhuU3lJeXRNaTMwaW1tQ1B2MExFeHVfc3F5T3RDSzZwV19BTXBNcmV5UjVDalQ2TGJrWERkMmpQLTVTZFJPUQ?oc=5",
+   "published_utc": "2026-12-24T04:40:49+00:00",
+   "title_original": "China confirms 6-month US trade truce extension despite tensions over chip bill",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "8c9175f6593d4d17"
   },
   {
    "source_id": "tradingview_live",
@@ -1476,23 +1511,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0deccf768017d98a"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS",
-   "url": "https://www.tradingview.com/news/dpa_afx:d1bef5ef49afb:0-china-pboc-conducts-cny58-5-bln-via-o-n-reverse-repo-thurs/",
-   "published_utc": "2026-12-24T01:38:54+00:00",
-   "title_original": "CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "36d6f612ffdb6089"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2168,8 +2186,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2182,7 +2200,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -3345,8 +3363,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3360,7 +3378,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -9874,23 +9892,6 @@
    "id": "46ed2c40b149dc58"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
-   "published_utc": "2026-12-21T02:09:00+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c500cfe10b7ebb5a"
-  },
-  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -11543,6 +11544,23 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
+   "published_utc": "2026-12-19T07:37:21+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -52053,23 +52071,6 @@
    "live_wire": false,
    "manual": false,
    "id": "66aa49b5cc942dcd"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Yen exchange rate: Temporarily in the mid-161 yen range to $1, with heightened concerns about market intervention",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85393",
-   "published_utc": "2026-12-02T20:23:28+00:00",
-   "title_original": "円相場 一時1ドル＝161円台半ば 市場介入への警戒感も高まる",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "45f101902bf68f9f"
   },
   {
    "source_id": "manual_ia",

@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T06:32:52.917832+00:00
+Última coleta: 2026-12-24T06:42:48.710108+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          931
+  🇯🇵 Japão          1063
+  🇨🇳 China          932
   🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  690
 
@@ -28,6 +28,7 @@ Total: 3000 manchetes
   - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
   - [korea] SK hynix commits $10B to AI and semiconductor investments in 2027
   - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
+  - [china] Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have
   - [china] US and China agree 6-month extension to trade truce
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
   - [china] US, China agree to extend trade truce for six months despite chip tensions
@@ -46,6 +47,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices "act as upward pressure on prices" (Yomiuri Shimb
   - [japan] JGB yields steady as market soothed by government's issuance plan
   - [china] Developing | China confirms 6-month US trade truce extension despite tensions over chip bill
+  - [china] China confirms 6-month US trade truce extension despite tensions over chip bill
   - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
   - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
-  - [japan] AI, “key points” for deciding interest rate hikes and the Bank of Japan governor (Kyodo News)
-  - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T06:32:53+00:00",
+      "published_utc": "2026-12-24T06:42:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
