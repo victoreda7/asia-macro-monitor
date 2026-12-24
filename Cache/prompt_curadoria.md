@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T08:22:52.442003+00:00
+Última coleta: 2026-12-24T08:32:53.477731+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1061
+  🇯🇵 Japão          1062
   🇨🇳 China          936
   🇹🇼 Taiwan         317
-  🇰🇷 Coreia do Sul  686
+  🇰🇷 Coreia do Sul  685
 
 ## O que já está no feed (não repita)
 
+  - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
+  - [japan] Japan futures close at over 15-year high on US-China trade truce extension
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
   - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
   - [china] Rare Earth Stocks Trend Overnight as US-China Trade Truce Cools Rally: USAR, UUUU, CRML in Focus
   - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
-  - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
-  - [korea] Sebo Manufacturing Engineering Construction Wins 87.6 Billion Won Order
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T08:22:52+00:00",
+      "published_utc": "2026-12-24T08:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
