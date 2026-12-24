@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T11:12:51.605967+00:00",
- "collected_at_utc": "2026-12-24T11:12:51.605967+00:00",
+ "generated_at_utc": "2026-12-24T11:22:51.320321+00:00",
+ "collected_at_utc": "2026-12-24T11:22:51.320321+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 680
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T10:52:43+00:00"
+   "newest": "2026-12-24T10:49:41+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-24T11:08:13+00:00"
+   "newest": "2026-12-24T11:02:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T10:05:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T11:01:53+00:00"
+   "newest": "2026-12-24T11:21:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T05:21:26+00:00"
+   "newest": "2026-12-24T08:21:50+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 463
+  "ked_global": 464
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
+   "url": "https://www.tradingview.com/news/stocktwits:9d2daec26094b:0-singapore-to-reportedly-charge-nvidia-customer-megaspeed-as-alleged-china-chip-smuggling-scandal-widens/",
+   "published_utc": "2026-12-24T11:08:52+00:00",
+   "title_original": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "ba08a30ca003c475"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
@@ -451,8 +468,8 @@
    "id": "961fc600fd2e6e67"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -467,7 +484,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -641,24 +658,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe830f0035f73cad"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36Kr",
-   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zNU15U2JSSkJjWERfTEdGNS1jVl8zbzB1OHhqUk9TTHBrNU1nTzdLbEVWZjZxNjQzRHYxRE5YWkcxRTgyUGVDOVRGN0VPcWdoR0FVeGtaX2kzYnA2ajBpRg?oc=5",
-   "published_utc": "2026-12-24T09:30:35+00:00",
-   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e033fc4ce40bbf69"
   },
   {
    "source_id": "investing_econ",
@@ -868,6 +867,25 @@
    "live_wire": true,
    "manual": false,
    "id": "9b3bc4a06b6b8dfc"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "AI-related demand and investment “Important points to check”: Bank of Japan governor decides to raise interest rates (Asahi Shimbun)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XMHltX1JZLXZMYjVvRWNGaUZ4WlRaX0xzWTRRSG9kblhYZVhwUWhfeUFzNTNiZjZjTGFVazlERkp3bEZzOUVyR01vVzNqTGxDVUYzSGZTeVRmS2tJMzQ4OUhUX2F4cDlacDlUcWZrZEVEalhOeFJOejhWRklGZnM?oc=5",
+   "published_utc": "2026-12-24T08:35:40+00:00",
+   "title_original": "AI関連需要と投資「重要な点検ポイント」日銀総裁、利上げ判断で（朝日新聞）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b2fe3d47b92d9583"
   },
   {
    "source_id": "tradingview_live",
@@ -2816,8 +2834,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2830,7 +2848,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -2952,6 +2970,24 @@
    "live_wire": true,
    "manual": false,
    "id": "efbdad605aa818c0"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlbW1mZUFia0JNendzem52c3lhTUdQREJxNm8xZU4tN2F6SVkwUlpCT0oxQ0FheWZpbnVLN015OTlIVXVPZVhHR1A0cVJaemxuSGFrMWxScEVhME0?oc=5",
+   "published_utc": "2026-12-23T17:28:00+00:00",
+   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "479ab343c7626cf3"
   },
   {
    "source_id": "tradingview_live",
@@ -3976,8 +4012,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3991,7 +4027,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52046,41 +52082,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2ed97c9e09de8f82"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com",
-   "title_en": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation By Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3lkM0ZySlZkdm1YVkxvcFNkcjJoaXdCcWFDajdGMzZ3SWNMV1R3SE1CdmNIZ1N6UUh2YWxUZlh0dDA1ZTJhdVVkdzRiRkxvdjFvNmxVVE9lMHQyX1lXcGU0UEhoUW5Ub0wydl9xNkRmTzdtMG8wNXl1QTNGbXJkWWFTejBJNzBKeVdFR1FNaURJWnVyb1ZCb0M1TDhSQTVMb1J6eEpZVFRvZGlrYVhqVE0zR0VQdlJCSEJpdC1UQThBUQ?oc=5",
-   "published_utc": "2026-12-03T01:50:47+00:00",
-   "title_original": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation By Reuters",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "4b932eaa6a904f4a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中国新闻网",
-   "title_en": "On December 3, the central bank launched a 451 billion yuan overnight reverse repurchase operation.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNTFwNmJpQkV2RUdZcUllUk5zVUNNY05FRk5uS2QyX1h6eEhzZHJrLWRCUVVpTjllOHkyWkVidDV6RkpIdmNhY2JBdUs5QnYxMUpUazlHOUhEVDhHbEwzdy1yc21EamM1?oc=5",
-   "published_utc": "2026-12-03T01:36:02+00:00",
-   "title_original": "12月3日央行开展4510亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "08e8e39cb8e64a5b"
   },
   {
    "source_id": "manual_ia",

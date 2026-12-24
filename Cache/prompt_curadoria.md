@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T11:12:51.605967+00:00
+Última coleta: 2026-12-24T11:22:51.320321+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens
   - [japan] Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk
   - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
@@ -34,7 +35,6 @@ Total: 3000 manchetes
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
-  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
@@ -47,6 +47,7 @@ Total: 3000 manchetes
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
   - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
+  - [japan] AI-related demand and investment “Important points to check”: Bank of Japan governor decides to raise interest
   - [japan] Japan futures close at over 15-year high on US-China trade truce extension
   - [korea] Export-Import Bank Seeks to Split Hanwha Ocean's 1.3 Trillion Won Perpetual Bonds
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
-  - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T11:12:52+00:00",
+      "published_utc": "2026-12-24T11:22:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
