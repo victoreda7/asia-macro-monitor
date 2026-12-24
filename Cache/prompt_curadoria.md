@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T18:52:49.475828+00:00
+Última coleta: 2026-12-24T19:02:50.174823+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1052
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports
   - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock Futures Rise After U.S., China Extend Trade Truce — Update
   - [china] China to Refine Trade-In Subsidies in 2027 as Spending Boost Fades
-  - [china] The central bank will launch 200 billion yuan MLF operation tomorrow
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T18:52:49+00:00",
+      "published_utc": "2026-12-24T19:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
