@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T06:42:48.710108+00:00
+Última coleta: 2026-12-24T06:52:47.746725+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] US, China trade truce lends Christmas lift to stocks
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Of
   - [japan] Today's Oha Biz 12/24 (Thursday) Next year's budget proposal General account is the largest ever
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
@@ -31,7 +33,6 @@ Total: 3000 manchetes
   - [china] Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have
   - [china] US and China agree 6-month extension to trade truce
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Rare Earth Stocks Trend Overnight as US-China Trade Truce Cools Rally: USAR, UUUU, CRML in Focus
   - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
   - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
@@ -41,7 +42,6 @@ Total: 3000 manchetes
   - [china] China’s export curbs on mini jet engines punish Ukraine’s war effort
   - [korea] Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead
   - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
-  - [china] US, China trade truce lends Christmas lift to stocks
   - [china] US and China Agree to Extend Trade Truce by Another Six Months
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices "act as upward pressure on prices" (Yomiuri Shimb
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T06:42:49+00:00",
+      "published_utc": "2026-12-24T06:52:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
