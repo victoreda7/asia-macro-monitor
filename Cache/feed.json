@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T14:02:51.720588+00:00",
- "collected_at_utc": "2026-12-24T14:02:51.720588+00:00",
+ "generated_at_utc": "2026-12-24T14:13:10.040065+00:00",
+ "collected_at_utc": "2026-12-24T14:13:10.040065+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1055,
+  "japan": 1056,
   "china": 952,
   "taiwan": 318,
-  "korea": 675
+  "korea": 674
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 52.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T13:56:34+00:00"
+   "newest": "2026-12-24T14:08:52+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T10:05:35+00:00"
+   "newest": "2026-12-24T07:54:59+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:51:53+00:00"
+   "newest": "2026-12-24T12:42:36+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T14:00:40+00:00"
+   "newest": "2026-12-24T14:11:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 480
+  "ked_global": 481
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Mace News",
+   "title_en": "Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient",
+   "url": "https://www.tradingview.com/news/macenews:a240d7160094b:0-preview-forecasters-see-japanese-industrial-production-bouncing-back-in-november-as-exports-resilient/",
+   "published_utc": "2026-12-24T14:02:00+00:00",
+   "title_original": "Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient",
+   "region": "japan",
+   "topics": [
+    "activity",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cd9361210b7b09ed"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-inch-towards--1month-highs-as-uschina-truce-fuels-6day-rally-5103670",
+   "published_utc": "2026-12-24T13:51:14+00:00",
+   "title_original": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b0ccc2a2d01f03ff"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -362,23 +397,6 @@
    "live_wire": true,
    "manual": false,
    "id": "cdfd106580397cee"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
-   "url": "https://www.investing.com/news/stock-market-news/european-shares-inch-towards--1month-highs-as-uschina-truce-fuels-6day-rally-5103670",
-   "published_utc": "2026-12-24T13:34:54+00:00",
-   "title_original": "European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b0ccc2a2d01f03ff"
   },
   {
    "source_id": "tradingview_live",
@@ -1914,23 +1932,6 @@
    "id": "3571932ca290eb3f"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "SK hynix commits $10B to AI and semiconductor investments in 2027",
-   "url": "https://www.tradingview.com/news/seekingalpha:a38407a5c094b:0-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027/",
-   "published_utc": "2026-12-24T05:53:35+00:00",
-   "title_original": "SK hynix commits $10B to AI and semiconductor investments in 2027",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b3da266b5be787ec"
-  },
-  {
    "source_id": "ft",
    "source_name": "Financial Times",
    "title_en": "US and China agree 6-month extension to trade truce",
@@ -2036,7 +2037,7 @@
    "id": "ad42a32ef64c30c4"
   },
   {
-   "source_id": "gn_jp_reuters",
+   "source_id": "gn_cn_reuters",
    "source_name": "Reuters",
    "title_en": "US, China trade truce lends Christmas lift to stocks",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
@@ -2050,7 +2051,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5a98d12b7447e8c8"
+   "id": "ac951e6d2d04f3fa"
   },
   {
    "source_id": "gn_asia_bloomberg",

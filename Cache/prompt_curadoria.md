@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T14:02:51.720588+00:00
+Última coleta: 2026-12-24T14:13:10.040065+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
+  🇯🇵 Japão          1056
   🇨🇳 China          952
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  675
+  🇰🇷 Coreia do Sul  674
 
 ## O que já está no feed (não repita)
 
-  - [china] Gazprom says gas exports to China to rise to 39.5 bcm in 2026
+  - [japan] Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
+  - [china] Gazprom says gas exports to China to rise to 39.5 bcm in 2026
   - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
   - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
   - [china] The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the seco
-  - [china] US-China trade truce gives stocks Christmas lift By Reuters
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T14:02:52+00:00",
+      "published_utc": "2026-12-24T14:13:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
