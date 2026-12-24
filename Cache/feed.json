@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T02:13:10.241422+00:00",
- "collected_at_utc": "2026-12-24T02:13:10.241422+00:00",
+ "generated_at_utc": "2026-12-24T02:22:53.770129+00:00",
+ "collected_at_utc": "2026-12-24T02:22:53.770129+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 692
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 34.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T02:40:11+00:00"
+   "newest": "2026-12-24T00:47:14+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T02:02:24+00:00"
+   "newest": "2026-12-24T02:18:53+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T21:43:38+00:00"
+   "newest": "2026-12-23T21:19:49+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T01:54:31+00:00"
+   "newest": "2026-12-24T02:14:36+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T02:12:34+00:00"
+   "newest": "2026-12-24T02:22:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 408
+  "ked_global": 409
  },
  "items": [
   {
@@ -2053,23 +2053,6 @@
    "live_wire": true,
    "manual": false,
    "id": "edc6ab3e1ce97c9f"
-  },
-  {
-   "source_id": "gn_kr_reuters",
-   "source_name": "Reuters",
-   "title_en": "South Korean plan to move central bank out of Seoul sparks union protest",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
-   "published_utc": "2026-12-23T11:06:44+00:00",
-   "title_original": "South Korean plan to move central bank out of Seoul sparks union protest",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5e8c7d675f8684e3"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -3891,6 +3874,23 @@
    "live_wire": false,
    "manual": false,
    "id": "f3413527fe7014f1"
+  },
+  {
+   "source_id": "gn_kr_reuters",
+   "source_name": "Reuters",
+   "title_en": "South Korean plan to move central bank out of Seoul sparks union protest",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+   "published_utc": "2026-12-23T01:07:00+00:00",
+   "title_original": "South Korean plan to move central bank out of Seoul sparks union protest",
+   "region": "korea",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "5e8c7d675f8684e3"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -6692,6 +6692,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "Central Bank: Launched 247 billion yuan overnight reverse repurchase on December 22",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKakZMS2doMXBuQXRZb3RGSUFrSjg3ZXdWNmdnYkdBWS1GZFBOdS1JNGJwczNvNFFZUnNmcUUwNWxCdmt4eXg1RERBZ1B5U3dSaGptRVdR?oc=5",
+   "published_utc": "2026-12-22T01:28:36+00:00",
+   "title_original": "央行：12月22日开展了2470亿元隔夜逆回购",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4cda43cb4e276575"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank launched a 247 billion yuan overnight reverse repurchase operation in the open market on December 22.",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5udTBOanlRSmZrRnJZS1dUZUpuNDk1NWNobFVlaTdUYkl6S1lWX2xMNTdjRUcxQXg3RVRtM2x5Yi0wb0REZEdDVTlfaEhCeGZIQkdpUXhGT1VJS0djSDZSWmZR?oc=5",
@@ -9000,6 +9018,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "QQ News",
+   "title_en": "Central Bank: Launched 396 billion yuan overnight reverse repurchase operation on December 21",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3Y0VnWURpNXZQbmVLZjE2TTlkNGUydGpYYUY2MFVpMmNQTHV3R3FTWGhDRDdlZmFpbTVkZ3ktTEdIcGh5RmtUUUpTaFVVamxjUTEtU1ZR?oc=5",
+   "published_utc": "2026-12-21T01:30:03+00:00",
+   "title_original": "央行：12月21日开展3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7fe6b1e659d72a4c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "证券之星",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation with an interest rate of 1.25%, the same as before_Company News_Finance",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSk1OOWlMYmI1X0FlMGhkZ2lOTURNa3gyVDFKSlFFQ0pLZ3JsenZJbTdhTzduWFdGQlpudTQyQzNEWVpNbnRzVzVjU1BSS2lzb05SZ2cyVklabHI2LTF0UA?oc=5",
@@ -9015,24 +9051,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fe554791158df617"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "Central Bank: Launched 396 billion yuan overnight reverse repurchase operation on December 21",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2F6c1BLU3EtR21SdnBDRG1IdG9tTXFvQWduR1A0SHd5bWdHTF9wU3duRVF2OTQtX0ptWWNsUW10Tm9mbXVWY1RkWWpSVXhOQ3NXQ1FZQnFfcDN0VTdWbDFKV0NESGJ5NkpOMHFnS3lIYVNBcng1NkxEUjFNVlE4UnRTZVZRVEs2MXk3Sw?oc=5",
-   "published_utc": "2026-12-21T01:29:00+00:00",
-   "title_original": "央行：12月21日开展3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "41e8e1c79f1a96cd"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52044,23 +52062,6 @@
    "live_wire": false,
    "manual": false,
    "id": "35d99c068f9d94f7"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Syngenta Group to raise $300 million in yuan bond, term sheet shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0PB:0-syngenta-group-to-raise-300-million-in-yuan-bond-term-sheet-shows/",
-   "published_utc": "2026-12-02T08:41:42+00:00",
-   "title_original": "Syngenta Group to raise $300 million in yuan bond, term sheet shows",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "974eb52c885fadcd"
   },
   {
    "source_id": "manual_ia",
