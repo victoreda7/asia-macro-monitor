@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T05:53:08.180345+00:00
+Última coleta: 2026-12-24T06:03:09.220060+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
+  🇯🇵 Japão          1062
   🇨🇳 China          931
   🇹🇼 Taiwan         316
-  🇰🇷 Coreia do Sul  689
+  🇰🇷 Coreia do Sul  691
 
 ## O que já está no feed (não repita)
 
+  - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
+  - [korea] SK hynix commits $10B to AI and semiconductor investments in 2027
   - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
   - [china] US and China agree 6-month extension to trade truce
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
@@ -29,6 +31,7 @@ Total: 3000 manchetes
   - [korea] Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead
   - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
   - [china] US, China trade truce lends Christmas lift to stocks
+  - [china] US and China Agree to Extend Trade Truce by Another Six Months
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
   - [japan] JGB yields steady as market soothed by government's issuance plan
   - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
@@ -38,6 +41,7 @@ Total: 3000 manchetes
   - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
   - [china] China stocks slip to near 1-1/2-year low despite US trade truce extension
   - [china] China plans measures to stabilise property market in 2027, state media reports
+  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
   - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
   - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
-  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
-  - [china] Stock prices rise, positive impression of US-China trade war ``truce''
-  - [taiwan] Trump walks back remarks, says chips 'all come out of Taiwan'
-  - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T05:53:08+00:00",
+      "published_utc": "2026-12-24T06:03:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

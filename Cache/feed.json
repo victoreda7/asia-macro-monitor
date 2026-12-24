@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T05:53:08.180345+00:00",
- "collected_at_utc": "2026-12-24T05:53:08.180345+00:00",
+ "generated_at_utc": "2026-12-24T06:03:09.220060+00:00",
+ "collected_at_utc": "2026-12-24T06:03:09.220060+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
+  "japan": 1062,
   "china": 931,
   "taiwan": 316,
-  "korea": 689
+  "korea": 691
  },
- "elapsed_s": 35.5,
+ "elapsed_s": 53.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T05:30:25+00:00"
+   "newest": "2026-12-24T05:57:16+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -190,6 +174,22 @@
    "newest": "2026-12-23T07:37:00+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-24T12:42:53+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-24T15:01:01+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 29,
    "error": "",
-   "newest": "2026-12-24T03:51:58+00:00"
+   "newest": "2026-12-24T01:44:43+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T05:51:14+00:00"
+   "newest": "2026-12-24T06:01:09+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T05:39:51+00:00"
+   "newest": "2026-12-24T05:51:31+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,11 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 430,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 431
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "Asian markets climb on tech rebound, six-month U.S.-China trade truce extension",
+   "url": "https://www.tradingview.com/news/seekingalpha:f3197083f094b:0-asian-markets-climb-on-tech-rebound-six-month-u-s-china-trade-truce-extension/",
+   "published_utc": "2026-12-24T05:57:48+00:00",
+   "title_original": "Asian markets climb on tech rebound, six-month U.S.-China trade truce extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "3571932ca290eb3f"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "SK hynix commits $10B to AI and semiconductor investments in 2027",
+   "url": "https://www.tradingview.com/news/seekingalpha:a38407a5c094b:0-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027/",
+   "published_utc": "2026-12-24T05:53:35+00:00",
+   "title_original": "SK hynix commits $10B to AI and semiconductor investments in 2027",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b3da266b5be787ec"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
@@ -557,6 +589,23 @@
    "id": "266a6e42eb7477c8"
   },
   {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+   "published_utc": "2026-12-24T04:45:00+00:00",
+   "title_original": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f9e04b9f653820a6"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor Ueda says rising semiconductor prices will \"act as upward pressure on prices\" (Yomiuri Shimbun Online)",
@@ -713,6 +762,23 @@
    "live_wire": true,
    "manual": false,
    "id": "fc92b8595c235a10"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z031:0-bank-of-japan-highlights-ai-as-key-factor-affecting-rate-hike-schedule/",
+   "published_utc": "2026-12-24T04:16:21+00:00",
+   "title_original": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "94328bee276f5a2d"
   },
   {
    "source_id": "tradingview_live",
@@ -1113,6 +1179,23 @@
    "id": "ba7fb856fbdb66ae"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Korea’s security industry tops 20 tn won in sales, but exports fall",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWW81MG5KNnQ0N3BEbUVTOTNMd1VKcUNLQ3lpZXRPdU9SWkFka21paFZtVUhkOTRxYTQ4bFNQNU9ncl9KUjR4YnVNbHZ2el83b3FxU1ZUTQ?oc=5",
+   "published_utc": "2026-12-24T02:12:53+00:00",
+   "title_original": "Korea’s security industry tops 20 tn won in sales, but exports fall",
+   "region": "korea",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9f48784bc1a15880"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "South Korean stocks rebound on tech rally amid US-China trade truce extension",
@@ -1304,40 +1387,6 @@
    "id": "8e845f093ffa3638"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "Asian markets gain on Wall Street tech rally, US-China trade truce extension",
-   "url": "https://www.tradingview.com/news/cnbctv:0038b2fe1094b:0/",
-   "published_utc": "2026-12-24T01:31:39+00:00",
-   "title_original": "Asian markets gain on Wall Street tech rally, US-China trade truce extension",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "06d3b0a2960a6695"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z00H:0-japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows/",
-   "published_utc": "2026-12-24T01:29:42+00:00",
-   "title_original": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "aae8b3a2504f09bc"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
@@ -1389,23 +1438,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a28765cf719b884c"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z001:0-japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion-bloomberg-news/",
-   "published_utc": "2026-12-24T01:13:43+00:00",
-   "title_original": "Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "51debc27820846e2"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1737,23 +1769,6 @@
   {
    "source_id": "gn_asia_bloomberg",
    "source_name": "Bloomberg.com",
-   "title_en": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-   "published_utc": "2026-12-23T22:12:56+00:00",
-   "title_original": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f9e04b9f653820a6"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
    "title_en": "US, China to Extend Trade Truce by Six Months, Bessent Says",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
    "published_utc": "2026-12-23T22:12:56+00:00",
@@ -1992,8 +2007,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2006,7 +2021,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -3169,8 +3184,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3184,7 +3199,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52049,23 +52064,6 @@
    "live_wire": false,
    "manual": false,
    "id": "296fdb545ac6c172"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Crypto Briefing",
-   "title_en": "SBI VC Trade plans Bitcoin-backed yen loans for 2027",
-   "url": "https://www.tradingview.com/news/cryptobriefing:c22a71544094b:0-sbi-vc-trade-plans-bitcoin-backed-yen-loans-for-2027/",
-   "published_utc": "2026-12-02T16:34:24+00:00",
-   "title_original": "SBI VC Trade plans Bitcoin-backed yen loans for 2027",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b41128a0673aa159"
   },
   {
    "source_id": "manual_ia",
