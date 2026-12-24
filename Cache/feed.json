@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T06:22:52.581046+00:00",
- "collected_at_utc": "2026-12-24T06:22:52.581046+00:00",
+ "generated_at_utc": "2026-12-24T06:32:52.917832+00:00",
+ "collected_at_utc": "2026-12-24T06:32:52.917832+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1062,
-  "china": 932,
-  "taiwan": 316,
+  "japan": 1064,
+  "china": 931,
+  "taiwan": 315,
   "korea": 690
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 35.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T06:14:50+00:00"
+   "newest": "2026-12-24T06:22:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -131,7 +131,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T03:35:49+00:00"
+   "newest": "2026-12-23T11:37:51+00:00"
   },
   {
    "source_id": "korea_herald_biz",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T15:16:47+09:00"
+   "newest": "2026-12-24T15:23:16+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:48:52+00:00"
+   "newest": "2026-12-24T05:15:12+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:00:05+00:00"
+   "newest": "2026-12-24T04:40:49+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T06:21:00+00:00"
+   "newest": "2026-12-24T06:32:13+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-23T23:19:42+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T05:51:31+00:00"
+   "newest": "2026-12-24T06:15:00+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 433
+  "ked_global": 434
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Offer Not Surpassing That Price By January 15, Filing Shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47F00A:0-oasis-management-signs-agreement-with-bain-that-it-will-tender-shares-in-kakaku-com-at-3-850-yen-if-counter-offer-not-surpassing-that-price-by-january-15-filing-shows/",
+   "published_utc": "2026-12-24T06:29:56+00:00",
+   "title_original": "Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Offer Not Surpassing That Price By January 15, Filing Shows",
+   "region": "japan",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d0590ab62555d8dc"
+  },
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Today's Oha Biz 12/24 (Thursday) Next year's budget proposal General account is the largest ever",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96627",
+   "published_utc": "2026-12-24T06:23:16+00:00",
+   "title_original": "きょうのおはBiz 12/24(木) 来年度予算案 一般会計は過去最大",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "727ffc2811551229"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
+   "published_utc": "2026-12-24T06:22:00+00:00",
+   "title_original": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "63d7789e448bc956"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -380,6 +431,43 @@
    "live_wire": false,
    "manual": false,
    "id": "407cd4ee6d0220b2"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "At 3:00 p.m., the dollar was flat at around 161 yen, limited impact from Bank of Japan governor's remarks (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mNFhwejZhVHVLSGNhRUFGSFlMbk9leWhyWmwwMkRlOXJOVHRDRW1QTmdybGNqTzVHY01pMFc4UW02Q3BKZG5PZEI1bmFIQU9ab2s5Yms3YVpYb2FUdXpxYXZPc3pnSXpETklmenVqNHV3LTZFcnhKWlFkaHhfZFE?oc=5",
+   "published_utc": "2026-12-24T06:15:00+00:00",
+   "title_original": "午後3時のドルは161円後半で横ばい、日銀総裁発言の影響限定（ロイター）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "92ab6c6458790945"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Budget for FY2017 and second supplementary budget for FY2016 to be decided tomorrow Prime Minister Takaichi: ``Sufficient budget size'' (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93WTNXbFZVbTdleVF5NEZsck94NWtlRGc1eDVnaVNBek9qODBJcWZnanp0TS1rUmZ1ZWJXbWZmWjQ1REJSV1FRdW5NRnJKTzU5aWdmM0FfRE9aZjNDVE9uNEJQNGN2VUh1LXRweHctbEZJdkxTYjNZYUhWYURQNkk?oc=5",
+   "published_utc": "2026-12-24T06:10:46+00:00",
+   "title_original": "27年度予算と26年度2次補正予算、あす決定へ 高市首相「十分な予算規模」（ロイター）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "f496d2ec4fd9454a"
   },
   {
    "source_id": "investing_econ",
@@ -482,6 +570,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ed9cd79b258c7c3b"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "published_utc": "2026-12-24T05:15:12+00:00",
+   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd8030de996c9fbf"
   },
   {
    "source_id": "tradingview_live",
@@ -694,6 +800,25 @@
    "id": "b5eaf16b596bc956"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda says rising semiconductor prices \"act as upward pressure on prices\" (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzIxcGtxYWd0NU4yZ3FXU21YZnZXM0UwaXN1aFNpVjduQkJRU0FNVi1Pd2NVUm5BQTB1VkFndmZvQ0otcldxTGRicjdGVTdZLThZWTJXM3AtQWxGZ2dtemVWS01vbGJmSUM2RHR3VnZCaGxaMUxxYWJJRUFKTXVqN2ZmdnVJcm01dHYteVF3?oc=5",
+   "published_utc": "2026-12-24T04:42:09+00:00",
+   "title_original": "日銀・植田総裁、半導体価格の上昇が「物価の上昇圧力として作用」 (読売新聞オンライン)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c6565ddf6320a002"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "JGB yields steady as market soothed by government's issuance plan",
@@ -709,6 +834,24 @@
    "live_wire": true,
    "manual": false,
    "id": "1d649fa3628c5e6b"
+  },
+  {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "Developing | China confirms 6-month US trade truce extension despite tensions over chip bill",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlI4RV9CUzNJX1JqS3F0SWlQX3BkZEJEaEJtYjRVTjZ0NVFodUx4Vnd2RFZmc2pMbTdFSHNXYlhVMkp0MFV4NWJ1NWNPUWhpZk5ya2xEbkhzSkhyM21XYUxNTTgxb0JSUlk3SzZxbzRDQTUxelpSeFAyTjZRUXVuTHNpWm0wQ1hNVEJoeHYzbkJlaW1Pb0FwN1FhWlFrazFoSnRHYUdiTFoyb1hVdzBJWktQS2FuOWgtbGwzY2V5OVN4UdIBwgFBVV95cUxQNFRhNERGeExxcWU0c2NTQURhb1pHc1JIb29kemNtVk5tcmJfUUlYaUh3VXlSUWxRN0pISDBaZVRDTEd4Znc2X2o2TGt4VGlEWlJRanBPeURkX1NpQ3ZSZmthb0JKQ2VUN0lJRDhfU0Y3eWplcFZrRG9LNFRYbmppUmZTMmhuU3lJeXRNaTMwaW1tQ1B2MExFeHVfc3F5T3RDSzZwV19BTXBNcmV5UjVDalQ2TGJrWERkMmpQLTVTZFJPUQ?oc=5",
+   "published_utc": "2026-12-24T04:40:49+00:00",
+   "title_original": "Developing | China confirms 6-month US trade truce extension despite tensions over chip bill",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "983d0d425bbbdc5a"
   },
   {
    "source_id": "tradingview_live",
@@ -1022,23 +1165,6 @@
    "live_wire": false,
    "manual": false,
    "id": "27796e0c7fe80868"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
-   "published_utc": "2026-12-24T03:02:55+00:00",
-   "title_original": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "63d7789e448bc956"
   },
   {
    "source_id": "tradingview_live",
@@ -1387,23 +1513,6 @@
    "id": "38c66652b4b24171"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "dpa-AFX",
-   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081",
-   "url": "https://www.tradingview.com/news/dpa_afx:6f8f5f906279d:0-china-sets-yuan-central-parity-at-6-7040-thurs-vs-6-7081/",
-   "published_utc": "2026-12-24T01:36:13+00:00",
-   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "dc13cb39a392debb"
-  },
-  {
    "source_id": "gn_cn_pboc",
    "source_name": "富途牛牛",
    "title_en": "The Central Bank of China: Today it launched a 58.5 billion yuan overnight reverse repurchase operation, with a bidding volume of 58.5 billion yuan and a winning bid of 58.5 billion yuan. The operating interest rate was 1.25%, the same as before.",
@@ -1715,6 +1824,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0401c0e46c0de6ac"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkVna1BoNGZ5a2daZ0llQU93dHd4VWNRWjNZaFRfZWg1WS1rcktQQTFyUmVYbW9hNTdiOHNRWE1JQnItX3NNd2pna2Z0NUEzNV8tUGNZOU9vZ1RHNDZlRlJPRkY1dGpnNFFPSUNDVGhJV2hrU3o2UUNnTmFNd2xFX3FraXFCUVNubUZDZEk1ZXdtdFBUcVlsWE9yVUtsYjdOU05IVk5HZzdDaHpCUEdQZC1B?oc=5",
+   "published_utc": "2026-12-23T23:36:15+00:00",
+   "title_original": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "95ecf89cb29f0dcd"
   },
   {
    "source_id": "tradingview_live",
@@ -51944,127 +52070,6 @@
    "live_wire": false,
    "manual": false,
    "id": "45f101902bf68f9f"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Finance Minister Katayama and U.S. Treasury Secretary Bessent arrange for online meeting",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85370",
-   "published_utc": "2026-12-02T20:22:00+00:00",
-   "title_original": "片山財務相と米ベッセント財務長官 オンライン会談へ調整",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "e039c826e0556e66"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "\"Prices in France are high\" In my home country \"about 870 yen\" → less than half the price in Japan What surprised French people about the price difference? (Hint-Pot)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tR0JDMVdQRFpUV05mVVViVWpqNGJsWjV2QVR5MWZoUjlkMWtGUE9XY1poSXZXRWlKVTRvQWdKNkNpTVVua0lPMlhjQlFjTHg0SXd6V2oxU2xTaVRZMEdiVjNJRmJTaFdCSkFpbHVUX2tWT1BPTzh2cndGZ1h3VWc?oc=5",
-   "published_utc": "2026-12-02T19:44:14+00:00",
-   "title_original": "「フランスの物価は高い」 母国では「約870円」→日本では半額以下 フランス人が価格差に驚いたものとは（Hint-Pot）",
-   "region": "japan",
-   "topics": [
-    "fx",
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "54fdbff825b19dee"
-  },
-  {
-   "source_id": "gn_jp_reuters",
-   "source_name": "Reuters",
-   "title_en": "Dollar gains on Fed expectations, yen eyed for intervention",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
-   "published_utc": "2026-12-02T19:21:56+00:00",
-   "title_original": "Dollar gains on Fed expectations, yen eyed for intervention",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0c6f6a8aec45b31d"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOFk4T0JuZE00MzFiaWpnWlNidG1ReElzN2d2T000eWR2Y3ktWEcxLVdiZ054ZDdNNDlwc2w1Vi1UZXZRS3NFbnFITnc5Tjc1eXVYNUF4WWNua0NfQktPemVaSQ?oc=5",
-   "published_utc": "2026-12-02T18:40:00+00:00",
-   "title_original": "Japan scales back gasoline subsidies | NHK WORLD-JAPAN News",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "0bea03e7fd46b051"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US Copper Imports Plunge as Trade Flows Shift Toward China",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5",
-   "published_utc": "2026-12-02T18:39:05+00:00",
-   "title_original": "US Copper Imports Plunge as Trade Flows Shift Toward China",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f4b77c40c955dd2e"
-  },
-  {
-   "source_id": "gn_tw_cna",
-   "source_name": "中央社 CNA",
-   "title_en": "Inflation employment data supports European stocks to close higher | Securities",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YNDBiWXZaTEtvYWV4MW0tWF9nTm9JbHNBUkFLcEVqZDhHQlk2TEV0WnlSQ1dGNnpwR0FtVGlzQ2tLak1iODJLQ0h2aXRDRm9CbWQtT1duX0NHSHd0LUE?oc=5",
-   "published_utc": "2026-12-02T17:38:00+00:00",
-   "title_original": "通膨就業數據支撐歐股收高| 證券",
-   "region": "taiwan",
-   "topics": [
-    "inflation",
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "3d9ab73f59802f66"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "China's Crude Imports Return to Prewar Levels in November, Data Shows",
-   "url": "https://www.tradingview.com/news/DJN_DN20261202005965_20261202005965:0-china-s-crude-imports-return-to-prewar-levels-in-november-data-shows/",
-   "published_utc": "2026-12-02T17:37:00+00:00",
-   "title_original": "China's Crude Imports Return to Prewar Levels in November, Data Shows",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "9c42b00f6192d636"
   },
   {
    "source_id": "manual_ia",

@@ -7,24 +7,30 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T06:22:52.581046+00:00
+Última coleta: 2026-12-24T06:32:52.917832+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1062
-  🇨🇳 China          932
-  🇹🇼 Taiwan         316
+  🇯🇵 Japão          1064
+  🇨🇳 China          931
+  🇹🇼 Taiwan         315
   🇰🇷 Coreia do Sul  690
 
 ## O que já está no feed (não repita)
 
+  - [japan] Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Of
+  - [japan] Today's Oha Biz 12/24 (Thursday) Next year's budget proposal General account is the largest ever
+  - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
   - [japan] Bank of Japan Governor Ueda: AI trends are an important factor in considering interest rate hikes
   - [japan] Auction Result of 2-Year JGBs on December 24, 2026 (For JGB Market Special Participants)
+  - [japan] At 3:00 p.m., the dollar was flat at around 161 yen, limited impact from Bank of Japan governor's remarks (Reu
+  - [japan] Budget for FY2017 and second supplementary budget for FY2016 to be decided tomorrow Prime Minister Takaichi: `
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
   - [korea] SK hynix commits $10B to AI and semiconductor investments in 2027
   - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
   - [china] US and China agree 6-month extension to trade truce
   - [korea] BOK relocation battle moves to Assembly as union demands parliamentary probe
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Rare Earth Stocks Trend Overnight as US-China Trade Truce Cools Rally: USAR, UUUU, CRML in Focus
   - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
   - [korea] Sebo Manufacturing Engineering Construction Wins 80.8 Billion Won Order
@@ -37,7 +43,9 @@ Total: 3000 manchetes
   - [china] US, China trade truce lends Christmas lift to stocks
   - [china] US and China Agree to Extend Trade Truce by Another Six Months
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
+  - [japan] Bank of Japan Governor Ueda says rising semiconductor prices "act as upward pressure on prices" (Yomiuri Shimb
   - [japan] JGB yields steady as market soothed by government's issuance plan
+  - [china] Developing | China confirms 6-month US trade truce extension despite tensions over chip bill
   - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
   - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
@@ -49,14 +57,6 @@ Total: 3000 manchetes
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
   - [japan] AI, “key points” for deciding interest rate hikes and the Bank of Japan governor (Kyodo News)
   - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
-  - [korea] [The Bank of Korea’s Warning ①] When interest rates rise… Housing prices in the metropolitan area fell 9.6%
-  - [china] China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay
-  - [china] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer
-  - [china] Yuan set for biggest jump in a month on US-China trade truce extension
-  - [japan] Japan moving to new phase in digital finance, BOJ executive says
-  - [japan] Auction Result of 2-Year JGBs on December 24, 2026
-  - [china] China Fines Two Japanese Firms for Breaching Gallium Export Controls
-  - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T06:22:53+00:00",
+      "published_utc": "2026-12-24T06:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
