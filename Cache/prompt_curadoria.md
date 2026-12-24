@@ -7,17 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T07:53:09.194761+00:00
+Última coleta: 2026-12-24T08:02:52.131057+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1065
-  🇨🇳 China          933
+  🇯🇵 Japão          1064
+  🇨🇳 China          934
   🇹🇼 Taiwan         314
   🇰🇷 Coreia do Sul  688
 
 ## O que já está no feed (não repita)
 
+  - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
+  - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
@@ -29,7 +32,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates
   - [japan] AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Ban
   - [china] US, China trade truce lends Christmas lift to stocks
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Oasis Management Signs Agreement With Bain That It Will Tender Shares In Kakaku.Com At 3,850 Yen If Counter Of
   - [japan] Today's Oha Biz 12/24 (Thursday) Next year's budget proposal General account is the largest ever
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead
   - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
   - [china] US and China Agree to Extend Trade Truce by Another Six Months
-  - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
-  - [japan] Bank of Japan Governor Ueda says rising semiconductor prices "act as upward pressure on prices" (Yomiuri Shimb
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T07:53:09+00:00",
+      "published_utc": "2026-12-24T08:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
