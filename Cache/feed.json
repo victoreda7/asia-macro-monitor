@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T18:02:50.387060+00:00",
- "collected_at_utc": "2026-12-24T18:02:50.387060+00:00",
+ "generated_at_utc": "2026-12-24T18:12:52.082953+00:00",
+ "collected_at_utc": "2026-12-24T18:12:52.082953+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1053,
-  "china": 954,
+  "china": 953,
   "taiwan": 318,
-  "korea": 675
+  "korea": 676
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 33.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-24T17:47:02+00:00"
+   "newest": "2026-12-24T18:05:13+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T17:35:22+00:00"
+   "newest": "2026-12-24T18:05:15+00:00"
   },
   {
    "source_id": "kantei_jnews",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T18:01:24+00:00"
+   "newest": "2026-12-24T18:10:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:37:46+00:00"
+   "newest": "2026-12-24T15:00:21+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 505
+  "ked_global": 506
  },
  "items": [
   {
@@ -363,6 +363,23 @@
    "live_wire": false,
    "manual": false,
    "id": "cd8030de996c9fbf"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "GuruFocus",
+   "title_en": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
+   "url": "https://www.tradingview.com/news/gurufocus:d7e0ebfbf094b:0-sk-hynix-bets-10-billion-on-ai-beyond-memory-chips/",
+   "published_utc": "2026-12-24T17:38:37+00:00",
+   "title_original": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "f19bb9c244173d6d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1456,23 +1473,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c5f128d8af21c337"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-   "url": "https://www.tradingview.com/news/DJN_DN20261224001217:0-stock-futures-edge-higher-after-u-s-china-extend-trade-truce/",
-   "published_utc": "2026-12-24T09:48:00+00:00",
-   "title_original": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "3655f58e8c3fbd78"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -6332,7 +6332,7 @@
    "id": "00f7b388331a9e99"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_tw_reuters",
    "source_name": "Reuters",
    "title_en": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
@@ -6346,7 +6346,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "32da632aa7ce79d4"
+   "id": "11a8b94ae1a4c147"
   },
   {
    "source_id": "gn_jp_yahoo",

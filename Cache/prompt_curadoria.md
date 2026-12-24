@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T18:02:50.387060+00:00
+Última coleta: 2026-12-24T18:12:52.082953+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1053
-  🇨🇳 China          954
+  🇨🇳 China          953
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  675
+  🇰🇷 Coreia do Sul  676
 
 ## O que já está no feed (não repita)
 
   - [china] US, China agree to extend trade truce for six months despite chip tensions
+  - [korea] SK Hynix Bets $10 Billion on AI Beyond Memory Chips
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] U.S. and China extend trade truce London and Paris stock markets close higher | Securities
   - [china] USA Rare Earth Stock Volatile After US, China Extend Trade Truce
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
   - [china] US stock futures rise as US-China trade truce lifts sentiment
-  - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T18:02:50+00:00",
+      "published_utc": "2026-12-24T18:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
