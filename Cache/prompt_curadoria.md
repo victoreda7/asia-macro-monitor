@@ -7,16 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T04:32:49.380416+00:00
+Última coleta: 2026-12-24T04:42:51.449470+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
-  🇨🇳 China          925
+  🇨🇳 China          928
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  693
+  🇰🇷 Coreia do Sul  690
 
 ## O que já está no feed (não repita)
 
+  - [japan] JGB yields steady as market soothed by government's issuance plan
+  - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
+  - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
+  - [china] China confirms six-month extension of trade truce with US
+  - [china] China stocks slip to near 1-1/2-year low despite US trade truce extension
   - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
   - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [china] On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081
   - [korea] SK Hynix to Begin Next Year With $10 Billion AI Bet — Update
-  - [china] The Central Bank of China: Today it launched a 58.5 billion yuan overnight reverse repurchase operation, with 
-  - [china] Asian markets gain on Wall Street tech rally, US-China trade truce extension
-  - [japan] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
-  - [japan] Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports
-  - [china] The central bank launched a 58.5 billion yuan overnight reverse repurchase operation in the open market on Dec
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T04:32:49+00:00",
+      "published_utc": "2026-12-24T04:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
