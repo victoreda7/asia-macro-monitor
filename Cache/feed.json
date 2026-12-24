@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T10:02:52.611277+00:00",
- "collected_at_utc": "2026-12-24T10:02:52.611277+00:00",
+ "generated_at_utc": "2026-12-24T10:12:49.567398+00:00",
+ "collected_at_utc": "2026-12-24T10:12:49.567398+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1055,
-  "china": 945,
+  "china": 946,
   "taiwan": 319,
-  "korea": 681
+  "korea": 680
  },
- "elapsed_s": 34.8,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:22:43+00:00"
+   "newest": "2026-12-24T09:42:37+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T09:42:41+00:00"
+   "newest": "2026-12-24T10:05:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T08:38:51+00:00"
+   "newest": "2026-12-24T10:02:54+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:15:13+00:00"
+   "newest": "2026-12-24T10:05:35+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T13:02:20+00:00"
+   "newest": "2026-12-24T04:04:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:25:31+00:00"
+   "newest": "2026-12-24T08:57:58+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T10:01:28+00:00"
+   "newest": "2026-12-24T10:12:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:05:01+00:00"
+   "newest": "2026-12-24T09:45:29+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 456
+  "ked_global": 457
  },
  "items": [
+  {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "US-China trade truce gives stocks Christmas lift By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaXlOcnFRdFRRYzFiM1BYSmg1T3dQQXd0WlBYenZhU3VySmlVa1lYU2d1OUNrSC1HbTF5eGdERkJnanhxc09aOTNTT3FkR2FZc1FRcEVta0tlbDdmYnc4TEhQa0hQLWYzWGpqSk1TOHdyc0x0Y0pYRE42SUZMVjRWYkNEcjBNOEtpTmpoNkQyQmFPQTRWQWI5X0NKa2RiYW9zOUxOay1n?oc=5",
+   "published_utc": "2026-12-24T10:05:35+00:00",
+   "title_original": "US-China trade truce gives stocks Christmas lift By Reuters",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "b0fea67b317c3a82"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -503,6 +520,23 @@
    "live_wire": false,
    "manual": false,
    "id": "048fbdf50f9df258"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnBqNXhWcG42aHBnYkRLSmdPMm9ockRTMW9LYWhGM2dSMlNKOHNyX1hPZ3FWaDE4QkNtOEF4WlRkVFZWN29kNF9lemo4X0F0YzVGMGFDMUFkcmhNY01EQ184MnVTOFREYjNxR3pzSnVib21jQnRHb1hJZHFncXkteFRLMzRDUW9ORU5iZXRn?oc=5",
+   "published_utc": "2026-12-24T09:15:39+00:00",
+   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "232c9906eb54ecbf"
   },
   {
    "source_id": "investing_live",
@@ -780,23 +814,6 @@
    "live_wire": false,
    "manual": false,
    "id": "4b11a5802809273b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWTk0Mk1OZmhiWWo3bGtTdVdYUWkxbUtfTVIwMnNqTjZYNG5vRnZaVElpX3U3VWp6ZjRkcERtYnM4SGI1OEZoQ05iUThoN1MtV2VVaEtnQ25nM3gtMWZ5Ymp1NTNSb0NZc2VKU0FsRVZQWXFIeXdsMjdKMkZUYkU?oc=5",
-   "published_utc": "2026-12-24T08:00:38+00:00",
-   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "089cd0005570128a"
   },
   {
    "source_id": "mof_jp",
@@ -1738,6 +1755,24 @@
    "live_wire": true,
    "manual": false,
    "id": "94840bf055879859"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "BREAKING NEWS: AI-driven productivity increase may boost growth, curb inflation: BOJ chief",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5maHJ2MUtaSllFRWxyOEo3eHozRFRIOUxKc1hwYjMtTS1VNGE5aHFXbW91c1JlZWp1WjdpS1ZHa2Q1QzFsU2Rzem1RV2ptMzVIR3Z2NXEzX1UyZw?oc=5",
+   "published_utc": "2026-12-24T04:04:00+00:00",
+   "title_original": "BREAKING NEWS: AI-driven productivity increase may boost growth, curb inflation: BOJ chief",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "01e505a430b13c33"
   },
   {
    "source_id": "gn_kr_bok",
@@ -24617,23 +24652,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "953e92676e46077c"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -25752,6 +25770,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52043,40 +52078,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a994cc4345a06885"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Inflation is latest buzzkill for Japan’s year-end party season",
-   "url": "https://www.investing.com/news/economy-news/inflation-is-latest-buzzkill-for-japans-yearend-party-season-5063009",
-   "published_utc": "2026-12-03T01:12:23+00:00",
-   "title_original": "Inflation is latest buzzkill for Japan’s year-end party season",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d132cc89432bd65a"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "MK Pick | MARRYING, “Newlyweds’ Financial Lives Analyzed Using Wedding Gift Data” ... Average Available Budget: 3 Million Won",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaTJjWEdLRmFUWHIxQWFvOEhXX1RQT0doZHhKR0tHNF90R2w1OV9ZbmFhQUNaQWxyU3hva2FXWmUtYmMzMjRKVmFELWdZQQ?oc=5",
-   "published_utc": "2026-12-03T01:00:00+00:00",
-   "title_original": "MK Pick | MARRYING, “Newlyweds’ Financial Lives Analyzed Using Wedding Gift Data” ... Average Available Budget: 3 Million Won",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "8eae0baaab6b3d9c"
   },
   {
    "source_id": "manual_ia",
