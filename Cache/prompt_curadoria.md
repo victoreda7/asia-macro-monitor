@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T00:02:53.891368+00:00
+Última coleta: 2026-12-24T00:12:52.501262+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1069
-  🇨🇳 China          913
-  🇹🇼 Taiwan         322
-  🇰🇷 Coreia do Sul  696
+  🇯🇵 Japão          1070
+  🇨🇳 China          916
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  694
 
 ## O que já está no feed (não repita)
 
+  - [japan] JAPAN NOV SERVICES PPI -0.1% M/M: OCT +1.0%
+  - [japan] MNI: JAPAN NOV SERVICES PPI +3.7% Y/Y; OCT +4.2%
   - [korea] Key facts: SK hynix reports Q3 results; deals cover half of 2027-28 capacity; approves $10 billion AI plan
   - [korea] Key facts: Samsung revenue 195 trillion won; Italy fines €100,000; US bill may ease chip pressure
+  - [china] US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms
+  - [korea] SK Hynix to invest $10 billion in AI, semiconductor fund
   - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
   - [japan] Services Producer Price Index (Nov.)
   - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
@@ -27,6 +31,8 @@ Total: 3000 manchetes
   - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
   - [japan] Japan Producer Price Data Due On Thursday
+  - [china] Fortescue ends China talks, flags stockpile build as H1 sales trail shipments
+  - [china] US and China Agree to Extend Trade Truce by Another Six Months
   - [china] US, China to Extend Trade Truce by Six Months, Bessent Says
   - [china] US and China agree on 6-month extension of Busan trade pact
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
   - [china] Trump Wants Only Nvidia's Top Chips Kept From China
   - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
-  - [china] Rare Earth Stocks Jump as China Threatens New Export Controls in AI Chip Battle
-  - [china] Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation
-  - [china] The central bank launched an 800 billion yuan buyout reverse repurchase program and invested a net 300 billion
-  - [japan] Japan Proposes Tighter Export Controls on Chips and Cloud Computing
-  - [china] USAR jumps as China eyes rare earth export ban
-  - [china] China Tian Yuan Healthcare Says Tian Yuan Manganese Transferred 62.54% Stake In Co
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T00:02:54+00:00",
+      "published_utc": "2026-12-24T00:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
