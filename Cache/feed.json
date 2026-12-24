@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T03:02:49.998287+00:00",
- "collected_at_utc": "2026-12-24T03:02:49.998287+00:00",
+ "generated_at_utc": "2026-12-24T03:13:10.106121+00:00",
+ "collected_at_utc": "2026-12-24T03:13:10.106121+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1068,
-  "china": 922,
+  "japan": 1067,
+  "china": 924,
   "taiwan": 318,
-  "korea": 692
+  "korea": 691
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 54.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -51,7 +51,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T00:47:14+00:00"
+   "newest": "2026-12-23T02:40:11+00:00"
   },
   {
    "source_id": "ft",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T02:42:19+00:00"
+   "newest": "2026-12-24T03:02:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T02:30:25+00:00"
+   "newest": "2026-12-24T03:00:24+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T01:16:00+00:00"
+   "newest": "2026-12-24T00:52:00+00:00"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T03:01:56+00:00"
+   "newest": "2026-12-24T03:08:29+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:19:42+00:00"
+   "newest": "2026-12-23T20:16:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 413
+  "ked_global": 414
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
+   "published_utc": "2026-12-24T03:02:55+00:00",
+   "title_original": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "63d7789e448bc956"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -365,6 +382,23 @@
   },
   {
    "source_id": "tradingview_live",
+   "source_name": "Stocktwits",
+   "title_en": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
+   "url": "https://www.tradingview.com/news/stocktwits:36146d8c8094b:0-dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus/",
+   "published_utc": "2026-12-24T03:01:49+00:00",
+   "title_original": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9ff71eccbffcfea5"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Japan futures rise as US-China trade truce extension lifts Shanghai market",
    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z01X:0-japan-futures-rise-as-us-china-trade-truce-extension-lifts-shanghai-market/",
@@ -379,6 +413,23 @@
    "live_wire": true,
    "manual": false,
    "id": "5166885369d7607a"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://www.tradingview.com/news/cnbctv:926ccedfa094b:0/",
+   "published_utc": "2026-12-24T02:58:33+00:00",
+   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "9f64956f28e24b0e"
   },
   {
    "source_id": "nhk_economy",
@@ -537,6 +588,23 @@
   },
   {
    "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic",
+   "url": "https://www.tradingview.com/news/benzinga:a75d185ff094b:0-cathie-wood-buys-more-tsmc-stock-as-trump-questions-chip-curbs-ark-trims-anthropic/",
+   "published_utc": "2026-12-24T02:00:28+00:00",
+   "title_original": "Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic",
+   "region": "taiwan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "84e88c31e8d0ea5b"
+  },
+  {
+   "source_id": "tradingview_live",
    "source_name": "CNBC TV18",
    "title_en": "US, China extend trade truce by six months to July 2027 amidst chip export row",
    "url": "https://www.tradingview.com/news/cnbctv:6cc9f77b2094b:0/",
@@ -587,6 +655,24 @@
    "live_wire": true,
    "manual": false,
    "id": "36d6f612ffdb6089"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "中国新闻网",
+   "title_en": "On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
+   "published_utc": "2026-12-24T01:37:50+00:00",
+   "title_original": "12月24日央行开展585亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "38c66652b4b24171"
   },
   {
    "source_id": "tradingview_live",
@@ -1106,23 +1192,6 @@
    "id": "3d1cc22fc5b68218"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0QH:0-sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
-   "published_utc": "2026-12-23T23:02:24+00:00",
-   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "c0d9b2dbad9f270f"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "MBC 뉴스",
    "title_en": "“If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”",
@@ -1431,8 +1500,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -1445,7 +1514,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -2244,6 +2313,23 @@
    "id": "69ea73e9ba91539c"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y094:0/",
+   "published_utc": "2026-12-23T11:00:40+00:00",
+   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "pt",
+   "translated": true,
+   "live_wire": true,
+   "manual": false,
+   "id": "9f64f494dc68f5dd"
+  },
+  {
    "source_id": "kantei_jnews",
    "source_name": "Kantei 首相官邸",
    "title_en": "Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session, etc.",
@@ -2574,8 +2660,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2589,7 +2675,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -51969,94 +52055,6 @@
    "live_wire": false,
    "manual": false,
    "id": "bd602902c68f0728"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "This year's dish is ``immoral gourmet food.'' Is this due to the backlash from high prices and the desire to save money?",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
-   "published_utc": "2026-12-02T10:38:00+00:00",
-   "title_original": "今年の一皿は「背徳グルメ」 物価高・節約志向の反動が背景か",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0f91ceea0e814961"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Chip boom lifts South Korea’s potential growth for first time in two decades",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50Ymo5SWtuX19Hbi12RHM2NHlKYlRaejRCdUxjaHBWUzJqWm56Rjktb0kwTjFBS0lWbjVUZ1dRRDVPVGNhUjh2WUZHWXY3V3VFTmtjcmIydm9uQjR4aUdKNElTWjVLVENvbHc?oc=5",
-   "published_utc": "2026-12-02T10:38:00+00:00",
-   "title_original": "Chip boom lifts South Korea’s potential growth for first time in two decades",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0d8fef13a54de46"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China's central bank buys net 150 billion yuan of sovereign bonds in November",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TXZQI:0-china-s-central-bank-buys-net-150-billion-yuan-of-sovereign-bonds-in-november/",
-   "published_utc": "2026-12-02T10:28:47+00:00",
-   "title_original": "China's central bank buys net 150 billion yuan of sovereign bonds in November",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "6a01386844bc3f57"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank withdrew a net 200 billion yuan from MLF in November and invested a net 584.7 billion yuan in structural instruments_Company News_Finance",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40S0dFTzlCc1I3Q2VJcFZWUFM4NDNUVlZHUUhSLTRyVjlmakhaRHNENlFfQi1uQk9xWHFBOW8xN05OTHNIMlFWd0Z3d0g4bkVqbmc4eGltNE0yRS1VVm9mTw?oc=5",
-   "published_utc": "2026-12-02T10:21:00+00:00",
-   "title_original": "央行11月MLF净回笼2000亿元结构性工具净投放5847亿元_公司新闻_财经",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a39eb0d4571bcf87"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "ANZCham urges closer energy, supply chain cooperation with Taiwan",
-   "url": "https://focustaiwan.tw/business/202612020019",
-   "published_utc": "2026-12-02T10:16:57+00:00",
-   "title_original": "ANZCham urges closer energy, supply chain cooperation with Taiwan",
-   "region": "taiwan",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "41652d91ee12c4f4"
   },
   {
    "source_id": "manual_ia",

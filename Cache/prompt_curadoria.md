@@ -7,18 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T03:02:49.998287+00:00
+Última coleta: 2026-12-24T03:13:10.106121+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1068
-  🇨🇳 China          922
+  🇯🇵 Japão          1067
+  🇨🇳 China          924
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  692
+  🇰🇷 Coreia do Sul  691
 
 ## O que já está no feed (não repita)
 
+  - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
+  - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
   - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
+  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [china] Stock prices rise, positive impression of US-China trade war ``truce''
   - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
   - [japan] Japan moving to new phase in digital finance, BOJ executive says
@@ -28,9 +31,11 @@ Total: 3000 manchetes
   - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
   - [japan] Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina
   - [korea] SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline
+  - [taiwan] Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic
   - [china] US, China extend trade truce by six months to July 2027 amidst chip export row
   - [china] The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market
   - [china] CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS
+  - [china] On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081
   - [korea] SK Hynix to Begin Next Year With $10 Billion AI Bet — Update
   - [china] The Central Bank of China: Today it launched a 58.5 billion yuan overnight reverse repurchase operation, with 
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
   - [japan] JAPAN NOV SERVICES PPI -0.1% M/M: OCT +1.0%
   - [japan] MNI: JAPAN NOV SERVICES PPI +3.7% Y/Y; OCT +4.2%
-  - [korea] Key facts: SK hynix reports Q3 results; deals cover half of 2027-28 capacity; approves $10 billion AI plan
-  - [korea] Key facts: Samsung revenue 195 trillion won; Italy fines €100,000; US bill may ease chip pressure
-  - [china] US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms
-  - [korea] SK Hynix to invest $10 billion in AI, semiconductor fund
-  - [japan] International Transactions in Securities (Weekly; based on reports from designated major investors)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T03:02:50+00:00",
+      "published_utc": "2026-12-24T03:13:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
