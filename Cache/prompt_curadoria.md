@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T19:12:51.677523+00:00
+Última coleta: 2026-12-24T19:22:49.052324+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1053
-  🇨🇳 China          954
+  🇯🇵 Japão          1051
+  🇨🇳 China          956
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  674
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
+  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports
@@ -33,7 +35,6 @@ Total: 3000 manchetes
   - [japan] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China
   - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
   - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
-  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] China Isotope & Radiation Corp Says Sichuan Tongyuan Registered Capital To Increase By RMB33.7 Million
   - [china] Rare earth stocks reverse gains on U.S.-China trade truce extension
   - [china] U.S.-China Trade Truce Extension a Relief for Grains — Market Talk
@@ -41,6 +42,7 @@ Total: 3000 manchetes
   - [korea] Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains
   - [china] Analysis of US chip export controls: China’s DUV manufacturing technology is still far behind | Cross-strait
   - [china] Wall Street rises on Christmas Eve as the U.S. and China extend trade truce
+  - [china] Dollar eyes best year since 2022, yuan rises on trade truce
   - [china] Rare-Earth Stocks Slide After U.S., China Extend Trade Truce
   - [japan] Amid high prices, there is a movement to choose cheap second-hand items as Christmas presents
   - [japan] Preview: Forecasters See Slower Rise in Japan’s Retail Sales for November on Weaker Store, Auto Sales
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] 200 billion yuan, the central bank will operate tomorrow
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
   - [japan] Yen Slides Against Majors
-  - [japan] Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk
-  - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T19:12:52+00:00",
+      "published_utc": "2026-12-24T19:22:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
