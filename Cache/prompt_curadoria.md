@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T13:02:58.819558+00:00
+Última coleta: 2026-12-24T13:12:53.237100+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
-  🇨🇳 China          946
+  🇯🇵 Japão          1057
+  🇨🇳 China          947
   🇹🇼 Taiwan         320
   🇰🇷 Coreia do Sul  676
 
@@ -55,8 +55,8 @@ Total: 3000 manchetes
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
   - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] Stock futures edge higher as U.S. and China extend trade truce
-  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
+  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T13:02:59+00:00",
+      "published_utc": "2026-12-24T13:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
