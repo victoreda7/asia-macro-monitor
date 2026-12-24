@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T04:13:08.237643+00:00
+Última coleta: 2026-12-24T04:22:52.201315+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
+  🇯🇵 Japão          1064
   🇨🇳 China          926
-  🇹🇼 Taiwan         318
+  🇹🇼 Taiwan         317
   🇰🇷 Coreia do Sul  693
 
 ## O que já está no feed (não repita)
 
+  - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
+  - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
-  - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
+  - [japan] AI, “key points” for deciding interest rate hikes and the Bank of Japan governor (Kyodo News)
   - [korea] [The Bank of Korea’s Warning ①] When interest rates rise… Housing prices in the metropolitan area fell 9.6%
   - [china] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer
   - [china] US, China trade truce lends Christmas lift to stocks
@@ -28,6 +30,7 @@ Total: 3000 manchetes
   - [japan] Auction Result of 2-Year JGBs on December 24, 2026
   - [china] China Fines Two Japanese Firms for Breaching Gallium Export Controls
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
+  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
   - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
   - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports
   - [china] The central bank launched a 58.5 billion yuan overnight reverse repurchase operation in the open market on Dec
   - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
-  - [japan] Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News
-  - [japan] Japan Said to More Than Double Retail JGB Sales to $95.8 billion
-  - [china] Is this the end for Nvidia in China?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T04:13:08+00:00",
+      "published_utc": "2026-12-24T04:22:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

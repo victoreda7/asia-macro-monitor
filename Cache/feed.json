@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T04:13:08.237643+00:00",
- "collected_at_utc": "2026-12-24T04:13:08.237643+00:00",
+ "generated_at_utc": "2026-12-24T04:22:52.201315+00:00",
+ "collected_at_utc": "2026-12-24T04:22:52.201315+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1063,
+  "japan": 1064,
   "china": 926,
-  "taiwan": 318,
+  "taiwan": 317,
   "korea": 693
  },
- "elapsed_s": 35.0,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:58:00+00:00"
+   "newest": "2026-12-24T01:50:00+00:00"
   },
   {
    "source_id": "focus_taiwan",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T03:54:38+00:00"
+   "newest": "2026-12-24T04:19:26+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T04:09:47+00:00"
+   "newest": "2026-12-24T04:21:18+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "error": "",
    "newest": "2026-12-24T01:44:43+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T04:12:18+00:00"
+   "newest": "2026-12-24T04:20:51+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:50:43+00:00"
+   "newest": "2026-12-24T04:01:03+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 420
+  "ked_global": 421
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z031:0-boj-chief-highlights-ai-as-key-factor-affecting-rate-hike-pace-timing/",
+   "published_utc": "2026-12-24T04:16:21+00:00",
+   "title_original": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "4d1a538517c6b441"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z08B:0-shandong-iron-and-steel-says-to-repurchase-shares-for-up-to-150-mln-yuan/",
+   "published_utc": "2026-12-24T04:15:32+00:00",
+   "title_original": "Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2c6cdb6bd34719e5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -382,21 +416,22 @@
    "id": "2e13889865872d00"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E05J:0-boj-chief-highlights-ai-as-key-factor-affecting-rate-hike-pace-timing/",
-   "published_utc": "2026-12-24T04:00:53+00:00",
-   "title_original": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "AI, “key points” for deciding interest rate hikes and the Bank of Japan governor (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zMl9DQUZoa3VvUWhIVy1reTlWSXh3WGF2UUNSakVmeklDUmdyWTJOdDE2YjliZGVuR0U0ZllVRnZlNDlXbmF2Y2JfWDl4TVk4TWpOLXFaV0ZDMTBJaEZoWlUxcHFKWlFQNEZEZjZ6QTZMaWpfRzdUZ2I5OFJkRzg?oc=5",
+   "published_utc": "2026-12-24T04:01:03+00:00",
+   "title_original": "AI、利上げ判断の「ポイント」と日銀総裁（共同通信）",
    "region": "japan",
    "topics": [
-    "monetary"
+    "monetary",
+    "signaling"
    ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
    "manual": false,
-   "id": "9136589d234ddbd8"
+   "id": "b9d92134722a6274"
   },
   {
    "source_id": "gn_kr_bok",
@@ -535,6 +570,23 @@
    "live_wire": true,
    "manual": false,
    "id": "63d7789e448bc956"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+   "published_utc": "2026-12-24T03:02:00+00:00",
+   "title_original": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2c73df40f281c7ec"
   },
   {
    "source_id": "tradingview_live",
@@ -1691,8 +1743,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -1705,7 +1757,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -2851,8 +2903,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2866,7 +2918,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -4310,7 +4362,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -4322,7 +4374,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "c31e499c38d4e744"
+   "id": "be1e5fe803d00d6f"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -9380,6 +9432,23 @@
    "id": "46ed2c40b149dc58"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
+   "published_utc": "2026-12-21T02:09:00+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c500cfe10b7ebb5a"
+  },
+  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -11032,23 +11101,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
-   "published_utc": "2026-12-19T07:37:21+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -52008,57 +52060,6 @@
    "live_wire": true,
    "manual": false,
    "id": "f6aabe8047e9c8ed"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US parliamentarians will question Nvidia's legal director about chip smuggling to China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0KL:0/",
-   "published_utc": "2026-12-02T13:45:05+00:00",
-   "title_original": "Parlamentares dos EUA vão interrogar o diretor jurídico da Nvidia sobre o contrabando de chips para a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "d1e87ed03894b377"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0UK:0-us-lawmakers-to-question-nvidia-general-counsel-over-chip-smuggling-to-china/",
-   "published_utc": "2026-12-02T13:44:29+00:00",
-   "title_original": "US lawmakers to question Nvidia general counsel over chip smuggling to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "469a53a5c2ebe226"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy",
-   "url": "https://www.tradingview.com/news/prnewswire:1bbfcffc60743:0-amtd-digital-s-subsidiary-tge-announces-expansion-on-taiwan-strategy/",
-   "published_utc": "2026-12-02T13:35:00+00:00",
-   "title_original": "AMTD Digital's subsidiary TGE Announces Expansion on Taiwan Strategy",
-   "region": "taiwan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "d4563a3097169e3a"
   },
   {
    "source_id": "manual_ia",
