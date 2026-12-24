@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T10:12:49.567398+00:00",
- "collected_at_utc": "2026-12-24T10:12:49.567398+00:00",
+ "generated_at_utc": "2026-12-24T10:23:14.089952+00:00",
+ "collected_at_utc": "2026-12-24T10:23:14.089952+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1055,
+  "japan": 1056,
   "china": 946,
-  "taiwan": 319,
+  "taiwan": 318,
   "korea": 680
  },
- "elapsed_s": 33.2,
+ "elapsed_s": 36.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T10:05:49+00:00"
+   "newest": "2026-12-24T10:11:03+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T09:36:19+00:00"
+   "newest": "2026-12-24T10:06:58+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T18:46:51+09:00"
+   "newest": "2026-12-24T19:12:18+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T19:00:42+09:00"
+   "newest": "2026-12-24T19:12:18+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:52:20+00:00"
+   "newest": "2026-12-24T10:05:43+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T10:12:00+00:00"
+   "newest": "2026-12-24T10:22:15+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T05:21:26+00:00"
+   "newest": "2026-12-24T02:18:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T08:40:00+00:00"
+   "newest": "2026-12-24T10:06:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-24T16:00:00+09:00"
+   "newest": "2026-12-24T19:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 457
+  "ked_global": 458
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
+   "published_utc": "2026-12-24T10:12:18+00:00",
+   "title_original": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9c236c96951719ea"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSS1RclZqdng1MzJRZUFEb29MNjlSLWlpREo4aTByWXpMRThUdm80WHplTW9lMl9ZNW9jNFVSUFUtNWdnRGZYUk5oYkpKXzNLX1hwQkRJSzNCQjJReDZF?oc=5",
+   "published_utc": "2026-12-24T10:06:00+00:00",
+   "title_original": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "6494a3074de263f1"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYVo0NG11UUhXdFNiNC1pQ0Rla2JxN3MzUjhJQ0pTWVZ4ZEEzQXNDY2t3MklFdG9FRnhqR3BzdjcydE1FUzEwbDJwMzF1UUoxTlo5Zkdtdjk?oc=5",
+   "published_utc": "2026-12-24T10:05:43+00:00",
+   "title_original": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "e31a29b44e217d3b"
+  },
   {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
@@ -379,6 +430,23 @@
    "live_wire": true,
    "manual": false,
    "id": "2f07cb000a87025b"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0LS:0-shaanxi-construction-engineering-group-s-unit-win-1-3-billion-yuan-bid-for-epc-project/",
+   "published_utc": "2026-12-24T09:52:23+00:00",
+   "title_original": "Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b46d9e8bc3aa203a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -451,6 +519,24 @@
    "id": "8e818bdce96d57e7"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "36Kr",
+   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zNU15U2JSSkJjWERfTEdGNS1jVl8zbzB1OHhqUk9TTHBrNU1nTzdLbEVWZjZxNjQzRHYxRE5YWkcxRTgyUGVDOVRGN0VPcWdoR0FVeGtaX2kzYnA2ajBpRg?oc=5",
+   "published_utc": "2026-12-24T09:30:35+00:00",
+   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e033fc4ce40bbf69"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
@@ -466,24 +552,6 @@
    "live_wire": false,
    "manual": false,
    "id": "5c2b40a69bf21410"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "36Kr",
-   "title_en": "Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRUV5a3hTZjVaeDEwbTUwTWZQckJmTTdtRGtsVERCbjBmWmp2a0RpcXE0N1BCMXR3SFY2VjRoQ2FjSFlBTHhwZl81QjhYaUNIaUk4TDBnX0I?oc=5",
-   "published_utc": "2026-12-24T09:29:58+00:00",
-   "title_original": "央行：12月25日开展2000亿元MLF操作，期限为1年期",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7e8624ab51feea82"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -520,23 +588,6 @@
    "live_wire": false,
    "manual": false,
    "id": "048fbdf50f9df258"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnBqNXhWcG42aHBnYkRLSmdPMm9ockRTMW9LYWhGM2dSMlNKOHNyX1hPZ3FWaDE4QkNtOEF4WlRkVFZWN29kNF9lemo4X0F0YzVGMGFDMUFkcmhNY01EQ184MnVTOFREYjNxR3pzSnVib21jQnRHb1hJZHFncXkteFRLMzRDUW9ORU5iZXRn?oc=5",
-   "published_utc": "2026-12-24T09:15:39+00:00",
-   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "232c9906eb54ecbf"
   },
   {
    "source_id": "investing_live",
@@ -814,6 +865,23 @@
    "live_wire": false,
    "manual": false,
    "id": "4b11a5802809273b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in interest rate hike mode. If Japan doesn't follow, it will be tougher than ever.''",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWTk0Mk1OZmhiWWo3bGtTdVdYUWkxbUtfTVIwMnNqTjZYNG5vRnZaVElpX3U3VWp6ZjRkcERtYnM4SGI1OEZoQ05iUThoN1MtV2VVaEtnQ25nM3gtMWZ5Ymp1NTNSb0NZc2VKU0FsRVZQWXFIeXdsMjdKMkZUYkU?oc=5",
+   "published_utc": "2026-12-24T08:00:38+00:00",
+   "title_original": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "089cd0005570128a"
   },
   {
    "source_id": "mof_jp",
@@ -1861,23 +1929,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d532505e37ec2b6b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CNBC TV18",
-   "title_en": "India can outperform China as AI shifts from chips to productivity gains, says Julius Baer",
-   "url": "https://www.tradingview.com/news/cnbctv:cd1c84e1e094b:0/",
-   "published_utc": "2026-12-24T03:44:35+00:00",
-   "title_original": "India can outperform China as AI shifts from chips to productivity gains, says Julius Baer",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5e3d671e0af9282b"
   },
   {
    "source_id": "investing_econ",
@@ -4042,6 +4093,24 @@
    "live_wire": false,
    "manual": false,
    "id": "a71a894f3756a096"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "미디어스",
+   "title_en": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbElnQ2NPU3B2blMtTm1xeDBtREFsRVVyY29Dd3Q5ejRRWlFIeEhZUGxRNnJEM1EwTmwtWmZZbkFZVW93T0pWVUhqNm5XVXdRNV9RYXNSUnNLUUMzUnB1SHF4YVo0aEVpSFgwWNIBcEFVX3lxTE9tZGlRSzItSE9yeTYxLTBlWnM2aXI2eU1jYVpnZ09RTWhldGFmNUptdXdYWVVsZkdseUtWOFRXN2VEazJUZHpWY19OQTlFUFM3d3hXSlRNYk5qVnNKMFFGbV8zTmlhVTlUQWo0UjBMZjc?oc=5",
+   "published_utc": "2026-12-23T07:20:00+00:00",
+   "title_original": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ec4a3841e24a83d4"
   },
   {
    "source_id": "gn_kr_bok",
@@ -52008,76 +52077,6 @@
    "live_wire": false,
    "manual": false,
    "id": "c6be6bf7667678a0"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "The central bank launched a 451 billion yuan overnight reverse repurchase operation today",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoSl9vdWlaUGtRcmZobWd0Z094MnVBMkQ1MnN4T1RHcFJybVpvcFNQMjR6NXQtZnpTbU9wVnFpckpzbkdPcDhTRlN4c0ZKSUxFUkpTRlUtSWVGZjAzVUc1Tw?oc=5",
-   "published_utc": "2026-12-03T01:24:49+00:00",
-   "title_original": "央行今日开展4510亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "eaee1356cb0d462d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "中新经纬",
-   "title_en": "The central bank launches 451 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GRmladXQxMzY4R24tWlJvZ25fSmhVTVpzUWRIYlg4alJKVlNCeUhhd2NULWw5U2R6NjFkRWJ0QmliY3FsdWcwOHZqWUt3YndqNmMwaWFyNU5DbzRXcG5VVVk3cWU?oc=5",
-   "published_utc": "2026-12-03T01:22:00+00:00",
-   "title_original": "央行开展4510亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "164560adcaac2afb"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "South Korea approves record budget increase for next year",
-   "url": "https://www.investing.com/news/economy-news/south-korea-approves-record-budget-increase-for-next-year-5063025",
-   "published_utc": "2026-12-03T01:18:55+00:00",
-   "title_original": "South Korea approves record budget increase for next year",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "70b4aac55ff099d9"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Taiwan machinery industry sees stronger growth ahead as machine tools recover",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWhVeVVXRVktLXp3ZHZmM3hUVDU2QmpsLVdCRjZBeUZCMnhBZ21OWUJRZjdZcldXQ2VuUHptbmUxcTZmSUU0TVNmeDRLODFLellrTE03S0xMcVYyWFREWk0ydE9TeXU4V0Vzb0JJaFY4clRIZ2NjOHowOUpGdl9MdDFRRUs5QjFwRkxRbFlVWFhVeDA?oc=5",
-   "published_utc": "2026-12-03T01:12:53+00:00",
-   "title_original": "Taiwan machinery industry sees stronger growth ahead as machine tools recover",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a994cc4345a06885"
   },
   {
    "source_id": "manual_ia",

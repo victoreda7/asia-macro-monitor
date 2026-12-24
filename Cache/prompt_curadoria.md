@@ -7,27 +7,30 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T10:12:49.567398+00:00
+Última coleta: 2026-12-24T10:23:14.089952+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
+  🇯🇵 Japão          1056
   🇨🇳 China          946
-  🇹🇼 Taiwan         319
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  680
 
 ## O que já está no feed (não repita)
 
+  - [japan] 消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算
+  - [china] 美國擴大晶片出口管制輝達中國業務添變數| 國際
+  - [china] 央行或在2027年二季度前后实施全面降息降准｜宏观晚6点
   - [china] US-China trade truce gives stocks Christmas lift By Reuters
   - [china] US rare earth miners fall after US-China truce deal extension
+  - [china] Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project
   - [china] Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
-  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
+  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [china] Trump Hints He’ll Veto China Chip Export Bill
-  - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [china] Rare earth stocks drop as U.S.-China trade truce extension eases supply fears
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
   - [china] China urges US not to implement chip bill, confirms trade truce extension
@@ -44,6 +47,7 @@ Total: 3000 manchetes
   - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
   - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
   - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
+  - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [japan] Issuance of the Inflation-Indexed Bonds in January-March 2027
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
@@ -53,10 +57,6 @@ Total: 3000 manchetes
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
   - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
   - [china] U.S. Extends Trade Truce With China to July — WSJ
-  - [china] US, China trade truce lends Christmas lift to stocks By Reuters
-  - [taiwan] Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president
-  - [japan] Why has Prime Minister Takaichi avoided an "official press conference" more than a year after his "work, work.
-  - [china] China, U.S. Agree to Extend Trade Truce for Six Months
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T10:12:50+00:00",
+      "published_utc": "2026-12-24T10:23:14+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
