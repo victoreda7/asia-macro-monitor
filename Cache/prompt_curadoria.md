@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T06:03:09.220060+00:00
+Última coleta: 2026-12-24T06:12:52.732714+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1062
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
   - [korea] SK hynix commits $10B to AI and semiconductor investments in 2027
   - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
@@ -38,10 +39,8 @@ Total: 3000 manchetes
   - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] China confirms six-month extension of trade truce with US
-  - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
   - [china] China stocks slip to near 1-1/2-year low despite US trade truce extension
   - [china] China plans measures to stabilise property market in 2027, state media reports
-  - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
@@ -57,6 +56,7 @@ Total: 3000 manchetes
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
   - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
   - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
+  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T06:03:09+00:00",
+      "published_utc": "2026-12-24T06:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
