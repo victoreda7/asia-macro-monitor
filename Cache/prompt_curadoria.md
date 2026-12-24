@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T02:42:51.600665+00:00
+Última coleta: 2026-12-24T02:52:50.366985+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1068
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan moving to new phase in digital finance, BOJ executive says
   - [china] MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – R
   - [china] US, China trade truce lends Christmas lift to stocks
   - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] US and China agree 6-month extension to trade truce
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
-  - [china] US-China trade truce extended 6 months to July 10, Bessent says
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T02:42:51+00:00",
+      "published_utc": "2026-12-24T02:52:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
