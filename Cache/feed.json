@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T18:22:49.745330+00:00",
- "collected_at_utc": "2026-12-24T18:22:49.745330+00:00",
+ "generated_at_utc": "2026-12-24T18:32:49.576694+00:00",
+ "collected_at_utc": "2026-12-24T18:32:49.576694+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1052,
   "china": 954,
-  "taiwan": 318,
-  "korea": 676
+  "taiwan": 319,
+  "korea": 675
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-24T18:12:02+00:00"
+   "newest": "2026-12-24T18:24:38+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T17:42:32+00:00"
+   "newest": "2026-12-24T18:23:03+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T17:42:32+00:00"
+   "newest": "2026-12-24T18:23:03+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T18:19:22+00:00"
+   "newest": "2026-12-24T18:30:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,44 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 507
+  "ked_global": 508
  },
  "items": [
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "published_utc": "2026-12-24T18:23:03+00:00",
+   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd8030de996c9fbf"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
+   "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+   "published_utc": "2026-12-24T18:18:22+00:00",
+   "title_original": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "717b199eb304a66f"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -362,24 +397,6 @@
    "live_wire": true,
    "manual": false,
    "id": "3100bd37c72246f6"
-  },
-  {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "published_utc": "2026-12-24T17:42:32+00:00",
-   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd8030de996c9fbf"
   },
   {
    "source_id": "tradingview_live",
@@ -1369,8 +1386,8 @@
    "id": "8911aedd68a0a6cf"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1385,7 +1402,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3382,8 +3399,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3396,7 +3413,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -4542,8 +4559,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4557,7 +4574,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -11438,6 +11455,24 @@
    "live_wire": false,
    "manual": false,
    "id": "79149b6423e51d56"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUjVtZm8zVENYQl9SMHJhLUhFQUNNMmZrMTMxSnczanBWRks5M0pwWGt3MVJnMjVsUXBCeHBvVmF2Qm9GaFhrM09YNmNucGFHMFR0SGdsaE5NeUhCTkVaYjN6akFaMldEb2JESUZLU0RjUW9PX2UtRy1IeEVXME5sX2xJcWFvMnZSM0JzRC1LTzBoMjYt?oc=5",
+   "published_utc": "2026-12-21T00:04:47+00:00",
+   "title_original": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges",
+   "region": "taiwan",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c2d5ab694db196ad"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -25309,6 +25344,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "953e92676e46077c"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -26427,23 +26479,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52062,40 +52097,6 @@
    "live_wire": false,
    "manual": false,
    "id": "08c6cc67e32cf34a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank continues to \"collect water\", which is difficult to prevent funds from being loosened more than expected at the beginning of the month, and DR007 fell below 1.30%",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pd1NuQ09wSWVqZUFzSWxYaDByM24tUG1pc3lQRzZFWWc5b2E5QmVLMUEzUnAtQ1VhcWNmMUJiNm1EY3U2LTY5aGxhQmhVTmlNdG1nOHJBZDZsWFl1dFY3ZFZ1bXI0Y0U?oc=5",
-   "published_utc": "2026-12-03T05:57:00+00:00",
-   "title_original": "央行持续“收水”，难阻月初资金面超预期宽松，DR007下破1.30%",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a36b141686f0e32e"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Kospi reclaims 5,500 as power equipment, chip stocks rally",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMV94QkhranBfZG9TdG00dDRFWFk3LWN2N0Z1MGZGOWtScHJqbWJWaEdHSTZiQ1IyQkp2OFFRQlBkdmZBajZILUFXUm5DWDF2eG1jV1V6QXl1eUpDWTdoN3JwdmlHN3ZKdk9RczJIZkZjemFlRkdLcEh3?oc=5",
-   "published_utc": "2026-12-03T05:51:24+00:00",
-   "title_original": "Kospi reclaims 5,500 as power equipment, chip stocks rally",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c2a6b8e462d27789"
   },
   {
    "source_id": "manual_ia",
