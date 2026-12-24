@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T19:52:51.487774+00:00
+Última coleta: 2026-12-24T20:02:55.204079+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1050
@@ -17,6 +17,8 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
+  - [japan] Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion y
   - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
   - [taiwan] Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December
   - [korea] SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks' Profit
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX i
   - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
-  - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
-  - [china] Central Bank: 200 billion yuan of MLF operations will be carried out tomorrow
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T19:52:52+00:00",
+      "published_utc": "2026-12-24T20:02:55+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
