@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T07:42:52.397607+00:00
+Última coleta: 2026-12-24T07:53:09.194761+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
-  🇨🇳 China          932
-  🇹🇼 Taiwan         315
-  🇰🇷 Coreia do Sul  689
+  🇯🇵 Japão          1065
+  🇨🇳 China          933
+  🇹🇼 Taiwan         314
+  🇰🇷 Coreia do Sul  688
 
 ## O que já está no feed (não repita)
 
+  - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
+  - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
   - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
@@ -34,6 +36,7 @@ Total: 3000 manchetes
   - [japan] Bank of Japan Governor Ueda: AI trends are an important factor in considering interest rate hikes
   - [japan] Auction Result of 2-Year JGBs on December 24, 2026 (For JGB Market Special Participants)
   - [japan] At 3:00 p.m., the dollar was flat at around 161 yen, limited impact from Bank of Japan governor's remarks (Reu
+  - [japan] Budget for FY 2017 and second supplementary budget for FY 2016 to be decided tomorrow; Prime Minister Takaichi
   - [japan] Budget for FY2017 and second supplementary budget for FY2016 to be decided tomorrow Prime Minister Takaichi: `
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US and China Agree to Extend Trade Truce by Another Six Months
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices "act as upward pressure on prices" (Yomiuri Shimb
-  - [japan] JGB yields steady as market soothed by government's issuance plan
-  - [china] Developing | China confirms 6-month US trade truce extension despite tensions over chip bill
-  - [china] China confirms 6-month US trade truce extension despite tensions over chip bill
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T07:42:52+00:00",
+      "published_utc": "2026-12-24T07:53:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

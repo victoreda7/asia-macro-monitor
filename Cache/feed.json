@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T07:42:52.397607+00:00",
- "collected_at_utc": "2026-12-24T07:42:52.397607+00:00",
+ "generated_at_utc": "2026-12-24T07:53:09.194761+00:00",
+ "collected_at_utc": "2026-12-24T07:53:09.194761+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
-  "china": 932,
-  "taiwan": 315,
-  "korea": 689
+  "japan": 1065,
+  "china": 933,
+  "taiwan": 314,
+  "korea": 688
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T07:26:54+00:00"
+   "newest": "2026-12-24T07:45:55+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T16:24:20+09:00"
+   "newest": "2026-12-24T16:47:05+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T16:11:13+09:00"
+   "newest": "2026-12-24T16:44:07+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-24T03:51:58+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T07:41:16+00:00"
+   "newest": "2026-12-24T07:50:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T05:21:26+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 441
+  "ked_global": 442
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Technology Responsible for Manufacturing",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224000785_20261224000805:0-primax-working-with-systems-integrator-customer-on-food-service-delivery-robot-project-in-japan-foxconn-technology-responsible-for-manufacturing/",
+   "published_utc": "2026-12-24T07:50:00+00:00",
+   "title_original": "Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Technology Responsible for Manufacturing",
+   "region": "japan",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5567c7bffd5e149c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Seeking Alpha",
+   "title_en": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
+   "url": "https://www.tradingview.com/news/seekingalpha:cf6d8c2c3094b:0-china-accuses-u-s-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report/",
+   "published_utc": "2026-12-24T07:39:45+00:00",
+   "title_original": "China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a739676b7efef617"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -642,6 +676,24 @@
    "live_wire": false,
    "manual": false,
    "id": "92ab6c6458790945"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Budget for FY 2017 and second supplementary budget for FY 2016 to be decided tomorrow; Prime Minister Takaichi: ``Sufficient budget size'' (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnlBLVNvUVAzYWZBeno1TUJxQWxNcnEwbVBWT3hCaVVWNE1uVmR3TnRGakdMS1RNb3Fxem9uUHZ2ZTZ4LVBKTkZibVVPal95Sy1ScVRRRDVSb0VhMWJfZ2JESjdJVE5PdFlNQ1o1OEpJc21BQ1BhbkxEbnkyYkVfeGstWnpid1ZsRjk5MGNB?oc=5",
+   "published_utc": "2026-12-24T06:10:46+00:00",
+   "title_original": "27年度予算と26年度2次補正予算、あす決定へ 高市首相「十分な予算規模」 (ロイター)",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5214346304f9e17f"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1581,40 +1633,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ed76204df0f8efa9"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Stocktwits",
-   "title_en": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
-   "url": "https://www.tradingview.com/news/stocktwits:b862e0526094b:0-sk-hynix-lines-up-10b-for-ai-and-chips-push-completes-15b-buyback-ahead-of-deadline/",
-   "published_utc": "2026-12-24T02:05:57+00:00",
-   "title_original": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "e403091aef120da2"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Benzinga",
-   "title_en": "Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic",
-   "url": "https://www.tradingview.com/news/benzinga:a75d185ff094b:0-cathie-wood-buys-more-tsmc-stock-as-trump-questions-chip-curbs-ark-trims-anthropic/",
-   "published_utc": "2026-12-24T02:00:28+00:00",
-   "title_original": "Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "84e88c31e8d0ea5b"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52057,23 +52075,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0f80b00f41e40929"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com UK",
-   "title_en": "USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnBlZEpuakE4b0tEQm90QUV1TXA4TlN1YWswNkNENU13Q0JHYVdnZW5PNWZPMTFWLXY2SFcwUGgxZkJWRVBOUFJZYkdKZ1hJNHJ4OVB5YWRUajF6MG9SN3FjM1lYMVlWU0xIWUhTQW1WX1c5dENNT09vbjVuQXlleFBldF9tMjltcEhyR2lDeUNxWGtuWUplQ2hYUmVUZTZlaTNaMDJzRXNsM0JYMVBz?oc=5",
-   "published_utc": "2026-12-02T21:34:00+00:00",
-   "title_original": "USD/JPY at 161.48 Tests the Limits of US-Japan Intervention Tolerance",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c9d20ea48bfd7f16"
   },
   {
    "source_id": "manual_ia",
