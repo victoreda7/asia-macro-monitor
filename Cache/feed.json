@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T10:52:53.635965+00:00",
- "collected_at_utc": "2026-12-24T10:52:53.635965+00:00",
+ "generated_at_utc": "2026-12-24T11:02:52.426302+00:00",
+ "collected_at_utc": "2026-12-24T11:02:52.426302+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1055,
-  "china": 947,
+  "japan": 1056,
+  "china": 946,
   "taiwan": 318,
   "korea": 680
  },
- "elapsed_s": 34.7,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
    "newest": "2026-12-24T10:47:48+00:00"
   },
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
    "newest": "2026-12-24T10:05:43+00:00"
   },
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:58:18+00:00"
+   "newest": "2026-12-24T09:27:55+00:00"
   },
   {
    "source_id": "gn_kr_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T05:46:50+00:00"
+   "newest": "2026-12-24T11:00:09+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T10:51:52+00:00"
+   "newest": "2026-12-24T11:01:53+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-24T08:44:48+00:00"
+   "newest": "2026-12-24T10:58:08+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 461
+  "ked_global": 462
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001403:0-japanese-yen-falls-as-fed-rate-rise-bets-outpace-boj-market-talk/",
+   "published_utc": "2026-12-24T10:55:00+00:00",
+   "title_original": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1ff8dd82fccc17b6"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -415,8 +433,8 @@
    "id": "961fc600fd2e6e67"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -431,7 +449,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1845,23 +1863,6 @@
    "id": "137881ccc536ea04"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "China plans measures to stabilise property market in 2027, state media reports",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45204D:0-china-plans-measures-to-stabilise-property-market-in-2027-state-media-reports/",
-   "published_utc": "2026-12-24T04:23:48+00:00",
-   "title_original": "China plans measures to stabilise property market in 2027, state media reports",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fc92b8595c235a10"
-  },
-  {
    "source_id": "gn_jp_kyodo",
    "source_name": "Japan Wire by Kyodo News",
    "title_en": "BREAKING NEWS: AI-driven productivity increase may boost growth, curb inflation: BOJ chief",
@@ -2815,8 +2816,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2829,7 +2830,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -3975,8 +3976,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3990,7 +3991,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",

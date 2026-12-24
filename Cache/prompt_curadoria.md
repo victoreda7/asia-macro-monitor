@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T10:52:53.635965+00:00
+Última coleta: 2026-12-24T11:02:52.426302+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
-  🇨🇳 China          947
+  🇯🇵 Japão          1056
+  🇨🇳 China          946
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  680
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk
   - [china] Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears
   - [china] US stock futures edge higher as US-China trade truce lifts sentiment
   - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [taiwan] G-Tech targets military drones and semiconductor equipment for growth
   - [japan] Primax Working With Systems Integrator Customer on Food Service Delivery Robot Project in Japan; Foxconn Techn
   - [china] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
-  - [korea] Samsung plans 1.4nm pilot line in 2027 to challenge TSMC
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T10:52:54+00:00",
+      "published_utc": "2026-12-24T11:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
