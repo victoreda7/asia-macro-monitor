@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T13:42:53.965324+00:00
+Última coleta: 2026-12-24T13:53:11.243333+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
-  🇨🇳 China          949
+  🇯🇵 Japão          1055
+  🇨🇳 China          952
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  676
+  🇰🇷 Coreia do Sul  675
 
 ## O que já está no feed (não repita)
 
+  - [china] Gazprom says gas exports to China to rise to 39.5 bcm in 2026
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
+  - [china] 200 billion yuan, the central bank will operate tomorrow
   - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
   - [japan] Yen Slides Against Majors
@@ -32,6 +34,7 @@ Total: 3000 manchetes
   - [china] The central bank will launch 200 billion yuan MLF operation tomorrow
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
+  - [china] US stock futures rise as US-China trade truce lifts sentiment
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
   - [china] The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the seco
   - [china] US-China trade truce gives stocks Christmas lift By Reuters
-  - [china] US rare earth miners fall after US-China truce deal extension
-  - [china] Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project
-  - [china] Central Bank: Will launch 200 billion yuan 1-year MLF operation on December 25
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T13:42:54+00:00",
+      "published_utc": "2026-12-24T13:53:11+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

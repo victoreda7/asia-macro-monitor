@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T13:42:53.965324+00:00",
- "collected_at_utc": "2026-12-24T13:42:53.965324+00:00",
+ "generated_at_utc": "2026-12-24T13:53:11.243333+00:00",
+ "collected_at_utc": "2026-12-24T13:53:11.243333+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1057,
-  "china": 949,
+  "japan": 1055,
+  "china": 952,
   "taiwan": 318,
-  "korea": 676
+  "korea": 675
  },
- "elapsed_s": 34.6,
+ "elapsed_s": 51.9,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 164,
+   "count": 10,
    "error": "",
-   "newest": "2026-12-24T13:38:54+00:00"
+   "newest": "2026-12-24T13:44:05+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T13:14:44+00:00"
+   "newest": "2026-12-24T13:32:59+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T13:42:10+00:00"
+   "newest": "2026-12-24T13:51:35+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 478
+  "ked_global": 479
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Gazprom says gas exports to China to rise to 39.5 bcm in 2026",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_R4N47L01U:0-gazprom-says-gas-exports-to-china-to-rise-to-39-5-bcm-in-2026/",
+   "published_utc": "2026-12-24T13:37:07+00:00",
+   "title_original": "Gazprom says gas exports to China to rise to 39.5 bcm in 2026",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "cdfd106580397cee"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -415,6 +432,24 @@
    "live_wire": false,
    "manual": false,
    "id": "06835aa8bbdbae8c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "200 billion yuan, the central bank will operate tomorrow",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJN1F3OHBOZ0lmaWNfbktpV0xHdmVPYUxMR1hhak83UW5qNTd6RUI4bExfSXA1TjM4dnY1ZFpwNTJzemloSVFVU19HbTQtT0Nm?oc=5",
+   "published_utc": "2026-12-24T13:16:30+00:00",
+   "title_original": "2000亿元，央行明日操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d492b169177485f1"
   },
   {
    "source_id": "gn_tw_cna",
@@ -605,6 +640,23 @@
    "live_wire": false,
    "manual": false,
    "id": "bc544f531835293e"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "US stock futures rise as US-China trade truce lifts sentiment",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+   "published_utc": "2026-12-24T12:17:02+00:00",
+   "title_original": "US stock futures rise as US-China trade truce lifts sentiment",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "fc05ec75c583f4ea"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -1877,23 +1929,6 @@
    "live_wire": true,
    "manual": false,
    "id": "b3da266b5be787ec"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Seeking Alpha",
-   "title_en": "Japan services PPI rises 3.7% Y/Y in November, slowest pace since August",
-   "url": "https://www.tradingview.com/news/seekingalpha:ed67f9921094b:0-japan-services-ppi-rises-3-7-y-y-in-november-slowest-pace-since-august/",
-   "published_utc": "2026-12-24T05:37:26+00:00",
-   "title_original": "Japan services PPI rises 3.7% Y/Y in November, slowest pace since August",
-   "region": "japan",
-   "topics": [
-    "inflation"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "831e9e76a60368d8"
   },
   {
    "source_id": "ft",
@@ -52054,41 +52089,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d5f934cc7d3aabc4"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan, US finance chiefs on high alert over forex markets",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MRDVEbzBBV3ZfRDI3djNBTjFxZ2dPM0U2ZTFJYzFoZm9EQlVweDRXRXVYc3BmUkJGaGkyU3VrNGVQaUxoM2pJQzE3WTFwdmRXRkNlSGQydjVybW5TZ2VyX1g0cw?oc=5",
-   "published_utc": "2026-12-03T04:01:00+00:00",
-   "title_original": "Japan, US finance chiefs on high alert over forex markets",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3fa34741e68e65a0"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "South Korea's fiscal 2027 budget is the largest ever at 825 trillion won... Expenditures increase by 13.3% due to strong semiconductor performance (KOREA WAVE)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkc3BfOGplX0tTZUdmTjdjQzZSOEEyYy1qU0d4STdTMjlEMFktMXBlSm9FQmdVMmN1dWY0MWk1ZEtOVmpvSndmNm5sbjZNTVNuMXJkZVVvUzNQNUo5aHV6T2RUd0YzbGxpRE1aTU9SMnFrT2RoaUtQRE16T2FtSWM?oc=5",
-   "published_utc": "2026-12-03T03:51:16+00:00",
-   "title_original": "韓国、2027年度予算は過去最大の825兆ウォン…半導体好調で歳出13.3％増（KOREA WAVE）",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1328012474b64d56"
   },
   {
    "source_id": "manual_ia",
