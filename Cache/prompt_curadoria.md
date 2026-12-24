@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T19:22:49.052324+00:00
+Última coleta: 2026-12-24T19:32:49.791965+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1051
@@ -18,8 +18,8 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
+  - [china] Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
-  - [china] Major chip-gear makers facing revenue risks from tighter US curbs on China
   - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T19:22:49+00:00",
+      "published_utc": "2026-12-24T19:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
