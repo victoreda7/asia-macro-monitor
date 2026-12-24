@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T00:52:52.807969+00:00
+Última coleta: 2026-12-24T01:02:51.798668+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [korea] SK hynix to commit $10b to AI, chip investment fund
   - [japan] Japan’s key services inflation stays elevated in November
   - [japan] Interest Rate (December 23 2026)
   - [japan] Japan Producer Prices Rise 3.7% On Year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions
   - [china] US rare earth miners rally after Reuters report on China export curbs
   - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
-  - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T00:52:53+00:00",
+      "published_utc": "2026-12-24T01:02:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
