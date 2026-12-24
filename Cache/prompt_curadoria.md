@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T01:02:51.798668+00:00
+Última coleta: 2026-12-24T01:13:09.799295+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1072
-  🇨🇳 China          914
+  🇨🇳 China          915
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  694
+  🇰🇷 Coreia do Sul  693
 
 ## O que já está no feed (não repita)
 
+  - [japan] Tokyo’s dying nightlife
+  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [korea] SK hynix to commit $10b to AI, chip investment fund
   - [japan] Japan’s key services inflation stays elevated in November
   - [japan] Interest Rate (December 23 2026)
@@ -33,7 +35,6 @@ Total: 3000 manchetes
   - [japan] Services Producer Price Index (Nov.)
   - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
   - [china] US and China agree 6-month extension to trade truce
-  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
   - [japan] Japan Producer Price Data Due On Thursday
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
   - [china] US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions
   - [china] US rare earth miners rally after Reuters report on China export curbs
-  - [korea] S.Korea to relocate BOK from Seoul despite strike threat; KIC to move closer to NPS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T01:02:52+00:00",
+      "published_utc": "2026-12-24T01:13:10+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
