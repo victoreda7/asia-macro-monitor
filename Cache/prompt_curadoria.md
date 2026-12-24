@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T15:52:51.472713+00:00
+Última coleta: 2026-12-24T15:53:37.491573+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1055
-  🇨🇳 China          952
+  🇯🇵 Japão          1054
+  🇨🇳 China          953
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  675
 
@@ -36,6 +36,7 @@ Total: 3000 manchetes
   - [china] Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX i
   - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
+  - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
   - [china] Central Bank: 200 billion yuan of MLF operations will be carried out tomorrow
   - [china] 200 billion yuan, the central bank will operate tomorrow
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
@@ -50,7 +51,6 @@ Total: 3000 manchetes
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
   - [china] US stock futures rise as US-China trade truce lifts sentiment
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
-  - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
   - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
   - [korea] Chip-led Kospi tumble dulls South Korea’s holiday luxury shopping season
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T15:52:51+00:00",
+      "published_utc": "2026-12-24T15:53:37+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
