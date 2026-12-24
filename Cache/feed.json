@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-24T14:33:09.691255+00:00",
- "collected_at_utc": "2026-12-24T14:33:09.691255+00:00",
+ "generated_at_utc": "2026-12-24T14:42:51.569745+00:00",
+ "collected_at_utc": "2026-12-24T14:42:51.569745+00:00",
  "degraded": false,
- "sources_ok": 38,
+ "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
@@ -11,7 +11,7 @@
   "taiwan": 318,
   "korea": 674
  },
- "elapsed_s": 32.8,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -19,22 +19,6 @@
    "ok": false,
    "count": 0,
    "error": "feed vazio ou ilegível",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_politics",
-   "name": "NHK 政治",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
-   "newest": ""
-  },
-  {
-   "source_id": "nhk_economy",
-   "name": "NHK 経済",
-   "ok": true,
-   "count": 0,
-   "error": "falha pontual (sem resposta) — tenta de novo na próxima coleta",
    "newest": ""
   },
   {
@@ -99,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T14:23:18+00:00"
+   "newest": "2026-12-24T14:34:10+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -123,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T07:54:59+00:00"
+   "newest": "2026-12-24T11:45:45+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -190,6 +174,22 @@
    "newest": "2026-12-23T23:48:40+00:00"
   },
   {
+   "source_id": "nhk_politics",
+   "name": "NHK 政治",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-24T22:35:35+09:00"
+  },
+  {
+   "source_id": "nhk_economy",
+   "name": "NHK 経済",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "newest": "2026-12-24T23:39:17+09:00"
+  },
+  {
    "source_id": "nikkei_asia",
    "name": "Nikkei Asia",
    "ok": true,
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T13:19:26+00:00"
+   "newest": "2026-12-24T13:34:16+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -343,11 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 483,
-  "nhk_politics": 1,
-  "nhk_economy": 1
+  "ked_global": 484
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Amid high prices, there is a movement to choose cheap second-hand items as Christmas presents",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97175",
+   "published_utc": "2026-12-24T14:39:17+00:00",
+   "title_original": "物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9917b1ec9d673943"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Mace News",
@@ -469,6 +484,24 @@
    "live_wire": false,
    "manual": false,
    "id": "06835aa8bbdbae8c"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "凤凰网",
+   "title_en": "Central Bank: 200 billion yuan of MLF operations will be carried out tomorrow",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJN1F3OHBOZ0lmaWNfbktpV0xHdmVPYUxMR1hhak83UW5qNTd6RUI4bExfSXA1TjM4dnY1ZFpwNTJzemloSVFVU19HbTQtT0Nm?oc=5",
+   "published_utc": "2026-12-24T13:16:30+00:00",
+   "title_original": "央行：明日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "499a04642f2d0978"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -2039,7 +2072,7 @@
    "id": "ad42a32ef64c30c4"
   },
   {
-   "source_id": "gn_cn_reuters",
+   "source_id": "gn_jp_reuters",
    "source_name": "Reuters",
    "title_en": "US, China trade truce lends Christmas lift to stocks",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
@@ -2053,7 +2086,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ac951e6d2d04f3fa"
+   "id": "5a98d12b7447e8c8"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -52058,40 +52091,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ffb5b6f2de4db712"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "China Forms Specialty Chemicals Giant to Bolster Supply Chains",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcnNxV0NJckRMRU1sUzBDaGtGcUlhcXpRTHlFOU9sTElrVExMRHIxSDdLSGUwUll4Zm8weTdGOXdLWm9udDlLZ1ZIUm9Ub0p2VDFhdGpSWF9QYnN0Y2JBSlVqZVlmRHpFbUVDRy1yNklOZzVhYmltODNaZUlPWmctS0pPYXVMY2V0Tk1XckRJUHZOOWdHdVRoOXNsX1luaG1WZUtFR1BUZUtvSzBHRExnTnZsRQ?oc=5",
-   "published_utc": "2026-12-03T04:20:00+00:00",
-   "title_original": "China Forms Specialty Chemicals Giant to Bolster Supply Chains",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9f237738cb4b6caf"
-  },
-  {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPV1ZrcFVFb0JLdXYzb2VRQ0V6N1RWNkJlWUpwbzN4NjNPT0xVWC04Tm1ibmF2SkJMVzV2Z1lGdWd3a2k1dHRiY2V0QWlfYkJHTzZjZ3NLTW1LQQ?oc=5",
-   "published_utc": "2026-12-03T04:18:00+00:00",
-   "title_original": "BREAKING NEWS: Japan mulls 300 bil. yen for rare earth development off remote island",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d5f934cc7d3aabc4"
   },
   {
    "source_id": "manual_ia",

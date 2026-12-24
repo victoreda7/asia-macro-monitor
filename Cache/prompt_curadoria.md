@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T14:33:09.691255+00:00
+Última coleta: 2026-12-24T14:42:51.569745+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1057
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Amid high prices, there is a movement to choose cheap second-hand items as Christmas presents
   - [japan] Preview: Forecasters See Slower Rise in Japan’s Retail Sales for November on Weaker Store, Auto Sales
   - [japan] Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
@@ -24,6 +25,7 @@ Total: 3000 manchetes
   - [japan] Yen Slides Amid BoJ Rate-hike Uncertainty
   - [china] Stocks get Christmas lift from US-China trade truce, dollar firm
   - [china] The People's Bank of China launched a 200 billion yuan MLF operation on the 25th
+  - [china] Central Bank: 200 billion yuan of MLF operations will be carried out tomorrow
   - [china] 200 billion yuan, the central bank will operate tomorrow
   - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
   - [china] Copper climbs on Chilean mine halt, US-China trade truce
   - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
-  - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
-  - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T14:33:10+00:00",
+      "published_utc": "2026-12-24T14:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
