@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T07:02:54.974417+00:00
+Última coleta: 2026-12-24T07:12:52.490413+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1064
@@ -17,6 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
+  - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
+  - [china] U.S. Extends Trade Truce With China to July — WSJ
+  - [taiwan] Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president
+  - [japan] Why has Prime Minister Takaichi avoided an "official press conference" more than a year after his "work, work.
+  - [china] China, U.S. Agree to Extend Trade Truce for Six Months
   - [japan] Bank of Japan Governor Ueda focuses on AI in decision to raise interest rates
   - [china] US, China trade truce lends Christmas lift to stocks
   - [china] US, China agree to extend trade truce for six months despite chip tensions
@@ -51,12 +57,6 @@ Total: 3000 manchetes
   - [china] China confirms 6-month US trade truce extension despite tensions over chip bill
   - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
   - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
-  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
-  - [china] China confirms six-month extension of trade truce with US
-  - [china] China stocks slip to near 1-1/2-year low despite US trade truce extension
-  - [china] China plans measures to stabilise property market in 2027, state media reports
-  - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
-  - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T07:02:55+00:00",
+      "published_utc": "2026-12-24T07:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
