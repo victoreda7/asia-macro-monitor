@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T12:12:52.184409+00:00",
- "collected_at_utc": "2026-12-24T12:12:52.184409+00:00",
+ "generated_at_utc": "2026-12-24T12:22:53.449520+00:00",
+ "collected_at_utc": "2026-12-24T12:22:53.449520+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1059,
-  "china": 943,
+  "japan": 1058,
+  "china": 945,
   "taiwan": 319,
-  "korea": 679
+  "korea": 678
  },
- "elapsed_s": 33.9,
+ "elapsed_s": 32.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,9 +81,9 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 10,
+   "count": 164,
    "error": "",
-   "newest": "2026-12-24T12:04:36+00:00"
+   "newest": "2026-12-24T12:08:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
    "newest": "2026-12-24T12:03:12+00:00"
   },
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T11:22:23+00:00"
+   "newest": "2026-12-24T12:17:02+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T12:02:50+00:00"
+   "newest": "2026-12-24T12:21:24+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:04:14+00:00"
+   "newest": "2026-12-24T11:44:22+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 469
+  "ked_global": 470
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "Stock Futures Rise After U.S., China Extend Trade Truce — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261224001717:0-stock-futures-rise-after-u-s-china-extend-trade-truce-update/",
+   "published_utc": "2026-12-24T12:17:00+00:00",
+   "title_original": "Stock Futures Rise After U.S., China Extend Trade Truce — Update",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "694a3c4054bc9ce7"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "US stock futures rise as US-China trade truce lifts sentiment",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0MV:0-us-stock-futures-rise-as-us-china-trade-truce-lifts-sentiment/",
+   "published_utc": "2026-12-24T12:15:21+00:00",
+   "title_original": "US stock futures rise as US-China trade truce lifts sentiment",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "841b3be6d5fcb55b"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
@@ -659,8 +693,8 @@
    "id": "961fc600fd2e6e67"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -675,7 +709,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -1443,9 +1477,9 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "AI trends are important when considering the pace of interest rate hikes, impacting the economy and prices Bank of Japan Governor Ueda (Jiji Press)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdmdSQ0pqSVJSX0liNkdLZE9kWURzd0ZxUnpqS21GaFEyWVZHdk50TTFLUS1BeXYxc21YdFdpSzVnb0tybERCM2ZKOEI1Z1J2MVphd1I2cTI0eXRmb0lWemVhbHNKb09pTEtoR0JxSHpoX2xuVkNDWUQxWnB6bDg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdndaaUgzN2dnQ2JrNFJVSUptNjhsUkE2d29RcEdBT2htS0hWaFBDNlhiQ2MyQnhucmNRdUpHcGJzcmZmUlVyUUdCZFdpaHAzM0pGTEtsSDZIWHR5SWdYRTg3WFc2TWc3QmtmMnVqMWNMSEl6Y0ZSaXBNamtFdTZSZmlkNDcySW95YTVNMWp3?oc=5",
    "published_utc": "2026-12-24T06:51:02+00:00",
-   "title_original": "AI動向、利上げペース検討で重要 経済、物価に影響 植田日銀総裁（時事通信）",
+   "title_original": "AI動向、利上げペース検討で重要 経済、物価に影響 植田日銀総裁 (時事通信)",
    "region": "japan",
    "topics": [
     "monetary",
@@ -1457,7 +1491,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "527e1fc007c98c3d"
+   "id": "ea2e4aa571605c16"
   },
   {
    "source_id": "investing_econ",
@@ -1789,23 +1823,6 @@
    "id": "f02eff09aeaccf83"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Sebo Manufacturing Engineering Construction Wins 87.6 Billion Won Order",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Y085:0-sebo-manufacturing-engineering-construction-wins-87-6-billion-won-order/",
-   "published_utc": "2026-12-24T05:09:38+00:00",
-   "title_original": "Sebo Manufacturing Engineering Construction Wins 87.6 Billion Won Order",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7c323bf6592c7188"
-  },
-  {
    "source_id": "nikkei_asia",
    "source_name": "Nikkei Asia",
    "title_en": "US and China extend trade truce by 6 months to July 10",
@@ -1875,24 +1892,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ad42a32ef64c30c4"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Governor Sees AI as Key Factor in Policymaking",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223007072:0-boj-governor-sees-ai-as-key-factor-in-policymaking/",
-   "published_utc": "2026-12-24T04:56:00+00:00",
-   "title_original": "BOJ Governor Sees AI as Key Factor in Policymaking",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7908218c9bcf14da"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2976,8 +2975,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -2990,7 +2989,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -3964,7 +3963,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Next fiscal year's budget proposal is 151.7 trillion yen, an increase of nearly 30 trillion yen from the beginning of this fiscal year...Prime Minister Takaichi ``We were able to respond to new fiscal demands'' (Yomiuri Shimbun Online)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQ1QwV2k5Q0hGSTFOcFV3VDdaenBSM2YtSUJHQkhFUFROczdiYmxGZ25CVnllU3hWTXFpV3BlY1p0dE9RNVlJUktqM1hfbzBrdVN0N0VPcVV6WTFwaG9ISHdOV0FoQUdIaS1ld1ZzZWh2WEhlSWxnTTBCaVRkZnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDdza1FOMDBRcGVwLXl3bDVpRkFWS1lyM2kxb08wS0hicmRuYWJDV09MNG84YVZzTTgtYmJOUC1zaHZwMG43Y09PNkZGaTJuYVJ1RS1KZDQxMEVfUEtUQUxCYkNEcjltU0U2SEZRZDFWcTltSV9UYUxjMEV1VkFjV2R4R2ZnVW5h?oc=5",
    "published_utc": "2026-12-23T08:59:51+00:00",
    "title_original": "来年度予算案１５１・７兆円、今年度当初から３０兆円近く増…高市首相「新しい財政需要に対応できた」（読売新聞オンライン）",
    "region": "japan",
@@ -3976,7 +3975,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "76a116ddec2f3959"
+   "id": "db84024a694a0cfe"
   },
   {
    "source_id": "gn_tw_cna",
@@ -4119,8 +4118,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -4134,7 +4133,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
