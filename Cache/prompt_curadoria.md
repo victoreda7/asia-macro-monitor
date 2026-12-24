@@ -7,19 +7,21 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T08:52:51.237955+00:00
+Última coleta: 2026-12-24T09:02:50.497595+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
+  🇯🇵 Japão          1059
   🇨🇳 China          936
-  🇹🇼 Taiwan         318
+  🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  686
 
 ## O que já está no feed (não repita)
 
   - [china] Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce
+  - [taiwan] Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sank
   - [china] Air China Cargo To Absorb Wholly-Owned Subsidiary
   - [japan] Japan futures close at over 15-year high on US-China trade truce extension
+  - [korea] Export-Import Bank Seeks to Split Hanwha Ocean's 1.3 Trillion Won Perpetual Bonds
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
   - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
   - [korea] SK hynix commits $10B to AI and semiconductor investments in 2027
   - [japan] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
-  - [china] Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have
-  - [china] US and China agree 6-month extension to trade truce
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T08:52:51+00:00",
+      "published_utc": "2026-12-24T09:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
