@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T10:23:14.089952+00:00",
- "collected_at_utc": "2026-12-24T10:23:14.089952+00:00",
+ "generated_at_utc": "2026-12-24T10:32:53.966036+00:00",
+ "collected_at_utc": "2026-12-24T10:32:53.966036+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 680
  },
- "elapsed_s": 36.5,
+ "elapsed_s": 35.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T10:11:03+00:00"
+   "newest": "2026-12-24T10:26:00+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T19:12:18+09:00"
+   "newest": "2026-12-24T19:28:12+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:18:10+00:00"
+   "newest": "2026-12-24T08:21:50+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,22 +343,24 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 458
+  "ked_global": 459
  },
  "items": [
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
-   "title_en": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
+   "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
    "title_original": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
    "region": "japan",
    "topics": [
-    "fiscal"
+    "fiscal",
+    "activity",
+    "signaling"
    ],
    "lang_original": "ja",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "9c236c96951719ea"
@@ -366,16 +368,17 @@
   {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
-   "title_en": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
+   "title_en": "The United States expands chip export controls, adding variables to Huida's business in China | International",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSS1RclZqdng1MzJRZUFEb29MNjlSLWlpREo4aTByWXpMRThUdm80WHplTW9lMl9ZNW9jNFVSUFUtNWdnRGZYUk5oYkpKXzNLX1hwQkRJSzNCQjJReDZF?oc=5",
    "published_utc": "2026-12-24T10:06:00+00:00",
    "title_original": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
    "region": "china",
    "topics": [
-    "trade"
+    "trade",
+    "industrial"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "6494a3074de263f1"
@@ -383,7 +386,7 @@
   {
    "source_id": "gn_cn_pboc",
    "source_name": "Jiemian.com",
-   "title_en": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
+   "title_en": "The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the second quarter of 2027 | Macro 6 p.m.",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYVo0NG11UUhXdFNiNC1pQ0Rla2JxN3MzUjhJQ0pTWVZ4ZEEzQXNDY2t3MklFdG9FRnhqR3BzdjcydE1FUzEwbDJwMzF1UUoxTlo5Zkdtdjk?oc=5",
    "published_utc": "2026-12-24T10:05:43+00:00",
    "title_original": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
@@ -392,7 +395,7 @@
     "monetary"
    ],
    "lang_original": "zh-CN",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "e31a29b44e217d3b"
@@ -517,6 +520,23 @@
    "live_wire": true,
    "manual": false,
    "id": "8e818bdce96d57e7"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the new year (TV Asahi (ANN))",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zRERPVWQ5R3BCdzJ4RUxOZkpxMUx2X0w5MTJLUk5LYV96X3otQWl0cGlwNE9ZNnI4ZERFSk9sOG5mOVFyZ3ZGc3VvcTJ3NDFDamw1N2ZWaXpCcm5mNnhYaGIwNGZzdXFTTXJtZzdnOXpUR1I1Q182MnpVY3NLaUE?oc=5",
+   "published_utc": "2026-12-24T09:31:57+00:00",
+   "title_original": "日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」（テレビ朝日系（ANN））",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fe830f0035f73cad"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -4097,7 +4117,7 @@
   {
    "source_id": "gn_kr_bok",
    "source_name": "미디어스",
-   "title_en": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
+   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbElnQ2NPU3B2blMtTm1xeDBtREFsRVVyY29Dd3Q5ejRRWlFIeEhZUGxRNnJEM1EwTmwtWmZZbkFZVW93T0pWVUhqNm5XVXdRNV9RYXNSUnNLUUMzUnB1SHF4YVo0aEVpSFgwWNIBcEFVX3lxTE9tZGlRSzItSE9yeTYxLTBlWnM2aXI2eU1jYVpnZ09RTWhldGFmNUptdXdYWVVsZkdseUtWOFRXN2VEazJUZHpWY19OQTlFUFM3d3hXSlRNYk5qVnNKMFFGbV8zTmlhVTlUQWo0UjBMZjc?oc=5",
    "published_utc": "2026-12-23T07:20:00+00:00",
    "title_original": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
@@ -4107,7 +4127,7 @@
     "property"
    ],
    "lang_original": "ko",
-   "translated": false,
+   "translated": true,
    "live_wire": false,
    "manual": false,
    "id": "ec4a3841e24a83d4"
@@ -39065,24 +39085,6 @@
    "id": "18988fe7aa10cd5d"
   },
   {
-   "source_id": "gn_jp_kyodo",
-   "source_name": "Japan Wire by Kyodo News",
-   "title_en": "Japan's new defense spending not to be determined by GDP ratio: gov't",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jNkhzRnZZVDdkTnhINWptRnIzcHZoUndDNUx5U3R2S2dtX240SUdidXJNRWp6bk5rTnV3Um9ud2FYdW1FY3VVV3BjaFltQlVuQ3ZJcUw2LXJhZw?oc=5",
-   "published_utc": "2026-12-09T03:29:35+00:00",
-   "title_original": "Japan's new defense spending not to be determined by GDP ratio: gov't",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "155203c6294ead12"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Chinese consumer prices rose 0.6% in November, turning positive for the whole year (Jiji Press)",
@@ -41072,6 +41074,24 @@
    "live_wire": false,
    "manual": false,
    "id": "106efeae3d2a8771"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan's new defense spending not to be determined by GDP ratio: gov't",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jNkhzRnZZVDdkTnhINWptRnIzcHZoUndDNUx5U3R2S2dtX240SUdidXJNRWp6bk5rTnV3Um9ud2FYdW1FY3VVV3BjaFltQlVuQ3ZJcUw2LXJhZw?oc=5",
+   "published_utc": "2026-12-08T08:00:00+00:00",
+   "title_original": "Japan's new defense spending not to be determined by GDP ratio: gov't",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "155203c6294ead12"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52060,23 +52080,6 @@
    "live_wire": false,
    "manual": false,
    "id": "08e8e39cb8e64a5b"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Announcement of 5-year JGBs to Be Issued in December 2026",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/announcement/auct20261203e.htm",
-   "published_utc": "2026-12-03T01:30:00+00:00",
-   "title_original": "Announcement of 5-year JGBs to Be Issued in December 2026",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "c6be6bf7667678a0"
   },
   {
    "source_id": "manual_ia",

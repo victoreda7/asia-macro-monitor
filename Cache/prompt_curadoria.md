@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T10:23:14.089952+00:00
+Última coleta: 2026-12-24T10:32:53.966036+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1056
@@ -17,9 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
-  - [japan] 消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算
-  - [china] 美國擴大晶片出口管制輝達中國業務添變數| 國際
-  - [china] 央行或在2027年二季度前后实施全面降息降准｜宏观晚6点
+  - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
+  - [china] The United States expands chip export controls, adding variables to Huida's business in China | International
+  - [china] The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the seco
   - [china] US-China trade truce gives stocks Christmas lift By Reuters
   - [china] US rare earth miners fall after US-China truce deal extension
   - [china] Shaanxi Construction Engineering Group's Unit Win 1.3 Billion Yuan Bid For EPC Project
@@ -27,6 +27,7 @@ Total: 3000 manchetes
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
+  - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
   - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
   - [china] Stock prices rise as tensions ease as extension of US-China trade war ``truce'' ends
   - [japan] Prime Minister Takaichi to confirm economic cooperation with Iraqi Prime Minister, arrange first summit in 9 y
-  - [china] U.S. Extends Trade Truce With China to July — WSJ
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T10:23:14+00:00",
+      "published_utc": "2026-12-24T10:32:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
