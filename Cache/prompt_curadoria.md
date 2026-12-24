@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T11:33:09.720938+00:00
+Última coleta: 2026-12-24T11:42:52.273463+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
-  🇨🇳 China          946
+  🇯🇵 Japão          1058
+  🇨🇳 China          945
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  679
 
 ## O que já está no feed (não repita)
 
+  - [japan] Consumption tax cut to lift Japan's GDP growth by 0.1 point in FY 2027
   - [japan] Japan targets 160 trillion yen in public-private investment over 5 years
   - [china] European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally
   - [china] China is rumored to expand rare earth export controls. Ministry of Economic Affairs: Unwilling to see impact o
@@ -25,6 +26,7 @@ Total: 3000 manchetes
   - [japan] Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ — Market Talk
   - [china] Trump Hints He’ll Veto China Chip Export Bill
   - [china] Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears
+  - [china] Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX i
   - [china] China First Heavy Industries Plans 2.5 Billion Yuan Unit Capital Boost From 5 Investors
   - [china] Copper climbs on Chilean mine halt, US-China trade truce
   - [japan] Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office esti
@@ -37,10 +39,10 @@ Total: 3000 manchetes
   - [china] Stock Futures Edge Higher After U.S., China Extend Trade Truce
   - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stock futures edge higher as U.S. and China extend trade truce
+  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Bank of Japan Governor: ``AI will be the deciding factor'' regarding ``additional interest rate hikes'' in the
   - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [japan] Bank of Japan highlights AI as key factor affecting rate-hike schedule
-  - [china] Central Bank: Will launch 200 billion yuan MLF operation on December 25
   - [japan] Third interest rate hike in a year, first in 37 years. Former Bank of Japan council member: ``The world is in 
   - [china] China urges US not to implement chip bill, confirms 6-month trade truce extension
   - [china] China urges US not to implement chip bill, confirms trade truce extension
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan futures close at over 15-year high on US-China trade truce extension
   - [korea] Export-Import Bank Seeks to Split Hanwha Ocean's 1.3 Trillion Won Perpetual Bonds
   - [taiwan] Exports of machinery and electrical products hit double highs in November before AI data center construction b
-  - [china] China simplifies cross-border trade forex settlement starting Feb. 1, 2027
-  - [taiwan] The U.S.'s chip export control measures have been assessed to have limited impact on Taiwan's economy | Politi
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T11:33:10+00:00",
+      "published_utc": "2026-12-24T11:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
