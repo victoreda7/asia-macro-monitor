@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T01:22:52.522262+00:00
+Última coleta: 2026-12-24T01:32:51.236650+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1072
+  🇯🇵 Japão          1073
   🇨🇳 China          915
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  693
+  🇰🇷 Coreia do Sul  692
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
+  - [china] Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation
+  - [korea] SK Hynix to Begin Next Year With $10 Billion AI Bet — Update
+  - [japan] Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News
   - [japan] The Bank of Japan is lagging behind in raising interest rates, and pressure on the yen to depreciate is increa
   - [japan] Tokyo’s dying nightlife
-  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [korea] SK hynix to commit $10b to AI, chip investment fund
   - [japan] Japan’s key services inflation stays elevated in November
   - [japan] Interest Rate (December 23 2026)
@@ -36,6 +39,7 @@ Total: 3000 manchetes
   - [japan] Services Producer Price Index (Nov.)
   - [china] WHITE HOUSE/FLORIDA POOL REPORT: President Trump Q&A with reporters at 'Made in America' event; extends China 
   - [china] US and China agree 6-month extension to trade truce
+  - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [korea] “If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”
   - [china] US-China trade truce extended 6 months to July 10, Bessent says
   - [japan] Japan Producer Price Data Due On Thursday
@@ -43,6 +47,7 @@ Total: 3000 manchetes
   - [china] US and China Agree to Extend Trade Truce by Another Six Months
   - [china] US, China to Extend Trade Truce by Six Months, Bessent Says
   - [china] US and China agree on 6-month extension of Busan trade pact
+  - [china] US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended
   - [japan] Will "Osechi from the 100 yen range" become the new standard? Now is the time to enjoy the popular black beans
   - [china] U.S. and China agree to six-month trade truce extension, Bessent says
   - [china] U.S., China agree to extend trade truce by six months
@@ -52,11 +57,6 @@ Total: 3000 manchetes
   - [taiwan] TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint
   - [korea] SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter
   - [china] Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China
-  - [china] Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline
-  - [japan] Budget for next year is finalized General account is at record high Tax revenue also at record high
-  - [japan] Diet adjourned to decide on budget; Minister of Education, Culture, Sports, Science and Technology Seki voices
-  - [china] Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say
-  - [china] US Rare Earth Miners Soar After Reuters Report on China's Export Restrictions
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T01:22:52+00:00",
+      "published_utc": "2026-12-24T01:32:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T01:22:52.522262+00:00",
- "collected_at_utc": "2026-12-24T01:22:52.522262+00:00",
+ "generated_at_utc": "2026-12-24T01:32:51.236650+00:00",
+ "collected_at_utc": "2026-12-24T01:32:51.236650+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1072,
+  "japan": 1073,
   "china": 915,
   "taiwan": 320,
-  "korea": 693
+  "korea": 692
  },
- "elapsed_s": 35.2,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T01:13:56+00:00"
+   "newest": "2026-12-24T01:16:32+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -201,9 +201,9 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 26,
    "error": "",
-   "newest": "2026-12-23T06:36:00+00:00"
+   "newest": "2026-12-24T01:22:00+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T01:10:52+00:00"
+   "newest": "2026-12-24T01:32:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:19:42+00:00"
+   "newest": "2026-12-23T20:16:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,78 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 402
+  "ked_global": 403
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z00H:0-japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows/",
+   "published_utc": "2026-12-24T01:29:42+00:00",
+   "title_original": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "aae8b3a2504f09bc"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "大河财立方",
+   "title_en": "Central Bank: On December 24, it launched a 58.5 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84UER6V0gxWVg3UlFhUGd1LVlpR0hZMFJWODBLQkctZHdnS0Qza01jM3pOaTdIMVhObmpucHhYUGg4M2FOdDFveEwwY0tXbHFBZEYw?oc=5",
+   "published_utc": "2026-12-24T01:22:00+00:00",
+   "title_original": "央行：12月24日开展了585亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a28765cf719b884c"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "SK Hynix to Begin Next Year With $10 Billion AI Bet — Update",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223006721:0-sk-hynix-to-begin-next-year-with-10-billion-ai-bet-update/",
+   "published_utc": "2026-12-24T01:18:00+00:00",
+   "title_original": "SK Hynix to Begin Next Year With $10 Billion AI Bet — Update",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "6983725a52768e91"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z001:0-japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion-bloomberg-news/",
+   "published_utc": "2026-12-24T01:13:43+00:00",
+   "title_original": "Japan Said To More Than Double Retail JGB Sales To $95.8 Billion- Bloomberg News",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "51debc27820846e2"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -380,23 +449,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e7f9bcf794d5b5dd"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
-   "published_utc": "2026-12-24T00:54:21+00:00",
-   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "4df123a7fa7e2241"
   },
   {
    "source_id": "korea_herald_biz",
@@ -674,6 +726,23 @@
    "id": "3d1cc22fc5b68218"
   },
   {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0QH:0-sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
+   "published_utc": "2026-12-23T23:02:24+00:00",
+   "title_original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "c0d9b2dbad9f270f"
+  },
+  {
    "source_id": "gn_kr_bok",
    "source_name": "MBC 뉴스",
    "title_en": "“If interest rates rise by 0.75%p, apartment prices in Seoul will fall by 11%.”",
@@ -791,6 +860,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e6dd4812f52c41ec"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+   "published_utc": "2026-12-23T21:51:36+00:00",
+   "title_original": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "edbcd87b9f6beb28"
   },
   {
    "source_id": "toyo_keizai",
@@ -965,8 +1051,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -979,7 +1065,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -1795,23 +1881,6 @@
    "id": "69ea73e9ba91539c"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Major chip equipment makers face revenue risks from tighter U.S. restrictions on China",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y094:0/",
-   "published_utc": "2026-12-23T11:00:40+00:00",
-   "title_original": "Grandes fabricantes de equipamentos para chips enfrentam riscos à receita devido a restrições mais rigorosas dos EUA contra a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "9f64f494dc68f5dd"
-  },
-  {
    "source_id": "kantei_jnews",
    "source_name": "Kantei 首相官邸",
    "title_en": "Prime Minister Takaichi held a press conference regarding the closing of the 222nd extraordinary Diet session, etc.",
@@ -2125,8 +2194,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2140,7 +2209,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -8585,6 +8654,23 @@
    "id": "46ed2c40b149dc58"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
+   "published_utc": "2026-12-21T02:09:00+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c500cfe10b7ebb5a"
+  },
+  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -10538,23 +10624,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7c970b8a26e2d723"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
-   "published_utc": "2026-12-19T02:21:33+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c500cfe10b7ebb5a"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -51989,76 +52058,6 @@
    "live_wire": false,
    "manual": false,
    "id": "241567bb96ed8d04"
-  },
-  {
-   "source_id": "gn_kr_ked",
-   "source_name": "KED Global",
-   "title_en": "Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvQVJ6dWlpMExiQ2ExcDU3UEEtcEVhQlkzTklfZTRVT2pMVmwxajREYm80cWFDNDY4UmRkNzM1clVyd0U5cm0zOURaVVJhTU91TklYXzVzVVZmY0FMUWpiN1lNMVRWbVFSX0hSdWQxOA?oc=5",
-   "published_utc": "2026-12-02T07:33:00+00:00",
-   "title_original": "Hong Kong’s PAG revives sale of Seoul office tower housing Toss Bank",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "36446cfc2a196ede"
-  },
-  {
-   "source_id": "gn_kr_yonhap",
-   "source_name": "Yonhap News Agency",
-   "title_en": "S. Korean won steady against U.S. dollar",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqOGlrZFFTdHhERW1IMnB3YkZUS3dVMU93UjZRS0ExQXJJNy1ZXzZ1RXZsZmEyQk5Zalc0RnFTeFItVUdOdHVuY21uX3diSlROVXROc21tUmxSZw?oc=5",
-   "published_utc": "2026-12-02T07:16:06+00:00",
-   "title_original": "S. Korean won steady against U.S. dollar",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ab13fb49c8b3674b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launches 706 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRVjNoVGItSktaUG9XZ3dlREVXOExiU0RaYXRsMGtzWC16dkhKUWl5TkRqX09ZbmVwTVhSaDdNWGFSMGJpRDlFMHVqNFRHbG95Nnc?oc=5",
-   "published_utc": "2026-12-02T06:58:02+00:00",
-   "title_original": "央行开展7060亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "906466635386ceda"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTU1dXdZQkZUeDhCbVJseS1sblFQVHo2TnZIWHAyWDdFYzBoVHRkeE14UDZqWlBKdjRUeHB3UEhibXRZLUl2aVlJbDRCSjc5eHljVEJiLWFybG5kVS1vdE9sbkp2TUVubTJaVWFoMElSVnlQTkdVZjI0OXBwMDZZaGJVM0tTVUhnVFZGbDEtaXMzQldNZU15dGtHM3BrcGF4VG5mSXJib1RsdVREdUFoVmc5SVd0WWhkMEtxWGRBOC0?oc=5",
-   "published_utc": "2026-12-02T06:57:00+00:00",
-   "title_original": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7543caa7357bf1a7"
   },
   {
    "source_id": "manual_ia",
