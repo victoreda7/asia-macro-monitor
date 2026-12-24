@@ -7,18 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T03:42:52.834337+00:00
+Última coleta: 2026-12-24T03:52:52.357505+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1065
-  🇨🇳 China          925
+  🇯🇵 Japão          1064
+  🇨🇳 China          927
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  692
+  🇰🇷 Coreia do Sul  691
 
 ## O que já está no feed (não repita)
 
+  - [china] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer
+  - [china] US, China trade truce lends Christmas lift to stocks
   - [china] Yuan set for biggest jump in a month on US-China trade truce extension
+  - [japan] Japan moving to new phase in digital finance, BOJ executive says
   - [japan] Auction Result of 2-Year JGBs on December 24, 2026
+  - [china] China Fines Two Japanese Firms for Breaching Gallium Export Controls
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
   - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
@@ -26,12 +30,10 @@ Total: 3000 manchetes
   - [korea] SK Hynix says it will invest $10 billion in AI, semiconductors
   - [china] Stock prices rise, positive impression of US-China trade war ``truce''
   - [korea] Construction Contract Value Rises 28% in a Year to 77 Trillion Won in Q3 on Semiconductor Tailwinds
-  - [japan] Japan moving to new phase in digital finance, BOJ executive says
   - [korea] The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monet
   - [china] US, China to extend trade truce for six months despite chip tensions
   - [japan] [Topical topics on Yahoo! Comments] "Gap between minimum wage and price increases" and "Sense of crisis over J
   - [china] MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – R
-  - [china] US, China trade truce lends Christmas lift to stocks
   - [korea] South Korean stocks rebound on tech rally amid US-China trade truce extension
   - [japan] Alpha HPA Approves Contract With Japanese Manufacturer For Spherical Alumina
   - [korea] SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Tokyo’s dying nightlife
   - [korea] SK hynix to commit $10b to AI, chip investment fund
   - [japan] Japan’s key services inflation stays elevated in November
-  - [japan] Interest Rate (December 23 2026)
-  - [korea] SK Hynix to commit $10 billion to AI and semiconductor fund
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T03:42:53+00:00",
+      "published_utc": "2026-12-24T03:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

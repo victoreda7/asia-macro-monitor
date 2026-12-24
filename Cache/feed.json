@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T03:42:52.834337+00:00",
- "collected_at_utc": "2026-12-24T03:42:52.834337+00:00",
+ "generated_at_utc": "2026-12-24T03:52:52.357505+00:00",
+ "collected_at_utc": "2026-12-24T03:52:52.357505+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1065,
-  "china": 925,
+  "japan": 1064,
+  "china": 927,
   "taiwan": 318,
-  "korea": 692
+  "korea": 691
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -25,9 +25,9 @@
    "source_id": "boj_whatsnew",
    "name": "BOJ What's New (EN)",
    "ok": true,
-   "count": 48,
+   "count": 49,
    "error": "",
-   "newest": "2026-12-24T08:50:00+09:00"
+   "newest": "2026-12-24T12:47:00+09:00"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:51:00+00:00"
+   "newest": "2026-12-24T03:29:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T03:18:21+00:00"
+   "newest": "2026-12-24T03:45:30+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T03:18:21+00:00"
+   "newest": "2026-12-24T03:36:57+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T12:40:13+09:00"
+   "newest": "2026-12-24T12:42:53+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-24T12:18:49+09:00"
+   "newest": "2026-12-24T12:50:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T03:38:00+00:00"
+   "newest": "2026-12-24T03:50:12+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -307,7 +307,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T21:58:28+00:00"
+   "newest": "2026-12-24T00:33:02+00:00"
   },
   {
    "source_id": "gn_tw_cna",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 417
+  "ked_global": 418
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "CNBC TV18",
+   "title_en": "India can outperform China as AI shifts from chips to productivity gains, says Julius Baer",
+   "url": "https://www.tradingview.com/news/cnbctv:cd1c84e1e094b:0/",
+   "published_utc": "2026-12-24T03:44:35+00:00",
+   "title_original": "India can outperform China as AI shifts from chips to productivity gains, says Julius Baer",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "5e3d671e0af9282b"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "US, China trade truce lends Christmas lift to stocks",
+   "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+   "published_utc": "2026-12-24T03:36:57+00:00",
+   "title_original": "US, China trade truce lends Christmas lift to stocks",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "266a6e42eb7477c8"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -365,6 +399,23 @@
    "id": "8cce2b3887255f08"
   },
   {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "Japan moving to new phase in digital finance, BOJ executive says",
+   "url": "https://www.investing.com/news/economy-news/japan-moving-to-new-phase-in-digital-finance-boj-executive-says-5103649",
+   "published_utc": "2026-12-24T03:36:23+00:00",
+   "title_original": "Japan moving to new phase in digital finance, BOJ executive says",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "1cbd143fe10542cf"
+  },
+  {
    "source_id": "mof_jp",
    "source_name": "MOF Japan",
    "title_en": "Auction Result of 2-Year JGBs on December 24, 2026",
@@ -380,6 +431,23 @@
    "live_wire": false,
    "manual": false,
    "id": "791a502a1bf7441f"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China Fines Two Japanese Firms for Breaching Gallium Export Controls",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSE84eFJ1dHhpaFBXcUJYaVZEZ05rd0VRZmZRXzZDd2ZBVUM3RGxJNHJtV0x5Rm9RbGJ3dVV6WXB1ZWlNeEV2dnFYUi16NUF5Ry1JRzV0ZVl2dzNQeXpNcEZhQVNQRHhvUG55dVFWOUlfamNsLUk5VFNodWhQNlk4ako3Y3NyMEdsZ3VqejRZdFNQeVd4alNIS0oydmZPQ095S3RwQ3EtSmc5ZXU2TWZTWVh5WTJNTDNZWnZjTERPSHA?oc=5",
+   "published_utc": "2026-12-24T03:29:00+00:00",
+   "title_original": "China Fines Two Japanese Firms for Breaching Gallium Export Controls",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "27796e0c7fe80868"
   },
   {
    "source_id": "investing_live",
@@ -501,23 +569,6 @@
    "id": "2a0c969b65744228"
   },
   {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Japan moving to new phase in digital finance, BOJ executive says",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z03R:0-japan-moving-to-new-phase-in-digital-finance-boj-executive-says/",
-   "published_utc": "2026-12-24T02:49:52+00:00",
-   "title_original": "Japan moving to new phase in digital finance, BOJ executive says",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "24ebbd551f3bb0c9"
-  },
-  {
    "source_id": "gn_kr_bok",
    "source_name": "연합인포맥스",
    "title_en": "The Bank of Korea says 'we're not there yet' amid continued falling housing transactions... Will it be a monetary policy variable?",
@@ -587,23 +638,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ba7fb856fbdb66ae"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "US, China trade truce lends Christmas lift to stocks",
-   "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-   "published_utc": "2026-12-24T02:18:53+00:00",
-   "title_original": "US, China trade truce lends Christmas lift to stocks",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "266a6e42eb7477c8"
   },
   {
    "source_id": "tradingview_live",
@@ -9276,6 +9310,23 @@
    "id": "46ed2c40b149dc58"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHRYTEZwQVJWbjQ0MkJKWU43QlhvMWRMUnN5cjIyX3ZYNXdCU0JQb1UxRzlsSWxiaXVzazhGRmNzMjgxUUFDLVJlNF92SW56eDNQLV9OdWVKS2QyVTlQeE5DbGlYN1dsOU11eFZseGh0cVl2SlFSSlFweTVSQXV2S0xUWTFpYnliQU9uWnRhNkQxMU0?oc=5",
+   "published_utc": "2026-12-21T02:09:00+00:00",
+   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "c500cfe10b7ebb5a"
+  },
+  {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
@@ -10928,23 +10979,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e013e4f939bbf6a8"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The last LPR was released in 2026 and remained unchanged for 19 consecutive months",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdGxSTGx4Q3l2LVViOU5ySVM2eEJwaVZmZjItRlRwMmpPbUxKV21DaGNCMVlrOWFfd0dDVXpSbldPWWlfSXpFNjR4d2RCVXVLVjFid0o3c1ZnLU5OUTJaLTBxM1hzTVhPOVFwLVJxdFI3QQ?oc=5",
-   "published_utc": "2026-12-19T07:37:21+00:00",
-   "title_original": "2026年最后一次LPR出炉，连续19个月保持不变",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "765c931366ac82ec"
   },
   {
    "source_id": "toyo_keizai",
@@ -52023,40 +52057,6 @@
    "live_wire": false,
    "manual": false,
    "id": "0a6099bba4eea645"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "CoinMarketCal",
-   "title_en": "Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026",
-   "url": "https://www.tradingview.com/news/coinmarketcal:d15202cb5094b:0-bless-bithumb-schedules-bless-krw-spot-trading-02-dec-2026/",
-   "published_utc": "2026-12-02T12:00:18+00:00",
-   "title_original": "Bless: Bithumb Schedules BLESS/KRW Spot Trading - 02 Dec 2026",
-   "region": "korea",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "635006890296a740"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "Yen intervention could be a bit further off",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0PH:0-yen-intervention-could-be-a-bit-further-off/",
-   "published_utc": "2026-12-02T11:58:51+00:00",
-   "title_original": "Yen intervention could be a bit further off",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "cf1164f83abda8cd"
   },
   {
    "source_id": "manual_ia",
