@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T00:12:52.501262+00:00
+Última coleta: 2026-12-24T00:23:02.494969+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          916
+  🇯🇵 Japão          1072
+  🇨🇳 China          913
   🇹🇼 Taiwan         320
-  🇰🇷 Coreia do Sul  694
+  🇰🇷 Coreia do Sul  695
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's key services inflation stays elevated in November
+  - [japan] Japan Producer Prices Rise 3.7% On Year
+  - [korea] SK hynix to invest $10 bln in AI, semiconductor fund
   - [japan] JAPAN NOV SERVICES PPI -0.1% M/M: OCT +1.0%
   - [japan] MNI: JAPAN NOV SERVICES PPI +3.7% Y/Y; OCT +4.2%
   - [korea] Key facts: SK hynix reports Q3 results; deals cover half of 2027-28 capacity; approves $10 billion AI plan
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD
   - [china] Chip equipment stocks face biggest risk from tighter China export curbs
   - [china] US-China Chip Fight Spills Into Rare Earths — Why USAR Stock Is Surging
-  - [korea] Korea’s EA Asset Management to acquire real estate specialist Metheus Asset Management
-  - [china] Trump Wants Only Nvidia's Top Chips Kept From China
-  - [china] China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T00:12:53+00:00",
+      "published_utc": "2026-12-24T00:23:03+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T00:12:52.501262+00:00",
- "collected_at_utc": "2026-12-24T00:12:52.501262+00:00",
+ "generated_at_utc": "2026-12-24T00:23:02.494969+00:00",
+ "collected_at_utc": "2026-12-24T00:23:02.494969+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1070,
-  "china": 916,
+  "japan": 1072,
+  "china": 913,
   "taiwan": 320,
-  "korea": 694
+  "korea": 695
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-23T12:55:00+00:00"
+   "newest": "2026-12-24T00:13:56+00:00"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
    "newest": "2026-12-23T06:36:00+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T00:11:00+00:00"
+   "newest": "2026-12-24T00:20:39+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T21:51:29+00:00"
+   "newest": "2026-12-23T23:32:52+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,60 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 395
+  "ked_global": 396
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's key services inflation stays elevated in November",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z001:0-japan-s-key-services-inflation-stays-elevated-in-november/",
+   "published_utc": "2026-12-24T00:20:39+00:00",
+   "title_original": "Japan's key services inflation stays elevated in November",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "05844346ddc4696d"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "Japan Producer Prices Rise 3.7% On Year",
+   "url": "https://www.tradingview.com/news/dpa_afx:4dc57a228ba33:0-japan-producer-prices-rise-3-7-on-year/",
+   "published_utc": "2026-12-24T00:20:22+00:00",
+   "title_original": "Japan Producer Prices Rise 3.7% On Year",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "57e81ffd7c8e6d20"
+  },
+  {
+   "source_id": "korea_herald_biz",
+   "source_name": "Korea Herald Business",
+   "title_en": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "url": "https://www.koreaherald.com/article/10979275",
+   "published_utc": "2026-12-24T00:13:56+00:00",
+   "title_original": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2427eac2e3df975d"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "dpa-AFX",
@@ -847,7 +898,7 @@
    "source_name": "NHK 政治",
    "title_en": "Diet adjourned to decide on budget; Minister of Education, Culture, Sports, Science and Technology Seki voices concerns over budget deliberations",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
-   "published_utc": "2026-12-23T19:59:18+00:00",
+   "published_utc": "2026-12-23T19:59:00+00:00",
    "title_original": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
    "region": "japan",
    "topics": [
@@ -4221,23 +4272,6 @@
    "id": "8880447a654cc92f"
   },
   {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94eEdnRDZyWVNxRzZYT1JETTY5bTdZcTZMcURJaENOS0d4ZFF2YUdZeXpvNGxWeUJpalJ1Z1Yxa29ac0IzNng0bnZsWVpOS2kyWjJvV0RPSXVkR1IySTZaeUtfUjV6RkRwT0ZDeTNCS200QnRPMVV3eXFEdVA?oc=5",
-   "published_utc": "2026-12-22T15:01:32+00:00",
-   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "923f5cc931b1cd9b"
-  },
-  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Chinese semiconductor body calls for countermeasures against US action",
@@ -4442,6 +4476,23 @@
    "live_wire": true,
    "manual": false,
    "id": "368e0a9a832e44e6"
+  },
+  {
+   "source_id": "gn_cn_xinhua",
+   "source_name": "Xinhua",
+   "title_en": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdXpLeEhwWXVyeTZzQ2IyRTdfVFpxM2RrY05sUE0yeWlVWWVoUE5QUHlabmVuZUhvUVZTMmdnYzVOZFliMWd6bVVSNWowZGpnZzN5VkVBNF9DanhDUERPRERhaXhWcWRiOFZKbkV5ZE1QYTZvaWx1d3RadjE?oc=5",
+   "published_utc": "2026-12-22T12:18:15+00:00",
+   "title_original": "Xinhua Headlines-Yearender: Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "4261ae6834c75bd1"
   },
   {
    "source_id": "gn_kr_ked",
@@ -52010,57 +52061,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fbd020a64031bf18"
-  },
-  {
-   "source_id": "investing_live",
-   "source_name": "Investing.com",
-   "title_en": "Sunac China registers computing-power unit as developers eye AI infrastructure",
-   "url": "https://www.investing.com/news/stock-market-news/sunac-china-registers-computing-power-unit-as-property-market-outlook-dims-5060412",
-   "published_utc": "2026-12-02T06:17:22+00:00",
-   "title_original": "Sunac China registers computing-power unit as developers eye AI infrastructure",
-   "region": "china",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "ee3fa8ba511d467e"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "China hits back at US over business ‘risk’ warning",
-   "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb",
-   "published_utc": "2026-12-02T05:57:52+00:00",
-   "title_original": "China hits back at US over business ‘risk’ warning",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "9b3b3d3dd3067bf4"
-  },
-  {
-   "source_id": "gn_asia_ft",
-   "source_name": "Financial Times",
-   "title_en": "China hits back at US ‘risk’ warning as trade truce deadline looms",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDMzNXlvdGczX3ZkZ0NmNTBzSWtQdXM0ekNLX0dXUDFNRkRZRElHbjVQQm1udU8yTVNVNDdzNEtFbTJDS3ZvUmRlTE9oWXZocmlSS3VNYTVHVUoyeGk1eUJycVQzWkhjakQ0NjM0RGUzdVZmQ1J1eGFIOHJucnplMUxOeHk?oc=5",
-   "published_utc": "2026-12-02T05:57:52+00:00",
-   "title_original": "China hits back at US ‘risk’ warning as trade truce deadline looms",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "6b82468c7fba9829"
   },
   {
    "source_id": "manual_ia",
