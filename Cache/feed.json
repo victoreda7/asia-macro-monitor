@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T04:52:49.287611+00:00",
- "collected_at_utc": "2026-12-24T04:52:49.287611+00:00",
+ "generated_at_utc": "2026-12-24T05:02:50.183639+00:00",
+ "collected_at_utc": "2026-12-24T05:02:50.183639+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1066,
-  "china": 928,
+  "china": 930,
   "taiwan": 318,
-  "korea": 688
+  "korea": 686
  },
- "elapsed_s": 34.3,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "sem resposta",
+   "error": "feed vazio ou ilegível",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:36:00+00:00"
+   "newest": "2026-12-24T04:50:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T04:50:32+00:00"
+   "newest": "2026-12-24T05:00:55+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:38:22+00:00"
+   "newest": "2026-12-24T04:43:19+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 424
+  "ked_global": 425
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "US and China extend trade truce by 6 months to July 10",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
+   "published_utc": "2026-12-24T05:02:49.360718+00:00",
+   "title_original": "US and China extend trade truce by 6 months to July 10",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "801436daaaf34929"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "China Says It Agreed to Extend Trade Truce With U.S. by Six Months",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223007027:0-china-says-it-agreed-to-extend-trade-truce-with-u-s-by-six-months/",
+   "published_utc": "2026-12-24T04:56:00+00:00",
+   "title_original": "China Says It Agreed to Extend Trade Truce With U.S. by Six Months",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "d28d2338ca340cff"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Dow Jones Newswires",
+   "title_en": "BOJ Governor Sees AI as Key Factor in Policymaking",
+   "url": "https://www.tradingview.com/news/DJN_DN20261223007072:0-boj-governor-sees-ai-as-key-factor-in-policymaking/",
+   "published_utc": "2026-12-24T04:56:00+00:00",
+   "title_original": "BOJ Governor Sees AI as Key Factor in Policymaking",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "signaling"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "7908218c9bcf14da"
+  },
   {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
@@ -398,24 +450,6 @@
    "live_wire": true,
    "manual": false,
    "id": "1d649fa3628c5e6b"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Dow Jones Newswires",
-   "title_en": "BOJ Governor Sees AI as Key Factor in Policymaking",
-   "url": "https://www.tradingview.com/news/DJN_DN20261223006933:0-boj-governor-sees-ai-as-key-factor-in-policymaking/",
-   "published_utc": "2026-12-24T04:41:00+00:00",
-   "title_original": "BOJ Governor Sees AI as Key Factor in Policymaking",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "b44efb8b9aab5764"
   },
   {
    "source_id": "tradingview_live",
@@ -1421,23 +1455,6 @@
    "live_wire": true,
    "manual": false,
    "id": "ef76977d3d460781"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: SK hynix reports Q3 results; deals cover half of 2027-28 capacity; approves $10 billion AI plan",
-   "url": "https://www.tradingview.com/news/tradingview:26f0a14ce0ccb:0-key-facts-sk-hynix-reports-q3-results-deals-cover-half-of-2027-28-capacity-approves-10-billion-ai-plan/",
-   "published_utc": "2026-12-24T00:00:00+00:00",
-   "title_original": "Key facts: SK hynix reports Q3 results; deals cover half of 2027-28 capacity; approves $10 billion AI plan",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "94c18552f46c3ab6"
   },
   {
    "source_id": "tradingview_live",
@@ -52047,24 +52064,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a12ebcb282fb6c1f"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5",
-   "published_utc": "2026-12-02T15:32:56+00:00",
-   "title_original": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "1448cb8959497334"
   },
   {
    "source_id": "manual_ia",

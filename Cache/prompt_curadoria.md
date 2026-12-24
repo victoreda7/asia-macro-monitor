@@ -7,20 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T04:52:49.287611+00:00
+Última coleta: 2026-12-24T05:02:50.183639+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1066
-  🇨🇳 China          928
+  🇨🇳 China          930
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  688
+  🇰🇷 Coreia do Sul  686
 
 ## O que já está no feed (não repita)
 
+  - [china] US and China extend trade truce by 6 months to July 10
+  - [china] China Says It Agreed to Extend Trade Truce With U.S. by Six Months
+  - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
   - [china] US, China trade truce lends Christmas lift to stocks
   - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
   - [japan] JGB yields steady as market soothed by government's issuance plan
-  - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
   - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
   - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [korea] SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline
   - [taiwan] Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic
   - [china] US, China extend trade truce by six months to July 2027 amidst chip export row
-  - [china] The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market
-  - [china] CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T04:52:49+00:00",
+      "published_utc": "2026-12-24T05:02:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
