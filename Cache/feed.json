@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T01:42:53.780307+00:00",
- "collected_at_utc": "2026-12-24T01:42:53.780307+00:00",
+ "generated_at_utc": "2026-12-24T01:45:11.076976+00:00",
+ "collected_at_utc": "2026-12-24T01:45:11.076976+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
-  "china": 919,
+  "japan": 1070,
+  "china": 920,
   "taiwan": 319,
   "korea": 691
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 39.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T19:34:12+00:00"
+   "newest": "2026-12-24T01:30:00+00:00"
   },
   {
    "source_id": "gn_kr_ked",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T07:37:00+00:00"
+   "newest": "2026-12-23T05:28:33+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -201,7 +201,7 @@
    "source_id": "gn_cn_pboc",
    "name": "PBoC 中文",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": "",
    "newest": "2026-12-24T01:32:18+00:00"
   },
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T01:41:49+00:00"
+   "newest": "2026-12-24T01:43:22+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:19:42+00:00"
+   "newest": "2026-12-23T20:16:48+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 404
+  "ked_global": 405
  },
  "items": [
   {
@@ -2228,6 +2228,23 @@
    "id": "c38f9e47e233fc3b"
   },
   {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "U.S. Congress Passes China Chip Bill as Rare-Earth Stocks Soar",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EQ3owaUxia2REbEJ1Zlo1YjQ1V0pjTms1OU4yd3ZyYnBia0xmaGlvMVhBRE43eTNIREo2Wi1BQTFzZEZfTk96eElXYnMzaTQ?oc=5",
+   "published_utc": "2026-12-23T08:55:58+00:00",
+   "title_original": "U.S. Congress Passes China Chip Bill as Rare-Earth Stocks Soar",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d851ebc319f525fd"
+  },
+  {
    "source_id": "gn_jp_investing",
    "source_name": "Investing.com",
    "title_en": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say By Reuters",
@@ -3723,7 +3740,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -3735,7 +3752,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -22891,23 +22908,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "The added value of industries above designated size increased by 4.6% in November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YbEJGQ0sxV0hIb3Nzby1jTGNkcjJBUnU0czFpd2xuS242cEU4OVY3SUVuakNWcXdRUG1nNUstbVVwbmNBem9Scl8td1FlRGo2aEVfZE5JWUNhWWtFWUlsVkt5dDdHV0duN0VzRHVSTQ?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年11月份规模以上工业增加值增长4.6%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "49c3829abcd413e6"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -24026,6 +24026,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "The added value of industries above designated size increased by 4.6% in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YbEJGQ0sxV0hIb3Nzby1jTGNkcjJBUnU0czFpd2xuS242cEU4OVY3SUVuakNWcXdRUG1nNUstbVVwbmNBem9Scl8td1FlRGo2aEVfZE5JWUNhWWtFWUlsVkt5dDdHV0duN0VzRHVSTQ?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年11月份规模以上工业增加值增长4.6%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "49c3829abcd413e6"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52042,23 +52059,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8b5ffc85d6c6feb"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGZvSUlDRXJ1NFgwMVpwN0NjSFE4bDhFUnN6aDUxZGpBQkp2UGlPajY3Zmd5a3pvMElmUldxRWNYQTdNaGVFUFQ5S1N3Rkh3cWhfanNXRG5FNUpaZVdOcjlkNmlKY21ybGRwc0pGSzVEV09JSUZ5eTdDTzZYdk1CVlhNekZNdGl3bVNfQjBDTThhQl9SZnNYQWJQVkhkUVRGZE5Qa19CVzZrNEZWbzNZUVZXekU1Y0MzR2dZ?oc=5",
-   "published_utc": "2026-12-02T08:00:00+00:00",
-   "title_original": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger By Investing.com",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3809a5f8cf176b0c"
   },
   {
    "source_id": "manual_ia",
