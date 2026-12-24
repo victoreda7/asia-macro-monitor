@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T17:02:52.012625+00:00
+Última coleta: 2026-12-24T17:12:53.345284+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1054
@@ -17,9 +17,11 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
   - [china] U.S. and China extend trade truce London and Paris stock markets close higher | Securities
   - [korea] SK Hynix Takes Its AI Ambitions in an Unexpected Direction
   - [japan] Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] Stocks Advance After U.S., China Extend Trade Truce — 2nd Update
   - [china] Stocks get Christmas boost from US-China trade truce, dollar firm
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
@@ -44,7 +46,6 @@ Total: 3000 manchetes
   - [china] Central Bank: 200 billion yuan of MLF operations will be carried out tomorrow
   - [china] 200 billion yuan, the central bank will operate tomorrow
   - [china] Zhuhai Huafa Properties Converts 11 Billion Yuan Loans Into Perpetual Debt
-  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [japan] Yen Slides Against Majors
   - [japan] Yen Struggles Against Dollar Ahead of Tokyo Preliminary CPI Data — Market Talk
   - [japan] Prime Minister Takaichi’s budget proposal for next year “balances strong economy and fiscal sustainability”
@@ -54,9 +55,8 @@ Total: 3000 manchetes
   - [japan] Japan Services Producer Prices Rise 3.7% On Year
   - [taiwan] Taoyuan airport's annual passenger traffic tops 50 million for first time
   - [china] US stock futures rise as US-China trade truce lifts sentiment
-  - [china] Central Bank: Launch 200 billion yuan MLF operation on December 25, with a term of 1 year
+  - [china] The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25
   - [china] Repeat & Correct: Treasury Yields Fall After U.S.-China Trade Truce
-  - [china] The Logistics Report: U.S., China Extend Trade Truce to July — WSJ Newsletter
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T17:02:52+00:00",
+      "published_utc": "2026-12-24T17:12:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
