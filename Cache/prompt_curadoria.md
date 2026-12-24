@@ -7,35 +7,38 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T04:42:51.449470+00:00
+Última coleta: 2026-12-24T04:52:49.287611+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1064
+  🇯🇵 Japão          1066
   🇨🇳 China          928
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  690
+  🇰🇷 Coreia do Sul  688
 
 ## O que já está no feed (não repita)
 
+  - [china] US, China trade truce lends Christmas lift to stocks
+  - [japan] Bank of Japan Governor Ueda says rising semiconductor prices will "act as upward pressure on prices" (Yomiuri 
   - [japan] JGB yields steady as market soothed by government's issuance plan
   - [japan] BOJ Governor Sees AI as Key Factor in Policymaking
   - [china] China, U.S. Agree to Extend Trade Truce Arrangements by Six Months to July 10, State Media Says
+  - [japan] Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and
+  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] China confirms six-month extension of trade truce with US
-  - [china] China stocks slip to near 1-1/2-year low despite US trade truce extension
   - [japan] BOJ chief highlights AI as key factor affecting rate-hike pace, timing
+  - [china] China stocks slip to near 1-1/2-year low despite US trade truce extension
+  - [china] China plans measures to stabilise property market in 2027, state media reports
   - [china] Shandong Iron And Steel Says To Repurchase Shares For Up To 150 Mln Yuan
   - [china] Chongqing Iron's Chairman Proposes Company To Repurchase Shares For Up To 1 Bln Yuan
   - [korea] The Bank of Korea said, “If the base interest rate is increased by 0.75%p, housing prices in the metropolitan 
   - [japan] AI, “key points” for deciding interest rate hikes and the Bank of Japan governor (Kyodo News)
   - [korea] [The Bank of Korea’s Warning ①] When interest rates rise… Housing prices in the metropolitan area fell 9.6%
   - [china] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer
-  - [china] US, China trade truce lends Christmas lift to stocks
   - [china] Yuan set for biggest jump in a month on US-China trade truce extension
   - [japan] Japan moving to new phase in digital finance, BOJ executive says
   - [japan] Auction Result of 2-Year JGBs on December 24, 2026
   - [china] China Fines Two Japanese Firms for Breaching Gallium Export Controls
   - [china] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
-  - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
   - [china] Copper rises as Chile orders mine closure, US-China trade truce extended
   - [china] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend —
   - [japan] Japan futures rise as US-China trade truce extension lifts Shanghai market
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] US, China extend trade truce by six months to July 2027 amidst chip export row
   - [china] The central bank launches 58.5 billion yuan overnight reverse repurchase operation in the open market
   - [china] CHINA PBOC CONDUCTS CNY58.5 BLN VIA O/N REVERSE REPO THURS
-  - [china] On December 24, the central bank launched a 58.5 billion yuan overnight reverse repurchase operation.
-  - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7040 THURS VS 6.7081
-  - [korea] SK Hynix to Begin Next Year With $10 Billion AI Bet — Update
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T04:42:51+00:00",
+      "published_utc": "2026-12-24T04:52:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

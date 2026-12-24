@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-24T04:42:51.449470+00:00",
- "collected_at_utc": "2026-12-24T04:42:51.449470+00:00",
+ "generated_at_utc": "2026-12-24T04:52:49.287611+00:00",
+ "collected_at_utc": "2026-12-24T04:52:49.287611+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1064,
+  "japan": 1066,
   "china": 928,
   "taiwan": 318,
-  "korea": 690
+  "korea": 688
  },
- "elapsed_s": 33.7,
+ "elapsed_s": 34.3,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T03:43:00+00:00"
+   "newest": "2026-12-24T04:36:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T04:19:26+00:00"
+   "newest": "2026-12-24T04:42:20+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T04:18:22+00:00"
+   "newest": "2026-12-24T04:42:20+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-24T04:41:59+00:00"
+   "newest": "2026-12-24T04:50:32+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T23:19:42+00:00"
+   "newest": "2026-12-24T02:18:10+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:28:31+00:00"
+   "newest": "2026-12-24T04:42:09+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-24T02:53:08+00:00"
+   "newest": "2026-12-24T04:43:13+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T04:17:34+00:00"
+   "newest": "2026-12-24T04:38:22+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 423
+  "ked_global": 424
  },
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "US, China trade truce lends Christmas lift to stocks",
+   "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+   "published_utc": "2026-12-24T04:42:20+00:00",
+   "title_original": "US, China trade truce lends Christmas lift to stocks",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "266a6e42eb7477c8"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Bank of Japan Governor Ueda says rising semiconductor prices will \"act as upward pressure on prices\" (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WNWpiT2plNnJKRWVmYUNqTTRhMG5meVNZWWdwX3Z6eFN4MFhCU3kwSXdFMWtUbkxSMi11VGJtX2ZhYkdJWm95SW11ZGRJcUFqdXVVR2R1TkNnYS14WDRFRS1pUWx4N1ZHVVRLZU51OVdfSDNmbjlDNHNFdDE0WEk?oc=5",
+   "published_utc": "2026-12-24T04:42:09+00:00",
+   "title_original": "日銀・植田総裁、半導体価格の上昇が「物価の上昇圧力として作用」（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b5eaf16b596bc956"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
@@ -399,6 +435,43 @@
    "id": "37bba4b3165c794a"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Trends surrounding AI are important for deciding interest rates, Bank of Japan governor influences economy and prices (Kyodo News)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44NG03ZndsRFBNSnhtbHMzY3R2WlJpVzdxb2NDUTRUckRQYnEwUmlpVUczX3I3Uk1yUnlSSU52eUFMd0hfeEJ2WkJRTHRBM0tweGRPV1gtN21iMDlzZlhHczU5Q1hnWFBiVDRBaGpQQ2E0M0diTmhuc0JZQzkySUU?oc=5",
+   "published_utc": "2026-12-24T04:37:33+00:00",
+   "title_original": "AI巡る動向、利上げ判断に重要 日銀総裁、経済や物価に影響（共同通信）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "trade",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74f1b6c07d233f49"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+   "published_utc": "2026-12-24T04:36:00+00:00",
+   "title_original": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2c73df40f281c7ec"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "China confirms six-month extension of trade truce with US",
@@ -414,6 +487,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b9e138548b83743c"
+  },
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "url": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+   "published_utc": "2026-12-24T04:30:24+00:00",
+   "title_original": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "68fae01f9d2548bf"
   },
   {
    "source_id": "tradingview_live",
@@ -433,21 +523,21 @@
    "id": "137881ccc536ea04"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "url": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
-   "published_utc": "2026-12-24T04:18:22+00:00",
-   "title_original": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "region": "japan",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China plans measures to stabilise property market in 2027, state media reports",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45204D:0-china-plans-measures-to-stabilise-property-market-in-2027-state-media-reports/",
+   "published_utc": "2026-12-24T04:23:48+00:00",
+   "title_original": "China plans measures to stabilise property market in 2027, state media reports",
+   "region": "china",
    "topics": [
-    "monetary"
+    "property"
    ],
    "lang_original": "en",
    "translated": false,
-   "live_wire": false,
+   "live_wire": true,
    "manual": false,
-   "id": "68fae01f9d2548bf"
+   "id": "fc92b8595c235a10"
   },
   {
    "source_id": "tradingview_live",
@@ -555,23 +645,6 @@
    "id": "5e3d671e0af9282b"
   },
   {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "US, China trade truce lends Christmas lift to stocks",
-   "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-   "published_utc": "2026-12-24T03:36:57+00:00",
-   "title_original": "US, China trade truce lends Christmas lift to stocks",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "266a6e42eb7477c8"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Reuters",
    "title_en": "Yuan set for biggest jump in a month on US-China trade truce extension",
@@ -656,23 +729,6 @@
    "live_wire": true,
    "manual": false,
    "id": "63d7789e448bc956"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
-   "published_utc": "2026-12-24T03:02:00+00:00",
-   "title_original": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "2c73df40f281c7ec"
   },
   {
    "source_id": "tradingview_live",
@@ -1385,23 +1441,6 @@
   },
   {
    "source_id": "tradingview_live",
-   "source_name": "TradingView",
-   "title_en": "Key facts: Samsung revenue 195 trillion won; Italy fines €100,000; US bill may ease chip pressure",
-   "url": "https://www.tradingview.com/news/tradingview:682937d72ce66:0-key-facts-samsung-revenue-195-trillion-won-italy-fines-100-000-us-bill-may-ease-chip-pressure/",
-   "published_utc": "2026-12-24T00:00:00+00:00",
-   "title_original": "Key facts: Samsung revenue 195 trillion won; Italy fines €100,000; US bill may ease chip pressure",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "fed51ad190fea5d4"
-  },
-  {
-   "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
    "url": "https://www.tradingview.com/news/stocktwits:edec8eb31094b:0-us-china-buy-six-more-months-of-tariff-calm-as-ai-chip-clash-looms/",
@@ -1846,8 +1885,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -1860,7 +1899,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -3006,8 +3045,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -3021,7 +3060,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52026,41 +52065,6 @@
    "live_wire": false,
    "manual": false,
    "id": "1448cb8959497334"
-  },
-  {
-   "source_id": "gn_kr_herald",
-   "source_name": "The Korea Herald",
-   "title_en": "Korea passes record W825tr budget as chip boom lifts tax revenue",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tX1N0Q1dzUlZIZlVha04zWGoweWpod0UtbHFwS2l0b0JTM0llY2swZnpGc3ktcGxWb1p0c1RqWjJXX001aFhra2ZaV1YyUkV2Y3RwUTIxcw?oc=5",
-   "published_utc": "2026-12-02T15:25:11+00:00",
-   "title_original": "Korea passes record W825tr budget as chip boom lifts tax revenue",
-   "region": "korea",
-   "topics": [
-    "fiscal",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "674f7643d1e39220"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Quartr",
-   "title_en": "SY: Aesthetic revenue doubled, while restructuring charges drove a CNY 290m net loss",
-   "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4998510:0-sy-aesthetic-revenue-doubled-while-restructuring-charges-drove-a-cny-290m-net-loss/",
-   "published_utc": "2026-12-02T15:03:22+00:00",
-   "title_original": "SY: Aesthetic revenue doubled, while restructuring charges drove a CNY 290m net loss",
-   "region": "china",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "5b71cd4cfb855e96"
   },
   {
    "source_id": "manual_ia",
