@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-24T22:32:51.773197+00:00",
- "collected_at_utc": "2026-12-24T22:32:51.773197+00:00",
+ "generated_at_utc": "2026-12-24T22:42:50.189201+00:00",
+ "collected_at_utc": "2026-12-24T22:42:50.189201+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1050,
-  "china": 955,
-  "taiwan": 321,
-  "korea": 674
+  "japan": 1049,
+  "china": 958,
+  "taiwan": 320,
+  "korea": 673
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 33.8,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 203,
    "error": "",
-   "newest": "2026-12-24T18:13:50+00:00"
+   "newest": "2026-12-24T22:09:34+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-24T22:26:04+00:00"
+   "newest": "2026-12-24T22:32:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-24T16:20:09+00:00"
+   "newest": "2026-12-24T22:26:04+00:00"
   },
   {
    "source_id": "gn_jp_investing",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T20:41:49+00:00"
+   "newest": "2026-12-24T13:42:49+00:00"
   },
   {
    "source_id": "nhk_politics",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T20:29:27+00:00"
+   "newest": "2026-12-24T21:50:57+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T15:31:32+00:00"
+   "newest": "2026-12-24T18:42:23+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T21:52:08+00:00"
+   "newest": "2026-12-24T22:33:11+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T21:18:00+00:00"
+   "newest": "2026-12-24T22:18:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T07:15:00+09:00"
+   "newest": "2026-12-25T07:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 533
+  "ked_global": 534
  },
  "items": [
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Trump will sign the chip export control bill, and Beijing threatens to counterattack US-China trade, which may cause waves | International",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14TGowQlRGUHQtWkRDbWRWUUIwUUkxdHc5YzU3QmNmR1JTZjZqMGpwSC1ydmZGWkxhS1BxZWMtUHpFemR1aE94UTFpZFM0Zzd6RmdlbWtreThRdFRvemQ0?oc=5",
+   "published_utc": "2026-12-24T22:18:00+00:00",
+   "title_original": "川普將簽晶片出口管制法案、北京揚言反制美中貿易恐掀波瀾| 國際",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "37b9af84f1be4d1c"
+  },
+  {
+   "source_id": "ft",
+   "source_name": "Financial Times",
+   "title_en": "Trump set to impose export controls on AI chips to China",
+   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+   "published_utc": "2026-12-24T22:09:34+00:00",
+   "title_original": "Trump set to impose export controls on AI chips to China",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "140c33588b66b4ef"
+  },
   {
    "source_id": "investing_live",
    "source_name": "Investing.com",
@@ -430,23 +466,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d1da03d2a7a00dcc"
-  },
-  {
-   "source_id": "gn_jp_nhkworld",
-   "source_name": "NHKニュース",
-   "title_en": "Japan to raise Coast Guard budget amid security tension",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
-   "published_utc": "2026-12-24T20:41:49+00:00",
-   "title_original": "Japan to raise Coast Guard budget amid security tension",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "eb9f13b98d63de99"
   },
   {
    "source_id": "toyo_keizai",
@@ -670,6 +689,24 @@
    "live_wire": false,
    "manual": false,
    "id": "76e1bd64a9f7b773"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "published_utc": "2026-12-24T18:42:23+00:00",
+   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cd8030de996c9fbf"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1050,6 +1087,23 @@
    "live_wire": true,
    "manual": false,
    "id": "b0ccc2a2d01f03ff"
+  },
+  {
+   "source_id": "gn_jp_nhkworld",
+   "source_name": "NHKニュース",
+   "title_en": "Japan to raise Coast Guard budget amid security tension",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FcTI2a2lOSW4tTFBoeDF2eGJpUXB4Z3Bna0tlN2MtWUVfZUJndG1Ka25nOWVVaHhWYTBzT3ZPLXhMX2lMV2tXNGZmemhCN3VGbjZKancwTk5HNDZjSkRPaEVNRQ?oc=5",
+   "published_utc": "2026-12-24T13:42:49+00:00",
+   "title_original": "Japan to raise Coast Guard budget amid security tension",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "eb9f13b98d63de99"
   },
   {
    "source_id": "tradingview_live",
@@ -1857,6 +1911,25 @@
    "id": "8045cda42765bc84"
   },
   {
+   "source_id": "gn_jp_investing",
+   "source_name": "Investing.com",
+   "title_en": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORm8yQldTWE0xWndsa2V3bkVrWGFmNG1jS1hDdG42a3ZoY2s3T3pXTDl4cGdCb3pQaHMtaUxsY2M2R3lHMjI4SzgwY05QTGxvNlFTWEQxaHhYR2ExVk9hQlJoQkg1bnRGU3dfbnpEc1RhVzM5UjE5QlJ6Z0s3c29MdE9QRlR1RWpYLXBqWWprMUp5c2p4eFNySVhaYlJWR29vMDJCYXljWmdYSTV3UlZOSm10cFdUMFlLbUY1dUo0bUw0cHpSMFI4?oc=5",
+   "published_utc": "2026-12-24T08:59:32+00:00",
+   "title_original": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
+   "region": "china",
+   "topics": [
+    "fx",
+    "inflation",
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "cdf595081538db45"
+  },
+  {
    "source_id": "gn_tw_cna",
    "source_name": "中央社 CNA",
    "title_en": "Personnel changes of the central bank: Wu Guihua, director of the central bank, retires and is promoted | Sankei",
@@ -2467,6 +2540,23 @@
    "live_wire": false,
    "manual": false,
    "id": "5a98d12b7447e8c8"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+   "published_utc": "2026-12-24T04:45:00+00:00",
+   "title_original": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "region": "china",
+   "topics": [
+    "trade"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "f9e04b9f653820a6"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -3415,24 +3505,6 @@
    "id": "71496a5e32fbc333"
   },
   {
-   "source_id": "gn_cn_reuters",
-   "source_name": "Reuters",
-   "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "published_utc": "2026-12-23T21:18:00+00:00",
-   "title_original": "US, China agree to extend trade truce for six months despite chip tensions",
-   "region": "china",
-   "topics": [
-    "trade",
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cd8030de996c9fbf"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Seeking Alpha",
    "title_en": "U.S., China agree to extend trade truce by six months",
@@ -3448,23 +3520,6 @@
    "live_wire": true,
    "manual": false,
    "id": "e27743340bf787fa"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-   "published_utc": "2026-12-23T21:00:31+00:00",
-   "title_original": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "f9e04b9f653820a6"
   },
   {
    "source_id": "toyo_keizai",
@@ -52046,57 +52101,6 @@
    "live_wire": false,
    "manual": false,
    "id": "cce0edb2754b70ee"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "MediaTek-Denso car chip project stalls as Toyota holds back",
-   "url": "https://asia.nikkei.com/business/automobiles/mediatek-denso-car-chip-project-stalls-as-toyota-holds-back",
-   "published_utc": "2026-12-03T07:02:58.241125+00:00",
-   "title_original": "MediaTek-Denso car chip project stalls as Toyota holds back",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e294dd8f8661ab0e"
-  },
-  {
-   "source_id": "investing_econ",
-   "source_name": "Investing Economy",
-   "title_en": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
-   "url": "https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
-   "published_utc": "2026-12-03T07:00:22+00:00",
-   "title_original": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "547bdb1ffb522000"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Gangwon State Secures Record 11.373 Trillion Won for 2027 Budget",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tTFlxMEtmRXZZYi0xRWpaeE9qaWo0YmU1R2lVUEVaR3RtSEF1OXludW1NdmJIUHVlb0VUdllmamRiMWRHY0hzMjhjbF9xZ2dwY1E?oc=5",
-   "published_utc": "2026-12-03T06:53:01+00:00",
-   "title_original": "Gangwon State Secures Record 11.373 Trillion Won for 2027 Budget",
-   "region": "korea",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "058fc6458c7539c8"
   },
   {
    "source_id": "manual_ia",

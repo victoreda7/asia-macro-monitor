@@ -7,22 +7,23 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-24T22:32:51.773197+00:00
+Última coleta: 2026-12-24T22:42:50.189201+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1050
-  🇨🇳 China          955
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  674
+  🇯🇵 Japão          1049
+  🇨🇳 China          958
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  673
 
 ## O que já está no feed (não repita)
 
+  - [china] Trump will sign the chip export control bill, and Beijing threatens to counterattack US-China trade, which may
+  - [china] Trump set to impose export controls on AI chips to China
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will sign
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures
   - [china] See what's in the bill on restrictions on Chinese chips that Trump will sign
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures By Reuters
   - [china] The shock of China's car exports exceeding 10 million units a year...Historical level exceeding Japan's peak b
-  - [japan] Japan to raise Coast Guard budget amid security tension
   - [japan] Office vacancies in the city center are doing well with a vacancy rate of 0.87%, but 2027 will be a "year of p
   - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
   - [japan] Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion y
@@ -36,6 +37,7 @@ Total: 3000 manchetes
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
+  - [china] US, China agree to extend trade truce for six months despite chip tensions
   - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
   - [china] Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment
   - [korea] SK Hynix Bets $10 Billion on AI Beyond Memory Chips
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Dollar eyes best year since 2022, yuan rises on trade truce
   - [china] Rare-Earth Stocks Slide After U.S., China Extend Trade Truce
   - [japan] Amid high prices, there is a movement to choose cheap second-hand items as Christmas presents
-  - [japan] Preview: Forecasters See Slower Rise in Japan’s Retail Sales for November on Weaker Store, Auto Sales
-  - [japan] Preview: Forecasters See Japanese Industrial Production Bouncing Back in November as Exports Resilient
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-24T22:32:52+00:00",
+      "published_utc": "2026-12-24T22:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
