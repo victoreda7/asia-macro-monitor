@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T01:13:09.799295+00:00",
- "collected_at_utc": "2026-12-24T01:13:09.799295+00:00",
+ "generated_at_utc": "2026-12-24T01:22:52.522262+00:00",
+ "collected_at_utc": "2026-12-24T01:22:52.522262+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 320,
   "korea": 693
  },
- "elapsed_s": 52.2,
+ "elapsed_s": 35.2,
  "sources": [
   {
    "source_id": "ked_global",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 207,
    "error": "",
-   "newest": "2026-12-24T01:00:07+00:00"
+   "newest": "2026-12-24T00:50:47+00:00"
   },
   {
    "source_id": "gn_tw_focus",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 164,
    "error": "",
-   "newest": "2026-12-24T01:03:34+00:00"
+   "newest": "2026-12-24T01:13:56+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T03:58:24+00:00"
+   "newest": "2026-12-23T06:44:46+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T20:16:48+00:00"
+   "newest": "2026-12-23T23:19:42+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T00:45:24+00:00"
+   "newest": "2026-12-24T01:01:16+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 401
+  "ked_global": 402
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "The Bank of Japan is lagging behind in raising interest rates, and pressure on the yen to depreciate is increasing (Hiroyuki Kubota) - Expert",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGJIaEJvY3lrWVBydllCYjdxb1VzSUIyNGtuMEFXSV92TGVJWkljUlBmRHRzVmlRRFlza1ZVa3ZNSHYwSVE2aDZUaWdSMWFSOG9PWGQ5R2dGTjl3WmhPYVFRSEM5c0k5YmY5RmZSb01ZZ1NNSGlrbzhMYjBHNmg3VnlnNzBVcDJm?oc=5",
+   "published_utc": "2026-12-24T01:01:16+00:00",
+   "title_original": "日銀の利上げはかなりの出遅れ感、円安圧力の強まりも（久保田博幸） - エキスパート",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "1e27db1e9bb86fed"
+  },
   {
    "source_id": "ft",
    "source_name": "Financial Times",
@@ -947,8 +965,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -961,7 +979,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -2107,8 +2125,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -2122,7 +2140,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52041,24 +52059,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7543caa7357bf1a7"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTU1dXdZQkZUeDhCbVJseS1sblFQVHo2TnZIWHAyWDdFYzBoVHRkeE14UDZqWlBKdjRUeHB3UEhibXRZLUl2aVlJbDRCSjc5eHljVEJiLWFybG5kVS1vdE9sbkp2TUVubTJaVWFoMElSVnlQTkdVZjI0OXBwMDZZaGJVM0tTVUhnVFZGbDEtaXMzQldNZU15dGtHM3BrcGF4VG5mSXJib1RsdVREdUFoVmc5SVd0WWhkMEtxWGRBOC0?oc=5",
-   "published_utc": "2026-12-02T06:57:00+00:00",
-   "title_original": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist By Investing.com",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "5b0d4686757f1512"
   },
   {
    "source_id": "manual_ia",
