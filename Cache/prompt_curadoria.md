@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T17:32:55.189764+00:00
+Última coleta: 2026-12-25T17:42:51.098387+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1077
-  🇨🇳 China          945
+  🇯🇵 Japão          1078
+  🇨🇳 China          944
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
   - [japan] Japan government approves FY2027 draft budget | NHK WORLD-JAPAN News
   - [japan] Japan government approves FY2027 draft budget
-  - [china] China plans higher fiscal spending in 2027 to support economic growth
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T17:32:55+00:00",
+      "published_utc": "2026-12-25T17:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
