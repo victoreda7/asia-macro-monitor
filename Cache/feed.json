@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T21:02:51.038592+00:00",
- "collected_at_utc": "2026-12-25T21:02:51.038592+00:00",
+ "generated_at_utc": "2026-12-25T21:13:09.303988+00:00",
+ "collected_at_utc": "2026-12-25T21:13:09.303988+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -8,10 +8,10 @@
  "by_region": {
   "japan": 1082,
   "china": 945,
-  "taiwan": 319,
-  "korea": 654
+  "taiwan": 318,
+  "korea": 655
  },
- "elapsed_s": 34.4,
+ "elapsed_s": 34.0,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T20:36:17+00:00"
+   "newest": "2026-12-25T21:01:02+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T20:14:00+00:00"
+   "newest": "2026-12-25T21:04:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T13:42:38+00:00"
+   "newest": "2026-12-25T13:52:41+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-26T05:45:00+09:00"
+   "newest": "2026-12-26T06:05:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 671
+  "ked_global": 672
  },
  "items": [
+  {
+   "source_id": "toyo_keizai",
+   "source_name": "東洋経済オンライン",
+   "title_en": "The repercussions of the Nvidia incident are expanding...The head of a Chinese company indicted by the U.S. Department of Justice on charges of AI semiconductor ``smuggling'' suddenly resigns | Business | Toyo Keizai Online",
+   "url": "https://toyokeizai.net/articles/-/968397?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "published_utc": "2026-12-25T21:00:00+00:00",
+   "title_original": "エヌビディア事件の波紋が拡大…AI半導体｢密輸容疑｣でアメリカ司法省に起訴された中国企業トップが突如辞任 | ビジネス | 東洋経済オンライン",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "74063569a7c7681f"
+  },
   {
    "source_id": "toyo_keizai",
    "source_name": "東洋経済オンライン",
@@ -3602,6 +3619,23 @@
    "id": "0921b7006bf5446b"
   },
   {
+   "source_id": "gn_cn_scmp",
+   "source_name": "South China Morning Post",
+   "title_en": "China’s central bank, securities watchdog vow coordination to stabilise market",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ3ZJQS1GX01lRWtoaWYxZ2FkcF9rWVdZVHQ2NUhCYWJSZTJOaFRlUktYYWxhazhQMVFEcUU3SUNQYUJ2YlliMkdJV25MckthWWRudjNWNUhYMUF1QWxyZ3YwYXlXQ2Y3Vm04Q0JKLUYtS3lUWXp6ZVNsYU9pei1YaEhIS0I5SDh6eWdybEc0VFRHX1VpWEVOSWZPUTlMb0hacmY0S3BkWFhKWW8wTUEtNXYyVzlQRjZ6UVUyVUtHYkpzeDBmemozODExTGNtMktxU2U3ZXZqaTLSAdgBQVVfeXFMTUVGS1BRRnlVb0Q4UHhRRUZNMmRhb2Nvd0VOWGFYY2tHU3FPVmtPSUV4TXc2MlRKLXh6bDV6aFYydS0xYnhPcDRNeERPYlFFLVJoSF96Zy1VSTRKN2prVFNXSHRQOEdFSmQ5RW1PenlNRFJGRklCX1RrOVlzQmxnZ1ItVXN5OXVydi1TUnpxOEJNU2UzLU9CazY3N2owMlhBOUc5TFFjcUV2TVFwRFlfOGRvaW9BVnZyaFE3TnEyQm5UOEdiWUZmMjJ4QW1wUEdIOXZjM1hzMnFp?oc=5",
+   "published_utc": "2026-12-24T11:49:37+00:00",
+   "title_original": "China’s central bank, securities watchdog vow coordination to stabilise market",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "9c749230e95b226c"
+  },
+  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Bank of Japan Governor Ueda says AI trends are “an important point when considering the pace of interest rate hikes” (Mainichi Shimbun)",
@@ -3799,8 +3833,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "Jiemian.com",
    "title_en": "The central bank may implement comprehensive interest rate cuts and reserve requirement ratios around the second quarter of 2027 | Macro 6 p.m.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91WDZ1a0VOQTFPUWY2T1UyRXY1YXU2aFBQR1RkTE1DTWtsSmtsNFk3NzNvVDJJSkYtY2FDb09lX3QxbUZUaDY4M3ZpNzdVMllwUFNUREVn?oc=5",
-   "published_utc": "2026-12-24T10:05:44+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYVo0NG11UUhXdFNiNC1pQ0Rla2JxN3MzUjhJQ0pTWVZ4ZEEzQXNDY2t3MklFdG9FRnhqR3BzdjcydE1FUzEwbDJwMzF1UUoxTlo5Zkdtdjk?oc=5",
+   "published_utc": "2026-12-24T10:05:43+00:00",
    "title_original": "央行或在2027年二季度前后实施全面降息降准｜宏观晚6点",
    "region": "china",
    "topics": [
@@ -3810,7 +3844,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "3dca3b207dc8e6d9"
+   "id": "e31a29b44e217d3b"
   },
   {
    "source_id": "gn_jp_investing",
@@ -4947,7 +4981,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "TradingView",
    "title_en": "China Money Market: The overnight repurchase rate broke 1.23% and hit a new low in more than seven months. Pay attention to the central bank's continued expansion of MLF.",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41MTBaVFJHc3V6SXJsMmYyWVk5Q2hEQ3hPWHdFS2dxTFZEQ0g1QkFPaEtFUnVPSDFwZ3V1Mzd3U3ROOEd1Vi1yYnZVZGoyQTVHcjdNZ0tpY3ZNa3B4QklHSVMzTTVjUVhFRm1HcGdKcEgwREpGZ3lv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUnpYNERMcGJHQ3VSVlpBN0huUkp1TkR2Q3B0V3hzMXVtNzhjcDItazNpYmFJMVBHMTdRYXZkM3gtM1F6WmVpdDdFWTMxQ040RUN5czRvT2ZsUl9ZSFdnUEF6Y2lJd292WFd2WTY0RVA0UU9XVTQw?oc=5",
    "published_utc": "2026-12-24T03:51:58+00:00",
    "title_original": "中国货币市场：隔夜回购利率破1.23%创逾七个月新低，关注央行MLF续做规模",
    "region": "china",
@@ -4958,7 +4992,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e26f246f7156e821"
+   "id": "d532505e37ec2b6b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -5132,6 +5166,23 @@
    "live_wire": false,
    "manual": false,
    "id": "9f48784bc1a15880"
+  },
+  {
+   "source_id": "gn_kr_mk",
+   "source_name": "매일경제",
+   "title_en": "Samsung Elec, SK hynix rise as Trump holds off on China chip curbs",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CaVllUVNQeTFGd1ZNVFZXVTRsVU5uUGpMSXZJakdObEp6LVVnUkxhS2tGUzdINEg4cm9qdE8tVHQyVE1YS01UclVCTWZXcnN4WWRFVjNQUQ?oc=5",
+   "published_utc": "2026-12-24T02:08:25+00:00",
+   "title_original": "Samsung Elec, SK hynix rise as Trump holds off on China chip curbs",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "ed33c01c6728ca18"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52064,57 +52115,6 @@
    "live_wire": false,
    "manual": false,
    "id": "03e1ab96dd884f8b"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "新华网客户端",
-   "title_en": "Both outright buyouts and overnight reverse repurchases have increased in volume, and the central bank has taken multiple measures to protect liquidity.",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazVrcGtJelRMaV96LUJua0JTdWVKNmpVNHBNOC1XU2ZnY2dDU2JmclN1X1JTa19ib2VHTDVFU2N1Mm41endXMmtaYm5lX20xLWZSWnJ0LUxrdHlXSnFSZklmb0pReURlQXllUUY0NlNSS1VRbnpQLVFBQ3ZRTGl4NkNOb2ZFRDNXdjc0V243S285SEw1UXhYLXJn?oc=5",
-   "published_utc": "2026-12-04T02:57:38+00:00",
-   "title_original": "买断式、隔夜逆回购双双放量 央行多措并举呵护流动性",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ad8ada9a8b1ad5dc"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Infineon warns power semiconductor supply will stay tight through 2027",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3E1VGNjRzdmYWpnQkdmdEpIcW52TlhMcjd4VlVrdmVRcVJDcS1GaWY5aGpIQjZnVU4wb2ZNRTZEQjUwbHpHeExhbmFpOEdVUmdoaUFtRzJKUmdJTzhzdDdtcEhUQUZNOWNkWHllZVlHbjZydE5rVTlfRVVDTE9kRFRiTmRvWEJUQTMtNEZYZUZQbjd6Rmc?oc=5",
-   "published_utc": "2026-12-04T02:52:54+00:00",
-   "title_original": "Infineon warns power semiconductor supply will stay tight through 2027",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "945279ac8c5cbe55"
-  },
-  {
-   "source_id": "nikkei_asia",
-   "source_name": "Nikkei Asia",
-   "title_en": "China's carbide cutting tool exports to Japan double amid tungsten curbs",
-   "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-carbide-cutting-tool-exports-to-japan-double-amid-tungsten-curbs",
-   "published_utc": "2026-12-04T02:52:40.619034+00:00",
-   "title_original": "China's carbide cutting tool exports to Japan double amid tungsten curbs",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d22613f426b9c964"
   },
   {
    "source_id": "manual_ia",
