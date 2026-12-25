@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T08:12:50.882312+00:00",
- "collected_at_utc": "2026-12-25T08:12:50.882312+00:00",
+ "generated_at_utc": "2026-12-25T08:23:06.441475+00:00",
+ "collected_at_utc": "2026-12-25T08:23:06.441475+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,14 +11,14 @@
   "taiwan": 318,
   "korea": 661
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T07:33:18+00:00"
+   "newest": "2026-12-25T08:07:09+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T16:49:38+09:00"
+   "newest": "2026-12-25T17:13:49+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T16:47:57+09:00"
+   "newest": "2026-12-25T17:21:58+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:01:56+00:00"
+   "newest": "2026-12-25T02:03:17+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:40:12+00:00"
+   "newest": "2026-12-25T03:54:53+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T08:12:16+00:00"
+   "newest": "2026-12-25T08:17:17+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T06:10:00+00:00"
+   "newest": "2026-12-25T07:58:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,63 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 592
+  "ked_global": 593
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Electricity charges for January usage fall at all 10 major companies",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97648",
+   "published_utc": "2026-12-25T08:21:58+00:00",
+   "title_original": "1月使用分の電気料金 大手10社すべてで値下がり",
+   "region": "japan",
+   "topics": [
+    "inflation"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e685a60c3b443983"
+  },
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+   "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+   "published_utc": "2026-12-25T08:07:09+00:00",
+   "title_original": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+   "region": "china",
+   "topics": [
+    "fx",
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "2e711a57df400613"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Trump agrees to sign chip export control bill, Beijing reiterates that it will counterattack | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Z3FFNkR3YlVNZlhTc2Z6OTFETU93R2ZNMkpOTk94UkZ5VVczTTB0aHpvVENZdEVwQ2lxb3FpcGhUTkVPYTY2UWt6NjdXRk43Z05henpMVDI4MkVyVkE?oc=5",
+   "published_utc": "2026-12-25T07:58:00+00:00",
+   "title_original": "川普允簽晶片出口管制法案北京重申將反制| 兩岸",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "4858a9343f2a1898"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -52056,57 +52110,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d48044ef05bc7481"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Cointelegraph",
-   "title_en": "Nvidia CEO tells the Senate he believes the company's chips are being smuggled into China",
-   "url": "https://www.tradingview.com/news/cointelegraph:dc444d626bc81:0/",
-   "published_utc": "2026-12-03T20:19:09+00:00",
-   "title_original": "CEO da Nvidia diz ao Senado acreditar que chips da empresa estão sendo contrabandeados para a China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "pt",
-   "translated": true,
-   "live_wire": true,
-   "manual": false,
-   "id": "1efeab43a41684eb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Cointelegraph",
-   "title_en": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-   "url": "https://www.tradingview.com/news/cointelegraph:cf3193f86094b:0-nvidia-ceo-tells-senate-he-believes-company-s-chips-are-being-smuggled-to-china/",
-   "published_utc": "2026-12-03T20:19:09+00:00",
-   "title_original": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "de8326ff53a24fea"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Amid reports that the Bank of Japan is likely to raise interest rates, can I apply for the fixed deposit winter campaign even after seeing the results of the meeting? Application Deadline for 4 Banks (LIMO)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNQUtaOEVHNkVFdEptU1VZZWpta09jMVREbFREQmw4c1FuOHVFN3FjbF9NemlrcjJycFZBNnlCM0xBQmx6M1k1SXZLSmxqQlhSMGpwdmU5MkpMX3FDbW9Ub1JNZkdWelJYMDNtbmh4SGp3ZzBKcVR2RHlfTW1feGc?oc=5",
-   "published_utc": "2026-12-03T20:00:00+00:00",
-   "title_original": "日銀の利上げの公算が報じられるなか、定期預金の冬キャンペーンは会合の結果を見てからでも申し込める？4つの銀行の申込期限（LIMO）",
-   "region": "japan",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "f859dc07912cdc60"
   },
   {
    "source_id": "manual_ia",

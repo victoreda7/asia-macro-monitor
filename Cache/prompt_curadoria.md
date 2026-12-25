@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T08:12:50.882312+00:00
+Última coleta: 2026-12-25T08:23:06.441475+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
@@ -17,6 +17,9 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Electricity charges for January usage fall at all 10 major companies
+  - [china] Chinese yuan weakens as U.S. chip restrictions spur trade war fears
+  - [china] Trump agrees to sign chip export control bill, Beijing reiterates that it will counterattack | Cross-Strait
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
   - [japan] Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than th
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [china] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
   - [china] China Says US Chip Curbs Will Backfire, Spurring Breakthroughs
-  - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
-  - [japan] Interest rate hike Changes in mortgage loan situation for young people
-  - [china] Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T08:12:51+00:00",
+      "published_utc": "2026-12-25T08:23:06+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
