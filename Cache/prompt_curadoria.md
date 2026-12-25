@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T16:24:36.658567+00:00
+Última coleta: 2026-12-25T16:33:08.943006+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1076
-  🇨🇳 China          946
+  🇯🇵 Japão          1077
+  🇨🇳 China          945
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan automakers log record China investment deficit as sales drop
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
   - [china] The People's Bank of China continues to push for moderately loose monetary policy, evaluates the bond market, 
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan government approves FY2027 draft budget
   - [china] China plans higher fiscal spending in 2027 to support economic growth
   - [japan] Price increase rate in Tokyo's 23 wards is 3.1%, at 3% level for the first time in a year and a half, "Nippon 
-  - [china] Concerns grow over ``NVIDIA semiconductors in Iranian drones'' China seeks use in nuclear weapons facilities, 
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T16:24:37+00:00",
+      "published_utc": "2026-12-25T16:33:09+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

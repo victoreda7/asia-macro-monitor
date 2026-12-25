@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T16:24:36.658567+00:00",
- "collected_at_utc": "2026-12-25T16:24:36.658567+00:00",
+ "generated_at_utc": "2026-12-25T16:33:08.943006+00:00",
+ "collected_at_utc": "2026-12-25T16:33:08.943006+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1076,
-  "china": 946,
+  "japan": 1077,
+  "china": 945,
   "taiwan": 319,
   "korea": 659
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 32.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T16:18:30+00:00"
+   "newest": "2026-12-25T15:55:04+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T16:18:11+00:00"
+   "newest": "2026-12-25T16:28:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 643
+  "ked_global": 644
  },
  "items": [
+  {
+   "source_id": "nikkei_asia",
+   "source_name": "Nikkei Asia",
+   "title_en": "Japan automakers log record China investment deficit as sales drop",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+   "published_utc": "2026-12-25T16:33:08.179640+00:00",
+   "title_original": "Japan automakers log record China investment deficit as sales drop",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "021da9ca216c766e"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -420,7 +437,7 @@
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Prime Minister Takaichi's budget proposal of 151 trillion yen, the largest ever, ``increases quality employment and wages''... strongly reflects the ``proactive fiscal'' policy (Yomiuri Shimbun Online)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejZMX2Q3MEl6RUZvME8tU3RBMWEwdzB1bmJsdTFFR1NSLWZJUDhjektJbTRHanNIWjdvSkRrR2I5TUdmclVnWTM2RVA5MlJzdEcyaTRxVzRra1RaZE51dExIMk9xUVNCeTA5MzVHN20zclk3aVdna1Q5clNBRnJod1VGSjdncG81X1dXZzV3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RjRmZaNm4xMURyaEo4MnN6TW94VUZMSkpBWWhiY2VxSllIZlVhd3QtUG1RTkQwc3NleS13X3N2VTBtQW5FU0EtUnFRZUxvQWJkcnkwSFBnbVphSDhMUVF3M25rZ1J3U2Y1Vjl0SUlDQnRXUWNENExnYmQ3Mnl1Vi15MkdpaFVhUXpaM0ZR?oc=5",
    "published_utc": "2026-12-25T13:42:38+00:00",
    "title_original": "過去最大１５１兆円の予算案、高市首相「良質な雇用と賃金を増やす」…「積極財政」路線を色濃く反映 (読売新聞オンライン)",
    "region": "japan",
@@ -433,7 +450,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "0de2872c6fdf5d97"
+   "id": "375fbeceea91b2a0"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -52097,24 +52114,6 @@
    "live_wire": false,
    "manual": false,
    "id": "081854608a9a78f9"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "红网",
-   "title_en": "Central Bank: Carry out 800 billion yuan buyout reverse repurchase operation with a period of 3 months_Hot Topics",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80eWRPUXV0bFRRVEVXMWJRV2l2OFBGaEE1cTg3a3Bib0Z1SWRHSXJUMTUtZEYwNEdmbTBNaHE3eEZSNzlNS282TF9KcjhNaU5ybE5JbUQxZ3hDY0V6QzRGWUhfU3dmZVR3?oc=5",
-   "published_utc": "2026-12-04T01:11:07+00:00",
-   "title_original": "央行：开展8000亿元买断式逆回购操作 期限为3个月_热点",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "8869bea9fb973260"
   },
   {
    "source_id": "manual_ia",
