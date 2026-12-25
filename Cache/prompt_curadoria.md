@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T04:32:49.780911+00:00
+Última coleta: 2026-12-25T04:42:52.035036+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1063
-  🇨🇳 China          957
+  🇯🇵 Japão          1062
+  🇨🇳 China          958
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  662
 
@@ -34,6 +34,7 @@ Total: 3000 manchetes
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
+  - [china] The People's Bank of China launched a 200 billion yuan MLF operation, halving the maturity amount, and the unm
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
   - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's cabinet approves record budget, raising sustainability questions
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
-  - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T04:32:50+00:00",
+      "published_utc": "2026-12-25T04:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
