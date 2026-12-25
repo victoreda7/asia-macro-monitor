@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T15:43:01.245019+00:00
+Última coleta: 2026-12-25T15:52:51.559678+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1076
   🇨🇳 China          947
-  🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  659
+  🇹🇼 Taiwan         319
+  🇰🇷 Coreia do Sul  658
 
 ## O que já está no feed (não repita)
 
+  - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
   - [china] The People's Bank of China continues to push for moderately loose monetary policy, evaluates the bond market, 
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [japan] Prime Minister Takaichi's budget proposal of 151 trillion yen, the largest ever, ``increases quality employmen
@@ -24,7 +25,6 @@ Total: 3000 manchetes
   - [japan] Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever
   - [china] China’s Central Bank Makes Market Support Pledge More Explicit
   - [japan] The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen
-  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T15:43:01+00:00",
+      "published_utc": "2026-12-25T15:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
