@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T01:22:51.708974+00:00
+Última coleta: 2026-12-25T01:32:52.665296+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
+  🇯🇵 Japão          1059
   🇨🇳 China          955
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  666
+  🇰🇷 Coreia do Sul  667
 
 ## O que já está no feed (não repita)
 
+  - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
   - [japan] Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates
   - [china] Weekly Must-Read: China’s AI Industry Races to Rebuild Its Chip Supply Chain
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Trump set to impose export controls on AI chips to China
   - [china] Explainer-Here’s what’s in the China chip curbs bill Trump will sign
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures
-  - [china] See what's in the bill on restrictions on Chinese chips that Trump will sign
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T01:22:52+00:00",
+      "published_utc": "2026-12-25T01:32:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
