@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T04:22:51.744522+00:00",
- "collected_at_utc": "2026-12-25T04:22:51.744522+00:00",
+ "generated_at_utc": "2026-12-25T04:32:49.780911+00:00",
+ "collected_at_utc": "2026-12-25T04:32:49.780911+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1063,
-  "china": 955,
+  "china": 957,
   "taiwan": 318,
-  "korea": 664
+  "korea": 662
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T03:52:05+00:00"
+   "newest": "2026-12-25T04:24:49+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T01:00:14+00:00"
+   "newest": "2026-12-24T13:00:08+00:00"
   },
   {
    "source_id": "gn_tw_taipeitimes",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T04:00:30+00:00"
+   "newest": "2026-12-25T04:29:06+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:30:40+00:00"
+   "newest": "2026-12-24T23:28:40+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T03:32:00+00:00"
+   "newest": "2026-12-25T04:14:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 569
+  "ked_global": 570
  },
  "items": [
+  {
+   "source_id": "investing_live",
+   "source_name": "Investing.com",
+   "title_en": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+   "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+   "published_utc": "2026-12-25T04:24:49+00:00",
+   "title_original": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "569cd36c82cc04e8"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -383,6 +400,24 @@
    "id": "fe0742cb67fcb712"
   },
   {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRl9kUDY5dGxrU1lBbzQ4RGFHQWFvR2ZmSnkwSWxOTTdzeHoyMXh5U3FFblFWWUdFN0xLcTJKUGpQRTV5TXIyblFScDBWMXJhSF9TQ2czOGNkSm0wZk05YncxbDhZVzZORnF1d0ZfSjdxUEZBTVN3c0EtNTdnYkFFRGxId1ZMRmRwSGNKYk5R?oc=5",
+   "published_utc": "2026-12-25T03:30:41+00:00",
+   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘 (ABEMA TIMES)",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "5682a56d749af2ec"
+  },
+  {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
    "title_en": "Interest rate hike Changes in mortgage loan situation for young people",
@@ -399,6 +434,23 @@
    "live_wire": false,
    "manual": false,
    "id": "705ee1825614d311"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Benzinga",
+   "title_en": "Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'",
+   "url": "https://www.tradingview.com/news/benzinga:41bb115a3094b:0-kevin-o-leary-warns-cutting-china-off-from-us-chips-could-backfire-the-risk-you-have-is-they-win/",
+   "published_utc": "2026-12-25T03:20:20+00:00",
+   "title_original": "Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "b515ce792acacac6"
   },
   {
    "source_id": "tradingview_live",
@@ -573,24 +625,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
-   "published_utc": "2026-12-25T02:30:37+00:00",
-   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "nhk_politics",
@@ -7169,7 +7203,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -7181,7 +7215,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -52072,40 +52106,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a4b8a26a1fe5e0fa"
-  },
-  {
-   "source_id": "gn_kr_bok",
-   "source_name": "비즈월드",
-   "title_en": "The base interest rate hike is about to be raised by 5%... Bank NIM rises in 4th quarter",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41eGRLLWQ5M1ZDWkRjTmRqMHJ4M051REhZOWt4QnR3ak5VV2RHX3pOckZoTjlTb250LXM0bGpGVVJSZG5QcmFralIyQ3JEbWxRWEwweWpVUVJoWGNLZVI4MHFScnZsVFQ2Rmpr?oc=5",
-   "published_utc": "2026-12-03T11:35:00+00:00",
-   "title_original": "기준금리 인상에 주담대 5% 목전…은행 4분기 NIM 는다",
-   "region": "korea",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c9604356005e7545"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "PR Newswire",
-   "title_en": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "url": "https://www.tradingview.com/news/prnewswire:f5b07600cf05b:0-hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
-   "published_utc": "2026-12-03T11:23:00+00:00",
-   "title_original": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "7274b30c51f71140"
   },
   {
    "source_id": "manual_ia",

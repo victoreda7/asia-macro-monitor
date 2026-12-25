@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T04:22:51.744522+00:00
+Última coleta: 2026-12-25T04:32:49.780911+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1063
-  🇨🇳 China          955
+  🇨🇳 China          957
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  664
+  🇰🇷 Coreia do Sul  662
 
 ## O que já está no feed (não repita)
 
+  - [china] Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk
   - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
   - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
+  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
+  - [china] Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
   - [japan] Japan’s record budget rides tax windfall, but long-term fiscal risks loom
   - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
@@ -30,7 +33,6 @@ Total: 3000 manchetes
   - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
-  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
   - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
-  - [japan] Tokyo prices rose 3.1% in December, the highest level in 1 year and 6 months (Kyodo News)
-  - [japan] JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T04:22:52+00:00",
+      "published_utc": "2026-12-25T04:32:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
