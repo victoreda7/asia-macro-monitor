@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T08:52:51.159554+00:00
+Última coleta: 2026-12-25T09:03:01.602628+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1071
-  🇨🇳 China          951
+  🇨🇳 China          952
   🇹🇼 Taiwan         318
-  🇰🇷 Coreia do Sul  660
+  🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [china] China warns of ‘resolute countermeasures’ against new U.S. chip export rules
   - [japan] "Responsible and proactive fiscal policy" exceeds 151 trillion yen, the highest ever; next year's budget bill 
   - [japan] Electricity charges for January usage fall at all 10 major companies
   - [china] Chinese yuan weakens as U.S. chip restrictions spur trade war fears
@@ -41,7 +42,6 @@ Total: 3000 manchetes
   - [japan] Bank of Japan releases results of connection experiment for on-chain support for central bank money (new econo
   - [japan] Ministry of Land, Infrastructure, Transport and Tourism will offer 10-year fixed rate as a countermeasure agai
   - [japan] Japan's unemployment rate rises to 2.5% in November
-  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
   - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T08:52:51+00:00",
+      "published_utc": "2026-12-25T09:03:01+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

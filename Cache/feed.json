@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T08:52:51.159554+00:00",
- "collected_at_utc": "2026-12-25T08:52:51.159554+00:00",
+ "generated_at_utc": "2026-12-25T09:03:01.602628+00:00",
+ "collected_at_utc": "2026-12-25T09:03:01.602628+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1071,
-  "china": 951,
+  "china": 952,
   "taiwan": 318,
-  "korea": 660
+  "korea": 659
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 32.5,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T08:07:09+00:00"
+   "newest": "2026-12-25T09:01:01+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-25T05:06:34+00:00"
+   "newest": "2026-12-25T08:49:48+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T17:41:28+09:00"
+   "newest": "2026-12-25T17:56:39+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T08:37:48+00:00"
+   "newest": "2026-12-25T09:01:46+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T08:15:29+00:00"
+   "newest": "2026-12-25T08:30:34+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 597
+  "ked_global": 598
  },
  "items": [
+  {
+   "source_id": "investing_econ",
+   "source_name": "Investing Economy",
+   "title_en": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+   "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+   "published_utc": "2026-12-25T08:49:48+00:00",
+   "title_original": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "d8a1eae9c0d74419"
+  },
   {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
@@ -421,8 +439,8 @@
    "id": "4858a9343f2a1898"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -436,7 +454,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "tradingview_live",
@@ -456,8 +474,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -471,7 +489,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fd87f66e4c510abe"
+   "id": "64c2983286444c67"
   },
   {
    "source_id": "tradingview_live",
@@ -765,24 +783,6 @@
    "live_wire": true,
    "manual": false,
    "id": "5644a22e5da04383"
-  },
-  {
-   "source_id": "gn_jp_yahoo",
-   "source_name": "Yahoo!ニュース",
-   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
-   "published_utc": "2026-12-25T05:39:15+00:00",
-   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
-   "region": "japan",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -1375,6 +1375,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
+   "published_utc": "2026-12-25T02:30:37+00:00",
+   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "kantei_jnews",
@@ -2300,8 +2318,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2315,7 +2333,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3180,8 +3198,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3196,7 +3214,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5299,8 +5317,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5313,7 +5331,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -6459,8 +6477,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -6474,7 +6492,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52095,23 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "ecf41cab08a45a25"
-  },
-  {
-   "source_id": "ft",
-   "source_name": "Financial Times",
-   "title_en": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
-   "url": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4",
-   "published_utc": "2026-12-03T21:00:10+00:00",
-   "title_original": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "00b9d5152a0e1f34"
   },
   {
    "source_id": "manual_ia",
