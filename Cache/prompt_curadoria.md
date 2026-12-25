@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T10:42:49.476211+00:00
+Última coleta: 2026-12-25T10:52:51.108160+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1071
-  🇨🇳 China          952
+  🇯🇵 Japão          1070
+  🇨🇳 China          953
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [china] China's central bank vows to maintain financial market stability
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
   - [china] Trump Retreats on China Chip Bill Veto Threat
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
   - [china] What has Trump said on bill passed by Congress to restrict China’s access to AI chips?
   - [china] China stocks head for worst week in two months as tighter US chip curbs hit sentiment
-  - [japan] Budget 151.7 trillion yen! If the Takaichi administration's aggressive fiscal policy is not stopped, Japan wil
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T10:42:49+00:00",
+      "published_utc": "2026-12-25T10:52:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T10:42:49.476211+00:00",
- "collected_at_utc": "2026-12-25T10:42:49.476211+00:00",
+ "generated_at_utc": "2026-12-25T10:52:51.108160+00:00",
+ "collected_at_utc": "2026-12-25T10:52:51.108160+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1071,
-  "china": 952,
+  "japan": 1070,
+  "china": 953,
   "taiwan": 318,
   "korea": 659
  },
- "elapsed_s": 33.3,
+ "elapsed_s": 33.5,
  "sources": [
   {
    "source_id": "ked_global",
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-25T10:18:56+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T19:14:06+09:00"
+   "newest": "2026-12-25T19:42:41+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T19:21:56+09:00"
+   "newest": "2026-12-25T19:42:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:27:51+00:00"
+   "newest": "2026-12-24T08:57:58+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T10:30:00+00:00"
+   "newest": "2026-12-25T10:51:58+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,12 +343,29 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 608
+  "ked_global": 609
  },
  "items": [
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "China's central bank vows to maintain financial market stability",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44P0B2:0-china-s-central-bank-vows-to-maintain-financial-market-stability/",
+   "published_utc": "2026-12-25T10:13:45+00:00",
+   "title_original": "China's central bank vows to maintain financial market stability",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "a8fb7df5018867ff"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -362,7 +379,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -509,8 +526,8 @@
    "id": "4858a9343f2a1898"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -524,7 +541,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "tradingview_live",
@@ -544,8 +561,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -559,7 +576,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -2352,8 +2369,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2367,7 +2384,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -3061,8 +3078,8 @@
    "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQU9fTjdrN0t3cFFSTnN1R2dRbVh5RXRnc2pFYjdKeTE4MEFEanI1TFBBVktzZ2U4ZGJZcTlGT3lGYklDWER3SGo1bEdDUHVWajZhSWhuQVdhTVN1aGc?oc=5",
-   "published_utc": "2026-12-24T12:04:42+00:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
+   "published_utc": "2026-12-24T12:04:00+00:00",
    "title_original": "央行将开展2000亿元MLF操作",
    "region": "china",
    "topics": [
@@ -3073,7 +3090,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9dd55c64555eef41"
+   "id": "9466ee67b42dea88"
   },
   {
    "source_id": "gn_kr_ked",
@@ -3232,8 +3249,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3248,7 +3265,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5334,8 +5351,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5348,7 +5365,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -6653,24 +6670,6 @@
   },
   {
    "source_id": "gn_kr_bok",
-   "source_name": "미디어스",
-   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbElnQ2NPU3B2blMtTm1xeDBtREFsRVVyY29Dd3Q5ejRRWlFIeEhZUGxRNnJEM1EwTmwtWmZZbkFZVW93T0pWVUhqNm5XVXdRNV9RYXNSUnNLUUMzUnB1SHF4YVo0aEVpSFgwWNIBcEFVX3lxTE9tZGlRSzItSE9yeTYxLTBlWnM2aXI2eU1jYVpnZ09RTWhldGFmNUptdXdYWVVsZkdseUtWOFRXN2VEazJUZHpWY19OQTlFUFM3d3hXSlRNYk5qVnNKMFFGbV8zTmlhVTlUQWo0UjBMZjc?oc=5",
-   "published_utc": "2026-12-23T07:20:00+00:00",
-   "title_original": "한은 “금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과”",
-   "region": "korea",
-   "topics": [
-    "monetary",
-    "property"
-   ],
-   "lang_original": "ko",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ec4a3841e24a83d4"
-  },
-  {
-   "source_id": "gn_kr_bok",
    "source_name": "뉴시안",
    "title_en": "The Bank of Korea said, “If the interest rate is raised by 0.75% point, housing prices in the metropolitan area will fall by up to 11.3%.”",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45ek5JYXhKeDAzc1RNek1FOEJKS19tMy11NmxCTnMxX1ljSTdTVU1GVFNzMFpFN1VnaXpUUUl5Zm1OYXdvQlpGWk54VTVmSE1HTDl5VFhGbjlWV0RwMk43b1Q0RFRVVDdYdTY0Yg?oc=5",
@@ -6703,6 +6702,24 @@
    "live_wire": false,
    "manual": false,
    "id": "0902495d4dc56369"
+  },
+  {
+   "source_id": "gn_kr_bok",
+   "source_name": "대한경제",
+   "title_en": "The Bank of Korea said, “A 0.75% point increase in interest rates has the effect of reducing Seoul house prices by 11.3%.”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QSDRNNzhPa2NpRHNBWEpKaGV6Y0pibmJxN3o3YUZRYmxSdFhSeVBmdmFUVWFXbkQ4dzlOa19xRE9JS05QNUZVTDlrWnBZaVRMY1hxcWJmZGlJVjBnY1RQT2xuSUUzZklBejZIMktiU3pVREU?oc=5",
+   "published_utc": "2026-12-23T06:41:24+00:00",
+   "title_original": "한은 “금리 0.75%p 인상시 서울 집값 11.3% 하락 효과”",
+   "region": "korea",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ko",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "e5533e51ec7823e0"
   },
   {
    "source_id": "gn_jp_kyodo",
@@ -52096,23 +52113,6 @@
    "live_wire": false,
    "manual": false,
    "id": "d97a7bb23a7a1888"
-  },
-  {
-   "source_id": "investing_fx",
-   "source_name": "Investing Forex",
-   "title_en": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
-   "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
-   "published_utc": "2026-12-03T21:38:43+00:00",
-   "title_original": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "39fab2416114fea9"
   },
   {
    "source_id": "manual_ia",
