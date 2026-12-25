@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T00:12:51.173692+00:00
+Última coleta: 2026-12-25T00:22:50.050272+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1058
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's cabinet approves record budget, raising sustainability questions
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
   - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] Major chip equipment makers face revenue risks from tighter U.S. restrictions on China
   - [china] Dollar heads for best year since 2022 on Fed rate outlook, yuan gains
   - [china] Trump says he will sign law restricting China’s access to US AI chips, NBC News reports By Reuters
-  - [china] Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T00:12:51+00:00",
+      "published_utc": "2026-12-25T00:22:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

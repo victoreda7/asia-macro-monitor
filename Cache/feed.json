@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T00:12:51.173692+00:00",
- "collected_at_utc": "2026-12-25T00:12:51.173692+00:00",
+ "generated_at_utc": "2026-12-25T00:22:50.050272+00:00",
+ "collected_at_utc": "2026-12-25T00:22:50.050272+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 319,
   "korea": 670
  },
- "elapsed_s": 33.1,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T15:31:32+00:00"
+   "newest": "2026-12-25T00:17:18+00:00"
   },
   {
    "source_id": "gn_tw_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T00:01:00+00:00"
+   "newest": "2026-12-25T00:18:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 543
+  "ked_global": 544
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0JT:0-japan-s-cabinet-approves-record-budget-raising-sustainability-questions/",
+   "published_utc": "2026-12-25T00:18:00+00:00",
+   "title_original": "Japan's cabinet approves record budget, raising sustainability questions",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0368897bd31760e5"
+  },
   {
    "source_id": "tradingview_live",
    "source_name": "TradingView",
@@ -1551,24 +1568,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc05ec75c583f4ea"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
-   "published_utc": "2026-12-24T12:05:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3346,6 +3345,24 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -52083,23 +52100,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e29243e4281f6467"
-  },
-  {
-   "source_id": "gn_jp_investing",
-   "source_name": "Investing.com South Africa",
-   "title_en": "Huang Faces Senate and USD/JPY Nears Intervention Territory",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbEU2OTh5aW1XS1dUMnZPNnVQZmo2ZVdKUVlhVG53b2JvNW9PaWhiRllDQ0s4T0hURzJ4N2hSZmFPeTAxYllBY2N2UGNRbldHZmFSX0FqSzJFVllQNUJ1Z2lhZm5jYXRXcnE5UUNVQzBZTC1reHlGR0gyeTJaQ09OTXd2TlE1Q1EwNDJkMnhYR24tVTZzRHVYTVNvOE81TjBNY0d6MQ?oc=5",
-   "published_utc": "2026-12-03T07:43:34+00:00",
-   "title_original": "Huang Faces Senate and USD/JPY Nears Intervention Territory",
-   "region": "japan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "aa8b89b51e2352af"
   },
   {
    "source_id": "manual_ia",
