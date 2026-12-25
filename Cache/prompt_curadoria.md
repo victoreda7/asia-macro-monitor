@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T07:37:02.128119+00:00
+Última coleta: 2026-12-25T07:42:50.874182+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1070
@@ -18,7 +18,9 @@ Total: 3000 manchetes
 ## O que já está no feed (não repita)
 
   - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
+  - [japan] Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than th
   - [japan] Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen
+  - [japan] Japan gov't approves record 151 tril. yen budget, tax cut funding unclear
   - [china] China stocks log worst week in two months as tighter US chip curbs hit sentiment
   - [japan] Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen
   - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
-  - [japan] Japan’s record budget rides tax windfall, but long-term fiscal risks loom
-  - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T07:37:02+00:00",
+      "published_utc": "2026-12-25T07:42:51+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
