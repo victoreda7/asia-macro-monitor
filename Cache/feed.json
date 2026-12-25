@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T02:22:51.434026+00:00",
- "collected_at_utc": "2026-12-25T02:22:51.434026+00:00",
+ "generated_at_utc": "2026-12-25T02:32:49.312625+00:00",
+ "collected_at_utc": "2026-12-25T02:32:49.312625+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1059,
-  "china": 957,
+  "japan": 1058,
+  "china": 958,
   "taiwan": 319,
   "korea": 665
  },
- "elapsed_s": 33.5,
+ "elapsed_s": 34.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T11:02:40+09:00"
+   "newest": "2026-12-25T11:23:23+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T11:21:08+09:00"
+   "newest": "2026-12-25T11:23:23+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T00:41:20+00:00"
+   "newest": "2026-12-25T02:17:43+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T02:13:57+00:00"
+   "newest": "2026-12-25T02:17:43+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T20:28:36+00:00"
+   "newest": "2026-12-24T23:28:40+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 557
+  "ked_global": 558
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+   "published_utc": "2026-12-25T02:23:23+00:00",
+   "title_original": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f328542216106a4"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -558,24 +576,6 @@
    "live_wire": false,
    "manual": false,
    "id": "83202c1d82b120b6"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
-   "published_utc": "2026-12-25T00:55:57+00:00",
-   "title_original": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "a2701216f16814d8"
   },
   {
    "source_id": "mof_jp",
@@ -1960,7 +1960,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1972,7 +1972,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "focus_taiwan",
@@ -3610,6 +3610,24 @@
    "live_wire": false,
    "manual": false,
    "id": "ca634a97b0be7afa"
+  },
+  {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Commentary: China can hit back at US chip export controls by letting its rare earth truce lapse",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0NLLTJVY2FxVUtMdXZ1TnE1c3BMUUhRTHV2WlBkbzUwTGk5WFRGMmc1LVg0TV90RGNSeXpjc2UweUhHNHYtTUF1MVlqNVFILVpIMUlMcF9fbzdJOWkzRTJXUUx3aEtUWTJZa3drUnRvM3J6VXhENWNxTGRmRW5NM1dIYTZZRlhyX2k5Zi1iZVRHVUVi?oc=5",
+   "published_utc": "2026-12-24T01:21:00+00:00",
+   "title_original": "Commentary: China can hit back at US chip export controls by letting its rare earth truce lapse",
+   "region": "china",
+   "topics": [
+    "trade",
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "c19b74ecab5ac1f1"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -12169,24 +12187,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
-   "published_utc": "2026-12-21T01:27:27+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9311d73a7558cd7d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -12778,6 +12778,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CAIJING.COM.CN",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
+   "published_utc": "2026-12-20T09:37:04+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -52086,23 +52104,6 @@
    "live_wire": false,
    "manual": false,
    "id": "a498980d9c041ba4"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Japan-Korea summit meeting to be held at a hot spring area in Fukui Prefecture early next month",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85898",
-   "published_utc": "2026-12-03T09:42:00+00:00",
-   "title_original": "日韓首脳会談 来月上旬にも福井県の温泉地で開催調整",
-   "region": "japan",
-   "topics": [
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "d2409b20cb97ad8b"
   },
   {
    "source_id": "manual_ia",

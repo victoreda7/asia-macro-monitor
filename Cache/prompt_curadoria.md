@@ -7,16 +7,17 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T02:22:51.434026+00:00
+Última coleta: 2026-12-25T02:32:49.312625+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
-  🇨🇳 China          957
+  🇯🇵 Japão          1058
+  🇨🇳 China          958
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
+  - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
@@ -29,7 +30,6 @@ Total: 3000 manchetes
   - [china] Weekly Must-Read: China’s AI Industry Races to Rebuild Its Chip Supply Chain
   - [taiwan] Key facts: TSMC sees $52.3-$54.3B Q4 revenue; January report planned; ARK buys 25,733 shares
   - [japan] Japan gov't approves record 151 tril. yen budget, tax cut funding unclear
-  - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] JGB Issuance Plan for FY2027
   - [japan] Core inflation in Japan’s capital hits 1-1/2 year high, cements case for more BOJ hikes
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T02:22:51+00:00",
+      "published_utc": "2026-12-25T02:32:49+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
