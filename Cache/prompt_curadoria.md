@@ -7,19 +7,20 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T11:32:51.804036+00:00
+Última coleta: 2026-12-25T11:42:51.722793+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1070
-  🇨🇳 China          951
+  🇯🇵 Japão          1069
+  🇨🇳 China          952
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  661
 
 ## O que já está no feed (não repita)
 
+  - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
+  - [china] China’s central bank vows to maintain financial market stability
   - [china] Trump Retreats on China Chip Bill Veto Threat
   - [korea] South Korea customs says suspected AI hack leaked personal data
-  - [china] China's central bank vows to maintain financial market stability
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
   - [japan] Japan host support for U.S. forces surges to 1.66 tril. yen under 5-yr deal
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [china] China Pledges Faster Fiscal Spending in 2027 to Bolster Economy
   - [china] China strengthens fiscal measures to expand consumption and private investment, Ministry of Finance's 27-year 
   - [japan] JGBs edge up, yen hovers near intervention zone in holiday-thinned trading
-  - [china] What has Trump said on bill passed by Congress to restrict China’s access to AI chips?
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T11:32:52+00:00",
+      "published_utc": "2026-12-25T11:42:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
