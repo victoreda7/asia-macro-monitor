@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T00:33:12.865785+00:00
+Última coleta: 2026-12-25T00:42:50.128753+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1057
@@ -17,10 +17,12 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
+  - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
+  - [japan] Japan’s cabinet approves record budget, raising sustainability questions
   - [japan] Interest Rate (December 24 2026)
   - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
   - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
-  - [japan] Japan's cabinet approves record budget, raising sustainability questions
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
   - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
@@ -35,6 +37,7 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT
   - [japan] JAPAN DEC TOKYO CPI: PROCESSED FOOD +3.1% (+0.72 POINT CONTRIBUTION) VS. +3.1% (+0.73 POINT) IN NOV
   - [japan] JAPAN DEC TOKYO CPI: ENERGY +12.9% Y/Y (+0.58 POINT CONTRIBUTION), VS. +9.5% (+0.43 POINT) IN NOV
+  - [japan] Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes
   - [japan] JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUM
   - [japan] JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
   - [japan] Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion y
   - [china] Rare-Earth Stocks Retreat After US-China Trade Truce Extension
-  - [china] Trump to sign China AI chip crackdown bill despite retaliation threat
-  - [taiwan] Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December
-  - [korea] SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks' Profit
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T00:33:13+00:00",
+      "published_utc": "2026-12-25T00:42:50+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
