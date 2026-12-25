@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-25T13:42:50.293798+00:00",
- "collected_at_utc": "2026-12-25T13:42:50.293798+00:00",
+ "generated_at_utc": "2026-12-25T13:53:12.156613+00:00",
+ "collected_at_utc": "2026-12-25T13:53:12.156613+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1073,
-  "china": 950,
+  "japan": 1074,
+  "china": 949,
   "taiwan": 318,
   "korea": 659
  },
- "elapsed_s": 33.4,
+ "elapsed_s": 37.6,
  "sources": [
   {
    "source_id": "ked_global",
    "name": "KED Global",
    "ok": false,
    "count": 0,
-   "error": "feed vazio ou ilegível",
+   "error": "sem resposta",
    "newest": ""
   },
   {
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:20:00+00:00"
+   "newest": "2026-12-25T13:03:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T10:50:06+00:00"
+   "newest": "2026-12-25T03:01:56+00:00"
   },
   {
    "source_id": "gn_cn_reuters",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T09:27:51+00:00"
+   "newest": "2026-12-25T02:17:43+00:00"
   },
   {
    "source_id": "scmp_business",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T13:32:07+00:00"
+   "newest": "2026-12-25T13:50:44+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T11:59:14+00:00"
+   "newest": "2026-12-25T13:42:38+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,28 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 626
+  "ked_global": 627
  },
  "items": [
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Record-high budget proposal of 151 trillion yen: Prime Minister Koichi \"to increase quality employment and wages\"... Strongly reflects an \"expansionary fiscal\" policy (Yomiuri Shimbun Online)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaMnhHLTdhaVg1T2owbzRxWldfSUVJVkhiYTE3NjRaYzlRTmFNallYTlZHTXBodG90OXkxc1RTSjE2WDZTcEVac2FLZDluY2hrTVRZaVpSaGxvaXNGNXhOTU93QVV5Uk5MZllSWlI5TF9UMkZ5b3I5a2RYUHZfVjA?oc=5",
+   "published_utc": "2026-12-25T13:42:38+00:00",
+   "title_original": "過去最大１５１兆円の予算案、高市首相「良質な雇用と賃金を増やす」…「積極財政」路線を色濃く反映（読売新聞オンライン）",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx",
+    "activity"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "78f7ab168dc10f61"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -364,6 +383,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a4384dda9b9b5b53"
+  },
+  {
+   "source_id": "gn_cn_caixin",
+   "source_name": "Caixin Global",
+   "title_en": "China’s Central Bank Makes Market Support Pledge More Explicit",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3lFaGR3RXRQUmZrZTNfWUlYeTVnZWNHQ1IyTDlzbXpqTFZ1WEZyNzZMMk5iM2J6VUxTaG5OcTRzWE9JX3RncVFLZkRqRVlXNEtaX2d5cGhfcmdjSFpPbzBhd3N1emJxNURzc3hOVm84Slh2WHRaVDQwZDB0akJVVUNXdFl3UVc3TVJtemRwRlZVOUdpMXJWZ1ZmX05BSTJsclo2ZXc5Ri1xWWVBckZCbzdZSEJGN00?oc=5",
+   "published_utc": "2026-12-25T13:03:00+00:00",
+   "title_original": "China’s Central Bank Makes Market Support Pledge More Explicit",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "17dd4bd3e96fe1a4"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -468,24 +504,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2fd02a69b5a9eaef"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Jiemian.com",
-   "title_en": "Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan MLF operation on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR3FTQjJMaVZPZTdxVXU2ZURfeVBBamJmZ0paMG91UXo2ajhGcVdMQkhqQkRSLVJXNDg1SEQ3YWtZMVN5X09rM2tLeVBsd3pORl9IOHZn?oc=5",
-   "published_utc": "2026-12-25T10:50:06+00:00",
-   "title_original": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "c7bf92c5c0dac12f"
   },
   {
    "source_id": "investing_econ",
@@ -2318,6 +2336,24 @@
    "live_wire": true,
    "manual": false,
    "id": "f6ec845db081193f"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "Jiemian.com",
+   "title_en": "Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan MLF operation on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiaHJQc1RJcDRIT0RUZGpBYjBUUHNIdmFOUk1uNVhYRjE5ZzVQcHZUcFktRXQ4UDNPYXJIS2tCRXFiT1dYNEg4MVlCRkRWRU9jZW5oeVZyRFY?oc=5",
+   "published_utc": "2026-12-24T23:26:15+00:00",
+   "title_original": "界面早报 | 潘功胜与吴清举行会谈；央行12月25日将开展2000亿元MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "71894ea3569f5498"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -8201,7 +8237,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -8213,7 +8249,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -10713,7 +10749,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "KBC광주방송",
    "title_en": "Do-Geol Ahn \"Bonk relocation to regional areas is separate from damage to monetary policy independence\"",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JMFhxT0VXN3pLQWtwY3lpTFhjcE95bnVoQUFCQXY2SG51bHF0OHhwajRnaGVuRnNpRWMyYUtTWV9zSmpfVEh2djFvN2Q1eWpQbkRaZElhWnNBR1Q1S2FKQmNyNzdDREVfUG9pNnNROUZMa2RNZi1ndUhB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jR1pCQ1RzNEtESTF5RzVnVU5SejdIa09XMVQ0YWlTdkRHcE8zb2lwb3ZnY1NreWJJajlSSXN3dk42aW55UzJkbVJTekVtRnhhdTNsenRSU1dSazNnNE1TaVZn?oc=5",
    "published_utc": "2026-12-22T03:30:01+00:00",
    "title_original": "안도걸 \"한은 지방 이전, 통화정책 독립성 훼손과 별개\"",
    "region": "korea",
@@ -10725,7 +10761,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "ddeb4b9fe1bcbcab"
+   "id": "29cb4af397055d3e"
   },
   {
    "source_id": "nhk_economy",
@@ -52078,42 +52114,6 @@
    "live_wire": false,
    "manual": false,
    "id": "834adbfdf1b2bfe3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
-   "title_en": "Today’s Highlights｜The Central Bank will launch an 800 billion yuan buyout reverse repurchase operation_Domestic Economy",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HekRSa2ctQTg0Rzd4ZnhScVpMQWo4UGx3cjhKRFdiemwyVGxzejJEM05ITGZnOXpCbGtSR2VSVVkxZUUzVlZBZUFTbmJfODVETmtRRkxELWk5bFBDM050aWw5enY?oc=5",
-   "published_utc": "2026-12-04T00:35:43+00:00",
-   "title_original": "今日看点｜央行将开展8000亿元买断式逆回购操作_国内经济",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "34f24379f51adc44"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "华人头条",
-   "title_en": "Today's Highlights | The People's Bank of China to Conduct 800 Billion Yuan in Outright Reverse Repo Operations_Suriname_News",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBubHdyOVc0UnBGdlhCbTFFQzlLaVlMTFRCTjE5a21UTDk0NVpldUtHYVVGR3lSWVNGNk5vUHNqRVlCYmp2QjFWMWU3Z050TEpNSUxCVmZqMlNyY2dmN3Fn?oc=5",
-   "published_utc": "2026-12-04T00:35:00+00:00",
-   "title_original": "今日看点｜央行将开展8000亿元买断式逆回购操作_苏里南_新闻",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "2d7e3f61bf04542e"
   },
   {
    "source_id": "manual_ia",

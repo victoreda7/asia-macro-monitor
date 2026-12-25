@@ -7,24 +7,25 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T13:42:50.293798+00:00
+Última coleta: 2026-12-25T13:53:12.156613+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1073
-  🇨🇳 China          950
+  🇯🇵 Japão          1074
+  🇨🇳 China          949
   🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  659
 
 ## O que já está no feed (não repita)
 
+  - [japan] Record-high budget proposal of 151 trillion yen: Prime Minister Koichi "to increase quality employment and wag
   - [japan] Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever
+  - [china] China’s Central Bank Makes Market Support Pledge More Explicit
   - [japan] The budget for fiscal year 2027 has been approved by the Cabinet, the largest ever, exceeding 151 trillion yen
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [china] Beijing Jingyi Automation Equipment To Invest In Semiconductor Equipment Project
   - [china] China’s central bank vows to maintain financial market stability
   - [china] China’s Central Bank Flags Bond-Market Risks After Yields Slide
   - [china] Trump Retreats on China Chip Bill Veto Threat
-  - [china] Jiemian Morning Post | Pan Gongsheng held talks with Wu Qing; the central bank will launch a 200 billion yuan 
   - [korea] South Korea customs says suspected AI hack leaked personal data
   - [japan] Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]
   - [korea] A direct hit to the Bank of Korea: “Monetary policy independence and location are separate”
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Japan's unemployment rate rises to 2.5% in November
   - [japan] Takaichi: Budget will drive growth, help fiscal stability | NHK WORLD-JAPAN News
   - [japan] Takaichi: Budget will drive growth, help fiscal stability
-  - [japan] High city finance leaves behind “responsibility” budget proposal for FY2017 (Jiji Press)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T13:42:50+00:00",
+      "published_utc": "2026-12-25T13:53:12+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
