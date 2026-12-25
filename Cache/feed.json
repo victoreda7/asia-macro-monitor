@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T01:02:52.327661+00:00",
- "collected_at_utc": "2026-12-25T01:02:52.327661+00:00",
+ "generated_at_utc": "2026-12-25T01:12:53.627748+00:00",
+ "collected_at_utc": "2026-12-25T01:12:53.627748+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1057,
+  "japan": 1059,
   "china": 953,
-  "taiwan": 321,
-  "korea": 669
+  "taiwan": 320,
+  "korea": 668
  },
- "elapsed_s": 34.0,
+ "elapsed_s": 33.3,
  "sources": [
   {
    "source_id": "ked_global",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T12:32:00+00:00"
+   "newest": "2026-12-25T01:00:00+00:00"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 163,
    "error": "",
-   "newest": "2026-12-25T00:48:18+00:00"
+   "newest": "2026-12-25T01:00:25+00:00"
   },
   {
    "source_id": "investing_econ",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T09:30:00+09:00"
+   "newest": "2026-12-25T09:52:00+09:00"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-23T16:00:00+00:00"
+   "newest": "2026-12-24T16:00:00+00:00"
   },
   {
    "source_id": "tradingview_live",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T00:41:04+00:00"
+   "newest": "2026-12-25T00:44:46+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T09:30:00+09:00"
+   "newest": "2026-12-25T10:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -331,7 +331,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T10:30:46+00:00"
+   "newest": "2026-12-25T01:06:42+00:00"
   },
   {
    "source_id": "gn_kr_bok",
@@ -343,7 +343,7 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 548
+  "ked_global": 549
  },
  "items": [
   {
@@ -380,6 +380,23 @@
    "live_wire": false,
    "manual": false,
    "id": "a2701216f16814d8"
+  },
+  {
+   "source_id": "mof_jp",
+   "source_name": "MOF Japan",
+   "title_en": "JGB Issuance Plan for FY2027",
+   "url": "https://www.mof.go.jp/english/policy/jgbs/debt_management/plan/20261225.html",
+   "published_utc": "2026-12-25T00:52:00+00:00",
+   "title_original": "JGB Issuance Plan for FY2027",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "70538d3008dd0e23"
   },
   {
    "source_id": "investing_econ",
@@ -486,8 +503,8 @@
    "id": "639fd05aceb656e3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T00:26:23+00:00",
@@ -501,7 +518,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "409d066e735e8dee"
+   "id": "d1eff8bccb853f22"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -690,6 +707,24 @@
    "live_wire": false,
    "manual": false,
    "id": "8cbf72f0145323a8"
+  },
+  {
+   "source_id": "gn_jp_reuters",
+   "source_name": "Reuters",
+   "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+   "published_utc": "2026-12-24T23:41:27+00:00",
+   "title_original": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "efa505901ae7cc1a"
   },
   {
    "source_id": "tradingview_live",
@@ -1037,8 +1072,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1052,7 +1087,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -1935,8 +1970,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -1951,7 +1986,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3102,6 +3137,23 @@
    "id": "d532505e37ec2b6b"
   },
   {
+   "source_id": "gn_tw_digitimes",
+   "source_name": "digitimes",
+   "title_en": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDJvVnBaV3hiVkpreVN1YXRxdU9CcXd5RHFWN1cwV3VnWkl6dVdLLTI4TGF2dnBkSzlmYWZDTEprUEcyLU9SMVNmS0F1c1hOUHlwQlg2bV9CVU5NaVdKVThvUU55SURiYkRTUEN4b1FUQ1o3ZW01T0hzam8xOWhSVGZFbXlDbmszLXI2MU9qSWZvQXRu?oc=5",
+   "published_utc": "2026-12-24T03:45:51+00:00",
+   "title_original": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+   "region": "korea",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7850a482b485cbf3"
+  },
+  {
    "source_id": "investing_econ",
    "source_name": "Investing Economy",
    "title_en": "Japan moving to new phase in digital finance, BOJ executive says",
@@ -3967,8 +4019,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -3981,7 +4033,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -5110,8 +5162,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -5125,7 +5177,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "585c1c4b788d3c5a"
+   "id": "a2a12fc518d2d3e4"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52046,57 +52098,6 @@
    "live_wire": true,
    "manual": false,
    "id": "6f840f8c7026a3eb"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Foreign Investors Buy Semiconductor Shares as South Korean Retail Investors Sell Into Rebound",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BNThWSUlCQ2VLVU5seXkwSjdXbWJMTlhsTkg5RnBCejI2b1hnOUhOdmlNb2otcW1LRlFycXp4SjRqMU5KMEo0WWRXZDRnSUk?oc=5",
-   "published_utc": "2026-12-03T08:34:02+00:00",
-   "title_original": "Foreign Investors Buy Semiconductor Shares as South Korean Retail Investors Sell Into Rebound",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "cdc141ebb00a009a"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nYlFhLU90QUxFZU1jRmtMSThhZTlJQ3NYZ0Z0SUxsaHVSRnZsLVNWTE8yVURCTmpaZW1TRGZneHl4Xy1uVU45UjZKOE1nYzQtVXVqNkdn?oc=5",
-   "published_utc": "2026-12-03T08:30:18+00:00",
-   "title_original": "30 Trillion Won to Be Poured Into Lee Jae Myung-Style Public Housing Next Year",
-   "region": "korea",
-   "topics": [
-    "property"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "b89cdb4c78c83295"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRV80QzFxWHdMbG44N3VaWWtoQmVYb3JzNWR5OTFWTE5Fa2g3VUpNLUV1a3FSSHJydFR4U3BMUVBwd2pod0w4YnYxODM4cDJZcDFuaUhfQmdtakZPS2FZTXhFS1ctUzAwYjB1Ujg3U0J3d0tSN3ZER0paYjhjd25xbjRFMlhJdUIybUtjWU5R?oc=5",
-   "published_utc": "2026-12-03T08:25:00+00:00",
-   "title_original": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "e41f725423a459e8"
   },
   {
    "source_id": "manual_ia",

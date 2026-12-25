@@ -7,18 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T01:02:52.327661+00:00
+Última coleta: 2026-12-25T01:12:53.627748+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1057
+  🇯🇵 Japão          1059
   🇨🇳 China          953
-  🇹🇼 Taiwan         321
-  🇰🇷 Coreia do Sul  669
+  🇹🇼 Taiwan         320
+  🇰🇷 Coreia do Sul  668
 
 ## O que já está no feed (não repita)
 
   - [taiwan] Key facts: TSMC sees $52.3-$54.3B Q4 revenue; January report planned; ARK buys 25,733 shares
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
+  - [japan] JGB Issuance Plan for FY2027
   - [japan] Core inflation in Japan’s capital hits 1-1/2 year high, cements case for more BOJ hikes
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
@@ -37,6 +38,7 @@ Total: 3000 manchetes
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
   - [japan] MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%
   - [japan] Tokyo prices rose 3.1% in December (Kyodo News)
+  - [japan] Core inflation in Japan's capital accelerates, cements case for more BOJ hikes
   - [japan] JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT
   - [japan] JAPAN DEC TOKYO CPI: PROCESSED FOOD +3.1% (+0.72 POINT CONTRIBUTION) VS. +3.1% (+0.73 POINT) IN NOV
   - [japan] JAPAN DEC TOKYO CPI: ENERGY +12.9% Y/Y (+0.58 POINT CONTRIBUTION), VS. +9.5% (+0.43 POINT) IN NOV
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures By Reuters
   - [china] EM Stocks, Currencies Gain as US-China Trade Truce Extended
   - [china] The shock of China's car exports exceeding 10 million units a year...Historical level exceeding Japan's peak b
-  - [japan] Office vacancies in the city center are doing well with a vacancy rate of 0.87%, but 2027 will be a "year of p
-  - [japan] Japan's car part imports jump 70% in 5 years as automakers turn to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T01:02:52+00:00",
+      "published_utc": "2026-12-25T01:12:54+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
