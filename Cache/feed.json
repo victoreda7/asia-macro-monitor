@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T01:32:52.665296+00:00",
- "collected_at_utc": "2026-12-25T01:32:52.665296+00:00",
+ "generated_at_utc": "2026-12-25T01:39:28.388187+00:00",
+ "collected_at_utc": "2026-12-25T01:39:28.388187+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
   "japan": 1059,
-  "china": 955,
+  "china": 956,
   "taiwan": 319,
-  "korea": 667
+  "korea": 666
  },
- "elapsed_s": 35.4,
+ "elapsed_s": 33.4,
  "sources": [
   {
    "source_id": "ked_global",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "newest": "2026-12-25T00:48:18+00:00"
+   "newest": "2026-12-25T01:30:22+00:00"
   },
   {
    "source_id": "investing_fx",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T09:42:00+00:00"
+   "newest": "2026-12-25T00:57:00+00:00"
   },
   {
    "source_id": "mof_jp",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T23:52:54+00:00"
+   "newest": "2026-12-25T00:41:20+00:00"
   },
   {
    "source_id": "gn_jp_reuters",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T01:20:39+00:00"
+   "newest": "2026-12-25T01:37:00+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T10:00:00+09:00"
+   "newest": "2026-12-25T10:30:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,26 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 551
+  "ked_global": 552
  },
  "items": [
+  {
+   "source_id": "tradingview_live",
+   "source_name": "dpa-AFX",
+   "title_en": "CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040",
+   "url": "https://www.tradingview.com/news/dpa_afx:bfc698c663e39:0-china-sets-yuan-central-parity-at-6-7004-fri-vs-6-7040/",
+   "published_utc": "2026-12-25T01:37:00+00:00",
+   "title_original": "CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040",
+   "region": "china",
+   "topics": [
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "1b701fffd35dcc5f"
+  },
   {
    "source_id": "gn_cn_pboc",
    "source_name": "大河财立方",
@@ -433,6 +450,24 @@
    "live_wire": true,
    "manual": false,
    "id": "bdf307503059692e"
+  },
+  {
+   "source_id": "gn_jp_kyodo",
+   "source_name": "Japan Wire by Kyodo News",
+   "title_en": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oNTdaTWsweVRrckFqSGZHcTY1bWo1VGpMRFZia1FWWXpEb0NwVmJvbjhTeXhkNEIxbmw3MGswd285aE1DTVNiaU43Ym5MSlR3X0hmS1MwQm9IQQ?oc=5",
+   "published_utc": "2026-12-25T00:57:00+00:00",
+   "title_original": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "83202c1d82b120b6"
   },
   {
    "source_id": "nhk_politics",
@@ -1783,7 +1818,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -1795,7 +1830,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "37a8a1da878f66f6"
+   "id": "8645b74158ec3091"
   },
   {
    "source_id": "focus_taiwan",
@@ -1830,24 +1865,6 @@
    "live_wire": false,
    "manual": false,
    "id": "fc05ec75c583f4ea"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
-   "published_utc": "2026-12-24T12:05:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3644,6 +3661,24 @@
    "id": "2427eac2e3df975d"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
@@ -3699,7 +3734,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Services Producer Price Index (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
    "published_utc": "2026-12-23T23:50:00+00:00",
    "title_original": "Services Producer Price Index (Nov.)",
    "region": "japan",
@@ -3710,7 +3745,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f4d009153b725f91"
+   "id": "392688ffbdfdf4ca"
   },
   {
    "source_id": "gn_kr_bok",
@@ -6781,7 +6816,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -6793,7 +6828,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -7061,7 +7096,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
    "published_utc": "2026-12-22T23:50:00+00:00",
    "title_original": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
    "region": "japan",
@@ -7073,7 +7108,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3ea56cf3e6f2d6a3"
+   "id": "2c5071c9a7b1be2f"
   },
   {
    "source_id": "tradingview_live",
@@ -8566,7 +8601,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Japanese Government Bonds Held by the Bank of Japan",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
    "published_utc": "2026-12-22T08:00:00+00:00",
    "title_original": "Japanese Government Bonds Held by the Bank of Japan",
    "region": "japan",
@@ -8577,7 +8612,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f5a130fdf323c5cf"
+   "id": "2d61ffb51861d32c"
   },
   {
    "source_id": "mof_jp",
@@ -9071,7 +9106,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Indicators for Core CPI",
-   "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
    "published_utc": "2026-12-22T05:00:00+00:00",
    "title_original": "Indicators for Core CPI",
    "region": "japan",
@@ -9082,7 +9117,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "549870a4319d8a4a"
+   "id": "9774b75f82219d2f"
   },
   {
    "source_id": "gn_jp_investing",
@@ -9862,7 +9897,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 20)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
    "published_utc": "2026-12-22T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 20)",
    "region": "japan",
@@ -9873,7 +9908,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "f9e30605a7872ddf"
+   "id": "068ed5d6149efd68"
   },
   {
    "source_id": "ft",
@@ -11907,7 +11942,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
    "published_utc": "2026-12-21T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
    "region": "japan",
@@ -11918,13 +11953,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ae91f6427eb47990"
+   "id": "d379c6fd951ec674"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
    "published_utc": "2026-12-21T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
    "region": "japan",
@@ -11935,7 +11970,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "371469a30e5ae243"
+   "id": "9ae1b97613f52b85"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12007,6 +12042,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fe554791158df617"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "同花顺财经",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
+   "published_utc": "2026-12-21T01:27:27+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "9311d73a7558cd7d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -12601,24 +12654,6 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "CAIJING.COM.CN",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
-   "published_utc": "2026-12-20T09:37:04+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -17772,7 +17807,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-   "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
    "published_utc": "2026-12-18T02:53:00+00:00",
    "title_original": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
    "region": "japan",
@@ -17783,7 +17818,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "02d8b8f94dd0a6ec"
+   "id": "10a10532e07b6c06"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -20657,7 +20692,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Developments in Real Exports and Real Imports",
-   "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
    "published_utc": "2026-12-17T07:00:00+00:00",
    "title_original": "Developments in Real Exports and Real Imports",
    "region": "japan",
@@ -20668,7 +20703,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "660ca9ffa7c57e97"
+   "id": "ef504da8e8250954"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -23108,7 +23143,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "BOJ Current Account Balances by Sector (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
    "published_utc": "2026-12-16T08:00:00+00:00",
    "title_original": "BOJ Current Account Balances by Sector (Nov.)",
    "region": "japan",
@@ -23120,7 +23155,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "16a7aad3707170f4"
+   "id": "2c2af84d181803d1"
   },
   {
    "source_id": "gn_kr_bok",
@@ -27683,7 +27718,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Comprehensive Data Set",
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
    "published_utc": "2026-12-14T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Comprehensive Data Set",
    "region": "japan",
@@ -27694,7 +27729,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "31793e3ca183cdaf"
+   "id": "468a4c720e2b3a84"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -30231,7 +30266,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan Accounts (December 10)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
    "published_utc": "2026-12-14T01:00:00+00:00",
    "title_original": "Bank of Japan Accounts (December 10)",
    "region": "japan",
@@ -30242,7 +30277,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "a78a829464870897"
+   "id": "4ae06e203f95ce1d"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -30436,7 +30471,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Tankan (Dec.): Summary and Outline",
-   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+   "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
    "published_utc": "2026-12-13T23:50:00+00:00",
    "title_original": "Tankan (Dec.): Summary and Outline",
    "region": "japan",
@@ -30447,7 +30482,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "8c583bc6b851ece1"
+   "id": "bba396f21d11150e"
   },
   {
    "source_id": "nikkei_asia",
@@ -33645,7 +33680,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Semiannual Report on Currency and Monetary Control (Summary)",
-   "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+   "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
    "published_utc": "2026-12-11T05:00:00+00:00",
    "title_original": "Semiannual Report on Currency and Monetary Control (Summary)",
    "region": "japan",
@@ -33656,7 +33691,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "0b3ab9fbe4ba61a9"
+   "id": "656ef6e8214e62f2"
   },
   {
    "source_id": "nikkei_asia",
@@ -37529,7 +37564,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-   "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+   "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
    "published_utc": "2026-12-10T02:00:00+00:00",
    "title_original": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
    "region": "japan",
@@ -37540,7 +37575,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "290f5bae017d8059"
+   "id": "9e4fd62dae6ed6e2"
   },
   {
    "source_id": "gn_kr_bok",
@@ -38243,7 +38278,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Corporate Goods Price Index (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
    "published_utc": "2026-12-09T23:50:00+00:00",
    "title_original": "Corporate Goods Price Index (Nov.)",
    "region": "japan",
@@ -38254,7 +38289,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5ec7034e957d030d"
+   "id": "1ce2685f18259546"
   },
   {
    "source_id": "gn_jp_nhkworld",
@@ -43533,7 +43568,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Warning against Scams Using the Bank of Japan's Name",
-   "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+   "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
    "published_utc": "2026-12-08T01:00:00+00:00",
    "title_original": "Warning against Scams Using the Bank of Japan's Name",
    "region": "japan",
@@ -43544,7 +43579,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "5b530d13999f4990"
+   "id": "1ef64f3dd7ea36ab"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -46018,7 +46053,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Consumption Activity Index",
-   "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
    "published_utc": "2026-12-07T05:00:00+00:00",
    "title_original": "Consumption Activity Index",
    "region": "japan",
@@ -46029,7 +46064,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "59b2bbbcbbf50853"
+   "id": "d3d9f294ad8ba496"
   },
   {
    "source_id": "gn_tw_cna",
@@ -46638,7 +46673,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
    "region": "japan",
@@ -46649,13 +46684,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "ecc0af743ea26243"
+   "id": "ffe5678bcf0bef09"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Bank of Japan's Transactions with the Government (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+   "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Bank of Japan's Transactions with the Government (Nov.)",
    "region": "japan",
@@ -46666,13 +46701,13 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "cb5d5cef445f9fed"
+   "id": "95ebbd4b4b90db14"
   },
   {
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "Market Operations by the Bank of Japan (Nov.)",
-   "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+   "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
    "published_utc": "2026-12-06T23:50:00+00:00",
    "title_original": "Market Operations by the Bank of Japan (Nov.)",
    "region": "japan",
@@ -46683,7 +46718,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "3a96331d55ef0236"
+   "id": "15e8c4fb1cbb8884"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -49830,7 +49865,7 @@
    "source_id": "boj_whatsnew",
    "source_name": "BOJ What's New (EN)",
    "title_en": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-   "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
    "published_utc": "2026-12-04T07:00:00+00:00",
    "title_original": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
    "region": "japan",
@@ -49841,7 +49876,7 @@
    "translated": false,
    "live_wire": false,
    "manual": false,
-   "id": "bf3cbe24b3fa66ec"
+   "id": "891f3faf115bfb87"
   },
   {
    "source_id": "investing_econ",
@@ -52066,41 +52101,6 @@
    "live_wire": false,
    "manual": false,
    "id": "7612c5ea688d06d5"
-  },
-  {
-   "source_id": "gn_tw_digitimes",
-   "source_name": "digitimes",
-   "title_en": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3FCaUFaR3B6UlY2YmpCVmxPZTV5Vzl3N2RJS2c5bGFIU3I5Vjdpa3VqVVgzTEo3ZmM1TkFNME5IY19xQlZVZWxzWjdDWTdDd0dQOG9NVllZNUw4Wnpaa1JaanVpbXp1S3NFRUNnYUNpNE1nTkRGejVDMUZFSlZsZk54eXpEOUJJaGhuWE9FMlc?oc=5",
-   "published_utc": "2026-12-03T09:10:00+00:00",
-   "title_original": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "34362781e456701e"
-  },
-  {
-   "source_id": "kantei_jnews",
-   "source_name": "Kantei 首相官邸",
-   "title_en": "Prime Minister Takaichi held the 18th Economic and Fiscal Council Meeting in 2026",
-   "url": "https://www.kantei.go.jp/jp/105/actions/202612/03keizai.html",
-   "published_utc": "2026-12-03T09:00:00+00:00",
-   "title_original": "高市総理は令和８年第１８回経済財政諮問会議を開催しました",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "signaling"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "7198e87c0a8d8d24"
   },
   {
    "source_id": "manual_ia",
