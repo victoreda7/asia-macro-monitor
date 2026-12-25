@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T20:02:48.593875+00:00",
- "collected_at_utc": "2026-12-25T20:02:48.593875+00:00",
+ "generated_at_utc": "2026-12-25T20:12:51.782066+00:00",
+ "collected_at_utc": "2026-12-25T20:12:51.782066+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1079,
+  "japan": 1081,
   "china": 943,
   "taiwan": 319,
-  "korea": 659
+  "korea": 657
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 33.7,
  "sources": [
   {
    "source_id": "ked_global",
@@ -65,7 +65,7 @@
    "source_id": "gn_tw_focus",
    "name": "Focus Taiwan",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": "",
    "newest": "2026-12-24T01:50:00+00:00"
   },
@@ -81,7 +81,7 @@
    "source_id": "investing_live",
    "name": "Investing (ao vivo)",
    "ok": true,
-   "count": 163,
+   "count": 10,
    "error": "",
    "newest": "2026-12-25T19:46:21+00:00"
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-26T04:33:05+09:00"
+   "newest": "2026-12-26T05:07:18+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-26T01:10:03+09:00"
+   "newest": "2026-12-26T05:07:18+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "newest": "2026-12-25T19:00:00+09:00"
+   "newest": "2026-12-26T05:00:00+09:00"
   },
   {
    "source_id": "gn_kr_mk",
@@ -343,9 +343,43 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 665
+  "ked_global": 666
  },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Budget for next year decided; effectiveness focused on whether growth can be achieved",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
+   "published_utc": "2026-12-25T20:07:18+00:00",
+   "title_original": "来年度予算案決定 成長実現できるか実効性が焦点に",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b86d2ad859b72336"
+  },
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+   "published_utc": "2026-12-25T20:05:27+00:00",
+   "title_original": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "740ca1efdbfb690b"
+  },
   {
    "source_id": "ft",
    "source_name": "Financial Times",
@@ -542,8 +576,8 @@
    "id": "9d638c82209b94d3"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for FY2027 approved by cabinet at over 151 trillion yen, highest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
    "published_utc": "2026-12-25T13:19:46+00:00",
@@ -558,7 +592,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a4384dda9b9b5b53"
+   "id": "b6b18b69adca5c2b"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -717,8 +751,8 @@
    "id": "9b83a4ddccb50c4b"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill Cabinet approved Total amount: 151,658.7 billion yen, largest ever [Details]",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T10:10:32+00:00",
@@ -732,7 +766,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "cf569629fc73af8f"
+   "id": "b7e9748ea94deca2"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -897,8 +931,8 @@
    "id": "a7bd73c05f96e766"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T07:47:57+00:00",
@@ -912,7 +946,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "7f328542216106a4"
+   "id": "a2701216f16814d8"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -949,8 +983,8 @@
    "id": "baf21f3c359b411c"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than this year",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
    "published_utc": "2026-12-25T07:33:20+00:00",
@@ -964,7 +998,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64c2983286444c67"
+   "id": "fd87f66e4c510abe"
   },
   {
    "source_id": "tradingview_live",
@@ -2756,8 +2790,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -2771,7 +2805,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "569ca67001307f0b"
+   "id": "5b2d628fe6de5f01"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2959,6 +2993,23 @@
    "live_wire": false,
    "manual": false,
    "id": "0cc7484c2d6b38ff"
+  },
+  {
+   "source_id": "gn_cn_reuters",
+   "source_name": "Reuters",
+   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published_utc": "2026-12-24T17:56:00+00:00",
+   "title_original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "7f2f7e522044ddd6"
   },
   {
    "source_id": "tradingview_live",
@@ -3498,24 +3549,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "搜狐网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
-   "published_utc": "2026-12-24T12:05:00+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "0545a219481f8b6e"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
@@ -3689,8 +3722,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -3705,7 +3738,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "9c236c96951719ea"
+   "id": "e93a694af83c4860"
   },
   {
    "source_id": "gn_tw_cna",
@@ -5327,6 +5360,24 @@
    "id": "2427eac2e3df975d"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "京报网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
+   "published_utc": "2026-12-24T00:03:21+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "ddc54d068c5217fc"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
@@ -5772,8 +5823,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -5786,7 +5837,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8046453efaa9c935"
+   "id": "a70128bf37e4c3ec"
   },
   {
    "source_id": "nhk_politics",
@@ -27805,23 +27856,6 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
-   "published_utc": "2026-12-15T08:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "953e92676e46077c"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -28940,6 +28974,23 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
+   "published_utc": "2026-12-15T02:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52060,58 +52111,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e7f881afd5c702f8"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXNUFLRjA5cjQ2Ri1kZEx2XzVBenhIYzZtWjE2WEpYOXMzS1RoWU8xMnNhQXRuSXlwZ195b0ZlRjNpMkF0S0ZZMi1sQ1U3X0E?oc=5",
-   "published_utc": "2026-12-04T02:11:39+00:00",
-   "title_original": "What Top Stock Investors Are Doing Now: Buying SK hynix, Selling Samsung Electronics",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3df534bb5bd8bbe3"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "Sohu",
-   "title_en": "The central bank launched 800 billion yuan of buyout reverse repurchase today, with an additional 300 billion yuan of additional purchases｜News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVluUF9Xdzd5dDBZNC1uRGlzeG16S1BpMHJhV0VkMGtYWDI4R0FyaUFNY19BZC0xZ1FHZklCTHh0YkZSa2IxLXFXRHBWZDFqYlhnM3FYdkMwMHNmNW9HMkYycE5hX1IwbmFpSjBkNEtQX2RMLXZMZXN3Xzl6U0JIR1JuejU1dnB3?oc=5",
-   "published_utc": "2026-12-04T02:09:00+00:00",
-   "title_original": "央行今日开展8000亿元买断式逆回购，加量续作3000亿元｜快讯",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "1048a769d398d292"
-  },
-  {
-   "source_id": "gn_kr_mk",
-   "source_name": "매일경제",
-   "title_en": "Samsung Electronics, SK hynix rally for seventh straight session",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oeTlReEhybG55UERQWDBlRENmUm5hMWFMbUE3MjR3NGluSThkbTY3c3ZUSmpYbTl0WEZhLTFkS1QyZk5nb29NdXZPMjJ1M1cwUUhVR1pMZw?oc=5",
-   "published_utc": "2026-12-04T01:57:22+00:00",
-   "title_original": "Samsung Electronics, SK hynix rally for seventh straight session",
-   "region": "korea",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "ba8d46d3a4cc6db0"
   },
   {
    "source_id": "manual_ia",

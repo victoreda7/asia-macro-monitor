@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T20:02:48.593875+00:00
+Última coleta: 2026-12-25T20:12:51.782066+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1079
+  🇯🇵 Japão          1081
   🇨🇳 China          943
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  659
+  🇰🇷 Coreia do Sul  657
 
 ## O que já está no feed (não repita)
 
+  - [japan] Budget for next year decided; effectiveness focused on whether growth can be achieved
+  - [japan] Next year’s budget bill: Ruling party “aims to pass within fiscal year” Opposition party “scrutinizes content”
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
   - [japan] Japan greenlights draft budget with record spending hikes
   - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen
   - [japan] Japan gov't approves record 151 tril. yen budget, tax cut funding unclear
   - [china] China stocks log worst week in two months as tighter US chip curbs hit sentiment
-  - [japan] Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen
-  - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T20:02:49+00:00",
+      "published_utc": "2026-12-25T20:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
