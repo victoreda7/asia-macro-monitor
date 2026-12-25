@@ -7,17 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T01:42:59.120544+00:00
+Última coleta: 2026-12-25T01:52:51.990918+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
-  🇨🇳 China          956
+  🇨🇳 China          957
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  666
+  🇰🇷 Coreia do Sul  665
 
 ## O que já está no feed (não repita)
 
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
+  - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040
   - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN DEC TOKYO CORE CPI (EX-FRESH FOOD) +3.1% Y/Y (NOV REVISED +2.8%), MEDIAN FORECAST +3.1% (RANGE: +3.0% TO
   - [japan] Tokyo Dec core CPI rises 3.1% yr/yr
   - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
-  - [china] Trump will sign the chip export control bill, and Beijing threatens to counterattack US-China trade, which may
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T01:42:59+00:00",
+      "published_utc": "2026-12-25T01:52:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
