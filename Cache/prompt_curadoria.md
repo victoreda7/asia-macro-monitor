@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T01:39:28.388187+00:00
+Última coleta: 2026-12-25T01:42:59.120544+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1059
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
   - [china] CHINA SETS YUAN CENTRAL PARITY AT 6.7004 FRI VS 6.7040
   - [china] The central bank launches 18 billion yuan overnight reverse repurchase operation
   - [japan] Japan to keep regular bond issuance unchanged, boost retail JGB sales
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] Tokyo Dec core CPI rises 3.1% yr/yr
   - [china] Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns — WSJ
   - [china] Trump will sign the chip export control bill, and Beijing threatens to counterattack US-China trade, which may
-  - [china] Trump set to impose export controls on AI chips to China
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T01:39:28+00:00",
+      "published_utc": "2026-12-25T01:42:59+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
