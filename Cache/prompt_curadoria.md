@@ -7,11 +7,11 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T18:32:53.369950+00:00
+Última coleta: 2026-12-25T18:42:52.686428+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1078
-  🇨🇳 China          944
+  🇯🇵 Japão          1079
+  🇨🇳 China          943
   🇹🇼 Taiwan         319
   🇰🇷 Coreia do Sul  659
 
@@ -19,6 +19,7 @@ Total: 3000 manchetes
 
   - [china] US chip controls would cause ‘massive shocks’ to supply chains, warns China
   - [japan] Japan greenlights draft budget with record spending hikes
+  - [japan] SBI to Open Its Yen Stablecoin to External Wallet Transfers
   - [japan] Japan automakers log record China investment deficit as sales drop
   - [korea] Foreign Minister Motegi talks by phone with South Korean Foreign Minister “Achieve concrete results at the sum
   - [china] Regarding the bond market, the central bank mentioned in its regular meeting that it will pay close attention 
@@ -48,6 +49,7 @@ Total: 3000 manchetes
   - [china] Trump agrees to sign chip export control bill, Beijing reiterates that it will counterattack | Cross-Strait
   - [japan] Environmental assessment costs for the Nishi-Kyushu Shinkansen in the 2017 budget proposal for Shin-Tosu-Takeo
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
+  - [korea] (LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site
   - [japan] Kajima Corporation - To Launch Tender Offer Fudo Tetra For 5,800 Yen Per Share
   - [japan] Defense budget next year's budget proposal: 12.7 trillion yen, the largest ever, 3.9 trillion yen more than th
   - [japan] Nishimatsuya Chain Co Ltd - To Buy Back Up To 1.16% Of Shares Worth 1 Billion Yen
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [china] China stocks log worst week in two months as tighter US chip curbs hit sentiment
   - [japan] Ogaki Kyoritsu Bank Ltd - To Buy Back Up To 0.97% Of Own Shares Worth 3 Billion Yen
   - [korea] Why Korea is preparing to pull plug on leveraged chip ETFs
-  - [japan] Liquidity Indicators in the JGB Markets (November)
-  - [japan] Prime Minister Takaichi ``Strive for both a strong economy and fiscal sustainability'' Cabinet decision on bud
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T18:32:53+00:00",
+      "published_utc": "2026-12-25T18:42:53+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
