@@ -7,16 +7,18 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T03:12:52.223349+00:00
+Última coleta: 2026-12-25T03:23:06.745147+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1059
+  🇯🇵 Japão          1060
   🇨🇳 China          957
   🇹🇼 Taiwan         319
-  🇰🇷 Coreia do Sul  665
+  🇰🇷 Coreia do Sul  664
 
 ## O que já está no feed (não repita)
 
+  - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
+  - [japan] Japan's record budget rides tax windfall, but long-term fiscal risks loom
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
@@ -55,8 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
   - [japan] MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%
   - [japan] Tokyo prices rose 3.1% in December (Kyodo News)
-  - [japan] Core inflation in Japan's capital accelerates, cements case for more BOJ hikes
-  - [japan] JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T03:12:52+00:00",
+      "published_utc": "2026-12-25T03:23:07+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
