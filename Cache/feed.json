@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T02:52:48.093980+00:00",
- "collected_at_utc": "2026-12-25T02:52:48.093980+00:00",
+ "generated_at_utc": "2026-12-25T03:03:08.247578+00:00",
+ "collected_at_utc": "2026-12-25T03:03:08.247578+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1058,
+  "japan": 1059,
   "china": 957,
-  "taiwan": 319,
+  "taiwan": 318,
   "korea": 666
  },
- "elapsed_s": 33.0,
+ "elapsed_s": 50.6,
  "sources": [
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T11:32:15+09:00"
+   "newest": "2026-12-25T11:57:14+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-25T02:07:42+00:00"
+   "newest": "2026-12-25T02:58:01+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T02:50:55+00:00"
+   "newest": "2026-12-25T02:59:10+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:47:54+00:00"
+   "newest": "2026-12-25T02:53:21+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-25T02:31:52+00:00"
+   "newest": "2026-12-25T02:55:46+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T00:18:00+00:00"
+   "newest": "2026-12-25T02:46:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,61 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 560
+  "ked_global": 561
  },
  "items": [
+  {
+   "source_id": "yahoo_business",
+   "source_name": "Yahoo! ニュース 経済",
+   "title_en": "Interest rate hike impacts people in their 20s and 30s, experts point out",
+   "url": "https://news.yahoo.co.jp/pickup/6607538?source=rss",
+   "published_utc": "2026-12-25T02:55:46+00:00",
+   "title_original": "利上げ 20-30代への影響識者指摘",
+   "region": "japan",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "a28f579f8e36ec47"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "[Breaking News] Prime Minister Takaichi's ``Responsible and Proactive Fiscal First Year Budget'' Cabinet approval for next year's budget of over 151 trillion yen ``Making the Japanese Archipelago strong and prosperous''",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVng0M01NZVdlbzZiTDJzbHppWHg3T1UyMkJlYzdlTlNZT1RON1ltZ2c4RFdZQlY4eEZ4ekJvRDZUZ2VBdVc0QUZwanJrWWZrZFFyUHREeUhCVy04SE82WV9LZG9wc3ZHejkzeTV3Z0xsQkJ1YVRjcFdIV0Mzd1U?oc=5",
+   "published_utc": "2026-12-25T02:53:21+00:00",
+   "title_original": "【速報】高市総理「責任ある積極財政元年予算」 来年度予算案151兆円超を閣議決定「日本列島を強く豊かにする」",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "75663707ce95ef1d"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chairman of the China Securities Regulatory Commission | Cross-Strait",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zNU50WlZDdFhTZFZqSzdOV3Blb0dxblJEUjBCM21MU2VzQ3Y4NWV2ZlJvamNlaF9zN0hnUDVHLVlNZ3JWVndFZTlNRlNKVXo3amtSM3p5clVaRFkzbmc?oc=5",
+   "published_utc": "2026-12-25T02:46:00+00:00",
+   "title_original": "釋放穩市訊息中國央行行長、證監會主席會談| 兩岸",
+   "region": "china",
+   "topics": [
+    "monetary"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "331c59b12b6292bb"
+  },
   {
    "source_id": "nhk_economy",
    "source_name": "NHK 経済",
@@ -364,8 +416,8 @@
    "id": "805ccf63e1a98769"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "[Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
    "published_utc": "2026-12-25T02:32:15+00:00",
@@ -379,11 +431,11 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "fb6466f2991d51f1"
+   "id": "f32854865fd9731b"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
    "published_utc": "2026-12-25T02:23:23+00:00",
@@ -397,7 +449,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2701216f16814d8"
+   "id": "7f328542216106a4"
   },
   {
    "source_id": "nhk_politics",
@@ -1320,8 +1372,8 @@
    "id": "226d24f1e2fc5041"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Next year's budget bill to be approved by Cabinet today General account will be approximately 151.7 trillion yen",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
    "published_utc": "2026-12-24T19:58:00+00:00",
@@ -1335,7 +1387,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "5b2d628fe6de5f01"
+   "id": "569ca67001307f0b"
   },
   {
    "source_id": "gn_asia_bloomberg",
@@ -2010,6 +2062,24 @@
   },
   {
    "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
+  },
+  {
+   "source_id": "gn_cn_pboc",
    "source_name": "京报网",
    "title_en": "The central bank will carry out 200 billion yuan MLF operation",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54QWpQR2FmMnV6dG1rYXJDcWl4d3pNUlk0UU9aQWNZR3NaSUJHZGV2OWZ4UnJFaDJQanpPM0hDTUYwU3lGR3ladnEyYzJDa1lsVTlNVG5hdzhBTTd3NkRtMHFqWHpGMXExYnB1Sjlnb2w2QQ?oc=5",
@@ -2183,8 +2253,8 @@
    "id": "7087cbfabd003711"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Consumption tax reduction and support funds “boosting growth rate of personal consumption” Cabinet Office estimate",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
    "published_utc": "2026-12-24T10:12:18+00:00",
@@ -2199,7 +2269,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "e93a694af83c4860"
+   "id": "9c236c96951719ea"
   },
   {
    "source_id": "gn_tw_cna",
@@ -3803,24 +3873,6 @@
    "id": "2427eac2e3df975d"
   },
   {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
-  },
-  {
    "source_id": "tradingview_live",
    "source_name": "Stocktwits",
    "title_en": "US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms",
@@ -4267,8 +4319,8 @@
    "id": "b31cabb6c868b755"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "Budget for next year is finalized General account is at record high Tax revenue also at record high",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "published_utc": "2026-12-23T20:00:38+00:00",
@@ -4281,7 +4333,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a70128bf37e4c3ec"
+   "id": "8046453efaa9c935"
   },
   {
    "source_id": "nhk_politics",
@@ -5427,8 +5479,8 @@
    "id": "46ea91e6da637ad1"
   },
   {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
    "title_en": "FY2027 budget proposal: Total 151.7 trillion yen, largest ever, expected to significantly increase tax revenue",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
    "published_utc": "2026-12-23T08:11:00+00:00",
@@ -5442,7 +5494,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "a2a12fc518d2d3e4"
+   "id": "585c1c4b788d3c5a"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -52051,58 +52103,6 @@
    "live_wire": true,
    "manual": false,
    "id": "79eb65715b657bd2"
-  },
-  {
-   "source_id": "focus_taiwan",
-   "source_name": "Focus Taiwan (CNA)",
-   "title_en": "Taoyuan airport passenger traffic expected to hit 50 million in December",
-   "url": "https://focustaiwan.tw/society/202612030022",
-   "published_utc": "2026-12-03T09:58:20+00:00",
-   "title_original": "Taoyuan airport passenger traffic expected to hit 50 million in December",
-   "region": "taiwan",
-   "topics": [
-    "fx"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d0502e1cc17c1840"
-  },
-  {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUFYUWszbXVhbzMxMDk4TzNpQ09ERVROeGIyVDR1TndiYS1nRE5YUDJuUndGZHcwRGR4bjU5THlLSFNkMEVMQ1c4enNmOXJTbmhORzE1YzhEdFp3blMwLWUzZDJnT3V1elZKX1EzdVZmblRjYUp1a3lfVmE5clRjS0NfeWZfUkJMVVptQjd3SkdkS3VDUzNhNlBDRVE4SzQtNWZHLTdtYm9TUDhyXzY2dkxWc2E?oc=5",
-   "published_utc": "2026-12-03T09:52:09+00:00",
-   "title_original": "Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports",
-   "region": "china",
-   "topics": [
-    "trade"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "7812e3109a0bfbd9"
-  },
-  {
-   "source_id": "nhk_politics",
-   "source_name": "NHK 政治",
-   "title_en": "Informants questioned at House of Councilors special committee Opinions on support payments based on income and consumption tax reduction",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85907",
-   "published_utc": "2026-12-03T09:51:02+00:00",
-   "title_original": "参院特別委で参考人質疑 所得に応じた支援金 消費税減税で意見",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "activity"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "420b7cb61713f95b"
   },
   {
    "source_id": "manual_ia",

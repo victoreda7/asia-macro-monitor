@@ -7,16 +7,19 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T02:52:48.093980+00:00
+Última coleta: 2026-12-25T03:03:08.247578+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1058
+  🇯🇵 Japão          1059
   🇨🇳 China          957
-  🇹🇼 Taiwan         319
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  666
 
 ## O que já está no feed (não repita)
 
+  - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
+  - [japan] [Breaking News] Prime Minister Takaichi's ``Responsible and Proactive Fiscal First Year Budget'' Cabinet appro
+  - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
@@ -54,9 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN NOV EMPLOYMENT UP 160,000 Y/Y AT 68.78 MILLION FOR 4TH STRAIGHT RISE, AFTER RISING 350,000 IN OCT
   - [japan] JAPAN DEC TOKYO CPI: PROCESSED FOOD +3.1% (+0.72 POINT CONTRIBUTION) VS. +3.1% (+0.73 POINT) IN NOV
   - [japan] JAPAN DEC TOKYO CPI: ENERGY +12.9% Y/Y (+0.58 POINT CONTRIBUTION), VS. +9.5% (+0.43 POINT) IN NOV
-  - [japan] JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUM
-  - [japan] JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (
-  - [japan] JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T02:52:48+00:00",
+      "published_utc": "2026-12-25T03:03:08+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
