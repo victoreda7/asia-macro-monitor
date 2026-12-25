@@ -7,19 +7,22 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T03:42:51.685745+00:00
+Última coleta: 2026-12-25T03:53:46.598483+00:00
 Total: 3000 manchetes
 
-  🇯🇵 Japão          1060
-  🇨🇳 China          957
-  🇹🇼 Taiwan         319
+  🇯🇵 Japão          1063
+  🇨🇳 China          955
+  🇹🇼 Taiwan         318
   🇰🇷 Coreia do Sul  664
 
 ## O que já está no feed (não repita)
 
+  - [japan] Iraqi Prime Minister to visit Japan next month for first summit in 9 years
+  - [japan] Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's c
   - [japan] Interest rate hike Changes in mortgage loan situation for young people
   - [china] China's yuan weakens as US chip curbs threaten renewed trade tensions
   - [japan] Japan’s record budget rides tax windfall, but long-term fiscal risks loom
+  - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
   - [china] China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports
   - [japan] Interest rate hike impacts people in their 20s and 30s, experts point out
   - [taiwan] TSMC widens foundry lead as AI boom lifts rivals
@@ -27,6 +30,7 @@ Total: 3000 manchetes
   - [china] Release of market stabilizing message: Meeting between the Governor of the People’s Bank of China and the Chai
   - [japan] Consumer price index for December in Tokyo's 23 wards increased by 3.1% compared to the same month last year
   - [japan] [Live] Next year's budget bill approved by cabinet, total amount 151,658.7 billion yen, largest ever
+  - [japan] Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has cha
   - [japan] Cabinet decision on tax reform outline, correction of tax revenue disparity, EV tax system, etc.
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
@@ -46,17 +50,13 @@ Total: 3000 manchetes
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Interest Rate (December 24 2026)
-  - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
   - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
+  - [japan] Japan's cabinet approves record budget, raising sustainability questions
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
   - [korea] Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early
   - [japan] Tokyo prices rose 3.1% in December, the highest level in 1 year and 6 months (Kyodo News)
   - [japan] JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL
-  - [japan] Trade Statistics (First 10 Days of December 2026 [Provisional])
-  - [japan] JAPAN DEC TOKYO CORE-CORE CPI +2.6% Y/Y; NOV +2.5%
-  - [japan] MNI JAPAN DEC TOKYO CORE CPI +3.1% Y/Y; NOV +2.8%
-  - [japan] Tokyo prices rose 3.1% in December (Kyodo News)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T03:42:52+00:00",
+      "published_utc": "2026-12-25T03:53:47+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }

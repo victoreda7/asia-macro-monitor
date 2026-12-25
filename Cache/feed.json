@@ -1,17 +1,17 @@
 {
- "generated_at_utc": "2026-12-25T03:42:51.685745+00:00",
- "collected_at_utc": "2026-12-25T03:42:51.685745+00:00",
+ "generated_at_utc": "2026-12-25T03:53:46.598483+00:00",
+ "collected_at_utc": "2026-12-25T03:53:46.598483+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
  "count": 3000,
  "by_region": {
-  "japan": 1060,
-  "china": 957,
-  "taiwan": 319,
+  "japan": 1063,
+  "china": 955,
+  "taiwan": 318,
   "korea": 664
  },
- "elapsed_s": 33.6,
+ "elapsed_s": 89.1,
  "sources": [
   {
    "source_id": "ked_global",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T00:29:00+00:00"
+   "newest": "2026-12-25T03:12:00+00:00"
   },
   {
    "source_id": "gn_cn_caixin",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T12:33:53+09:00"
+   "newest": "2026-12-25T12:45:47+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T03:30:00+00:00"
+   "newest": "2026-12-25T03:37:56+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -275,7 +275,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-24T20:28:36+00:00"
+   "newest": "2026-12-24T23:28:40+00:00"
   },
   {
    "source_id": "gn_cn_xinhua",
@@ -299,7 +299,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "newest": "2026-12-25T03:23:10+00:00"
+   "newest": "2026-12-25T03:49:21+00:00"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -315,7 +315,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T02:46:00+00:00"
+   "newest": "2026-12-25T03:32:00+00:00"
   },
   {
    "source_id": "toyo_keizai",
@@ -343,9 +343,45 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 565
+  "ked_global": 566
  },
  "items": [
+  {
+   "source_id": "nhk_politics",
+   "source_name": "NHK 政治",
+   "title_en": "Iraqi Prime Minister to visit Japan next month for first summit in 9 years",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97438",
+   "published_utc": "2026-12-25T03:45:47+00:00",
+   "title_original": "イラク首相が来月訪日 9年ぶりの首脳会談へ",
+   "region": "japan",
+   "topics": [
+    "signaling"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "b356b6a31d8c31cb"
+  },
+  {
+   "source_id": "gn_tw_cna",
+   "source_name": "中央社 CNA",
+   "title_en": "Tokyo's inflation rate exceeds 3%, the fastest growth rate this year, adding momentum to the Bank of Japan's continued interest rate hikes | Sankei",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xM2VOeVc1RVV0TnBPUmUwQmNEUlp5V1ZwdlJFMEF4NFg2SXBPMFYwRC1iNVVyWUkxQXd4UDRSdE53S0lUX0xERG0ya0tibEJmMl9mREJWeW1DaXVlTkE?oc=5",
+   "published_utc": "2026-12-25T03:32:00+00:00",
+   "title_original": "東京通膨率破3%創今年最快增速為日銀續升息添動能| 產經",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "inflation",
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "fe0742cb67fcb712"
+  },
   {
    "source_id": "yahoo_business",
    "source_name": "Yahoo! ニュース 経済",
@@ -399,6 +435,23 @@
    "live_wire": false,
    "manual": false,
    "id": "ed60ad98686f73e5"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVdaNjVoWnd3VmJBOXBHNlhLRW9BV1Byb2VVbDR0Ulc1V0VsZmxQaDJ4ekZZQmNXY2JqQXRkZy14Vmp5WFlsV0wwb3ctMHNiTHM1Zy1uN25IenBMTk15R0F4YU5tUFpIdnRzVGFYazJ2anhiUnA3b250UExoR0phMFJTLWY1c2MwQkd1WU5uMDhsaElyUHJmRGk2VUdJcFZHUk1aenFrSTRRMS1QNUpkNlF3?oc=5",
+   "published_utc": "2026-12-25T03:12:00+00:00",
+   "title_original": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "3a99b526edc552d9"
   },
   {
    "source_id": "tradingview_live",
@@ -520,6 +573,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f32854865fd9731b"
+  },
+  {
+   "source_id": "gn_jp_yahoo",
+   "source_name": "Yahoo!ニュース",
+   "title_en": "Are you in your 20s and 30s in a pinch with “50-year loan x full variable”? The housing loan situation has changed dramatically due to the Bank of Japan's interest rate hike...Is there a situation where you can't even repay the loan, or even be able to borrow it in the first place? Economist points out (ABEMA TIMES)",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RZlkzd3F0Q3NyTldmTk1pR2Rwb2oyOXNYQ3R0Tmk2QzBzeElfSVdidk9kNFdFREtUb2R5NzFhSXdndUNNZGVaS0xKNVdvSHZDcEF5eHlsOFYxd2lPWUtaalMwV3lObjhHekpBcXo0ekQ4cTdNS2tXQlhnazI5eGc?oc=5",
+   "published_utc": "2026-12-25T02:30:37+00:00",
+   "title_original": "「50年ローン×フル変動」の20〜30代ピンチ？日銀利上げで住宅ローン事情激変…返せないどころか“そもそも借りられない”事態も？エコノミストが指摘（ABEMA TIMES）",
+   "region": "japan",
+   "topics": [
+    "monetary",
+    "property"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "d38fa02bd36c3e73"
   },
   {
    "source_id": "nhk_politics",
@@ -857,23 +928,6 @@
    "id": "639fd05aceb656e3"
   },
   {
-   "source_id": "gn_asia_bloomberg",
-   "source_name": "Bloomberg.com",
-   "title_en": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVdaNjVoWnd3VmJBOXBHNlhLRW9BV1Byb2VVbDR0Ulc1V0VsZmxQaDJ4ekZZQmNXY2JqQXRkZy14Vmp5WFlsV0wwb3ctMHNiTHM1Zy1uN25IenBMTk15R0F4YU5tUFpIdnRzVGFYazJ2anhiUnA3b250UExoR0phMFJTLWY1c2MwQkd1WU5uMDhsaElyUHJmRGk2VUdJcFZHUk1aenFrSTRRMS1QNUpkNlF3?oc=5",
-   "published_utc": "2026-12-25T00:29:00+00:00",
-   "title_original": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "3a99b526edc552d9"
-  },
-  {
    "source_id": "gn_jp_yahoo",
    "source_name": "Yahoo!ニュース",
    "title_en": "Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves FY27 budget proposal (Reuters)",
@@ -889,6 +943,23 @@
    "live_wire": false,
    "manual": false,
    "id": "b529f3a0f0add948"
+  },
+  {
+   "source_id": "tradingview_live",
+   "source_name": "Reuters",
+   "title_en": "Japan's cabinet approves record budget, raising sustainability questions",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0JT:0-japan-s-cabinet-approves-record-budget-raising-sustainability-questions/",
+   "published_utc": "2026-12-25T00:18:00+00:00",
+   "title_original": "Japan's cabinet approves record budget, raising sustainability questions",
+   "region": "japan",
+   "topics": [
+    "fiscal"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": true,
+   "manual": false,
+   "id": "0368897bd31760e5"
   },
   {
    "source_id": "gn_tw_cna",
@@ -2083,7 +2154,7 @@
    "source_id": "gn_cn_pboc",
    "source_name": "搜狐网",
    "title_en": "The central bank will launch 200 billion yuan MLF operation tomorrow",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkI3dUFLakVvdG1mdVluLWtydWRrcUNqVVFIMXh2Sk1lOWthV1JYRmMzRVVyX3ZCTUNFUkNJN3huZl9OSU5oNzByOS1odzF3WkY3TnRFeE96VWVSM1F1dlpTMnhMeUFRREJONHZVTl93OWpqdWdOdmFudFdaRXlCTzlDWVlVZDZl?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekk4RE0yNXFuZTUzZkJrdWM0WFg2S2hwblpVVlNiOVFBNkE3aTJQRVRpeXc2VEI2a1R1Si1NaEJweFR6dUM4TExMcmpnOWx6QlE?oc=5",
    "published_utc": "2026-12-24T12:30:02+00:00",
    "title_original": "央行明日开展2000亿元MLF操作",
    "region": "china",
@@ -2095,7 +2166,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "8645b74158ec3091"
+   "id": "37a8a1da878f66f6"
   },
   {
    "source_id": "focus_taiwan",
@@ -3556,6 +3627,23 @@
    "live_wire": false,
    "manual": false,
    "id": "27796e0c7fe80868"
+  },
+  {
+   "source_id": "gn_asia_bloomberg",
+   "source_name": "Bloomberg.com",
+   "title_en": "Trump Retreats on China Chip Bill Veto Threat",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3dJdXdqQXZYNnkyQ2w0cmVhYkEtRHN5OXpIY2NRdnZiSDFLV2x0NnJIdkwxeDVNY055YTFwRGFIR2NqZTViWHhnVnJvWmNLTlFvMEoycDNFc1BWVDM1eUI5cnNLaVJFQzhvcmlmWVFDbGI4eDJlRE10d2Fscl9nRHFPLThoV3dyWF91dG5JckRNZFFBdTRnUlgzM2V4ZkxrWEZfSG1XYWhGZTZYczJFbm9WSQ?oc=5",
+   "published_utc": "2026-12-24T03:27:03+00:00",
+   "title_original": "Trump Retreats on China Chip Bill Veto Threat",
+   "region": "china",
+   "topics": [
+    "industrial"
+   ],
+   "lang_original": "en",
+   "translated": false,
+   "live_wire": false,
+   "manual": false,
+   "id": "2fd02a69b5a9eaef"
   },
   {
    "source_id": "focus_taiwan",
@@ -7081,7 +7169,7 @@
    "source_id": "gn_kr_bok",
    "source_name": "오피니언뉴스",
    "title_en": "Bank of Korea relocation to Sejong official... Promoted considering monetary policy independence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aOTloQXlVRzBoYXg0N2dhLXUyN1NwdGl5NktlcDJJMTZ1WElZRWpkQVVDMFpCUmJkY0tGbkE3S2ltb00zLW1XSU5zLWdQTGJWSGczZHU2QXRIUUh3RlVqZ2QxVG1PSTV5RVJvbXdIV25Vdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YXhqbnhRb0N1ODFRdDg5T1EtLWw5V01VZ3ZUVnBSc1BEbU1OeW9vMmRPRmtROUJWVzk4Ry1Td2lEWGkwZjVsWllhTC1Qd2ZMcXl3VHVGRUFFOFJlQ1Y5U1RMdm1weVhRV0w5MXdDaFI?oc=5",
    "published_utc": "2026-12-23T01:18:30+00:00",
    "title_original": "한국은행 세종 이전 공식화…통화정책 독립성 고려해 추진",
    "region": "korea",
@@ -7093,7 +7181,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "be1e5fe803d00d6f"
+   "id": "c31e499c38d4e744"
   },
   {
    "source_id": "gn_kr_yonhap",
@@ -12327,24 +12415,6 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "同花顺财经",
-   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05YmdlTFM4dWFqLW1EdC0zNXg2cXBFZnhBaWwxcDE3ZnE5NDQ0el9peEZ0YVNFekg0R0Q2X1F4S3FQc2x3NnRnWG5TaUt6bzJybC1sbEQxb2s1NUJZTnc?oc=5",
-   "published_utc": "2026-12-21T01:27:27+00:00",
-   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "9311d73a7558cd7d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
    "source_name": "第一财经",
    "title_en": "The central bank launched a 396 billion yuan overnight reverse repurchase operation today",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SeXVHR3ZPM2FqRzhVT3R6M09wQm9UYjVVTWxDUDdDbkV3dEFJUm5fSVJwaEIzRUtPUUdocUZqODkyYkFfY0hXQWNqZ0ZSNWVT?oc=5",
@@ -12936,6 +13006,24 @@
    "live_wire": false,
    "manual": false,
    "id": "f319e3ee966eba8a"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "CAIJING.COM.CN",
+   "title_en": "Central Bank: On December 21, it launched a 396 billion yuan overnight reverse repurchase operation",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRnBVOV91QzBSa1pCbEhET0dWWGctRHp6Q3JZMmpGN085Rzh5RTFIT3JQVjB3MHFIN0dJR2I2NmxERVViSzNrdW55U1NlaDFiMVJ0d0RVX3VEZw?oc=5",
+   "published_utc": "2026-12-20T09:37:04+00:00",
+   "title_original": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "89f24b4f20a26a32"
   },
   {
    "source_id": "tradingview_live",
@@ -26406,6 +26494,23 @@
   {
    "source_id": "gn_cn_nbs",
    "source_name": "国家统计局",
+   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
+   "published_utc": "2026-12-15T08:00:00+00:00",
+   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
+   "region": "china",
+   "topics": [
+    "activity"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "953e92676e46077c"
+  },
+  {
+   "source_id": "gn_cn_nbs",
+   "source_name": "国家统计局",
    "title_en": "Basic situation of national fixed asset investment from January to November 2026",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlVNRE1aZ1RoZEJxWUxXS0REN3dZNng5VUc4ZTBIRGRvZmsweVpQTklWX0lzRFNWbGxpdXFXTTlLdEp1dndvc01kUV83VkZSN01BdXFRamNaSjVsMU5rcjZnR3dOWWxlODN2Y2lmNA?oc=5",
    "published_utc": "2026-12-15T08:00:00+00:00",
@@ -27524,23 +27629,6 @@
    "live_wire": false,
    "manual": false,
    "id": "e8c01724b95212cd"
-  },
-  {
-   "source_id": "gn_cn_nbs",
-   "source_name": "国家统计局",
-   "title_en": "Total retail sales of consumer goods increased by 1.0% from January to November 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclA2OUJaX3BWOGZpZHVxeDRlS2xkQVJYOGhfMzFCWnREbEQ3eFBGRTloUUtJY3doRHVjb2xESjlKNEJfOUF0YkFRSERWMmhadjgzaExLeWNsQkRha1EwTGVwaFRnVUpfWEMyYmpPWmlQZzBi?oc=5",
-   "published_utc": "2026-12-15T02:00:00+00:00",
-   "title_original": "2026年1—11月份社会消费品零售总额增长1.0%",
-   "region": "china",
-   "topics": [
-    "activity"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "94572ade7b9bc657"
   },
   {
    "source_id": "gn_cn_nbs",
@@ -52018,92 +52106,6 @@
    "live_wire": true,
    "manual": false,
    "id": "7274b30c51f71140"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-   "url": "https://www.tradingview.com/news/gurufocus:4dffb9fb7094b:0-tsmc-stocks-slide-2-62-as-china-curbs-and-nvidia-scrutiny-rattle-chips/",
-   "published_utc": "2026-12-03T11:21:50+00:00",
-   "title_original": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-   "region": "taiwan",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "111cda4b99d20abb"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "GuruFocus",
-   "title_en": "Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens",
-   "url": "https://www.tradingview.com/news/gurufocus:dbc8ad1a3094b:0-nvidia-ceo-jensen-huang-faces-senate-showdown-as-china-chip-scandal-deepens/",
-   "published_utc": "2026-12-03T11:18:13+00:00",
-   "title_original": "Nvidia CEO Jensen Huang Faces Senate Showdown as China Chip Scandal Deepens",
-   "region": "china",
-   "topics": [
-    "industrial"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "60d68744a92bae28"
-  },
-  {
-   "source_id": "gn_cn_scmp",
-   "source_name": "South China Morning Post",
-   "title_en": "PBOC chief warns of global risks from debt-driven AI investment",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUllGUVRXRHBzSF9lSjJHX1p3LXBpdmF0YUUwZVRmamg3MV9FUDhaZ21yVmR0cXhjMDVESmtNcE50Zld0QXNlTEhBUWdTcjlURWtnbG1BZWhoWTYyM2ZDUFhaT0JCUHpQVGR0cFNwclAtNmpvNFlYNjVkVHlKUFhHcGJBVXY5RFNMeTNPbjhKSDdsWG5QSGN5X2hyZWN0Wmgyc1k4X3k5ZENoY0NPdFRBMFlmTW1sazNSMllpRWpFNU5SQ2_SAcMBQVVfeXFMTlZNUTdvSXBhRmRaSmdFZ05tUGo5RXN2OGVxUEZhcTZ4V3JlYklRekpnaXFjU0x4VExjM0VYZXFSVUt5c2h6elhnZ19xQ2tuM3kxTXN1YndsdzlxR2sxRnRuUGUyNHhmdlhWY28xLUVwcVhyaFg4ejQwZTJmUUFFS0N2dl9FT3pkODFIZVJSZnpQUjFmaWsyc3pyaHRfUzdNSS1aT2ZkWktaT0xjcGVzRVVVZ3QzODVXNENXYjNnSnk2VGxF?oc=5",
-   "published_utc": "2026-12-03T11:00:13+00:00",
-   "title_original": "PBOC chief warns of global risks from debt-driven AI investment",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "d78f2b8a695e7677"
-  },
-  {
-   "source_id": "tradingview_live",
-   "source_name": "Reuters",
-   "title_en": "BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0NT:0/",
-   "published_utc": "2026-12-03T10:56:30+00:00",
-   "title_original": "BC da China avaliará impacto da IA e manterá política monetária expansionista, diz presidente",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "signaling"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": true,
-   "manual": false,
-   "id": "2f982d585b7ba46d"
-  },
-  {
-   "source_id": "mof_jp",
-   "source_name": "MOF Japan",
-   "title_en": "Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)",
-   "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203a.htm",
-   "published_utc": "2026-12-03T06:15:00+00:00",
-   "title_original": "Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants)",
-   "region": "japan",
-   "topics": [
-    "fiscal"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "03d79f0d335cbe1d"
   },
   {
    "source_id": "manual_ia",
