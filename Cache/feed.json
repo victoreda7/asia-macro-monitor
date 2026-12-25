@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T02:03:07.334500+00:00",
- "collected_at_utc": "2026-12-25T02:03:07.334500+00:00",
+ "generated_at_utc": "2026-12-25T02:12:52.354118+00:00",
+ "collected_at_utc": "2026-12-25T02:12:52.354118+00:00",
  "degraded": false,
  "sources_ok": 40,
  "sources_total": 41,
@@ -11,7 +11,7 @@
   "taiwan": 319,
   "korea": 665
  },
- "elapsed_s": 49.0,
+ "elapsed_s": 33.9,
  "sources": [
   {
    "source_id": "ked_global",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T10:55:04+09:00"
+   "newest": "2026-12-25T11:02:40+09:00"
   },
   {
    "source_id": "nhk_economy",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "newest": "2026-12-25T09:26:00+09:00"
+   "newest": "2026-12-25T11:02:40+09:00"
   },
   {
    "source_id": "nikkei_asia",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 50,
    "error": "",
-   "newest": "2026-12-24T23:02:08+00:00"
+   "newest": "2026-12-25T02:07:42+00:00"
   },
   {
    "source_id": "gn_cn_scmp",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 400,
    "error": "",
-   "newest": "2026-12-25T02:00:00+00:00"
+   "newest": "2026-12-25T02:10:57+00:00"
   },
   {
    "source_id": "gn_tw_udn",
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "newest": "2026-12-25T01:24:22+00:00"
+   "newest": "2026-12-25T02:02:35+00:00"
   },
   {
    "source_id": "yahoo_business",
@@ -343,9 +343,27 @@
   }
  ],
  "falhas_seguidas": {
-  "ked_global": 555
+  "ked_global": 556
  },
  "items": [
+  {
+   "source_id": "nhk_economy",
+   "source_name": "NHK 経済",
+   "title_en": "Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+   "published_utc": "2026-12-25T02:02:40+00:00",
+   "title_original": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
+   "region": "japan",
+   "topics": [
+    "fiscal",
+    "fx"
+   ],
+   "lang_original": "ja",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "409d066e735e8dee"
+  },
   {
    "source_id": "nhk_politics",
    "source_name": "NHK 政治",
@@ -613,6 +631,24 @@
    "id": "2cf855407c1535cb"
   },
   {
+   "source_id": "gn_cn_pboc",
+   "source_name": "经济观察网",
+   "title_en": "Today’s Highlights | The central bank will launch a 200 billion yuan 1-year MLF operation",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WWhLbktzSVdBY3N5UklJSDJ5VFpMMXNoUGVnOURWQkhUc0JoZjVZYjl3ZFhxT3lOZVRHcHdMZ0ppV3IwaC1penVoRnQ4MVhHXzJrSjJ1cEQ?oc=5",
+   "published_utc": "2026-12-25T00:39:29+00:00",
+   "title_original": "今日看点｜央行将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "20a1250018cfd4ce"
+  },
+  {
    "source_id": "tradingview_live",
    "source_name": "Dow Jones Newswires",
    "title_en": "Japan's Record Budget Could Deepen Fiscal Concerns — WSJ",
@@ -696,24 +732,6 @@
    "live_wire": false,
    "manual": false,
    "id": "3a99b526edc552d9"
-  },
-  {
-   "source_id": "nhk_economy",
-   "source_name": "NHK 経済",
-   "title_en": "Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-   "published_utc": "2026-12-25T00:26:00+00:00",
-   "title_original": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
-   "region": "japan",
-   "topics": [
-    "fiscal",
-    "fx"
-   ],
-   "lang_original": "ja",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "409d066e735e8dee"
   },
   {
    "source_id": "gn_jp_yahoo",
@@ -1971,6 +1989,24 @@
    "live_wire": false,
    "manual": false,
    "id": "fc05ec75c583f4ea"
+  },
+  {
+   "source_id": "gn_cn_pboc",
+   "source_name": "搜狐网",
+   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjlmc3FrUjhoYThDcnEzbEtSTnk5WWtTRGU5dnZUUHJXMS1hUTU4U0ltZDVrNndpbE5UZDdfcGxZT0stM0dFRW1GeGJHQ0paWFdiMXZfcGw0cWZneFFEbUllamhDQXVQWFZLTlBId2g1QnZGejRXRVN0akpFVlgwMUtDd29PYlY5?oc=5",
+   "published_utc": "2026-12-24T12:05:00+00:00",
+   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
+   "region": "china",
+   "topics": [
+    "monetary",
+    "fx"
+   ],
+   "lang_original": "zh-CN",
+   "translated": true,
+   "live_wire": false,
+   "manual": false,
+   "id": "0545a219481f8b6e"
   },
   {
    "source_id": "gn_cn_pboc",
@@ -3748,24 +3784,6 @@
    "live_wire": false,
    "manual": false,
    "id": "2427eac2e3df975d"
-  },
-  {
-   "source_id": "gn_cn_pboc",
-   "source_name": "京报网",
-   "title_en": "The central bank will launch a 1-year MLF operation of 200 billion yuan on December 25",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCTkVabmQ0eEF6LTlsU3FqOWxUUWtOemxOSF84bkJrb2FzM0pzQkRfU1JLU1gtV1F1d3dPM19WNnNvS0R1MlYwcEZucGhiWWRXQ1U2aEx2dHlzcTdVSmdvcXZIVmtXNmFHN0VqR1YzYldJdw?oc=5",
-   "published_utc": "2026-12-24T00:03:21+00:00",
-   "title_original": "央行12月25日将开展2000亿元1年期MLF操作",
-   "region": "china",
-   "topics": [
-    "monetary",
-    "fx"
-   ],
-   "lang_original": "zh-CN",
-   "translated": true,
-   "live_wire": false,
-   "manual": false,
-   "id": "ddc54d068c5217fc"
   },
   {
    "source_id": "tradingview_live",
@@ -9523,9 +9541,9 @@
   },
   {
    "source_id": "gn_cn_pboc",
-   "source_name": "证券之星",
+   "source_name": "挖贝网",
    "title_en": "The central bank launched an overnight reverse repurchase operation of 247 billion yuan today, and the latest scale of the 30-year treasury bond ETF Pengyang (511090) was 44.164 billion yuan",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4LW50Y3BwNU56U2F5OFVYd2FHaHduX19WREFodE1DWnZiMW16Wm1iNFJ0RFE2THd4TW4yWnZpN0t5Rk1penBMNXR6VEI4cUx2SHR4bXFqLTdXV3JYd0tEWA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BWmNJTzFJMVB0dVh5TVhsNi1OT2c4RjNWaGpBUy1OWloyZ3RybkxCN2tCYm9rYkJ4eG1lZ0RfbS1JT0ZueENDSU5hZS10Zw?oc=5",
    "published_utc": "2026-12-22T02:34:36+00:00",
    "title_original": "央行今日开展2470亿元隔夜逆回购操作，30年国债ETF鹏扬（511090）最新规模441.64亿元",
    "region": "china",
@@ -9538,7 +9556,7 @@
    "translated": true,
    "live_wire": false,
    "manual": false,
-   "id": "64a156bb3327e59e"
+   "id": "706143697e94c70b"
   },
   {
    "source_id": "gn_tw_digitimes",
@@ -52086,23 +52104,6 @@
    "live_wire": true,
    "manual": false,
    "id": "d7929f031e525bab"
-  },
-  {
-   "source_id": "gn_cn_xinhua",
-   "source_name": "Xinhua",
-   "title_en": "China's central bank to strengthen financing support for AI companies",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BX2JZY01EZlY0cTVDTG80QWZXd0tsZVNnd1BwN2hlX3pCZ1ZuWjVYa0V3cWkxeS1OclVmRXhBZjltMHRnLUxDX0JDOHlWLW5haWVvNVFQV0NLY3Uxc1RmUUtjUkl0V1BhU1ZtMXpZU3NKcWhrdlZ0aVppTUw?oc=5",
-   "published_utc": "2026-12-03T09:37:15+00:00",
-   "title_original": "China's central bank to strengthen financing support for AI companies",
-   "region": "china",
-   "topics": [
-    "monetary"
-   ],
-   "lang_original": "en",
-   "translated": false,
-   "live_wire": false,
-   "manual": false,
-   "id": "a7da37dd193046ec"
   },
   {
    "source_id": "manual_ia",

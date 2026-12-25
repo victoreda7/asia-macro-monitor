@@ -7,7 +7,7 @@ buracos recorrentes.
 
 ## Estado atual do feed
 
-Última coleta: 2026-12-25T02:03:07.334500+00:00
+Última coleta: 2026-12-25T02:12:52.354118+00:00
 Total: 3000 manchetes
 
   🇯🇵 Japão          1060
@@ -17,6 +17,7 @@ Total: 3000 manchetes
 
 ## O que já está no feed (não repita)
 
+  - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
   - [japan] Cabinet approved the second supplementary budget bill for this fiscal year, totaling 14,105.5 billion yen
   - [china] CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI
   - [china] On December 25, the central bank launched an overnight reverse repurchase operation of 18 billion yuan.
@@ -32,12 +33,12 @@ Total: 3000 manchetes
   - [japan] JGB Issuance Plan for FY2027
   - [japan] Core inflation in Japan’s capital hits 1-1/2 year high, cements case for more BOJ hikes
   - [japan] The Cabinet has approved the budget for next year, and the total general account budget is 151.6587 trillion y
+  - [china] Today’s Highlights | The central bank will launch a 200 billion yuan 1-year MLF operation
   - [japan] Japan's Record Budget Could Deepen Fiscal Concerns — WSJ
   - [china] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters
   - [japan] Japan’s cabinet approves record budget, raising sustainability questions
   - [japan] Interest Rate (December 24 2026)
   - [japan] Japan’s Cabinet Approves Record $937 Billion Budget for FY2027
-  - [japan] Cabinet approves next year's budget bill, totaling 151,658.7 billion yen, highest ever
   - [japan] Government debt dependency reduced to 26.1%, maintaining high city fiscal ``responsibility'' Cabinet approves 
   - [china] Trump said he would sign the chip export control bill to emphasize the good relations between the United State
   - [japan] Key facts: SoftBank values OpenAI stake at $99.6 billion; net asset value was 59.8 trillion yen
@@ -56,7 +57,6 @@ Total: 3000 manchetes
   - [japan] JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUM
   - [japan] JAPAN NOV S/A UNEMPLOYMENT RATE 2.5% VS. 2.4% IN OCT, SEPT, 2.5% IN AUG, 2.4% IN JULY: MEDIAN FORECAST: 2.4% (
   - [japan] JAPAN DEC TOKYO CORE-CORE CPI (EX-FRESH FOOD, ENERGY) +2.6% Y/Y (NOV +2.5%); MEDIAN FORECAST +2.6% (RANGE: +2.
-  - [japan] JAPAN DEC TOKYO TOTAL CPI +3.1% Y/Y (NOV +2.8%); MEDIAN FORECAST +3.1% (RANGE: +2.9% to +3.2%)
 
 ## O que fazer
 
@@ -116,7 +116,7 @@ Total: 3000 manchetes
       "url": "https://www.mof.go.jp/...",
       "region": "japan",
       "topics": ["fiscal"],
-      "published_utc": "2026-12-25T02:03:07+00:00",
+      "published_utc": "2026-12-25T02:12:52+00:00",
       "source_name": "MOF Japan",
       "lang_original": "ja"
     }
